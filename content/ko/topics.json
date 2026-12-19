@@ -1,0 +1,15 @@
+[
+  { "slug": "greetings", "name": "Greetings & Basics", "native_name": "인사", "description": "Hello, thank you, sorry and the polite phrases you need from day one.", "icon": "👋", "color": "amber", "sort_order": 1 },
+  { "slug": "numbers", "name": "Numbers & Counting", "native_name": "숫자", "description": "Both number systems (Sino-Korean and native Korean) plus the counters that go with them.", "icon": "🔢", "color": "sky", "sort_order": 2 },
+  { "slug": "food", "name": "Food & Dining", "native_name": "음식", "description": "Dishes, drinks and restaurant phrases for ordering with confidence.", "icon": "🍜", "color": "pink", "sort_order": 3 },
+  { "slug": "family", "name": "Family & People", "native_name": "가족", "description": "Family members, friends and how Koreans address people.", "icon": "👨‍👩‍👧", "color": "rose", "sort_order": 4 },
+  { "slug": "daily-life", "name": "Daily Life & Time", "native_name": "일상", "description": "Days, times and routine activities from morning to night.", "icon": "⏰", "color": "indigo", "sort_order": 5 },
+  { "slug": "travel", "name": "Places & Travel", "native_name": "여행", "description": "Places around town, transport and getting directions.", "icon": "✈️", "color": "teal", "sort_order": 6 },
+  { "slug": "shopping", "name": "Shopping & Money", "native_name": "쇼핑", "description": "Prices, payments and phrases for shops and markets.", "icon": "🛍️", "color": "fuchsia", "sort_order": 7 },
+  { "slug": "weather", "name": "Weather & Seasons", "native_name": "날씨", "description": "Talking about the weather and Korea's four seasons.", "icon": "🌦️", "color": "cyan", "sort_order": 8 },
+  { "slug": "health", "name": "Body & Health", "native_name": "건강", "description": "Body parts, symptoms and what to say at the hospital or pharmacy.", "icon": "🩺", "color": "emerald", "sort_order": 9 },
+  { "slug": "feelings", "name": "Feelings & Emotions", "native_name": "감정", "description": "Words to express how you feel and react to others.", "icon": "💖", "color": "orange", "sort_order": 10 },
+  { "slug": "work-school", "name": "School & Work", "native_name": "학교·직장", "description": "Vocabulary for classrooms, offices and professional life.", "icon": "🎓", "color": "violet", "sort_order": 11 },
+  { "slug": "verbs", "name": "Essential Verbs & Adjectives", "native_name": "동사·형용사", "description": "High-frequency action and description words with their polite forms.", "icon": "⚡", "color": "lime", "sort_order": 12 },
+  { "slug": "grammar", "name": "Grammar Patterns", "native_name": "문법", "description": "Core endings and connectors that turn vocabulary into real sentences.", "icon": "🧩", "color": "indigo", "sort_order": 13 }
+]

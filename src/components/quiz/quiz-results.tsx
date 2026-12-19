@@ -1,0 +1,124 @@
+"use client";
+
+import { Check, Layers, RotateCcw, Sparkles, X } from "lucide-react";
+import { motion } from "motion/react";
+import Link from "next/link";
+import type { Card } from "@/lib/types";
+import { cn, formatDuration, scopeQuery } from "@/lib/utils";
+import { AudioButton } from "../audio-button";
+import { StatTile } from "../session-ui";
+import { buttonVariants } from "../ui/button";
+import { Ring } from "../ui/primitives";
+
+export interface QuizAnswer {
+  card: Card;
+  type: string;
+  correct: boolean;
+  chosen: Card;
+}
+
+export function QuizResults({
+  lang,
+  answers,
+  durationMs,
+  mode,
+  scope,
+  onRestart,
+  exitHref,
+}: {
+  lang: string;
+  answers: QuizAnswer[];
+  durationMs: number;
+  mode: string;
+  scope: { topic?: string | null; level?: string | null };
+  onRestart: () => void;
+  exitHref: string;
+}) {
+  const correct = answers.filter((a) => a.correct).length;
+  const pct = answers.length ? Math.round((correct / answers.length) * 100) : 0;
+  const mistakes = answers.filter((a) => !a.correct);
+  const mistakeIds = [...new Set(mistakes.map((m) => m.card.id))];
+  let best = 0;
+  let run = 0;
+  for (const a of answers) {
+    run = a.correct ? run + 1 : 0;
+    best = Math.max(best, run);
+  }
+  const headline = pct === 100 ? "Perfect score! 🎯" : pct >= 80 ? "Excellent!" : pct >= 60 ? "Good effort!" : "Keep practising!";
+
+  return (
+    <div className="mx-auto w-full max-w-xl flex-1 px-4 pb-16 pt-8">
+      <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="flex flex-col items-center text-center">
+        <Ring
+          value={correct}
+          max={answers.length}
+          size={132}
+          stroke={12}
+          barClass={pct >= 80 ? "stroke-emerald-500" : pct >= 60 ? "stroke-amber-400" : "stroke-rose-400"}
+        >
+          <span className="text-4xl font-black text-ink">{pct}%</span>
+          <span className="text-xs font-semibold text-slate-400">
+            {correct}/{answers.length}
+          </span>
+        </Ring>
+        <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-ink">{headline}</h1>
+        <p className="mt-2 max-w-sm text-sm text-slate-500">
+          {mistakes.length
+            ? "Mistakes are useful: reviewing them now, while the memory is fresh, makes the correction stick."
+            : "Retrieval practice like this is one of the strongest ways to cement vocabulary."}
+        </p>
+      </motion.div>
+
+      <div className="mt-8 grid grid-cols-3 gap-3">
+        <StatTile label="Best streak" value={best} />
+        <StatTile label="Time" value={formatDuration(durationMs)} />
+        <StatTile label="XP earned" value={<span className="text-amber-600">+{correct * 2}</span>} />
+      </div>
+
+      {mistakes.length > 0 && (
+        <div className="mt-6">
+          <h2 className="text-sm font-bold text-ink">Review your mistakes</h2>
+          <ul className="mt-3 divide-y divide-slate-100 rounded-2xl bg-white ring-1 ring-slate-200/70">
+            {mistakes.map((m, i) => (
+              <li key={`${m.card.id}-${i}`} className="flex items-center gap-3 px-4 py-3">
+                <div className="min-w-0 flex-1">
+                  <p>
+                    <span className="font-kr text-lg font-bold text-ink">{m.card.term}</span>
+                    <span className="ml-2 text-sm text-slate-600">{m.card.meaning}</span>
+                  </p>
+                  <p className="mt-0.5 flex items-center gap-1 text-xs text-rose-500">
+                    <X className="size-3" /> You chose <span className="font-kr font-semibold">{m.chosen.term}</span> ({m.chosen.meaning})
+                  </p>
+                </div>
+                <AudioButton text={m.card.term} audioUrl={m.card.audio_url} size="sm" />
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+
+      <div className="mt-8 grid gap-2 sm:grid-cols-2">
+        {mistakeIds.length > 0 ? (
+          <>
+            <Link href={`/${lang}/study${scopeQuery({ ids: mistakeIds })}`} className={buttonVariants({ size: "lg" })}>
+              <Layers className="size-4" /> Study mistakes as flashcards
+            </Link>
+            <Link href={`/${lang}/quiz${scopeQuery({ ids: mistakeIds, type: mode })}`} className={buttonVariants({ size: "lg", variant: "secondary" })}>
+              <RotateCcw className="size-4" /> Retry mistakes
+            </Link>
+          </>
+        ) : (
+          <Link href={`/${lang}/study${scopeQuery({ topic: scope.topic, level: scope.level })}`} className={buttonVariants({ size: "lg" })}>
+            <Sparkles className="size-4" /> Continue with flashcards
+          </Link>
+        )}
+        <button type="button" onClick={onRestart} className={buttonVariants({ size: "lg", variant: "outline" })}>
+          <Check className="size-4" /> New quiz
+        </button>
+        <Link href={exitHref} className={cn(buttonVariants({ size: "lg", variant: "ghost" }), mistakeIds.length > 0 && "sm:col-span-2")}>
+          Done
+        </Link>
+      </div>
+    </div>
+  );
+}

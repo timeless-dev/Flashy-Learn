@@ -1,0 +1,54 @@
+[
+  {
+    "code": "ko",
+    "name": "Korean",
+    "native_name": "한국어",
+    "flag": "🇰🇷",
+    "tts_locale": "ko-KR",
+    "script_name": "Hangul",
+    "has_romanization": true,
+    "is_active": true,
+    "sort_order": 1,
+    "accent": "pink",
+    "tagline": "Read Hangul in a day, build TOPIK-ready vocabulary for life."
+  },
+  {
+    "code": "ja",
+    "name": "Japanese",
+    "native_name": "日本語",
+    "flag": "🇯🇵",
+    "tts_locale": "ja-JP",
+    "script_name": "Kana",
+    "has_romanization": true,
+    "is_active": false,
+    "sort_order": 2,
+    "accent": "rose",
+    "tagline": "Hiragana, katakana and JLPT N5–N1 vocabulary."
+  },
+  {
+    "code": "zh",
+    "name": "Chinese",
+    "native_name": "中文",
+    "flag": "🇨🇳",
+    "tts_locale": "zh-CN",
+    "script_name": "Hanzi",
+    "has_romanization": true,
+    "is_active": false,
+    "sort_order": 3,
+    "accent": "amber",
+    "tagline": "Tones, characters and HSK 1–6 vocabulary."
+  },
+  {
+    "code": "es",
+    "name": "Spanish",
+    "native_name": "Español",
+    "flag": "🇪🇸",
+    "tts_locale": "es-ES",
+    "script_name": null,
+    "has_romanization": false,
+    "is_active": false,
+    "sort_order": 4,
+    "accent": "orange",
+    "tagline": "Everyday Spanish and DELE A1–C2 vocabulary."
+  }
+]

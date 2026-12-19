@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "topik-1",
+    "exam": "topik",
+    "tier": "TOPIK I",
+    "name": "Level 1",
+    "cefr": "A1",
+    "description": "Can introduce yourself, buy things, order food and handle basic survival situations using about 800 everyday words and simple sentences.",
+    "target_words": 800,
+    "sort_order": 1
+  },
+  {
+    "slug": "topik-2",
+    "exam": "topik",
+    "tier": "TOPIK I",
+    "name": "Level 2",
+    "cefr": "A2",
+    "description": "Can handle everyday tasks like making phone calls, asking favours and using public facilities, and can tell formal from informal situations.",
+    "target_words": 2000,
+    "sort_order": 2
+  },
+  {
+    "slug": "topik-3",
+    "exam": "topik",
+    "tier": "TOPIK II",
+    "name": "Level 3",
+    "cefr": "B1",
+    "description": "Can manage daily life without difficulty and talk about familiar social topics, using written and spoken styles appropriately.",
+    "target_words": 3500,
+    "sort_order": 3
+  },
+  {
+    "slug": "topik-4",
+    "exam": "topik",
+    "tier": "TOPIK II",
+    "name": "Level 4",
+    "cefr": "B2",
+    "description": "Can follow news and general articles, discuss social and abstract topics, and understand common idioms and cultural references.",
+    "target_words": 5000,
+    "sort_order": 4
+  },
+  {
+    "slug": "topik-5",
+    "exam": "topik",
+    "tier": "TOPIK II",
+    "name": "Level 5",
+    "cefr": "C1",
+    "description": "Can use Korean for professional research or work, understand unfamiliar political, economic and cultural topics, and adjust register to context.",
+    "target_words": 7000,
+    "sort_order": 5
+  },
+  {
+    "slug": "topik-6",
+    "exam": "topik",
+    "tier": "TOPIK II",
+    "name": "Level 6",
+    "cefr": "C2",
+    "description": "Can use Korean fluently and accurately for specialised professional work, approaching native-speaker command of nuance and register.",
+    "target_words": 10000,
+    "sort_order": 6
+  }
+]

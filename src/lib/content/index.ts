@@ -1,0 +1,107 @@
+import "server-only";
+import { cacheLife, cacheTag } from "next/cache";
+import { isSupabaseConfigured } from "../supabase/config";
+import type { QuestionKind, Scope } from "../types";
+import { demoSource } from "./demo";
+import { supabaseSource } from "./supabase";
+
+// Content is public and changes only when you seed, so it is cached for hours
+// and tagged "content" (POST /api/revalidate refreshes it right after a seed).
+const source = isSupabaseConfigured ? supabaseSource : demoSource;
+
+export const CONTENT_TAG = "content";
+
+export async function getLanguages() {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.languages();
+}
+
+export async function getActiveLanguages() {
+  return (await getLanguages()).filter((l) => l.is_active);
+}
+
+export async function getLanguage(code: string) {
+  return (await getLanguages()).find((l) => l.code === code) ?? null;
+}
+
+export async function getExams(lang: string) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.exams(lang);
+}
+
+export async function getLevels(lang: string) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.levels(lang);
+}
+
+export async function getTopics(lang: string) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.topics(lang);
+}
+
+export async function getTopic(lang: string, slug: string) {
+  return (await getTopics(lang)).find((t) => t.slug === slug) ?? null;
+}
+
+export async function getLevel(lang: string, slug: string) {
+  return (await getLevels(lang)).find((l) => l.slug === slug) ?? null;
+}
+
+export async function getCardCount(lang: string) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.cardCount(lang);
+}
+
+/** Word list for a topic / level page. */
+export async function getDeckCards(lang: string, scope: Scope, limit = 1000) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.cards(lang, { topic: scope.topic ?? null, level: scope.level ?? null }, limit, 0);
+}
+
+export async function getCharacters(lang: string) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.characters(lang);
+}
+
+export async function getQuestionStats(lang: string) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.questionStats(lang);
+}
+
+// ── Uncached: per-session / random reads used by the API routes ──────────────
+
+export function getCardsByIds(lang: string, ids: string[]) {
+  return source.cardsByIds(lang, ids);
+}
+
+export function getNewCards(lang: string, scope: Scope, excludeIds: string[], limit: number) {
+  return source.newCards(lang, scope, excludeIds, limit);
+}
+
+export function getRandomCards(lang: string, scope: Scope, limit: number) {
+  return source.randomCards(lang, scope, limit);
+}
+
+export function getRandomQuestions(
+  lang: string,
+  filter: { level?: string | null; kind?: QuestionKind | null },
+  limit: number,
+) {
+  return source.randomQuestions(lang, filter, limit);
+}
