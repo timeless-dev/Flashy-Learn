@@ -149,6 +149,17 @@ export interface Scope {
   level?: string | null;
 }
 
+/** A complete exam paper (a full mock test), assembled from questions keyed `<paper>-<NN>`. */
+export interface MockPaper {
+  id: string; // "topik1-a"
+  exam: string; // "TOPIK I"
+  label: string; // "Mock test A"
+  total: number;
+  listening: number;
+  reading: number;
+  minutes: number;
+}
+
 export interface QuestionStats {
   level_slug: string | null;
   kind: QuestionKind;

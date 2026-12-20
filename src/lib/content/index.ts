@@ -1,6 +1,7 @@
 import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import { isSupabaseConfigured } from "../supabase/config";
+import { buildPapers } from "../mock-papers";
 import type { QuestionKind, Scope } from "../types";
 import { demoSource } from "./demo";
 import { supabaseSource } from "./supabase";
@@ -84,6 +85,14 @@ export async function getQuestionStats(lang: string) {
   return source.questionStats(lang);
 }
 
+/** Complete mock papers (full TOPIK I tests) available for this language. */
+export async function getMockPapers(lang: string) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return buildPapers(await source.paperKeys(lang));
+}
+
 // ── Uncached: per-session / random reads used by the API routes ──────────────
 
 export function getCardsByIds(lang: string, ids: string[]) {
@@ -96,6 +105,10 @@ export function getNewCards(lang: string, scope: Scope, excludeIds: string[], li
 
 export function getRandomCards(lang: string, scope: Scope, limit: number) {
   return source.randomCards(lang, scope, limit);
+}
+
+export function getPaperQuestions(lang: string, paper: string) {
+  return source.paperQuestions(lang, paper);
 }
 
 export function getRandomQuestions(

@@ -28,5 +28,9 @@ export interface ContentSource {
     limit: number,
   ): Promise<Question[]>;
   questionStats(lang: string): Promise<QuestionStats[]>;
+  /** Keys of questions that belong to full mock papers (e.g. "topik1-a-07"). */
+  paperKeys(lang: string): Promise<string[]>;
+  /** One mock paper's questions in official item order. */
+  paperQuestions(lang: string, paper: string): Promise<Question[]>;
   characters(lang: string): Promise<ScriptCharacter[]>;
 }

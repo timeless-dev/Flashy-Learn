@@ -1,15 +1,32 @@
 "use client";
 
-import { ArrowRight, BookOpenText, Check, FileCheck2, Headphones, Languages, Play, RotateCcw, Snail, Type, X } from "lucide-react";
+import {
+  ArrowRight,
+  BookOpenText,
+  Check,
+  FileCheck2,
+  Headphones,
+  Languages,
+  Play,
+  RotateCcw,
+  SkipForward,
+  Snail,
+  Timer,
+  Trophy,
+  Type,
+  X,
+} from "lucide-react";
 import { motion } from "motion/react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { levelColor } from "@/lib/colors";
+import { parsePaperKey, scorePaper, sectionFor } from "@/lib/mock-papers";
 import { useProgress } from "@/lib/progress/provider";
-import { speak } from "@/lib/tts";
-import type { Exam, Level, Question, QuestionKind, QuestionStats } from "@/lib/types";
+import { speak, stopSpeaking } from "@/lib/tts";
+import type { Exam, Level, MockPaper, Question, QuestionKind, QuestionStats } from "@/lib/types";
+import { useNow } from "@/lib/use-now";
 import { cn, dayKey, formatDuration } from "@/lib/utils";
 import { useLanguage } from "../language-context";
 import { SessionSkeleton, SessionTopBar, StatTile } from "../session-ui";
@@ -28,16 +45,50 @@ const KINDS: { id: QuestionKind | "all"; label: string; icon: typeof Type; hint:
 
 interface Answer {
   q: Question;
+  /** -1 = skipped (mock tests only) */
   chosen: number;
   correct: boolean;
 }
+
+/** Wall-clock milliseconds; only called from event handlers and effects. */
+const nowMs = () => Date.now();
 
 /** Speak a dialogue without reading out the "남자:" / "여자:" speaker labels. */
 function spokenText(text: string) {
   return text.replace(/(남자|여자|남|여|[A-Z가-힣]{1,3})\s*[:：]\s*/g, " ").replace(/\s+/g, " ").trim();
 }
 
-export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: Level[]; stats: QuestionStats[] }) {
+/** Countdown for a timed mock test. Lives in its own component so only it re-renders every second. */
+function MockTimer({ deadline }: { deadline: number }) {
+  const now = useNow(1000);
+  const left = now ? Math.max(0, deadline - now.getTime()) : 0;
+  const min = Math.floor(left / 60000);
+  const sec = Math.floor((left % 60000) / 1000);
+  return (
+    <span
+      className={cn(
+        "inline-flex h-9 items-center gap-1 rounded-xl px-2.5 text-xs font-bold tabular-nums",
+        now && left < 5 * 60000 ? "bg-rose-50 text-rose-600" : "bg-slate-100 text-slate-600",
+      )}
+      title="Time left"
+    >
+      <Timer className="size-4" />
+      {now ? `${min}:${String(sec).padStart(2, "0")}` : "—:—"}
+    </span>
+  );
+}
+
+export function ExamSession({
+  exams,
+  levels,
+  stats,
+  papers,
+}: {
+  exams: Exam[];
+  levels: Level[];
+  stats: QuestionStats[];
+  papers: MockPaper[];
+}) {
   const language = useLanguage();
   const lang = language.code;
   const search = useSearchParams();
@@ -55,6 +106,10 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
   const [showTranslation, setShowTranslation] = useState(false);
   const startedAt = useRef(0);
   const [elapsedAtEnd, setElapsedAtEnd] = useState(0);
+  // Full mock test: questions in official order, timed, answers revealed only at the end.
+  const [paper, setPaper] = useState<MockPaper | null>(null);
+  const [deadline, setDeadline] = useState(0);
+  const testMode = paper !== null;
 
   const available = useMemo(
     () =>
@@ -69,12 +124,9 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
 
   useEffect(() => () => notifyChange(), [notifyChange]);
 
-  const start = async () => {
+  const load = async (params: URLSearchParams, mock: MockPaper | null) => {
     setPhase("loading");
     try {
-      const params = new URLSearchParams({ count: String(count) });
-      if (level) params.set("level", level);
-      if (kind !== "all") params.set("kind", kind);
       const res = await fetch(`/api/${lang}/questions?${params}`);
       const data = (await res.json()) as { questions?: Question[]; error?: string };
       if (!res.ok) throw new Error(data.error ?? `Request failed (${res.status})`);
@@ -84,13 +136,24 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
       setPicked(null);
       setAnswers([]);
       setShowTranslation(false);
-      startedAt.current = Date.now();
+      setPaper(mock);
+      startedAt.current = nowMs();
+      setDeadline(mock ? startedAt.current + mock.minutes * 60_000 : 0);
       setPhase("running");
     } catch (e) {
       toast.error((e as Error).message);
       setPhase("setup");
     }
   };
+
+  const start = () => {
+    const params = new URLSearchParams({ count: String(count) });
+    if (level) params.set("level", level);
+    if (kind !== "all") params.set("kind", kind);
+    return load(params, null);
+  };
+
+  const startPaper = (p: MockPaper) => load(new URLSearchParams({ paper: p.id }), p);
 
   const q = questions[index];
 
@@ -115,42 +178,80 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
     }
   }, [phase, q?.id, q?.kind, picked, playAudio]);
 
+  const finish = useCallback(
+    (all: Answer[]) => {
+      stopSpeaking();
+      const duration = Date.now() - startedAt.current;
+      setAnswers(all);
+      setElapsedAtEnd(duration);
+      setPhase("done");
+      store
+        .recordQuiz({
+          language_code: lang,
+          mode: paper ? `mock:${paper.id}` : `exam:${kind}`,
+          topic_slug: null,
+          level_slug: paper ? null : level,
+          total: paper ? questions.length : all.length,
+          correct: all.filter((a) => a.correct).length,
+          duration_ms: duration,
+        })
+        .catch(() => {});
+    },
+    [store, lang, paper, kind, level, questions.length],
+  );
+
   const choose = useCallback(
     (i: number) => {
       if (!q || picked !== null || i >= q.options.length) return;
+      const skipped = i < 0;
       const correct = i === q.answer;
+      const all = [...answers, { q, chosen: i, correct }];
+      if (!skipped) {
+        store
+          .bumpActivity(lang, dayKey(new Date()), { quiz_answers: 1, quiz_correct: correct ? 1 : 0, xp: correct ? 3 : 0 })
+          .catch((e) => toast.error(`Couldn't save: ${e.message}`));
+      }
+      if (testMode) {
+        // Mock test: no feedback, straight to the next item.
+        if (index + 1 >= questions.length) finish(all);
+        else {
+          setAnswers(all);
+          setIndex(index + 1);
+        }
+        return;
+      }
       setPicked(i);
-      setAnswers((a) => [...a, { q, chosen: i, correct }]);
-      store
-        .bumpActivity(lang, dayKey(new Date()), { quiz_answers: 1, quiz_correct: correct ? 1 : 0, xp: correct ? 3 : 0 })
-        .catch((e) => toast.error(`Couldn't save: ${e.message}`));
+      setAnswers(all);
     },
-    [q, picked, store, lang],
+    [q, picked, answers, store, lang, testMode, index, questions.length, finish],
   );
 
   const next = useCallback(() => {
     if (picked === null) return;
     if (index + 1 >= questions.length) {
-      const all = answers;
-      setElapsedAtEnd(Date.now() - startedAt.current);
-      setPhase("done");
-      store
-        .recordQuiz({
-          language_code: lang,
-          mode: `exam:${kind}`,
-          topic_slug: null,
-          level_slug: level,
-          total: all.length,
-          correct: all.filter((a) => a.correct).length,
-          duration_ms: Date.now() - startedAt.current,
-        })
-        .catch(() => {});
+      finish(answers);
       return;
     }
     setPicked(null);
     setShowTranslation(false);
     setIndex((i) => i + 1);
-  }, [picked, index, questions.length, answers, store, lang, kind, level]);
+  }, [picked, index, questions.length, answers, finish]);
+
+  // Time's up: hand in the paper with whatever has been answered.
+  const finishRef = useRef(finish);
+  const answersRef = useRef(answers);
+  useEffect(() => {
+    finishRef.current = finish;
+    answersRef.current = answers;
+  });
+  useEffect(() => {
+    if (phase !== "running" || !testMode) return;
+    const t = window.setTimeout(() => {
+      toast.info("Time's up! Your answers have been handed in.");
+      finishRef.current(answersRef.current);
+    }, Math.max(0, deadline - Date.now()));
+    return () => window.clearTimeout(t);
+  }, [phase, testMode, deadline]);
 
   useEffect(() => {
     if (phase !== "running") return;
@@ -160,12 +261,12 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
       else if (picked !== null && (e.key === "Enter" || e.key === " ")) {
         e.preventDefault();
         next();
-      } else if (e.key === "t" || e.key === "T") setShowTranslation((s) => !s);
+      } else if (!testMode && (e.key === "t" || e.key === "T")) setShowTranslation((s) => !s);
       else if (e.key === "r" || e.key === "R") playAudio();
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [phase, picked, choose, next, playAudio]);
+  }, [phase, picked, choose, next, playAudio, testMode]);
 
   const tiers = useMemo(() => {
     const m = new Map<string, Level[]>();
@@ -189,7 +290,42 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
             </p>
           </div>
 
-          <h2 className="mb-2 mt-8 text-xs font-bold uppercase tracking-wider text-slate-400">Level</h2>
+          {papers.length > 0 && (
+            <>
+              <h2 className="mb-2 mt-8 text-xs font-bold uppercase tracking-wider text-slate-400">Full mock test</h2>
+              <div className="grid gap-2 sm:grid-cols-2">
+                {papers.map((p) => (
+                  <button
+                    key={p.id}
+                    type="button"
+                    disabled={phase === "loading"}
+                    onClick={() => startPaper(p)}
+                    className="group flex items-start gap-3 rounded-2xl border-2 border-slate-200 bg-white p-4 text-left transition hover:border-brand-300 hover:bg-brand-50/40 disabled:opacity-60"
+                  >
+                    <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600 group-hover:bg-brand-100">
+                      <Trophy className="size-5" />
+                    </span>
+                    <span className="min-w-0">
+                      <span className="block text-sm font-bold text-ink">
+                        {p.exam} · {p.label}
+                      </span>
+                      <span className="block text-xs text-slate-500">
+                        {p.total} questions · {p.minutes} min · scored out of 200
+                      </span>
+                      <span className="mt-1 block text-[11px] text-slate-400">
+                        Listening {p.listening} · Reading {p.reading}
+                      </span>
+                    </span>
+                  </button>
+                ))}
+              </div>
+              <p className="mt-2 text-xs text-slate-400">
+                Same format and timing as the real test. Answers are revealed at the end, with an estimated score and level.
+              </p>
+              <h2 className="mb-2 mt-8 text-xs font-bold uppercase tracking-wider text-slate-400">Or practise by level</h2>
+            </>
+          )}
+          {papers.length === 0 && <h2 className="mb-2 mt-8 text-xs font-bold uppercase tracking-wider text-slate-400">Level</h2>}
           <div className="space-y-3">
             <button
               type="button"
@@ -294,10 +430,50 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
         return { ...k, total: list.length, correct: list.filter((a) => a.correct).length };
       })
       .filter((k) => k.total > 0);
+    const mock = paper ? scorePaper(paper.id, answers.map((a) => ({ key: a.q.key, correct: a.correct }))) : null;
+    const nextMark = mock ? [...mock.passMarks].reverse().find((m) => mock.total < m.min) : null;
     return (
       <>
-        <SessionTopBar exitHref={`/${lang}/levels`} title={`${examName} practice`} progress={answers.length} total={answers.length} />
+        <SessionTopBar
+          exitHref={`/${lang}/levels`}
+          title={paper ? `${paper.exam} ${paper.label}` : `${examName} practice`}
+          progress={answers.length}
+          total={paper ? questions.length : answers.length}
+        />
         <div className="mx-auto w-full max-w-2xl flex-1 px-4 pb-16 pt-8">
+          {mock && paper ? (
+            <>
+              <div className="flex flex-col items-center text-center">
+                <Ring
+                  value={mock.total}
+                  max={mock.max}
+                  size={148}
+                  stroke={12}
+                  barClass={mock.level === "Level 2" ? "stroke-emerald-500" : mock.level ? "stroke-amber-400" : "stroke-rose-400"}
+                >
+                  <span className="text-4xl font-black text-ink">{mock.total}</span>
+                  <span className="text-xs font-semibold text-slate-400">of {mock.max} points</span>
+                </Ring>
+                <h1 className="mt-5 text-3xl font-extrabold text-ink">
+                  {mock.level ? `${mock.exam} ${mock.level}` : `Not yet ${mock.exam} Level 1`}
+                </h1>
+                <p className="mt-1 max-w-md text-sm text-slate-500">
+                  {nextMark
+                    ? `${nextMark.min - mock.total} more points for ${nextMark.level} (${nextMark.min}+). `
+                    : "You reached the top level this paper can award. "}
+                  Estimated: every item in a section is weighted equally.
+                </p>
+              </div>
+              <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+                {mock.sections.map((s) => (
+                  <StatTile key={s.id} label={`${s.label} · ${s.native}`} value={`${s.score}/${s.points}`} />
+                ))}
+                <StatTile label="Correct" value={`${answers.filter((a) => a.correct).length}/${questions.length}`} />
+                <StatTile label="Time" value={formatDuration(elapsedAtEnd)} />
+              </div>
+            </>
+          ) : (
+          <>
           <div className="flex flex-col items-center text-center">
             <Ring value={correct} max={answers.length} size={132} stroke={12} barClass={pct >= 80 ? "stroke-emerald-500" : pct >= 60 ? "stroke-amber-400" : "stroke-rose-400"}>
               <span className="text-4xl font-black text-ink">{pct}%</span>
@@ -313,7 +489,14 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
               <StatTile key={k.id} label={k.label} value={`${k.correct}/${k.total}`} />
             ))}
           </div>
+          </>
+          )}
           <h2 className="mb-3 mt-8 text-sm font-bold text-ink">Answer review</h2>
+          {paper && answers.length < questions.length && (
+            <p className="mb-3 rounded-2xl bg-amber-50 p-3 text-sm text-amber-900">
+              {questions.length - answers.length} questions were not reached, so they count as unanswered.
+            </p>
+          )}
           <ul className="space-y-2">
             {answers.map((a, i) => (
               <li key={a.q.id} className="rounded-2xl bg-white p-4 ring-1 ring-slate-200/70">
@@ -323,17 +506,21 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
                   </span>
                   <div className="min-w-0 flex-1 text-sm">
                     <p className="font-semibold text-slate-700">
-                      {i + 1}. <span className="font-kr">{a.q.passage ?? a.q.prompt ?? a.q.instruction}</span>
+                      {paper ? (parsePaperKey(a.q.key)?.number ?? i + 1) : i + 1}.{" "}
+                      <span className="font-kr">{a.q.passage ?? a.q.prompt ?? a.q.audio_text ?? a.q.instruction}</span>
                     </p>
                     <p className="font-kr mt-1 text-emerald-700">
                       {CIRCLED[a.q.answer]} {a.q.options[a.q.answer]?.text}
                       {a.q.options[a.q.answer]?.translation && <span className="font-sans text-slate-400"> · {a.q.options[a.q.answer].translation}</span>}
                     </p>
-                    {!a.correct && (
-                      <p className="font-kr text-rose-600 line-through decoration-rose-300">
-                        {CIRCLED[a.chosen]} {a.q.options[a.chosen]?.text}
-                      </p>
-                    )}
+                    {!a.correct &&
+                      (a.chosen < 0 ? (
+                        <p className="text-xs font-semibold text-rose-600">Not answered</p>
+                      ) : (
+                        <p className="font-kr text-rose-600 line-through decoration-rose-300">
+                          {CIRCLED[a.chosen]} {a.q.options[a.chosen]?.text}
+                        </p>
+                      ))}
                     {a.q.explanation && <p className="mt-1.5 text-xs leading-relaxed text-slate-500">{a.q.explanation}</p>}
                   </div>
                 </div>
@@ -341,11 +528,18 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
             ))}
           </ul>
           <div className="mt-8 grid gap-2 sm:grid-cols-2">
-            <button type="button" onClick={start} className={buttonVariants({ size: "lg" })}>
-              <RotateCcw className="size-4" /> New set
+            <button type="button" onClick={() => (paper ? startPaper(paper) : start())} className={buttonVariants({ size: "lg" })}>
+              <RotateCcw className="size-4" /> {paper ? "Retake this mock test" : "New set"}
             </button>
-            <button type="button" onClick={() => setPhase("setup")} className={buttonVariants({ size: "lg", variant: "outline" })}>
-              Change level or section
+            <button
+              type="button"
+              onClick={() => {
+                setPaper(null);
+                setPhase("setup");
+              }}
+              className={buttonVariants({ size: "lg", variant: "outline" })}
+            >
+              {paper ? "Back to exam practice" : "Change level or section"}
             </button>
           </div>
         </div>
@@ -360,15 +554,20 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
   const lvl = levels.find((l) => l.slug === q.level_slug);
   const c = levelColor(lvl?.sort_order);
   const kindInfo = KINDS.find((k) => k.id === q.kind);
+  const itemNo = paper ? (parsePaperKey(q.key)?.number ?? index + 1) : index + 1;
+  const section = paper ? sectionFor(paper.id, itemNo) : null;
 
   return (
     <>
       <SessionTopBar
         exitHref={`/${lang}/levels`}
-        title={`${examName} practice`}
+        title={paper ? `${paper.exam} ${paper.label}` : `${examName} practice`}
         progress={index + (answered ? 1 : 0)}
         total={questions.length}
         right={
+          paper ? (
+            <MockTimer deadline={deadline} />
+          ) : (
           <button
             type="button"
             onClick={() => setShowTranslation((s) => !s)}
@@ -380,18 +579,25 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
           >
             <Languages className="size-4" /> EN
           </button>
+          )
         }
       />
       <div className="mx-auto w-full max-w-2xl flex-1 px-4 pb-36 pt-4">
         <motion.div key={q.id} initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.2 }}>
           <div className="flex flex-wrap items-center gap-2">
-            <span className="text-sm font-bold text-ink">Question {index + 1}</span>
-            {kindInfo && (
+            <span className="text-sm font-bold text-ink">Question {itemNo}</span>
+            {section && (
+              <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-bold text-indigo-700">
+                {section.id === "listening" ? <Headphones className="size-3" /> : <BookOpenText className="size-3" />}
+                <span className="font-kr">{section.native}</span> {section.label}
+              </span>
+            )}
+            {!paper && kindInfo && (
               <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-bold text-indigo-700">
                 <kindInfo.icon className="size-3" /> {kindInfo.label}
               </span>
             )}
-            {lvl && <span className={cn("rounded-full px-2.5 py-0.5 text-[11px] font-bold", c.soft, c.text)}>{lvl.tier} · {lvl.name}</span>}
+            {!paper && lvl && <span className={cn("rounded-full px-2.5 py-0.5 text-[11px] font-bold", c.soft, c.text)}>{lvl.tier} · {lvl.name}</span>}
           </div>
 
           <div className="mt-3 rounded-[1.5rem] border border-slate-200 bg-white p-5 shadow-card sm:p-7">
@@ -499,7 +705,29 @@ export function ExamSession({ exams, levels, stats }: { exams: Exam[]; levels: L
 
       <div className="fixed inset-x-0 bottom-0 z-20 bg-gradient-to-t from-canvas via-canvas/95 to-transparent pb-[max(env(safe-area-inset-bottom),12px)] pt-6">
         <div className="mx-auto max-w-2xl px-4">
-          {answered ? (
+          {paper ? (
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => choose(-1)}
+                className={buttonVariants({ size: "lg", variant: "outline", className: "flex-1" })}
+              >
+                <SkipForward className="size-4" /> Skip
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  if (window.confirm("Hand in now? Questions you haven't reached score 0.")) finish(answers);
+                }}
+                className={buttonVariants({ size: "lg", variant: "ghost" })}
+              >
+                Hand in
+              </button>
+              <span className="hidden text-xs text-slate-400 sm:inline">
+                <Kbd>1</Kbd>–<Kbd>4</Kbd> answer · <Kbd>R</Kbd> replay
+              </span>
+            </div>
+          ) : answered ? (
             <button type="button" onClick={next} className={buttonVariants({ size: "xl", className: "w-full" })}>
               {index + 1 >= questions.length ? "See results" : "Next question"} <ArrowRight className="size-4" />
               <Kbd className="ml-1 border-white/30 bg-white/10 text-white/80">Enter</Kbd>

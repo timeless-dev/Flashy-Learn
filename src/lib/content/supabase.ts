@@ -185,6 +185,24 @@ export const supabaseSource: ContentSource = {
     ) as QuestionStats[];
   },
 
+  async paperKeys(lang) {
+    const db = getPublicSupabase();
+    const rows = check(
+      await db.from("questions").select("key").eq("language_code", lang).like("key", "topik%"),
+      "paper keys",
+    ) as { key: string }[];
+    return rows.map((r) => r.key);
+  },
+
+  async paperQuestions(lang, paper) {
+    const db = getPublicSupabase();
+    const rows = check(
+      await db.from("question_view").select("*").eq("language_code", lang).like("key", `${paper}-%`).order("key"),
+      "paper questions",
+    ) as Row[];
+    return rows.map(toQuestion);
+  },
+
   async characters(lang) {
     const db = getPublicSupabase();
     const rows = check(

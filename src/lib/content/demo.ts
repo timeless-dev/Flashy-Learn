@@ -251,6 +251,14 @@ export const demoSource: ContentSource = {
     }
     return [...map.values()];
   },
+  async paperKeys(lang) {
+    return bundle(lang).questions.map((q) => q.key).filter((k) => k.startsWith("topik"));
+  },
+  async paperQuestions(lang, paper) {
+    return bundle(lang)
+      .questions.filter((q) => q.key.startsWith(`${paper}-`))
+      .sort((a, b) => a.key.localeCompare(b.key));
+  },
   async characters(lang) {
     return bundle(lang).characters;
   },

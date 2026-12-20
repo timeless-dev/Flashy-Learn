@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { ExamSession } from "@/components/exam/exam-session";
 import { SessionSkeleton } from "@/components/session-ui";
-import { getExams, getLevels, getQuestionStats } from "@/lib/content";
+import { getExams, getLevels, getMockPapers, getQuestionStats } from "@/lib/content";
 
 export const metadata: Metadata = { title: "Exam practice" };
 
@@ -16,6 +16,11 @@ export default function ExamPage({ params }: PageProps<"/[lang]/exam">) {
 
 async function Session({ params }: Pick<PageProps<"/[lang]/exam">, "params">) {
   const { lang } = await params;
-  const [exams, levels, stats] = await Promise.all([getExams(lang), getLevels(lang), getQuestionStats(lang)]);
-  return <ExamSession exams={exams} levels={levels} stats={stats} />;
+  const [exams, levels, stats, papers] = await Promise.all([
+    getExams(lang),
+    getLevels(lang),
+    getQuestionStats(lang),
+    getMockPapers(lang),
+  ]);
+  return <ExamSession exams={exams} levels={levels} stats={stats} papers={papers} />;
 }
