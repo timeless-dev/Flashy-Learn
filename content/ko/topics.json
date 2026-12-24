@@ -17,9 +17,15 @@
   {"slug":"health","name":"Body & Health","native_name":"건강","description":"Body parts, symptoms and what to say at the hospital or pharmacy.","icon":"🩺","color":"emerald","sort_order":16},
   {"slug":"hobbies","name":"Hobbies & Free Time","native_name":"취미","description":"Sports, music, films, games and weekend plans.","icon":"🎨","color":"violet","sort_order":17},
   {"slug":"work-school","name":"School & Work","native_name":"학교·직장","description":"Vocabulary for classrooms, offices and professional life.","icon":"🎓","color":"violet","sort_order":18},
-  {"slug":"communication","name":"Phone & Plans","native_name":"연락·약속","description":"Calls, messages, invitations and making or changing plans.","icon":"📱","color":"indigo","sort_order":19},
-  {"slug":"verbs","name":"Essential Verbs","native_name":"동사","description":"High-frequency action verbs with their polite forms and common uses.","icon":"⚡","color":"lime","sort_order":20},
-  {"slug":"adjectives","name":"Describing Words","native_name":"형용사","description":"Adjectives for size, quality, feelings and character, with their polite forms.","icon":"🌈","color":"rose","sort_order":21},
-  {"slug":"adverbs","name":"Adverbs & Linking Words","native_name":"부사·접속사","description":"How often, how much, and words like and, but and so that link sentences.","icon":"🔗","color":"cyan","sort_order":22},
-  {"slug":"grammar","name":"Grammar Patterns","native_name":"문법","description":"Core endings and connectors that turn vocabulary into real sentences.","icon":"🧩","color":"indigo","sort_order":23}
+  {"slug":"communication","name":"Communication & Language","native_name":"소통·언어","description":"Calls, messages and plans, plus words for speaking, writing and language itself.","icon":"📱","color":"indigo","sort_order":19},
+  {"slug":"society","name":"Society & News","native_name":"사회·뉴스","description":"Government, laws, news and the issues people discuss, from ageing to equal rights.","icon":"🏛️","color":"orange","sort_order":20},
+  {"slug":"economy","name":"Economy & Business","native_name":"경제","description":"Companies, prices, saving, spending and how the economy is doing.","icon":"📈","color":"lime","sort_order":21},
+  {"slug":"science","name":"Science & Technology","native_name":"과학·기술","description":"Research, inventions, computers, phones and how things work.","icon":"🔬","color":"sky","sort_order":22},
+  {"slug":"culture","name":"Arts & Culture","native_name":"문화·예술","description":"Books, films, traditions, history and the arts.","icon":"🎭","color":"pink","sort_order":23},
+  {"slug":"ideas","name":"Ideas & Opinions","native_name":"생각·의견","description":"Reasons, causes, opinions and the abstract words that TOPIK II texts are full of.","icon":"💡","color":"amber","sort_order":24},
+  {"slug":"idioms","name":"Idioms & Proverbs","native_name":"관용어·속담","description":"Set phrases and sayings whose meaning you can’t guess word by word.","icon":"🗝️","color":"violet","sort_order":25},
+  {"slug":"verbs","name":"Essential Verbs","native_name":"동사","description":"High-frequency action verbs with their polite forms and common uses.","icon":"⚡","color":"lime","sort_order":26},
+  {"slug":"adjectives","name":"Describing Words","native_name":"형용사","description":"Adjectives for size, quality, feelings and character, with their polite forms.","icon":"🌈","color":"rose","sort_order":27},
+  {"slug":"adverbs","name":"Adverbs & Linking Words","native_name":"부사·접속사","description":"How often, how much, and words like and, but and so that link sentences.","icon":"🔗","color":"cyan","sort_order":28},
+  {"slug":"grammar","name":"Grammar Patterns","native_name":"문법","description":"Core endings and connectors that turn vocabulary into real sentences.","icon":"🧩","color":"indigo","sort_order":29}
 ]
