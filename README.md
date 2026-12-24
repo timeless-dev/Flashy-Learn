@@ -58,7 +58,7 @@ Useful scripts:
    - Set **Site URL** to your domain, for example `https://your-app.vercel.app`.
    - Add these **Redirect URLs**: `http://localhost:3000/auth/callback` and `https://your-app.vercel.app/auth/callback`.
    - Email and password works by default. Magic links use the same callback.
-   - Google is optional. Enable it under **Authentication → Providers** and add the Google OAuth client ID and secret.
+   - Google is optional. Enable it under **Authentication → Providers** and add the Google OAuth client ID and secret. The **Continue with Google** button appears on the sign-in page once it is on.
 
 The site switches out of demo mode automatically as soon as the Supabase URL and key are set.
 
