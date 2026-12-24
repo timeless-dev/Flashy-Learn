@@ -27,7 +27,7 @@ async function AlphabetBody({ params }: Pick<PageProps<"/[lang]/alphabet">, "par
   if (!characters.length) {
     return (
       <div className="surface p-10 text-center">
-        <h1 className="text-xl font-bold text-ink">{language.script_name} guide coming soon</h1>
+        <h1 className="font-display uppercase text-ink text-3xl leading-none sm:text-4xl">{language.script_name} guide coming soon</h1>
         <p className="mt-2 text-sm text-slate-500">Add a characters.json file for this language and run the seed script.</p>
       </div>
     );

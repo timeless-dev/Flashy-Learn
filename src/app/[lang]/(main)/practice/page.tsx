@@ -10,7 +10,7 @@ export default function PracticePage({ params }: PageProps<"/[lang]/practice">) 
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">Practice</h1>
+        <h1 className="font-display uppercase text-ink text-5xl leading-[0.9] sm:text-6xl">Practice</h1>
         <p className="mt-1 max-w-2xl text-sm text-slate-500">
           Pick a deck, then a mode. Switching between modes — recognising, recalling, listening — builds sturdier memories than repeating
           one drill.

@@ -2,7 +2,7 @@ import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import { isSupabaseConfigured } from "../supabase/config";
 import { buildPapers } from "../mock-papers";
-import type { QuestionKind, Scope } from "../types";
+import type { Card, QuestionKind, Scope } from "../types";
 import { demoSource } from "./demo";
 import { supabaseSource } from "./supabase";
 
@@ -63,12 +63,21 @@ export async function getCardCount(lang: string) {
   return source.cardCount(lang);
 }
 
-/** Word list for a topic / level page. */
-export async function getDeckCards(lang: string, scope: Scope, limit = 1000) {
+/** Supabase returns at most this many rows per request. */
+const PAGE_SIZE = 1000;
+
+/** Every card of a topic or level, most useful first. */
+export async function getDeckCards(lang: string, scope: Scope) {
   "use cache";
   cacheLife("hours");
   cacheTag(CONTENT_TAG);
-  return source.cards(lang, { topic: scope.topic ?? null, level: scope.level ?? null }, limit, 0);
+  const deck = { topic: scope.topic ?? null, level: scope.level ?? null };
+  const cards: Card[] = [];
+  for (;;) {
+    const page = await source.cards(lang, deck, PAGE_SIZE, cards.length);
+    cards.push(...page);
+    if (page.length < PAGE_SIZE) return cards;
+  }
 }
 
 export async function getCharacters(lang: string) {
@@ -85,7 +94,7 @@ export async function getQuestionStats(lang: string) {
   return source.questionStats(lang);
 }
 
-/** Complete mock papers (full TOPIK I tests) available for this language. */
+/** Complete mock papers (e.g. full TOPIK I and TOPIK II tests) available for this language. */
 export async function getMockPapers(lang: string) {
   "use cache";
   cacheLife("hours");

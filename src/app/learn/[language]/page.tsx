@@ -1,0 +1,167 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { LandingPage } from "@/components/landing/chrome";
+import { ContinueCta } from "@/components/landing/continue-cta";
+import { Goodbye } from "@/components/landing/goodbye";
+import { PosterHero } from "@/components/landing/hero";
+import { landingFor } from "@/components/landing/languages";
+import { FRIENDS } from "@/components/landing/languages/friends";
+import { LevelStairs } from "@/components/landing/level-stairs";
+import { PlayArea } from "@/components/landing/play-area";
+import { SwipeDeck } from "@/components/landing/swipe-deck";
+import { color } from "@/lib/colors";
+import { getActiveLanguages, getCardCount, getExams, getLanguages, getLevels, getTopics } from "@/lib/content";
+import { landingHref, landingSlug } from "@/lib/landing";
+import { cn } from "@/lib/utils";
+
+// The language decides the whole page, and unknown ones 404, so the param is needed up front.
+export const instant = false;
+
+export async function generateStaticParams() {
+  const langs = await getActiveLanguages();
+  // Cache Components needs at least one param to validate the route at build time.
+  return langs.length ? langs.map((l) => ({ language: landingSlug(l) })) : [{ language: "korean" }];
+}
+
+async function find(slug: string) {
+  return (await getActiveLanguages()).find((l) => landingSlug(l) === slug);
+}
+
+export async function generateMetadata({ params }: PageProps<"/learn/[language]">): Promise<Metadata> {
+  const language = await find((await params).language);
+  if (!language) return {};
+  return {
+    title: `Learn ${language.name}`,
+    description: language.tagline ?? undefined,
+    alternates: { canonical: landingHref(language) },
+  };
+}
+
+export default async function LanguageLandingPage({ params }: PageProps<"/learn/[language]">) {
+  const language = await find((await params).language);
+  if (!language) notFound();
+  const { code, tts_locale: locale } = language;
+  const [languages, cards, levels, topics, exams] = await Promise.all([getLanguages(), getCardCount(code), getLevels(code), getTopics(code), getExams(code)]);
+  const { hero, play, ladder, round, goodbye } = landingFor(code);
+  const Mascot = FRIENDS[code]?.Art;
+  const cta = <ContinueCta languages={[language]} />;
+  const nav: [string, string][] = [
+    ...(play || round ? [[play ? "#play" : "#round", "Play"] as [string, string]] : []),
+    ...(levels.length ? [["#levels", "Levels"] as [string, string]] : []),
+    ...(topics.length ? [["#topics", "Topics"] as [string, string]] : []),
+    ["/#how", "How it works"],
+  ];
+
+  const stairs = levels.length > 0 && (
+    <div id="levels" className={cn("relative px-4 pb-5 pt-24 sm:px-8 sm:pb-8 sm:pt-32", play && "mt-16 sm:mt-20")}>
+      {/* the hill: a wide ellipse whose top edge arcs across the poster */}
+      <div className={`bg-grid absolute inset-y-0 -left-[12%] -right-[12%] bg-tangerine ${play ? "rounded-t-[50%_16rem] sm:rounded-t-[50%_22rem]" : ""}`} />
+      <div className="relative mx-auto max-w-5xl">
+        <h2 className="font-display text-center text-[clamp(3.6rem,16vw,11rem)] uppercase leading-[0.86]">{ladder?.title ?? "Climb the levels"}</h2>
+        <p className="mx-auto text-balance mb-8 mt-5 max-w-md text-center text-lg font-medium leading-snug">
+          {ladder?.text ?? "Words are filed by level, so you always know what comes next. Pick a step."}
+        </p>
+        <LevelStairs
+          lang={code}
+          levels={levels}
+          examName={exams[0]?.name}
+          script={ladder?.script && language.script_name ? { name: language.script_name, ...ladder.script } : undefined}
+          mascot={ladder?.mascot ?? (Mascot && <Mascot className="die-cut w-full" />)}
+        />
+      </div>
+    </div>
+  );
+
+  return (
+    <LandingPage nav={nav} languages={languages} target={[language]}>
+      <PosterHero
+        locale={locale}
+        className="bg-tomato text-cream"
+        title={
+          hero?.title ?? (
+            <>
+              {language.name}
+              <br /> that sticks
+            </>
+          )
+        }
+        sticker={hero?.sticker}
+        blurb={hero?.blurb(cards) ?? language.tagline}
+        cards={hero?.cards}
+        cta={cta}
+      />
+
+      {play ? (
+        <PlayArea id="play" locale={locale} className="bg-candy" tidyClassName="bottom-auto top-5">
+          <div className="px-4 pt-14 sm:px-8 sm:pt-20">
+            <div className="mx-auto max-w-2xl text-center">
+              <h2 className="font-display text-[clamp(3.4rem,14vw,8rem)] uppercase leading-[0.88]">{play.title}</h2>
+              <p className="mx-auto mt-5 max-w-md text-lg font-medium leading-snug">{play.text}</p>
+            </div>
+            <div className="mx-auto mb-10 mt-8 flex max-w-xl flex-wrap items-center justify-center gap-5 xl:contents">{play.stickers}</div>
+            <div className="xl:mt-10">{play.toy}</div>
+          </div>
+          {stairs}
+        </PlayArea>
+      ) : (
+        stairs && <section className="poster">{stairs}</section>
+      )}
+
+      {round && (
+        <section id="round" className="poster grid items-center gap-12 bg-leaf px-5 py-14 sm:px-10 sm:py-20 lg:grid-cols-2 lg:px-16">
+          <div className="text-center lg:text-left">
+            <h2 className="font-display text-[clamp(3.6rem,15vw,10rem)] uppercase leading-[0.86]">Play a round</h2>
+            <p className="mx-auto mt-6 max-w-md text-balance text-lg font-medium leading-snug lg:mx-0">
+              Say the meaning out loud, flip, then swipe right if you knew it and left if you didn’t. Missed ones come back.
+            </p>
+          </div>
+          <SwipeDeck cards={round} locale={locale} href={`/${code}`} />
+        </section>
+      )}
+
+      {topics.length > 0 && (
+        <section id="topics" className="poster bg-lemon py-8 sm:py-10">
+          <h2 className="font-display text-balance px-5 text-center text-4xl uppercase leading-none sm:text-5xl">{topics.length} topics to pick from</h2>
+          <div className="scrollbar-none mt-6 overflow-x-auto [mask-image:linear-gradient(to_right,transparent,black_4%,black_96%,transparent)]">
+            <div className="flex w-max animate-marquee focus-within:[animation-play-state:paused] hover:[animation-play-state:paused]">
+              {[false, true].map((copy) => (
+                <ul key={String(copy)} aria-hidden={copy} className="flex gap-3 pr-3">
+                  {topics.map((t) => (
+                    <li key={t.slug}>
+                      <Link
+                        href={`/${code}/topics/${t.slug}`}
+                        tabIndex={copy ? -1 : undefined}
+                        className={cn(
+                          "flex h-16 items-center gap-3 whitespace-nowrap rounded-full pl-4 pr-6 transition hover:-rotate-2 hover:scale-105",
+                          t.color === "amber" ? "bg-cream" : color(t.color).pop,
+                        )}
+                      >
+                        <span className="text-3xl">{t.icon ?? "📚"}</span>
+                        <span className="font-display text-2xl uppercase leading-none">{t.name}</span>
+                        <span lang={locale} className="font-kr text-sm font-bold">
+                          {t.native_name}
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <Goodbye
+        title={goodbye?.title ?? "See you soon"}
+        showTitle={!goodbye}
+        letters={goodbye?.letters ?? []}
+        say={goodbye?.say}
+        meaning={goodbye?.meaning}
+        locale={locale}
+        line={goodbye?.line ?? "A little every day."}
+        cta={cta}
+      />
+    </LandingPage>
+  );
+}

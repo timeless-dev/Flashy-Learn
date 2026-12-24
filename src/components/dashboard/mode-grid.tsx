@@ -40,14 +40,15 @@ export function ModeGrid({
           <Link
             key={m.id}
             href={modeHref(language.code, m, scope)}
-            className="group surface relative flex flex-col overflow-hidden p-4 transition duration-200 hover:-translate-y-0.5 hover:shadow-lift"
+            className={cn("group relative flex min-h-44 flex-col overflow-hidden rounded-[1.75rem] p-5 text-ink transition duration-200 hover:-rotate-1 hover:scale-[1.02]", c.pop)}
           >
-            <span className={cn("grid size-11 place-items-center rounded-2xl transition group-hover:scale-110", c.soft, c.text)}>
-              <Icon className="size-5" />
-            </span>
-            <h3 className="mt-3 text-[15px] font-bold leading-tight text-ink">{title}</h3>
-            {!compact && <p className="mt-1 text-xs leading-relaxed text-slate-500">{m.blurb}</p>}
-            <span className={cn("mt-3 inline-flex w-fit rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide", c.soft, c.text)}>
+            <Icon
+              className="absolute -bottom-4 -right-4 size-24 rotate-12 text-ink/15 transition duration-300 group-hover:rotate-0 group-hover:text-ink/25"
+              strokeWidth={1.75}
+            />
+            <h3 className={cn("font-display relative uppercase", compact ? "text-2xl leading-[0.92]" : "text-[1.7rem] leading-[0.92] sm:text-3xl sm:leading-[0.92]")}>{title}</h3>
+            {!compact && <p className="relative mt-2 text-[13px] font-medium leading-snug">{m.blurb}</p>}
+            <span className="relative mt-auto pt-4 text-[11px] font-bold">
               {m.science}
             </span>
           </Link>
@@ -56,16 +57,12 @@ export function ModeGrid({
       {!scope && language.script_name && !only && (
         <Link
           href={`/${language.code}/alphabet`}
-          className="group surface relative flex flex-col overflow-hidden p-4 transition duration-200 hover:-translate-y-0.5 hover:shadow-lift"
+          className="group relative flex min-h-44 flex-col overflow-hidden rounded-[1.75rem] bg-tomato p-5 text-ink transition duration-200 hover:-rotate-1 hover:scale-[1.02]"
         >
-          <span className="font-kr grid size-11 place-items-center rounded-2xl bg-fuchsia-50 text-lg font-black text-fuchsia-700 transition group-hover:scale-110">
-            한
-          </span>
-          <h3 className="mt-3 text-[15px] font-bold leading-tight text-ink">{language.script_name} guide</h3>
-          {!compact && <p className="mt-1 text-xs leading-relaxed text-slate-500">Every letter with sound, mnemonic and a syllable builder.</p>}
-          <span className="mt-3 inline-flex w-fit rounded-full bg-fuchsia-50 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide text-fuchsia-700">
-            Foundations
-          </span>
+          <span className="font-display absolute -bottom-3 -right-2 rotate-12 text-8xl leading-none text-ink/20 transition duration-300 group-hover:rotate-0">한</span>
+          <h3 className="font-display relative text-[1.7rem] uppercase leading-[0.92] sm:text-3xl">{language.script_name} guide</h3>
+          {!compact && <p className="relative mt-2 text-[13px] font-semibold leading-snug">Every letter with its sound, a memory hook and a syllable builder.</p>}
+          <span className="relative mt-auto pt-4 text-[11px] font-bold">Foundations</span>
         </Link>
       )}
     </div>

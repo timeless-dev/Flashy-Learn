@@ -46,7 +46,7 @@ async function TopicDeck({ params }: Pick<PageProps<"/[lang]/topics/[slug]">, "p
         subtitle={topic.native_name}
         description={topic.description}
         icon={topic.icon ?? "📚"}
-        iconClass={c.soft}
+        paint={c.pop}
         cards={cards}
         scope={{ topic: slug }}
       />

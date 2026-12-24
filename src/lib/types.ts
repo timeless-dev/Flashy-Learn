@@ -158,6 +158,8 @@ export interface MockPaper {
   listening: number;
   reading: number;
   minutes: number;
+  /** What the real exam has and this test doesn't. */
+  note: string | null;
 }
 
 export interface QuestionStats {

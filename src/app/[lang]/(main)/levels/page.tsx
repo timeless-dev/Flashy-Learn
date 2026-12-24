@@ -2,6 +2,7 @@ import { FileCheck2, Headphones, BookOpenText, Languages } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
+import { Magpie } from "@/components/art/illustrations";
 import { LevelsSection } from "@/components/dashboard/dashboard";
 import { LevelsHeroSkeleton } from "@/components/page-skeletons";
 import { buttonVariants } from "@/components/ui/button";
@@ -25,43 +26,43 @@ async function LevelsBody({ params }: Pick<PageProps<"/[lang]/levels">, "params"
 
   return (
     <div className="space-y-8">
-      <div className="surface relative overflow-hidden p-6 sm:p-8">
-        <div className="bg-grid pointer-events-none absolute inset-0 opacity-60 [mask-image:linear-gradient(to_left,black,transparent_70%)]" />
+      <div className="poster bg-grid bg-tangerine p-6 sm:p-10">
+        <Magpie className="die-cut pointer-events-none absolute bottom-6 right-10 hidden w-72 lg:block" />
         <div className="relative max-w-2xl">
-          <p className="text-xs font-bold uppercase tracking-wider text-brand-600">{exam ? exam.name : "Levels"}</p>
-          <h1 className="mt-1 text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
+          <p className="text-sm font-bold">{exam ? exam.name : "Levels"}</p>
+          <h1 className="mt-1 font-display uppercase text-ink text-5xl leading-[0.9] sm:text-6xl">
             {exam?.full_name ?? "Learn level by level"}
           </h1>
-          {exam?.description && <p className="mt-2 text-sm leading-relaxed text-slate-500">{exam.description}</p>}
+          {exam?.description && <p className="mt-4 max-w-xl font-medium leading-snug">{exam.description}</p>}
           <div className="mt-5 grid gap-3 sm:grid-cols-3">
             <div className="flex items-start gap-2.5 text-sm">
-              <Languages className="mt-0.5 size-4 shrink-0 text-brand-600" />
-              <span className="text-slate-600">
+              <Languages className="mt-0.5 size-4 shrink-0" />
+              <span className="font-medium">
                 <b className="text-ink">Vocabulary</b> decks for each level
               </span>
             </div>
             <div className="flex items-start gap-2.5 text-sm">
-              <BookOpenText className="mt-0.5 size-4 shrink-0 text-brand-600" />
-              <span className="text-slate-600">
+              <BookOpenText className="mt-0.5 size-4 shrink-0" />
+              <span className="font-medium">
                 <b className="text-ink">Grammar &amp; reading</b> exam-style questions
               </span>
             </div>
             <div className="flex items-start gap-2.5 text-sm">
-              <Headphones className="mt-0.5 size-4 shrink-0 text-brand-600" />
-              <span className="text-slate-600">
+              <Headphones className="mt-0.5 size-4 shrink-0" />
+              <span className="font-medium">
                 <b className="text-ink">Listening</b> practice with audio
               </span>
             </div>
           </div>
           {questionTotal > 0 && (
-            <Link href={`/${lang}/exam`} className={buttonVariants({ className: "mt-6" })}>
+            <Link href={`/${lang}/exam`} className={buttonVariants({ size: "lg", variant: "dark", className: "mt-6" })}>
               <FileCheck2 className="size-4" /> Try {questionTotal} practice questions
             </Link>
           )}
         </div>
       </div>
       {levels.length ? (
-        <LevelsSection lang={lang} levels={levels} examName={exam?.name} />
+        <LevelsSection lang={lang} levels={levels} examName={exam?.name} showLink={false} />
       ) : (
         <p className="surface p-10 text-center text-sm text-slate-500">No levels yet — seed some content to get started.</p>
       )}

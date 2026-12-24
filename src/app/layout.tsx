@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { Noto_Sans_KR, Plus_Jakarta_Sans } from "next/font/google";
+import { Bagel_Fat_One, Londrina_Solid, Noto_Sans_KR, Plus_Jakarta_Sans } from "next/font/google";
 import { Toaster } from "sonner";
+import { MotionProvider } from "@/components/motion-provider";
 import { ProgressProvider } from "@/lib/progress/provider";
 import "./globals.css";
 
@@ -17,27 +18,45 @@ const notoKr = Noto_Sans_KR({
   preload: false,
 });
 
+// Hand-cut poster lettering for headlines.
+const londrina = Londrina_Solid({
+  variable: "--font-londrina",
+  weight: "900",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+// Its Korean partner: same weight and wobble. Decorative use only.
+const krDisplay = Bagel_Fat_One({
+  variable: "--font-kr-display",
+  weight: "400",
+  display: "swap",
+  preload: false,
+});
+
 export const metadata: Metadata = {
   title: {
-    default: "Flashy — Learn languages with science-backed flashcards",
+    default: "Flashy: learn a language with words that stick",
     template: "%s · Flashy",
   },
   description:
-    "Learn Korean (and more) with spaced-repetition flashcards, TOPIK-level decks, topic decks, quizzes, listening drills and a Hangul guide.",
+    "Learn a language with flashcards, quizzes and games that bring each word back just before you'd forget it. Free, and no account needed.",
   applicationName: "Flashy",
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f6f6fb",
+  themeColor: "#fbf1d0",
   width: "device-width",
   initialScale: 1,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${jakarta.variable} ${notoKr.variable} h-full`}>
+    <html lang="en" className={`${jakarta.variable} ${notoKr.variable} ${londrina.variable} ${krDisplay.variable} h-full`}>
       <body className="min-h-full">
-        <ProgressProvider>{children}</ProgressProvider>
+        <MotionProvider>
+          <ProgressProvider>{children}</ProgressProvider>
+        </MotionProvider>
         <Toaster position="top-center" richColors closeButton />
       </body>
     </html>

@@ -1,0 +1,65 @@
+import Link from "next/link";
+import type { Language } from "@/lib/types";
+import { landingHref } from "@/lib/landing";
+import { Logo } from "../nav/logo";
+import { ContinueArrow } from "./continue-cta";
+
+/** Page frame shared by the Flashy page and every language page. */
+export function LandingPage({
+  nav,
+  languages,
+  target,
+  pickHref,
+  children,
+}: {
+  nav: [href: string, label: string][];
+  /** All languages, for the footer. */
+  languages: Language[];
+  /** Languages the arrow in the header may lead to. */
+  target: Language[];
+  pickHref?: string;
+  children: React.ReactNode;
+}) {
+  const active = languages.filter((l) => l.is_active);
+  return (
+    <div className="mx-auto flex min-h-screen max-w-[100rem] flex-col gap-3 p-3 sm:gap-4 sm:p-5">
+      <header className="sticky top-3 z-40 flex h-16 items-center justify-between rounded-[1.5rem] bg-tomato pl-5 pr-2.5 text-cream sm:top-4">
+        <Logo />
+        <nav className="font-display hidden items-center gap-8 text-xl uppercase leading-none md:flex" aria-label="Main">
+          {nav.map(([href, label]) =>
+            href.startsWith("#") ? (
+              <a key={href} href={href} className="transition hover:text-ink">
+                {label}
+              </a>
+            ) : (
+              <Link key={href} href={href} className="transition hover:text-ink">
+                {label}
+              </Link>
+            ),
+          )}
+        </nav>
+        <ContinueArrow languages={target} pickHref={pickHref} />
+      </header>
+      <main className="contents">{children}</main>
+      <footer className="flex flex-wrap items-center justify-between gap-4 px-4 py-6">
+        <Logo />
+        <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold" aria-label="Footer">
+          <Link href="/#languages" className="hover:text-brand-600">
+            Languages
+          </Link>
+          {active.map((l) => (
+            <Link key={l.code} href={landingHref(l)} className="hover:text-brand-600">
+              {l.name}
+            </Link>
+          ))}
+          <Link href="/settings" className="hover:text-brand-600">
+            Settings
+          </Link>
+          <Link href="/login" className="hover:text-brand-600">
+            Sign in
+          </Link>
+        </nav>
+      </footer>
+    </div>
+  );
+}

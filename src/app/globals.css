@@ -3,30 +3,77 @@
 @theme inline {
   --font-sans: var(--font-jakarta), var(--font-noto-kr), ui-sans-serif, system-ui, sans-serif;
   --font-kr: var(--font-noto-kr), var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  /* Hand-cut poster lettering. Headlines only: words being studied stay in
+     --font-kr, whose letterforms are the standard ones learners must recognise.
+     --font-cjk-display is only set on pages that show Japanese or Chinese. */
+  --font-display: var(--font-londrina), var(--font-kr-display), var(--font-cjk-display, var(--font-jakarta)), var(--font-jakarta), ui-sans-serif, sans-serif;
 }
 
 @theme {
-  --color-canvas: #f6f6fb;
-  --color-ink: #16132b;
-  --color-brand-50: #f4f1ff;
-  --color-brand-100: #ebe5ff;
-  --color-brand-200: #d8ceff;
-  --color-brand-300: #bba7ff;
-  --color-brand-400: #9a77ff;
-  --color-brand-500: #7c4dff;
-  --color-brand-600: #6a2ff5;
-  --color-brand-700: #5a22d6;
-  --color-brand-800: #4a1db0;
-  --color-brand-900: #3d1a8c;
+  --color-canvas: #fbf1d0;
+  --color-card: #fffcf2;
+  --color-cream: #fff6dc;
+  --color-ink: #1c1210;
 
-  --shadow-soft: 0 1px 2px rgb(22 19 43 / 0.04), 0 8px 24px -12px rgb(22 19 43 / 0.14);
-  --shadow-lift: 0 2px 6px rgb(22 19 43 / 0.05), 0 24px 48px -20px rgb(74 29 176 / 0.28);
-  --shadow-card: 0 1px 0 rgb(22 19 43 / 0.04), 0 12px 32px -14px rgb(22 19 43 / 0.22);
+  /* Poster paints. Text on them is ink, except cream on tomato at large sizes
+     (3.4:1, so 24px+ or 19px+ bold only). */
+  --color-tomato: #f8410f;
+  --color-poppy: #cf2f04;
+  --color-candy: #fb9bd0;
+  --color-leaf: #2fb65a;
+  --color-tangerine: #ff9500;
+  --color-lemon: #f7dc2a;
+
+  /* brand-500 is the poster tomato; 600 is a step deeper so white text on
+     buttons, and links on cream, reach 4.5:1. */
+  --color-brand-50: #fff0e6;
+  --color-brand-100: #ffe0cf;
+  --color-brand-200: #ffc4a6;
+  --color-brand-300: #ff9f75;
+  --color-brand-400: #ff6f40;
+  --color-brand-500: #f8410f;
+  --color-brand-600: #cf2f04;
+  --color-brand-700: #b32803;
+  --color-brand-800: #8f2005;
+  --color-brand-900: #6b1a08;
+
+  /* The app's neutrals, warmed up to sit on cream. */
+  --color-slate-50: #fbf5e2;
+  --color-slate-100: #f4ead0;
+  --color-slate-200: #e9dcb9;
+  --color-slate-300: #cdbb95;
+  --color-slate-400: #776758;
+  --color-slate-500: #66574b;
+  --color-slate-600: #564940;
+  --color-slate-700: #42372f;
+  --color-slate-800: #2c2320;
+  --color-slate-900: #1c1210;
+
+  /* One flat paint per content colour (see lib/colors.ts). All take ink text. */
+  --color-pop-rose: #ff7a63;
+  --color-pop-orange: #ff9500;
+  --color-pop-amber: #f7dc2a;
+  --color-pop-lime: #b8dc35;
+  --color-pop-emerald: #43c46c;
+  --color-pop-teal: #3cc7b1;
+  --color-pop-sky: #84cbf7;
+  --color-pop-indigo: #97a9ff;
+  --color-pop-violet: #bda2ff;
+  --color-pop-fuchsia: #f584d8;
+  --color-pop-pink: #fb9bd0;
+  --color-pop-cyan: #6ad6e0;
+  --color-pop-slate: #ffb585;
+
+  --shadow-soft: 0 1px 0 rgb(28 18 16 / 0.05);
+  --shadow-lift: 0 14px 30px -18px rgb(28 18 16 / 0.45);
+  --shadow-card: 0 18px 40px -26px rgb(28 18 16 / 0.5);
 
   --animate-shake: shake 0.42s ease-in-out;
   --animate-pop: pop 0.32s cubic-bezier(0.2, 0.9, 0.3, 1.3);
   --animate-float: float 6s ease-in-out infinite;
   --animate-fade-up: fade-up 0.45s ease-out both;
+  --animate-marquee: marquee 60s linear infinite;
+  --animate-wiggle: wiggle 0.5s ease-in-out;
 
   @keyframes shake {
     0%, 100% { transform: translateX(0); }
@@ -48,27 +95,48 @@
     from { opacity: 0; transform: translateY(8px); }
     to { opacity: 1; transform: translateY(0); }
   }
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
+  @keyframes wiggle {
+    0%, 100% { rotate: 0deg; }
+    25% { rotate: -5deg; }
+    75% { rotate: 5deg; }
+  }
 }
 
 @layer base {
   html {
     -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
   }
   body {
     @apply bg-canvas text-ink antialiased;
     font-feature-settings: "ss01", "cv11";
   }
   :focus-visible {
-    @apply outline-2 outline-offset-2 outline-brand-500;
+    @apply outline-3 outline-offset-2 outline-ink;
   }
   ::selection {
-    @apply bg-brand-200 text-brand-900;
+    @apply bg-lemon text-ink;
   }
 }
 
 @layer components {
   .surface {
-    @apply rounded-3xl border border-slate-200/70 bg-white shadow-soft;
+    @apply rounded-[1.75rem] bg-card shadow-soft;
+  }
+  /* Full-width colour block: the page is a stack of these with cream gaps. */
+  .poster {
+    @apply relative overflow-hidden rounded-[2rem] sm:rounded-[2.75rem];
+  }
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 900;
+    font-synthesis: none; /* the Korean display face has one weight; faux bold clogs it */
+    letter-spacing: 0.005em;
+    word-break: keep-all;
   }
   .font-kr {
     font-family: var(--font-kr);
@@ -83,15 +151,28 @@
   .scrollbar-none::-webkit-scrollbar {
     display: none;
   }
+  /* White edge of a die-cut sticker, so art reads on any paint. */
+  .die-cut {
+    filter: drop-shadow(3px 0 0 var(--color-cream)) drop-shadow(-3px 0 0 var(--color-cream)) drop-shadow(0 3px 0 var(--color-cream))
+      drop-shadow(0 -3px 0 var(--color-cream));
+  }
+  /* Thin graph-paper lines, like the squared exercise books used to practise Hangul. */
   .bg-grid {
-    background-image: radial-gradient(rgb(124 77 255 / 0.12) 1px, transparent 1px);
-    background-size: 22px 22px;
+    background-image:
+      linear-gradient(to right, var(--grid-line, rgb(207 47 4 / 0.35)) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line, rgb(207 47 4 / 0.35)) 1px, transparent 1px);
+    background-size: 56px 56px;
+    background-position: center top;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Clock, Repeat, Sparkles, Target, Trophy, Zap } from "lucide-react";
+import { ArrowRight, Clock, Repeat, Sparkles, Target, Zap } from "lucide-react";
 import { motion } from "motion/react";
 import Link from "next/link";
 import { useActivity } from "@/lib/progress/hooks";
@@ -10,6 +10,7 @@ import type { Card } from "@/lib/types";
 import { useNow } from "@/lib/use-now";
 import { formatDuration, scopeQuery } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
+import { Magpie } from "../art/illustrations";
 import { StatTile } from "../session-ui";
 import { buttonVariants } from "../ui/button";
 import { Ring } from "../ui/primitives";
@@ -65,10 +66,8 @@ export function SessionSummary({
   return (
     <div className="mx-auto w-full max-w-xl flex-1 px-4 pb-16 pt-8">
       <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="text-center">
-        <div className="mx-auto grid size-20 place-items-center rounded-3xl bg-gradient-to-br from-amber-300 to-orange-400 text-white shadow-lift animate-pop">
-          <Trophy className="size-9" />
-        </div>
-        <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-ink">{msg.title}</h1>
+        <Magpie className="mx-auto w-44 animate-pop" />
+        <h1 className="mt-5 font-display uppercase text-ink text-5xl leading-[0.92] sm:text-6xl">{msg.title}</h1>
         <p className="mx-auto mt-2 max-w-sm text-sm leading-relaxed text-slate-500">{msg.body}</p>
       </motion.div>
 
@@ -76,22 +75,22 @@ export function SessionSummary({
         <StatTile label="Cards" value={unique} sub={`${results.length} reviews`} icon={<Repeat className="size-3.5" />} />
         <StatTile label="Accuracy" value={`${Math.round(accuracy * 100)}%`} sub="first try" icon={<Target className="size-3.5" />} />
         <StatTile label="New words" value={newCount} icon={<Sparkles className="size-3.5" />} />
-        <StatTile label="Time" value={formatDuration(durationMs)} sub={<span className="text-amber-600">+{xp} XP</span>} icon={<Clock className="size-3.5" />} />
+        <StatTile label="Time" value={formatDuration(durationMs)} sub={<span className="text-poppy">+{xp} XP</span>} icon={<Clock className="size-3.5" />} />
       </div>
 
-      <div className="mt-3 flex items-center gap-4 rounded-2xl bg-white p-4 ring-1 ring-slate-200/70">
+      <div className="mt-3 flex items-center gap-4 rounded-2xl bg-card p-4 ">
         <Ring value={doneToday} max={dailyGoal} size={64} stroke={7}>
           <Zap className="size-5 text-brand-600" />
         </Ring>
         <div className="flex-1">
           <p className="text-sm font-bold text-ink">
-            {doneToday >= dailyGoal ? "Daily goal complete! 🎉" : `${Math.max(0, dailyGoal - doneToday)} more to reach today's goal`}
+            {doneToday >= dailyGoal ? "Daily goal complete!" : `${Math.max(0, dailyGoal - doneToday)} more to reach today's goal`}
           </p>
           <div className="mt-2 flex h-2 overflow-hidden rounded-full bg-slate-100">
             {dist.map((n, i) => (
               <div
                 key={i}
-                className={["bg-rose-400", "bg-amber-400", "bg-emerald-500", "bg-sky-400"][i]}
+                className={["bg-pop-rose", "bg-lemon", "bg-leaf", "bg-pop-sky"][i]}
                 style={{ width: `${results.length ? (n / results.length) * 100 : 0}%` }}
               />
             ))}
@@ -104,9 +103,9 @@ export function SessionSummary({
 
       {struggled.length > 0 && (
         <div className="mt-6">
-          <h2 className="text-sm font-bold text-ink">Words to watch</h2>
+          <h2 className="font-display uppercase text-ink text-2xl leading-none">Words to watch</h2>
           <p className="text-xs text-slate-500">These will come back soon. Hearing them once more now helps.</p>
-          <ul className="mt-3 divide-y divide-slate-100 rounded-2xl bg-white ring-1 ring-slate-200/70">
+          <ul className="mt-3 divide-y divide-slate-100 rounded-2xl bg-card ">
             {struggled.slice(0, 8).map((c) => (
               <li key={c.id} className="flex items-center gap-3 px-4 py-2.5">
                 <span className="font-kr text-lg font-bold text-ink">{c.term}</span>

@@ -15,12 +15,12 @@ export function StreakChip({ className }: { className?: string }) {
     <div
       title={doneToday ? "You practised today — streak safe!" : streak ? "Practise today to keep your streak" : "Start a streak today"}
       className={cn(
-        "inline-flex h-10 items-center gap-1.5 rounded-xl px-3 text-sm font-bold",
-        doneToday ? "bg-orange-50 text-orange-600" : "bg-slate-100 text-slate-500",
+        "inline-flex h-10 items-center gap-1.5 rounded-full px-3 text-sm font-bold",
+        doneToday ? "bg-lemon text-ink" : "bg-cream text-ink",
         className,
       )}
     >
-      <Flame className={cn("size-[18px]", doneToday && "fill-orange-400")} />
+      <Flame className={cn("size-[18px]", doneToday && "fill-tomato")} />
       {streak}
     </div>
   );

@@ -19,9 +19,18 @@ interface PaperFormat {
   sections: Section[];
   /** Highest first: the first level whose minimum the score reaches is awarded. */
   passMarks: { level: string; min: number }[];
+  /** Each section starts again at question 1 (keys keep counting: 051 = reading 1). */
+  numberPerSection?: boolean;
+  /** Shown with the test and its result, e.g. what the real exam has and this one doesn't. */
+  note?: string;
 }
 
-/** Official paper-based TOPIK I: 30 listening + 40 reading items, 100 points each. */
+/**
+ * TOPIK I: 30 listening + 40 reading items, 100 points each.
+ * TOPIK II: 50 listening + 50 reading items, 100 points each. Its writing section (4 items, 100
+ * points) can't be marked automatically, so the official marks out of 300 (120, 150, 190, 230)
+ * are scaled to the 200 points this paper has.
+ */
 export const PAPER_FORMATS: Record<string, PaperFormat> = {
   topik1: {
     exam: "TOPIK I",
@@ -34,9 +43,24 @@ export const PAPER_FORMATS: Record<string, PaperFormat> = {
       { level: "Level 1", min: 80 },
     ],
   },
+  topik2: {
+    exam: "TOPIK II",
+    sections: [
+      { id: "listening", label: "Listening", native: "듣기", from: 1, to: 50, minutes: 60, points: 100 },
+      { id: "reading", label: "Reading", native: "읽기", from: 51, to: 100, minutes: 70, points: 100 },
+    ],
+    passMarks: [
+      { level: "Level 6", min: 154 },
+      { level: "Level 5", min: 127 },
+      { level: "Level 4", min: 100 },
+      { level: "Level 3", min: 80 },
+    ],
+    numberPerSection: true,
+    note: "The real TOPIK II also has a writing section, which isn't included here, so your level is estimated from listening and reading.",
+  },
 };
 
-const KEY_RE = /^([a-z0-9]+)-([a-z])-(\d{2})$/;
+const KEY_RE = /^([a-z0-9]+)-([a-z])-(\d{2,3})$/;
 export const PAPER_ID_RE = /^[a-z0-9]+-[a-z]$/;
 
 export function parsePaperKey(key: string) {
@@ -70,6 +94,7 @@ export function buildPapers(keys: string[]): MockPaper[] {
       listening: count(f.sections[0]),
       reading: count(f.sections[1]),
       minutes: f.sections.reduce((n, s) => n + s.minutes, 0),
+      note: f.note ?? null,
     });
   }
   return papers.sort((a, b) => a.id.localeCompare(b.id));
@@ -78,6 +103,14 @@ export function buildPapers(keys: string[]): MockPaper[] {
 export function sectionFor(paperId: string, number: number) {
   const f = PAPER_FORMATS[paperId.split("-")[0]];
   return f?.sections.find((s) => number >= s.from && number <= s.to) ?? null;
+}
+
+/** The question number printed on the real paper for this item. */
+export function questionNumber(key: string): number | null {
+  const p = parsePaperKey(key);
+  if (!p) return null;
+  if (!PAPER_FORMATS[p.format].numberPerSection) return p.number;
+  return p.number - (sectionFor(p.paper, p.number)?.from ?? 1) + 1;
 }
 
 /** Score a finished paper. Each item in a section is worth an equal share of its points. */
@@ -94,5 +127,15 @@ export function scorePaper(paperId: string, answers: { key: string; correct: boo
   const total = sections.reduce((n, s) => n + s.score, 0);
   const max = sections.reduce((n, s) => n + s.points, 0);
   const level = f.passMarks.find((p) => total >= p.min)?.level ?? null;
-  return { exam: f.exam, sections, total, max, level, passMarks: f.passMarks };
+  return {
+    exam: f.exam,
+    sections,
+    total,
+    max,
+    level,
+    passMarks: f.passMarks,
+    topLevel: f.passMarks[0].level,
+    lowestLevel: f.passMarks[f.passMarks.length - 1].level,
+    note: f.note ?? null,
+  };
 }

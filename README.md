@@ -83,7 +83,7 @@ Each language is a folder of JSON files, for example `content/ko/`:
 | `levels.json` | `{ slug, name, exam, tier, cefr, target_words, description, sort_order }` |
 | `topics.json` | `{ slug, name, icon, color, description, sort_order }` |
 | `cards.json` | Words and phrases (see below) |
-| `questions.json` | Exam-style MCQs: `kind` is `vocabulary`, `grammar`, `reading` or `listening`. `answer` is the 0-based index into `options`. |
+| `questions.json` | Exam-style MCQs: `kind` is `vocabulary`, `grammar`, `reading` or `listening`. `answer` is the 0-based index into `options`. Keys like `topik1-a-07` and `topik2-a-007` build full mock tests: a test appears once all its items are there (70 for TOPIK I, 100 for TOPIK II). |
 | `characters.json` | Alphabet letters for the alphabet page |
 
 A card:
@@ -121,8 +121,21 @@ Run `npm run content:check` after editing. It catches duplicate keys, unknown to
 1. Add an entry to `content/languages.json`: `code`, `name`, `native_name`, `flag`, `tts_locale`, `script_name`, `accent`.
 2. Create `content/<code>/` with the same files as `ko`. `characters.json` is optional: without it, the alphabet page shows a script overview.
 3. Set `is_active: true`, then run `npm run content:check` and `npm run seed`.
+4. Optional: give it its own landing page. `/learn/<name>` works straight away from the name, tagline, levels and topics.
+   To add artwork and playable sections, copy `src/components/landing/languages/korean.tsx`, list the new file in `index.ts` beside it,
+   and add a character and greeting to `friends.tsx` for the home page.
 
 The routes (`/<lang>/…`), the exam pages and the progress tracking all work per language automatically.
+
+## Ranked exams and leaderboards
+
+Every 25 words a signed-in learner has learned unlock a ranked exam on those words. A retry asks all 25 again, the best run
+counts, and points add up on a leaderboard per language (`/ko/leaderboard`).
+
+- **Set up:** run `supabase/migrations/20261224000000_ranked.sql` in the Supabase SQL editor. Until then the page says it isn't open yet.
+- **Fairness:** the database picks the questions, keeps the answers and counts the points. A browser can't write a score.
+- **Nicknames** are public and not filtered. To rename or remove someone, edit the `ranked_players` table.
+- **Rules and reasons:** `docs/superpowers/specs/2026-12-24-ranked-exams-design.md`
 
 ## Project layout
 
@@ -131,9 +144,10 @@ content/                 JSON content (source of truth for seeding & demo mode)
 scripts/                 validate-content.mjs, seed.mjs
 supabase/migrations/     schema, RLS, views, RPCs, grants
 src/app/
-  page.tsx               landing page
-  [lang]/(main)/         dashboard, topics, levels, practice hub, alphabet, progress
-  [lang]/(focus)/        distraction-free study, quiz, match, exam sessions
+  page.tsx               general landing page: what Flashy is and which languages it has
+  learn/[language]/      landing page for one language, e.g. /learn/korean
+  [lang]/(main)/         dashboard, topics, levels, practice hub, alphabet, progress, leaderboard
+  [lang]/(focus)/        distraction-free study, quiz, match, exam and ranked sessions
   api/[lang]/            queue, practice, questions endpoints; api/revalidate
   auth/callback, login, settings
 src/lib/

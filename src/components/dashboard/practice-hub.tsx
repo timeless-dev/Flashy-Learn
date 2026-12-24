@@ -27,14 +27,14 @@ export function PracticeHub({ topics, levels, examName }: { topics: Topic[]; lev
 
   const chip = (active: boolean) =>
     cn(
-      "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-xl px-3 text-sm font-semibold transition",
-      active ? "bg-ink text-white" : "bg-white text-slate-600 ring-1 ring-slate-200 hover:ring-slate-300",
+      "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3.5 text-sm font-bold transition",
+      active ? "bg-ink text-cream" : "bg-slate-100 text-ink hover:bg-lemon",
     );
 
   return (
     <div className="space-y-6">
       <div className="surface space-y-3 p-4 sm:p-5">
-        <p className="text-xs font-bold uppercase tracking-wider text-slate-400">What do you want to practise?</p>
+        <p className="font-display text-2xl uppercase leading-none text-ink">What do you want to practise?</p>
         <div className="flex flex-wrap gap-2">
           <button type="button" onClick={() => setSel({ kind: "all" })} className={chip(sel.kind === "all")}>
             🌏 Everything
@@ -66,8 +66,8 @@ export function PracticeHub({ topics, levels, examName }: { topics: Topic[]; lev
       </div>
 
       <div>
-        <p className="mb-3 text-sm text-slate-500">
-          Practising: <b className="text-ink">{label}</b>
+        <p className="font-display mb-4 text-3xl uppercase leading-none text-ink sm:text-4xl">
+          {label}
         </p>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {MODES.filter((m) => m.id !== "exam" || sel.kind !== "topic").map((m) => {
@@ -78,18 +78,15 @@ export function PracticeHub({ topics, levels, examName }: { topics: Topic[]; lev
               <Link
                 key={m.id}
                 href={modeHref(language.code, m, scope)}
-                className="group surface flex gap-4 p-5 transition duration-200 hover:-translate-y-0.5 hover:shadow-lift"
+                className={cn("group relative flex min-h-40 flex-col overflow-hidden rounded-[1.75rem] p-5 text-ink transition duration-200 hover:-rotate-1 hover:scale-[1.02]", c.pop)}
               >
-                <span className={cn("grid size-12 shrink-0 place-items-center rounded-2xl transition group-hover:scale-110", c.soft, c.text)}>
-                  <Icon className="size-6" />
-                </span>
-                <span>
-                  <span className="block font-bold text-ink">{title}</span>
-                  <span className="mt-0.5 block text-sm leading-relaxed text-slate-500">{m.blurb}</span>
-                  <span className={cn("mt-2 inline-flex rounded-full px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide", c.soft, c.text)}>
-                    {m.science}
-                  </span>
-                </span>
+                <Icon
+                  className="absolute -bottom-4 -right-4 size-24 rotate-12 text-ink/15 transition duration-300 group-hover:rotate-0 group-hover:text-ink/25"
+                  strokeWidth={1.75}
+                />
+                <span className="font-display relative block text-3xl uppercase leading-[0.92]">{title}</span>
+                <span className="relative mt-2 block max-w-64 text-sm font-medium leading-snug">{m.blurb}</span>
+                <span className="relative mt-auto block pt-4 text-[11px] font-bold">{m.science}</span>
               </Link>
             );
           })}

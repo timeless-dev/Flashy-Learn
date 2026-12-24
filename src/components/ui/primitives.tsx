@@ -118,7 +118,7 @@ export function Kbd({ children, className }: { children: React.ReactNode; classN
   return (
     <kbd
       className={cn(
-        "hidden min-w-5 items-center justify-center rounded-md border border-slate-200 bg-white px-1.5 font-sans text-[10px] font-semibold text-slate-500 shadow-[0_1px_0_rgb(0_0_0/0.06)] sm:inline-flex",
+        "hidden min-w-5 items-center justify-center rounded-md border border-slate-200 bg-card px-1.5 font-sans text-[10px] font-semibold text-slate-500 shadow-[0_1px_0_rgb(0_0_0/0.06)] sm:inline-flex",
         className,
       )}
     >
@@ -141,7 +141,7 @@ export function SectionHeader({
   return (
     <div className={cn("mb-4 flex items-end justify-between gap-4", className)}>
       <div>
-        <h2 className="text-lg font-bold tracking-tight text-ink sm:text-xl">{title}</h2>
+        <h2 className="font-display uppercase text-ink text-3xl leading-none sm:text-5xl">{title}</h2>
         {subtitle && <div className="mt-0.5 text-sm text-slate-500">{subtitle}</div>}
       </div>
       {action}

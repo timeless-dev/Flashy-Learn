@@ -27,8 +27,8 @@ function TermBox({ card, tone, size = "xl" }: { card: Card; tone: ColorClasses; 
             ? "text-4xl sm:text-5xl"
             : "text-3xl sm:text-4xl";
   return (
-    <div className={cn("mx-auto inline-flex max-w-full items-center justify-center rounded-3xl px-8 py-5", tone.softer)}>
-      <span className={cn("font-kr break-keep text-center font-black leading-tight tracking-tight", tone.text, fontSize)}>{card.term}</span>
+    <div className={cn("mx-auto inline-flex max-w-full items-center justify-center rounded-[1.75rem] px-8 py-6", tone.pop)}>
+      <span className={cn("font-kr break-keep text-center font-black leading-tight tracking-tight", fontSize)}>{card.term}</span>
     </div>
   );
 }
@@ -81,7 +81,7 @@ export function Flashcard({
       style={{ x, rotate }}
       onClick={() => !revealed && onReveal()}
       className={cn(
-        "relative w-full touch-pan-y select-none rounded-[2rem] border border-slate-200/80 bg-white p-6 text-center shadow-card sm:p-8",
+        "relative w-full touch-pan-y select-none rounded-[2.25rem] bg-card p-6 text-center shadow-card sm:p-8",
         !revealed && "cursor-pointer",
         revealed && onSwipe && "cursor-grab active:cursor-grabbing",
       )}
@@ -91,13 +91,13 @@ export function Flashcard({
         <>
           <motion.div
             style={{ opacity: leftOpacity }}
-            className="pointer-events-none absolute left-5 top-5 z-10 -rotate-12 rounded-xl border-2 border-rose-400 px-3 py-1 text-sm font-black uppercase text-rose-500"
+            className="pointer-events-none absolute left-5 top-5 z-10 font-display -rotate-12 rounded-full bg-pop-rose px-4 py-2 text-xl uppercase leading-none text-ink"
           >
             Again
           </motion.div>
           <motion.div
             style={{ opacity: rightOpacity }}
-            className="pointer-events-none absolute right-5 top-5 z-10 rotate-12 rounded-xl border-2 border-emerald-400 px-3 py-1 text-sm font-black uppercase text-emerald-500"
+            className="pointer-events-none absolute right-5 top-5 z-10 font-display rotate-12 rounded-full bg-leaf px-4 py-2 text-xl uppercase leading-none text-ink"
           >
             Got it
           </motion.div>
@@ -106,11 +106,11 @@ export function Flashcard({
 
       <div className="mb-5 flex items-center justify-center gap-1.5">
         {isNew && (
-          <Badge className="bg-sky-50 text-sky-700">
+          <Badge className="bg-lemon text-ink">
             <Sparkles className="size-3" /> New
           </Badge>
         )}
-        {card.type !== "word" && <Badge className="bg-violet-50 text-violet-700 capitalize">{card.type}</Badge>}
+        {card.type !== "word" && <Badge className="bg-pop-violet text-ink capitalize">{card.type}</Badge>}
         {levelLabel && <Badge className="bg-slate-100 text-slate-600">{levelLabel}</Badge>}
         {topicLabel && <Badge className="bg-slate-100 text-slate-600">{topicLabel}</Badge>}
       </div>
@@ -122,8 +122,8 @@ export function Flashcard({
         </div>
       ) : (
         <div className="space-y-3 py-4">
-          <p className="text-xs font-bold uppercase tracking-wider text-slate-400">How do you say…</p>
-          <p className="text-3xl font-extrabold leading-tight text-ink text-balance sm:text-4xl">{card.meaning}</p>
+          <p className="text-sm font-bold text-slate-500">How do you say</p>
+          <p className="font-display text-balance text-5xl uppercase leading-[0.95] text-ink sm:text-6xl">{card.meaning}</p>
           {card.part_of_speech && <p className="text-sm text-slate-400">{card.part_of_speech}</p>}
           <div className="pt-2">
             {hint && firstSyllable ? (
@@ -138,7 +138,7 @@ export function Flashcard({
                   e.stopPropagation();
                   setHint(true);
                 }}
-                className="inline-flex items-center gap-1.5 rounded-full bg-amber-50 px-3 py-1.5 text-xs font-semibold text-amber-700 hover:bg-amber-100"
+                className="inline-flex items-center gap-1.5 rounded-full bg-lemon px-3.5 py-2 text-xs font-bold text-ink hover:bg-[#ecc91a]"
               >
                 <Lightbulb className="size-3.5" /> Hint
               </button>
@@ -158,7 +158,7 @@ export function Flashcard({
         <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.25 }} className="mt-5 space-y-4">
           {direction === "recognition" && (
             <div>
-              <p className="text-2xl font-bold leading-snug text-ink text-balance">{card.meaning}</p>
+              <p className="font-display text-balance text-4xl uppercase leading-none text-ink sm:text-5xl">{card.meaning}</p>
               {card.part_of_speech && <p className="mt-0.5 text-sm text-slate-400">{card.part_of_speech}</p>}
             </div>
           )}
@@ -172,8 +172,8 @@ export function Flashcard({
                 setPanel(panel === "details" ? null : "details");
               }}
               className={cn(
-                "inline-flex h-10 items-center gap-1.5 rounded-xl border px-3.5 text-sm font-semibold transition",
-                panel === "details" ? "border-violet-300 bg-violet-100 text-violet-800" : "border-violet-200 bg-violet-50 text-violet-700 hover:bg-violet-100",
+                "inline-flex h-10 items-center gap-1.5 rounded-full px-4 text-sm font-bold text-ink transition",
+                panel === "details" ? "bg-pop-violet" : "bg-pop-violet/40 hover:bg-pop-violet/70",
               )}
             >
               <Info className="size-4" /> Details
@@ -186,8 +186,8 @@ export function Flashcard({
                   setPanel(panel === "mnemonic" ? null : "mnemonic");
                 }}
                 className={cn(
-                  "inline-flex h-10 items-center gap-1.5 rounded-xl border px-3.5 text-sm font-semibold transition",
-                  panel === "mnemonic" ? "border-sky-300 bg-sky-100 text-sky-800" : "border-sky-200 bg-sky-50 text-sky-700 hover:bg-sky-100",
+                  "inline-flex h-10 items-center gap-1.5 rounded-full px-4 text-sm font-bold text-ink transition",
+                  panel === "mnemonic" ? "bg-pop-sky" : "bg-pop-sky/40 hover:bg-pop-sky/70",
                 )}
               >
                 <ImageIcon className="size-4" /> Mnemonic
@@ -196,13 +196,13 @@ export function Flashcard({
           </div>
 
           {panel === "mnemonic" && (
-            <div className="rounded-2xl bg-sky-50 p-4 text-left" onClick={(e) => e.stopPropagation()}>
+            <div className="rounded-2xl bg-pop-sky/25 p-4 text-left" onClick={(e) => e.stopPropagation()}>
               {card.image_url && (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img src={card.image_url} alt={card.meaning} className="mb-3 max-h-48 w-full rounded-xl object-cover" />
               )}
               {card.mnemonic && (
-                <p className="flex gap-2 text-sm leading-relaxed text-sky-900">
+                <p className="flex gap-2 text-sm leading-relaxed text-ink">
                   <Lightbulb className="mt-0.5 size-4 shrink-0" /> {card.mnemonic}
                 </p>
               )}
@@ -210,9 +210,9 @@ export function Flashcard({
           )}
 
           {panel === "details" && (
-            <div className="space-y-3 rounded-2xl bg-violet-50/60 p-4 text-left" onClick={(e) => e.stopPropagation()}>
+            <div className="space-y-3 rounded-2xl bg-pop-violet/20 p-4 text-left" onClick={(e) => e.stopPropagation()}>
               <div>
-                <p className="mb-1.5 text-[11px] font-bold uppercase tracking-wider text-violet-500">Letters</p>
+                <p className="mb-1.5 text-xs font-bold text-slate-600">Letters</p>
                 <JamoBreakdown text={card.term} />
               </div>
               {card.pronunciation && (
@@ -222,7 +222,7 @@ export function Flashcard({
               )}
               {card.notes && (
                 <p className="flex gap-2 text-sm leading-relaxed text-slate-700">
-                  <StickyNote className="mt-0.5 size-4 shrink-0 text-violet-400" /> {card.notes}
+                  <StickyNote className="mt-0.5 size-4 shrink-0 text-slate-500" /> {card.notes}
                 </p>
               )}
             </div>

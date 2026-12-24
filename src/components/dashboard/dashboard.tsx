@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Clock, Flame, Lightbulb, PartyPopper, Play, Sparkles, Target } from "lucide-react";
+import { ArrowRight, Clock, Flame, Lightbulb, Play, Sparkles, Target } from "lucide-react";
 import Link from "next/link";
 import { useMemo } from "react";
 import { useActivity, useSrsStates } from "@/lib/progress/hooks";
@@ -10,6 +10,7 @@ import { GREETINGS, TIPS } from "@/lib/modes";
 import type { Language, Level, Topic } from "@/lib/types";
 import { addDays, cn, dayKey, formatInterval } from "@/lib/utils";
 import { useNow } from "@/lib/use-now";
+import { MoonRabbit, Tiger } from "../art/illustrations";
 import { buttonVariants } from "../ui/button";
 import { Ring, SectionHeader, Skeleton } from "../ui/primitives";
 import { LevelCard, TopicCard, groupLevels } from "../deck/deck-cards";
@@ -37,80 +38,67 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
   const goalMet = stats.doneItems >= settings.dailyGoal;
 
   return (
-    <section className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-brand-600 via-brand-600 to-fuchsia-500 p-6 text-white shadow-lift sm:p-8">
-      <div className="pointer-events-none absolute -right-10 -top-16 size-64 rounded-full bg-white/10 blur-2xl" />
-      <div className="pointer-events-none absolute -bottom-24 left-1/3 size-72 rounded-full bg-fuchsia-300/20 blur-3xl" />
-      <span className="font-kr pointer-events-none absolute -right-4 bottom-0 select-none text-[9rem] font-black leading-none text-white/[0.07] sm:text-[12rem]">
-        {language.native_name.slice(0, 1)}
-      </span>
-
-      <div className="relative flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-        <div className="max-w-lg">
-          <p className="font-kr text-sm font-semibold text-white/80">{GREETINGS[language.code] ?? "Hello"}! 👋</p>
-          <h1 className="mt-1 text-2xl font-extrabold tracking-tight text-balance sm:text-3xl">
-            {busy ? "Getting your session ready…" : total > 0 ? `Your ${language.name} session is ready` : "You're all caught up!"}
+    <section className="poster bg-tomato p-6 pt-10 text-cream sm:p-10">
+      <div className="relative flex h-full flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
+        <div className="max-w-lg flex-1">
+          <p className="font-display text-2xl leading-none text-ink">{GREETINGS[language.code] ?? "Hello"}!</p>
+          <h1 className="font-display text-balance mt-2 text-5xl uppercase leading-[0.88] sm:text-7xl">
+            {busy ? "Getting your cards ready" : total > 0 ? `Your ${language.name} is ready` : "All caught up!"}
           </h1>
 
           {busy ? (
-            <div className="mt-4 flex gap-2">
-              <Skeleton className="h-8 w-24 bg-white/20" />
-              <Skeleton className="h-8 w-24 bg-white/20" />
+            <div className="mt-6 flex gap-2">
+              <Skeleton className="h-9 w-24 rounded-full bg-cream/40" />
+              <Skeleton className="h-9 w-24 rounded-full bg-cream/40" />
             </div>
           ) : total > 0 ? (
-            <div className="mt-4 flex flex-wrap gap-2 text-sm font-semibold">
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">
-                <span className="size-2 rounded-full bg-emerald-300" /> {stats.due} to review
-              </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">
-                <span className="size-2 rounded-full bg-sky-300" /> {stats.newLeft} new
-              </span>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1.5 backdrop-blur">
-                <Clock className="size-3.5" /> ~{minutes} min
+            <div className="mt-6 flex flex-wrap gap-2 text-sm font-bold text-ink">
+              <span className="rounded-full bg-lemon px-3.5 py-2">{stats.due} to review</span>
+              <span className="rounded-full bg-candy px-3.5 py-2">{stats.newLeft} new</span>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-cream px-3.5 py-2">
+                <Clock className="size-4" /> about {minutes} min
               </span>
             </div>
           ) : (
-            <p className="mt-3 flex items-center gap-2 text-sm text-white/85">
-              <PartyPopper className="size-4" />
-              {stats.next && now ? `Next review in ${formatInterval(stats.next.getTime() - now.getTime())}.` : "Nothing due."} Keep the momentum with a quiz
-              or learn extra words.
+            <p className="mt-5 max-w-md font-semibold text-ink">
+              {stats.next && now ? `Next review in ${formatInterval(stats.next.getTime() - now.getTime())}.` : "Nothing is due."} Take a quiz or
+              learn some extra words.
             </p>
           )}
 
-          <div className="mt-6 flex flex-wrap gap-2">
+          <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
             {total > 0 || busy ? (
-              <Link
-                href={`/${language.code}/study`}
-                className={buttonVariants({ size: "lg", className: "bg-white text-brand-700 shadow-none hover:bg-brand-50" })}
-              >
+              <Link href={`/${language.code}/study`} className={buttonVariants({ size: "xl", variant: "cream" })}>
                 <Play className="size-4 fill-current" /> {stats.started ? "Start session" : "Start learning"}
               </Link>
             ) : (
-              <Link
-                href={`/${language.code}/study?extra=10`}
-                className={buttonVariants({ size: "lg", className: "bg-white text-brand-700 shadow-none hover:bg-brand-50" })}
-              >
+              <Link href={`/${language.code}/study?extra=10`} className={buttonVariants({ size: "xl", variant: "cream" })}>
                 <Sparkles className="size-4" /> Learn 10 more
               </Link>
             )}
-            <Link
-              href={`/${language.code}/quiz?type=mixed`}
-              className={buttonVariants({ size: "lg", variant: "ghost", className: "bg-white/10 text-white hover:bg-white/20 hover:text-white" })}
-            >
+            <Link href={`/${language.code}/quiz?type=mixed`} className={buttonVariants({ size: "xl", variant: "dark" })}>
               Quick quiz <ArrowRight className="size-4" />
             </Link>
           </div>
         </div>
 
-        <div className="flex items-center gap-4 rounded-3xl bg-white/10 p-4 backdrop-blur sm:flex-col sm:gap-2 sm:p-5">
-          <Ring value={stats.doneItems} max={settings.dailyGoal} size={96} stroke={9} trackClass="stroke-white/20" barClass="stroke-white">
-            {goalMet ? <Target className="size-7" /> : <span className="text-2xl font-black">{stats.doneItems}</span>}
-            <span className="text-[10px] font-semibold text-white/70">/ {settings.dailyGoal}</span>
-          </Ring>
-          <div className="sm:text-center">
-            <p className="text-sm font-bold">{goalMet ? "Daily goal done!" : "Daily goal"}</p>
-            <p className="mt-0.5 inline-flex items-center gap-1 text-xs text-white/80">
-              <Flame className={cn("size-3.5", stats.doneToday && "fill-orange-300 text-orange-300")} /> {stats.streak} day streak
-            </p>
+        <div className="relative mt-20 shrink-0 rotate-2 rounded-[1.75rem] bg-lemon p-5 text-ink sm:mt-24">
+          {!busy && total === 0 ? (
+            <MoonRabbit className="absolute -top-24 left-1/2 w-28 -translate-x-1/2 sm:w-32" />
+          ) : (
+            <Tiger className="absolute -top-20 left-1/2 w-28 -translate-x-1/2 sm:-top-24 sm:w-32" />
+          )}
+          <div className="relative flex items-center gap-4 rounded-2xl bg-lemon sm:flex-col sm:gap-2">
+            <Ring value={stats.doneItems} max={settings.dailyGoal} size={96} stroke={11} trackClass="stroke-ink/15" barClass="stroke-ink">
+              {goalMet ? <Target className="size-8" /> : <span className="font-display text-4xl leading-none">{stats.doneItems}</span>}
+              <span className="text-[11px] font-bold">of {settings.dailyGoal}</span>
+            </Ring>
+            <div className="sm:text-center">
+              <p className="font-display text-xl uppercase leading-none">{goalMet ? "Goal done!" : "Daily goal"}</p>
+              <p className="mt-1 inline-flex items-center gap-1 text-sm font-semibold">
+                <Flame className={cn("size-4", stats.doneToday && "fill-tomato")} /> {stats.streak} day streak
+              </p>
+            </div>
           </div>
         </div>
       </div>
@@ -134,7 +122,7 @@ export function WeekStrip() {
   return (
     <div className="surface p-5">
       <div className="flex items-center justify-between">
-        <h3 className="text-sm font-bold text-ink">This week</h3>
+        <h3 className="font-display uppercase text-ink text-2xl leading-none">This week</h3>
         <span className="text-xs text-slate-400">{days.reduce((a, b) => a + b.n, 0)} items</span>
       </div>
       <div className="mt-4 flex h-28 items-end justify-between gap-2">
@@ -144,7 +132,7 @@ export function WeekStrip() {
               <div
                 className={cn(
                   "w-full max-w-7 rounded-lg transition-all duration-500",
-                  n >= settings.dailyGoal ? "bg-brand-500" : n > 0 ? "bg-brand-300" : "bg-slate-100",
+                  n >= settings.dailyGoal ? "bg-tomato" : n > 0 ? "bg-tangerine" : "bg-slate-100",
                 )}
                 style={{ height: `${Math.max(8, (n / max) * 100)}%` }}
                 title={`${n} items`}
@@ -165,18 +153,18 @@ export function TipCard() {
   if (!now) return <Skeleton className="h-36 rounded-3xl" />;
   const tip = TIPS[Math.floor(now.getTime() / 86_400_000) % TIPS.length];
   return (
-    <div className="surface relative overflow-hidden p-5">
-      <div className="flex items-center gap-2 text-amber-600">
-        <Lightbulb className="size-4" />
-        <span className="text-[11px] font-bold uppercase tracking-wider">Learning tip</span>
+    <div className="rounded-[1.75rem] bg-candy p-5">
+      <div className="flex items-center gap-2">
+        <Lightbulb className="size-4" strokeWidth={2.5} />
+        <span className="text-xs font-bold">Learning tip</span>
       </div>
-      <h3 className="mt-2 font-bold text-ink">{tip.title}</h3>
-      <p className="mt-1 text-sm leading-relaxed text-slate-500">{tip.body}</p>
+      <h3 className="font-display mt-2 text-2xl uppercase leading-none text-ink">{tip.title}</h3>
+      <p className="mt-2 text-sm font-medium leading-relaxed text-ink">{tip.body}</p>
     </div>
   );
 }
 
-export function LevelsSection({ lang, levels, examName }: { lang: string; levels: Level[]; examName?: string | null }) {
+export function LevelsSection({ lang, levels, examName, showLink = true }: { lang: string; levels: Level[]; examName?: string | null; showLink?: boolean }) {
   const { states } = useSrsStates(lang);
   const mastery = useMemo(() => masteryBy(states, "level"), [states]);
   if (!levels.length) return null;
@@ -184,17 +172,19 @@ export function LevelsSection({ lang, levels, examName }: { lang: string; levels
     <section>
       <SectionHeader
         title={examName ? `${examName} levels` : "Levels"}
-        subtitle="Vocabulary grouped by official exam level — climb one step at a time."
+        subtitle="Words filed under the exam level that expects them."
         action={
-          <Link href={`/${lang}/levels`} className="text-sm font-semibold text-brand-600 hover:text-brand-700">
-            Details
-          </Link>
+          showLink && (
+            <Link href={`/${lang}/levels`} className="text-sm font-semibold text-brand-600 hover:text-brand-700">
+              Details
+            </Link>
+          )
         }
       />
       <div className="grid gap-6 lg:grid-cols-2">
         {groupLevels(levels).map(([tier, ls]) => (
           <div key={tier}>
-            <p className="mb-2 text-xs font-bold uppercase tracking-wider text-slate-400">{tier}</p>
+            <p className="font-display mb-3 text-2xl uppercase leading-none">{tier}</p>
             <div className="grid gap-3">
               {ls.map((l) => (
                 <LevelCard key={l.slug} lang={lang} level={l} mastery={mastery.get(l.slug)} />

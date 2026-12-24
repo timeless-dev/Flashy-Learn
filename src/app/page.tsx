@@ -1,226 +1,241 @@
 import { ArrowRight, Brain, CalendarCheck, Ear, Gauge, Shuffle, Target } from "lucide-react";
+import type { Metadata } from "next";
+import { Dela_Gothic_One } from "next/font/google";
 import Link from "next/link";
 import { MODE_ICONS_CLIENT as MODE_ICONS } from "@/components/dashboard/mode-icons";
+import { LandingPage } from "@/components/landing/chrome";
 import { ContinueCta } from "@/components/landing/continue-cta";
-import { HeroCard } from "@/components/landing/hero-card";
-import { Logo } from "@/components/nav/logo";
+import { FadingWord } from "@/components/landing/fading-word";
+import { Goodbye } from "@/components/landing/goodbye";
+import { PosterHero } from "@/components/landing/hero";
+import { FRIENDS } from "@/components/landing/languages/friends";
+import { buttonVariants } from "@/components/ui/button";
 import { color } from "@/lib/colors";
-import { getCardCount, getLanguages, getLevels, getTopics } from "@/lib/content";
+import { getCardCount, getExams, getLanguages, getTopics } from "@/lib/content";
+import { landingHref } from "@/lib/landing";
 import { MODES } from "@/lib/modes";
+import type { Language } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
-const SCIENCE = [
-  {
-    icon: CalendarCheck,
-    title: "Spaced repetition",
-    body: "Each word comes back just before you'd forget it. The FSRS scheduler learns your memory and needs ~30% fewer reviews than fixed schedules.",
-  },
-  {
-    icon: Brain,
-    title: "Active recall",
-    body: "You answer before you see the solution. Pulling a word out of memory strengthens it far more than re-reading it.",
-  },
-  {
-    icon: Ear,
-    title: "Sound + spelling together",
-    body: "Every card has native-style audio and pronunciation, so you learn how a word sounds, not just how it looks.",
-  },
-  {
-    icon: Gauge,
-    title: "Desirable difficulty",
-    body: "Switch to production mode (English → Korean) or listening quizzes when recognition gets easy. Harder practice, longer memory.",
-  },
-  {
-    icon: Shuffle,
-    title: "Interleaving",
-    body: "Sessions mix new words with reviews and topics with each other, which trains you to tell similar words apart.",
-  },
-  {
-    icon: Target,
-    title: "Small daily goals",
-    body: "A short daily goal and a streak build the habit. Fifteen focused minutes every day beats two hours on Sunday.",
-  },
+// Poster lettering for the Japanese and Chinese greetings. Only this page needs it.
+const cjkDisplay = Dela_Gothic_One({ variable: "--font-cjk-display", weight: "400", display: "swap", preload: false });
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
+const STEPS = [
+  { title: "Meet a word", body: "Pick a topic you care about or an exam level. Every card has sound, an example and a memory hook.", look: "bg-lemon -rotate-1" },
+  { title: "Pull it back", body: "Say the answer before you flip. Then tell Flashy how hard it was: again, hard, good or easy.", look: "bg-cream rotate-1" },
+  { title: "See it in time", body: "Easy words wait for weeks. Tricky ones return within minutes. You only review what is about to slip.", look: "bg-candy -rotate-1" },
 ];
+
+const SCIENCE = [
+  { icon: CalendarCheck, title: "It comes back on time", body: "The scheduler learns how fast you forget and brings each word back just before it slips.", look: "bg-candy -rotate-2" },
+  { icon: Brain, title: "You answer first", body: "Pulling a word out of memory strengthens it far more than reading it again.", look: "bg-lemon rotate-1" },
+  { icon: Ear, title: "You hear every word", body: "Sound, spelling and meaning are learned together, so listening doesn’t lag behind reading.", look: "bg-leaf -rotate-1" },
+  { icon: Gauge, title: "It gets harder with you", body: "Once you recognise a word, start from the English instead, or go by ear. More effort, longer memory.", look: "bg-tangerine rotate-2" },
+  { icon: Shuffle, title: "Nothing comes in blocks", body: "Old words, new words and topics are mixed, which trains you to tell similar ones apart.", look: "bg-cream -rotate-1" },
+  { icon: Target, title: "Small goals, every day", body: "Fifteen focused minutes a day beats two hours on a Sunday. The streak keeps you honest.", look: "bg-pop-violet rotate-1" },
+];
+
+const list = (names: string[]) => new Intl.ListFormat("en-GB", { type: "conjunction" }).format(names);
+
+async function OpenLanguage({ language }: { language: Language }) {
+  const [cards, topics, exams] = await Promise.all([getCardCount(language.code), getTopics(language.code), getExams(language.code)]);
+  const Art = FRIENDS[language.code]?.Art;
+  const facts = [
+    `${cards.toLocaleString("en-US")} cards`,
+    topics.length > 0 && `${topics.length} topics`,
+    language.script_name && `${language.script_name} guide`,
+    ...exams.map((e) => `${e.name} practice`),
+  ].filter(Boolean);
+  return (
+    <li className="poster flex flex-col justify-between bg-tomato p-6 text-cream sm:p-10 lg:min-h-[26rem]">
+      {Art && <Art className="die-cut pointer-events-none absolute -bottom-6 right-4 w-40 rotate-6 sm:-bottom-10 sm:right-10 sm:w-64 lg:w-80" />}
+      <div className="relative">
+        <h3 className="font-display text-[clamp(4.2rem,18vw,10rem)] uppercase leading-[0.86]">{language.name}</h3>
+        <p lang={language.code} className="font-display mt-2 text-3xl leading-none text-ink sm:text-4xl">
+          {language.native_name}
+        </p>
+        {language.tagline && <p className="mt-5 max-w-md text-balance text-xl font-bold leading-snug">{language.tagline}</p>}
+        <ul className="mt-5 flex max-w-lg flex-wrap gap-2">
+          {facts.map((f) => (
+            <li key={String(f)} className="rounded-full bg-cream px-4 py-2 text-sm font-bold text-ink">
+              {f}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div className="relative mt-8 flex flex-col gap-3 pb-28 sm:flex-row sm:pb-0">
+        <Link href={landingHref(language)} className={buttonVariants({ variant: "cream", size: "xl" })}>
+          Look around <ArrowRight className="size-5" />
+        </Link>
+        <Link href={`/${language.code}`} className={buttonVariants({ variant: "dark", size: "xl" })}>
+          Start now
+        </Link>
+      </div>
+    </li>
+  );
+}
+
+function LaterLanguage({ language }: { language: Language }) {
+  const Art = FRIENDS[language.code]?.Art;
+  return (
+    <li className="relative flex min-h-52 flex-col justify-end overflow-hidden rounded-[2rem] bg-slate-100 p-6">
+      {Art && <Art className="pointer-events-none absolute right-4 top-4 w-28" />}
+      <span className="absolute left-5 top-5 rounded-full bg-ink px-3 py-1 text-xs font-bold text-cream">Coming later</span>
+      <h3 className="font-display text-4xl uppercase leading-none">{language.name}</h3>
+      <p lang={language.code} className="mt-1 font-bold">
+        {language.native_name}
+      </p>
+    </li>
+  );
+}
 
 export default async function Home() {
   const languages = await getLanguages();
-  const primary = languages.find((l) => l.is_active) ?? languages[0];
-  const [cards, levels, topics] = primary
-    ? await Promise.all([getCardCount(primary.code), getLevels(primary.code), getTopics(primary.code)])
-    : [0, [], []];
+  const open = languages.filter((l) => l.is_active);
+  const later = languages.filter((l) => !l.is_active);
+  const friends = languages.flatMap((l) => (FRIENDS[l.code] ? [{ l, f: FRIENDS[l.code] }] : []));
+  const cta = <ContinueCta languages={open} pickHref="#languages" />;
 
   return (
-    <div className="min-h-screen overflow-x-hidden">
-      <header className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <Logo />
-        <nav className="flex items-center gap-1 text-sm font-semibold text-slate-600">
-          <a href="#how" className="hidden rounded-xl px-3 py-2 hover:bg-white sm:block">
-            How it works
-          </a>
-          <a href="#languages" className="hidden rounded-xl px-3 py-2 hover:bg-white sm:block">
-            Languages
-          </a>
-          <Link href="/settings" className="rounded-xl px-3 py-2 hover:bg-white">
-            Settings
-          </Link>
-        </nav>
-      </header>
+    <div className={cjkDisplay.variable}>
+      <LandingPage
+        nav={[
+          ["#languages", "Languages"],
+          ["#how", "How it works"],
+          ["#ways", "Ways to study"],
+          ["#why", "Why it sticks"],
+        ]}
+        languages={languages}
+        target={open}
+        pickHref="#languages"
+      >
+        <PosterHero
+          className="bg-candy text-ink"
+          title={
+            <>
+              Words
+              <br className="sm:hidden" /> that
+              <br /> stick
+            </>
+          }
+          blurb={
+            "Flashcards, quizzes and games for learning a language, timed so each word returns just before you’d forget it."
+          }
+          cta={cta}
+          cards={friends.map(({ l, f }) => ({
+            term: f.hello,
+            romanization: f.helloRoman,
+            meaning: "Hello",
+            label: l.name,
+            locale: l.tts_locale,
+            paint: f.paint,
+            art: <f.Art className="w-28 sm:w-36" />,
+          }))}
+        />
 
-      {/* Hero */}
-      <section className="relative">
-        <div className="bg-grid absolute inset-0 -z-10 [mask-image:radial-gradient(ellipse_at_top,black,transparent_70%)]" />
-        <div className="mx-auto grid max-w-6xl items-center gap-12 px-4 pt-10 pb-16 sm:px-6 lg:grid-cols-[1.1fr_1fr] lg:pt-16 lg:pb-24">
-          <div>
-            <p className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-semibold text-slate-600 shadow-soft ring-1 ring-slate-200/70">
-              <span className="text-base">{primary?.flag}</span> {primary?.name} · TOPIK I &amp; II · Free
+        <section id="languages" className="px-1 py-12 sm:px-4 sm:py-16">
+          <h2 className="font-display text-balance text-center text-[clamp(3.4rem,13vw,8rem)] uppercase leading-[0.88]">Pick a language</h2>
+          {open.length > 0 && (
+            <p className="mx-auto mt-5 max-w-lg text-balance text-center text-lg font-medium leading-snug">
+              {list(open.map((l) => l.name))} {open.length === 1 ? "is" : "are"} ready to learn now.
+              {later.length > 0 && ` ${list(later.map((l) => l.name))} will follow.`}
             </p>
-            <h1 className="mt-5 text-4xl font-black leading-[1.05] tracking-tight text-ink sm:text-6xl">
-              Learn words that{" "}
-              <span className="bg-gradient-to-r from-brand-600 via-fuchsia-500 to-pink-500 bg-clip-text text-transparent">actually stay.</span>
-            </h1>
-            <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">
-              Flashcards, quizzes, listening drills and TOPIK-style mock exams — scheduled by memory science so you review each word at
-              exactly the right moment.
-            </p>
-            <div className="mt-8">
-              <ContinueCta languages={languages} />
-            </div>
-            <dl className="mt-10 grid max-w-lg grid-cols-4 gap-4">
-              {[
-                [cards.toLocaleString(), "words"],
-                [levels.length, "levels"],
-                [topics.length, "topics"],
-                [MODES.length, "study modes"],
-              ].map(([v, l]) => (
-                <div key={String(l)}>
-                  <dt className="sr-only">{l}</dt>
-                  <dd className="text-2xl font-extrabold tabular-nums text-ink">{v}</dd>
-                  <dd className="text-xs font-medium text-slate-500">{l}</dd>
-                </div>
+          )}
+          <ul className={cn("mt-10 grid gap-3 sm:gap-4", open.length > 1 && "lg:grid-cols-2")}>
+            {open.map((l) => (
+              <OpenLanguage key={l.code} language={l} />
+            ))}
+          </ul>
+          {later.length > 0 && (
+            <ul className="mt-3 grid gap-3 sm:mt-4 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
+              {later.map((l) => (
+                <LaterLanguage key={l.code} language={l} />
               ))}
-            </dl>
-          </div>
-          <HeroCard />
-        </div>
-      </section>
+            </ul>
+          )}
+        </section>
 
-      {/* Science */}
-      <section id="how" className="border-y border-slate-200/70 bg-white">
-        <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-20">
-          <p className="text-sm font-bold uppercase tracking-wider text-brand-600">How it works</p>
-          <h2 className="mt-2 max-w-2xl text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">Built on how memory works, not on guesswork.</h2>
-          <div className="mt-10 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-            {SCIENCE.map(({ icon: Icon, title, body }) => (
-              <div key={title}>
-                <span className="grid size-11 place-items-center rounded-2xl bg-brand-50 text-brand-600">
-                  <Icon className="size-5" />
+        <section id="how" className="poster bg-leaf px-4 py-14 sm:px-10 sm:py-20 lg:px-16">
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+            <div className="text-center lg:text-left">
+              <h2 className="font-display text-[clamp(3.6rem,15vw,9rem)] uppercase leading-[0.86] lg:text-[clamp(5rem,8.4vw,9rem)]">Catch it before it fades</h2>
+              <p className="mx-auto mt-6 max-w-md text-lg font-medium leading-snug lg:mx-0">
+                A new word starts slipping the moment you learn it. Move through the month, review when it blurs, and see how much slower it fades after that.
+              </p>
+            </div>
+            <FadingWord />
+          </div>
+          <ol className="mt-14 grid gap-4 lg:grid-cols-3">
+            {STEPS.map((s, i) => (
+              <li key={s.title} className={cn("flex gap-5 rounded-[1.75rem] p-6 text-ink", s.look)}>
+                <span aria-hidden className="font-display text-7xl leading-[0.8]">
+                  {i + 1}
                 </span>
-                <h3 className="mt-4 text-base font-bold text-ink">{title}</h3>
-                <p className="mt-1.5 text-sm leading-relaxed text-slate-600">{body}</p>
+                <span>
+                  <h3 className="font-display text-3xl uppercase leading-none">{s.title}</h3>
+                  <p className="mt-2 font-medium leading-snug">{s.body}</p>
+                </span>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section id="ways" className="px-1 py-14 sm:px-6 sm:py-20">
+          <h2 className="font-display text-balance mx-auto max-w-5xl text-center text-[clamp(3.4rem,13vw,8rem)] uppercase leading-[0.88]">
+            {MODES.length} ways to meet a word
+          </h2>
+          <ul className="mx-auto mt-10 grid max-w-7xl gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-12">
+            {MODES.map((m, i) => {
+              const Icon = MODE_ICONS[m.id];
+              return (
+                <li
+                  key={m.id}
+                  className={cn(
+                    "relative min-h-44 overflow-hidden rounded-[2rem] p-6 text-ink sm:min-h-56 lg:min-h-72",
+                    color(m.color).pop,
+                    i < 3 ? "lg:col-span-4" : "lg:col-span-3",
+                    i === 0 && "sm:col-span-2 lg:col-span-4",
+                  )}
+                >
+                  <Icon className="absolute -bottom-6 -right-6 size-32 rotate-12 text-ink/15 sm:size-40" strokeWidth={1.75} />
+                  <h3 className="font-display text-4xl uppercase leading-[0.92] sm:text-5xl">{m.title}</h3>
+                  <p className="relative mt-3 max-w-72 font-medium leading-snug">{m.blurb}</p>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
+
+        <section id="why" className="poster bg-ink px-5 py-14 text-cream sm:px-10 sm:py-20">
+          <h2 className="font-display text-center text-[clamp(3.6rem,16vw,11rem)] uppercase leading-[0.86]">Why it sticks</h2>
+          <div className="mx-auto mt-12 grid max-w-6xl gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {SCIENCE.map(({ icon: Icon, title, body, look }) => (
+              <div key={title} className={cn("rounded-[1.75rem] p-6 text-ink transition duration-300 hover:rotate-0", look)}>
+                <Icon className="size-9" strokeWidth={2.25} />
+                <h3 className="font-display mt-6 text-balance text-3xl uppercase leading-[0.95] sm:text-4xl">{title}</h3>
+                <p className="mt-3 font-medium leading-snug">{body}</p>
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* Modes */}
-      <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:py-20">
-        <p className="text-sm font-bold uppercase tracking-wider text-brand-600">Ways to practise</p>
-        <h2 className="mt-2 max-w-2xl text-3xl font-extrabold tracking-tight text-ink sm:text-4xl">One word, many angles.</h2>
-        <p className="mt-3 max-w-2xl text-slate-600">
-          Pick a topic like food or travel, or an exam level from TOPIK 1 to 6, then study it in whichever way suits your mood.
-        </p>
-        <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {MODES.map((m) => {
-            const Icon = MODE_ICONS[m.id];
-            const c = color(m.color);
-            return (
-              <Link
-                key={m.id}
-                href={primary ? `/${primary.code}` : "/"}
-                className="surface group p-5 transition hover:-translate-y-0.5 hover:shadow-lift"
-              >
-                <span className={cn("grid size-11 place-items-center rounded-2xl", c.soft, c.text)}>
-                  <Icon className="size-5" />
-                </span>
-                <h3 className="mt-4 font-bold text-ink">{m.title}</h3>
-                <p className="mt-1 text-sm leading-relaxed text-slate-600">{m.blurb}</p>
-                <p className="mt-3 text-[11px] font-bold uppercase tracking-wider text-slate-400">{m.science}</p>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* Path */}
-      {levels.length > 0 && (
-        <section className="mx-auto max-w-6xl px-4 pb-16 sm:px-6">
-          <div className="surface overflow-hidden p-6 sm:p-10">
-            <h2 className="text-2xl font-extrabold tracking-tight text-ink">Your path to TOPIK</h2>
-            <p className="mt-1 text-sm text-slate-600">Start with the alphabet, then climb one level at a time.</p>
-            <ol className="mt-8 grid gap-3 sm:grid-cols-4 lg:grid-cols-7">
-              <li className="rounded-2xl bg-slate-50 p-4">
-                <p className="font-kr text-2xl font-black text-ink">한글</p>
-                <p className="mt-1 text-xs font-semibold text-slate-500">Alphabet · 1 day</p>
-              </li>
-              {levels.map((l) => (
-                <li key={l.slug}>
-                  <Link href={`/${primary!.code}/levels/${l.slug}`} className="block rounded-2xl bg-slate-50 p-4 transition hover:bg-brand-50">
-                    <p className="text-lg font-black text-ink">{l.name}</p>
-                    <p className="mt-1 text-xs font-semibold text-slate-500">
-                      {l.tier}
-                      {l.cefr ? ` · ${l.cefr}` : ""}
-                    </p>
-                    {l.target_words ? <p className="mt-2 text-[11px] text-slate-400">~{l.target_words.toLocaleString()} words</p> : null}
-                  </Link>
-                </li>
-              ))}
-            </ol>
-          </div>
         </section>
-      )}
 
-      {/* Languages */}
-      <section id="languages" className="mx-auto max-w-6xl px-4 pb-20 sm:px-6">
-        <h2 className="text-2xl font-extrabold tracking-tight text-ink">Languages</h2>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {languages.map((l) => {
-            const c = color(l.accent);
-            const body = (
-              <>
-                <div className="flex items-center justify-between">
-                  <span className="text-3xl">{l.flag}</span>
-                  {l.is_active ? (
-                    <ArrowRight className="size-5 text-slate-300 transition group-hover:translate-x-0.5 group-hover:text-slate-600" />
-                  ) : (
-                    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-bold text-slate-500">Coming soon</span>
-                  )}
-                </div>
-                <p className="mt-4 text-lg font-extrabold text-ink">
-                  {l.name} <span className={cn("ml-1 text-base font-bold", c.text)}>{l.native_name}</span>
-                </p>
-                {l.tagline && <p className="mt-1 text-sm leading-relaxed text-slate-500">{l.tagline}</p>}
-              </>
-            );
-            return l.is_active ? (
-              <Link key={l.code} href={`/${l.code}`} className={cn("surface group p-5 ring-2 transition hover:shadow-lift", c.ring)}>
-                {body}
-              </Link>
-            ) : (
-              <div key={l.code} className="surface p-5 opacity-70">
-                {body}
-              </div>
-            );
-          })}
-        </div>
-      </section>
-
-      <footer className="border-t border-slate-200/70">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-8 text-sm text-slate-500 sm:px-6">
-          <Logo />
-          <p>Study a little every day. 조금씩 매일.</p>
-        </div>
-      </footer>
+        <Goodbye
+          title="See you tomorrow"
+          showTitle
+          letterClassName="text-5xl sm:text-7xl"
+          letters={friends.map(({ l, f }, i) => ({
+            text: f.bye,
+            meaning: f.byeMeaning,
+            locale: l.tts_locale,
+            paint: ["text-lemon", "text-candy", "text-ink", "text-cream"][i % 4],
+            rotate: [-6, 4, -3, 6][i % 4],
+          }))}
+          line="A little every day is all it takes."
+          cta={cta}
+        />
+      </LandingPage>
     </div>
   );
 }

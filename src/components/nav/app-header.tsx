@@ -2,7 +2,7 @@
 
 import { useLanguage } from "../language-context";
 
-import { BarChart3, BookOpen, Check, ChevronDown, GraduationCap, Home, Languages, Layers, Swords } from "lucide-react";
+import { BarChart3, BookOpen, Check, ChevronDown, GraduationCap, Home, Languages, Layers, Swords, Trophy } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -21,6 +21,7 @@ export function navItems(lang: Language) {
     { href: `${base}/practice`, label: "Practice", icon: Swords },
     ...(lang.script_name ? [{ href: `${base}/alphabet`, label: lang.script_name, icon: BookOpen }] : []),
     { href: `${base}/progress`, label: "Progress", icon: BarChart3 },
+    { href: `${base}/leaderboard`, label: "Ranks", icon: Trophy },
   ];
 }
 
@@ -43,16 +44,16 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className="inline-flex h-10 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3 text-sm font-semibold text-slate-700 transition hover:border-slate-300"
+        className="inline-flex h-10 items-center gap-1.5 rounded-full bg-cream px-3 text-sm font-bold text-ink transition hover:bg-card"
         aria-expanded={open}
         aria-label="Change language"
       >
-        <span className="text-base leading-none">{current.flag ?? <Languages className="size-4" />}</span>
-        <span className="hidden sm:inline">{current.name}</span>
-        <ChevronDown className="size-4 text-slate-400" />
+        <span className="font-display text-lg leading-none">{Array.from(current.native_name)[0] ?? <Languages className="size-4" />}</span>
+        <span className="hidden sm:inline lg:hidden xl:inline">{current.name}</span>
+        <ChevronDown className="size-4" strokeWidth={2.5} />
       </button>
       {open && (
-        <div className="absolute left-0 top-12 z-50 w-64 rounded-2xl border border-slate-200 bg-white p-1.5 shadow-lift animate-fade-up">
+        <div className="absolute left-0 top-12 z-50 w-64 rounded-3xl bg-card p-2 text-ink shadow-lift animate-fade-up">
           <p className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-wider text-slate-400">I&apos;m learning</p>
           {languages.map((l) =>
             l.is_active ? (
@@ -62,7 +63,7 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
                 onClick={() => setOpen(false)}
                 className="flex items-center gap-3 rounded-xl px-3 py-2.5 hover:bg-slate-50"
               >
-                <span className="text-xl">{l.flag}</span>
+                <span className="font-display grid size-9 place-items-center rounded-xl bg-candy text-lg leading-none">{Array.from(l.native_name)[0]}</span>
                 <span className="flex-1">
                   <span className="block text-sm font-semibold text-slate-800">{l.name}</span>
                   <span className="font-kr block text-xs text-slate-500">{l.native_name}</span>
@@ -71,7 +72,7 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
               </Link>
             ) : (
               <div key={l.code} className="flex cursor-not-allowed items-center gap-3 rounded-xl px-3 py-2.5 opacity-60">
-                <span className="text-xl grayscale">{l.flag}</span>
+                <span className="font-display grid size-9 place-items-center rounded-xl bg-slate-200 text-lg leading-none">{Array.from(l.native_name)[0]}</span>
                 <span className="flex-1">
                   <span className="block text-sm font-semibold text-slate-700">{l.name}</span>
                   <span className="block text-xs text-slate-400">{l.native_name}</span>
@@ -80,6 +81,9 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
               </div>
             ),
           )}
+          <Link href="/#languages" onClick={() => setOpen(false)} className="mt-1 block rounded-xl px-3 py-2.5 text-sm font-semibold text-brand-600 hover:bg-slate-50">
+            About Flashy and its languages
+          </Link>
         </div>
       )}
     </div>
@@ -91,11 +95,11 @@ export function AppHeader({ languages }: { languages: Language[] }) {
   const pathname = usePathname();
   const items = navItems(language);
   return (
-    <header className="sticky top-0 z-40 border-b border-slate-200/60 bg-canvas/80 backdrop-blur-xl">
-      <div className="mx-auto flex h-16 max-w-6xl items-center gap-3 px-4 sm:px-6">
-        <Logo href={`/${language.code}`} />
+    <header className="sticky top-0 z-40 px-3 pt-3 sm:px-5">
+      <div className="mx-auto flex h-16 max-w-[69rem] items-center gap-3 rounded-[1.5rem] bg-tomato pl-4 pr-3 text-cream shadow-lift sm:pl-5">
+        <Logo href={`/${language.code}`} className="[&>span:last-child]:max-sm:hidden" />
         <LanguageSwitcher current={language} languages={languages} />
-        <nav className="ml-2 hidden items-center gap-0.5 lg:flex" aria-label="Main">
+        <nav className="font-display hidden items-center text-lg uppercase leading-none lg:flex xl:gap-1 xl:text-xl" aria-label="Main">
           {items.map((it) => {
             const active = isActive(pathname, it.href, it.exact);
             return (
@@ -103,8 +107,8 @@ export function AppHeader({ languages }: { languages: Language[] }) {
                 key={it.href}
                 href={it.href}
                 className={cn(
-                  "rounded-xl px-3 py-2 text-sm font-semibold transition",
-                  active ? "bg-white text-brand-700 shadow-soft" : "text-slate-500 hover:text-slate-900",
+                  "rounded-full px-2 py-2.5 transition xl:px-2.5",
+                  active ? "bg-cream text-ink" : "text-cream hover:text-ink",
                 )}
               >
                 {it.label}
@@ -127,10 +131,10 @@ export function MobileNav() {
   const items = navItems(language).filter((i) => i.label !== language.script_name);
   return (
     <nav
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-slate-200/70 bg-white/90 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl lg:hidden"
+      className="fixed inset-x-3 bottom-[max(env(safe-area-inset-bottom),0.75rem)] z-40 mx-auto max-w-md rounded-[1.75rem] bg-ink shadow-lift lg:hidden"
       aria-label="Main"
     >
-      <div className="mx-auto grid max-w-lg grid-cols-5">
+      <div className="grid grid-cols-6 px-1.5">
         {items.map((it) => {
           const active = isActive(pathname, it.href, it.exact);
           const Icon = it.icon;
@@ -140,10 +144,10 @@ export function MobileNav() {
               href={it.href}
               className={cn(
                 "flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold transition",
-                active ? "text-brand-600" : "text-slate-400",
+                active ? "text-lemon" : "text-cream/80 hover:text-cream",
               )}
             >
-              <span className={cn("grid h-7 w-12 place-items-center rounded-full transition", active && "bg-brand-50")}>
+              <span className={cn("grid h-7 w-12 place-items-center rounded-full transition max-[380px]:w-10", active && "bg-lemon text-ink")}>
                 <Icon className="size-5" />
               </span>
               {it.label}

@@ -103,7 +103,7 @@ export function LoginForm() {
 
   return (
     <div className="surface p-6 sm:p-8">
-      <div role="tablist" className="mb-6 grid grid-cols-3 gap-1 rounded-xl bg-slate-100 p-1">
+      <div role="tablist" className="mb-6 grid grid-cols-3 gap-1 rounded-full bg-slate-100 p-1">
         {(
           [
             ["signin", "Sign in"],
@@ -121,8 +121,8 @@ export function LoginForm() {
               setError(null);
             }}
             className={cn(
-              "rounded-lg py-2 text-xs font-semibold transition sm:text-sm",
-              mode === m ? "bg-white text-ink shadow-sm" : "text-slate-500 hover:text-slate-800",
+              "rounded-full py-2.5 text-xs font-bold transition sm:text-sm",
+              mode === m ? "bg-ink text-cream" : "text-slate-600 hover:text-ink",
             )}
           >
             {label}
@@ -139,7 +139,7 @@ export function LoginForm() {
             autoComplete="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="mt-1 h-11 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-sm outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
+            className="mt-1 h-11 w-full rounded-xl border border-slate-200 bg-card px-3.5 text-sm outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
             placeholder="you@example.com"
           />
         </label>
@@ -153,12 +153,12 @@ export function LoginForm() {
               autoComplete={mode === "signin" ? "current-password" : "new-password"}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
-              className="mt-1 h-11 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-sm outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
+              className="mt-1 h-11 w-full rounded-xl border border-slate-200 bg-card px-3.5 text-sm outline-none transition focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
               placeholder={mode === "signup" ? "At least 6 characters" : "••••••••"}
             />
           </label>
         )}
-        {error && <p className="rounded-xl bg-rose-50 px-3.5 py-2.5 text-sm text-rose-700">{error}</p>}
+        {error && <p className="rounded-2xl bg-pop-rose/30 px-3.5 py-2.5 text-sm font-medium text-ink">{error}</p>}
         <Button type="submit" size="lg" className="w-full" disabled={busy}>
           {busy && <Loader2 className="size-4 animate-spin" />}
           {mode === "signin" ? "Sign in" : mode === "signup" ? "Create account" : "Send me a link"}

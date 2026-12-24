@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowLeftRight, CheckCircle2, Eye, EyeOff, PartyPopper, Sparkles, Undo2 } from "lucide-react";
+import { ArrowLeftRight, CheckCircle2, Eye, EyeOff, Sparkles, Undo2 } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -16,6 +16,7 @@ import type { Card, Level, Topic } from "@/lib/types";
 import { useNow } from "@/lib/use-now";
 import { cn, dayKey, formatInterval, scopeQuery, shuffle } from "@/lib/utils";
 import { useLanguage } from "../language-context";
+import { MoonRabbit } from "../art/illustrations";
 import { SessionSkeleton, SessionTopBar } from "../session-ui";
 import { buttonVariants } from "../ui/button";
 import { Kbd } from "../ui/primitives";
@@ -44,10 +45,10 @@ interface HistoryEntry extends ReviewResult {
 type Phase = "loading" | "empty" | "studying" | "done" | "error";
 
 const RATING_STYLE: Record<RatingValue, string> = {
-  1: "bg-rose-50 text-rose-700 ring-rose-200 hover:bg-rose-100",
-  2: "bg-amber-50 text-amber-700 ring-amber-200 hover:bg-amber-100",
-  3: "bg-emerald-50 text-emerald-700 ring-emerald-200 hover:bg-emerald-100",
-  4: "bg-sky-50 text-sky-700 ring-sky-200 hover:bg-sky-100",
+  1: "bg-pop-rose hover:brightness-95",
+  2: "bg-lemon hover:brightness-95",
+  3: "bg-leaf hover:brightness-95",
+  4: "bg-pop-sky hover:brightness-95",
 };
 
 let uidCounter = 0;
@@ -245,6 +246,8 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
           });
           await store.bumpActivity(lang, dayKey(now), { reviews: 1, new_cards: wasNew ? 1 : 0, xp });
           setHistory((h) => h.map((e) => (e.uid === entryUid ? { ...e, logId } : e)));
+          // The summary is already on screen by now; let it count this last review.
+          if (rest.length === 0) notifyChange();
         } catch (e) {
           toast.error(`Couldn't save your review: ${(e as Error).message}`);
         }
@@ -263,7 +266,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
         setPhase("done");
       }
     },
-    [current, revealed, scheduler, states, queue, store, lang, cram],
+    [current, revealed, scheduler, states, queue, store, lang, cram, notifyChange],
   );
 
   const undo = useCallback(async () => {
@@ -390,10 +393,8 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
       <>
         <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={1} total={1} />
         <div className="mx-auto flex max-w-md flex-1 flex-col items-center px-4 pt-20 text-center">
-          <div className="grid size-20 place-items-center rounded-3xl bg-emerald-50 text-emerald-600 animate-pop">
-            <PartyPopper className="size-9" />
-          </div>
-          <h1 className="mt-5 text-2xl font-extrabold text-ink">All caught up!</h1>
+          <MoonRabbit className="w-40 animate-pop" />
+          <h1 className="mt-5 font-display uppercase text-ink text-4xl leading-none sm:text-5xl">All caught up!</h1>
           <p className="mt-2 text-sm leading-relaxed text-slate-500">
             {nextDueAt && now ? `Your next review is in ${formatInterval(Math.max(0, nextDueAt - now.getTime()))}. ` : ""}
             Resting between reviews is part of the method — spacing is what makes memories last.
@@ -443,11 +444,11 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
       <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={completed} total={completed + queue.length} right={topBarRight} />
       <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-40 pt-4">
         <div className="mb-3 flex items-center justify-center gap-3 text-xs font-bold tabular-nums">
-          <span className={cn("rounded-full px-2.5 py-1", current.kind === "new" ? "bg-sky-100 text-sky-700" : "text-sky-600")}>{counts.new} new</span>
-          <span className={cn("rounded-full px-2.5 py-1", current.kind === "learning" ? "bg-amber-100 text-amber-700" : "text-amber-600")}>
+          <span className={cn("rounded-full px-2.5 py-1", current.kind === "new" ? "bg-pop-sky text-ink" : "text-slate-600")}>{counts.new} new</span>
+          <span className={cn("rounded-full px-2.5 py-1", current.kind === "learning" ? "bg-lemon text-ink" : "text-slate-600")}>
             {counts.learning} learning
           </span>
-          <span className={cn("rounded-full px-2.5 py-1", current.kind === "review" ? "bg-emerald-100 text-emerald-700" : "text-emerald-600")}>
+          <span className={cn("rounded-full px-2.5 py-1", current.kind === "review" ? "bg-leaf text-ink" : "text-slate-600")}>
             {counts.review} review
           </span>
         </div>
@@ -486,7 +487,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
               onClick={reveal}
               className={buttonVariants({ size: "xl", className: "w-full" })}
             >
-              Show answer <Kbd className="ml-1 border-white/30 bg-white/10 text-white/80">Space</Kbd>
+              Show answer <Kbd className="ml-1 border-white/40 bg-transparent text-white">Space</Kbd>
             </button>
           ) : (
             <div className="grid grid-cols-4 gap-2">
@@ -495,10 +496,10 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
                   key={r.value}
                   type="button"
                   onClick={() => rate(r.value)}
-                  className={cn("flex flex-col items-center rounded-2xl py-2.5 ring-1 transition active:scale-95", RATING_STYLE[r.value])}
+                  className={cn("flex flex-col items-center rounded-3xl py-2.5 text-ink transition active:scale-95", RATING_STYLE[r.value])}
                 >
                   <span className="text-sm font-bold">{r.label}</span>
-                  <span className="text-[11px] font-semibold opacity-70">{intervals ? formatInterval(intervals[r.value]) : "…"}</span>
+                  <span className="text-[11px] font-semibold">{intervals ? formatInterval(intervals[r.value]) : "…"}</span>
                   <Kbd className="mt-1 hidden sm:inline-flex">{r.value}</Kbd>
                 </button>
               ))}
@@ -507,8 +508,8 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
 
           <div className="mt-3 flex items-center justify-between gap-3">
             {last ? (
-              <div className="flex min-w-0 flex-1 items-center gap-2 rounded-2xl bg-white px-3 py-2 ring-1 ring-slate-200/70">
-                <CheckCircle2 className={cn("size-4 shrink-0", last.rating === 1 ? "text-rose-400" : "text-emerald-500")} />
+              <div className="flex min-w-0 flex-1 items-center gap-2 rounded-full bg-card px-4 py-2">
+                <CheckCircle2 className={cn("size-4 shrink-0", last.rating === 1 ? "text-tomato" : "text-leaf")} />
                 <span className="font-kr truncate text-sm font-bold text-ink">{last.card.term}</span>
                 <span className="truncate text-xs text-slate-400">{last.card.meaning}</span>
                 <span className="ml-auto shrink-0 text-[11px] font-semibold text-slate-400">Done {completed}</span>
@@ -525,7 +526,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
               <button
                 type="button"
                 onClick={undo}
-                className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-2xl bg-pink-50 px-3.5 text-sm font-semibold text-pink-600 ring-1 ring-pink-200 transition hover:bg-pink-100"
+                className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full bg-candy px-4 text-sm font-bold text-ink transition hover:brightness-95"
               >
                 <Undo2 className="size-4" /> Undo
               </button>

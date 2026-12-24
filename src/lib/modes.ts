@@ -101,5 +101,5 @@ export const TIPS = [
   { title: "Mix it up", body: "Switching between topics and modes (interleaving) feels harder but leads to better long-term retention than blocks of one thing." },
   { title: "Use the mnemonic", body: "A vivid, silly image tied to the sound of a word can cut learning time dramatically. Make your own if ours doesn't click." },
   { title: "Sleep on it", body: "Memories consolidate during sleep. A short review before bed and another in the morning is a powerful combo." },
-  { title: "Read Hangul, not romanization", body: "Romanization is a crutch. Hide it in Settings once you can read Hangul — your reading speed will jump." },
+  { title: "Read the script, not romanization", body: "Romanization is a crutch. Hide it in Settings once you know the letters, and your reading speed will jump." },
 ];

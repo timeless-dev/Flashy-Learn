@@ -1,8 +1,9 @@
 "use client";
 
-import { BookCheck, Brain, CalendarDays, Flame, Layers, Sparkles, Target, Trophy } from "lucide-react";
+import { BookCheck, Brain, CalendarDays, Flame, Layers, Target, Trophy } from "lucide-react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { Persimmon } from "@/components/art/illustrations";
 import { useActivity, useLogs, useSrsStates } from "@/lib/progress/hooks";
 import { useProgress } from "@/lib/progress/provider";
 import { byDay, computeStreak, dueCount, emptyMastery, forecast, items, masteryBy, overallMastery, retention } from "@/lib/progress/stats";
@@ -52,7 +53,7 @@ function Heatmap({ now, goal }: { now: Date; goal: number }) {
   return (
     <div className="surface p-5">
       <div className="flex flex-wrap items-baseline justify-between gap-2">
-        <h3 className="text-sm font-bold text-ink">Study activity</h3>
+        <h3 className="font-display uppercase text-ink text-2xl leading-none">Study activity</h3>
         <p className="text-xs text-slate-500" aria-live="polite">
           {hover
             ? `${new Date(hover.day).toLocaleDateString(undefined, { weekday: "short", month: "short", day: "numeric" })}: ${hover.n} items`
@@ -95,7 +96,7 @@ function Forecast({ counts, now }: { counts: number[]; now: Date }) {
   return (
     <div className="surface p-5">
       <div className="flex items-baseline justify-between gap-2">
-        <h3 className="text-sm font-bold text-ink">Reviews coming up</h3>
+        <h3 className="font-display uppercase text-ink text-2xl leading-none">Reviews coming up</h3>
         <p className="text-xs text-slate-500">
           {hover !== null ? `${label(hover)}: ${counts[hover]} reviews` : `${counts.reduce((a, b) => a + b, 0)} in the next 7 days`}
         </p>
@@ -223,8 +224,8 @@ export function ProgressView({
 
       {data.overall.seen === 0 && (
         <div className="surface flex flex-col items-center gap-3 p-8 text-center">
-          <Sparkles className="size-8 text-brand-500" />
-          <p className="text-lg font-bold text-ink">Your progress will appear here</p>
+          <Persimmon className="w-28" />
+          <p className="font-display text-4xl uppercase leading-none text-ink">Your progress will appear here</p>
           <p className="max-w-md text-sm text-slate-500">Study a few flashcards and you&apos;ll see your memory grow — mastery, retention and an activity map.</p>
           <Link href={`/${lang}/study`} className={buttonVariants()}>
             Start learning
@@ -238,7 +239,7 @@ export function ProgressView({
       </div>
 
       {!user && (
-        <p className="flex items-center gap-2 rounded-2xl bg-sky-50 px-4 py-3 text-sm text-sky-800">
+        <p className="flex items-center gap-2 rounded-2xl bg-pop-sky px-4 py-3 text-sm font-medium text-ink">
           <CalendarDays className="size-4 shrink-0" /> Progress is saved in this browser. Sign in to keep it safe and sync across devices.
         </p>
       )}
@@ -291,7 +292,7 @@ export function ProgressView({
         </section>
       )}
 
-      <div className="flex flex-wrap items-center gap-3 rounded-2xl bg-white p-4 text-sm text-slate-600 ring-1 ring-slate-200/70">
+      <div className="flex flex-wrap items-center gap-3 rounded-2xl bg-card p-4 text-sm text-slate-600 ring-1 ring-slate-200/70">
         <Target className="size-4 text-brand-600" />
         <span>
           {data.due > 0 ? `${data.due} cards are due now.` : "Nothing is due right now."} Daily goal: {settings.dailyGoal} items · {settings.newPerDay} new cards/day.

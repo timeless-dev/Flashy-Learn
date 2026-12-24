@@ -31,15 +31,15 @@ export function AccountButton({ compact = false }: { compact?: boolean }) {
         <Link
           href="/settings"
           aria-label="Settings"
-          className="grid size-10 place-items-center rounded-xl text-slate-500 transition hover:bg-slate-100 hover:text-slate-800"
+          className="grid size-10 place-items-center rounded-full text-cream transition hover:bg-cream hover:text-ink"
         >
-          <Settings className="size-[18px]" />
+          <Settings className="size-5" strokeWidth={2.25} />
         </Link>
         {isSupabaseConfigured && (
           <Link
             href={`/login?next=${encodeURIComponent(pathname)}`}
             className={cn(
-              "inline-flex h-10 items-center gap-2 rounded-xl bg-ink px-3.5 text-sm font-semibold text-white transition hover:bg-slate-800",
+              "inline-flex h-10 items-center gap-2 rounded-full bg-ink px-4 text-sm font-bold text-cream transition hover:bg-slate-700",
               compact && "px-3",
             )}
           >
@@ -57,14 +57,14 @@ export function AccountButton({ compact = false }: { compact?: boolean }) {
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className="grid size-10 place-items-center rounded-full bg-gradient-to-br from-brand-500 to-fuchsia-500 text-sm font-bold text-white shadow-soft"
+        className="grid size-10 place-items-center rounded-full bg-ink text-sm font-bold text-cream"
         aria-label="Account menu"
         aria-expanded={open}
       >
         {initial}
       </button>
       {open && (
-        <div className="absolute right-0 top-12 z-50 w-60 overflow-hidden rounded-2xl border border-slate-200 bg-white p-1.5 shadow-lift animate-fade-up">
+        <div className="absolute right-0 top-12 z-50 w-60 overflow-hidden rounded-3xl bg-card p-2 text-ink shadow-lift animate-fade-up">
           <div className="flex items-center gap-2 px-3 py-2.5">
             <UserRound className="size-4 text-slate-400" />
             <span className="truncate text-sm font-medium text-slate-700">{user.email}</span>
@@ -83,7 +83,7 @@ export function AccountButton({ compact = false }: { compact?: boolean }) {
               setOpen(false);
               signOut();
             }}
-            className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-sm text-rose-600 hover:bg-rose-50"
+            className="flex w-full items-center gap-2 rounded-xl px-3 py-2 text-left text-sm text-poppy hover:bg-pop-rose/20"
           >
             <LogOut className="size-4" /> Sign out
           </button>

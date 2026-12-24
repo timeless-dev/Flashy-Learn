@@ -9,6 +9,7 @@ import type { Card, Level, Topic } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
 import { ExampleSentence, JamoBreakdown } from "../card-bits";
+import { buttonVariants } from "../ui/button";
 import { Badge } from "../ui/primitives";
 
 const STATUS_STYLE: Record<CardStatus, { label: string; dot: string }> = {
@@ -19,6 +20,9 @@ const STATUS_STYLE: Record<CardStatus, { label: string; dot: string }> = {
 };
 
 type Filter = "all" | "new" | "learning" | "learned";
+
+/** Rows shown at first and added by each "Show more": a level can hold more than 1,000 words. */
+const STEP = 100;
 
 export function WordList({
   lang,
@@ -37,6 +41,7 @@ export function WordList({
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<Filter>("all");
   const [open, setOpen] = useState<string | null>(null);
+  const [shown, setShown] = useState(STEP);
 
   const levelBySlug = useMemo(() => new Map(levels.map((l) => [l.slug, l])), [levels]);
   const topicBySlug = useMemo(() => new Map(topics.map((t) => [t.slug, t])), [topics]);
@@ -76,9 +81,12 @@ export function WordList({
           <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-slate-400" />
           <input
             value={query}
-            onChange={(e) => setQuery(e.target.value)}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setShown(STEP);
+            }}
             placeholder="Search words, meanings, romanization…"
-            className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 pl-9 pr-3 text-sm outline-none transition focus:border-brand-300 focus:bg-white focus:ring-4 focus:ring-brand-100"
+            className="h-10 w-full rounded-full border border-slate-200 bg-slate-50 pl-9 pr-3 text-sm outline-none transition focus:border-brand-300 focus:bg-card focus:ring-4 focus:ring-brand-100"
           />
         </label>
         <div className="flex gap-1 overflow-x-auto scrollbar-none">
@@ -86,10 +94,13 @@ export function WordList({
             <button
               key={f}
               type="button"
-              onClick={() => setFilter(f)}
+              onClick={() => {
+                setFilter(f);
+                setShown(STEP);
+              }}
               className={cn(
-                "h-9 shrink-0 rounded-xl px-3 text-xs font-semibold capitalize transition",
-                filter === f ? "bg-ink text-white" : "bg-slate-100 text-slate-600 hover:bg-slate-200",
+                "h-9 shrink-0 rounded-full px-3.5 text-xs font-bold capitalize transition",
+                filter === f ? "bg-ink text-cream" : "bg-slate-100 text-slate-600 hover:bg-slate-200",
               )}
             >
               {f} <span className="opacity-60">{counts[f]}</span>
@@ -102,7 +113,7 @@ export function WordList({
         <p className="p-10 text-center text-sm text-slate-400">No words match.</p>
       ) : (
         <ul className="divide-y divide-slate-100">
-          {rows.map(({ card, status }) => {
+          {rows.slice(0, shown).map(({ card, status }) => {
             const isOpen = open === card.id;
             const level = card.level_slug ? levelBySlug.get(card.level_slug) : undefined;
             const lc = levelColor(level?.sort_order);
@@ -123,8 +134,8 @@ export function WordList({
                     <p className="truncate text-sm text-slate-600 sm:ml-auto sm:max-w-[45%] sm:text-right">{card.meaning}</p>
                   </div>
                   <div className="hidden shrink-0 items-center gap-1 md:flex">
-                    {card.type !== "word" && <Badge className="bg-violet-50 text-violet-700">{card.type}</Badge>}
-                    {showLevel && level && <Badge className={cn(lc.soft, lc.text)}>{level.name}</Badge>}
+                    {card.type !== "word" && <Badge className="bg-pop-violet text-ink">{card.type}</Badge>}
+                    {showLevel && level && <Badge className={lc.pop}>{level.name}</Badge>}
                     {!showLevel &&
                       card.topic_slugs.slice(0, 2).map((t) => (
                         <span key={t} title={topicBySlug.get(t)?.name} className="text-base">
@@ -154,12 +165,12 @@ export function WordList({
                         </p>
                       )}
                       {card.mnemonic && (
-                        <p className="flex gap-2 rounded-xl bg-amber-50 p-2.5 text-amber-900">
+                        <p className="flex gap-2 rounded-xl bg-lemon/50 p-2.5 text-ink">
                           <Lightbulb className="mt-0.5 size-4 shrink-0" /> {card.mnemonic}
                         </p>
                       )}
                       {card.notes && (
-                        <p className="flex gap-2 rounded-xl bg-white p-2.5 text-slate-600">
+                        <p className="flex gap-2 rounded-xl bg-card p-2.5 text-slate-600">
                           <StickyNote className="mt-0.5 size-4 shrink-0 text-slate-400" /> {card.notes}
                         </p>
                       )}
@@ -170,6 +181,24 @@ export function WordList({
             );
           })}
         </ul>
+      )}
+
+      {rows.length > shown && (
+        <div className="flex flex-col items-center gap-3 border-t border-slate-100 p-5 sm:flex-row sm:justify-between">
+          <p className="text-sm text-slate-600">
+            Showing {shown} of {rows.length.toLocaleString("en-US")} words
+          </p>
+          <div className="flex gap-2">
+            <button type="button" onClick={() => setShown((n) => n + STEP)} className={buttonVariants({ size: "sm" })}>
+              Show {Math.min(STEP, rows.length - shown)} more
+            </button>
+            {rows.length - shown > STEP && (
+              <button type="button" onClick={() => setShown(rows.length)} className={buttonVariants({ size: "sm", variant: "outline" })}>
+                Show all
+              </button>
+            )}
+          </div>
+        </div>
       )}
     </div>
   );

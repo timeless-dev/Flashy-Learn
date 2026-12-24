@@ -10,7 +10,7 @@ export default function TopicsPage({ params }: PageProps<"/[lang]/topics">) {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">Topics</h1>
+        <h1 className="font-display uppercase text-ink text-5xl leading-[0.9] sm:text-6xl">Topics</h1>
         <p className="mt-1 max-w-2xl text-sm text-slate-500">
           Themed decks for real-life situations. Learning words in meaningful groups makes them easier to recall — but mix topics in
           reviews so you don&apos;t rely on context alone.
@@ -32,7 +32,7 @@ async function TopicsBody({ params }: Pick<PageProps<"/[lang]/topics">, "params"
   return (
     <div className="space-y-3">
       <p className="text-xs font-semibold text-slate-400">
-        {topics.length} decks · {total} words
+        {topics.length} decks · {total.toLocaleString("en-US")} cards
       </p>
       <TopicsSection lang={lang} topics={topics} />
     </div>

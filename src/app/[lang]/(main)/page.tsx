@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { LevelsSection, TipCard, TodayCard, TopicsSection, WeekStrip } from "@/components/dashboard/dashboard";
 import { ModeGrid } from "@/components/dashboard/mode-grid";
+import { RankedCard } from "@/components/ranked/ranked-card";
 import { DashboardSectionsSkeleton } from "@/components/page-skeletons";
 import { SectionHeader, Skeleton } from "@/components/ui/primitives";
 import { getCardCount, getExams, getLanguage, getLevels, getTopics } from "@/lib/content";
@@ -21,6 +22,9 @@ export default function LanguageHome({ params }: PageProps<"/[lang]">) {
           <TipCard />
         </div>
       </div>
+      <Suspense fallback={<Skeleton className="h-28 rounded-[2rem]" />}>
+        <Ranked params={params} />
+      </Suspense>
       <Suspense fallback={<DashboardSectionsSkeleton />}>
         <Sections params={params} />
       </Suspense>
@@ -33,6 +37,11 @@ async function Today({ params }: { params: Params }) {
   const [language, totalCards] = await Promise.all([getLanguage(lang), getCardCount(lang)]);
   if (!language) notFound();
   return <TodayCard language={language} totalCards={totalCards} />;
+}
+
+async function Ranked({ params }: { params: Params }) {
+  const language = await getLanguage((await params).lang);
+  return language ? <RankedCard language={language} /> : null;
 }
 
 async function Sections({ params }: { params: Params }) {

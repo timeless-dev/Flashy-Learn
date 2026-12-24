@@ -12,7 +12,6 @@ import {
   SkipForward,
   Snail,
   Timer,
-  Trophy,
   Type,
   X,
 } from "lucide-react";
@@ -22,7 +21,7 @@ import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { levelColor } from "@/lib/colors";
-import { parsePaperKey, scorePaper, sectionFor } from "@/lib/mock-papers";
+import { parsePaperKey, questionNumber, scorePaper, sectionFor } from "@/lib/mock-papers";
 import { useProgress } from "@/lib/progress/provider";
 import { speak, stopSpeaking } from "@/lib/tts";
 import type { Exam, Level, MockPaper, Question, QuestionKind, QuestionStats } from "@/lib/types";
@@ -281,65 +280,65 @@ export function ExamSession({
         <SessionTopBar exitHref={`/${lang}/levels`} title={`${examName} practice`} progress={0} total={1} />
         <div className="mx-auto w-full max-w-2xl flex-1 px-4 pb-16 pt-6">
           <div className="text-center">
-            <div className="mx-auto grid size-16 place-items-center rounded-3xl bg-indigo-50 text-indigo-600">
-              <FileCheck2 className="size-8" />
-            </div>
-            <h1 className="mt-4 text-2xl font-extrabold text-ink">{examName} practice</h1>
-            <p className="mx-auto mt-1 max-w-md text-sm text-slate-500">
+            <h1 className="font-display uppercase text-ink text-6xl leading-[0.88] sm:text-8xl">{examName} practice</h1>
+            <p className="mx-auto mt-4 max-w-md text-slate-600">
               Exam-style questions with instant feedback and explanations. Testing yourself is one of the most effective ways to learn.
             </p>
           </div>
 
           {papers.length > 0 && (
             <>
-              <h2 className="mb-2 mt-8 text-xs font-bold uppercase tracking-wider text-slate-400">Full mock test</h2>
+              <h2 className="mb-2 mt-8 font-display uppercase text-ink text-2xl leading-none">Full mock test</h2>
               <div className="grid gap-2 sm:grid-cols-2">
-                {papers.map((p) => (
+                {papers.map((p, i) => (
                   <button
                     key={p.id}
                     type="button"
                     disabled={phase === "loading"}
                     onClick={() => startPaper(p)}
-                    className="group flex items-start gap-3 rounded-2xl border-2 border-slate-200 bg-white p-4 text-left transition hover:border-brand-300 hover:bg-brand-50/40 disabled:opacity-60"
+                    className={cn("flex items-center gap-4 rounded-[1.75rem] p-5 text-left text-ink transition hover:-rotate-1 hover:scale-[1.02] disabled:opacity-60", i % 2 ? "bg-candy" : "bg-tangerine")}
                   >
-                    <span className="grid size-10 shrink-0 place-items-center rounded-xl bg-brand-50 text-brand-600 group-hover:bg-brand-100">
-                      <Trophy className="size-5" />
-                    </span>
+                    <span className="font-display grid size-16 shrink-0 -rotate-6 place-items-center rounded-2xl bg-cream text-5xl leading-none">{p.label.slice(-1)}</span>
                     <span className="min-w-0">
-                      <span className="block text-sm font-bold text-ink">
-                        {p.exam} · {p.label}
+                      <span className="font-display block text-3xl uppercase leading-none">
+                        {p.exam} {p.label}
                       </span>
-                      <span className="block text-xs text-slate-500">
-                        {p.total} questions · {p.minutes} min · scored out of 200
+                      <span className="mt-1.5 block text-sm font-semibold">
+                        {p.total} questions in {p.minutes} minutes
                       </span>
-                      <span className="mt-1 block text-[11px] text-slate-400">
-                        Listening {p.listening} · Reading {p.reading}
+                      <span className="block text-sm">
+                        {p.listening} listening, {p.reading} reading
                       </span>
                     </span>
                   </button>
                 ))}
               </div>
-              <p className="mt-2 text-xs text-slate-400">
-                Same format and timing as the real test. Answers are revealed at the end, with an estimated score and level.
+              <p className="mt-3 text-sm text-slate-500">
+                Same format and timing as the real test. Answers come at the end, with an estimated score out of 200 and your level.
+                {[...new Set(papers.map((p) => p.note).filter(Boolean))].map((note) => (
+                  <span key={note} className="mt-1 block">
+                    {note}
+                  </span>
+                ))}
               </p>
-              <h2 className="mb-2 mt-8 text-xs font-bold uppercase tracking-wider text-slate-400">Or practise by level</h2>
+              <h2 className="mb-2 mt-8 font-display uppercase text-ink text-2xl leading-none">Or practise by level</h2>
             </>
           )}
-          {papers.length === 0 && <h2 className="mb-2 mt-8 text-xs font-bold uppercase tracking-wider text-slate-400">Level</h2>}
+          {papers.length === 0 && <h2 className="mb-2 mt-8 font-display uppercase text-ink text-2xl leading-none">Level</h2>}
           <div className="space-y-3">
             <button
               type="button"
               onClick={() => setLevel(null)}
               className={cn(
-                "w-full rounded-2xl border-2 bg-white px-4 py-3 text-left text-sm font-semibold transition",
-                !level ? "border-brand-400 ring-4 ring-brand-100" : "border-slate-200 hover:border-slate-300",
+                "w-full rounded-3xl border-2 px-5 py-4 text-left text-sm font-bold transition",
+                !level ? "border-ink bg-lemon" : "border-transparent bg-card hover:border-ink/40",
               )}
             >
-              All levels <span className="font-normal text-slate-400">· {levelCount(null)} questions</span>
+              All levels <span className="ml-1 font-medium text-slate-600">{levelCount(null)} questions</span>
             </button>
             {tiers.map(([tier, ls]) => (
               <div key={tier}>
-                <p className="mb-1.5 text-xs font-semibold text-slate-500">{tier}</p>
+                <p className="mb-2 text-sm font-bold text-ink">{tier}</p>
                 <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
                   {ls.map((l) => {
                     const c = levelColor(l.sort_order);
@@ -351,12 +350,17 @@ export function ExamSession({
                         disabled={n === 0}
                         onClick={() => setLevel(l.slug)}
                         className={cn(
-                          "rounded-2xl border-2 bg-white p-3 text-left transition disabled:opacity-40",
-                          level === l.slug ? "border-brand-400 ring-4 ring-brand-100" : "border-slate-200 hover:border-slate-300",
+                          "flex items-center gap-2.5 rounded-3xl border-2 p-2 text-left transition disabled:opacity-40",
+                          level === l.slug ? "border-ink bg-lemon" : "border-transparent bg-card hover:border-ink/40",
                         )}
                       >
-                        <span className={cn("text-sm font-bold", c.text)}>{l.name}</span>
-                        <span className="block text-[11px] text-slate-400">{n} questions</span>
+                        <span className={cn("font-display grid size-12 shrink-0 place-items-center rounded-t-3xl rounded-b-xl pt-1 text-3xl leading-none", c.pop)}>
+                          {l.name.replace(/\D/g, "") || l.sort_order}
+                        </span>
+                        <span>
+                          <span className="block text-sm font-bold text-ink">{l.name}</span>
+                          <span className="block whitespace-nowrap text-xs text-slate-600">{n} questions</span>
+                        </span>
                       </button>
                     );
                   })}
@@ -365,7 +369,7 @@ export function ExamSession({
             ))}
           </div>
 
-          <h2 className="mb-2 mt-8 text-xs font-bold uppercase tracking-wider text-slate-400">Section</h2>
+          <h2 className="mb-2 mt-8 font-display uppercase text-ink text-2xl leading-none">Section</h2>
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-5">
             {KINDS.map((k) => {
               const n = countFor(k.id);
@@ -377,19 +381,19 @@ export function ExamSession({
                   disabled={n === 0}
                   onClick={() => setKind(k.id)}
                   className={cn(
-                    "flex flex-col items-start rounded-2xl border-2 bg-white p-3 text-left transition disabled:opacity-40",
-                    kind === k.id ? "border-brand-400 ring-4 ring-brand-100" : "border-slate-200 hover:border-slate-300",
+                    "flex flex-col items-start rounded-3xl border-2 p-4 text-left transition disabled:opacity-40",
+                    kind === k.id ? "border-ink bg-lemon" : "border-transparent bg-card hover:border-ink/40",
                   )}
                 >
-                  <Icon className="size-4 text-brand-600" />
-                  <span className="mt-1.5 text-sm font-bold text-ink">{k.label}</span>
-                  <span className="text-[11px] text-slate-400">{n} questions</span>
+                  <Icon className="size-6 text-ink" />
+                  <span className="mt-3 text-sm font-bold text-ink">{k.label}</span>
+                  <span className="text-xs text-slate-600">{n} questions</span>
                 </button>
               );
             })}
           </div>
 
-          <h2 className="mb-2 mt-8 text-xs font-bold uppercase tracking-wider text-slate-400">Length</h2>
+          <h2 className="mb-2 mt-8 font-display uppercase text-ink text-2xl leading-none">Length</h2>
           <div className="flex gap-2">
             {[5, 10, 20].map((n) => (
               <button
@@ -397,8 +401,8 @@ export function ExamSession({
                 type="button"
                 onClick={() => setCount(n)}
                 className={cn(
-                  "h-11 flex-1 rounded-2xl border-2 bg-white text-sm font-bold transition",
-                  count === n ? "border-brand-400 text-brand-700 ring-4 ring-brand-100" : "border-slate-200 text-slate-600 hover:border-slate-300",
+                  "h-12 flex-1 rounded-full border-2 text-sm font-bold text-ink transition",
+                  count === n ? "border-ink bg-lemon" : "border-transparent bg-card hover:border-ink/40",
                 )}
               >
                 {n} questions
@@ -449,19 +453,19 @@ export function ExamSession({
                   max={mock.max}
                   size={148}
                   stroke={12}
-                  barClass={mock.level === "Level 2" ? "stroke-emerald-500" : mock.level ? "stroke-amber-400" : "stroke-rose-400"}
+                  barClass={mock.level === mock.topLevel ? "stroke-leaf" : mock.level ? "stroke-tangerine" : "stroke-tomato"}
                 >
-                  <span className="text-4xl font-black text-ink">{mock.total}</span>
+                  <span className="font-display text-5xl leading-none text-ink">{mock.total}</span>
                   <span className="text-xs font-semibold text-slate-400">of {mock.max} points</span>
                 </Ring>
-                <h1 className="mt-5 text-3xl font-extrabold text-ink">
-                  {mock.level ? `${mock.exam} ${mock.level}` : `Not yet ${mock.exam} Level 1`}
+                <h1 className="mt-5 font-display uppercase text-ink text-5xl leading-[0.92] sm:text-6xl">
+                  {mock.level ? `${mock.exam} ${mock.level}` : `Not yet ${mock.exam} ${mock.lowestLevel}`}
                 </h1>
                 <p className="mt-1 max-w-md text-sm text-slate-500">
                   {nextMark
                     ? `${nextMark.min - mock.total} more points for ${nextMark.level} (${nextMark.min}+). `
                     : "You reached the top level this paper can award. "}
-                  Estimated: every item in a section is weighted equally.
+                  Estimated: every item in a section is weighted equally.{mock.note ? ` ${mock.note}` : ""}
                 </p>
               </div>
               <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -475,13 +479,13 @@ export function ExamSession({
           ) : (
           <>
           <div className="flex flex-col items-center text-center">
-            <Ring value={correct} max={answers.length} size={132} stroke={12} barClass={pct >= 80 ? "stroke-emerald-500" : pct >= 60 ? "stroke-amber-400" : "stroke-rose-400"}>
-              <span className="text-4xl font-black text-ink">{pct}%</span>
+            <Ring value={correct} max={answers.length} size={132} stroke={12} barClass={pct >= 80 ? "stroke-leaf" : pct >= 60 ? "stroke-tangerine" : "stroke-tomato"}>
+              <span className="font-display text-5xl leading-none text-ink">{pct}%</span>
               <span className="text-xs font-semibold text-slate-400">
                 {correct}/{answers.length}
               </span>
             </Ring>
-            <h1 className="mt-5 text-3xl font-extrabold text-ink">{pct >= 80 ? "Exam-ready!" : pct >= 60 ? "Getting there!" : "Good practice!"}</h1>
+            <h1 className="mt-5 font-display uppercase text-ink text-5xl leading-[0.92] sm:text-6xl">{pct >= 80 ? "Exam-ready!" : pct >= 60 ? "Getting there!" : "Good practice!"}</h1>
           </div>
           <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
             <StatTile label="Time" value={formatDuration(elapsedAtEnd)} />
@@ -491,22 +495,22 @@ export function ExamSession({
           </div>
           </>
           )}
-          <h2 className="mb-3 mt-8 text-sm font-bold text-ink">Answer review</h2>
+          <h2 className="mb-3 mt-8 font-display uppercase text-ink text-2xl leading-none">Answer review</h2>
           {paper && answers.length < questions.length && (
-            <p className="mb-3 rounded-2xl bg-amber-50 p-3 text-sm text-amber-900">
+            <p className="mb-3 rounded-2xl bg-lemon/50 p-3 text-sm text-ink">
               {questions.length - answers.length} questions were not reached, so they count as unanswered.
             </p>
           )}
           <ul className="space-y-2">
             {answers.map((a, i) => (
-              <li key={a.q.id} className="rounded-2xl bg-white p-4 ring-1 ring-slate-200/70">
+              <li key={a.q.id} className="rounded-3xl bg-card p-4">
                 <div className="flex items-start gap-3">
-                  <span className={cn("grid size-7 shrink-0 place-items-center rounded-full text-white", a.correct ? "bg-emerald-500" : "bg-rose-500")}>
+                  <span className={cn("grid size-7 shrink-0 place-items-center rounded-full text-ink", a.correct ? "bg-leaf" : "bg-pop-rose")}>
                     {a.correct ? <Check className="size-4" /> : <X className="size-4" />}
                   </span>
                   <div className="min-w-0 flex-1 text-sm">
                     <p className="font-semibold text-slate-700">
-                      {paper ? (parsePaperKey(a.q.key)?.number ?? i + 1) : i + 1}.{" "}
+                      {paper ? (questionNumber(a.q.key) ?? i + 1) : i + 1}.{" "}
                       <span className="font-kr">{a.q.passage ?? a.q.prompt ?? a.q.audio_text ?? a.q.instruction}</span>
                     </p>
                     <p className="font-kr mt-1 text-emerald-700">
@@ -554,8 +558,8 @@ export function ExamSession({
   const lvl = levels.find((l) => l.slug === q.level_slug);
   const c = levelColor(lvl?.sort_order);
   const kindInfo = KINDS.find((k) => k.id === q.kind);
-  const itemNo = paper ? (parsePaperKey(q.key)?.number ?? index + 1) : index + 1;
-  const section = paper ? sectionFor(paper.id, itemNo) : null;
+  const itemNo = paper ? (questionNumber(q.key) ?? index + 1) : index + 1;
+  const section = paper ? sectionFor(paper.id, parsePaperKey(q.key)?.number ?? index + 1) : null;
 
   return (
     <>
@@ -587,20 +591,20 @@ export function ExamSession({
           <div className="flex flex-wrap items-center gap-2">
             <span className="text-sm font-bold text-ink">Question {itemNo}</span>
             {section && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-bold text-indigo-700">
+              <span className="inline-flex items-center gap-1 rounded-full bg-ink px-3 py-1 text-xs font-bold text-cream">
                 {section.id === "listening" ? <Headphones className="size-3" /> : <BookOpenText className="size-3" />}
                 <span className="font-kr">{section.native}</span> {section.label}
               </span>
             )}
             {!paper && kindInfo && (
-              <span className="inline-flex items-center gap-1 rounded-full bg-indigo-50 px-2.5 py-0.5 text-[11px] font-bold text-indigo-700">
+              <span className="inline-flex items-center gap-1 rounded-full bg-ink px-3 py-1 text-xs font-bold text-cream">
                 <kindInfo.icon className="size-3" /> {kindInfo.label}
               </span>
             )}
-            {!paper && lvl && <span className={cn("rounded-full px-2.5 py-0.5 text-[11px] font-bold", c.soft, c.text)}>{lvl.tier} · {lvl.name}</span>}
+            {!paper && lvl && <span className={cn("rounded-full px-3 py-1 text-xs font-bold", c.pop)}>{lvl.tier}, {lvl.name}</span>}
           </div>
 
-          <div className="mt-3 rounded-[1.5rem] border border-slate-200 bg-white p-5 shadow-card sm:p-7">
+          <div className="mt-3 rounded-[2rem] bg-card p-5 sm:p-8">
             {q.instruction && (
               <p className="font-kr text-[15px] font-semibold leading-relaxed text-slate-800">
                 ※ {q.instruction}
@@ -611,11 +615,11 @@ export function ExamSession({
             )}
 
             {q.kind === "listening" && (
-              <div className="mt-4 flex items-center gap-3 rounded-2xl bg-pink-50 p-4">
+              <div className="mt-4 flex items-center gap-3 rounded-[1.5rem] bg-candy p-4">
                 <button
                   type="button"
                   onClick={() => playAudio()}
-                  className="grid size-14 place-items-center rounded-full bg-pink-500 text-white shadow-lift transition hover:bg-pink-600 active:scale-95"
+                  className="grid size-14 place-items-center rounded-full bg-ink text-cream transition hover:bg-slate-700 active:scale-95"
                   aria-label="Play audio"
                 >
                   <Play className="size-6 fill-current" />
@@ -623,12 +627,12 @@ export function ExamSession({
                 <button
                   type="button"
                   onClick={() => playAudio(true)}
-                  className="grid size-10 place-items-center rounded-full bg-white text-pink-600 ring-1 ring-pink-200 hover:bg-pink-100"
+                  className="grid size-10 place-items-center rounded-full bg-cream text-ink hover:bg-card"
                   aria-label="Play slowly"
                 >
                   <Snail className="size-4" />
                 </button>
-                <p className="text-sm text-pink-800">{answered ? "Transcript below" : "Listen carefully. You can replay it."}</p>
+                <p className="text-sm font-semibold text-ink">{answered ? "Transcript below" : "Listen carefully. You can replay it."}</p>
               </div>
             )}
 
@@ -640,7 +644,7 @@ export function ExamSession({
             )}
 
             {q.passage && (
-              <div className="mt-4 rounded-2xl border-2 border-slate-200 bg-slate-50/50 p-4">
+              <div className="mt-4 rounded-2xl bg-slate-50 p-5">
                 <p className="font-kr whitespace-pre-line text-[17px] leading-loose text-ink">{q.passage}</p>
                 {(showTranslation || answered) && q.passage_translation && (
                   <p className="mt-2 border-t border-slate-200 pt-2 text-sm text-slate-500">{q.passage_translation}</p>
@@ -668,22 +672,22 @@ export function ExamSession({
                     disabled={answered}
                     onClick={() => choose(i)}
                     className={cn(
-                      "flex items-start gap-3 rounded-2xl border-2 px-4 py-3 text-left transition",
-                      !answered && "border-slate-200 hover:border-indigo-300 hover:bg-indigo-50/40",
-                      answered && isAnswer && "border-emerald-400 bg-emerald-50",
-                      answered && isPicked && !isAnswer && "animate-shake border-rose-400 bg-rose-50",
+                      "flex items-start gap-3 rounded-3xl border-2 px-4 py-3 text-left transition",
+                      !answered && "border-slate-200 hover:border-ink",
+                      answered && isAnswer && "border-leaf bg-pop-emerald/25",
+                      answered && isPicked && !isAnswer && "animate-shake border-tomato bg-pop-rose/25",
                       answered && !isAnswer && !isPicked && "border-slate-100 opacity-60",
                     )}
                   >
-                    <span className={cn("font-kr text-lg leading-6", answered && isAnswer ? "text-emerald-600" : "text-slate-400")}>{CIRCLED[i]}</span>
+                    <span className={cn("font-kr text-lg leading-6", answered && isAnswer ? "text-ink" : "text-slate-500")}>{CIRCLED[i]}</span>
                     <span className="min-w-0 flex-1">
                       <span className="font-kr block text-[16px] font-medium leading-6 text-ink">{opt.text}</span>
                       {(answered || showTranslation) && opt.translation && (
                         <span className="block text-xs text-slate-500">{opt.translation}</span>
                       )}
                     </span>
-                    {answered && isAnswer && <Check className="mt-0.5 size-5 text-emerald-500" />}
-                    {answered && isPicked && !isAnswer && <X className="mt-0.5 size-5 text-rose-500" />}
+                    {answered && isAnswer && <Check className="mt-0.5 size-5 text-ink" />}
+                    {answered && isPicked && !isAnswer && <X className="mt-0.5 size-5 text-ink" />}
                   </button>
                 );
               })}
@@ -694,7 +698,7 @@ export function ExamSession({
             <motion.div
               initial={{ opacity: 0, y: 8 }}
               animate={{ opacity: 1, y: 0 }}
-              className={cn("mt-4 rounded-2xl p-4 text-sm leading-relaxed", picked === q.answer ? "bg-emerald-50 text-emerald-900" : "bg-amber-50 text-amber-900")}
+              className={cn("mt-4 rounded-2xl p-4 text-sm leading-relaxed", picked === q.answer ? "bg-pop-emerald/30 text-ink" : "bg-lemon/50 text-ink")}
             >
               <p className="font-bold">{picked === q.answer ? "Correct! +3 XP" : `The answer is ${CIRCLED[q.answer]}`}</p>
               <p className="mt-1">{q.explanation}</p>
@@ -730,7 +734,7 @@ export function ExamSession({
           ) : answered ? (
             <button type="button" onClick={next} className={buttonVariants({ size: "xl", className: "w-full" })}>
               {index + 1 >= questions.length ? "See results" : "Next question"} <ArrowRight className="size-4" />
-              <Kbd className="ml-1 border-white/30 bg-white/10 text-white/80">Enter</Kbd>
+              <Kbd className="ml-1 border-white/40 bg-transparent text-white">Enter</Kbd>
             </button>
           ) : (
             <p className="py-3 text-center text-xs text-slate-400">

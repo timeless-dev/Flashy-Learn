@@ -34,10 +34,10 @@ export function HangulGuide({ characters }: { characters: ScriptCharacter[] }) {
       <section>
         <div className="mb-4 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <h2 className="text-xl font-bold text-ink">The letters</h2>
+            <h2 className="font-display uppercase text-ink text-3xl leading-none sm:text-4xl">The letters</h2>
             <p className="text-sm text-slate-500">{GROUPS.find((g) => g.kind === group)?.blurb}</p>
           </div>
-          <div className="flex gap-1 overflow-x-auto rounded-2xl bg-slate-100 p-1 scrollbar-none">
+          <div className="flex gap-1 overflow-x-auto rounded-full bg-slate-100 p-1 scrollbar-none">
             {GROUPS.map((g) => (
               <button
                 key={g.kind}
@@ -47,8 +47,8 @@ export function HangulGuide({ characters }: { characters: ScriptCharacter[] }) {
                   setSelected(characters.find((c) => c.kind === g.kind) ?? null);
                 }}
                 className={cn(
-                  "h-9 shrink-0 rounded-xl px-3 text-sm font-semibold transition",
-                  group === g.kind ? "bg-white text-ink shadow-soft" : "text-slate-500 hover:text-slate-800",
+                  "h-10 shrink-0 rounded-full px-4 text-sm font-bold transition",
+                  group === g.kind ? "bg-ink text-cream" : "text-slate-600 hover:text-ink",
                 )}
               >
                 {g.label}
@@ -58,7 +58,7 @@ export function HangulGuide({ characters }: { characters: ScriptCharacter[] }) {
         </div>
 
         <div className="grid gap-4 lg:grid-cols-[1fr_340px]">
-          <div className="grid grid-cols-4 gap-2 sm:grid-cols-5 md:grid-cols-7">
+          <div className="grid grid-cols-4 content-start gap-2 sm:grid-cols-5 md:grid-cols-7">
             {list.map((c) => (
               <button
                 key={c.id}
@@ -68,12 +68,12 @@ export function HangulGuide({ characters }: { characters: ScriptCharacter[] }) {
                   say(c.sample_syllable ?? c.char);
                 }}
                 className={cn(
-                  "group flex aspect-square flex-col items-center justify-center rounded-2xl border-2 bg-white transition hover:-translate-y-0.5",
-                  selected?.id === c.id ? "border-brand-400 shadow-lift" : "border-slate-200/80 shadow-soft hover:border-slate-300",
+                  "group flex aspect-square flex-col items-center justify-center rounded-3xl transition hover:-rotate-3",
+                  selected?.id === c.id ? "-rotate-3 bg-lemon" : "bg-card",
                 )}
               >
                 <span className="font-kr text-3xl font-bold text-ink sm:text-4xl">{c.char}</span>
-                <span className="mt-1 text-[11px] font-semibold text-slate-400">{c.romanization}</span>
+                <span className="mt-1 text-xs font-semibold text-slate-600">{c.romanization}</span>
               </button>
             ))}
           </div>
@@ -85,7 +85,7 @@ export function HangulGuide({ characters }: { characters: ScriptCharacter[] }) {
                 <button
                   type="button"
                   onClick={() => say(selected.sample_syllable ?? selected.char)}
-                  className="grid size-12 place-items-center rounded-2xl bg-pink-50 text-pink-600 ring-1 ring-pink-200 hover:bg-pink-100"
+                  className="grid size-12 place-items-center rounded-full bg-candy text-ink hover:brightness-95"
                   aria-label="Play sound"
                 >
                   <Volume2 className="size-5" />
@@ -98,7 +98,7 @@ export function HangulGuide({ characters }: { characters: ScriptCharacter[] }) {
               {selected.ipa && <p className="font-serif text-sm italic text-slate-400">/{selected.ipa}/</p>}
               {selected.sound_hint && <p className="mt-3 text-sm leading-relaxed text-slate-600">{selected.sound_hint}</p>}
               {selected.mnemonic && (
-                <p className="mt-3 flex gap-2 rounded-2xl bg-amber-50 p-3 text-sm text-amber-900">
+                <p className="mt-3 flex gap-2 rounded-2xl bg-lemon/50 p-3 text-sm text-ink">
                   <Lightbulb className="mt-0.5 size-4 shrink-0" /> {selected.mnemonic}
                 </p>
               )}
@@ -131,22 +131,20 @@ function Intro() {
     { title: "Silent ㅇ", body: "A syllable can't start with a vowel, so a silent ㅇ fills the spot. At the end ㅇ sounds like “ng”.", demo: "아 · 강" },
   ];
   return (
-    <section className="surface relative overflow-hidden p-6 sm:p-8">
-      <div className="bg-grid pointer-events-none absolute inset-0 opacity-50 [mask-image:linear-gradient(to_left,black,transparent_60%)]" />
+    <section className="poster bg-candy p-6 sm:p-10">
       <div className="relative">
-        <p className="text-xs font-bold uppercase tracking-wider text-fuchsia-600">Hangul · 한글</p>
-        <h1 className="mt-1 text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">Read Korean in an afternoon</h1>
-        <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-500">
+        <p className="font-display text-2xl leading-none">한글</p>
+        <h1 className="mt-1 font-display uppercase text-ink text-5xl leading-[0.9] sm:text-6xl">Read Korean in an afternoon</h1>
+        <p className="mt-4 max-w-2xl text-lg font-medium leading-snug">
           Hangul is one of the most logical writing systems in the world. Learn it first — every word after becomes easier to remember
           because you can see how it sounds.
         </p>
         <div className="mt-6 grid gap-3 sm:grid-cols-3">
           {steps.map((s, i) => (
-            <div key={s.title} className="rounded-2xl bg-white/80 p-4 ring-1 ring-slate-200/70 backdrop-blur">
-              <span className="grid size-7 place-items-center rounded-full bg-fuchsia-100 text-xs font-bold text-fuchsia-700">{i + 1}</span>
-              <p className="mt-2 font-bold text-ink">{s.title}</p>
-              <p className="mt-1 text-xs leading-relaxed text-slate-500">{s.body}</p>
-              <p className="font-kr mt-3 text-xl font-bold text-brand-600">{s.demo}</p>
+            <div key={s.title} className={cn("rounded-[1.5rem] p-5", ["-rotate-1 bg-lemon", "rotate-1 bg-cream", "-rotate-1 bg-pop-sky"][i])}>
+              <p className="font-display text-2xl uppercase leading-none">{s.title}</p>
+              <p className="mt-2 text-sm font-medium leading-snug">{s.body}</p>
+              <p className="font-kr mt-4 text-2xl font-black">{s.demo}</p>
             </div>
           ))}
         </div>
@@ -170,7 +168,7 @@ function Picker({
 }) {
   return (
     <div>
-      <p className="mb-1.5 text-xs font-bold uppercase tracking-wider text-slate-400">{label}</p>
+      <p className="mb-2 text-sm font-bold text-ink">{label}</p>
       <div className="flex flex-wrap gap-1">
         {items.map((it) => (
           <button
@@ -180,7 +178,7 @@ function Picker({
             onClick={() => onChange(it)}
             className={cn(
               "font-kr grid h-9 min-w-9 place-items-center rounded-lg px-1.5 text-base font-bold transition",
-              value === it ? `${tone} text-white shadow-soft` : "bg-slate-100 text-slate-600 hover:bg-slate-200",
+              value === it ? `${tone} text-ink` : "bg-slate-100 text-slate-600 hover:bg-slate-200",
             )}
           >
             {it || <span className="font-sans text-[10px]">none</span>}
@@ -205,21 +203,21 @@ function SyllableBuilder() {
     <section className="surface p-6 sm:p-8">
       <div className="flex items-center gap-2">
         <Blocks className="size-5 text-brand-600" />
-        <h2 className="text-xl font-bold text-ink">Syllable builder</h2>
+        <h2 className="font-display uppercase text-ink text-3xl leading-none sm:text-4xl">Syllable builder</h2>
       </div>
       <p className="mt-1 text-sm text-slate-500">
         Combine letters into a block. {vertical ? "Horizontal vowels (ㅗ ㅜ ㅡ…) sit under the consonant." : "Vertical vowels (ㅏ ㅓ ㅣ…) sit to the right of the consonant."}
       </p>
       <div className="mt-6 grid gap-6 lg:grid-cols-[260px_1fr]">
-        <div className="flex flex-col items-center justify-center rounded-3xl bg-gradient-to-br from-brand-50 to-fuchsia-50 p-6">
+        <div className="flex flex-col items-center justify-center rounded-3xl bg-lemon p-6">
           <span className="font-kr text-[7rem] font-black leading-none text-ink">{syllable}</span>
-          <p className="mt-2 text-lg font-bold text-brand-700">{parts ? romanizeSyllable(parts) : ""}</p>
+          <p className="mt-2 font-display text-2xl leading-none">{parts ? romanizeSyllable(parts) : ""}</p>
           <p className="font-kr mt-1 text-sm">
-            <span className="text-brand-600">{initial}</span> + <span className="text-pink-600">{medial}</span>
+            <b>{initial}</b> + <b>{medial}</b>
             {final && (
               <>
                 {" "}
-                + <span className="text-sky-600">{final}</span>
+                + <b>{final}</b>
               </>
             )}
           </p>
@@ -241,9 +239,9 @@ function SyllableBuilder() {
           </div>
         </div>
         <div className="space-y-4">
-          <Picker label="1 · First consonant" items={INITIALS} value={initial} onChange={setInitial} color="bg-brand-600" />
-          <Picker label="2 · Vowel" items={MEDIALS} value={medial} onChange={setMedial} color="bg-pink-500" />
-          <Picker label="3 · Final consonant (batchim)" items={FINALS} value={final} onChange={setFinal} color="bg-sky-500" />
+          <Picker label="First consonant" items={INITIALS} value={initial} onChange={setInitial} color="bg-pop-rose" />
+          <Picker label="Vowel" items={MEDIALS} value={medial} onChange={setMedial} color="bg-leaf" />
+          <Picker label="Final consonant (batchim)" items={FINALS} value={final} onChange={setFinal} color="bg-tangerine" />
         </div>
       </div>
     </section>
@@ -285,7 +283,7 @@ function LetterQuiz({ characters }: { characters: ScriptCharacter[] }) {
 
   return (
     <section className="surface p-6 sm:p-8">
-      <h2 className="text-xl font-bold text-ink">Test yourself</h2>
+      <h2 className="font-display uppercase text-ink text-3xl leading-none sm:text-4xl">Test yourself</h2>
       <p className="mt-1 text-sm text-slate-500">10 quick letters. Say the sound out loud before you choose.</p>
       {!questions ? (
         <Button className="mt-5" onClick={startQuiz} disabled={usable.length < 4}>
@@ -296,7 +294,7 @@ function LetterQuiz({ characters }: { characters: ScriptCharacter[] }) {
           <p className="text-2xl font-extrabold text-ink">
             {score}/{questions.length}
           </p>
-          <p className="text-sm text-slate-500">{score >= 9 ? "You can read Hangul! 🎉" : "Review the tricky ones above and try again."}</p>
+          <p className="text-sm text-slate-500">{score >= 9 ? "You can read Hangul!" : "Review the tricky ones above and try again."}</p>
           <Button variant="outline" onClick={startQuiz}>
             <RotateCcw className="size-4" /> Again
           </Button>
@@ -304,7 +302,7 @@ function LetterQuiz({ characters }: { characters: ScriptCharacter[] }) {
       ) : (
         q && (
           <div className="mt-5 flex flex-col gap-5 sm:flex-row sm:items-center">
-            <div className="grid size-32 shrink-0 place-items-center rounded-3xl bg-slate-50 ring-1 ring-slate-200">
+            <div className="grid size-32 shrink-0 place-items-center rounded-3xl bg-lemon">
               <span className="font-kr text-6xl font-black text-ink">{q.char.char}</span>
             </div>
             <div className="flex-1">
@@ -332,10 +330,10 @@ function LetterQuiz({ characters }: { characters: ScriptCharacter[] }) {
                         }, 900);
                       }}
                       className={cn(
-                        "flex h-12 items-center justify-center gap-1.5 rounded-xl border-2 text-sm font-bold transition",
+                        "flex h-12 items-center justify-center gap-1.5 rounded-full border-2 text-sm font-bold text-ink transition",
                         !picked && "border-slate-200 hover:border-brand-300",
-                        picked && isAns && "border-emerald-400 bg-emerald-50 text-emerald-700",
-                        picked && isPicked && !isAns && "animate-shake border-rose-400 bg-rose-50 text-rose-700",
+                        picked && isAns && "border-leaf bg-pop-emerald/30",
+                        picked && isPicked && !isAns && "animate-shake border-tomato bg-pop-rose/30",
                         picked && !isAns && !isPicked && "border-slate-100 opacity-50",
                       )}
                     >

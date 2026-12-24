@@ -19,12 +19,12 @@ export function SessionTopBar({
   right?: React.ReactNode;
 }) {
   return (
-    <header className="sticky top-0 z-30 bg-canvas/85 backdrop-blur-xl">
+    <header className="sticky top-0 z-30 bg-canvas/90 backdrop-blur-xl">
       <div className="mx-auto flex h-16 max-w-3xl items-center gap-3 px-4">
         <Link
           href={exitHref}
           aria-label="Exit session"
-          className="grid size-10 shrink-0 place-items-center rounded-xl text-slate-400 transition hover:bg-slate-100 hover:text-slate-700"
+          className="grid size-10 shrink-0 place-items-center rounded-full bg-ink text-cream transition hover:bg-slate-700"
         >
           <X className="size-5" />
         </Link>
@@ -35,7 +35,7 @@ export function SessionTopBar({
               {Math.min(progress, total)}/{total}
             </p>
           </div>
-          <ProgressBar value={progress} max={Math.max(1, total)} className="h-2.5" barClassName="bg-gradient-to-r from-brand-500 to-fuchsia-500" />
+          <ProgressBar value={progress} max={Math.max(1, total)} className="h-3 bg-slate-200" barClassName="bg-tomato" />
         </div>
         {right && <div className="flex shrink-0 items-center gap-1">{right}</div>}
       </div>
@@ -57,12 +57,12 @@ export function StatTile({
   icon?: React.ReactNode;
 }) {
   return (
-    <div className={cn("rounded-2xl bg-white p-4 ring-1 ring-slate-200/70", className)}>
+    <div className={cn("rounded-3xl bg-card p-4", className)}>
       <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-500">
         {icon}
         {label}
       </div>
-      <div className="mt-1 text-2xl font-extrabold tabular-nums text-ink">{value}</div>
+      <div className="font-display mt-2 text-left text-4xl leading-none tabular-nums text-ink">{value}</div>
       {sub && <div className="mt-0.5 text-xs text-slate-400">{sub}</div>}
     </div>
   );
@@ -71,7 +71,7 @@ export function StatTile({
 export function SessionSkeleton() {
   return (
     <div className="mx-auto w-full max-w-xl flex-1 px-4 pt-24">
-      <div className="h-[420px] animate-pulse rounded-[2rem] bg-white shadow-card" />
+      <div className="h-[420px] animate-pulse rounded-[2rem] bg-card shadow-card" />
       <div className="mt-6 grid grid-cols-4 gap-2">
         {[0, 1, 2, 3].map((i) => (
           <div key={i} className="h-14 animate-pulse rounded-2xl bg-slate-200/60" />

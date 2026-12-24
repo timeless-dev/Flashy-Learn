@@ -29,9 +29,9 @@ export function AudioButton({
   const [playing, setPlaying] = useState(false);
 
   const sizes = {
-    sm: "h-8 min-w-8 rounded-lg text-xs [&_svg]:size-4",
-    md: "h-10 min-w-10 rounded-xl text-sm [&_svg]:size-[18px]",
-    lg: "h-14 min-w-14 rounded-2xl text-base [&_svg]:size-6",
+    sm: "h-8 min-w-8 rounded-full text-xs [&_svg]:size-4",
+    md: "h-10 min-w-10 rounded-full text-sm [&_svg]:size-[18px]",
+    lg: "h-14 min-w-14 rounded-full text-base [&_svg]:size-6",
   };
 
   return (
@@ -50,8 +50,8 @@ export function AudioButton({
         window.setTimeout(() => setPlaying(false), 4000);
       }}
       className={cn(
-        "inline-flex items-center justify-center gap-1.5 border border-pink-200 bg-pink-50 px-2.5 font-semibold text-pink-600 transition hover:bg-pink-100 active:scale-95",
-        playing && "ring-4 ring-pink-200/70",
+        "inline-flex items-center justify-center gap-1.5 bg-candy px-2.5 font-bold text-ink transition hover:brightness-95 active:scale-95",
+        playing && "ring-4 ring-candy/50",
         sizes[size],
         className,
       )}

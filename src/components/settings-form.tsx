@@ -37,7 +37,7 @@ function Segmented<T extends string | number>({
   label: string;
 }) {
   return (
-    <div role="radiogroup" aria-label={label} className="inline-flex flex-wrap gap-1 rounded-xl bg-slate-100 p-1">
+    <div role="radiogroup" aria-label={label} className="inline-flex flex-wrap gap-1 rounded-full bg-slate-100 p-1">
       {options.map((o) => (
         <button
           key={String(o.value)}
@@ -46,8 +46,8 @@ function Segmented<T extends string | number>({
           aria-checked={value === o.value}
           onClick={() => onChange(o.value)}
           className={cn(
-            "rounded-lg px-3 py-1.5 text-xs font-semibold transition",
-            value === o.value ? "bg-white text-ink shadow-sm" : "text-slate-500 hover:text-slate-800",
+            "rounded-full px-3.5 py-2 text-xs font-bold transition",
+            value === o.value ? "bg-ink text-cream" : "text-slate-600 hover:text-ink",
           )}
         >
           {o.label}
@@ -67,7 +67,7 @@ function Toggle({ checked, onChange, label }: { checked: boolean; onChange: (v: 
       onClick={() => onChange(!checked)}
       className={cn("relative h-7 w-12 rounded-full transition", checked ? "bg-brand-600" : "bg-slate-300")}
     >
-      <span className={cn("absolute top-1 size-5 rounded-full bg-white shadow transition-all", checked ? "left-6" : "left-1")} />
+      <span className={cn("absolute top-1 size-5 rounded-full bg-card shadow transition-all", checked ? "left-6" : "left-1")} />
     </button>
   );
 }
@@ -107,7 +107,7 @@ export function SettingsForm() {
       </section>
 
       <section>
-        <h2 className="mb-2 px-1 text-xs font-bold uppercase tracking-wider text-slate-400">Daily rhythm</h2>
+        <h2 className="mb-2 px-1 font-display uppercase text-ink text-2xl leading-none">Daily rhythm</h2>
         <div className="surface divide-y divide-slate-100">
           <Row title="Daily goal" hint="Reviews and quiz answers per day. Small and steady beats long and rare — 15 to 30 minutes a day works best.">
             <Segmented
@@ -137,11 +137,11 @@ export function SettingsForm() {
       </section>
 
       <section>
-        <h2 className="mb-2 px-1 text-xs font-bold uppercase tracking-wider text-slate-400">Flashcards</h2>
+        <h2 className="mb-2 px-1 font-display uppercase text-ink text-2xl leading-none">Flashcards</h2>
         <div className="surface divide-y divide-slate-100">
           <Row
             title="Card direction"
-            hint="Recognition (Korean → meaning) is easier. Production (meaning → Korean) is harder but builds speaking recall faster."
+            hint="Recognition (new word → meaning) is easier. Production (meaning → new word) is harder but builds speaking recall faster."
           >
             <Segmented<Direction>
               label="Card direction"
@@ -154,7 +154,7 @@ export function SettingsForm() {
               ]}
             />
           </Row>
-          <Row title="Romanization" hint="Romanization is a crutch: helpful at first, but reading Hangul directly is faster. Try “after reveal” once you know the alphabet.">
+          <Row title="Romanization" hint="Romanization is a crutch: helpful at first, but reading the real letters is faster. Try “after reveal” once you know the alphabet.">
             <Segmented<RomanizationMode>
               label="Romanization"
               value={settings.romanization}
@@ -170,7 +170,7 @@ export function SettingsForm() {
       </section>
 
       <section>
-        <h2 className="mb-2 px-1 text-xs font-bold uppercase tracking-wider text-slate-400">Audio</h2>
+        <h2 className="mb-2 px-1 font-display uppercase text-ink text-2xl leading-none">Audio</h2>
         <div className="surface divide-y divide-slate-100">
           <Row title="Play audio automatically" hint="Hearing each word as you see it links sound and spelling (dual coding).">
             <Toggle label="Play audio automatically" checked={settings.autoplayAudio} onChange={(v) => set("autoplayAudio", v)} />
@@ -196,7 +196,7 @@ export function SettingsForm() {
       </section>
 
       <section>
-        <h2 className="mb-2 px-1 text-xs font-bold uppercase tracking-wider text-slate-400">Reset</h2>
+        <h2 className="mb-2 px-1 font-display uppercase text-ink text-2xl leading-none">Reset</h2>
         <div className="surface divide-y divide-slate-100">
           <Row title="Restore default settings">
             <Button variant="outline" size="sm" onClick={() => updateSettings(DEFAULT_SETTINGS)}>

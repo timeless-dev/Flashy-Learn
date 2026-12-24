@@ -11,6 +11,7 @@ export interface ColorClasses {
   bar: string; // progress bar fill
   gradient: string; // gradient fill (use with bg-gradient-to-*)
   hover: string;
+  pop: string; // flat poster paint with ink text
 }
 
 export const COLORS: Record<ColorKey, ColorClasses> = {
@@ -24,6 +25,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-rose-500",
     gradient: "from-rose-400 to-red-500",
     hover: "hover:bg-rose-100",
+    pop: "bg-pop-rose text-ink",
   },
   orange: {
     soft: "bg-orange-50",
@@ -35,6 +37,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-orange-500",
     gradient: "from-orange-400 to-amber-500",
     hover: "hover:bg-orange-100",
+    pop: "bg-pop-orange text-ink",
   },
   amber: {
     soft: "bg-amber-50",
@@ -46,6 +49,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-amber-500",
     gradient: "from-amber-400 to-yellow-500",
     hover: "hover:bg-amber-100",
+    pop: "bg-pop-amber text-ink",
   },
   lime: {
     soft: "bg-lime-50",
@@ -57,6 +61,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-lime-500",
     gradient: "from-lime-400 to-green-500",
     hover: "hover:bg-lime-100",
+    pop: "bg-pop-lime text-ink",
   },
   emerald: {
     soft: "bg-emerald-50",
@@ -68,6 +73,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-emerald-500",
     gradient: "from-emerald-400 to-teal-500",
     hover: "hover:bg-emerald-100",
+    pop: "bg-pop-emerald text-ink",
   },
   teal: {
     soft: "bg-teal-50",
@@ -79,6 +85,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-teal-500",
     gradient: "from-teal-400 to-emerald-600",
     hover: "hover:bg-teal-100",
+    pop: "bg-pop-teal text-ink",
   },
   sky: {
     soft: "bg-sky-50",
@@ -90,6 +97,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-sky-500",
     gradient: "from-sky-400 to-blue-500",
     hover: "hover:bg-sky-100",
+    pop: "bg-pop-sky text-ink",
   },
   indigo: {
     soft: "bg-indigo-50",
@@ -101,6 +109,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-indigo-500",
     gradient: "from-indigo-400 to-violet-500",
     hover: "hover:bg-indigo-100",
+    pop: "bg-pop-indigo text-ink",
   },
   violet: {
     soft: "bg-violet-50",
@@ -112,6 +121,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-violet-500",
     gradient: "from-violet-400 to-purple-500",
     hover: "hover:bg-violet-100",
+    pop: "bg-pop-violet text-ink",
   },
   fuchsia: {
     soft: "bg-fuchsia-50",
@@ -123,6 +133,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-fuchsia-500",
     gradient: "from-fuchsia-400 to-pink-500",
     hover: "hover:bg-fuchsia-100",
+    pop: "bg-pop-fuchsia text-ink",
   },
   pink: {
     soft: "bg-pink-50",
@@ -134,6 +145,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-pink-500",
     gradient: "from-pink-400 to-fuchsia-500",
     hover: "hover:bg-pink-100",
+    pop: "bg-pop-pink text-ink",
   },
   cyan: {
     soft: "bg-cyan-50",
@@ -145,6 +157,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-cyan-500",
     gradient: "from-cyan-400 to-sky-500",
     hover: "hover:bg-cyan-100",
+    pop: "bg-pop-cyan text-ink",
   },
   slate: {
     soft: "bg-slate-50",
@@ -156,6 +169,7 @@ export const COLORS: Record<ColorKey, ColorClasses> = {
     bar: "bg-slate-500",
     gradient: "from-slate-400 to-slate-600",
     hover: "hover:bg-slate-100",
+    pop: "bg-pop-slate text-ink",
   },
 };
 

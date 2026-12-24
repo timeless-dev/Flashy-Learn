@@ -12,12 +12,12 @@ export function JamoBreakdown({ text, className }: { text: string; className?: s
   return (
     <div className={cn("flex flex-wrap gap-1.5", className)}>
       {syllables.map((s, i) => (
-        <div key={`${s.char}-${i}`} className="rounded-xl border border-slate-200 bg-white px-2 py-1.5 text-center">
+        <div key={`${s.char}-${i}`} className="rounded-xl border border-slate-200 bg-card px-2 py-1.5 text-center">
           <div className="font-kr text-lg font-bold leading-none text-ink">{s.char}</div>
           <div className="font-kr mt-1 flex items-center justify-center gap-0.5 text-xs text-slate-500">
             <span className="text-brand-600">{s.initial}</span>
-            <span className="text-pink-600">{s.medial}</span>
-            {s.final && <span className="text-sky-600">{s.final}</span>}
+            <span className="text-[#1b7a3b]">{s.medial}</span>
+            {s.final && <span className="text-slate-600">{s.final}</span>}
           </div>
           <div className="mt-0.5 text-[10px] text-slate-400">{romanizeSyllable(s)}</div>
         </div>
@@ -38,7 +38,7 @@ export function Highlight({ text, term, className }: { text: string; term: strin
     <span className={className}>
       {parts.map((p, i) =>
         re.test(p) ? (
-          <mark key={i} className="rounded-md bg-amber-100 px-0.5 text-inherit">
+          <mark key={i} className="rounded-md bg-lemon/60 px-0.5 text-inherit">
             {p}
           </mark>
         ) : (

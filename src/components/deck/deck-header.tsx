@@ -21,7 +21,7 @@ export function DeckHeader({
   subtitle,
   description,
   icon,
-  iconClass,
+  paint,
   cards,
   scope,
 }: {
@@ -33,7 +33,7 @@ export function DeckHeader({
   subtitle?: string | null;
   description?: string | null;
   icon: React.ReactNode;
-  iconClass: string;
+  paint: string; // poster colour, e.g. color(topic.color).pop
   cards: Card[];
   scope: { topic?: string; level?: string };
 }) {
@@ -60,19 +60,19 @@ export function DeckHeader({
       <Link href={backHref} className="inline-flex items-center gap-1 text-sm font-semibold text-slate-500 hover:text-slate-800">
         <ArrowLeft className="size-4" /> {backLabel}
       </Link>
-      <div className="surface relative overflow-hidden p-6 sm:p-8">
+      <div className={cn("poster p-6 sm:p-10", paint)}>
         <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
-          <div className={cn("grid size-20 shrink-0 place-items-center rounded-3xl text-4xl", iconClass)}>{icon}</div>
+          <div className="grid size-28 shrink-0 -rotate-6 place-items-center rounded-[2rem] bg-cream text-6xl">{icon}</div>
           <div className="min-w-0 flex-1">
-            {eyebrow && <p className="text-xs font-bold uppercase tracking-wider text-slate-400">{eyebrow}</p>}
-            <h1 className="mt-0.5 text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">
-              {title} {subtitle && <span className="font-kr ml-1 text-xl font-bold text-slate-400 sm:text-2xl">{subtitle}</span>}
+            {eyebrow && <p className="text-sm font-bold">{eyebrow}</p>}
+            <h1 className="mt-0.5 font-display uppercase text-ink text-5xl leading-[0.9] sm:text-6xl">
+              {title} {subtitle && <span className="font-kr ml-1 whitespace-nowrap text-2xl font-bold sm:text-3xl">{subtitle}</span>}
             </h1>
-            {description && <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-slate-500">{description}</p>}
-            <div className="mt-4 max-w-md">
+            {description && <p className="mt-3 max-w-2xl font-medium leading-snug">{description}</p>}
+            <div className="mt-5 max-w-lg rounded-2xl bg-card p-4">
               <MasteryBar learning={s.learning} young={s.young} mature={s.mature} total={cards.length} />
-              <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs font-medium text-slate-500">
-                <span>{cards.length} cards</span>
+              <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs font-semibold text-slate-600">
+                <span>{cards.length.toLocaleString("en-US")} cards</span>
                 <span className="inline-flex items-center gap-1">
                   <span className="size-2 rounded-full bg-emerald-700" /> {s.mature} mastered
                 </span>
@@ -85,7 +85,7 @@ export function DeckHeader({
               </div>
             </div>
           </div>
-          <Link href={`/${lang}/study${scopeQuery(scope)}`} className={buttonVariants({ size: "xl", className: "shrink-0" })}>
+          <Link href={`/${lang}/study${scopeQuery(scope)}`} className={buttonVariants({ size: "xl", variant: "dark", className: "shrink-0" })}>
             <Play className="size-4 fill-current" /> {studyLabel}
           </Link>
         </div>

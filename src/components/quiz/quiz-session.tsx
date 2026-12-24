@@ -34,11 +34,11 @@ const TYPE_LABEL: Record<QType, string> = {
   cloze: "Fill the blank",
 };
 
-const GRADIENTS: Record<QType, string> = {
-  meaning: "from-emerald-400 to-teal-600",
-  reverse: "from-sky-400 to-indigo-500",
-  listening: "from-pink-400 to-fuchsia-600",
-  cloze: "from-amber-400 to-orange-500",
+const PAINT: Record<QType, string> = {
+  meaning: "bg-pop-emerald",
+  reverse: "bg-pop-sky",
+  listening: "bg-candy",
+  cloze: "bg-lemon",
 };
 
 /** Find the term (or its stem) inside the example sentence for a cloze question. */
@@ -268,7 +268,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
   const title =
     current.type === "meaning" ? (
       <>
-        What does <span className="font-kr text-emerald-600">{current.card.term}</span> mean?
+        What does <span className="font-kr font-black">{current.card.term}</span> mean?
       </>
     ) : current.type === "reverse" ? (
       <>How do you say this in {language.name}?</>
@@ -287,8 +287,8 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
         total={questions.length}
         right={
           combo >= 2 ? (
-            <span className="inline-flex h-9 items-center gap-1 rounded-xl bg-orange-50 px-2.5 text-sm font-bold text-orange-600 animate-pop" key={combo}>
-              <Flame className="size-4 fill-orange-400" /> {combo}
+            <span className="inline-flex h-9 items-center gap-1 rounded-full bg-lemon px-3 text-sm font-bold text-ink animate-pop" key={combo}>
+              <Flame className="size-4 fill-tomato" /> {combo}
             </span>
           ) : null
         }
@@ -303,23 +303,23 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
             transition={{ duration: 0.22 }}
           >
             <div className="text-center">
-              <span className="inline-flex rounded-full bg-emerald-100 px-3 py-1 text-[11px] font-bold text-emerald-800">
+              <span className="inline-flex rounded-full bg-ink px-3 py-1 text-xs font-bold text-cream">
                 {TYPE_LABEL[current.type]} · {language.name}
               </span>
-              <h1 className="mt-3 text-xl font-extrabold tracking-tight text-ink sm:text-2xl">{title}</h1>
+              <h1 className="mt-3 font-display uppercase text-ink text-3xl leading-none sm:text-4xl">{title}</h1>
             </div>
 
-            <div className={cn("mt-5 rounded-[1.75rem] bg-gradient-to-br p-6 text-center text-white shadow-lift sm:p-8", GRADIENTS[current.type])}>
+            <div className={cn("mt-5 rounded-[2rem] p-6 text-center text-ink sm:p-10", PAINT[current.type])}>
               {current.type === "meaning" && (
                 <>
-                  <p className="font-kr text-5xl font-black leading-tight drop-shadow-sm sm:text-6xl">{current.card.term}</p>
-                  {showRoman && current.card.romanization && <p className="mt-2 text-sm font-medium text-white/80">{current.card.romanization}</p>}
+                  <p className="font-kr text-5xl font-black leading-tight sm:text-7xl">{current.card.term}</p>
+                  {showRoman && current.card.romanization && <p className="mt-2 text-sm font-medium text-ink/80">{current.card.romanization}</p>}
                 </>
               )}
               {current.type === "reverse" && (
                 <>
-                  <p className="text-3xl font-extrabold leading-tight text-balance sm:text-4xl">{current.card.meaning}</p>
-                  {current.card.part_of_speech && <p className="mt-2 text-sm text-white/80">{current.card.part_of_speech}</p>}
+                  <p className="font-display text-balance text-5xl uppercase leading-[0.95] sm:text-6xl">{current.card.meaning}</p>
+                  {current.card.part_of_speech && <p className="mt-2 text-sm text-ink/80">{current.card.part_of_speech}</p>}
                 </>
               )}
               {current.type === "listening" && (
@@ -328,7 +328,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                     <button
                       type="button"
                       onClick={() => play()}
-                      className="grid size-20 place-items-center rounded-full bg-white/20 ring-4 ring-white/30 transition hover:bg-white/30 active:scale-95"
+                      className="grid size-20 place-items-center rounded-full bg-ink text-cream transition hover:bg-slate-700 active:scale-95"
                       aria-label="Play audio"
                     >
                       <Volume2 className="size-9" />
@@ -336,7 +336,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                     <button
                       type="button"
                       onClick={() => play(true)}
-                      className="grid size-12 place-items-center rounded-full bg-white/15 transition hover:bg-white/25"
+                      className="grid size-12 place-items-center rounded-full bg-cream transition hover:bg-card"
                       aria-label="Play slowly"
                       title="Play slowly"
                     >
@@ -346,7 +346,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                   {answered ? (
                     <p className="font-kr text-4xl font-black">{current.card.term}</p>
                   ) : (
-                    <p className="inline-flex items-center gap-1.5 text-sm text-white/80">
+                    <p className="inline-flex items-center gap-1.5 text-sm text-ink/80">
                       <Headphones className="size-4" /> Listen, then choose the meaning
                     </p>
                   )}
@@ -356,17 +356,17 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                 <>
                   <p className="font-kr text-2xl font-bold leading-relaxed sm:text-3xl">
                     {current.cloze.before}
-                    <span className="mx-1 inline-block min-w-16 rounded-lg border-b-4 border-white/70 bg-white/15 px-2">
+                    <span className="mx-1 inline-block min-w-16 rounded-lg border-b-4 border-ink bg-cream/60 px-2">
                       {answered ? current.card.term : "\u00a0"}
                     </span>
                     {current.cloze.after}
                   </p>
-                  {current.card.example_translation && <p className="mt-3 text-sm text-white/85">{current.card.example_translation}</p>}
+                  {current.card.example_translation && <p className="mt-3 text-sm text-ink/80">{current.card.example_translation}</p>}
                 </>
               )}
             </div>
 
-            <p className="mt-5 flex items-center justify-center gap-1 text-xs font-semibold text-emerald-700">
+            <p className="mt-5 flex items-center justify-center gap-1 text-sm font-bold text-ink">
               Choose the correct {optionIsTerm ? "word" : "meaning"} <ArrowDown className="size-3.5" />
             </p>
 
@@ -381,21 +381,21 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                     disabled={answered}
                     onClick={() => choose(i)}
                     className={cn(
-                      "group relative flex min-h-20 items-center gap-3 rounded-2xl border-2 bg-white p-3.5 text-left transition",
-                      !answered && "border-slate-200 hover:-translate-y-0.5 hover:border-emerald-300 hover:shadow-soft",
-                      answered && isAnswer && "border-emerald-400 bg-emerald-50",
-                      answered && isPicked && !isAnswer && "animate-shake border-rose-400 bg-rose-50",
-                      answered && !isAnswer && !isPicked && "border-slate-100 opacity-60",
+                      "group relative flex min-h-20 items-center gap-3 rounded-3xl border-2 bg-card p-3.5 text-left transition",
+                      !answered && "border-transparent hover:-rotate-1 hover:border-ink",
+                      answered && isAnswer && "border-leaf bg-pop-emerald/25",
+                      answered && isPicked && !isAnswer && "animate-shake border-tomato bg-pop-rose/25",
+                      answered && !isAnswer && !isPicked && "border-transparent opacity-60",
                     )}
                   >
                     <span
                       className={cn(
                         "grid size-8 shrink-0 place-items-center rounded-full text-xs font-bold",
                         answered && isAnswer
-                          ? "bg-emerald-500 text-white"
+                          ? "bg-leaf text-ink"
                           : answered && isPicked
-                            ? "bg-rose-500 text-white"
-                            : "bg-emerald-50 text-emerald-700",
+                            ? "bg-pop-rose text-ink"
+                            : "bg-lemon text-ink",
                       )}
                     >
                       {answered && isAnswer ? <Check className="size-4" /> : answered && isPicked ? <X className="size-4" /> : "ABCD"[i]}
@@ -419,9 +419,9 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
               <motion.div
                 initial={{ opacity: 0, y: 8 }}
                 animate={{ opacity: 1, y: 0 }}
-                className={cn("mt-4 rounded-2xl p-4", wasCorrect ? "bg-emerald-50 ring-1 ring-emerald-200" : "bg-rose-50 ring-1 ring-rose-200")}
+                className={cn("mt-4 rounded-2xl p-4", wasCorrect ? "bg-pop-emerald/30" : "bg-pop-rose/30")}
               >
-                <p className={cn("text-sm font-bold", wasCorrect ? "text-emerald-700" : "text-rose-700")}>
+                <p className={cn("text-sm font-bold", "text-ink")}>
                   {wasCorrect ? "Correct! +2 XP" : (
                     <>
                       Not quite — <span className="font-kr">{current.card.term}</span> means “{current.card.meaning}”.
@@ -446,7 +446,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
           {answered ? (
             <button type="button" onClick={next} className={buttonVariants({ size: "xl", variant: wasCorrect ? "success" : "primary", className: "w-full" })}>
               {index + 1 >= questions.length ? "See results" : "Continue"} <ArrowRight className="size-4" />
-              <Kbd className="ml-1 border-white/30 bg-white/10 text-white/80">Enter</Kbd>
+              <Kbd className="ml-1 border-current/30 bg-transparent text-current">Enter</Kbd>
             </button>
           ) : (
             <p className="py-3 text-center text-xs text-slate-400">

@@ -1,6 +1,6 @@
 "use client";
 
-import { RotateCcw, Timer, Trophy, Volume2 } from "lucide-react";
+import { RotateCcw, Timer, Volume2 } from "lucide-react";
 import { motion } from "motion/react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -10,6 +10,7 @@ import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
 import { cn, dayKey, scopeQuery, shuffle } from "@/lib/utils";
 import { useLanguage } from "../language-context";
+import { Magpie } from "../art/illustrations";
 import { SessionSkeleton, SessionTopBar, StatTile } from "../session-ui";
 import { buttonVariants } from "../ui/button";
 
@@ -165,12 +166,12 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
         disabled={isMatched}
         animate={isMatched ? { opacity: 0.25, scale: 0.96 } : { opacity: 1, scale: 1 }}
         className={cn(
-          "flex min-h-16 w-full items-center justify-center rounded-2xl border-2 bg-white px-3 py-3 text-center shadow-soft transition-colors",
+          "flex min-h-16 w-full items-center justify-center rounded-3xl border-2 bg-card px-3 py-3 text-center transition-colors",
           t.side === "term" ? "font-kr text-xl font-bold text-ink" : "text-sm font-semibold text-slate-700",
-          isSel && "border-brand-400 bg-brand-50 ring-4 ring-brand-100",
-          isWrong && "animate-shake border-rose-400 bg-rose-50",
-          isMatched && "border-emerald-300 bg-emerald-50",
-          !isSel && !isWrong && !isMatched && "border-slate-200 hover:border-slate-300",
+          isSel && "-rotate-2 border-ink bg-lemon",
+          isWrong && "animate-shake border-tomato bg-pop-rose/30",
+          isMatched && "border-leaf bg-pop-emerald/30",
+          !isSel && !isWrong && !isMatched && "border-transparent hover:border-ink",
         )}
       >
         {t.label}
@@ -186,7 +187,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
         progress={matched.size}
         total={cards.length}
         right={
-          <span className="inline-flex h-9 items-center gap-1 rounded-xl bg-white px-2.5 text-sm font-bold tabular-nums text-slate-600 ring-1 ring-slate-200">
+          <span className="inline-flex h-9 items-center gap-1 rounded-full bg-card px-3 text-sm font-bold tabular-nums text-ink">
             <Timer className="size-4 text-slate-400" /> {seconds}s
           </span>
         }
@@ -195,7 +196,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
         {!done ? (
           <>
             <div className="text-center">
-              <h1 className="text-xl font-extrabold text-ink">Match the pairs</h1>
+              <h1 className="font-display uppercase text-ink text-4xl leading-none">Match the pairs</h1>
               <p className="mt-1 text-sm text-slate-500">
                 Tap a word, then its meaning. {best ? `Best: ${(best / 1000).toFixed(1)}s` : "Go as fast as you can!"}
               </p>
@@ -210,16 +211,14 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
           </>
         ) : (
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="pt-6 text-center">
-            <div className="mx-auto grid size-20 place-items-center rounded-3xl bg-gradient-to-br from-amber-300 to-orange-400 text-white shadow-lift animate-pop">
-              <Trophy className="size-9" />
-            </div>
-            <h1 className="mt-5 text-3xl font-extrabold text-ink">{isBest ? "New best time!" : "All matched!"}</h1>
+            <Magpie className="mx-auto w-44 animate-pop" />
+            <h1 className="mt-5 font-display uppercase text-ink text-5xl leading-[0.92] sm:text-6xl">{isBest ? "New best time!" : "All matched!"}</h1>
             <div className="mx-auto mt-6 grid max-w-sm grid-cols-3 gap-3">
               <StatTile label="Time" value={`${seconds}s`} />
               <StatTile label="Mistakes" value={mistakes} />
-              <StatTile label="XP" value={<span className="text-amber-600">+{cards.length}</span>} />
+              <StatTile label="XP" value={<span className="text-poppy">+{cards.length}</span>} />
             </div>
-            <ul className="mx-auto mt-6 max-w-sm divide-y divide-slate-100 rounded-2xl bg-white text-left ring-1 ring-slate-200/70">
+            <ul className="mx-auto mt-6 max-w-sm divide-y divide-slate-100 rounded-2xl bg-card text-left ">
               {cards.map((c) => (
                 <li key={c.id} className="flex items-center justify-between gap-3 px-4 py-2.5">
                   <span className="font-kr font-bold text-ink">{c.term}</span>

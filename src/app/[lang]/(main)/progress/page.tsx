@@ -10,7 +10,7 @@ export default function ProgressPage({ params }: PageProps<"/[lang]/progress">) 
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">Your progress</h1>
+        <h1 className="font-display uppercase text-ink text-5xl leading-[0.9] sm:text-6xl">Your progress</h1>
         <p className="mt-1 max-w-2xl text-sm text-slate-500">
           A word counts as <b>learned</b> once it has passed its first reviews, and <b>mastered</b> when the scheduler predicts you&apos;ll
           remember it for three weeks or more.
