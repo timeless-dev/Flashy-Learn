@@ -3,6 +3,7 @@ import type {
   Exam,
   Language,
   Level,
+  ListCard,
   Question,
   QuestionKind,
   QuestionStats,
@@ -18,7 +19,8 @@ export interface ContentSource {
   levels(lang: string): Promise<Level[]>;
   topics(lang: string): Promise<Topic[]>;
   cardCount(lang: string): Promise<number>;
-  cards(lang: string, scope: Scope, limit: number, offset: number): Promise<Card[]>;
+  /** One page of a topic's or level's words, most useful first, without the details. */
+  listCards(lang: string, scope: Scope, limit: number, offset: number): Promise<ListCard[]>;
   cardsByIds(lang: string, ids: string[]): Promise<Card[]>;
   newCards(lang: string, scope: Scope, excludeIds: string[], limit: number): Promise<Card[]>;
   randomCards(lang: string, scope: Scope, limit: number): Promise<Card[]>;

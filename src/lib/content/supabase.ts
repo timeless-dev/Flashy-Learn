@@ -4,6 +4,7 @@ import type {
   Exam,
   Language,
   Level,
+  ListCard,
   Question,
   QuestionStats,
   ScriptCharacter,
@@ -46,6 +47,21 @@ function toCard(r: Row): Card {
     level_slug: r.level_slug,
     topic_slugs: r.topic_slugs ?? [],
     frequency: r.frequency,
+  };
+}
+
+const LIST_COLUMNS = "id, type, term, romanization, meaning, audio_path, level_slug, topic_slugs";
+
+function toListCard(r: Row): ListCard {
+  return {
+    id: r.id,
+    type: r.type ?? "word",
+    term: r.term,
+    romanization: r.romanization,
+    meaning: r.meaning,
+    audio_url: mediaUrl(r.audio_path),
+    level_slug: r.level_slug,
+    topic_slugs: r.topic_slugs ?? [],
   };
 }
 
@@ -106,9 +122,9 @@ export const supabaseSource: ContentSource = {
     return count ?? 0;
   },
 
-  async cards(lang, scope, limit, offset) {
+  async listCards(lang, scope, limit, offset) {
     const db = getPublicSupabase();
-    let q = db.from("card_view").select("*").eq("language_code", lang);
+    let q = db.from("card_view").select(LIST_COLUMNS).eq("language_code", lang);
     if (scope.topic) q = q.contains("topic_slugs", [scope.topic]);
     if (scope.level) q = q.eq("level_slug", scope.level);
     const rows = check(
@@ -117,9 +133,9 @@ export const supabaseSource: ContentSource = {
         .order("frequency", { ascending: true, nullsFirst: false })
         .order("key")
         .range(offset, offset + limit - 1),
-      "cards",
+      "listCards",
     ) as Row[];
-    return rows.map(toCard);
+    return rows.map(toListCard);
   },
 
   async cardsByIds(lang, ids) {

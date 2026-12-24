@@ -11,9 +11,10 @@ const jakarta = Plus_Jakarta_Sans({
   display: "swap",
 });
 
+// One variable font for every weight. Google splits Korean into 100+ files, and listing
+// them again for each weight made a stylesheet that held up the first paint.
 const notoKr = Noto_Sans_KR({
   variable: "--font-noto-kr",
-  weight: ["400", "500", "700", "900"],
   display: "swap",
   preload: false,
 });

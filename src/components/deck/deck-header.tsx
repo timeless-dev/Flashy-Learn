@@ -6,7 +6,7 @@ import { useMemo } from "react";
 import { useSrsStates } from "@/lib/progress/hooks";
 import { dueCount } from "@/lib/progress/stats";
 import { statusOf } from "@/lib/progress/srs";
-import type { Card } from "@/lib/types";
+import type { ListCard } from "@/lib/types";
 import { useNow } from "@/lib/use-now";
 import { cn, scopeQuery } from "@/lib/utils";
 import { buttonVariants } from "../ui/button";
@@ -34,7 +34,7 @@ export function DeckHeader({
   description?: string | null;
   icon: React.ReactNode;
   paint: string; // poster colour, e.g. color(topic.color).pop
-  cards: Card[];
+  cards: ListCard[];
   scope: { topic?: string; level?: string };
 }) {
   const { states, loading } = useSrsStates(lang);

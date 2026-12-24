@@ -215,10 +215,20 @@ export const demoSource: ContentSource = {
   async cardCount(lang) {
     return bundle(lang).cards.length;
   },
-  async cards(lang, scope, limit, offset) {
+  async listCards(lang, scope, limit, offset) {
     return bundle(lang)
       .cards.filter((c) => inScope(c, scope))
-      .slice(offset, offset + limit);
+      .slice(offset, offset + limit)
+      .map(({ id, type, term, romanization, meaning, audio_url, level_slug, topic_slugs }) => ({
+        id,
+        type,
+        term,
+        romanization,
+        meaning,
+        audio_url,
+        level_slug,
+        topic_slugs,
+      }));
   },
   async cardsByIds(lang, ids) {
     const set = new Set(ids);

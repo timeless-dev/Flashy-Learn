@@ -5,12 +5,13 @@ import { useMemo, useState } from "react";
 import { levelColor } from "@/lib/colors";
 import { useSrsStates } from "@/lib/progress/hooks";
 import { statusOf, type CardStatus } from "@/lib/progress/srs";
-import type { Card, Level, Topic } from "@/lib/types";
+import type { CardDetail, Level, ListCard, Topic } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
 import { ExampleSentence, JamoBreakdown } from "../card-bits";
 import { buttonVariants } from "../ui/button";
-import { Badge } from "../ui/primitives";
+import { Badge, Skeleton } from "../ui/primitives";
+import { useCardDetails } from "./use-card-details";
 
 const STATUS_STYLE: Record<CardStatus, { label: string; dot: string }> = {
   new: { label: "New", dot: "bg-slate-300" },
@@ -32,7 +33,7 @@ export function WordList({
   showLevel = true,
 }: {
   lang: string;
-  cards: Card[];
+  cards: ListCard[];
   levels: Level[];
   topics: Topic[];
   showLevel?: boolean;
@@ -42,6 +43,12 @@ export function WordList({
   const [filter, setFilter] = useState<Filter>("all");
   const [open, setOpen] = useState<string | null>(null);
   const [shown, setShown] = useState(STEP);
+  const { details, load } = useCardDetails(lang, cards);
+
+  function toggle(id: string) {
+    setOpen(open === id ? null : id);
+    if (open !== id) load(id);
+  }
 
   const levelBySlug = useMemo(() => new Map(levels.map((l) => [l.slug, l])), [levels]);
   const topicBySlug = useMemo(() => new Map(topics.map((t) => [t.slug, t])), [topics]);
@@ -122,8 +129,9 @@ export function WordList({
                 <div
                   role="button"
                   tabIndex={0}
-                  onClick={() => setOpen(isOpen ? null : card.id)}
-                  onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), setOpen(isOpen ? null : card.id))}
+                  onPointerEnter={() => load(card.id)}
+                  onClick={() => toggle(card.id)}
+                  onKeyDown={(e) => (e.key === "Enter" || e.key === " ") && (e.preventDefault(), toggle(card.id))}
                   className={cn("flex cursor-pointer items-center gap-3 px-4 py-3 transition hover:bg-slate-50", isOpen && "bg-slate-50")}
                   aria-expanded={isOpen}
                 >
@@ -146,37 +154,7 @@ export function WordList({
                   <AudioButton text={card.term} audioUrl={card.audio_url} size="sm" />
                   <ChevronDown className={cn("size-4 shrink-0 text-slate-300 transition", isOpen && "rotate-180")} />
                 </div>
-                {isOpen && (
-                  <div className="grid gap-3 bg-slate-50 px-4 pb-4 pl-9 sm:grid-cols-2">
-                    <div className="space-y-3">
-                      <ExampleSentence card={card} />
-                      <JamoBreakdown text={card.term} />
-                    </div>
-                    <div className="space-y-2 text-sm">
-                      {card.pronunciation && (
-                        <p className="text-slate-600">
-                          <span className="font-semibold">Pronounced:</span> <span className="font-kr">{card.pronunciation}</span>
-                          {card.ipa && <span className="ml-2 font-serif italic text-slate-400">/{card.ipa}/</span>}
-                        </p>
-                      )}
-                      {card.part_of_speech && (
-                        <p className="text-slate-600">
-                          <span className="font-semibold">Type:</span> {card.part_of_speech}
-                        </p>
-                      )}
-                      {card.mnemonic && (
-                        <p className="flex gap-2 rounded-xl bg-lemon/50 p-2.5 text-ink">
-                          <Lightbulb className="mt-0.5 size-4 shrink-0" /> {card.mnemonic}
-                        </p>
-                      )}
-                      {card.notes && (
-                        <p className="flex gap-2 rounded-xl bg-card p-2.5 text-slate-600">
-                          <StickyNote className="mt-0.5 size-4 shrink-0 text-slate-400" /> {card.notes}
-                        </p>
-                      )}
-                    </div>
-                  </div>
-                )}
+                {isOpen && <OpenedWord card={card} detail={details.get(card.id)} onRetry={() => load(card.id)} />}
               </li>
             );
           })}
@@ -198,6 +176,53 @@ export function WordList({
               </button>
             )}
           </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** The part under an opened row. The letters come from the word itself, the rest has to load. */
+function OpenedWord({ card, detail, onRetry }: { card: ListCard; detail: CardDetail | "error" | undefined; onRetry: () => void }) {
+  return (
+    <div className="grid gap-3 bg-slate-50 px-4 pb-4 pl-9 sm:grid-cols-2" aria-busy={!detail}>
+      <div className="space-y-3">
+        {!detail && <Skeleton className="h-28 rounded-2xl" />}
+        {detail === "error" && (
+          <p role="alert" className="rounded-2xl bg-card p-3.5 text-sm text-slate-600">
+            The example and notes didn’t load.{" "}
+            <button type="button" onClick={onRetry} className="font-bold text-ink underline underline-offset-2">
+              Try again
+            </button>
+          </p>
+        )}
+        {detail && detail !== "error" && <ExampleSentence card={{ ...detail, term: card.term }} />}
+        <JamoBreakdown text={card.term} />
+      </div>
+      {!detail && <Skeleton className="h-28 rounded-2xl" />}
+      {detail && detail !== "error" && (
+        <div className="space-y-2 text-sm">
+          {detail.pronunciation && (
+            <p className="text-slate-600">
+              <span className="font-semibold">Pronounced:</span> <span className="font-kr">{detail.pronunciation}</span>
+              {detail.ipa && <span className="ml-2 font-serif italic text-slate-400">/{detail.ipa}/</span>}
+            </p>
+          )}
+          {detail.part_of_speech && (
+            <p className="text-slate-600">
+              <span className="font-semibold">Type:</span> {detail.part_of_speech}
+            </p>
+          )}
+          {detail.mnemonic && (
+            <p className="flex gap-2 rounded-xl bg-lemon/50 p-2.5 text-ink">
+              <Lightbulb className="mt-0.5 size-4 shrink-0" /> {detail.mnemonic}
+            </p>
+          )}
+          {detail.notes && (
+            <p className="flex gap-2 rounded-xl bg-card p-2.5 text-slate-600">
+              <StickyNote className="mt-0.5 size-4 shrink-0 text-slate-400" /> {detail.notes}
+            </p>
+          )}
         </div>
       )}
     </div>

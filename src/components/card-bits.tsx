@@ -49,7 +49,13 @@ export function Highlight({ text, term, className }: { text: string; term: strin
   );
 }
 
-export function ExampleSentence({ card, showRomanization = true }: { card: Card; showRomanization?: boolean }) {
+export function ExampleSentence({
+  card,
+  showRomanization = true,
+}: {
+  card: Pick<Card, "term" | "example" | "example_romanization" | "example_translation">;
+  showRomanization?: boolean;
+}) {
   if (!card.example) return null;
   return (
     <div className="rounded-2xl bg-slate-50 p-3.5 text-left">

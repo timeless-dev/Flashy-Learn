@@ -2,7 +2,7 @@ import "server-only";
 import { cacheLife, cacheTag } from "next/cache";
 import { isSupabaseConfigured } from "../supabase/config";
 import { buildPapers } from "../mock-papers";
-import type { Card, QuestionKind, Scope } from "../types";
+import type { CardDetail, ListCard, QuestionKind, Scope } from "../types";
 import { demoSource } from "./demo";
 import { supabaseSource } from "./supabase";
 
@@ -66,15 +66,15 @@ export async function getCardCount(lang: string) {
 /** Supabase returns at most this many rows per request. */
 const PAGE_SIZE = 1000;
 
-/** Every card of a topic or level, most useful first. */
+/** Every word of a topic or level, most useful first, with only what the list shows. */
 export async function getDeckCards(lang: string, scope: Scope) {
   "use cache";
   cacheLife("hours");
   cacheTag(CONTENT_TAG);
   const deck = { topic: scope.topic ?? null, level: scope.level ?? null };
-  const cards: Card[] = [];
+  const cards: ListCard[] = [];
   for (;;) {
-    const page = await source.cards(lang, deck, PAGE_SIZE, cards.length);
+    const page = await source.listCards(lang, deck, PAGE_SIZE, cards.length);
     cards.push(...page);
     if (page.length < PAGE_SIZE) return cards;
   }
@@ -106,6 +106,22 @@ export async function getMockPapers(lang: string) {
 
 export function getCardsByIds(lang: string, ids: string[]) {
   return source.cardsByIds(lang, ids);
+}
+
+/** What an opened row of a word list shows, for each id that exists. */
+export async function getCardDetails(lang: string, ids: string[]): Promise<CardDetail[]> {
+  const cards = await source.cardsByIds(lang, ids);
+  return cards.map((c) => ({
+    id: c.id,
+    pronunciation: c.pronunciation,
+    ipa: c.ipa,
+    part_of_speech: c.part_of_speech,
+    example: c.example,
+    example_romanization: c.example_romanization,
+    example_translation: c.example_translation,
+    mnemonic: c.mnemonic,
+    notes: c.notes,
+  }));
 }
 
 export function getNewCards(lang: string, scope: Scope, excludeIds: string[], limit: number) {

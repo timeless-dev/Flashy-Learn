@@ -91,6 +91,26 @@ export interface Card {
   frequency: number | null;
 }
 
+/** What a word list shows before a row is opened. Pages send this for every word, so keep it small. */
+export type ListCard = Pick<
+  Card,
+  "id" | "type" | "term" | "romanization" | "meaning" | "audio_url" | "level_slug" | "topic_slugs"
+>;
+
+/** The rest of a word, loaded when its row is opened. */
+export type CardDetail = Pick<
+  Card,
+  | "id"
+  | "pronunciation"
+  | "ipa"
+  | "part_of_speech"
+  | "example"
+  | "example_romanization"
+  | "example_translation"
+  | "mnemonic"
+  | "notes"
+>;
+
 export type QuestionKind = "vocabulary" | "grammar" | "reading" | "listening";
 
 export interface QuestionOption {
