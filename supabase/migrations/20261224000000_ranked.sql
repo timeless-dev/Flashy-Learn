@@ -1,6 +1,8 @@
 -- Flashy · ranked exams and leaderboards
 -- Run in the Supabase SQL editor after the initial schema, or with `supabase db push`.
 -- Safe to re-run: every statement is idempotent and keeps existing scores.
+-- Then run 20261224120000_ranked_ten.sql, which changes exams from 25 words to 10.
+-- Re-running this file goes back to 25 until that one is run again.
 --
 -- Every 25 learned words unlock one exam on exactly those words. Exams are built,
 -- marked and scored here, so a browser can take part but never write a score.

@@ -2,10 +2,8 @@
 
 import { getBrowserSupabase } from "./supabase/client";
 
-// Ranked exams: every 25 learned words unlock one. Questions, marking and points
-// all live in the database (supabase/migrations/20261224000000_ranked.sql).
-
-export const RANKED_SIZE = 25;
+// Ranked exams: every RANKED_SIZE learned words unlock one. Questions, marking and
+// points all live in the database (supabase/migrations/*_ranked*.sql).
 
 export type RankedKind = "meaning" | "reverse" | "listening";
 

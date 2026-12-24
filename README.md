@@ -129,10 +129,10 @@ The routes (`/<lang>/…`), the exam pages and the progress tracking all work pe
 
 ## Ranked exams and leaderboards
 
-Every 25 words a signed-in learner has learned unlock a ranked exam on those words. A retry asks all 25 again, the best run
+Every 10 words a signed-in learner has learned unlock a ranked exam on those words. A retry asks all 10 again, the best run
 counts, and points add up on a leaderboard per language (`/ko/leaderboard`).
 
-- **Set up:** run `supabase/migrations/20261224000000_ranked.sql` in the Supabase SQL editor. Until then the page says it isn't open yet.
+- **Set up:** run `supabase/migrations/20261224000000_ranked.sql` and then `20261224120000_ranked_ten.sql` in the Supabase SQL editor. Until then the page says it isn't open yet.
 - **Fairness:** the database picks the questions, keeps the answers and counts the points. A browser can't write a score.
 - **Nicknames** are public and not filtered. To rename or remove someone, edit the `ranked_players` table.
 - **Rules and reasons:** `docs/superpowers/specs/2026-12-24-ranked-exams-design.md`

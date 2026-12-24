@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { useSrsStates } from "@/lib/progress/hooks";
 import { overallMastery } from "@/lib/progress/stats";
-import { RANKED_SIZE } from "@/lib/ranked";
+import { RANKED_SIZE } from "@/lib/ranked-size";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import type { Language } from "@/lib/types";
 import { buttonVariants } from "../ui/button";

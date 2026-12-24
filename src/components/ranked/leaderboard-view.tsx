@@ -3,7 +3,8 @@
 import { Pencil, RotateCcw } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
-import { RANKED_SIZE, RankedUnavailable, type BoardRow, type RankedExam, type RankedStatus } from "@/lib/ranked";
+import { RankedUnavailable, type BoardRow, type RankedExam, type RankedStatus } from "@/lib/ranked";
+import { RANKED_SIZE } from "@/lib/ranked-size";
 import type { Language } from "@/lib/types";
 import { cn, pluralize } from "@/lib/utils";
 import { FRIENDS } from "../landing/languages/friends";

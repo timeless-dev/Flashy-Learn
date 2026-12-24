@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { useProgress } from "@/lib/progress/provider";
 import { finishRankedExam, startRankedExam, type RankedAttempt, type RankedKind, type RankedResult } from "@/lib/ranked";
+import { RANKED_SIZE } from "@/lib/ranked-size";
 import { mediaUrl } from "@/lib/supabase/config";
 import { hasVoice, speak, stopSpeaking } from "@/lib/tts";
 import type { Language } from "@/lib/types";
@@ -155,7 +156,7 @@ export function RankedSession({ language }: { language: Language }) {
   }
 
   const mine = status?.exams.find((e) => e.number === number);
-  const top = <SessionTopBar exitHref={home} title={title} progress={0} total={mine?.total ?? 25} />;
+  const top = <SessionTopBar exitHref={home} title={title} progress={0} total={mine?.total ?? RANKED_SIZE} />;
 
   if (loading || (signedIn && voice === null)) {
     return (
@@ -197,7 +198,7 @@ export function RankedSession({ language }: { language: Language }) {
         {top}
         <Panel title="Still locked">
           <p>
-            You’ve learned {status.waiting} of the 25 words that unlock exam {(status.exams[0]?.number ?? 0) + 1}.
+            You’ve learned {status.waiting} of the {RANKED_SIZE} words that unlock exam {(status.exams[0]?.number ?? 0) + 1}.
           </p>
           <Link href={`/${lang}/study`} className={buttonVariants({ variant: "dark", size: "xl", className: "mt-6 w-full" })}>
             Learn more words
