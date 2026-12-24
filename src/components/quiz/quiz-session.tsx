@@ -8,7 +8,7 @@ import { toast } from "sonner";
 import { useProgress } from "@/lib/progress/provider";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
-import { cn, dayKey, escapeRegExp, sample, shuffle } from "@/lib/utils";
+import { cn, dayKey, escapeRegExp, sample, sameAnswer, shuffle } from "@/lib/utils";
 import { useLanguage } from "../language-context";
 import { SessionSkeleton, SessionTopBar } from "../session-ui";
 import { buttonVariants } from "../ui/button";
@@ -66,9 +66,8 @@ function buildQuestions(items: Card[], pool: Card[], mode: QuizMode): QuizQuesti
       mode === "mixed" ? (shuffle(["meaning", "reverse", "listening", ...(cloze ? (["cloze"] as QType[]) : [])])[0] as QType) : mode;
     if (type === "cloze" && !cloze) type = "meaning";
 
-    const candidates = pool.filter(
-      (c) => c.id !== card.id && c.meaning.toLowerCase() !== card.meaning.toLowerCase() && c.term !== card.term,
-    );
+    // A synonym (채소 / 야채) would be a second right answer, so it never appears as a wrong one.
+    const candidates = pool.filter((c) => c.id !== card.id && !sameAnswer(c, card));
     // Prefer distractors of the same kind (verb with verbs, phrase with phrases…) so guessing by shape doesn't work.
     const similar = candidates.filter((c) => c.type === card.type && (c.part_of_speech ?? "") === (card.part_of_speech ?? ""));
     const picked = sample(similar, 3);

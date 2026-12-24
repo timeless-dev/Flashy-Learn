@@ -63,6 +63,28 @@ export function clamp(n: number, min: number, max: number) {
   return Math.min(max, Math.max(min, n));
 }
 
+/** "to see; to watch (TV)" → ["see", "watch"]. Same rule as ranked_glosses() in the ranked exam SQL. */
+export function glosses(meaning: string): string[] {
+  return meaning
+    .toLowerCase()
+    .replace(/\([^)]*\)/g, " ")
+    .split(/[,;/]/)
+    .map((part) =>
+      part
+        .replace(/\s+/g, " ")
+        .replace(/^[ .!?…]+|[ .!?…]+$/g, "")
+        .replace(/^(to be|to|an|a|the) /, ""),
+    )
+    .filter(Boolean);
+}
+
+/** True when two cards could both be the right answer: same word, or a meaning in common. */
+export function sameAnswer(a: { term: string; meaning: string }, b: { term: string; meaning: string }): boolean {
+  if (a.term === b.term) return true;
+  const known = new Set(glosses(a.meaning));
+  return glosses(b.meaning).some((g) => known.has(g));
+}
+
 export function scopeQuery(scope: {
   topic?: string | null;
   level?: string | null;

@@ -8,7 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { useProgress } from "@/lib/progress/provider";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
-import { cn, dayKey, scopeQuery, shuffle } from "@/lib/utils";
+import { cn, dayKey, sameAnswer, scopeQuery, shuffle } from "@/lib/utils";
 import { useLanguage } from "../language-context";
 import { Magpie } from "../art/illustrations";
 import { SessionSkeleton, SessionTopBar, StatTile } from "../session-ui";
@@ -57,16 +57,25 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
       setCards(null);
       setError(null);
       try {
-        const params = new URLSearchParams({ count: String(PAIRS), pool: String(PAIRS) });
+        const params = new URLSearchParams({ count: String(PAIRS), pool: String(PAIRS * 4) });
         if (topic) params.set("topic", topic);
         if (level) params.set("level", level);
         const res = await fetch(`/api/${lang}/practice?${params}`);
-        const data = (await res.json()) as { items?: Card[]; error?: string };
+        const data = (await res.json()) as { items?: Card[]; pool?: Card[]; error?: string };
         if (!res.ok) throw new Error(data.error ?? `Request failed (${res.status})`);
         if (cancelled) return;
-        // Avoid duplicate meanings within a round.
-        const seen = new Set<string>();
-        const items = (data.items ?? []).filter((c) => !seen.has(c.meaning) && seen.add(c.meaning));
+        // Two words with a meaning in common can't share a round: either match would be right.
+        const items: Card[] = [];
+        const add = (c: Card) => {
+          if (items.length < PAIRS && !items.some((x) => x.id === c.id || sameAnswer(x, c))) items.push(c);
+        };
+        (data.items ?? []).forEach(add);
+        if (items.length < (data.items ?? []).length) {
+          // Fill the gaps from the same topic or level. The pool is topped up with other words when the scope is small.
+          (data.pool ?? [])
+            .filter((c) => (!topic || c.topic_slugs.includes(topic)) && (!level || c.level_slug === level))
+            .forEach(add);
+        }
         setCards(items);
         setLeft(shuffle(items.map((c) => ({ id: `t-${c.id}`, cardId: c.id, side: "term" as const, label: c.term }))));
         setRight(shuffle(items.map((c) => ({ id: `m-${c.id}`, cardId: c.id, side: "meaning" as const, label: c.meaning }))));
