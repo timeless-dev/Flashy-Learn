@@ -1,22 +1,6 @@
 // Flat, cut-paper illustrations drawn for Flashy. All are decorative: give the
 // parent the accessible name.
-type ArtProps = { className?: string };
-
-const INK = "#1c1210";
-const CREAM = "#fff6dc";
-const TOMATO = "#f8410f";
-const CANDY = "#fb9bd0";
-const LEAF = "#2fb65a";
-const TANGERINE = "#ff9500";
-const LEMON = "#f7dc2a";
-
-function Svg({ viewBox, className, children }: ArtProps & { viewBox: string; children: React.ReactNode }) {
-  return (
-    <svg viewBox={viewBox} className={className} fill="none" aria-hidden focusable="false">
-      {children}
-    </svg>
-  );
-}
+import { CANDY, CREAM, INK, LEAF, LEMON, Svg, TANGERINE, TOMATO, type ArtProps } from "./kit";
 
 /** Goggle-eyed tiger, after the friendly ones in Korean folk painting (minhwa). */
 export function Tiger({ className }: ArtProps) {

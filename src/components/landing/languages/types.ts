@@ -8,15 +8,17 @@ import type { DeckCard } from "../swipe-deck";
  * name, tagline, levels and topics.
  */
 export interface LanguageLanding {
+  /** Poster paints, top to bottom. Korean's are the default. */
+  paint?: { hero: string; play: string; hill: string; round: string; topics: string };
   hero?: {
     title: React.ReactNode;
     sticker?: React.ReactNode;
-    blurb: (cards: number) => string;
+    blurb: (cards: number) => React.ReactNode;
     cards: HeroCard[];
   };
   /** A playable section about the writing system or the sounds. */
   play?: { title: string; text: string; stickers: React.ReactNode; toy: React.ReactNode };
   ladder?: { title: string; text: string; script?: { label: string; body: string }; mascot: React.ReactNode };
   round?: DeckCard[];
-  goodbye?: { title: string; letters: GoodbyeLetter[]; say: string; meaning: string; line: string };
+  goodbye?: { title: string; letters: GoodbyeLetter[]; letterClassName?: string; say: string; meaning: string; line: string };
 }

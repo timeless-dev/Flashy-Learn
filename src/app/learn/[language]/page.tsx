@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Dela_Gothic_One, ZCOOL_QingKe_HuangYou } from "next/font/google";
 import { notFound } from "next/navigation";
 import { LandingPage } from "@/components/landing/chrome";
 import { ContinueCta } from "@/components/landing/continue-cta";
@@ -14,6 +15,14 @@ import { color } from "@/lib/colors";
 import { getActiveLanguages, getCardCount, getExams, getLanguages, getLevels, getTopics } from "@/lib/content";
 import { landingHref, landingSlug } from "@/lib/landing";
 import { cn } from "@/lib/utils";
+
+/** Topic colours that are the same paint as a section under another name: such a topic would vanish on it. */
+const POP: Record<string, string> = { "bg-lemon": "bg-pop-amber", "bg-tangerine": "bg-pop-orange", "bg-candy": "bg-pop-pink" };
+
+// Poster lettering for scripts the headline font doesn't have. Browsers fetch only the pieces a page shows.
+const kanaDisplay = Dela_Gothic_One({ variable: "--font-cjk-display", weight: "400", display: "swap", preload: false });
+const hanziDisplay = ZCOOL_QingKe_HuangYou({ variable: "--font-cjk-display", weight: "400", display: "swap", preload: false });
+const FONTS: Record<string, string> = { ja: kanaDisplay.variable, zh: hanziDisplay.variable };
 
 // The language decides the whole page, and unknown ones 404, so the param is needed up front.
 export const instant = false;
@@ -43,7 +52,8 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
   if (!language) notFound();
   const { code, tts_locale: locale } = language;
   const [languages, cards, levels, topics, exams] = await Promise.all([getLanguages(), getCardCount(code), getLevels(code), getTopics(code), getExams(code)]);
-  const { hero, play, ladder, round, goodbye } = landingFor(code);
+  const { paint, hero, play, ladder, round, goodbye } = landingFor(code);
+  const topicsPaint = paint?.topics ?? "bg-lemon";
   const Mascot = FRIENDS[code]?.Art;
   const cta = <ContinueCta languages={[language]} />;
   const nav: [string, string][] = [
@@ -56,7 +66,7 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
   const stairs = levels.length > 0 && (
     <div id="levels" className={cn("relative px-4 pb-5 pt-24 sm:px-8 sm:pb-8 sm:pt-32", play && "mt-16 sm:mt-20")}>
       {/* the hill: a wide ellipse whose top edge arcs across the poster */}
-      <div className={`bg-grid absolute inset-y-0 -left-[12%] -right-[12%] bg-tangerine ${play ? "rounded-t-[50%_16rem] sm:rounded-t-[50%_22rem]" : ""}`} />
+      <div className={`bg-grid absolute inset-y-0 -left-[12%] -right-[12%] ${paint?.hill ?? "bg-tangerine"} ${play ? "rounded-t-[50%_16rem] sm:rounded-t-[50%_22rem]" : ""}`} />
       <div className="relative mx-auto max-w-5xl">
         <h2 className="font-display text-center text-[clamp(3.6rem,16vw,11rem)] uppercase leading-[0.86]">{ladder?.title ?? "Climb the levels"}</h2>
         <p className="mx-auto text-balance mb-8 mt-5 max-w-md text-center text-lg font-medium leading-snug">
@@ -74,10 +84,11 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
   );
 
   return (
+    <div data-study={code} className={cn("contents font-sans", FONTS[code])}>
     <LandingPage nav={nav} languages={languages} target={[language]}>
       <PosterHero
         locale={locale}
-        className="bg-tomato text-cream"
+        className={paint?.hero ?? "bg-tomato text-cream"}
         title={
           hero?.title ?? (
             <>
@@ -93,7 +104,7 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
       />
 
       {play ? (
-        <PlayArea id="play" locale={locale} className="bg-candy" tidyClassName="bottom-auto top-5">
+        <PlayArea id="play" locale={locale} className={paint?.play ?? "bg-candy"} tidyClassName="bottom-auto top-5">
           <div className="px-4 pt-14 sm:px-8 sm:pt-20">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="font-display text-[clamp(3.4rem,14vw,8rem)] uppercase leading-[0.88]">{play.title}</h2>
@@ -109,7 +120,7 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
       )}
 
       {round && (
-        <section id="round" className="poster grid items-center gap-12 bg-leaf px-5 py-14 sm:px-10 sm:py-20 lg:grid-cols-2 lg:px-16">
+        <section id="round" className={cn("poster grid items-center gap-12 px-5 py-14 sm:px-10 sm:py-20 lg:grid-cols-2 lg:px-16", paint?.round ?? "bg-leaf")}>
           <div className="text-center lg:text-left">
             <h2 className="font-display text-[clamp(3.6rem,15vw,10rem)] uppercase leading-[0.86]">Play a round</h2>
             <p className="mx-auto mt-6 max-w-md text-balance text-lg font-medium leading-snug lg:mx-0">
@@ -121,7 +132,7 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
       )}
 
       {topics.length > 0 && (
-        <section id="topics" className="poster bg-lemon py-8 sm:py-10">
+        <section id="topics" className={cn("poster py-8 sm:py-10", topicsPaint)}>
           <h2 className="font-display text-balance px-5 text-center text-4xl uppercase leading-none sm:text-5xl">{topics.length} topics to pick from</h2>
           <div className="scrollbar-none mt-6 overflow-x-auto [mask-image:linear-gradient(to_right,transparent,black_4%,black_96%,transparent)]">
             <div className="flex w-max animate-marquee focus-within:[animation-play-state:paused] hover:[animation-play-state:paused]">
@@ -134,7 +145,7 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
                         tabIndex={copy ? -1 : undefined}
                         className={cn(
                           "flex h-16 items-center gap-3 whitespace-nowrap rounded-full pl-4 pr-6 transition hover:-rotate-2 hover:scale-105",
-                          t.color === "amber" ? "bg-cream" : color(t.color).pop,
+                          color(t.color).pop.startsWith(POP[topicsPaint] ?? topicsPaint) ? "bg-cream" : color(t.color).pop,
                         )}
                       >
                         <span className="text-3xl">{t.icon ?? "📚"}</span>
@@ -156,6 +167,7 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
         title={goodbye?.title ?? "See you soon"}
         showTitle={!goodbye}
         letters={goodbye?.letters ?? []}
+        letterClassName={goodbye?.letterClassName}
         say={goodbye?.say}
         meaning={goodbye?.meaning}
         locale={locale}
@@ -163,5 +175,6 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
         cta={cta}
       />
     </LandingPage>
+    </div>
   );
 }

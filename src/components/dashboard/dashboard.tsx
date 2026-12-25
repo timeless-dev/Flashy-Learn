@@ -11,6 +11,7 @@ import type { Language, Level, Topic } from "@/lib/types";
 import { addDays, cn, dayKey, formatInterval } from "@/lib/utils";
 import { useNow } from "@/lib/use-now";
 import { MoonRabbit, Tiger } from "../art/illustrations";
+import { useLanguage } from "../language-context";
 import { buttonVariants } from "../ui/button";
 import { Ring, SectionHeader, Skeleton } from "../ui/primitives";
 import { LevelCard, TopicCard, groupLevels } from "../deck/deck-cards";
@@ -149,9 +150,11 @@ export function WeekStrip() {
 }
 
 export function TipCard() {
+  const language = useLanguage();
   const now = useNow();
   if (!now) return <Skeleton className="h-36 rounded-3xl" />;
-  const tip = TIPS[Math.floor(now.getTime() / 86_400_000) % TIPS.length];
+  const tips = TIPS.filter((t) => !t.script || language.has_romanization);
+  const tip = tips[Math.floor(now.getTime() / 86_400_000) % tips.length];
   return (
     <div className="rounded-[1.75rem] bg-candy p-5">
       <div className="flex items-center gap-2">

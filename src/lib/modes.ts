@@ -90,10 +90,11 @@ export const GREETINGS: Record<string, string> = {
   ja: "こんにちは",
   zh: "你好",
   es: "¡Hola",
+  de: "Hallo",
 };
 
 // Short, evidence-based study tips shown on the dashboard.
-export const TIPS = [
+export const TIPS: { title: string; body: string; script?: boolean }[] = [
   { title: "Little and often wins", body: "Ten minutes a day beats an hour once a week. Spacing practice out is one of the most reliable findings in memory research." },
   { title: "Guess before you flip", body: "Say the answer out loud before revealing it. The effort of retrieving — even if you're wrong — is what builds memory." },
   { title: "Be honest with ratings", body: "Pressing “Again” isn't failing. It tells the scheduler to show the card sooner, so you actually learn it." },
@@ -101,5 +102,5 @@ export const TIPS = [
   { title: "Mix it up", body: "Switching between topics and modes (interleaving) feels harder but leads to better long-term retention than blocks of one thing." },
   { title: "Use the mnemonic", body: "A vivid, silly image tied to the sound of a word can cut learning time dramatically. Make your own if ours doesn't click." },
   { title: "Sleep on it", body: "Memories consolidate during sleep. A short review before bed and another in the morning is a powerful combo." },
-  { title: "Read the script, not romanization", body: "Romanization is a crutch. Hide it in Settings once you know the letters, and your reading speed will jump." },
+  { title: "Read the script, not romanization", body: "Romanization is a crutch. Hide it in Settings once you know the letters, and your reading speed will jump.", script: true },
 ];

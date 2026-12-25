@@ -178,19 +178,25 @@ async function seedLanguage(lang) {
 }
 
 try {
+  // A language opens once its content is in. One that is open already stays open meanwhile.
+  const open = new Set(must(await db.from("languages").select("code").eq("is_active", true), "languages").map((l) => l.code));
+  const rows = requested.length ? languages.filter((l) => langs.includes(l.code)) : languages;
   must(
     await db.from("languages").upsert(
-      languages.map((l) => ({
+      rows.map((l) => ({
         code: l.code, name: l.name, native_name: l.native_name, flag: nul(l.flag), tts_locale: l.tts_locale,
-        script_name: nul(l.script_name), has_romanization: !!l.has_romanization, is_active: !!l.is_active,
+        script_name: nul(l.script_name), has_romanization: !!l.has_romanization, is_active: !!l.is_active && open.has(l.code),
         sort_order: l.sort_order ?? 0, accent: nul(l.accent), tagline: nul(l.tagline),
       })),
       { onConflict: "code" },
     ),
     "languages",
   );
-  console.log(`✓ ${languages.length} languages`);
-  for (const lang of langs) await seedLanguage(lang);
+  console.log(`✓ ${rows.length} languages`);
+  for (const lang of langs) {
+    await seedLanguage(lang);
+    if (rows.find((l) => l.code === lang)?.is_active) must(await db.from("languages").update({ is_active: true }).eq("code", lang), "open the language");
+  }
 
   const site = process.env.SITE_URL;
   const secret = process.env.REVALIDATE_SECRET;

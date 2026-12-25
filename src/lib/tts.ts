@@ -12,11 +12,13 @@ function pickVoice(locale: string): SpeechSynthesisVoice | undefined {
   const voices = window.speechSynthesis.getVoices();
   const lang = locale.toLowerCase();
   const base = lang.split("-")[0];
-  const matches = voices.filter((v) => v.lang.toLowerCase().replace("_", "-").startsWith(base));
+  const code = (v: SpeechSynthesisVoice) => v.lang.toLowerCase().replace("_", "-").replace(/^cmn/, "zh");
+  // A Cantonese voice (zh-HK, yue) would read Mandarin words with other sounds.
+  const matches = voices.filter((v) => code(v).startsWith(base) && !(base === "zh" && /hk|mo$/.test(code(v))));
   // Prefer natural / online voices, then exact locale.
   return (
-    matches.find((v) => /natural|neural|online|google/i.test(v.name) && v.lang.toLowerCase().replace("_", "-") === lang) ??
-    matches.find((v) => v.lang.toLowerCase().replace("_", "-") === lang) ??
+    matches.find((v) => /natural|neural|online|google/i.test(v.name) && code(v) === lang) ??
+    matches.find((v) => code(v) === lang) ??
     matches[0]
   );
 }
@@ -35,16 +37,31 @@ export function stopSpeaking() {
   queue.length = 0;
 }
 
+// Speaker names in front of each line of an exam dialogue.
+const SPEAKERS =
+  /^[ \t]*(?:(?:男|女)(?:の人|の子|の学生|性|生|士)?|先生|学生|店員|客|医者|社員|課長|部長|司会|司会者|アナウンサー|レポーター|父|母|夫|妻|息子|娘|老师|顾客|服务员|主持人|记者|旁白|[A-ZＡ-Ｚ]|Hombre|Mujer|Chico|Chica|Niño|Niña|Locutor|Locutora|Presentador|Presentadora|Narrador|Narradora|Entrevistador|Entrevistadora|Mann|Frau|Junge|Mädchen|Sprecher|Sprecherin|Moderator|Moderatorin|Reporter|Reporterin)(?: ?[1-3A-C１-３])?[ \t]*[:：][ \t]*/gm;
+
+/** An exam script without its speaker labels ("남자:", "女：", "Frau:"), ready to be read aloud. */
+export function spokenText(text: string): string {
+  const bare = /[가-힣]/.test(text) ? text.replace(/(남자|여자|남|여|[A-Z가-힣]{1,3})\s*[:：]\s*/g, " ") : text.replace(SPEAKERS, "");
+  return bare.replace(/\s+/g, " ").trim();
+}
+
 /**
  * Splits long text at sentence ends. Some browsers stop a single utterance after about
- * 15 seconds, which would cut off exam lectures and dialogues.
+ * 15 seconds, which would cut off exam lectures and dialogues. Japanese and Chinese have no
+ * spaces and say more per character, so their pieces are shorter and may end at a comma.
  */
-export function speechChunks(text: string, max = 80): string[] {
-  const sentences = text.replace(/([.?!。？！]["”’')]*)\s+/g, "$1\n").split("\n");
+export function speechChunks(text: string, max = /[\u3040-\u30ff\u4e00-\u9fff]/.test(text) && !/[가-힣]/.test(text) ? 45 : 80): string[] {
+  const pieces = text
+    .replace(/([.?!]["”’')]*)\s+/g, "$1\n")
+    .replace(/([。？！]["”’')」』）]*)\s*/g, "$1\n")
+    .split("\n")
+    .flatMap((s) => (s.length > max ? s.split(/(?<=[、，；])/) : [s]));
   const chunks: string[] = [];
-  for (const s of sentences) {
+  for (const s of pieces) {
     const last = chunks[chunks.length - 1];
-    if (last !== undefined && last.length + s.length < max) chunks[chunks.length - 1] = `${last} ${s}`;
+    if (last !== undefined && last.length + s.length < max) chunks[chunks.length - 1] = `${last}${/[。？！」』）、，；]$/.test(last) ? "" : " "}${s}`;
     else chunks.push(s);
   }
   return chunks.map((c) => c.trim()).filter(Boolean);

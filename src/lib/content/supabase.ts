@@ -10,6 +10,8 @@ import type {
   ScriptCharacter,
   Topic,
 } from "../types";
+import { parseExample } from "../example";
+import { PAPER_PREFIXES } from "../mock-papers";
 import { mediaUrl } from "../supabase/config";
 import { getPublicSupabase } from "../supabase/server";
 import type { ContentSource } from "./source";
@@ -37,7 +39,7 @@ function toCard(r: Row): Card {
     ipa: r.ipa,
     meaning: r.meaning,
     part_of_speech: r.part_of_speech,
-    example: r.example,
+    ...parseExample(r.example),
     example_romanization: r.example_romanization,
     example_translation: r.example_translation,
     mnemonic: r.mnemonic,
@@ -204,7 +206,7 @@ export const supabaseSource: ContentSource = {
   async paperKeys(lang) {
     const db = getPublicSupabase();
     const rows = check(
-      await db.from("questions").select("key").eq("language_code", lang).like("key", "topik%"),
+      await db.from("questions").select("key").eq("language_code", lang).or(PAPER_PREFIXES.map((p) => `key.like.${p}*`).join(",")),
       "paper keys",
     ) as { key: string }[];
     return rows.map((r) => r.key);

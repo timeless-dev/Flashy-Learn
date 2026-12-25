@@ -102,6 +102,11 @@ export function scopeQuery(scope: {
   return q ? `?${q}` : "";
 }
 
+/** For searching: lower case and without accents, so "pengyou" finds "péngyou" and "strasse" finds "Straße". Hangul and kana stay whole. */
+export function fold(s: string): string {
+  return s.toLowerCase().replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").normalize("NFC");
+}
+
 /** Escape a string for use inside a RegExp. */
 export function escapeRegExp(s: string) {
   return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");

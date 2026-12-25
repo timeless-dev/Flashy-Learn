@@ -20,10 +20,10 @@
     "tts_locale": "ja-JP",
     "script_name": "Kana",
     "has_romanization": true,
-    "is_active": false,
+    "is_active": true,
     "sort_order": 2,
     "accent": "rose",
-    "tagline": "Hiragana, katakana and JLPT N5–N1 vocabulary."
+    "tagline": "Learn the kana in a week, then climb from JLPT N5 to N1."
   },
   {
     "code": "zh",
@@ -31,12 +31,12 @@
     "native_name": "中文",
     "flag": "🇨🇳",
     "tts_locale": "zh-CN",
-    "script_name": "Hanzi",
+    "script_name": "Pinyin",
     "has_romanization": true,
-    "is_active": false,
+    "is_active": true,
     "sort_order": 3,
     "accent": "amber",
-    "tagline": "Tones, characters and HSK 1–6 vocabulary."
+    "tagline": "Hear the tones, read the characters, climb the new HSK levels."
   },
   {
     "code": "es",
@@ -44,11 +44,24 @@
     "native_name": "Español",
     "flag": "🇪🇸",
     "tts_locale": "es-ES",
-    "script_name": null,
+    "script_name": "Alphabet",
     "has_romanization": false,
-    "is_active": false,
+    "is_active": true,
     "sort_order": 4,
     "accent": "orange",
-    "tagline": "Everyday Spanish and DELE A1–C2 vocabulary."
+    "tagline": "Words, verbs and phrases from your first hola to DELE C2."
+  },
+  {
+    "code": "de",
+    "name": "German",
+    "native_name": "Deutsch",
+    "flag": "🇩🇪",
+    "tts_locale": "de-DE",
+    "script_name": "Alphabet",
+    "has_romanization": false,
+    "is_active": true,
+    "sort_order": 5,
+    "accent": "amber",
+    "tagline": "Articles, long words and all, from Hallo to Goethe C2."
   }
 ]

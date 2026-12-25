@@ -5,10 +5,11 @@ import { useMemo, useState } from "react";
 import { levelColor } from "@/lib/colors";
 import { useSrsStates } from "@/lib/progress/hooks";
 import { statusOf, type CardStatus } from "@/lib/progress/srs";
+import { searcher, spokenTerm } from "@/lib/study-text";
 import type { CardDetail, Level, ListCard, Topic } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
-import { ExampleSentence, JamoBreakdown } from "../card-bits";
+import { ExampleSentence, readingOf, TermBreakdown } from "../card-bits";
 import { buttonVariants } from "../ui/button";
 import { Badge, Skeleton } from "../ui/primitives";
 import { useCardDetails } from "./use-card-details";
@@ -54,21 +55,16 @@ export function WordList({
   const topicBySlug = useMemo(() => new Map(topics.map((t) => [t.slug, t])), [topics]);
 
   const rows = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const matches = searcher(query, lang);
     return cards
       .map((c) => ({ card: c, status: statusOf(states.get(c.id)) }))
       .filter(({ card, status }) => {
         if (filter === "new" && status !== "new") return false;
         if (filter === "learning" && status !== "learning") return false;
         if (filter === "learned" && status !== "young" && status !== "mature") return false;
-        if (!q) return true;
-        return (
-          card.term.toLowerCase().includes(q) ||
-          card.meaning.toLowerCase().includes(q) ||
-          (card.romanization ?? "").toLowerCase().includes(q)
-        );
+        return matches(card);
       });
-  }, [cards, states, query, filter]);
+  }, [cards, states, query, filter, lang]);
 
   const counts = useMemo(() => {
     const c = { all: cards.length, new: 0, learning: 0, learned: 0 };
@@ -92,7 +88,7 @@ export function WordList({
               setQuery(e.target.value);
               setShown(STEP);
             }}
-            placeholder="Search words, meanings, romanization…"
+            placeholder={lang === "es" || lang === "de" ? "Search words, meanings, forms…" : lang === "zh" ? "Search words, meanings, pinyin…" : "Search words, meanings, romanization…"}
             className="h-10 w-full rounded-full border border-slate-200 bg-slate-50 pl-9 pr-3 text-sm outline-none transition focus:border-brand-300 focus:bg-card focus:ring-4 focus:ring-brand-100"
           />
         </label>
@@ -137,7 +133,7 @@ export function WordList({
                 >
                   <span className={cn("size-2 shrink-0 rounded-full", STATUS_STYLE[status].dot)} title={STATUS_STYLE[status].label} />
                   <div className="min-w-0 flex-1 sm:flex sm:items-baseline sm:gap-3">
-                    <span className="font-kr text-lg font-bold text-ink">{card.term}</span>
+                    <span lang={lang} className="font-kr text-lg font-bold text-ink">{card.term}</span>
                     {card.romanization && <span className="ml-2 text-xs text-slate-400 sm:ml-0">{card.romanization}</span>}
                     <p className="truncate text-sm text-slate-600 sm:ml-auto sm:max-w-[45%] sm:text-right">{card.meaning}</p>
                   </div>
@@ -151,10 +147,10 @@ export function WordList({
                         </span>
                       ))}
                   </div>
-                  <AudioButton text={card.term} audioUrl={card.audio_url} size="sm" />
+                  <AudioButton text={spokenTerm(card, lang)} audioUrl={card.audio_url} size="sm" />
                   <ChevronDown className={cn("size-4 shrink-0 text-slate-300 transition", isOpen && "rotate-180")} />
                 </div>
-                {isOpen && <OpenedWord card={card} detail={details.get(card.id)} onRetry={() => load(card.id)} />}
+                {isOpen && <OpenedWord lang={lang} card={card} detail={details.get(card.id)} onRetry={() => load(card.id)} />}
               </li>
             );
           })}
@@ -183,7 +179,9 @@ export function WordList({
 }
 
 /** The part under an opened row. The letters come from the word itself, the rest has to load. */
-function OpenedWord({ card, detail, onRetry }: { card: ListCard; detail: CardDetail | "error" | undefined; onRetry: () => void }) {
+function OpenedWord({ lang, card, detail, onRetry }: { lang: string; card: ListCard; detail: CardDetail | "error" | undefined; onRetry: () => void }) {
+  const ready = detail && detail !== "error" ? detail : null;
+  const reading = ready && readingOf(ready, lang);
   return (
     <div className="grid gap-3 bg-slate-50 px-4 pb-4 pl-9 sm:grid-cols-2" aria-busy={!detail}>
       <div className="space-y-3">
@@ -197,14 +195,16 @@ function OpenedWord({ card, detail, onRetry }: { card: ListCard; detail: CardDet
           </p>
         )}
         {detail && detail !== "error" && <ExampleSentence card={{ ...detail, term: card.term }} />}
-        <JamoBreakdown text={card.term} />
+        {(detail || lang !== "ja") && (
+          <TermBreakdown term={card.term} reading={ready?.pronunciation} romanization={card.romanization} />
+        )}
       </div>
       {!detail && <Skeleton className="h-28 rounded-2xl" />}
       {detail && detail !== "error" && (
         <div className="space-y-2 text-sm">
-          {detail.pronunciation && (
+          {reading && (
             <p className="text-slate-600">
-              <span className="font-semibold">Pronounced:</span> <span className="font-kr">{detail.pronunciation}</span>
+              <span className="font-semibold">{lang === "ja" ? "Reading:" : "Pronounced:"}</span> <span lang={lang} className="font-kr">{reading}</span>
               {detail.ipa && <span className="ml-2 font-serif italic text-slate-400">/{detail.ipa}/</span>}
             </p>
           )}

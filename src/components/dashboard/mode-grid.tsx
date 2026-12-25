@@ -1,5 +1,6 @@
 import { ArrowLeftRight, BookOpen, FileCheck2, Headphones, Layers, ListChecks, Puzzle, TextCursorInput } from "lucide-react";
 import Link from "next/link";
+import { SCRIPT_GUIDES } from "@/components/alphabet/guides";
 import { color } from "@/lib/colors";
 import { MODES, modeHref, type ModeId } from "@/lib/modes";
 import type { Language } from "@/lib/types";
@@ -59,9 +60,9 @@ export function ModeGrid({
           href={`/${language.code}/alphabet`}
           className="group relative flex min-h-44 flex-col overflow-hidden rounded-[1.75rem] bg-tomato p-5 text-ink transition duration-200 hover:-rotate-1 hover:scale-[1.02]"
         >
-          <span className="font-display absolute -bottom-3 -right-2 rotate-12 text-8xl leading-none text-ink/20 transition duration-300 group-hover:rotate-0">한</span>
+          <span className="font-display absolute -bottom-3 -right-2 rotate-12 text-8xl leading-none text-ink/20 transition duration-300 group-hover:rotate-0">{SCRIPT_GUIDES[language.code]?.tile.sign ?? language.native_name[0]}</span>
           <h3 className="font-display relative text-[1.7rem] uppercase leading-[0.92] sm:text-3xl">{language.script_name} guide</h3>
-          {!compact && <p className="relative mt-2 text-[13px] font-semibold leading-snug">Every letter with its sound, a memory hook and a syllable builder.</p>}
+          {!compact && <p className="relative mt-2 text-[13px] font-semibold leading-snug">{SCRIPT_GUIDES[language.code]?.tile.text ?? "Every letter with its sound and a memory hook."}</p>}
           <span className="relative mt-auto pt-4 text-[11px] font-bold">Foundations</span>
         </Link>
       )}

@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "jlpt-n5",
+    "exam": "jlpt",
+    "tier": "JLPT",
+    "name": "N5",
+    "cefr": "A1",
+    "description": "Can read hiragana, katakana and a first set of kanji, and follow short, slow conversations about everyday life.",
+    "target_words": 800,
+    "sort_order": 1
+  },
+  {
+    "slug": "jlpt-n4",
+    "exam": "jlpt",
+    "tier": "JLPT",
+    "name": "N4",
+    "cefr": "A2",
+    "description": "Can read about familiar daily topics in basic words and kanji, and follow everyday conversations when people speak slowly.",
+    "target_words": 1500,
+    "sort_order": 2
+  },
+  {
+    "slug": "jlpt-n3",
+    "exam": "jlpt",
+    "tier": "JLPT",
+    "name": "N3",
+    "cefr": "A2–B1",
+    "description": "Can follow everyday Japanese to a good degree: newspaper headlines, notes and conversations at close to natural speed.",
+    "target_words": 3700,
+    "sort_order": 3
+  },
+  {
+    "slug": "jlpt-n2",
+    "exam": "jlpt",
+    "tier": "JLPT",
+    "name": "N2",
+    "cefr": "B1–B2",
+    "description": "Can read articles and clear opinion pieces, and follow news and conversations at nearly natural speed. Many employers in Japan ask for this level.",
+    "target_words": 6000,
+    "sort_order": 4
+  },
+  {
+    "slug": "jlpt-n1",
+    "exam": "jlpt",
+    "tier": "JLPT",
+    "name": "N1",
+    "cefr": "B2–C1",
+    "description": "Can read complex, abstract writing such as editorials and reviews, and follow lectures and news at natural speed.",
+    "target_words": 10000,
+    "sort_order": 5
+  }
+]

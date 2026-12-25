@@ -1,6 +1,11 @@
 // Shared helpers for the content scripts (validate + seed).
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
+import { SCRIPT_GUIDES } from "../src/components/alphabet/guides.ts";
+import { isHan, splitPinyin } from "../src/lib/chinese.ts";
+import { parseExample } from "../src/lib/example.ts";
+import { furigana } from "../src/lib/japanese.ts";
+import { PAPER_FORMATS, PAPER_PREFIXES, parsePaperKey } from "../src/lib/mock-papers.ts";
 
 export const ROOT = resolve(import.meta.dirname, "..");
 export const CONTENT = join(ROOT, "content");
@@ -22,6 +27,55 @@ export function loadLanguage(lang) {
   return out;
 }
 
+const KANA = /^[\u3041-\u309f\u30a0-\u30ff\s〜・、。（）]+$/;
+const hanCount = (s) => [...s].filter(isHan).length;
+
+/** What only one language's cards have to get right. Returns the problems of one card. */
+function cardProblems(c, lang) {
+  const out = [];
+  const raw = c.example ?? "";
+  const { example, example_marks } = parseExample(raw);
+  if (!/^(?:[^{}]*\{[^{}]+\})*[^{}]*$/.test(raw)) out.push("braces in the example don't pair up");
+  for (const f of ["term", "romanization", "pronunciation", "meaning", "example_romanization", "example_translation", "notes", "mnemonic"])
+    if (/[{}]/.test(c[f] ?? "")) out.push(`braces belong in the example only, not in "${f}"`);
+  // Korean finds the word in its example by itself; the other languages mark it.
+  if (lang !== "ko" && example && !example_marks?.length) out.push("mark the word in the example with {braces}");
+  if (lang === "ja") {
+    if (c.pronunciation && !KANA.test(c.pronunciation)) out.push(`"pronunciation" has to be kana: ${c.pronunciation}`);
+    if (c.pronunciation && !furigana(c.term, c.pronunciation)) out.push(`reading ${c.pronunciation} doesn't fit ${c.term}`);
+    if (example && !(c.example_romanization && furigana(example, c.example_romanization))) out.push("the example's kana reading doesn't fit it");
+  }
+  if (lang === "zh") {
+    if (!splitPinyin(c.romanization ?? "", hanCount(c.term))) out.push(`pinyin ${c.romanization} doesn't fit ${c.term}`);
+    if (example && !splitPinyin(c.example_romanization ?? "", hanCount(example))) out.push("the example's pinyin doesn't fit it");
+  }
+  return out;
+}
+
+/** Mock papers have to be complete: every question from 1 to the last, in the right section. */
+function paperProblems(questions) {
+  const out = [];
+  const papers = new Map();
+  for (const q of questions) {
+    const p = parsePaperKey(q.key);
+    if (p) papers.set(p.paper, [...(papers.get(p.paper) ?? []), { ...p, kind: q.kind }]);
+    else if (PAPER_PREFIXES.some((x) => q.key?.startsWith(x))) out.push(`question ${q.key}: starts like a mock paper's key, but isn't one`);
+  }
+  for (const [id, items] of papers) {
+    const { sections } = PAPER_FORMATS[items[0].format];
+    for (const s of sections) {
+      for (let n = s.from; n <= s.to; n++) {
+        const q = items.find((i) => i.number === n);
+        if (!q) out.push(`paper ${id}: question ${n} is missing`);
+        else if ((q.kind === "listening") !== (s.id === "listening")) out.push(`paper ${id}: question ${n} is ${q.kind}, but its section is ${s.label}`);
+      }
+    }
+    const last = sections.at(-1).to;
+    for (const i of items) if (i.number > last) out.push(`paper ${id}: question ${i.number} is past the last one (${last})`);
+  }
+  return out;
+}
+
 /** Returns a list of human-readable problems (empty = valid). */
 export function validate(bundle, languages) {
   const errors = [];
@@ -29,6 +83,8 @@ export function validate(bundle, languages) {
   const e = (msg) => errors.push(`[${lang}] ${msg}`);
 
   if (!languages.some((l) => l.code === lang)) e(`language "${lang}" missing from content/languages.json`);
+
+  if (languages.some((l) => l.code === lang && l.is_active)) for (const part of ["cards", "questions"]) if (!bundle[part].length) e(`is open in languages.json but has no ${part}`);
 
   const dupes = (items, key, label) => {
     const seen = new Set();
@@ -55,7 +111,13 @@ export function validate(bundle, languages) {
     if (c.type && !["word", "phrase", "grammar"].includes(c.type)) e(`card ${c.key}: bad type "${c.type}"`);
     if (c.level && !levels.has(c.level)) e(`card ${c.key}: unknown level "${c.level}"`);
     for (const t of c.topics ?? []) if (!topics.has(t)) e(`card ${c.key}: unknown topic "${t}"`);
+    for (const p of cardProblems(c, lang)) e(`card ${c.key}: ${p}`);
   }
+
+  const kinds = SCRIPT_GUIDES[lang]?.groups.map((g) => g.kind);
+  if (kinds) for (const c of bundle.characters) if (!kinds.includes(c.kind)) e(`character ${c.char}: kind "${c.kind}" isn't one of ${kinds.join(", ")}`);
+
+  for (const p of paperProblems(bundle.questions)) e(p);
 
   for (const q of bundle.questions) {
     if (!["vocabulary", "grammar", "reading", "listening"].includes(q.kind)) e(`question ${q.key}: bad kind "${q.kind}"`);
@@ -64,6 +126,7 @@ export function validate(bundle, languages) {
     if (!Array.isArray(q.options) || q.options.length < 2) e(`question ${q.key}: needs at least 2 options`);
     else if (!(Number.isInteger(q.answer) && q.answer >= 0 && q.answer < q.options.length))
       e(`question ${q.key}: answer index ${q.answer} out of range`);
+    if (Array.isArray(q.options) && new Set(q.options.map((o) => o.text)).size !== q.options.length) e(`question ${q.key}: two options are the same`);
     if (q.kind === "listening" && !q.audio_text && !q.audio) e(`question ${q.key}: listening needs "audio_text" or "audio"`);
   }
   return errors;

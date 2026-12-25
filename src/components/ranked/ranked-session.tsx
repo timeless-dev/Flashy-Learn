@@ -8,6 +8,7 @@ import { useProgress } from "@/lib/progress/provider";
 import { finishRankedExam, startRankedExam, type RankedAttempt, type RankedKind, type RankedResult } from "@/lib/ranked";
 import { RANKED_SIZE } from "@/lib/ranked-size";
 import { mediaUrl } from "@/lib/supabase/config";
+import { mixedReading } from "@/lib/study-text";
 import { hasVoice, speak, stopSpeaking } from "@/lib/tts";
 import type { Language } from "@/lib/types";
 import { cn, dayKey, pluralize, scopeQuery } from "@/lib/utils";
@@ -328,6 +329,12 @@ function Question({ exam, index, language, onAnswer }: { exam: RankedAttempt; in
                   <Snail className="size-5" />
                 </button>
               </div>
+              {/* The voice may pick another reading than the question means, so the word is shown too. */}
+              {mixedReading(q.prompt, language.code) && (
+                <p lang={language.code} className="font-kr mt-4 text-4xl font-black leading-none">
+                  {q.prompt}
+                </p>
+              )}
               <p className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium">
                 <Headphones className="size-4" /> Listen, then choose the meaning
               </p>

@@ -66,7 +66,7 @@ export function DeckHeader({
           <div className="min-w-0 flex-1">
             {eyebrow && <p className="text-sm font-bold">{eyebrow}</p>}
             <h1 className="mt-0.5 font-display uppercase text-ink text-5xl leading-[0.9] sm:text-6xl">
-              {title} {subtitle && <span className="font-kr ml-1 whitespace-nowrap text-2xl font-bold sm:text-3xl">{subtitle}</span>}
+              {title} {subtitle && <span lang={lang} className="font-kr ml-1 whitespace-nowrap text-2xl font-bold sm:text-3xl">{subtitle}</span>}
             </h1>
             {description && <p className="mt-3 max-w-2xl font-medium leading-snug">{description}</p>}
             <div className="mt-5 max-w-lg rounded-2xl bg-card p-4">

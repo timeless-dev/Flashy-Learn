@@ -5,7 +5,9 @@ import { AnimatePresence, motion } from "motion/react";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
+import { clozeParts } from "@/lib/example";
 import { useProgress } from "@/lib/progress/provider";
+import { spokenTerm, termSize } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
 import { cn, dayKey, escapeRegExp, sample, sameAnswer, shuffle } from "@/lib/utils";
@@ -18,13 +20,18 @@ import { QuizResults, type QuizAnswer } from "./quiz-results";
 export type QType = "meaning" | "reverse" | "listening" | "cloze";
 type QuizMode = QType | "mixed";
 
+interface ClozePart {
+  text: string;
+  blank: boolean;
+}
+
 interface QuizQuestion {
   id: string;
   type: QType;
   card: Card;
   options: Card[];
   answer: number;
-  cloze?: { before: string; after: string };
+  cloze?: ClozePart[];
 }
 
 const TYPE_LABEL: Record<QType, string> = {
@@ -41,9 +48,10 @@ const PAINT: Record<QType, string> = {
   cloze: "bg-lemon",
 };
 
-/** Find the term (or its stem) inside the example sentence for a cloze question. */
-function clozeFor(card: Card): { before: string; after: string } | null {
+/** The example with the term blanked out: where the content marks it, or else by finding the term (or its stem). */
+function clozeFor(card: Card): ClozePart[] | null {
   if (!card.example || card.type === "grammar") return null;
+  if (card.example_marks) return clozeParts(card.example, card.example_marks);
   const stem = card.term.replace(/다$/, "");
   for (const t of [card.term, stem.length >= 1 && stem !== card.term ? stem : null]) {
     if (!t) continue;
@@ -53,7 +61,12 @@ function clozeFor(card: Card): { before: string; after: string } | null {
       const start = m.index;
       let end = start + t.length;
       while (end < card.example.length && !/[\s.,!?·]/.test(card.example[end])) end++;
-      return { before: card.example.slice(0, start), after: card.example.slice(end) };
+      return [
+        { text: card.example.slice(0, start), blank: false },
+        // Shown once answered: the dictionary form, which is what the options list.
+        { text: card.term, blank: true },
+        { text: card.example.slice(end), blank: false },
+      ];
     }
   }
   return null;
@@ -67,7 +80,9 @@ function buildQuestions(items: Card[], pool: Card[], mode: QuizMode): QuizQuesti
     if (type === "cloze" && !cloze) type = "meaning";
 
     // A synonym (채소 / 야채) would be a second right answer, so it never appears as a wrong one.
-    const candidates = pool.filter((c) => c.id !== card.id && !sameAnswer(c, card));
+    // A word that sounds the same (他 / 她) would be a second right answer when you only hear it.
+    const sound = (c: Card) => (c.pronunciation ?? c.term).replace(/[\s[\]]/g, "");
+    const candidates = pool.filter((c) => c.id !== card.id && !sameAnswer(c, card) && !(type === "listening" && sound(c) === sound(card)));
     // Prefer distractors of the same kind (verb with verbs, phrase with phrases…) so guessing by shape doesn't work.
     const similar = candidates.filter((c) => c.type === card.type && (c.part_of_speech ?? "") === (card.part_of_speech ?? ""));
     const picked = sample(similar, 3);
@@ -142,13 +157,13 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
   const play = useCallback(
     (slow = false) => {
       if (!q) return;
-      speak(q.card.term, {
+      speak(spokenTerm(q.card, language.code), {
         locale: language.tts_locale,
         rate: slow ? Math.max(0.5, settings.speechRate - 0.35) : settings.speechRate,
         audioUrl: slow ? null : q.card.audio_url,
       });
     },
-    [q, language.tts_locale, settings.speechRate],
+    [q, language.code, language.tts_locale, settings.speechRate],
   );
 
   // Listening questions speak on arrival.
@@ -167,7 +182,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
       setCombo((c) => (correct ? c + 1 : 0));
       setAnswers((a) => [...a, { card: q.card, type: q.type, correct, chosen: q.options[i] }]);
       if (q.type !== "listening" && settings.autoplayAudio) {
-        speak(q.card.term, { locale: language.tts_locale, rate: settings.speechRate, audioUrl: q.card.audio_url });
+        speak(spokenTerm(q.card, lang), { locale: language.tts_locale, rate: settings.speechRate, audioUrl: q.card.audio_url });
       }
       store
         .bumpActivity(lang, dayKey(new Date()), { quiz_answers: 1, quiz_correct: correct ? 1 : 0, xp: correct ? 2 : 0 })
@@ -261,13 +276,16 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
   const current = q!;
   const answered = picked !== null;
   const wasCorrect = answered && picked === current.answer;
-  const showRoman = settings.romanization === "always" || (settings.romanization === "after-reveal" && answered);
+  // Languages in Latin letters keep a word's other forms in this field: shown after answering, whatever the setting.
+  const roman = language.has_romanization ? settings.romanization : "after-reveal";
+  const showRoman = roman === "always" || (roman === "after-reveal" && answered);
+  const size = lang === "ko" ? "text-5xl sm:text-7xl" : termSize(current.card.term, lang);
   const optionIsTerm = current.type === "reverse" || current.type === "cloze";
 
   const title =
     current.type === "meaning" ? (
       <>
-        What does <span className="font-kr font-black">{current.card.term}</span> mean?
+        What does <span lang={lang} className="font-kr font-black">{current.card.term}</span> mean?
       </>
     ) : current.type === "reverse" ? (
       <>How do you say this in {language.name}?</>
@@ -311,7 +329,10 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
             <div className={cn("mt-5 rounded-[2rem] p-6 text-center text-ink sm:p-10", PAINT[current.type])}>
               {current.type === "meaning" && (
                 <>
-                  <p className="font-kr text-5xl font-black leading-tight sm:text-7xl">{current.card.term}</p>
+                  <p lang={lang} className={cn("font-kr font-black leading-tight", size)}>{current.card.term}</p>
+                  {showRoman && lang === "ja" && current.card.pronunciation && (
+                    <p lang="ja" className="font-kr mt-2 text-base font-bold">{current.card.pronunciation}</p>
+                  )}
                   {showRoman && current.card.romanization && <p className="mt-2 text-sm font-medium text-ink/80">{current.card.romanization}</p>}
                 </>
               )}
@@ -343,7 +364,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                     </button>
                   </div>
                   {answered ? (
-                    <p className="font-kr text-4xl font-black">{current.card.term}</p>
+                    <p lang={lang} className="font-kr text-4xl font-black">{current.card.term}</p>
                   ) : (
                     <p className="inline-flex items-center gap-1.5 text-sm text-ink/80">
                       <Headphones className="size-4" /> Listen, then choose the meaning
@@ -353,12 +374,16 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
               )}
               {current.type === "cloze" && current.cloze && (
                 <>
-                  <p className="font-kr text-2xl font-bold leading-relaxed sm:text-3xl">
-                    {current.cloze.before}
-                    <span className="mx-1 inline-block min-w-16 rounded-lg border-b-4 border-ink bg-cream/60 px-2">
-                      {answered ? current.card.term : "\u00a0"}
-                    </span>
-                    {current.cloze.after}
+                  <p lang={lang} className="font-kr text-2xl font-bold leading-relaxed sm:text-3xl">
+                    {current.cloze.map((part, i) =>
+                      part.blank ? (
+                        <span key={i} className="mx-1 inline-block min-w-16 rounded-lg border-b-4 border-ink bg-cream/60 px-2">
+                          {answered ? part.text : "\u00a0"}
+                        </span>
+                      ) : (
+                        part.text
+                      ),
+                    )}
                   </p>
                   {current.card.example_translation && <p className="mt-3 text-sm text-ink/80">{current.card.example_translation}</p>}
                 </>
@@ -400,11 +425,11 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                       {answered && isAnswer ? <Check className="size-4" /> : answered && isPicked ? <X className="size-4" /> : "ABCD"[i]}
                     </span>
                     <span className="min-w-0 flex-1">
-                      <span className={cn("block font-semibold leading-snug text-ink", optionIsTerm && "font-kr text-lg")}>
+                      <span lang={optionIsTerm ? lang : undefined} className={cn("block font-semibold leading-snug text-ink", optionIsTerm && "font-kr text-lg")}>
                         {optionIsTerm ? opt.term : opt.meaning}
                       </span>
                       {answered && (
-                        <span className={cn("mt-0.5 block text-xs text-slate-500", !optionIsTerm && "font-kr")}>
+                        <span lang={optionIsTerm ? undefined : lang} className={cn("mt-0.5 block text-xs text-slate-500", !optionIsTerm && "font-kr")}>
                           {optionIsTerm ? opt.meaning : opt.term}
                         </span>
                       )}
@@ -423,13 +448,13 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                 <p className={cn("text-sm font-bold", "text-ink")}>
                   {wasCorrect ? "Correct! +2 XP" : (
                     <>
-                      Not quite — <span className="font-kr">{current.card.term}</span> means “{current.card.meaning}”.
+                      Not quite — <span lang={lang} className="font-kr">{current.card.term}</span> means “{current.card.meaning}”.
                     </>
                   )}
                 </p>
                 {current.card.example && current.type !== "cloze" && (
                   <p className="mt-2 text-sm text-slate-600">
-                    <span className="font-kr font-medium text-ink">{current.card.example}</span>
+                    <span lang={lang} className="font-kr font-medium text-ink">{current.card.example}</span>
                     {current.card.example_translation && <span className="block text-slate-500">{current.card.example_translation}</span>}
                   </p>
                 )}

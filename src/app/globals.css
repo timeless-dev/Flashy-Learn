@@ -142,6 +142,33 @@
     font-family: var(--font-kr);
     word-break: keep-all;
   }
+  /* Japanese and Chinese study text uses the device's own fonts: they are drawn for each language
+     (the Korean font would show 直 or 骨 in their Korean shape) and cost nothing to load. */
+  [data-study="ja"] {
+    --font-noto-kr: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Yu Gothic", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP";
+  }
+  [data-study="zh"] {
+    --font-noto-kr: "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", "Noto Sans SC", "Noto Sans CJK SC";
+  }
+  /* They have no spaces to break at. */
+  [data-study="ja"] .font-kr,
+  [data-study="zh"] .font-kr {
+    word-break: normal;
+    line-break: strict;
+  }
+  [data-study="ja"] .font-kr {
+    word-break: auto-phrase;
+  }
+  [data-study="es"],
+  [data-study="de"] {
+    --font-noto-kr: var(--font-jakarta);
+  }
+  [data-study="es"] .font-kr,
+  [data-study="de"] .font-kr {
+    word-break: normal;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
   .text-balance {
     text-wrap: balance;
   }

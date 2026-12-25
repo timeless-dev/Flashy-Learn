@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "dele-a1",
+    "exam": "dele",
+    "tier": "DELE",
+    "name": "A1",
+    "cefr": null,
+    "description": "Can use everyday phrases, introduce yourself and get by in simple situations when people speak slowly.",
+    "target_words": null,
+    "sort_order": 1
+  },
+  {
+    "slug": "dele-a2",
+    "exam": "dele",
+    "tier": "DELE",
+    "name": "A2",
+    "cefr": null,
+    "description": "Can talk about your family, work, shopping and surroundings in simple exchanges.",
+    "target_words": null,
+    "sort_order": 2
+  },
+  {
+    "slug": "dele-b1",
+    "exam": "dele",
+    "tier": "DELE",
+    "name": "B1",
+    "cefr": null,
+    "description": "Can handle most situations on a trip and talk about experiences, plans and opinions.",
+    "target_words": null,
+    "sort_order": 3
+  },
+  {
+    "slug": "dele-b2",
+    "exam": "dele",
+    "tier": "DELE",
+    "name": "B2",
+    "cefr": null,
+    "description": "Can speak with native speakers without strain and read articles on concrete and abstract topics.",
+    "target_words": null,
+    "sort_order": 4
+  },
+  {
+    "slug": "dele-c1",
+    "exam": "dele",
+    "tier": "DELE",
+    "name": "C1",
+    "cefr": null,
+    "description": "Can understand long, demanding texts, catch hidden meanings and use Spanish well at work or university.",
+    "target_words": null,
+    "sort_order": 5
+  },
+  {
+    "slug": "dele-c2",
+    "exam": "dele",
+    "tier": "DELE",
+    "name": "C2",
+    "cefr": null,
+    "description": "Can understand practically everything you hear or read and express fine shades of meaning.",
+    "target_words": null,
+    "sort_order": 6
+  }
+]

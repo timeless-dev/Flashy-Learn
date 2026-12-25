@@ -4,31 +4,25 @@ import { Eye, ImageIcon, Info, Lightbulb, Sparkles, StickyNote } from "lucide-re
 import { motion, useMotionValue, useTransform, type PanInfo } from "motion/react";
 import { useState } from "react";
 import type { ColorClasses } from "@/lib/colors";
-import { breakdown } from "@/lib/hangul";
 import type { RomanizationMode } from "@/lib/progress/types";
+import { firstHint, spokenTerm, termSize } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
-import { ExampleSentence, JamoBreakdown, PronunciationLine } from "../card-bits";
+import { ExampleSentence, PronunciationLine, readingOf, TermBreakdown } from "../card-bits";
+import { useLanguage } from "../language-context";
 import { Badge } from "../ui/primitives";
 
 export type CardDirection = "recognition" | "production";
 
 function TermBox({ card, tone, size = "xl" }: { card: Card; tone: ColorClasses; size?: "xl" | "lg" }) {
-  const len = Array.from(card.term).length;
-  const fontSize =
-    size === "lg"
-      ? "text-4xl sm:text-5xl"
-      : len <= 3
-        ? "text-6xl sm:text-7xl"
-        : len <= 6
-          ? "text-5xl sm:text-6xl"
-          : len <= 10
-            ? "text-4xl sm:text-5xl"
-            : "text-3xl sm:text-4xl";
+  const { code } = useLanguage();
+  const fit = termSize(card.term, code);
+  // Next to its meaning the word is smaller, unless it is long enough to be small already.
+  const fontSize = size === "xl" || (code !== "ko" && !/^text-[4-6]xl/.test(fit)) ? fit : "text-4xl sm:text-5xl";
   return (
-    <div className={cn("mx-auto inline-flex max-w-full items-center justify-center rounded-[1.75rem] px-8 py-6", tone.pop)}>
-      <span className={cn("font-kr break-keep text-center font-black leading-tight tracking-tight", fontSize)}>{card.term}</span>
+    <div className={cn("mx-auto inline-flex max-w-full items-center justify-center rounded-[1.75rem] px-6 py-6 sm:px-8", tone.pop)}>
+      <span lang={code} className={cn("font-kr min-w-0 text-center font-black leading-tight tracking-tight", fontSize)}>{card.term}</span>
     </div>
   );
 }
@@ -63,8 +57,13 @@ export function Flashcard({
   const leftOpacity = useTransform(x, [-140, -30], [1, 0]);
   const rightOpacity = useTransform(x, [30, 140], [0, 1]);
 
-  const showRoman = romanization === "always" || (romanization === "after-reveal" && revealed);
-  const firstSyllable = breakdown(card.term)[0];
+  const language = useLanguage();
+  // Languages in Latin letters show a word's other forms here instead, which would give the answer away.
+  const mode = language.has_romanization ? romanization : "after-reveal";
+  const showRoman = mode === "always" || (mode === "after-reveal" && revealed);
+  const firstLetter = firstHint(card, language.code);
+  const reading = readingOf(card, language.code);
+  const spoken = spokenTerm(card, language.code);
 
   const onDragEnd = (_: unknown, info: PanInfo) => {
     if (!revealed || !onSwipe) return;
@@ -126,10 +125,10 @@ export function Flashcard({
           <p className="font-display text-balance text-5xl uppercase leading-[0.95] text-ink sm:text-6xl">{card.meaning}</p>
           {card.part_of_speech && <p className="text-sm text-slate-400">{card.part_of_speech}</p>}
           <div className="pt-2">
-            {hint && firstSyllable ? (
+            {hint && firstLetter ? (
               <p className="text-sm text-slate-500">
-                Starts with <span className="font-kr text-xl font-bold text-brand-600">{firstSyllable.char}</span>
-                {card.romanization && <span className="ml-1 text-slate-400">({card.romanization.slice(0, 2)}…)</span>}
+                Starts with <span lang={language.code} className="font-kr text-xl font-bold text-brand-600">{firstLetter}</span>
+                {language.has_romanization && card.romanization && <span className="ml-1 text-slate-400">({card.romanization.slice(0, 2)}…)</span>}
               </p>
             ) : (
               <button
@@ -149,7 +148,7 @@ export function Flashcard({
 
       {!revealed ? (
         <div className="mt-8 flex flex-col items-center gap-3">
-          {direction === "recognition" && <AudioButton text={card.term} audioUrl={card.audio_url} size="md" />}
+          {direction === "recognition" && <AudioButton text={spoken} audioUrl={card.audio_url} size="md" />}
           <p className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-400">
             <Eye className="size-3.5" /> Think of the answer, then tap to reveal
           </p>
@@ -164,7 +163,7 @@ export function Flashcard({
           )}
 
           <div className="flex flex-wrap items-center justify-center gap-2">
-            <AudioButton text={card.term} audioUrl={card.audio_url} />
+            <AudioButton text={spoken} audioUrl={card.audio_url} />
             <button
               type="button"
               onClick={(e) => {
@@ -211,13 +210,11 @@ export function Flashcard({
 
           {panel === "details" && (
             <div className="space-y-3 rounded-2xl bg-pop-violet/20 p-4 text-left" onClick={(e) => e.stopPropagation()}>
-              <div>
-                <p className="mb-1.5 text-xs font-bold text-slate-600">Letters</p>
-                <JamoBreakdown text={card.term} />
-              </div>
-              {card.pronunciation && (
+              <TermBreakdown label term={card.term} reading={card.pronunciation} romanization={card.romanization} />
+              {reading && language.code !== "ja" && (
                 <p className="text-sm text-slate-700">
-                  <b>Pronounced</b> <span className="font-kr">{card.pronunciation}</span> — sound-change rules make it differ from the spelling.
+                  <b>Pronounced</b> <span lang={language.code} className="font-kr">{reading}</span>
+                  {language.code === "ko" && " — sound-change rules make it differ from the spelling."}
                 </p>
               )}
               {card.notes && (

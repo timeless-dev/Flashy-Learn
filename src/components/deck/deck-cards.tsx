@@ -2,6 +2,7 @@ import { ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { color, levelColor } from "@/lib/colors";
 import type { Mastery } from "@/lib/progress/stats";
+import { levelBadge } from "@/lib/study-text";
 import type { Level, Topic } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { Badge, MasteryBar } from "../ui/primitives";
@@ -20,7 +21,7 @@ export function TopicCard({ lang, topic, mastery }: { lang: string; topic: Topic
       </div>
       <div className="px-3 pb-4 pt-5">
         <h3 className="font-display text-balance text-2xl uppercase leading-[0.95] sm:text-[1.7rem]">{topic.name}</h3>
-        {topic.native_name && <p className="font-kr mt-1 text-sm font-bold">{topic.native_name}</p>}
+        {topic.native_name && <p lang={lang} className="font-kr mt-1 text-sm font-bold">{topic.native_name}</p>}
       </div>
       <div className="mt-auto rounded-[1.35rem] bg-card px-3.5 py-3">
         <MasteryBar
@@ -46,7 +47,7 @@ export function LevelCard({ lang, level, mastery }: { lang: string; level: Level
       className="group surface flex items-stretch gap-4 p-2.5 pr-4 transition duration-200 hover:-rotate-[0.6deg] hover:scale-[1.01]"
     >
       <div className={cn("grid w-20 shrink-0 place-items-center rounded-t-[2.5rem] rounded-b-2xl pt-2", c.pop)}>
-        <span className="font-display text-5xl leading-none">{level.name.replace(/\D/g, "") || level.sort_order}</span>
+        <span className="font-display text-5xl leading-none">{levelBadge(level)}</span>
       </div>
       <div className="min-w-0 flex-1 py-2">
         <div className="flex items-center gap-2">

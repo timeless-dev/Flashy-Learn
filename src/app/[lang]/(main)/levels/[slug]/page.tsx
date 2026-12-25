@@ -11,6 +11,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { SectionHeader } from "@/components/ui/primitives";
 import { levelColor } from "@/lib/colors";
 import { getDeckCards, getExams, getLanguage, getLevel, getLevels, getQuestionStats, getTopics } from "@/lib/content";
+import { levelBadge } from "@/lib/study-text";
 
 export async function generateStaticParams({ params }: { params: { lang: string } }) {
   const levels = await getLevels(params.lang);
@@ -56,7 +57,7 @@ async function LevelDeck({ params }: Pick<PageProps<"/[lang]/levels/[slug]">, "p
         eyebrow={[level.tier, level.cefr ? `CEFR ${level.cefr}` : null].filter(Boolean).join(" · ")}
         title={level.name}
         description={level.description}
-        icon={<span className="font-display leading-none">{level.name.replace(/\D/g, "") || level.sort_order}</span>}
+        icon={<span className="font-display leading-none">{levelBadge(level)}</span>}
         paint={c.pop}
         cards={cards}
         scope={{ level: slug }}

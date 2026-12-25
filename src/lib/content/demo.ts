@@ -2,14 +2,8 @@ import "server-only";
 // Demo source: serves the JSON in /content when Supabase isn't configured yet.
 // The same JSON files are what `npm run seed` uploads to Supabase.
 
-import languagesJson from "../../../content/languages.json";
-import koExams from "../../../content/ko/exams.json";
-import koLevels from "../../../content/ko/levels.json";
-import koTopics from "../../../content/ko/topics.json";
-import koCards from "../../../content/ko/cards.json";
-import koQuestions from "../../../content/ko/questions.json";
-import koCharacters from "../../../content/ko/characters.json";
-
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import type {
   Card,
   CardType,
@@ -24,6 +18,8 @@ import type {
   ScriptCharacter,
   Topic,
 } from "../types";
+import { parseExample } from "../example";
+import { isPaperKey } from "../mock-papers";
 import { shuffle } from "../utils";
 import type { ContentSource } from "./source";
 
@@ -39,16 +35,7 @@ interface Bundle {
   characters: ScriptCharacter[];
 }
 
-const RAW: Record<string, Record<string, Raw[]>> = {
-  ko: {
-    exams: koExams as Raw[],
-    levels: koLevels as Raw[],
-    topics: koTopics as Raw[],
-    cards: koCards as Raw[],
-    questions: koQuestions as Raw[],
-    characters: koCharacters as Raw[],
-  },
-};
+const readJson = async (...path: string[]): Promise<Raw[]> => JSON.parse(await readFile(join(process.cwd(), "content", ...path), "utf8"));
 
 const str = (v: unknown): string | null => (typeof v === "string" && v.trim() ? v : null);
 
@@ -67,7 +54,7 @@ function build(lang: string, raw: Record<string, Raw[]>): Bundle {
     ipa: str(c.ipa),
     meaning: c.meaning,
     part_of_speech: str(c.part_of_speech),
-    example: str(c.example),
+    ...parseExample(c.example),
     example_romanization: str(c.example_romanization),
     example_translation: str(c.example_translation),
     mnemonic: str(c.mnemonic),
@@ -169,11 +156,18 @@ function build(lang: string, raw: Record<string, Raw[]>): Bundle {
   };
 }
 
-const bundles = new Map<string, Bundle>();
-function bundle(lang: string): Bundle {
+// Each language is several megabytes, so it is only read once somebody opens it.
+const bundles = new Map<string, Promise<Bundle>>();
+function bundle(lang: string): Promise<Bundle> {
   let b = bundles.get(lang);
   if (!b) {
-    b = build(lang, RAW[lang] ?? {});
+    b = (async () => {
+      // Codes come from the address bar: only folders of listed languages are read.
+      const known = (await readJson("languages.json")).some((l) => l.code === lang);
+      const files = ["exams", "levels", "topics", "cards", "questions", "characters"];
+      const raw = await Promise.all(files.map((f) => (known ? readJson(lang, `${f}.json`).catch(() => []) : [])));
+      return build(lang, Object.fromEntries(files.map((f, i) => [f, raw[i]])));
+    })();
     bundles.set(lang, b);
   }
   return b;
@@ -187,7 +181,7 @@ function inScope(c: Card, scope: Scope) {
 
 export const demoSource: ContentSource = {
   async languages() {
-    return (languagesJson as Raw[])
+    return (await readJson("languages.json"))
       .map((l) => ({
         code: l.code,
         name: l.name,
@@ -204,19 +198,19 @@ export const demoSource: ContentSource = {
       .sort((a, b) => a.sort_order - b.sort_order) as Language[];
   },
   async exams(lang) {
-    return bundle(lang).exams;
+    return (await bundle(lang)).exams;
   },
   async levels(lang) {
-    return bundle(lang).levels;
+    return (await bundle(lang)).levels;
   },
   async topics(lang) {
-    return bundle(lang).topics;
+    return (await bundle(lang)).topics;
   },
   async cardCount(lang) {
-    return bundle(lang).cards.length;
+    return (await bundle(lang)).cards.length;
   },
   async listCards(lang, scope, limit, offset) {
-    return bundle(lang)
+    return (await bundle(lang))
       .cards.filter((c) => inScope(c, scope))
       .slice(offset, offset + limit)
       .map(({ id, type, term, romanization, meaning, audio_url, level_slug, topic_slugs }) => ({
@@ -232,28 +226,28 @@ export const demoSource: ContentSource = {
   },
   async cardsByIds(lang, ids) {
     const set = new Set(ids);
-    const byId = new Map(bundle(lang).cards.filter((c) => set.has(c.id)).map((c) => [c.id, c]));
+    const byId = new Map((await bundle(lang)).cards.filter((c) => set.has(c.id)).map((c) => [c.id, c]));
     return ids.map((id) => byId.get(id)).filter((c): c is Card => !!c);
   },
   async newCards(lang, scope, excludeIds, limit) {
     const ex = new Set(excludeIds);
-    return bundle(lang)
+    return (await bundle(lang))
       .cards.filter((c) => inScope(c, scope) && !ex.has(c.id))
       .slice(0, limit);
   },
   async randomCards(lang, scope, limit) {
-    return shuffle(bundle(lang).cards.filter((c) => inScope(c, scope))).slice(0, limit);
+    return shuffle((await bundle(lang)).cards.filter((c) => inScope(c, scope))).slice(0, limit);
   },
   async randomQuestions(lang, filter, limit) {
     return shuffle(
-      bundle(lang).questions.filter(
+      (await bundle(lang)).questions.filter(
         (q) => (!filter.level || q.level_slug === filter.level) && (!filter.kind || q.kind === filter.kind),
       ),
     ).slice(0, limit);
   },
   async questionStats(lang) {
     const map = new Map<string, QuestionStats>();
-    for (const q of bundle(lang).questions) {
+    for (const q of (await bundle(lang)).questions) {
       const k = `${q.level_slug}|${q.kind}`;
       const s = map.get(k) ?? { level_slug: q.level_slug, kind: q.kind, count: 0 };
       s.count++;
@@ -262,14 +256,14 @@ export const demoSource: ContentSource = {
     return [...map.values()];
   },
   async paperKeys(lang) {
-    return bundle(lang).questions.map((q) => q.key).filter((k) => k.startsWith("topik"));
+    return (await bundle(lang)).questions.map((q) => q.key).filter(isPaperKey);
   },
   async paperQuestions(lang, paper) {
-    return bundle(lang)
+    return (await bundle(lang))
       .questions.filter((q) => q.key.startsWith(`${paper}-`))
       .sort((a, b) => a.key.localeCompare(b.key));
   },
   async characters(lang) {
-    return bundle(lang).characters;
+    return (await bundle(lang)).characters;
   },
 };

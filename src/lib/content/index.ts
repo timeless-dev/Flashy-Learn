@@ -117,6 +117,7 @@ export async function getCardDetails(lang: string, ids: string[]): Promise<CardD
     ipa: c.ipa,
     part_of_speech: c.part_of_speech,
     example: c.example,
+    example_marks: c.example_marks,
     example_romanization: c.example_romanization,
     example_translation: c.example_translation,
     mnemonic: c.mnemonic,

@@ -23,7 +23,8 @@ import { toast } from "sonner";
 import { levelColor } from "@/lib/colors";
 import { parsePaperKey, questionNumber, scorePaper, sectionFor } from "@/lib/mock-papers";
 import { useProgress } from "@/lib/progress/provider";
-import { speak, stopSpeaking } from "@/lib/tts";
+import { levelBadge } from "@/lib/study-text";
+import { speak, spokenText, stopSpeaking } from "@/lib/tts";
 import type { Exam, Level, MockPaper, Question, QuestionKind, QuestionStats } from "@/lib/types";
 import { useNow } from "@/lib/use-now";
 import { cn, dayKey, formatDuration } from "@/lib/utils";
@@ -32,7 +33,9 @@ import { SessionSkeleton, SessionTopBar, StatTile } from "../session-ui";
 import { buttonVariants } from "../ui/button";
 import { Kbd, Ring } from "../ui/primitives";
 
-const CIRCLED = ["①", "②", "③", "④", "⑤"];
+const CIRCLED = [..."①②③④⑤⑥⑦⑧⑨⑩"];
+/** The key for the last answer: the tenth is 0. */
+const lastKey = (options: number) => (options === 10 ? 0 : options);
 
 const KINDS: { id: QuestionKind | "all"; label: string; icon: typeof Type; hint: string }[] = [
   { id: "all", label: "Mixed", icon: FileCheck2, hint: "A bit of everything" },
@@ -51,11 +54,6 @@ interface Answer {
 
 /** Wall-clock milliseconds; only called from event handlers and effects. */
 const nowMs = () => Date.now();
-
-/** Speak a dialogue without reading out the "남자:" / "여자:" speaker labels. */
-function spokenText(text: string) {
-  return text.replace(/(남자|여자|남|여|[A-Z가-힣]{1,3})\s*[:：]\s*/g, " ").replace(/\s+/g, " ").trim();
-}
 
 /** Countdown for a timed mock test. Lives in its own component so only it re-renders every second. */
 function MockTimer({ deadline }: { deadline: number }) {
@@ -256,7 +254,7 @@ export function ExamSession({
     if (phase !== "running") return;
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
-      if (picked === null && ["1", "2", "3", "4"].includes(e.key)) choose(Number(e.key) - 1);
+      if (picked === null && /^\d$/.test(e.key)) choose((Number(e.key) || 10) - 1);
       else if (picked !== null && (e.key === "Enter" || e.key === " ")) {
         e.preventDefault();
         next();
@@ -298,7 +296,7 @@ export function ExamSession({
                     onClick={() => startPaper(p)}
                     className={cn("flex items-center gap-4 rounded-[1.75rem] p-5 text-left text-ink transition hover:-rotate-1 hover:scale-[1.02] disabled:opacity-60", i % 2 ? "bg-candy" : "bg-tangerine")}
                   >
-                    <span className="font-display grid size-16 shrink-0 -rotate-6 place-items-center rounded-2xl bg-cream text-5xl leading-none">{p.label.slice(-1)}</span>
+                    <span className="font-display grid size-16 shrink-0 -rotate-6 place-items-center rounded-2xl bg-cream text-5xl leading-none">{p.badge}</span>
                     <span className="min-w-0">
                       <span className="font-display block text-3xl uppercase leading-none">
                         {p.exam} {p.label}
@@ -307,14 +305,15 @@ export function ExamSession({
                         {p.total} questions in {p.minutes} minutes
                       </span>
                       <span className="block text-sm">
-                        {p.listening} listening, {p.reading} reading
+                        {p.sections.map((s) => `${s.count} ${s.label}`).join(", ")}
                       </span>
                     </span>
                   </button>
                 ))}
               </div>
               <p className="mt-3 text-sm text-slate-500">
-                Same format and timing as the real test. Answers come at the end, with an estimated score out of 200 and your level.
+                Same format and timing as the real test. Answers come at the end, with an estimated score
+                {papers.every((p) => p.max === papers[0].max) ? ` out of ${papers[0].max}` : ""} and {papers.some((p) => p.graded) ? "your level" : "whether you'd pass"}.
                 {[...new Set(papers.map((p) => p.note).filter(Boolean))].map((note) => (
                   <span key={note} className="mt-1 block">
                     {note}
@@ -355,7 +354,7 @@ export function ExamSession({
                         )}
                       >
                         <span className={cn("font-display grid size-12 shrink-0 place-items-center rounded-t-3xl rounded-b-xl pt-1 text-3xl leading-none", c.pop)}>
-                          {l.name.replace(/\D/g, "") || l.sort_order}
+                          {levelBadge(l)}
                         </span>
                         <span>
                           <span className="block text-sm font-bold text-ink">{l.name}</span>
@@ -462,15 +461,19 @@ export function ExamSession({
                   {mock.level ? `${mock.exam} ${mock.level}` : `Not yet ${mock.exam} ${mock.lowestLevel}`}
                 </h1>
                 <p className="mt-1 max-w-md text-sm text-slate-500">
-                  {nextMark
-                    ? `${nextMark.min - mock.total} more points for ${nextMark.level} (${nextMark.min}+). `
-                    : "You reached the top level this paper can award. "}
+                  {mock.short.length > 0
+                    ? `${new Intl.ListFormat("en-GB").format(mock.short)} ${mock.short.length > 1 ? "are below their minimums" : "is below its minimum"}, and every section has to reach it. `
+                    : nextMark
+                      ? `${nextMark.min - mock.total} more points for ${nextMark.level} (${nextMark.min}+). `
+                      : mock.passMarks.length > 1
+                        ? "You reached the top level this paper can award. "
+                        : `The pass mark is ${mock.passMarks[0].min}. `}
                   Estimated: every item in a section is weighted equally.{mock.note ? ` ${mock.note}` : ""}
                 </p>
               </div>
               <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
                 {mock.sections.map((s) => (
-                  <StatTile key={s.id} label={`${s.label} · ${s.native}`} value={`${s.score}/${s.points}`} />
+                  <StatTile key={s.id} label={s.min ? `${s.label}, at least ${s.min}` : `${s.label} · ${s.native}`} value={`${s.score}/${s.points}`} />
                 ))}
                 <StatTile label="Correct" value={`${answers.filter((a) => a.correct).length}/${questions.length}`} />
                 <StatTile label="Time" value={formatDuration(elapsedAtEnd)} />
@@ -511,9 +514,9 @@ export function ExamSession({
                   <div className="min-w-0 flex-1 text-sm">
                     <p className="font-semibold text-slate-700">
                       {paper ? (questionNumber(a.q.key) ?? i + 1) : i + 1}.{" "}
-                      <span className="font-kr">{a.q.passage ?? a.q.prompt ?? a.q.audio_text ?? a.q.instruction}</span>
+                      <span lang={lang} className="font-kr">{a.q.passage ?? a.q.prompt ?? a.q.audio_text ?? a.q.instruction}</span>
                     </p>
-                    <p className="font-kr mt-1 text-emerald-700">
+                    <p lang={lang} className="font-kr mt-1 text-emerald-700">
                       {CIRCLED[a.q.answer]} {a.q.options[a.q.answer]?.text}
                       {a.q.options[a.q.answer]?.translation && <span className="font-sans text-slate-400"> · {a.q.options[a.q.answer].translation}</span>}
                     </p>
@@ -521,7 +524,7 @@ export function ExamSession({
                       (a.chosen < 0 ? (
                         <p className="text-xs font-semibold text-rose-600">Not answered</p>
                       ) : (
-                        <p className="font-kr text-rose-600 line-through decoration-rose-300">
+                        <p lang={lang} className="font-kr text-rose-600 line-through decoration-rose-300">
                           {CIRCLED[a.chosen]} {a.q.options[a.chosen]?.text}
                         </p>
                       ))}
@@ -593,7 +596,7 @@ export function ExamSession({
             {section && (
               <span className="inline-flex items-center gap-1 rounded-full bg-ink px-3 py-1 text-xs font-bold text-cream">
                 {section.id === "listening" ? <Headphones className="size-3" /> : <BookOpenText className="size-3" />}
-                <span className="font-kr">{section.native}</span> {section.label}
+                <span lang={lang} className="font-kr">{section.native}</span> {section.label}
               </span>
             )}
             {!paper && kindInfo && (
@@ -606,7 +609,7 @@ export function ExamSession({
 
           <div className="mt-3 rounded-[2rem] bg-card p-5 sm:p-8">
             {q.instruction && (
-              <p className="font-kr text-[15px] font-semibold leading-relaxed text-slate-800">
+              <p lang={lang} className="font-kr text-[15px] font-semibold leading-relaxed text-slate-800">
                 ※ {q.instruction}
                 {showTranslation && q.instruction_translation && (
                   <span className="mt-0.5 block font-sans text-sm font-normal text-slate-500">{q.instruction_translation}</span>
@@ -638,14 +641,14 @@ export function ExamSession({
 
             {q.kind === "listening" && answered && q.audio_text && (
               <div className="mt-3 rounded-2xl bg-slate-50 p-4">
-                <p className="font-kr whitespace-pre-line text-[15px] leading-relaxed text-ink">{q.audio_text}</p>
+                <p lang={lang} className="font-kr whitespace-pre-line text-[15px] leading-relaxed text-ink">{q.audio_text}</p>
                 {q.audio_translation && <p className="mt-2 text-sm text-slate-500">{q.audio_translation}</p>}
               </div>
             )}
 
             {q.passage && (
               <div className="mt-4 rounded-2xl bg-slate-50 p-5">
-                <p className="font-kr whitespace-pre-line text-[17px] leading-loose text-ink">{q.passage}</p>
+                <p lang={lang} className="font-kr whitespace-pre-line text-[17px] leading-loose text-ink">{q.passage}</p>
                 {(showTranslation || answered) && q.passage_translation && (
                   <p className="mt-2 border-t border-slate-200 pt-2 text-sm text-slate-500">{q.passage_translation}</p>
                 )}
@@ -653,7 +656,7 @@ export function ExamSession({
             )}
 
             {q.prompt && (
-              <p className="font-kr mt-4 text-[15px] font-semibold text-ink">
+              <p lang={lang} className="font-kr mt-4 whitespace-pre-line text-[15px] font-semibold text-ink">
                 {q.prompt}
                 {(showTranslation || answered) && q.prompt_translation && (
                   <span className="block font-sans text-sm font-normal text-slate-500">{q.prompt_translation}</span>
@@ -681,7 +684,7 @@ export function ExamSession({
                   >
                     <span className={cn("font-kr text-lg leading-6", answered && isAnswer ? "text-ink" : "text-slate-500")}>{CIRCLED[i]}</span>
                     <span className="min-w-0 flex-1">
-                      <span className="font-kr block text-[16px] font-medium leading-6 text-ink">{opt.text}</span>
+                      <span lang={lang} className="font-kr block text-[16px] font-medium leading-6 text-ink">{opt.text}</span>
                       {(answered || showTranslation) && opt.translation && (
                         <span className="block text-xs text-slate-500">{opt.translation}</span>
                       )}
@@ -728,7 +731,7 @@ export function ExamSession({
                 Hand in
               </button>
               <span className="hidden text-xs text-slate-400 sm:inline">
-                <Kbd>1</Kbd>–<Kbd>4</Kbd> answer · <Kbd>R</Kbd> replay
+                <Kbd>1</Kbd>–<Kbd>{lastKey(q.options.length)}</Kbd> answer · <Kbd>R</Kbd> replay
               </span>
             </div>
           ) : answered ? (
@@ -739,7 +742,7 @@ export function ExamSession({
           ) : (
             <p className="py-3 text-center text-xs text-slate-400">
               <span className="hidden sm:inline">
-                <Kbd>1</Kbd>–<Kbd>4</Kbd> answer · <Kbd>T</Kbd> translation · <Kbd>R</Kbd> replay audio
+                <Kbd>1</Kbd>–<Kbd>{lastKey(q.options.length)}</Kbd> answer · <Kbd>T</Kbd> translation · <Kbd>R</Kbd> replay audio
               </span>
               <span className="sm:hidden">Tap an answer · EN shows the translation</span>
             </p>

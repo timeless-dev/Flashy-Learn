@@ -74,12 +74,16 @@ export interface Card {
   key: string;
   type: CardType;
   term: string;
+  /** Latin spelling. Languages already written in Latin letters keep a noun's or verb's forms here ("die Hunde"). */
   romanization: string | null;
+  /** How it sounds when the spelling doesn't show it. Japanese: the kana, with spaces between words. */
   pronunciation: string | null;
   ipa: string | null;
   meaning: string;
   part_of_speech: string | null;
   example: string | null;
+  /** Where the word stands in the example, when the content marks it. */
+  example_marks: [number, number][] | null;
   example_romanization: string | null;
   example_translation: string | null;
   mnemonic: string | null;
@@ -105,6 +109,7 @@ export type CardDetail = Pick<
   | "ipa"
   | "part_of_speech"
   | "example"
+  | "example_marks"
   | "example_romanization"
   | "example_translation"
   | "mnemonic"
@@ -174,10 +179,14 @@ export interface MockPaper {
   id: string; // "topik1-a"
   exam: string; // "TOPIK I"
   label: string; // "Mock test A"
+  badge: string; // "A", or the level ("N5") when each level has one paper
   total: number;
-  listening: number;
-  reading: number;
+  sections: { label: string; count: number }[];
   minutes: number;
+  /** Most points the paper can give. */
+  max: number;
+  /** True when the score decides which level you get; false when the paper is for one level, passed or failed. */
+  graded: boolean;
   /** What the real exam has and this test doesn't. */
   note: string | null;
 }

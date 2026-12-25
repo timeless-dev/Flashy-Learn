@@ -1,16 +1,17 @@
 # Flashy — language flashcards that stay
 
-A language-learning site built with **Next.js 16** (App Router, Cache Components) and **Supabase**. It starts with **Korean**
-and is built for more languages. You add a language by adding content, without changing code.
+A language-learning site built with **Next.js 16** (App Router, Cache Components) and **Supabase**. It teaches **Korean, Japanese,
+Chinese, Spanish and German**, each from the first words to the highest exam level. More languages can be added.
 
 - **Flashcards with spaced repetition.** [FSRS](https://github.com/open-spaced-repetition/ts-fsrs) schedules every card.
-  The cards show romanization and IPA, audio, the Hangul letters of each word, a mnemonic, details and an example sentence.
+  The cards show audio, a mnemonic, details and an example sentence, plus what each language needs: the Hangul letters of a Korean word,
+  the reading above Japanese and Chinese characters, tone colours, the plural of a German noun.
   You can swipe or use the keyboard, and undo your last answer.
-- **Study by topic** (food, travel, family…) **or by exam level** (TOPIK 1–6, grouped as TOPIK I and TOPIK II).
+- **Study by topic** (food, travel, family…) **or by exam level** (TOPIK 1–6, JLPT N5–N1, HSK 1–9, DELE A1–C2, Goethe A1–C2).
 - **Multiple-choice quizzes.** There are four kinds: meaning, reverse recall (English → Korean), listening and fill-in-the-blank.
   The wrong answers are picked to look like the right one.
-- **Match game**, **TOPIK-style mock exams** (reading and listening, with explanations) and a **Hangul guide**
-  (the letters, a syllable builder and a letter quiz).
+- **Match game**, **mock exams** in the style of each language's official exam (reading and listening, with explanations) and a
+  **letter guide** (Hangul with a syllable builder, kana, pinyin and tones, the Spanish and German alphabet, each with a quiz).
 - **Progress page.** It shows mastery by level and topic, true retention, a 6-month activity map and the reviews coming up.
   It also tracks streaks, daily goals and XP.
 - **Guest mode.** Progress is saved in the browser. When the learner signs in, it moves into their account and syncs across devices.
@@ -83,8 +84,8 @@ Each language is a folder of JSON files, for example `content/ko/`:
 | `levels.json` | `{ slug, name, exam, tier, cefr, target_words, description, sort_order }` |
 | `topics.json` | `{ slug, name, icon, color, description, sort_order }` |
 | `cards.json` | Words and phrases (see below) |
-| `questions.json` | Exam-style MCQs: `kind` is `vocabulary`, `grammar`, `reading` or `listening`. `answer` is the 0-based index into `options`. Keys like `topik1-a-07` and `topik2-a-007` build full mock tests: a test appears once all its items are there (70 for TOPIK I, 100 for TOPIK II). |
-| `characters.json` | Alphabet letters for the alphabet page |
+| `questions.json` | Exam-style MCQs: `kind` is `vocabulary`, `grammar`, `reading` or `listening`. `answer` is the 0-based index into `options`. Keys like `topik1-a-07`, `jlptn5-a-001` or `deleb1-a-001` build full mock tests (see below). |
+| `characters.json` | Letters for the alphabet page. Each `kind` is a group of `src/components/alphabet/guides.ts`. |
 
 A card:
 
@@ -114,12 +115,30 @@ A card:
 - `audio` and `image` are optional. Put the files in `content/<lang>/media/` and `npm run seed` uploads them to the `media` bucket.
   A full URL also works. Cards without audio use the browser's text-to-speech in the language's `tts_locale`.
 
-Run `npm run content:check` after editing. It catches duplicate keys, unknown topics and levels, and bad answer indexes.
+What the fields hold in each language:
+
+| | `romanization` | `pronunciation` | `example_romanization` |
+| --- | --- | --- | --- |
+| Korean | romanized word | Hangul as it is said, if it differs | romanized sentence |
+| Japanese | romaji | kana reading of a word with kanji | kana reading of the sentence, with spaces and every particle on its own: `わたし は みず を のみます。` |
+| Chinese | pinyin with tone marks | the same pinyin, so listening quizzes keep words that sound alike apart | pinyin of the sentence |
+| Spanish, German | the forms to learn: `die Hunde`, `hablo, hablé, hablado` | only for words that sound like another one | – |
+
+Outside Korean, the taught word stands in braces in `example`: `"Ich {stehe} um sieben {auf}."` The braces aren't shown. They make the word bold and
+turn the sentence into a fill-in-the-blank question.
+
+**Mock tests** are questions whose keys count through one paper: `<paper>-<letter>-<number>`. A test appears once all its questions are there.
+The papers, their sections, times and pass marks are in `src/lib/mock-papers.ts`: `topik1`, `topik2`, `jlptn5` to `jlptn1`, `hsk1` to `hsk6`,
+`delea1` to `delec2` and `goethea1` to `goethec2`. The keys of other questions must not start with an exam's name.
+
+Run `npm run content:check` after editing. It catches duplicate keys, unknown topics and levels, bad answer indexes, unfinished mock tests,
+braces that don't pair up, and readings or pinyin that don't fit their sentence.
 
 ### Adding a language
 
 1. Add an entry to `content/languages.json`: `code`, `name`, `native_name`, `flag`, `tts_locale`, `script_name`, `accent`.
 2. Create `content/<code>/` with the same files as `ko`. `characters.json` is optional: without it, the alphabet page shows a script overview.
+   With it, describe the letters and their groups in `src/components/alphabet/guides.ts`. For mock tests, add the exam to `src/lib/mock-papers.ts`.
 3. Set `is_active: true`, then run `npm run content:check` and `npm run seed`.
 4. Optional: give it its own landing page. `/learn/<name>` works straight away from the name, tagline, levels and topics.
    To add artwork and playable sections, copy `src/components/landing/languages/korean.tsx`, list the new file in `index.ts` beside it,

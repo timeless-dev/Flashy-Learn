@@ -1,0 +1,263 @@
+[
+  {
+    "slug": "greetings",
+    "name": "Greetings & Basics",
+    "native_name": "问候",
+    "description": "Hello, thank you, sorry and the polite phrases you need from day one.",
+    "icon": "👋",
+    "color": "amber",
+    "sort_order": 1
+  },
+  {
+    "slug": "numbers",
+    "name": "Numbers & Counting",
+    "native_name": "数字",
+    "description": "Numbers, amounts and the measure words that go between a number and a thing.",
+    "icon": "🔢",
+    "color": "sky",
+    "sort_order": 2
+  },
+  {
+    "slug": "time",
+    "name": "Time & Dates",
+    "native_name": "时间日期",
+    "description": "Clock times, days, dates, months and words like yesterday and next week.",
+    "icon": "📅",
+    "color": "slate",
+    "sort_order": 3
+  },
+  {
+    "slug": "family",
+    "name": "Family & People",
+    "native_name": "家人与人",
+    "description": "Family members, friends and how people address each other in Chinese.",
+    "icon": "👨‍👩‍👧",
+    "color": "rose",
+    "sort_order": 4
+  },
+  {
+    "slug": "feelings",
+    "name": "Feelings & Emotions",
+    "native_name": "感情",
+    "description": "Words to express how you feel and react to others.",
+    "icon": "💖",
+    "color": "orange",
+    "sort_order": 5
+  },
+  {
+    "slug": "daily-life",
+    "name": "Daily Life & Routines",
+    "native_name": "日常生活",
+    "description": "Waking up, chores, routines and everyday activities from morning to night.",
+    "icon": "⏰",
+    "color": "indigo",
+    "sort_order": 6
+  },
+  {
+    "slug": "home",
+    "name": "Home & Housework",
+    "native_name": "家与家务",
+    "description": "Rooms, furniture, appliances and the chores that keep a home running.",
+    "icon": "🏠",
+    "color": "amber",
+    "sort_order": 7
+  },
+  {
+    "slug": "food",
+    "name": "Food & Dining",
+    "native_name": "饮食",
+    "description": "Dishes, drinks and restaurant phrases for ordering with confidence.",
+    "icon": "🍜",
+    "color": "pink",
+    "sort_order": 8
+  },
+  {
+    "slug": "shopping",
+    "name": "Shopping & Money",
+    "native_name": "购物",
+    "description": "Prices, payments and phrases for shops and markets.",
+    "icon": "🛍️",
+    "color": "fuchsia",
+    "sort_order": 9
+  },
+  {
+    "slug": "clothes",
+    "name": "Clothes & Appearance",
+    "native_name": "衣服外貌",
+    "description": "What people wear and how to describe the way someone looks.",
+    "icon": "👕",
+    "color": "fuchsia",
+    "sort_order": 10
+  },
+  {
+    "slug": "places",
+    "name": "Places & Directions",
+    "native_name": "地点方向",
+    "description": "Places around town and how to ask for and give directions.",
+    "icon": "📍",
+    "color": "teal",
+    "sort_order": 11
+  },
+  {
+    "slug": "transport",
+    "name": "Getting Around",
+    "native_name": "交通",
+    "description": "Buses, subways, taxis, tickets and transfers.",
+    "icon": "🚇",
+    "color": "sky",
+    "sort_order": 12
+  },
+  {
+    "slug": "travel",
+    "name": "Travel & Trips",
+    "native_name": "旅行",
+    "description": "Airports, hotels, sightseeing and planning a trip.",
+    "icon": "✈️",
+    "color": "teal",
+    "sort_order": 13
+  },
+  {
+    "slug": "weather",
+    "name": "Weather & Seasons",
+    "native_name": "天气季节",
+    "description": "Rain, wind, heat and cold, and how to talk about the seasons.",
+    "icon": "🌦️",
+    "color": "cyan",
+    "sort_order": 14
+  },
+  {
+    "slug": "nature",
+    "name": "Nature & Animals",
+    "native_name": "自然动物",
+    "description": "Mountains, seas, plants and animals, from pets to the zoo.",
+    "icon": "🌳",
+    "color": "emerald",
+    "sort_order": 15
+  },
+  {
+    "slug": "health",
+    "name": "Body & Health",
+    "native_name": "身体健康",
+    "description": "Body parts, symptoms and what to say at the hospital or pharmacy.",
+    "icon": "🩺",
+    "color": "emerald",
+    "sort_order": 16
+  },
+  {
+    "slug": "hobbies",
+    "name": "Hobbies & Free Time",
+    "native_name": "爱好",
+    "description": "Sports, music, films, games and weekend plans.",
+    "icon": "🎨",
+    "color": "violet",
+    "sort_order": 17
+  },
+  {
+    "slug": "work-school",
+    "name": "School & Work",
+    "native_name": "学校工作",
+    "description": "Vocabulary for classrooms, offices and professional life.",
+    "icon": "🎓",
+    "color": "violet",
+    "sort_order": 18
+  },
+  {
+    "slug": "communication",
+    "name": "Communication & Language",
+    "native_name": "交流语言",
+    "description": "Calls, messages and plans, plus words for speaking, writing and language itself.",
+    "icon": "📱",
+    "color": "indigo",
+    "sort_order": 19
+  },
+  {
+    "slug": "society",
+    "name": "Society & News",
+    "native_name": "社会新闻",
+    "description": "Government, laws, news and the issues people discuss, from ageing to equal rights.",
+    "icon": "🏛️",
+    "color": "orange",
+    "sort_order": 20
+  },
+  {
+    "slug": "economy",
+    "name": "Economy & Business",
+    "native_name": "经济",
+    "description": "Companies, prices, saving, spending and how the economy is doing.",
+    "icon": "📈",
+    "color": "lime",
+    "sort_order": 21
+  },
+  {
+    "slug": "science",
+    "name": "Science & Technology",
+    "native_name": "科技",
+    "description": "Research, inventions, computers, phones and how things work.",
+    "icon": "🔬",
+    "color": "sky",
+    "sort_order": 22
+  },
+  {
+    "slug": "culture",
+    "name": "Arts & Culture",
+    "native_name": "文化艺术",
+    "description": "Books, films, traditions, history and the arts.",
+    "icon": "🎭",
+    "color": "pink",
+    "sort_order": 23
+  },
+  {
+    "slug": "ideas",
+    "name": "Ideas & Opinions",
+    "native_name": "想法观点",
+    "description": "Reasons, causes, opinions and the abstract words that higher HSK texts are full of.",
+    "icon": "💡",
+    "color": "amber",
+    "sort_order": 24
+  },
+  {
+    "slug": "idioms",
+    "name": "Idioms & Proverbs",
+    "native_name": "成语俗语",
+    "description": "Four-character chengyu and everyday sayings whose meaning you can’t guess word by word.",
+    "icon": "🗝️",
+    "color": "violet",
+    "sort_order": 25
+  },
+  {
+    "slug": "verbs",
+    "name": "Essential Verbs",
+    "native_name": "动词",
+    "description": "The verbs you need every day and the words they go with.",
+    "icon": "⚡",
+    "color": "lime",
+    "sort_order": 26
+  },
+  {
+    "slug": "adjectives",
+    "name": "Describing Words",
+    "native_name": "形容词",
+    "description": "Words for size, quality, feelings and character. In Chinese they work without “to be”.",
+    "icon": "🌈",
+    "color": "rose",
+    "sort_order": 27
+  },
+  {
+    "slug": "adverbs",
+    "name": "Adverbs & Linking Words",
+    "native_name": "副词连词",
+    "description": "How often, how much, and words like and, but and so that link sentences.",
+    "icon": "🔗",
+    "color": "cyan",
+    "sort_order": 28
+  },
+  {
+    "slug": "grammar",
+    "name": "Grammar Patterns",
+    "native_name": "语法",
+    "description": "Particles such as 了, 过 and 的, and the sentence patterns that turn words into real sentences.",
+    "icon": "🧩",
+    "color": "indigo",
+    "sort_order": 29
+  }
+]

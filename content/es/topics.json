@@ -1,0 +1,263 @@
+[
+  {
+    "slug": "greetings",
+    "name": "Greetings & Basics",
+    "native_name": "Saludos",
+    "description": "Hello, thank you, sorry and the polite phrases you need from day one.",
+    "icon": "👋",
+    "color": "amber",
+    "sort_order": 1
+  },
+  {
+    "slug": "numbers",
+    "name": "Numbers & Counting",
+    "native_name": "Números",
+    "description": "Counting, amounts, dates and prices.",
+    "icon": "🔢",
+    "color": "sky",
+    "sort_order": 2
+  },
+  {
+    "slug": "time",
+    "name": "Time & Dates",
+    "native_name": "Tiempo y fechas",
+    "description": "Clock times, days, dates, months and words like yesterday and next week.",
+    "icon": "📅",
+    "color": "slate",
+    "sort_order": 3
+  },
+  {
+    "slug": "family",
+    "name": "Family & People",
+    "native_name": "Familia y personas",
+    "description": "Family members, friends and how people address each other, from tú to usted.",
+    "icon": "👨‍👩‍👧",
+    "color": "rose",
+    "sort_order": 4
+  },
+  {
+    "slug": "feelings",
+    "name": "Feelings & Emotions",
+    "native_name": "Emociones",
+    "description": "Words to express how you feel and react to others.",
+    "icon": "💖",
+    "color": "orange",
+    "sort_order": 5
+  },
+  {
+    "slug": "daily-life",
+    "name": "Daily Life & Routines",
+    "native_name": "Vida diaria",
+    "description": "Waking up, chores, routines and everyday activities from morning to night.",
+    "icon": "⏰",
+    "color": "indigo",
+    "sort_order": 6
+  },
+  {
+    "slug": "home",
+    "name": "Home & Housework",
+    "native_name": "Casa",
+    "description": "Rooms, furniture, appliances and the chores that keep a home running.",
+    "icon": "🏠",
+    "color": "amber",
+    "sort_order": 7
+  },
+  {
+    "slug": "food",
+    "name": "Food & Dining",
+    "native_name": "Comida",
+    "description": "Dishes, drinks and restaurant phrases for ordering with confidence.",
+    "icon": "🍜",
+    "color": "pink",
+    "sort_order": 8
+  },
+  {
+    "slug": "shopping",
+    "name": "Shopping & Money",
+    "native_name": "Compras",
+    "description": "Prices, payments and phrases for shops and markets.",
+    "icon": "🛍️",
+    "color": "fuchsia",
+    "sort_order": 9
+  },
+  {
+    "slug": "clothes",
+    "name": "Clothes & Appearance",
+    "native_name": "Ropa y aspecto",
+    "description": "What people wear and how to describe the way someone looks.",
+    "icon": "👕",
+    "color": "fuchsia",
+    "sort_order": 10
+  },
+  {
+    "slug": "places",
+    "name": "Places & Directions",
+    "native_name": "Lugares",
+    "description": "Places around town and how to ask for and give directions.",
+    "icon": "📍",
+    "color": "teal",
+    "sort_order": 11
+  },
+  {
+    "slug": "transport",
+    "name": "Getting Around",
+    "native_name": "Transporte",
+    "description": "Buses, subways, taxis, tickets and transfers.",
+    "icon": "🚇",
+    "color": "sky",
+    "sort_order": 12
+  },
+  {
+    "slug": "travel",
+    "name": "Travel & Trips",
+    "native_name": "Viajes",
+    "description": "Airports, hotels, sightseeing and planning a trip.",
+    "icon": "✈️",
+    "color": "teal",
+    "sort_order": 13
+  },
+  {
+    "slug": "weather",
+    "name": "Weather & Seasons",
+    "native_name": "Clima",
+    "description": "Sun, rain, wind and heat, and how to talk about the seasons.",
+    "icon": "🌦️",
+    "color": "cyan",
+    "sort_order": 14
+  },
+  {
+    "slug": "nature",
+    "name": "Nature & Animals",
+    "native_name": "Naturaleza",
+    "description": "Mountains, seas, plants and animals, from pets to the zoo.",
+    "icon": "🌳",
+    "color": "emerald",
+    "sort_order": 15
+  },
+  {
+    "slug": "health",
+    "name": "Body & Health",
+    "native_name": "Salud",
+    "description": "Body parts, symptoms and what to say at the hospital or pharmacy.",
+    "icon": "🩺",
+    "color": "emerald",
+    "sort_order": 16
+  },
+  {
+    "slug": "hobbies",
+    "name": "Hobbies & Free Time",
+    "native_name": "Aficiones",
+    "description": "Sports, music, films, games and weekend plans.",
+    "icon": "🎨",
+    "color": "violet",
+    "sort_order": 17
+  },
+  {
+    "slug": "work-school",
+    "name": "School & Work",
+    "native_name": "Estudios y trabajo",
+    "description": "Vocabulary for classrooms, offices and professional life.",
+    "icon": "🎓",
+    "color": "violet",
+    "sort_order": 18
+  },
+  {
+    "slug": "communication",
+    "name": "Communication & Language",
+    "native_name": "Comunicación",
+    "description": "Calls, messages and plans, plus words for speaking, writing and language itself.",
+    "icon": "📱",
+    "color": "indigo",
+    "sort_order": 19
+  },
+  {
+    "slug": "society",
+    "name": "Society & News",
+    "native_name": "Sociedad",
+    "description": "Government, laws, news and the issues people discuss, from ageing to equal rights.",
+    "icon": "🏛️",
+    "color": "orange",
+    "sort_order": 20
+  },
+  {
+    "slug": "economy",
+    "name": "Economy & Business",
+    "native_name": "Economía",
+    "description": "Companies, prices, saving, spending and how the economy is doing.",
+    "icon": "📈",
+    "color": "lime",
+    "sort_order": 21
+  },
+  {
+    "slug": "science",
+    "name": "Science & Technology",
+    "native_name": "Ciencia y tecnología",
+    "description": "Research, inventions, computers, phones and how things work.",
+    "icon": "🔬",
+    "color": "sky",
+    "sort_order": 22
+  },
+  {
+    "slug": "culture",
+    "name": "Arts & Culture",
+    "native_name": "Arte y cultura",
+    "description": "Books, films, traditions, history and the arts.",
+    "icon": "🎭",
+    "color": "pink",
+    "sort_order": 23
+  },
+  {
+    "slug": "ideas",
+    "name": "Ideas & Opinions",
+    "native_name": "Ideas y opiniones",
+    "description": "Reasons, causes, opinions and the abstract words that B2 and C1 texts are full of.",
+    "icon": "💡",
+    "color": "amber",
+    "sort_order": 24
+  },
+  {
+    "slug": "idioms",
+    "name": "Idioms & Proverbs",
+    "native_name": "Modismos",
+    "description": "Set phrases and sayings whose meaning you can’t guess word by word, from ser pan comido to más vale tarde que nunca.",
+    "icon": "🗝️",
+    "color": "violet",
+    "sort_order": 25
+  },
+  {
+    "slug": "verbs",
+    "name": "Essential Verbs",
+    "native_name": "Verbos",
+    "description": "The verbs you need every day, each with its key forms.",
+    "icon": "⚡",
+    "color": "lime",
+    "sort_order": 26
+  },
+  {
+    "slug": "adjectives",
+    "name": "Describing Words",
+    "native_name": "Adjetivos",
+    "description": "Words for size, quality, feelings and character, and how they change with the noun.",
+    "icon": "🌈",
+    "color": "rose",
+    "sort_order": 27
+  },
+  {
+    "slug": "adverbs",
+    "name": "Adverbs & Linking Words",
+    "native_name": "Conectores",
+    "description": "How often, how much, and words like and, but and so that link sentences.",
+    "icon": "🔗",
+    "color": "cyan",
+    "sort_order": 28
+  },
+  {
+    "slug": "grammar",
+    "name": "Grammar Patterns",
+    "native_name": "Gramática",
+    "description": "Tenses, pronouns and sentence patterns that turn words into real sentences.",
+    "icon": "🧩",
+    "color": "indigo",
+    "sort_order": 29
+  }
+]

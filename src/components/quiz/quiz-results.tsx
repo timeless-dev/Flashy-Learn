@@ -3,6 +3,7 @@
 import { Check, Layers, RotateCcw, Sparkles, X } from "lucide-react";
 import { motion } from "motion/react";
 import Link from "next/link";
+import { spokenTerm } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
 import { formatDuration, scopeQuery } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
@@ -83,14 +84,14 @@ export function QuizResults({
               <li key={`${m.card.id}-${i}`} className="flex items-center gap-3 px-4 py-3">
                 <div className="min-w-0 flex-1">
                   <p>
-                    <span className="font-kr text-lg font-bold text-ink">{m.card.term}</span>
+                    <span lang={lang} className="font-kr text-lg font-bold text-ink">{m.card.term}</span>
                     <span className="ml-2 text-sm text-slate-600">{m.card.meaning}</span>
                   </p>
                   <p className="mt-0.5 flex items-center gap-1 text-xs font-medium text-poppy">
-                    <X className="size-3" /> You chose <span className="font-kr font-semibold">{m.chosen.term}</span> ({m.chosen.meaning})
+                    <X className="size-3" /> You chose <span lang={lang} className="font-kr font-semibold">{m.chosen.term}</span> ({m.chosen.meaning})
                   </p>
                 </div>
-                <AudioButton text={m.card.term} audioUrl={m.card.audio_url} size="sm" />
+                <AudioButton text={spokenTerm(m.card, lang)} audioUrl={m.card.audio_url} size="sm" />
               </li>
             ))}
           </ul>

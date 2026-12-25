@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useProgress } from "@/lib/progress/provider";
+import { spokenTerm } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
 import { cn, dayKey, sameAnswer, scopeQuery, shuffle } from "@/lib/utils";
@@ -21,6 +22,8 @@ interface Tile {
   cardId: string;
   side: "term" | "meaning";
   label: string;
+  /** What is said when the tile is tapped. */
+  spoken?: string;
 }
 
 export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[] }) {
@@ -77,7 +80,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
             .forEach(add);
         }
         setCards(items);
-        setLeft(shuffle(items.map((c) => ({ id: `t-${c.id}`, cardId: c.id, side: "term" as const, label: c.term }))));
+        setLeft(shuffle(items.map((c) => ({ id: `t-${c.id}`, cardId: c.id, side: "term" as const, label: c.term, spoken: spokenTerm(c, lang) }))));
         setRight(shuffle(items.map((c) => ({ id: `m-${c.id}`, cardId: c.id, side: "meaning" as const, label: c.meaning }))));
         setMatched(new Set());
         setSelected(null);
@@ -123,7 +126,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
   const pick = (tile: Tile, at: number) => {
     if (matched.has(tile.cardId)) return;
     if (!startAt) setStartAt(at);
-    if (tile.side === "term") speak(tile.label, { locale: language.tts_locale, rate: settings.speechRate });
+    if (tile.side === "term") speak(tile.spoken ?? tile.label, { locale: language.tts_locale, rate: settings.speechRate });
     if (!selected || selected.side === tile.side) {
       setSelected(tile);
       return;
@@ -174,8 +177,9 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
         onClick={(e) => pick(t, e.timeStamp)}
         disabled={isMatched}
         animate={isMatched ? { opacity: 0.25, scale: 0.96 } : { opacity: 1, scale: 1 }}
+        lang={t.side === "term" ? lang : undefined}
         className={cn(
-          "flex min-h-16 w-full items-center justify-center rounded-3xl border-2 bg-card px-3 py-3 text-center transition-colors",
+          "flex min-h-16 w-full min-w-0 items-center justify-center rounded-3xl border-2 bg-card px-3 py-3 text-center transition-colors",
           t.side === "term" ? "font-kr text-xl font-bold text-ink" : "text-sm font-semibold text-slate-700",
           isSel && "-rotate-2 border-ink bg-lemon",
           isWrong && "animate-shake border-tomato bg-pop-rose/30",
@@ -230,7 +234,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
             <ul className="mx-auto mt-6 max-w-sm divide-y divide-slate-100 rounded-2xl bg-card text-left ">
               {cards.map((c) => (
                 <li key={c.id} className="flex items-center justify-between gap-3 px-4 py-2.5">
-                  <span className="font-kr font-bold text-ink">{c.term}</span>
+                  <span lang={lang} className="font-kr font-bold text-ink">{c.term}</span>
                   <span className="truncate text-sm text-slate-500">{c.meaning}</span>
                 </li>
               ))}

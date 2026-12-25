@@ -38,8 +38,8 @@ export function Goodbye({
     <PlayArea locale={locale} className="bg-tomato px-5 py-14 text-center sm:py-20">
       <h2 className={showTitle ? "font-display text-[clamp(3.4rem,14vw,9rem)] uppercase leading-[0.88] text-cream" : "sr-only"}>{title}</h2>
       <div className={cn("flex flex-wrap items-center justify-center gap-x-1 sm:gap-x-4", showTitle && "mt-10 gap-x-6 gap-y-4 sm:gap-x-12")}>
-        {letters.map((l) => (
-          <WordSticker key={l.text} say={l.say ?? say ?? l.text} meaning={l.meaning ?? meaning ?? ""} locale={l.locale} rotate={l.rotate}>
+        {letters.map((l, i) => (
+          <WordSticker key={i} say={l.say ?? say ?? l.text} meaning={l.meaning ?? meaning ?? ""} locale={l.locale} rotate={l.rotate}>
             <span lang={l.locale ?? locale} className={cn("font-display block leading-none", letterClassName, l.paint)}>
               {l.text}
             </span>

@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { motion } from "motion/react";
 import Link from "next/link";
 import { useState } from "react";
+import { levelBadge } from "@/lib/study-text";
 import type { Level } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { buttonVariants } from "../ui/button";
@@ -31,7 +32,7 @@ export function LevelStairs({
       : []),
     ...levels.map((l) => ({
       key: l.slug,
-      label: l.name.replace(/\D/g, "") || String(l.sort_order),
+      label: levelBadge(l),
       title: l.name,
       sub: [l.tier, l.cefr && `about CEFR ${l.cefr}`].filter(Boolean).join(", "),
       body: [l.description, `${l.card_count.toLocaleString("en-US")} cards ready to study.`].filter(Boolean).join(" "),
@@ -69,7 +70,7 @@ export function LevelStairs({
               className={cn(
                 "font-display flex flex-1 items-start justify-center rounded-t-2xl pt-3 text-ink transition hover:brightness-105 sm:rounded-t-[1.75rem] sm:pt-5",
                 PAINT[i % PAINT.length],
-                i === 0 && script ? "text-lg sm:text-4xl" : "text-4xl sm:text-7xl",
+                i === 0 && script ? "text-lg sm:text-4xl" : s.label.length > 2 ? "whitespace-nowrap text-2xl sm:text-5xl" : "text-4xl sm:text-7xl",
               )}
             >
               {s.label}

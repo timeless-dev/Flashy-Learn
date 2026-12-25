@@ -66,7 +66,7 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
                 <span className="font-display grid size-9 place-items-center rounded-xl bg-candy text-lg leading-none">{Array.from(l.native_name)[0]}</span>
                 <span className="flex-1">
                   <span className="block text-sm font-semibold text-slate-800">{l.name}</span>
-                  <span className="font-kr block text-xs text-slate-500">{l.native_name}</span>
+                  <span lang={l.code} className="font-kr block text-xs text-slate-500">{l.native_name}</span>
                 </span>
                 {l.code === current.code && <Check className="size-4 text-brand-600" />}
               </Link>

@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useActivity } from "@/lib/progress/hooks";
 import { items, today } from "@/lib/progress/stats";
 import type { RatingValue } from "@/lib/progress/types";
+import { spokenTerm } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
 import { useNow } from "@/lib/use-now";
 import { formatDuration, scopeQuery } from "@/lib/utils";
@@ -108,9 +109,9 @@ export function SessionSummary({
           <ul className="mt-3 divide-y divide-slate-100 rounded-2xl bg-card ">
             {struggled.slice(0, 8).map((c) => (
               <li key={c.id} className="flex items-center gap-3 px-4 py-2.5">
-                <span className="font-kr text-lg font-bold text-ink">{c.term}</span>
+                <span lang={lang} className="font-kr text-lg font-bold text-ink">{c.term}</span>
                 <span className="min-w-0 flex-1 truncate text-sm text-slate-500">{c.meaning}</span>
-                <AudioButton text={c.term} audioUrl={c.audio_url} size="sm" />
+                <AudioButton text={spokenTerm(c, lang)} audioUrl={c.audio_url} size="sm" />
               </li>
             ))}
           </ul>

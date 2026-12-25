@@ -9,6 +9,7 @@ import { FadingWord } from "@/components/landing/fading-word";
 import { Goodbye } from "@/components/landing/goodbye";
 import { PosterHero } from "@/components/landing/hero";
 import { FRIENDS } from "@/components/landing/languages/friends";
+import { WordSticker } from "@/components/landing/play-area";
 import { buttonVariants } from "@/components/ui/button";
 import { color } from "@/lib/colors";
 import { getCardCount, getExams, getLanguages, getTopics } from "@/lib/content";
@@ -39,7 +40,8 @@ const SCIENCE = [
 
 const list = (names: string[]) => new Intl.ListFormat("en-GB", { type: "conjunction" }).format(names);
 
-async function OpenLanguage({ language }: { language: Language }) {
+/** `half` is for a card that shares its row with another one on wide screens. */
+async function OpenLanguage({ language, half }: { language: Language; half: boolean }) {
   const [cards, topics, exams] = await Promise.all([getCardCount(language.code), getTopics(language.code), getExams(language.code)]);
   const Art = FRIENDS[language.code]?.Art;
   const facts = [
@@ -49,15 +51,15 @@ async function OpenLanguage({ language }: { language: Language }) {
     ...exams.map((e) => `${e.name} practice`),
   ].filter(Boolean);
   return (
-    <li className="poster flex flex-col justify-between bg-tomato p-6 text-cream sm:p-10 lg:min-h-[26rem]">
-      {Art && <Art className="die-cut pointer-events-none absolute -bottom-6 right-4 w-40 rotate-6 sm:-bottom-10 sm:right-10 sm:w-64 lg:w-80" />}
+    <li className={cn("poster flex flex-col justify-between p-6 sm:p-10 lg:min-h-[26rem]", !half && "lg:last:odd:col-span-2 lg:only:col-span-1", FRIENDS[language.code]?.poster ?? "bg-tomato text-cream")}>
+      {Art && <Art className={cn("die-cut pointer-events-none absolute -bottom-6 right-4 w-40 rotate-6 sm:-bottom-10 sm:right-10 sm:w-64", half ? "lg:-bottom-8 lg:right-3 lg:w-48 xl:w-60" : "lg:w-80")} />}
       <div className="relative">
-        <h3 className="font-display text-[clamp(4.2rem,18vw,10rem)] uppercase leading-[0.86]">{language.name}</h3>
+        <h3 className={cn("font-display text-[clamp(4.2rem,18vw,10rem)] uppercase leading-[0.86]", half && "lg:text-[clamp(5rem,9.4vw,10rem)]")}>{language.name}</h3>
         <p lang={language.code} className="font-display mt-2 text-3xl leading-none text-ink sm:text-4xl">
           {language.native_name}
         </p>
-        {language.tagline && <p className="mt-5 max-w-md text-balance text-xl font-bold leading-snug">{language.tagline}</p>}
-        <ul className="mt-5 flex max-w-lg flex-wrap gap-2">
+        {language.tagline && <p className={cn("mt-5 max-w-md text-balance text-xl font-bold leading-snug", half && "lg:max-w-xs xl:max-w-sm")}>{language.tagline}</p>}
+        <ul className={cn("mt-5 flex max-w-lg flex-wrap gap-2", half && "lg:max-w-72")}>
           {facts.map((f) => (
             <li key={String(f)} className="rounded-full bg-cream px-4 py-2 text-sm font-bold text-ink">
               {f}
@@ -96,6 +98,8 @@ export default async function Home() {
   const open = languages.filter((l) => l.is_active);
   const later = languages.filter((l) => !l.is_active);
   const friends = languages.flatMap((l) => (FRIENDS[l.code] ? [{ l, f: FRIENDS[l.code] }] : []));
+  // Four greetings are cards in the opening poster; a fifth sits on the headline.
+  const fifth = friends[4];
   const cta = <ContinueCta languages={open} pickHref="#languages" />;
 
   return (
@@ -119,6 +123,19 @@ export default async function Home() {
               <br className="sm:hidden" /> that
               <br /> stick
             </>
+          }
+          sticker={
+            fifth && (
+              <WordSticker
+                say={fifth.f.hello}
+                locale={fifth.l.tts_locale}
+                meaning={`${fifth.f.hello} is hello in ${fifth.l.name}`}
+                className="absolute -right-10 top-[37%] w-16 sm:bottom-0 sm:right-1 sm:top-auto sm:w-28 lg:right-2 lg:w-32 xl:w-40"
+                bubbleClassName="left-auto right-0 lg:left-1/2 lg:right-auto"
+              >
+                <fifth.f.Art className="w-full" />
+              </WordSticker>
+            )
           }
           blurb={
             "Flashcards, quizzes and games for learning a language, timed so each word returns just before you’d forget it."
@@ -144,8 +161,8 @@ export default async function Home() {
             </p>
           )}
           <ul className={cn("mt-10 grid gap-3 sm:gap-4", open.length > 1 && "lg:grid-cols-2")}>
-            {open.map((l) => (
-              <OpenLanguage key={l.code} language={l} />
+            {open.map((l, i) => (
+              <OpenLanguage key={l.code} language={l} half={open.length > 1 && !(i === open.length - 1 && i % 2 === 0)} />
             ))}
           </ul>
           {later.length > 0 && (

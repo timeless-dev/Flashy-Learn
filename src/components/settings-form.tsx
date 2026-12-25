@@ -5,13 +5,19 @@ import Link from "next/link";
 import { useState } from "react";
 import { toast } from "sonner";
 import { localStore } from "@/lib/progress/local-store";
+import { GREETINGS } from "@/lib/modes";
 import { useProgress } from "@/lib/progress/provider";
 import type { Direction, RomanizationMode, Settings } from "@/lib/progress/types";
 import { DEFAULT_SETTINGS } from "@/lib/progress/types";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { speak } from "@/lib/tts";
+import { useStoredString } from "@/lib/use-stored";
 import { cn } from "@/lib/utils";
+import { LAST_LANG_KEY } from "./language-context";
 import { Button, buttonVariants } from "./ui/button";
+
+/** The voice the test button plays, per language. */
+const VOICES: Record<string, string> = { ko: "ko-KR", ja: "ja-JP", zh: "zh-CN", es: "es-ES", de: "de-DE" };
 
 function Row({ title, hint, children }: { title: string; hint?: React.ReactNode; children: React.ReactNode }) {
   return (
@@ -73,6 +79,8 @@ function Toggle({ checked, onChange, label }: { checked: boolean; onChange: (v: 
 }
 
 export function SettingsForm() {
+  const last = useStoredString(LAST_LANG_KEY);
+  const lang = last && VOICES[last] ? last : "ko";
   const { settings, updateSettings, user, signOut, store, notifyChange } = useProgress();
   const [confirmReset, setConfirmReset] = useState(false);
   const set = <K extends keyof Settings>(k: K, v: Settings[K]) => updateSettings({ [k]: v } as Partial<Settings>);
@@ -154,7 +162,7 @@ export function SettingsForm() {
               ]}
             />
           </Row>
-          <Row title="Romanization" hint="Romanization is a crutch: helpful at first, but reading the real letters is faster. Try “after reveal” once you know the alphabet.">
+          <Row title="Romanization" hint="Korean, Japanese and Chinese words in Latin letters. Helpful at first, but reading the real script is faster: try “after reveal” once you know it.">
             <Segmented<RomanizationMode>
               label="Romanization"
               value={settings.romanization}
@@ -187,7 +195,7 @@ export function SettingsForm() {
                   { value: 1.1, label: "Fast" },
                 ]}
               />
-              <Button variant="ghost" size="icon" aria-label="Test voice" onClick={() => speak("안녕하세요", { locale: "ko-KR", rate: settings.speechRate })}>
+              <Button variant="ghost" size="icon" aria-label="Test voice" onClick={() => speak(GREETINGS[lang], { locale: VOICES[lang], rate: settings.speechRate })}>
                 <Volume2 className="size-4" />
               </Button>
             </div>

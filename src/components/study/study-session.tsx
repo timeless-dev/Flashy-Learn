@@ -11,6 +11,7 @@ import { applyRating, getScheduler, isDue, previewIntervals, RATINGS } from "@/l
 import { useProgress } from "@/lib/progress/provider";
 import { today, xpFor } from "@/lib/progress/stats";
 import type { RatingValue, SrsRecord } from "@/lib/progress/types";
+import { spokenTerm } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
 import { useNow } from "@/lib/use-now";
@@ -206,9 +207,9 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
     if (!current || revealed) return;
     setRevealed(true);
     if (settings.autoplayAudio) {
-      speak(current.card.term, { locale: language.tts_locale, rate: settings.speechRate, audioUrl: current.card.audio_url });
+      speak(spokenTerm(current.card, language.code), { locale: language.tts_locale, rate: settings.speechRate, audioUrl: current.card.audio_url });
     }
-  }, [current, revealed, settings.autoplayAudio, settings.speechRate, language.tts_locale]);
+  }, [current, revealed, settings.autoplayAudio, settings.speechRate, language.code, language.tts_locale]);
 
   const rate = useCallback(
     (rating: RatingValue) => {
@@ -317,12 +318,12 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
       } else if (revealed && ["1", "2", "3", "4"].includes(e.key)) {
         rate(Number(e.key) as RatingValue);
       } else if (e.key === "r" || e.key === "R") {
-        if (current) speak(current.card.term, { locale: language.tts_locale, rate: settings.speechRate, audioUrl: current.card.audio_url });
+        if (current) speak(spokenTerm(current.card, language.code), { locale: language.tts_locale, rate: settings.speechRate, audioUrl: current.card.audio_url });
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [phase, revealed, reveal, rate, undo, current, language.tts_locale, settings.speechRate]);
+  }, [phase, revealed, reveal, rate, undo, current, language.code, language.tts_locale, settings.speechRate]);
 
   // ── Render ─────────────────────────────────────────────────────────────────
   const completed = history.length;
@@ -346,18 +347,18 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
       >
         <ArrowLeftRight className="size-4" />
         <span className="hidden sm:inline">
-          {settings.direction === "recognition" ? "KO→EN" : settings.direction === "production" ? "EN→KO" : "Mixed"}
+          {settings.direction === "recognition" ? `${language.code.toUpperCase()}→EN` : settings.direction === "production" ? `EN→${language.code.toUpperCase()}` : "Mixed"}
         </span>
       </button>
-      <button
+      {language.has_romanization && <button
         type="button"
-        title="Romanization"
+        title={language.code === "zh" ? "Pinyin" : "Romanization"}
         aria-label="Toggle romanization"
         onClick={() => updateSettings({ romanization: settings.romanization === "never" ? "after-reveal" : settings.romanization === "after-reveal" ? "always" : "never" })}
         className="grid size-9 place-items-center rounded-xl text-slate-500 hover:bg-slate-100"
       >
         {settings.romanization === "never" ? <EyeOff className="size-4" /> : <Eye className="size-4" />}
-      </button>
+      </button>}
     </>
   );
 
@@ -510,7 +511,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
             {last ? (
               <div className="flex min-w-0 flex-1 items-center gap-2 rounded-full bg-card px-4 py-2">
                 <CheckCircle2 className={cn("size-4 shrink-0", last.rating === 1 ? "text-tomato" : "text-leaf")} />
-                <span className="font-kr truncate text-sm font-bold text-ink">{last.card.term}</span>
+                <span lang={language.code} className="font-kr truncate text-sm font-bold text-ink">{last.card.term}</span>
                 <span className="truncate text-xs text-slate-400">{last.card.meaning}</span>
                 <span className="ml-auto shrink-0 text-[11px] font-semibold text-slate-400">Done {completed}</span>
               </div>

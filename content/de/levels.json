@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "goethe-a1",
+    "exam": "goethe",
+    "tier": "Goethe",
+    "name": "A1",
+    "cefr": null,
+    "description": "Can use everyday phrases, introduce yourself and get by in simple situations when people speak slowly.",
+    "target_words": 650,
+    "sort_order": 1
+  },
+  {
+    "slug": "goethe-a2",
+    "exam": "goethe",
+    "tier": "Goethe",
+    "name": "A2",
+    "cefr": null,
+    "description": "Can talk about your family, work, shopping and surroundings in simple exchanges.",
+    "target_words": 1300,
+    "sort_order": 2
+  },
+  {
+    "slug": "goethe-b1",
+    "exam": "goethe",
+    "tier": "Goethe",
+    "name": "B1",
+    "cefr": null,
+    "description": "Can handle most situations in daily life and on a trip, and explain your plans and opinions. German citizenship usually asks for this level.",
+    "target_words": 2400,
+    "sort_order": 3
+  },
+  {
+    "slug": "goethe-b2",
+    "exam": "goethe",
+    "tier": "Goethe",
+    "name": "B2",
+    "cefr": null,
+    "description": "Can speak with native speakers without strain and read articles on concrete and abstract topics.",
+    "target_words": null,
+    "sort_order": 4
+  },
+  {
+    "slug": "goethe-c1",
+    "exam": "goethe",
+    "tier": "Goethe",
+    "name": "C1",
+    "cefr": null,
+    "description": "Can understand long, demanding texts, catch hidden meanings and use German well at work or university.",
+    "target_words": null,
+    "sort_order": 5
+  },
+  {
+    "slug": "goethe-c2",
+    "exam": "goethe",
+    "tier": "Goethe",
+    "name": "C2",
+    "cefr": null,
+    "description": "Can understand practically everything you hear or read and express fine shades of meaning.",
+    "target_words": null,
+    "sort_order": 6
+  }
+]

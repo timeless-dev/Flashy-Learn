@@ -15,7 +15,14 @@ export function LanguageProvider({ language, children }: { language: Language; c
       /* ignore */
     }
   }, [language.code]);
-  return <LanguageContext.Provider value={language}>{children}</LanguageContext.Provider>;
+  return (
+    <LanguageContext.Provider value={language}>
+      {/* Study text picks its fonts and line breaking from this (see globals.css). */}
+      <div data-study={language.code} className="contents font-sans">
+        {children}
+      </div>
+    </LanguageContext.Provider>
+  );
 }
 
 export function useLanguage(): Language {
