@@ -53,3 +53,7 @@ $$;
 -- the next time that person opens the site.
 delete from public.ranked_sets s
 where s.best = 0 and (select count(*) from public.ranked_words w where w.set_id = s.id) > 10;
+
+-- Shown under the editor when everything above has worked. It reads the rule that is installed now.
+select 'Done: every ' || substring(prosrc from 'c_size constant int := (\d+)') || ' learned words now unlock a ranked exam' as result
+from pg_proc where oid = 'public.ranked_unlock(uuid, text)'::regprocedure;
