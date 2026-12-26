@@ -209,6 +209,9 @@ export const demoSource: ContentSource = {
   async cardCount(lang) {
     return (await bundle(lang)).cards.length;
   },
+  async hiddenCardIds() {
+    return [];
+  },
   async listCards(lang, scope, limit, offset) {
     return (await bundle(lang))
       .cards.filter((c) => inScope(c, scope))

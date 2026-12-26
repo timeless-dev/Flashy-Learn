@@ -6,8 +6,9 @@ import type { CardDetail, ListCard, QuestionKind, Scope } from "../types";
 import { demoSource } from "./demo";
 import { supabaseSource } from "./supabase";
 
-// Content is public and changes only when you seed, so it is cached for hours
-// and tagged "content" (POST /api/revalidate refreshes it right after a seed).
+// Content is public and rarely changes, so it is cached for hours and tagged
+// "content". Seeding (/api/revalidate) and saving in the admin panel
+// (/api/admin/refresh) refresh it right away.
 const source = isSupabaseConfigured ? supabaseSource : demoSource;
 
 export const CONTENT_TAG = "content";
@@ -61,6 +62,13 @@ export async function getCardCount(lang: string) {
   cacheLife("hours");
   cacheTag(CONTENT_TAG);
   return source.cardCount(lang);
+}
+
+export async function getHiddenCardIds(lang: string) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.hiddenCardIds(lang);
 }
 
 /** Supabase returns at most this many rows per request. */

@@ -11,6 +11,7 @@ import { cn } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
 import { ExampleSentence, PronunciationLine, readingOf, TermBreakdown } from "../card-bits";
 import { useLanguage } from "../language-context";
+import { ReportWord } from "../report-word";
 import { Badge } from "../ui/primitives";
 
 export type CardDirection = "recognition" | "production";
@@ -228,6 +229,7 @@ export function Flashcard({
           <div onClick={(e) => e.stopPropagation()}>
             <ExampleSentence card={card} showRomanization={showRoman} />
           </div>
+          <ReportWord cardId={card.id} term={card.term} />
         </motion.div>
       )}
     </motion.div>

@@ -15,8 +15,8 @@ export async function GET(req: NextRequest, ctx: RouteContext<"/api/[lang]/cards
   }
   try {
     const cards = await getCardDetails(lang, ids);
-    // Content pages refresh every hour, so the details may be that old too.
-    const cache = cards.length === ids.length ? "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400" : "no-store";
+    // Short, because a word edited in the admin panel should look the same everywhere within minutes.
+    const cache = cards.length === ids.length ? "public, max-age=300, s-maxage=300, stale-while-revalidate=600" : "no-store";
     return Response.json({ cards }, { headers: { "Cache-Control": cache } });
   } catch (e) {
     return Response.json({ error: (e as Error).message }, { status: 500 });

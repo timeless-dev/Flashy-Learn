@@ -8,6 +8,7 @@ import { isSupabaseConfigured } from "../supabase/config";
 import { localStore } from "./local-store";
 import { createRemoteStore } from "./supabase-store";
 import { DEFAULT_SETTINGS, type ProgressStore, type Settings } from "./types";
+import { loadHiddenWords, visibleStore } from "./visible-store";
 
 interface ProgressContextValue {
   store: ProgressStore;
@@ -54,7 +55,8 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
 
   const store: ProgressStore = useMemo(() => {
     const db = getBrowserSupabase();
-    return user && db ? createRemoteStore(db, user.id) : localStore;
+    if (!db) return localStore;
+    return visibleStore(user ? createRemoteStore(db, user.id) : localStore, loadHiddenWords);
   }, [user]);
 
   // Auth session

@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Bagel_Fat_One, Londrina_Solid, Noto_Sans_KR, Plus_Jakarta_Sans } from "next/font/google";
+import { Suspense } from "react";
 import { Toaster } from "sonner";
 import { MotionProvider } from "@/components/motion-provider";
+import { VisitCounter } from "@/components/visit-counter";
 import { ProgressProvider } from "@/lib/progress/provider";
 import "./globals.css";
 
@@ -58,6 +60,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <MotionProvider>
           <ProgressProvider>{children}</ProgressProvider>
         </MotionProvider>
+        <Suspense fallback={null}>
+          <VisitCounter />
+        </Suspense>
         <Toaster position="top-center" richColors closeButton />
       </body>
     </html>

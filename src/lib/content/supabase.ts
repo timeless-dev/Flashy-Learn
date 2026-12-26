@@ -52,6 +52,9 @@ function toCard(r: Row): Card {
   };
 }
 
+const PAGE = 1000;
+const NO_TABLE = ["PGRST205", "PGRST200", "42P01"];
+
 const LIST_COLUMNS = "id, type, term, romanization, meaning, audio_path, level_slug, topic_slugs";
 
 function toListCard(r: Row): ListCard {
@@ -119,9 +122,27 @@ export const supabaseSource: ContentSource = {
 
   async cardCount(lang) {
     const db = getPublicSupabase();
-    const { count, error } = await db.from("cards").select("id", { count: "exact", head: true }).eq("language_code", lang);
+    const { count, error } = await db.from("card_view").select("id", { count: "exact", head: true }).eq("language_code", lang);
     if (error) throw new Error(`Supabase cardCount: ${error.message}`);
     return count ?? 0;
+  },
+
+  async hiddenCardIds(lang) {
+    const db = getPublicSupabase();
+    const ids: string[] = [];
+    for (;;) {
+      const { data, error } = await db
+        .from("hidden_cards")
+        .select("card_id, cards!inner(language_code)")
+        .eq("cards.language_code", lang)
+        .order("card_id")
+        .range(ids.length, ids.length + PAGE - 1);
+      // The admin migration hasn't been run on this project yet, so nothing is hidden.
+      if (error && NO_TABLE.includes(error.code)) return [];
+      if (error) throw new Error(`Supabase hidden words: ${error.message}`);
+      ids.push(...data.map((r) => r.card_id as string));
+      if (data.length < PAGE) return ids;
+    }
   },
 
   async listCards(lang, scope, limit, offset) {

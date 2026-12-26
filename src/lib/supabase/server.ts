@@ -18,6 +18,14 @@ export function getPublicSupabase(): SupabaseClient {
   return publicClient;
 }
 
+/** Acts as the account an access token belongs to. The token never outlives the request. */
+export function getTokenSupabase(token: string): SupabaseClient {
+  return createClient(SUPABASE_URL, SUPABASE_KEY, {
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
+    global: { headers: { Authorization: `Bearer ${token}` } },
+  });
+}
+
 /** Request-scoped client that reads/writes the auth cookies. */
 export async function getServerSupabase(): Promise<SupabaseClient> {
   const cookieStore = await cookies();

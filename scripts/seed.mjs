@@ -5,7 +5,9 @@
 //   npm run seed -- ko      → only Korean
 //
 // Needs NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY (or SUPABASE_SECRET_KEY)
-// in .env.local. Safe to re-run: rows are upserted by their slug / key.
+// in .env.local. Safe to re-run: words, topics and levels that are already on the
+// site are left alone, because they are edited in the admin panel. Only new ones are
+// added. Languages, exams, questions and script characters are updated from the files.
 // Media: put files in content/<lang>/media/ and reference them from a card with
 // "image": "bibimbap.jpg" or "audio": "bibimbap.mp3" — they are uploaded to the
 // public "media" bucket as <lang>/<file>.
@@ -13,7 +15,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { extname, join } from "node:path";
 import { createClient } from "@supabase/supabase-js";
-import { CONTENT, ROOT, languageFolders, loadLanguage, readJson, summary, validate } from "./content-lib.mjs";
+import { addWords, CONTENT, ROOT, languageFolders, loadLanguage, readJson, onlyNew, summary, validate } from "./content-lib.mjs";
 
 for (const f of [".env.local", ".env"]) {
   const p = join(ROOT, f);
@@ -41,6 +43,16 @@ function must(res, what) {
 }
 
 const chunk = (arr, n = 500) => Array.from({ length: Math.ceil(arr.length / n) }, (_, i) => arr.slice(i * n, i * n + n));
+
+/** Every row of a language, past the 1,000 that Supabase returns at once. */
+async function readAll(table, columns, lang) {
+  const out = [];
+  for (;;) {
+    const page = must(await db.from(table).select(columns).eq("language_code", lang).order("id").range(out.length, out.length + 999), table);
+    out.push(...page);
+    if (page.length < 1000) return out;
+  }
+}
 const nul = (v) => (v === undefined || v === "" ? null : v);
 
 // Create the public "media" bucket the first time a file needs it.
@@ -95,57 +107,56 @@ async function seedLanguage(lang) {
   const examId = new Map(exams.map((e) => [e.slug, e.id]));
 
   // Levels
-  const levels = must(
-    await db.from("levels").upsert(
-      b.levels.map((l, i) => ({
+  const levels = await readAll("levels", "id, slug", lang);
+  const newLevels = onlyNew(b.levels, new Set(levels.map((l) => l.slug)), "slug");
+  if (newLevels.length) levels.push(...must(
+    await db.from("levels").insert(
+      newLevels.map((l) => ({
         language_code: lang, slug: l.slug, exam_id: examId.get(l.exam) ?? null, tier: nul(l.tier), name: l.name,
-        cefr: nul(l.cefr), description: nul(l.description), target_words: nul(l.target_words), sort_order: l.sort_order ?? i,
+        cefr: nul(l.cefr), description: nul(l.description), target_words: nul(l.target_words), sort_order: l.sort_order ?? b.levels.indexOf(l),
       })),
-      { onConflict: "language_code,slug" },
     ).select("id, slug"),
     "levels",
-  ) ?? [];
+  ));
   const levelId = new Map(levels.map((l) => [l.slug, l.id]));
 
   // Topics
-  const topics = must(
-    await db.from("topics").upsert(
-      b.topics.map((t, i) => ({
+  const topics = await readAll("topics", "id, slug", lang);
+  const newTopics = onlyNew(b.topics, new Set(topics.map((t) => t.slug)), "slug");
+  if (newTopics.length) topics.push(...must(
+    await db.from("topics").insert(
+      newTopics.map((t) => ({
         language_code: lang, slug: t.slug, name: t.name, native_name: nul(t.native_name), description: nul(t.description),
-        icon: nul(t.icon), color: nul(t.color), sort_order: t.sort_order ?? i,
+        icon: nul(t.icon), color: nul(t.color), sort_order: t.sort_order ?? b.topics.indexOf(t),
       })),
-      { onConflict: "language_code,slug" },
     ).select("id, slug"),
     "topics",
-  ) ?? [];
+  ));
   const topicId = new Map(topics.map((t) => [t.slug, t.id]));
-  console.log(`  ✓ ${exams.length} exams, ${levels.length} levels, ${topics.length} topics`);
+  const left = (all, added) => `${added.length} new, ${all.length - added.length} already there (left alone)`;
+  console.log(`  ✓ ${exams.length} exams · levels: ${left(b.levels, newLevels)} · topics: ${left(b.topics, newTopics)}`);
 
   // Cards
+  const existing = await readAll("cards", "id, key, updated_at", lang);
+  const newCards = onlyNew(b.cards, new Set(existing.map((c) => c.key)), "key");
   const cardRows = [];
-  for (const c of b.cards) {
+  for (const c of newCards) {
     cardRows.push({
       language_code: lang, key: c.key, type: c.type ?? "word", term: c.term, romanization: nul(c.romanization),
       pronunciation: nul(c.pronunciation), ipa: nul(c.ipa), meaning: c.meaning, part_of_speech: nul(c.part_of_speech),
       example: nul(c.example), example_romanization: nul(c.example_romanization), example_translation: nul(c.example_translation),
       mnemonic: nul(c.mnemonic), notes: nul(c.notes), level_id: c.level ? levelId.get(c.level) ?? null : null,
       frequency: nul(c.frequency), image_path: await uploadMedia(lang, c.image), audio_path: await uploadMedia(lang, c.audio),
-      updated_at: new Date().toISOString(),
     });
   }
-  const cardId = new Map();
-  for (const part of chunk(cardRows)) {
-    const rows = must(await db.from("cards").upsert(part, { onConflict: "language_code,key" }).select("id, key"), "cards");
-    for (const r of rows) cardId.set(r.key, r.id);
-  }
-  // Topic links: replace for the seeded cards
-  const ids = [...cardId.values()];
-  for (const part of chunk(ids, 200)) must(await db.from("card_topics").delete().in("card_id", part), "card_topics delete");
-  const links = b.cards.flatMap((c) =>
-    (c.topics ?? []).map((t) => ({ card_id: cardId.get(c.key), topic_id: topicId.get(t) })).filter((l) => l.card_id && l.topic_id),
-  );
-  for (const part of chunk(links)) must(await db.from("card_topics").insert(part), "card_topics");
-  console.log(`  ✓ ${cardId.size} cards, ${links.length} topic links`);
+  const store = {
+    insert: async (rows) => must(await db.from("cards").insert(rows).select("id, key"), "cards"),
+    link: async (links) => must(await db.from("card_topics").upsert(links, { onConflict: "card_id,topic_id", ignoreDuplicates: true }), "card_topics"),
+    finish: async (ids) => must(await db.from("cards").update({ updated_at: new Date().toISOString() }).in("id", ids), "cards"),
+  };
+  const done = await addWords(store, { existing, fresh: cardRows, topicsOf: new Map(b.cards.map((c) => [c.key, c.topics ?? []])), topicId });
+  const repaired = done - newCards.length;
+  console.log(`  ✓ cards: ${left(b.cards, newCards)}${repaired ? ` · completed ${repaired} from a run that stopped halfway` : ""}`);
 
   // Questions
   const qRows = [];

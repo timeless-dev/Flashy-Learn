@@ -2,9 +2,7 @@
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { SCRIPT_GUIDES } from "../src/components/alphabet/guides.ts";
-import { isHan, splitPinyin } from "../src/lib/chinese.ts";
-import { parseExample } from "../src/lib/example.ts";
-import { furigana } from "../src/lib/japanese.ts";
+import { cardProblems } from "../src/lib/card-rules.ts";
 import { PAPER_FORMATS, PAPER_PREFIXES, parsePaperKey } from "../src/lib/mock-papers.ts";
 
 export const ROOT = resolve(import.meta.dirname, "..");
@@ -27,29 +25,27 @@ export function loadLanguage(lang) {
   return out;
 }
 
-const KANA = /^[\u3041-\u309f\u30a0-\u30ff\s〜・、。（）]+$/;
-const hanCount = (s) => [...s].filter(isHan).length;
+/** The rows whose key isn't on the site yet. Words, topics and levels are edited in the admin panel, so a reload never touches existing ones. */
+export const onlyNew = (rows, existing, field) => rows.filter((r) => !existing.has(r[field]));
 
-/** What only one language's cards have to get right. Returns the problems of one card. */
-function cardProblems(c, lang) {
-  const out = [];
-  const raw = c.example ?? "";
-  const { example, example_marks } = parseExample(raw);
-  if (!/^(?:[^{}]*\{[^{}]+\})*[^{}]*$/.test(raw)) out.push("braces in the example don't pair up");
-  for (const f of ["term", "romanization", "pronunciation", "meaning", "example_romanization", "example_translation", "notes", "mnemonic"])
-    if (/[{}]/.test(c[f] ?? "")) out.push(`braces belong in the example only, not in "${f}"`);
-  // Korean finds the word in its example by itself; the other languages mark it.
-  if (lang !== "ko" && example && !example_marks?.length) out.push("mark the word in the example with {braces}");
-  if (lang === "ja") {
-    if (c.pronunciation && !KANA.test(c.pronunciation)) out.push(`"pronunciation" has to be kana: ${c.pronunciation}`);
-    if (c.pronunciation && !furigana(c.term, c.pronunciation)) out.push(`reading ${c.pronunciation} doesn't fit ${c.term}`);
-    if (example && !(c.example_romanization && furigana(example, c.example_romanization))) out.push("the example's kana reading doesn't fit it");
-  }
-  if (lang === "zh") {
-    if (!splitPinyin(c.romanization ?? "", hanCount(c.term))) out.push(`pinyin ${c.romanization} doesn't fit ${c.term}`);
-    if (example && !splitPinyin(c.example_romanization ?? "", hanCount(example))) out.push("the example's pinyin doesn't fit it");
-  }
-  return out;
+/** The "updated_at" of a word that is on the site but doesn't have its topics yet. */
+const UNFINISHED = new Date(0).toISOString();
+
+/**
+ * Adds new words with their topics. If a run stops halfway, the next one gives the
+ * words it left behind their topics. Returns how many words were added or completed.
+ */
+export async function addWords(store, { existing, fresh, topicsOf, topicId }) {
+  const complete = async (words) => {
+    const links = words.flatMap((w) => topicsOf.get(w.key).map((t) => ({ card_id: w.id, topic_id: topicId.get(t) })).filter((l) => l.topic_id));
+    if (links.length) await store.link(links);
+    await store.finish(words.map((w) => w.id));
+  };
+  const parts = (all) => Array.from({ length: Math.ceil(all.length / 200) }, (_, i) => all.slice(i * 200, i * 200 + 200));
+  const left = existing.filter((w) => new Date(w.updated_at).getTime() === 0 && topicsOf.has(w.key));
+  for (const part of parts(left)) await complete(part);
+  for (const part of parts(fresh)) await complete(await store.insert(part.map((w) => ({ ...w, updated_at: UNFINISHED }))));
+  return left.length + fresh.length;
 }
 
 /** Mock papers have to be complete: every question from 1 to the last, in the right section. */

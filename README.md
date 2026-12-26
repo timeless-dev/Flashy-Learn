@@ -53,11 +53,11 @@ Useful scripts:
    - `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`: the publishable key, or set `NEXT_PUBLIC_SUPABASE_ANON_KEY` to the legacy anon key instead
    - `SUPABASE_SECRET_KEY`: the secret key (`sb_secret_…`), or set `SUPABASE_SERVICE_ROLE_KEY` to the legacy service_role key instead. Only the seed script uses it. Never put it in a `NEXT_PUBLIC_` variable.
    - `REVALIDATE_SECRET` and `SITE_URL`: optional. If they are set, the seed script refreshes the site's content cache when it finishes.
-4. **Seed the content:** `npm run seed`. You can run it again at any time, because it upserts by `key` and never duplicates.
+4. **Seed the content:** `npm run seed`. You can run it again at any time. Words, topics and levels that are already in Supabase are left alone, because they are edited in the [admin panel](#admin-panel). Only new ones are added.
    To seed one language, run `npm run seed -- ko`.
 5. **Set up sign-in.** Open **Authentication → URL Configuration**:
-   - Set **Site URL** to your domain, for example `https://your-app.vercel.app`.
-   - Add these **Redirect URLs**: `http://localhost:3000/auth/callback` and `https://your-app.vercel.app/auth/callback`.
+   - Set **Site URL** to your domain, for example `https://your-app.vercel.app`. New projects start with `http://localhost:3000`, and Supabase sends people there whenever a link's address isn't allowed.
+   - Add these **Redirect URLs**: `http://localhost:3000/**` and `https://your-app.vercel.app/**`. Keep the `/**`: the app adds `?next=…` to its callback links, so an entry ending in `/auth/callback` would not match.
    - Email and password works by default. Magic links use the same callback.
    - Google is optional. Enable it under **Authentication → Providers** and add the Google OAuth client ID and secret. The **Continue with Google** button appears on the sign-in page once it is on.
 
@@ -68,7 +68,7 @@ The site switches out of demo mode automatically as soon as the Supabase URL and
 1. Push the repo to GitHub, then **Import** it in Vercel. The framework preset is detected as Next.js.
 2. Add the environment variables in **Project → Settings → Environment Variables**.
    The **Supabase integration** in the Vercel Marketplace can fill in the Supabase ones for you.
-3. Deploy. Then add the production `/auth/callback` URL to Supabase's redirect URLs, as described in step 5 above.
+3. Deploy. Then set Supabase's Site URL and redirect URLs to the production domain, as described in step 5 above. Until you do, confirmation emails link to `localhost`.
 
 Content pages are cached for hours and tagged `content`. After seeding, the seed script calls `POST /api/revalidate` with
 `Authorization: Bearer $REVALIDATE_SECRET`, so new words appear without a redeploy.
@@ -156,6 +156,21 @@ counts, and points add up on a leaderboard per language (`/ko/leaderboard`).
 - **Nicknames** are public and not filtered. To rename or remove someone, edit the `ranked_players` table.
 - **Rules and reasons:** `docs/superpowers/specs/2026-12-24-ranked-exams-design.md`
 
+## Admin panel
+
+`/admin` manages users, words, categories and reports, and shows how many people use the site.
+
+- **Set up:** run [`supabase/migrations/20261226000000_admin.sql`](supabase/migrations/20261226000000_admin.sql) in the Supabase SQL editor, after the other migrations. If you ever run an older migration again, finish with this one, or hidden words come back.
+- **Add an admin:** sign up on the site first, then run this line in the SQL editor with your own email:
+  ```sql
+  insert into public.admins (user_id) select id from auth.users where email = 'you@example.com';
+  ```
+  To remove one, delete their row from `admins`. Nobody can change this table from a browser.
+- **Words and categories:** Supabase is the source of truth once content is seeded. An edit in the panel does not change the JSON files, and `npm run seed` does not undo it. Questions, exams and script characters still come from the files. Hiding keeps learners' progress, and nothing is deleted.
+- **What is counted:** a random ID per browser, visits, pages per visit, country, device type, the site they came from and the languages they open. No name, email or IP address is stored with it. Bots and admins are left out, and a day counts at most 10,000 new visitors so that made-up ones can't fill the database (change it in `record_visit`). Visitors from places where the law asks for consent are asked first, and anyone can turn counting off in Settings.
+- **For ad partners:** **Audience → Partner summary** prints one page without personal details or revenue. The revenue figure on the other pages is only an estimate from a rate you type in.
+- **Rules and reasons:** `docs/superpowers/specs/2026-12-26-admin-panel-design.md`
+
 ## Project layout
 
 ```
@@ -168,6 +183,7 @@ src/app/
   [lang]/(main)/         dashboard, topics, levels, practice hub, alphabet, progress, leaderboard
   [lang]/(focus)/        distraction-free study, quiz, match, exam and ranked sessions
   api/[lang]/            queue, practice, questions endpoints; api/revalidate
+  admin/                 the admin panel; api/admin, api/visit
   auth/callback, login, settings
 src/lib/
   content/               ContentSource (demo JSON or Supabase) + cached getters

@@ -13,6 +13,7 @@ import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { speak } from "@/lib/tts";
 import { useStoredString } from "@/lib/use-stored";
 import { cn } from "@/lib/utils";
+import { CHOICE_KEY, setVisitChoice, VISITOR_KEY } from "@/lib/visit-choice";
 import { LAST_LANG_KEY } from "./language-context";
 import { Button, buttonVariants } from "./ui/button";
 
@@ -82,6 +83,8 @@ export function SettingsForm() {
   const last = useStoredString(LAST_LANG_KEY);
   const lang = last && VOICES[last] ? last : "ko";
   const { settings, updateSettings, user, signOut, store, notifyChange } = useProgress();
+  const visitor = useStoredString(VISITOR_KEY);
+  const counted = useStoredString(CHOICE_KEY) !== "no" && visitor !== null;
   const [confirmReset, setConfirmReset] = useState(false);
   const set = <K extends keyof Settings>(k: K, v: Settings[K]) => updateSettings({ [k]: v } as Partial<Settings>);
 
@@ -202,6 +205,26 @@ export function SettingsForm() {
           </Row>
         </div>
       </section>
+
+      {isSupabaseConfigured && (
+        <section>
+          <h2 className="mb-2 px-1 font-display uppercase text-ink text-2xl leading-none">Privacy</h2>
+          <div className="surface divide-y divide-slate-100">
+            <Row
+              title="Count my visits"
+              hint="We save a random ID with your visit times, pages per visit, country, device type, languages and the site you came from. It isn't linked to your name or account. We may share totals with ad partners. Turning this off removes the ID from this browser."
+            >
+              <Toggle
+                label="Count my visits"
+                checked={counted}
+                onChange={(on) => {
+                  if (!setVisitChoice(on)) toast.error("Your browser doesn't let us save this choice.");
+                }}
+              />
+            </Row>
+          </div>
+        </section>
+      )}
 
       <section>
         <h2 className="mb-2 px-1 font-display uppercase text-ink text-2xl leading-none">Reset</h2>

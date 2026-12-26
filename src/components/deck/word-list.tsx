@@ -10,6 +10,7 @@ import type { CardDetail, Level, ListCard, Topic } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
 import { ExampleSentence, readingOf, TermBreakdown } from "../card-bits";
+import { ReportWord } from "../report-word";
 import { buttonVariants } from "../ui/button";
 import { Badge, Skeleton } from "../ui/primitives";
 import { useCardDetails } from "./use-card-details";
@@ -223,6 +224,7 @@ function OpenedWord({ lang, card, detail, onRetry }: { lang: string; card: ListC
               <StickyNote className="mt-0.5 size-4 shrink-0 text-slate-400" /> {detail.notes}
             </p>
           )}
+          <ReportWord cardId={card.id} term={card.term} className="-ml-3" />
         </div>
       )}
     </div>
