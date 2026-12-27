@@ -8,12 +8,14 @@ import { toast } from "sonner";
 import { clozeParts } from "@/lib/example";
 import { useProgress } from "@/lib/progress/provider";
 import { usePractice } from "@/lib/progress/use-practice";
+import { practiceWords, type SessionWords } from "@/lib/session-words";
 import { showsRomanization, spokenTerm, termSize } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
 import { cn, dayKey, escapeRegExp, sample, sameAnswer, shuffle } from "@/lib/utils";
 import { useLanguage } from "../language-context";
 import { SessionSkeleton, SessionTopBar } from "../session-ui";
+import { SessionIntro } from "../study/session-intro";
 import { buttonVariants } from "../ui/button";
 import { Kbd } from "../ui/primitives";
 import { QuizResults, type QuizAnswer } from "./quiz-results";
@@ -106,6 +108,8 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
   const { load, countRight } = usePractice(lang);
 
   const [questions, setQuestions] = useState<QuizQuestion[] | null>(null);
+  /** The words to look through before the first question; null once the quiz is under way. */
+  const [intro, setIntro] = useState<SessionWords | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
@@ -129,16 +133,16 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
       setQuestions(null);
       setError(null);
       try {
-        const { items, pool } = await load({ topic, level, ids }, count, 80);
+        const { items, pool, met } = await load({ topic, level, ids }, count, 80);
         if (cancelled) return;
         setQuestions(buildQuestions(shuffle(items), pool, mode));
+        setIntro(practiceWords(items, met));
         setLearned(0);
         setIndex(0);
         setPicked(null);
         setAnswers([]);
         setCombo(0);
         recorded.current = false;
-        startedAt.current = Date.now();
       } catch (e) {
         if (!cancelled) setError((e as Error).message);
       }
@@ -148,7 +152,8 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
     };
   }, [authReady, load, topic, level, ids, mode, count, loadKey]);
 
-  const q = questions?.[index];
+  // No question during the intro, so nothing is spoken or answered from the keyboard yet.
+  const q = intro ? undefined : questions?.[index];
   const finished = !!questions && questions.length > 0 && index >= questions.length;
 
   const play = useCallback(
@@ -254,6 +259,21 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
             </button>
           )}
         </div>
+      </>
+    );
+  }
+
+  if (intro) {
+    // The clock starts with the first question, so looking through the words isn't timed.
+    const start = () => {
+      startedAt.current = Date.now();
+      setIntro(null);
+      window.scrollTo(0, 0);
+    };
+    return (
+      <>
+        <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={0} total={questions.length} />
+        <SessionIntro {...intro} activity="quiz" onStart={start} />
       </>
     );
   }

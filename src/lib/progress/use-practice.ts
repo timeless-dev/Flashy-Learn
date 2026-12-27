@@ -12,6 +12,8 @@ export interface PracticeWords {
   items: Card[];
   /** More words of the same kind, for wrong answers. */
   pool: Card[];
+  /** The words the learner has met before. */
+  met: ReadonlySet<string>;
 }
 
 async function read<T>(res: Response): Promise<T> {
@@ -45,12 +47,13 @@ export function usePractice(lang: string) {
         for (const [k, v] of Object.entries(extra)) if (v) params.set(k, v);
         return fetch(`/api/${lang}/practice?${params}`).then((res) => read<Partial<PracticeWords>>(res));
       };
-      if (scope.topic || scope.level || scope.ids) {
-        const data = await practice(scope);
-        return { items: data.items ?? [], pool: data.pool ?? [] };
-      }
       // Without progress to go by (it didn't load), practice still works with the first words.
-      const states = await words().catch(() => new Map<string, SrsRecord>());
+      const progress = words().catch(() => new Map<string, SrsRecord>());
+      if (scope.topic || scope.level || scope.ids) {
+        const [data, states] = await Promise.all([practice(scope), progress]);
+        return { items: data.items ?? [], pool: data.pool ?? [], met: new Set(states.keys()) };
+      }
+      const states = await progress;
       const plan = planPractice(states, count);
       const { due = [], fresh = [] } = await fetch(`/api/${lang}/queue`, {
         method: "POST",
@@ -59,7 +62,7 @@ export function usePractice(lang: string) {
         body: JSON.stringify({ dueIds: plan.ids, excludeIds: [...states.keys()], newLimit: plan.fresh * 3 }),
       }).then((res) => read<{ due?: Card[]; fresh?: Card[] }>(res));
       const items = [...due, ...sample(fresh, count - due.length)];
-      return { items, pool: (await practice({ level: topLevel(items) })).pool ?? [] };
+      return { items, pool: (await practice({ level: topLevel(items) })).pool ?? [], met: new Set(states.keys()) };
     },
     [lang, words],
   );

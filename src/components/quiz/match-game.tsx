@@ -8,6 +8,7 @@ import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { useProgress } from "@/lib/progress/provider";
 import { usePractice } from "@/lib/progress/use-practice";
+import { practiceWords, type SessionWords } from "@/lib/session-words";
 import { showsRomanization, spokenTerm } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
@@ -15,6 +16,7 @@ import { cn, dayKey, sameAnswer, scopeQuery, shuffle } from "@/lib/utils";
 import { useLanguage } from "../language-context";
 import { Magpie } from "../art/illustrations";
 import { SessionSkeleton, SessionTopBar, StatTile } from "../session-ui";
+import { SessionIntro } from "../study/session-intro";
 import { buttonVariants } from "../ui/button";
 import { LearnedNote } from "./quiz-results";
 
@@ -40,6 +42,8 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
   const { load, countRight } = usePractice(lang);
 
   const [cards, setCards] = useState<Card[] | null>(null);
+  /** The words to look through before the round; null once it is under way. */
+  const [intro, setIntro] = useState<SessionWords | null>(null);
   const [left, setLeft] = useState<Tile[]>([]);
   const [right, setRight] = useState<Tile[]>([]);
   const [selected, setSelected] = useState<Tile | null>(null);
@@ -84,6 +88,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
             .forEach(add);
         }
         setCards(items);
+        setIntro(items.length > 0 ? practiceWords(items, data.met) : null);
         setLeft(shuffle(items.map((c) => ({ id: `t-${c.id}`, cardId: c.id, side: "term" as const, label: c.term, romanization: c.romanization, spoken: spokenTerm(c, lang) }))));
         setRight(shuffle(items.map((c) => ({ id: `m-${c.id}`, cardId: c.id, side: "meaning" as const, label: c.meaning }))));
         setMatched(new Set());
@@ -169,6 +174,19 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
       <>
         <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={0} total={PAIRS} />
         <SessionSkeleton />
+      </>
+    );
+  }
+
+  if (intro) {
+    const start = () => {
+      setIntro(null);
+      window.scrollTo(0, 0);
+    };
+    return (
+      <>
+        <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={0} total={cards.length} />
+        <SessionIntro {...intro} activity="game" onStart={start} />
       </>
     );
   }

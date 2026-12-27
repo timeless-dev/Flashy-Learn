@@ -435,7 +435,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
     return (
       <>
         <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={0} total={queue.length} />
-        <SessionIntro {...sessionWords(queue)} onStart={start} />
+        <SessionIntro {...sessionWords(queue)} activity="cards" onStart={start} />
       </>
     );
   }

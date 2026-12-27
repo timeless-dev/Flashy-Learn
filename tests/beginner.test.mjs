@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { DEFAULT_SETTINGS, readSettings } from "../src/lib/progress/types.ts";
-import { sessionWords } from "../src/lib/session-words.ts";
+import { practiceWords, sessionWords } from "../src/lib/session-words.ts";
 import { showsRomanization } from "../src/lib/study-text.ts";
 
 test("a new learner sees romanization from the start", () => {
@@ -53,5 +53,11 @@ test("the preview lists every word of the session once: new ones, then known one
 test("a word queued twice is listed once", () => {
   const { fresh, known } = sessionWords([item("a", "new"), item("b", "review"), item("a", "learning")]);
   assert.deepEqual(fresh.map((c) => c.id), ["a"]);
+  assert.deepEqual(known.map((c) => c.id), ["b"]);
+});
+
+test("before a quiz or game, words already met are listed apart from new ones", () => {
+  const { fresh, known } = practiceWords([{ id: "a" }, { id: "b" }, { id: "c" }], new Set(["b", "z"]));
+  assert.deepEqual(fresh.map((c) => c.id), ["a", "c"]);
   assert.deepEqual(known.map((c) => c.id), ["b"]);
 });

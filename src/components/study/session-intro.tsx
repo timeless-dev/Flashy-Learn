@@ -3,6 +3,7 @@
 import { ArrowRight, BookOpen } from "lucide-react";
 import { useState } from "react";
 import { useProgress } from "@/lib/progress/provider";
+import type { SessionWords } from "@/lib/session-words";
 import { spokenTerm } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
 import { pluralize } from "@/lib/utils";
@@ -11,8 +12,15 @@ import { readingOf } from "../card-bits";
 import { useLanguage } from "../language-context";
 import { Button } from "../ui/button";
 
-/** Before the cards: look through the session's words first, or go straight in. Nothing here counts as a review. */
-export function SessionIntro({ fresh, known, onStart }: { fresh: Card[]; known: Card[]; onStart: () => void }) {
+const COPY = {
+  cards: { before: "before the cards ask you", known: "to review" },
+  quiz: { before: "before the quiz asks you", known: "you've met" },
+  game: { before: "before you play", known: "you've met" },
+};
+
+/** Before cards, a quiz or a game: look through its words first, or go straight in. Nothing here counts as practice. */
+export function SessionIntro({ fresh, known, activity, onStart }: SessionWords & { activity: keyof typeof COPY; onStart: () => void }) {
+  const copy = COPY[activity];
   const [open, setOpen] = useState(false);
   const total = fresh.length + known.length;
 
@@ -24,17 +32,17 @@ export function SessionIntro({ fresh, known, onStart }: { fresh: Card[]; known: 
         </h1>
         <div className="mt-4 flex flex-wrap justify-center gap-2 text-sm font-bold text-ink">
           {fresh.length > 0 && <span className="rounded-full bg-pop-sky px-3.5 py-2">{fresh.length} new</span>}
-          {known.length > 0 && <span className="rounded-full bg-leaf px-3.5 py-2">{known.length} to review</span>}
+          {known.length > 0 && <span className="rounded-full bg-leaf px-3.5 py-2">{known.length} {copy.known}</span>}
         </div>
         <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
-          Want to see {total === 1 ? "it" : "them"} before the cards ask you? Take as long as you like. It doesn&apos;t change your progress.
+          Want to see {total === 1 ? "it" : "them"} {copy.before}? Take as long as you like. It doesn&apos;t change your progress.
         </p>
         <div className="mt-8 grid w-full gap-2">
           <Button size="xl" onClick={() => { setOpen(true); window.scrollTo(0, 0); }}>
             <BookOpen className="size-5" /> See the {total === 1 ? "word" : "words"} first
           </Button>
           <Button size="xl" variant="outline" onClick={onStart}>
-            Go straight to the cards <ArrowRight className="size-5" />
+            Go straight to the {activity} <ArrowRight className="size-5" />
           </Button>
         </div>
       </div>
@@ -44,7 +52,7 @@ export function SessionIntro({ fresh, known, onStart }: { fresh: Card[]; known: 
   return (
     <>
       <div className="mx-auto w-full max-w-xl flex-1 px-4 pb-32 pt-4">
-        <h1 className="text-center font-display text-4xl uppercase leading-none text-ink sm:text-5xl">Words in this session</h1>
+        <h1 className="text-center font-display text-4xl uppercase leading-none text-ink sm:text-5xl">Words in this {activity === "cards" ? "session" : activity}</h1>
         <p className="mt-2 text-center text-sm text-slate-600">Listen, say each one out loud, then start when you&apos;re ready.</p>
         {fresh.length > 0 && <Words title="New" cards={fresh} />}
         {known.length > 0 && <Words title="You've met these" cards={known} />}
@@ -52,7 +60,7 @@ export function SessionIntro({ fresh, known, onStart }: { fresh: Card[]; known: 
       <div className="fixed inset-x-0 bottom-0 z-20 bg-gradient-to-t from-canvas via-canvas/95 to-transparent pb-[max(env(safe-area-inset-bottom),12px)] pt-6">
         <div className="mx-auto max-w-xl px-4">
           <Button size="xl" className="w-full" onClick={onStart}>
-            Start the cards <ArrowRight className="size-5" />
+            Start the {activity} <ArrowRight className="size-5" />
           </Button>
         </div>
       </div>

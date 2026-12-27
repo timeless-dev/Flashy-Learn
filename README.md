@@ -10,6 +10,7 @@ Chinese, Spanish and German**, each from the first words to the highest exam lev
 - **Study by topic** (food, travel, family…) **or by exam level** (TOPIK 1–6, JLPT N5–N1, HSK 1–9, DELE A1–C2, Goethe A1–C2).
 - **Multiple-choice quizzes.** There are four kinds: meaning, reverse recall (English → Korean), listening and fill-in-the-blank.
   The wrong answers are picked to look like the right one.
+- **See the words first.** Flashcards, quizzes and the match game offer a look at their words before they start. Exams don't.
 - **Practice counts.** A right answer in a quiz or the match game works like pressing "Good" on that word's flashcard, so two make a
   new word learned. Wrong answers cost nothing. Without a topic or level, practice uses the words you've met, then the first ones of the language.
 - **Match game**, **mock exams** in the style of each language's official exam (reading and listening, with explanations) and a
