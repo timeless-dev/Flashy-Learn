@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Language } from "@/lib/types";
 import { landingHref } from "@/lib/landing";
 import { Logo } from "../nav/logo";
-import { ContinueArrow } from "./continue-cta";
+import { AccountLinks } from "./account-links";
 
 /** Page frame shared by the Flashy page and every language page. */
 export function LandingPage({
@@ -15,7 +15,7 @@ export function LandingPage({
   nav: [href: string, label: string][];
   /** All languages, for the footer. */
   languages: Language[];
-  /** Languages the arrow in the header may lead to. */
+  /** Languages the arrow in the header may lead to, for someone who is signed in. */
   target: Language[];
   pickHref?: string;
   children: React.ReactNode;
@@ -25,7 +25,7 @@ export function LandingPage({
     <div className="mx-auto flex min-h-screen max-w-[100rem] flex-col gap-3 p-3 sm:gap-4 sm:p-5">
       <header className="sticky top-3 z-40 flex h-16 items-center justify-between rounded-[1.5rem] bg-tomato pl-5 pr-2.5 text-cream sm:top-4">
         <Logo />
-        <nav className="font-display hidden items-center gap-8 text-xl uppercase leading-none md:flex" aria-label="Main">
+        <nav className="font-display hidden items-center gap-8 text-xl uppercase leading-none lg:flex" aria-label="Main">
           {nav.map(([href, label]) =>
             href.startsWith("#") ? (
               <a key={href} href={href} className="transition hover:text-ink">
@@ -38,7 +38,7 @@ export function LandingPage({
             ),
           )}
         </nav>
-        <ContinueArrow languages={target} pickHref={pickHref} />
+        <AccountLinks languages={target} pickHref={pickHref} />
       </header>
       <main className="contents">{children}</main>
       <footer className="flex flex-wrap items-center justify-between gap-4 px-4 py-6">

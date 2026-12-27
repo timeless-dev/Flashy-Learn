@@ -50,7 +50,7 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
       >
         <span className="font-display text-lg leading-none">{Array.from(current.native_name)[0] ?? <Languages className="size-4" />}</span>
         <span className="hidden sm:inline lg:hidden xl:inline">{current.name}</span>
-        <ChevronDown className="size-4" strokeWidth={2.5} />
+        <ChevronDown className="size-4 max-[359px]:hidden" strokeWidth={2.5} />
       </button>
       {open && (
         <div className="absolute left-0 top-12 z-50 w-64 rounded-3xl bg-card p-2 text-ink shadow-lift animate-fade-up">

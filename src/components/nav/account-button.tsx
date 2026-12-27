@@ -39,12 +39,12 @@ export function AccountButton({ compact = false }: { compact?: boolean }) {
           <Link
             href={`/login?next=${encodeURIComponent(pathname)}`}
             className={cn(
-              "inline-flex h-10 items-center gap-2 rounded-full bg-ink px-4 text-sm font-bold text-cream transition hover:bg-slate-700",
+              "inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-full bg-ink px-4 text-sm font-bold text-cream transition hover:bg-slate-700",
               compact && "px-3",
             )}
           >
-            <LogIn className="size-4" />
-            <span className={cn(compact && "hidden sm:inline")}>Sign in</span>
+            <LogIn className={cn("size-4", compact && "hidden sm:block")} />
+            Sign in
           </Link>
         )}
       </div>
