@@ -5,9 +5,9 @@ export const SITE_NAME = "Wordopus";
 /** Octopus arms have suckers. */
 export const TAGLINE = "Words that stick";
 /** Says plainly what the tagline doesn't. */
-export const OFFER = "Free language lessons, flashcards and quizzes";
+export const OFFER = "Free language lessons, flashcards and games";
 export const SITE_DESCRIPTION =
-  "Learn a language with short lessons, flashcards, quizzes and games that bring each word back just before you'd forget it. Free, and no account needed.";
+  "Learn a language with short lessons, remember it with flashcards that come back just before you'd forget, and play with the words you know. Free, and no account needed.";
 
 const configured = process.env.NEXT_PUBLIC_SITE_URL || process.env.VERCEL_PROJECT_PRODUCTION_URL || "http://localhost:3000";
 

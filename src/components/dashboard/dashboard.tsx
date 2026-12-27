@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Clock, Flame, Lightbulb, Play, Sparkles, Target } from "lucide-react";
+import { ArrowRight, Clock, Flame, Layers, Lightbulb, NotebookText, Puzzle, Target } from "lucide-react";
 import Link from "next/link";
 import { useMemo } from "react";
 import { useActivity, useSrsStates } from "@/lib/progress/hooks";
@@ -71,7 +71,7 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
   return (
     <section className="poster bg-tomato p-6 pt-10 text-cream sm:p-10">
       <div className="relative flex h-full flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
-        <div className="max-w-lg flex-1">
+        <div className="max-w-xl flex-1">
           <p className="font-display text-2xl leading-none text-ink">{GREETINGS[language.code] ?? "Hello"}!</p>
           <h1 className="font-display text-balance mt-2 text-5xl uppercase leading-[0.88] sm:text-7xl">
             {busy ? "Getting your cards ready" : firstVisit ? `Start your ${language.name} here` : total > 0 ? `Your ${language.name} is ready` : "All caught up!"}
@@ -94,25 +94,24 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
             </div>
           ) : (
             <p className="mt-5 max-w-md font-semibold text-ink">
-              {stats.next && now ? `Next review in ${formatInterval(stats.next.getTime() - now.getTime())}.` : "Nothing is due."} Take a quiz or
-              learn some extra words.
+              {stats.next && now ? `Next review in ${formatInterval(stats.next.getTime() - now.getTime())}.` : "Nothing is due."} Play a game,
+              take a lesson or learn some extra words.
             </p>
           )}
 
-          {!firstVisit && <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
-            {total > 0 || busy ? (
-              <Link href={`/${language.code}/study`} className={buttonVariants({ size: "xl", variant: "cream" })}>
-                <Play className="size-4 fill-current" /> {stats.started ? "Start session" : "Start learning"}
+          {!firstVisit && (
+            <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
+              <Link href={`/${language.code}/study${total > 0 || busy ? "" : "?extra=10"}`} className={buttonVariants({ size: "xl", variant: "cream", className: "px-5 sm:px-4" })}>
+                <Layers className="size-5" /> {total > 0 || busy ? "Flashcards" : "10 more flashcards"}
               </Link>
-            ) : (
-              <Link href={`/${language.code}/study?extra=10`} className={buttonVariants({ size: "xl", variant: "cream" })}>
-                <Sparkles className="size-4" /> Learn 10 more
+              <Link href={`/${language.code}/lessons`} className={buttonVariants({ size: "xl", variant: "secondary", className: "px-5 sm:px-4" })}>
+                <NotebookText className="size-5" /> Learn a lesson
               </Link>
-            )}
-            <Link href={`/${language.code}/quiz?type=mixed`} className={buttonVariants({ size: "xl", variant: "dark" })}>
-              Quick quiz <ArrowRight className="size-4" />
-            </Link>
-          </div>}
+              <Link href={`/${language.code}/practice`} className={buttonVariants({ size: "xl", variant: "dark", className: "px-5 sm:px-4" })}>
+                <Puzzle className="size-5" /> Go to games
+              </Link>
+            </div>
+          )}
         </div>
 
         <div className="relative mt-20 shrink-0 rotate-2 rounded-[1.75rem] bg-lemon p-5 text-ink sm:mt-24">

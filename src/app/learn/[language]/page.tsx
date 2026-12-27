@@ -64,7 +64,7 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
     ...(play || round ? [[play ? "#play" : "#round", "Play"] as [string, string]] : []),
     ...(levels.length ? [["#levels", "Levels"] as [string, string]] : []),
     ...(topics.length ? [["#topics", "Topics"] as [string, string]] : []),
-    ["/#how", "How it works"],
+    ["/#learn", "How it works"],
   ];
 
   const stairs = levels.length > 0 && (
