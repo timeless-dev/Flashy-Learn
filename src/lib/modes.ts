@@ -1,6 +1,6 @@
 import type { ColorKey } from "./types";
 
-export type ModeId = "flashcards" | "meaning" | "reverse" | "listening" | "cloze" | "match" | "exam" | "alphabet";
+export type ModeId = "flashcards" | "meaning" | "reverse" | "listening" | "cloze" | "match" | "memory" | "exam" | "alphabet";
 
 export interface ModeInfo {
   id: ModeId;
@@ -68,6 +68,14 @@ export const MODES: ModeInfo[] = [
     path: "match",
   },
   {
+    id: "memory",
+    title: "Memory",
+    blurb: "Flip two cards and find each word with its English. The fewest tries wins.",
+    science: "Paired associates",
+    color: "teal",
+    path: "memory",
+  },
+  {
     id: "exam",
     title: "Exam practice",
     blurb: "Exam-style vocabulary, grammar, reading and listening questions.",
@@ -76,6 +84,9 @@ export const MODES: ModeInfo[] = [
     path: "exam",
   },
 ];
+
+/** Modes that are games; the others study or test. */
+export const GAMES: ModeId[] = ["match", "memory"];
 
 export function modeHref(lang: string, mode: ModeInfo, scope: { topic?: string | null; level?: string | null } = {}) {
   const params = new URLSearchParams(mode.query ?? {});

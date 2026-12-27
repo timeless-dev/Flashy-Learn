@@ -1,4 +1,4 @@
-import { ArrowLeftRight, BookOpen, FileCheck2, Headphones, Layers, ListChecks, Puzzle, TextCursorInput } from "lucide-react";
+import { ArrowLeftRight, BookOpen, FileCheck2, Grid3x3, Headphones, Layers, ListChecks, Puzzle, TextCursorInput } from "lucide-react";
 import type { ModeId } from "@/lib/modes";
 
 export const MODE_ICONS_CLIENT: Record<ModeId, typeof Layers> = {
@@ -8,6 +8,7 @@ export const MODE_ICONS_CLIENT: Record<ModeId, typeof Layers> = {
   listening: Headphones,
   cloze: TextCursorInput,
   match: Puzzle,
+  memory: Grid3x3,
   exam: FileCheck2,
   alphabet: BookOpen,
 };

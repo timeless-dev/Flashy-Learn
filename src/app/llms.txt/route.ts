@@ -12,7 +12,7 @@ async function text() {
   return [
     `# ${SITE_NAME}: ${TAGLINE.toLowerCase()}`,
     "",
-    `> Free website for learning ${new Intl.ListFormat("en").format(languages.map((l) => l.name))}: short beginner lessons, flashcards with spaced repetition, quizzes and exam practice. No account needed.`,
+    `> Free website for learning ${new Intl.ListFormat("en").format(languages.map((l) => l.name))}: short beginner lessons, flashcards with spaced repetition, matching and memory games, quizzes and exam practice. No account needed.`,
     ...languages.flatMap((l) => [
       "",
       `## ${l.name}`,

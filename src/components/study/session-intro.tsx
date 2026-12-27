@@ -19,7 +19,7 @@ const COPY = {
 };
 
 /** Before cards, a quiz or a game: look through its words first, or go straight in. Nothing here counts as practice. */
-export function SessionIntro({ fresh, known, activity, onStart }: SessionWords & { activity: keyof typeof COPY; onStart: () => void }) {
+export function SessionIntro({ fresh, known, activity, onStart, children }: SessionWords & { activity: keyof typeof COPY; onStart: () => void; /** Choices to make before starting. */ children?: React.ReactNode }) {
   const copy = COPY[activity];
   const [open, setOpen] = useState(false);
   const total = fresh.length + known.length;
@@ -34,6 +34,7 @@ export function SessionIntro({ fresh, known, activity, onStart }: SessionWords &
           {fresh.length > 0 && <span className="rounded-full bg-pop-sky px-3.5 py-2">{fresh.length} new</span>}
           {known.length > 0 && <span className="rounded-full bg-leaf px-3.5 py-2">{known.length} {copy.known}</span>}
         </div>
+        {children}
         <p className="mt-4 max-w-sm text-sm leading-relaxed text-slate-600">
           Want to see {total === 1 ? "it" : "them"} {copy.before}? Take as long as you like. It doesn&apos;t change your progress.
         </p>
