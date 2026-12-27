@@ -11,6 +11,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { SectionHeader } from "@/components/ui/primitives";
 import { levelColor } from "@/lib/colors";
 import { getDeckCards, getExams, getLanguage, getLevel, getLevels, getQuestionStats, getTopics } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 import { levelBadge } from "@/lib/study-text";
 
 export async function generateStaticParams({ params }: { params: { lang: string } }) {
@@ -20,8 +21,14 @@ export async function generateStaticParams({ params }: { params: { lang: string 
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/levels/[slug]">): Promise<Metadata> {
   const { lang, slug } = await params;
-  const level = await getLevel(lang, slug);
-  return { title: level ? `${level.tier ?? ""} ${level.name} vocabulary`.trim() : "Level" };
+  const [language, level] = await Promise.all([getLanguage(lang), getLevel(lang, slug)]);
+  if (!language || !level) return { title: "Level" };
+  const name = `${level.tier ?? ""} ${level.name}`.trim();
+  return pageMeta({
+    title: `${name} vocabulary list: ${level.card_count} ${language.name} words`,
+    description: `The ${language.name} words for ${name}: ${level.card_count} entries with audio, English meanings and example sentences. Learn them with free flashcards and quizzes.`,
+    path: `/${lang}/levels/${slug}`,
+  });
 }
 
 export default function LevelPage({ params }: PageProps<"/[lang]/levels/[slug]">) {

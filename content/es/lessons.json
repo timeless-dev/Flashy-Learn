@@ -1,0 +1,660 @@
+[
+  {
+    "slug": "say-hello",
+    "title": "Say hello and thank you in Spanish",
+    "goal": "Greet someone, say please and thank you, and choose between the two words for \"you\".",
+    "description": "Say hello, please, thank you and goodbye in Spanish, and learn when to use tú and when to use usted. With audio, a short conversation and a quick test.",
+    "intro": "With hola, gracias and por favor you can already be polite in Spanish. The h in hola is silent, so say \"O-la\". You also meet a choice that English doesn't have: Spanish has a friendly \"you\" and a respectful \"you\".",
+    "words": ["hola", "buenos-dias", "tu", "usted", "gracias", "por-favor", "de-nada", "adios"],
+    "grammar": {
+      "title": "Two words for \"you\": tú and usted",
+      "body": [
+        "Both words mean \"you\" when you talk to one person. Use tú with friends, family, children and people your own age. Use usted to show respect: with older people you don't know, or in a formal situation.",
+        "The verb changes too. To ask \"How are you?\", say ¿Cómo estás? to a friend and ¿Cómo está usted? to someone you treat formally. Learn these as whole phrases for now.",
+        "English speakers often use tú with everyone, because English has only one \"you\". Nobody will be angry, but if you aren't sure with an older person, start with usted."
+      ],
+      "pattern": "tú (friendly) / usted (respectful)",
+      "examples": [
+        { "text": "Hola, soy Ana. ¿Y tú?", "translation": "Hi, I'm Ana. And you? (to someone your age)" },
+        { "text": "Buenos días, soy Ana Ruiz. ¿Y usted?", "translation": "Good morning, I'm Ana Ruiz. And you? (formal)" },
+        { "text": "Buenos días. ¿Cómo está usted?", "translation": "Good morning. How are you? (formal)" }
+      ],
+      "tip": "The longer word is the more formal one: usted has more letters than tú.",
+      "check": {
+        "q": "You tell a friend's ten-year-old child your name. Now you want to ask \"And you?\"",
+        "options": ["¿Y usted?", "¿Y tú?", "¿Y gracias?"],
+        "answer": 1,
+        "why": "With a child you use the friendly word, tú. Usted would sound very stiff here."
+      }
+    },
+    "dialogue": {
+      "scene": "Lucía meets Señor Ruiz, an older neighbour, at the front door of their building.",
+      "lines": [
+        { "who": "Lucía", "text": "Buenos días, señor Ruiz. ¿Cómo está usted?", "translation": "Good morning, Mr Ruiz. How are you?" },
+        { "who": "Señor Ruiz", "text": "Hola, Lucía. Bien, gracias. ¿Y tú?", "translation": "Hello, Lucía. Fine, thank you. And you?" },
+        { "who": "Lucía", "text": "Bien, gracias. Pase usted, por favor.", "translation": "Fine, thanks. After you, please." },
+        { "who": "Señor Ruiz", "text": "Muchas gracias.", "translation": "Thank you very much." },
+        { "who": "Lucía", "text": "De nada. ¡Adiós!", "translation": "You're welcome. Goodbye!" }
+      ],
+      "check": {
+        "q": "Why does Lucía say usted, while Señor Ruiz says tú?",
+        "options": ["Because it is morning", "Because they are at the door", "Because he is older and she shows respect"],
+        "answer": 2,
+        "why": "The choice depends on the person you talk to. It doesn't have to be the same in both directions."
+      }
+    },
+    "build": [
+      { "en": "Hi, I'm Pablo. And you? (to someone your age)", "tiles": ["Hola,", "soy", "Pablo.", "¿Y", "tú?"] },
+      { "en": "Good morning. How are you? (formal)", "tiles": ["Buenos", "días.", "¿Cómo", "está", "usted?"] }
+    ],
+    "test": [
+      {
+        "q": "An older woman you don't know asks: ¿Cómo está usted? What is the best answer?",
+        "options": ["Bien, gracias. ¿Y tú?", "Bien, gracias. ¿Y usted?", "De nada. ¿Y usted?", "Adiós. ¿Y tú?"],
+        "answer": 1,
+        "why": "She used usted with you, so give the same respect back: ¿Y usted?"
+      },
+      {
+        "q": "You hold the door for someone, who says: ¡Muchas gracias! What do you answer?",
+        "options": ["Por favor", "Buenos días", "De nada"],
+        "answer": 2,
+        "why": "De nada answers a thank you. Por favor is only the \"please\" of a request."
+      }
+    ],
+    "culture": "In Spain many people use tú quickly, even in shops and cafés. In many parts of Latin America usted is more common with strangers. People in Spain often say buenos días until lunch, which can be at two o'clock or later."
+  },
+  {
+    "slug": "introduce-yourself",
+    "title": "Introduce yourself in Spanish",
+    "goal": "Say your name and where you are from, and ask someone else the same.",
+    "description": "Learn to say your name and where you come from in Spanish with me llamo and soy, ask others the same questions, and practise the verb ser: soy, eres, es.",
+    "intro": "Two short phrases are enough to introduce yourself: me llamo for your name and soy de for the place you come from. The ll in llamo sounds like the y in \"yes\" for most speakers. You also learn three forms of ser, a Spanish verb for \"to be\".",
+    "words": ["yo", "ser", "me-llamo", "espanyol", "como-te-llamas", "de-donde-eres", "soy-de", "encantado"],
+    "grammar": {
+      "title": "Me llamo and soy, eres, es",
+      "body": [
+        "Me llamo Ana means \"My name is Ana\". Word for word it is \"I call myself Ana\", so the \"is\" is already covered. Many English speakers add it and say \"me llamo es Ana\". That is wrong: go straight from llamo to the name.",
+        "Ser means \"to be\" when you say who someone is or where they come from. It changes with the person: soy is \"I am\", eres is \"you are\" (for tú), and es is \"he is\", \"she is\" or \"it is\". Usted also takes es.",
+        "The form already shows who you mean, so you can leave out yo: Soy Ana is a complete sentence. Say yo only to stress it, as in \"I'm Ana, and you?\""
+      ],
+      "pattern": "me llamo + name / soy, eres, es + who or where from",
+      "examples": [
+        { "text": "Me llamo Ana.", "translation": "My name is Ana." },
+        { "text": "Yo soy Ana. ¿Tú eres Leo?", "translation": "I'm Ana. Are you Leo?" },
+        { "text": "Pablo es español.", "translation": "Pablo is Spanish." }
+      ],
+      "tip": "Soy ends in y, like \"my\": it is about me.",
+      "check": {
+        "q": "Your name is Leo. Which sentence is right?",
+        "options": ["Me llamo Leo.", "Me llamo es Leo.", "Me soy Leo."],
+        "answer": 0,
+        "why": "Llamo is the verb here, so you don't add es. You could also say Soy Leo, without me."
+      }
+    },
+    "dialogue": {
+      "scene": "Marta and Tom meet on the first day of a language course. Diego is standing next to them.",
+      "lines": [
+        { "who": "Marta", "text": "¡Hola! ¿Cómo te llamas?", "translation": "Hi! What's your name?" },
+        { "who": "Tom", "text": "Me llamo Tom. ¿Y tú?", "translation": "My name is Tom. And you?" },
+        { "who": "Marta", "text": "Yo soy Marta. Encantada.", "translation": "I'm Marta. Pleased to meet you." },
+        { "who": "Tom", "text": "Encantado. ¿De dónde eres?", "translation": "Pleased to meet you. Where are you from?" },
+        { "who": "Marta", "text": "Soy de Sevilla. ¿Y tú?", "translation": "I'm from Seville. And you?" },
+        { "who": "Tom", "text": "Soy de Londres. ¿Y él?", "translation": "I'm from London. And him?" },
+        { "who": "Marta", "text": "Él es Diego. Es de México.", "translation": "He's Diego. He's from Mexico." }
+      ],
+      "check": {
+        "q": "Why does Marta say encantada, but Tom says encantado?",
+        "options": ["Marta is being more formal", "Marta is a woman and Tom is a man", "Marta speaks first"],
+        "answer": 1,
+        "why": "The ending matches the person who speaks: a man says encantado, a woman says encantada."
+      }
+    },
+    "build": [
+      { "en": "My name is Carlos and I'm Spanish.", "tiles": ["Me", "llamo", "Carlos", "y", "soy", "español."] },
+      { "en": "Elena is from Madrid. And you? (to someone your age)", "tiles": ["Elena", "es", "de", "Madrid.", "¿Y", "tú?"] }
+    ],
+    "test": [
+      {
+        "q": "Complete the sentence: Eva ___ de Perú.",
+        "options": ["soy", "eres", "ser", "es"],
+        "answer": 3,
+        "why": "You are talking about Eva, so you need the form for \"she\": es. Ser is only the dictionary form."
+      },
+      {
+        "q": "Someone asks you: ¿De dónde eres? Which answer fits?",
+        "options": ["Me llamo Dublín.", "Eres de Dublín.", "Soy de Dublín."],
+        "answer": 2,
+        "why": "The question uses eres (you are). In your answer you talk about yourself, so it becomes soy (I am)."
+      }
+    ],
+    "culture": "In Spain, two kisses on the cheek are a common greeting when friends introduce you, though two men usually shake hands. A handshake is also usual at work. Mucho gusto is another way to say \"nice to meet you\". It never changes, and you hear it a lot in Latin America."
+  },
+  {
+    "slug": "how-are-you",
+    "title": "How are you? Feelings in Spanish",
+    "goal": "Ask a friend how they are and say how you feel.",
+    "description": "Ask ¿Cómo estás? and answer in Spanish: fine, tired, happy or sad. Find out why Spanish has two verbs for \"to be\" and when you need estar and not ser.",
+    "intro": "You know soy, \"I am\". But for \"I am tired\" Spanish uses a different verb: estoy. In this lesson you learn to ask how someone is, give an honest answer, and keep the two verbs apart.",
+    "words": ["estar", "bien", "cansado", "contento", "como-estas", "muy", "mal", "triste"],
+    "grammar": {
+      "title": "Two verbs for \"to be\": estar and ser",
+      "body": [
+        "Use estar to say how someone feels or where something is. The forms are estoy (I am), estás (you are, for tú) and está (he, she or it is, and for usted). Use ser, from the last lesson, to say who or what someone is and where they come from.",
+        "The usual mistake is to use soy for everything. \"Soy cansado\" is wrong for \"I'm tired\", because being tired is how you feel now. Say estoy cansado. With bien and mal, always use estar when you talk about how someone is.",
+        "Words like cansado and contento change their ending: a man says cansado, a woman says cansada. Bien, mal and triste stay the same for both."
+      ],
+      "pattern": "estoy, estás, está + how someone feels",
+      "examples": [
+        { "text": "Estoy bien.", "translation": "I'm fine." },
+        { "text": "Elena está cansada.", "translation": "Elena is tired." },
+        { "text": "Soy Elena y estoy contenta.", "translation": "I'm Elena and I'm happy." }
+      ],
+      "tip": "Ask yourself: \"How or where?\" Then use estar. \"Who, what or where from?\" Then use ser.",
+      "check": {
+        "q": "A man wants to say \"I'm tired\". What does he say?",
+        "options": ["Soy cansado.", "Está cansado.", "Estoy cansado."],
+        "answer": 2,
+        "why": "Tired is how he feels, so he needs estar, and estoy is the form for \"I\". Está is for someone else."
+      }
+    },
+    "dialogue": {
+      "scene": "Laura and Javi are friends. They talk on the phone.",
+      "lines": [
+        { "who": "Laura", "text": "Hola, Javi. ¿Cómo estás?", "translation": "Hi, Javi. How are you?" },
+        { "who": "Javi", "text": "Bien, gracias. ¿Y tú?", "translation": "Fine, thanks. And you?" },
+        { "who": "Laura", "text": "Estoy contenta, pero muy cansada.", "translation": "I'm happy, but very tired." },
+        { "who": "Javi", "text": "¿Y Pablo? ¿Está bien?", "translation": "And Pablo? Is he OK?" },
+        { "who": "Laura", "text": "No, está triste. Su gato está enfermo.", "translation": "No, he's sad. His cat is ill." },
+        { "who": "Javi", "text": "¡Pobre Pablo!", "translation": "Poor Pablo!" }
+      ],
+      "check": {
+        "q": "How is Laura?",
+        "options": ["Happy but very tired", "Sad and tired", "Ill"],
+        "answer": 0,
+        "why": "She says estoy contenta, pero muy cansada. Pablo is the one who is sad, and his cat is ill."
+      }
+    },
+    "build": [
+      { "en": "Pablo is tired but happy.", "tiles": ["Pablo", "está", "cansado", "pero", "contento."] },
+      { "en": "I'm Laura and I'm very well.", "tiles": ["Soy", "Laura", "y", "estoy", "muy", "bien."] }
+    ],
+    "test": [
+      {
+        "q": "You want to know how your friend feels today. ¿Cómo ___ hoy?",
+        "options": ["eres", "estás", "soy", "estoy"],
+        "answer": 1,
+        "why": "How someone feels needs estar, and estás is the form for tú. ¿Cómo eres? asks what a person is like."
+      },
+      {
+        "q": "Ana comes from Lima and feels sad today. Which sentence is right?",
+        "options": ["Ana es de Lima y hoy está triste.", "Ana está de Lima y hoy es triste.", "Ana está de Lima y hoy está triste."],
+        "answer": 0,
+        "why": "Where someone comes from takes ser: es de Lima. How she feels today takes estar: está triste."
+      }
+    ],
+    "culture": "¿Qué tal? is a short, friendly way to ask how someone is, and you hear it all over Spain. As in English, it is often just part of saying hello, so a quick bien, ¿y tú? is a normal answer."
+  },
+  {
+    "slug": "things-and-articles",
+    "title": "Spanish articles: el, la, un, una",
+    "goal": "Name things around you and use the right word for \"the\" and \"a\".",
+    "description": "What is el, la, un and una in Spanish? Learn how masculine and feminine nouns work while you name everyday things such as a book, a key, a pen and a chair.",
+    "intro": "In Spanish every noun, or naming word, belongs to one of two groups, called masculine and feminine. The group decides which word you use for \"the\" and \"a\". You learn how to spot it and how to ask what something is called.",
+    "words": ["el-la", "un-una", "el-libro", "la-mesa", "que-es-esto", "la-llave", "el-boligrafo", "la-silla"],
+    "grammar": {
+      "title": "The and a: el, la, un, una",
+      "body": [
+        "With a masculine noun, \"the\" is el and \"a\" is un: el libro, un libro. With a feminine noun, \"the\" is la and \"a\" is una: la mesa, una mesa. A table isn't female in any way. It is only a group of words.",
+        "The last letter helps. Most nouns that end in -o are masculine and most that end in -a are feminine. There are exceptions, such as el día (day) and la mano (hand). With other endings you can't be sure: la llave is feminine, but el café is masculine.",
+        "English speakers often learn only the noun and then have to guess. Learn the little word with it: not llave, but la llave."
+      ],
+      "pattern": "el / un + masculine noun, la / una + feminine noun",
+      "examples": [
+        { "text": "Es un libro.", "translation": "It's a book." },
+        { "text": "Es una mesa.", "translation": "It's a table." },
+        { "text": "El libro está en la mesa.", "translation": "The book is on the table." }
+      ],
+      "tip": "Think of the pairs el libro and la mesa: -o often goes with el, -a often goes with la.",
+      "check": {
+        "q": "Silla (chair) is feminine. How do you say \"a chair\"?",
+        "options": ["un silla", "una silla", "la silla"],
+        "answer": 1,
+        "why": "\"A\" with a feminine noun is una. La silla is also correct Spanish, but it means \"the chair\"."
+      }
+    },
+    "dialogue": {
+      "scene": "Nora is learning Spanish. She is at her friend Luis's home and asks about the things she sees.",
+      "lines": [
+        { "who": "Nora", "text": "¿Qué es esto?", "translation": "What's this?" },
+        { "who": "Luis", "text": "Es una llave.", "translation": "It's a key." },
+        { "who": "Nora", "text": "¿Y esto?", "translation": "And this?" },
+        { "who": "Luis", "text": "Es un bolígrafo.", "translation": "It's a pen." },
+        { "who": "Nora", "text": "Gracias. ¿Dónde está el libro de español?", "translation": "Thanks. Where is the Spanish book?" },
+        { "who": "Luis", "text": "Está en la silla.", "translation": "It's on the chair." }
+      ],
+      "check": {
+        "q": "Why does Luis say una llave and not un llave?",
+        "options": ["Because the key belongs to Nora", "Because there is only one key", "Because llave is a feminine noun"],
+        "answer": 2,
+        "why": "The noun decides. Llave ends in -e, so you can't see its group. You learn it as la llave."
+      }
+    },
+    "build": [
+      { "en": "The pen is on the table.", "tiles": ["El", "bolígrafo", "está", "en", "la", "mesa."] },
+      { "en": "It's a chair and a book.", "tiles": ["Es", "una", "silla", "y", "un", "libro."] }
+    ],
+    "test": [
+      {
+        "q": "You are looking for your pen. ¿Dónde está ___ bolígrafo?",
+        "options": ["la", "una", "el"],
+        "answer": 2,
+        "why": "Bolígrafo is masculine, and you mean \"the\" pen, so it is el bolígrafo."
+      },
+      {
+        "q": "Which one means \"a day\"?",
+        "options": ["un día", "una día", "la día"],
+        "answer": 0,
+        "why": "Día ends in -a, but it is one of the exceptions: it is masculine. That is also why it is buenos días."
+      }
+    ],
+    "culture": "The words for everyday things can change from country to country. A pen is un bolígrafo in Spain, often shortened to un boli, but una pluma in Mexico and una lapicera in Argentina. Each word brings its own el or la."
+  },
+  {
+    "slug": "order-in-a-cafe",
+    "title": "Order in a café in Spanish",
+    "goal": "Order drinks and food for more than one person and ask what it costs.",
+    "description": "Order coffee and sandwiches in Spanish, use numbers from one to ten, make nouns plural with -s or -es, and ask for the price. With a café conversation.",
+    "intro": "Here are the numbers from one to ten: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. As soon as you order two of something, the noun changes, much like in English. With quiero, \"I want\", and por favor you have a complete order.",
+    "words": ["dos", "tres", "el-cafe", "el-bocadillo", "querer", "el-te", "diez", "cuanto-es"],
+    "grammar": {
+      "title": "More than one: -s and -es",
+      "body": [
+        "If a noun ends in a vowel (a, e, i, o, u), add -s: un café, dos cafés. If it ends in a consonant, which is any other letter, you normally add -es: un hotel, dos hoteles. English speakers often add only -s and say \"hotels\". In Spanish you need the extra e.",
+        "The word for \"the\" changes too. El becomes los and la becomes las: los cafés, las mesas. In English \"the\" always stays the same, so this is easy to forget.",
+        "For one thing, use un or una and not uno: un café, una mesa."
+      ],
+      "pattern": "vowel + s / consonant + es",
+      "examples": [
+        { "text": "Dos cafés, por favor.", "translation": "Two coffees, please." },
+        { "text": "Los bocadillos son grandes.", "translation": "The sandwiches are big." },
+        { "text": "Hay tres hoteles.", "translation": "There are three hotels." }
+      ],
+      "tip": "Try to say \"hotels\" with a clear Spanish rhythm. The extra e in hoteles makes it easier to say.",
+      "check": {
+        "q": "One train is un tren. How do you say \"two trains\"?",
+        "options": ["dos trenes", "dos trens", "dos tren"],
+        "answer": 0,
+        "why": "Tren ends in the consonant n, so you add -es: trenes."
+      }
+    },
+    "dialogue": {
+      "scene": "Sara orders for herself and a friend at the counter of a café in Madrid.",
+      "lines": [
+        { "who": "Waiter", "text": "Buenos días. ¿Qué quiere tomar?", "translation": "Good morning. What would you like to have?" },
+        { "who": "Sara", "text": "Hola. Quiero dos cafés, por favor.", "translation": "Hello. I want two coffees, please." },
+        { "who": "Waiter", "text": "Muy bien. ¿Algo más?", "translation": "Very good. Anything else?" },
+        { "who": "Sara", "text": "Sí, dos bocadillos de queso. ¿Cuánto es?", "translation": "Yes, two cheese sandwiches. How much is it?" },
+        { "who": "Waiter", "text": "Son diez euros.", "translation": "That's ten euros." },
+        { "who": "Sara", "text": "Aquí tiene. Gracias.", "translation": "Here you are. Thank you." }
+      ],
+      "check": {
+        "q": "What does Sara order?",
+        "options": ["Two teas and ten sandwiches", "Two coffees and two sandwiches", "A coffee and two sandwiches"],
+        "answer": 1,
+        "why": "She says dos cafés and dos bocadillos. Diez is the price in euros."
+      }
+    },
+    "build": [
+      { "en": "I want three teas, please.", "tiles": ["Quiero", "tres", "tés,", "por", "favor."] },
+      { "en": "Two coffees and a sandwich, please.", "tiles": ["Dos", "cafés", "y", "un", "bocadillo,", "por favor."] }
+    ],
+    "test": [
+      {
+        "q": "\"The table\" is la mesa. How do you say \"the tables\"?",
+        "options": ["la mesas", "los mesas", "las mesa", "las mesas"],
+        "answer": 3,
+        "why": "Both words change. La becomes las, and mesa ends in a vowel, so it only needs -s."
+      },
+      {
+        "q": "You are in a bar and want one coffee. What do you say?",
+        "options": ["Uno café, por favor.", "Un café, por favor.", "Una café, por favor."],
+        "answer": 1,
+        "why": "Uno is for counting. Before a masculine noun such as café it becomes un."
+      }
+    ],
+    "culture": "A bocadillo in Spain is a sandwich made with a piece of baguette-style bread. In Colombia the same word means a sweet made from guava. In Latin America, sándwich is a safer word to use."
+  },
+  {
+    "slug": "talk-about-family",
+    "title": "Talk about your family in Spanish",
+    "goal": "Say who is in your family, ask about someone else's and give an age.",
+    "description": "Talk about your brothers, sisters, parents and children in Spanish. Learn tengo, tienes and tiene, and why you \"have\" years when you tell your age.",
+    "intro": "Family is a common topic when you get to know someone. You learn the main family words and the verb tener, \"to have\". In Spanish you also need it for your age: you don't say how old you are, but how many years you have.",
+    "words": ["tener", "mi", "el-hermano", "el-hijo", "tienes-hermanos", "la-madre", "el-padre", "el-abuelo"],
+    "grammar": {
+      "title": "Tener: tengo, tienes, tiene",
+      "body": [
+        "Tener means \"to have\". Say tengo for \"I have\", tienes for \"you have\" (for tú) and tiene for \"he has\" or \"she has\". Usted also takes tiene. A question needs no extra word like \"do\": ¿Tienes hijos? means \"Do you have children?\"",
+        "To say you don't have something, put no before the verb: No tengo hijos. The word no never comes after tengo here, even though English says \"I have no children\".",
+        "Age also uses tener. Tengo treinta años means \"I'm thirty\", word for word \"I have thirty years\". English speakers often say \"soy treinta\", but that doesn't work in Spanish."
+      ],
+      "pattern": "tengo, tienes, tiene + person, thing or age",
+      "examples": [
+        { "text": "Tengo un hermano.", "translation": "I have a brother." },
+        { "text": "¿Tienes hijos?", "translation": "Do you have children?" },
+        { "text": "Mi hermana tiene treinta años.", "translation": "My sister is thirty." }
+      ],
+      "tip": "Only the \"I\" form has a g: tengo. The other two have ie: tienes, tiene.",
+      "check": {
+        "q": "How do you say \"I have no brothers or sisters\"?",
+        "options": ["Tengo no hermanos.", "No soy hermanos.", "No tengo hermanos."],
+        "answer": 2,
+        "why": "No goes before the verb. Hermanos can mean brothers, or brothers and sisters together."
+      }
+    },
+    "dialogue": {
+      "scene": "Irene shows her friend Marcos a family photo.",
+      "lines": [
+        { "who": "Marcos", "text": "¿Tienes hermanos?", "translation": "Do you have any brothers or sisters?" },
+        { "who": "Irene", "text": "Sí, tengo un hermano y una hermana. ¿Y tú?", "translation": "Yes, I have a brother and a sister. And you?" },
+        { "who": "Marcos", "text": "No, soy hijo único.", "translation": "No, I'm an only child." },
+        { "who": "Irene", "text": "Mira, es mi madre. Y él es mi abuelo.", "translation": "Look, it's my mother. And he's my grandfather." },
+        { "who": "Marcos", "text": "¿Cuántos años tiene tu abuelo?", "translation": "How old is your grandfather?" },
+        { "who": "Irene", "text": "Tiene noventa años.", "translation": "He's ninety." }
+      ],
+      "check": {
+        "q": "What does Marcos want to know about the grandfather?",
+        "options": ["His age", "His name", "How many children he has"],
+        "answer": 0,
+        "why": "¿Cuántos años tiene? is word for word \"How many years does he have?\" It asks for an age."
+      }
+    },
+    "build": [
+      { "en": "My brother has two children.", "tiles": ["Mi", "hermano", "tiene", "dos", "hijos."] },
+      { "en": "My father has no brothers or sisters.", "tiles": ["Mi", "padre", "no", "tiene", "hermanos."] }
+    ],
+    "test": [
+      {
+        "q": "Complete the sentence: Mi abuela ___ tres hijos.",
+        "options": ["tengo", "tiene", "tienes", "es"],
+        "answer": 1,
+        "why": "Mi abuela is \"she\", so you need tiene. Tengo is for \"I\" and tienes is for \"you\"."
+      },
+      {
+        "q": "Someone asks: ¿Cuántos años tienes? You are twenty. What do you say?",
+        "options": ["Tengo veinte años.", "Soy veinte años.", "Estoy veinte años.", "Tienes veinte años."],
+        "answer": 0,
+        "why": "In Spanish you have your years, so you use tener, and the form for \"I\" is tengo."
+      }
+    ],
+    "culture": "Most people in Spain and in many Latin American countries have two surnames, traditionally the first one of their father and the first one of their mother. Los padres means \"parents\", not only \"fathers\"."
+  },
+  {
+    "slug": "daily-verbs",
+    "title": "Spanish verbs for everyday life",
+    "goal": "Say what you do every day and ask a friend about their life.",
+    "description": "Use everyday Spanish verbs such as hablar, comer and vivir. One set of endings lets you say what I do, what you do and what he or she does in the present.",
+    "intro": "Spanish verbs in the dictionary end in -ar, -er or -ir: hablar, comer, vivir. Swap that ending and you can say who is doing it. Learn a few endings now and you can use a very large number of verbs.",
+    "words": ["hablar", "comer", "vivir", "trabajar", "beber", "leer", "escuchar", "la-musica"],
+    "grammar": {
+      "title": "Regular verbs: I, you, he and she",
+      "body": [
+        "Take off -ar, -er or -ir and add a new ending. For \"I\" it is always -o: hablo, como, vivo. For \"you\" (tú), -ar verbs take -as and the others take -es: hablas, comes, vives. For \"he\", \"she\" and usted, it is the same without the s: habla, come, vive.",
+        "The ending tells you who it is, so you usually don't need yo or tú. English speakers often use the dictionary form and say \"yo hablar\", or add \"am\" and say \"soy hablo\". One word is enough: hablo.",
+        "This form covers both \"I work\" and, very often, \"I'm working\". Verbs that follow these endings are called regular. Some common verbs, such as ser and tener, have their own forms."
+      ],
+      "pattern": "-ar: -o, -as, -a / -er and -ir: -o, -es, -e",
+      "examples": [
+        { "text": "Hablo español.", "translation": "I speak Spanish." },
+        { "text": "¿Comes en casa?", "translation": "Do you eat at home?" },
+        { "text": "Pablo vive y trabaja en Madrid.", "translation": "Pablo lives and works in Madrid." }
+      ],
+      "tip": "Listen for the last sound: -o is I, -s is you, and a plain -a or -e is he or she.",
+      "check": {
+        "q": "The verb is beber. How do you ask a friend: \"Do you drink coffee?\"",
+        "options": ["¿Bebo café?", "¿Bebes café?", "¿Bebe café?"],
+        "answer": 1,
+        "why": "A friend is tú, so the ending is -es: bebes. Bebe is for he, she or usted."
+      }
+    },
+    "dialogue": {
+      "scene": "Carla and Hugo meet at a friend's party in Valencia.",
+      "lines": [
+        { "who": "Hugo", "text": "¿Vives aquí, en Valencia?", "translation": "Do you live here, in Valencia?" },
+        { "who": "Carla", "text": "Sí, vivo y trabajo aquí. ¿Y tú?", "translation": "Yes, I live and work here. And you?" },
+        { "who": "Hugo", "text": "Yo vivo en Madrid. Trabajo en un hotel.", "translation": "I live in Madrid. I work in a hotel." },
+        { "who": "Carla", "text": "¿Y qué haces por la noche?", "translation": "And what do you do in the evening?" },
+        { "who": "Hugo", "text": "Leo o escucho música.", "translation": "I read or listen to music." },
+        { "who": "Carla", "text": "¡Yo también!", "translation": "Me too!" }
+      ],
+      "check": {
+        "q": "What do you learn about Hugo?",
+        "options": ["He lives and works in Valencia", "He works at night in Madrid", "He lives in Madrid and works in a hotel"],
+        "answer": 2,
+        "why": "He says vivo en Madrid and trabajo en un hotel. The -o ending shows he is talking about himself."
+      }
+    },
+    "build": [
+      {
+        "en": "My sister lives and works in Seville.",
+        "tiles": ["Mi", "hermana", "vive", "y", "trabaja", "en Sevilla."],
+        "also": [["Mi", "hermana", "trabaja", "y", "vive", "en Sevilla."]]
+      },
+      { "en": "I listen to music and I read at home.", "tiles": ["Escucho", "música", "y", "leo", "en", "casa."] }
+    ],
+    "test": [
+      {
+        "q": "Complete the sentence with vivir: Ana ___ en Bogotá.",
+        "options": ["vivo", "vives", "viva", "vive"],
+        "answer": 3,
+        "why": "Vivir is an -ir verb, and Ana is \"she\", so the ending is -e: vive."
+      },
+      {
+        "q": "How do you say \"I work in a school\"?",
+        "options": ["Trabajo en una escuela.", "Yo trabajar en una escuela.", "Soy trabajo en una escuela.", "Trabaja en una escuela."],
+        "answer": 0,
+        "why": "Trabajo already means \"I work\". You don't add soy, and trabajar is only the dictionary form."
+      }
+    ],
+    "culture": "In Spain, comer can also mean \"to have lunch\", which is often the biggest meal of the day and usually starts around two o'clock. For \"to drink\", many people in Latin America say tomar more often than beber."
+  },
+  {
+    "slug": "ask-for-directions",
+    "title": "Ask for directions in Spanish",
+    "goal": "Ask if there is a place nearby, find out where it is and understand a simple answer.",
+    "description": "Find a bank, a pharmacy or the station in a Spanish-speaking city. Learn the difference between hay and está, ask your way and follow simple directions.",
+    "intro": "When you are in a new place, you need two questions: \"Is there one near here?\" and \"Where is it?\" Spanish uses a different verb for each. Hay sounds like the English word \"eye\", because the h is silent.",
+    "words": ["hay", "donde", "el-banco", "la-estacion", "cerca", "lejos", "la-farmacia", "la-calle"],
+    "grammar": {
+      "title": "Hay or está?",
+      "body": [
+        "Hay means \"there is\" and \"there are\". Use it when you ask or say that something exists. It goes with un, una, a number, or a noun on its own: Hay un banco. Hay dos bancos. The form never changes.",
+        "Está means \"is\" when you say where a particular thing is. It goes with el, la, mi or a name: El banco está aquí. You and the other person know which one you mean. For more than one thing, use están.",
+        "The usual mistake is to mix them. \"Está un banco aquí\" and \"hay el banco aquí\" are both wrong. If English has \"there is a\", use hay. If it has \"the ... is\", use está."
+      ],
+      "pattern": "hay + un, una, number / el, la + noun + está",
+      "examples": [
+        { "text": "Hay un banco aquí.", "translation": "There is a bank here." },
+        { "text": "¿Dónde está la estación?", "translation": "Where is the station?" },
+        { "text": "Hay dos bancos en la estación.", "translation": "There are two banks in the station." }
+      ],
+      "tip": "Hay introduces something new. Está finds something you already know about.",
+      "check": {
+        "q": "You need any pharmacy, and you don't know if there is one. What do you ask?",
+        "options": ["¿Hay una farmacia aquí?", "¿Está una farmacia aquí?", "¿Hay la farmacia aquí?"],
+        "answer": 0,
+        "why": "You ask if one exists, so you need hay with una. Hay doesn't go with la here."
+      }
+    },
+    "dialogue": {
+      "scene": "A tourist stops Nuria in the street.",
+      "lines": [
+        { "who": "Tourist", "text": "Perdón, ¿hay una farmacia cerca?", "translation": "Excuse me, is there a pharmacy nearby?" },
+        { "who": "Nuria", "text": "Sí, hay una en esta calle.", "translation": "Yes, there's one in this street." },
+        { "who": "Tourist", "text": "¿Y dónde está la estación? ¿Está lejos?", "translation": "And where is the station? Is it far?" },
+        { "who": "Nuria", "text": "No, está cerca. Todo recto y luego a la derecha.", "translation": "No, it's near. Straight ahead and then to the right." },
+        { "who": "Tourist", "text": "Muchas gracias.", "translation": "Thank you very much." },
+        { "who": "Nuria", "text": "De nada. ¡Adiós!", "translation": "You're welcome. Goodbye!" }
+      ],
+      "check": {
+        "q": "How does the tourist get to the station?",
+        "options": ["Right, then straight ahead", "Straight ahead, then right", "By bus, because it is far"],
+        "answer": 1,
+        "why": "Todo recto means straight ahead, luego means then, and a la derecha means to the right."
+      }
+    },
+    "build": [
+      { "en": "There is a bank near the station.", "tiles": ["Hay", "un", "banco", "cerca", "de la", "estación."] },
+      { "en": "The pharmacy is not far.", "tiles": ["La", "farmacia", "no", "está", "lejos."] }
+    ],
+    "test": [
+      {
+        "q": "Complete the sentence: En esta calle ___ tres farmacias.",
+        "options": ["está", "están", "hay"],
+        "answer": 2,
+        "why": "You say that three pharmacies exist there. With a number you use hay, for one thing or for many."
+      },
+      {
+        "q": "You and a friend want to go to your hotel. Complete the question: ¿Dónde ___ el hotel?",
+        "options": ["hay", "está", "son"],
+        "answer": 1,
+        "why": "You both know which hotel you mean, and you ask for its place, so you use está."
+      }
+    ],
+    "culture": "\"Left\" is a la izquierda. In Spain \"straight ahead\" is todo recto, but in much of Latin America it is derecho. Listen to the ending: derecho is straight ahead, a la derecha is to the right."
+  },
+  {
+    "slug": "tell-the-time",
+    "title": "Tell the time and say days in Spanish",
+    "goal": "Ask and tell the time, and say what day something happens.",
+    "description": "Ask ¿Qué hora es? and answer with es la una or son las dos. Add half past, quarter past and quarter to, and talk about today, tomorrow and days of the week.",
+    "intro": "To tell the time in Spanish you need the numbers from one to twelve. You know them up to ten; eleven is once and twelve is doce. One o'clock is special, and all the other hours follow the same pattern. You also learn words to say which day you mean.",
+    "words": ["que-hora-es", "y-media", "y-cuarto", "menos-cuarto", "hoy", "manyana", "el-lunes", "el-sabado"],
+    "grammar": {
+      "title": "Es la una, son las dos",
+      "body": [
+        "One o'clock is a single hour, so you say es la una. From two o'clock on there is more than one hour, so you say son las: son las dos, son las tres. English always uses \"it's\", so many learners say \"es dos\". Remember both son and las.",
+        "Then add the minutes. Y media is half past, y cuarto is quarter past. For quarter to, name the next hour and take a quarter away: 4:45 is las cinco menos cuarto.",
+        "To say at what time something happens, use a in place of es or son: a la una, a las dos."
+      ],
+      "pattern": "es la una / son las + hour, then y ... or menos ...",
+      "examples": [
+        { "text": "Es la una y media.", "translation": "It's half past one." },
+        { "text": "Son las dos y cuarto.", "translation": "It's a quarter past two." },
+        { "text": "Son las cinco menos cuarto.", "translation": "It's a quarter to five." }
+      ],
+      "tip": "One hour: es la. More hours: son las. The s in son goes with the s in las.",
+      "check": {
+        "q": "Your watch shows 1:15. What time is it?",
+        "options": ["Son las una y cuarto.", "Es una y cuarto.", "Es la una y cuarto."],
+        "answer": 2,
+        "why": "One o'clock takes es and la. The quarter doesn't change that."
+      }
+    },
+    "dialogue": {
+      "scene": "Inés is getting ready to go to the cinema with her friend Raúl.",
+      "lines": [
+        { "who": "Inés", "text": "Raúl, ¿qué hora es?", "translation": "Raúl, what time is it?" },
+        { "who": "Raúl", "text": "Son las seis y media.", "translation": "It's half past six." },
+        { "who": "Inés", "text": "¡Qué tarde! La película es a las siete menos cuarto.", "translation": "It's so late! The film is at a quarter to seven." },
+        { "who": "Raúl", "text": "Sí, pero no es hoy. Es mañana.", "translation": "Yes, but it isn't today. It's tomorrow." },
+        { "who": "Inés", "text": "¿Mañana? ¿El sábado?", "translation": "Tomorrow? On Saturday?" },
+        { "who": "Raúl", "text": "Sí. Hoy es viernes.", "translation": "Yes. Today is Friday." }
+      ],
+      "check": {
+        "q": "When is the film?",
+        "options": ["On Saturday at 6:45", "On Friday at 6:45", "On Saturday at 7:15"],
+        "answer": 0,
+        "why": "Las siete menos cuarto is seven minus a quarter, so 6:45. Today is Friday, and the film is tomorrow."
+      }
+    },
+    "build": [
+      {
+        "en": "The class is tomorrow at three.",
+        "tiles": ["La", "clase", "es", "mañana", "a las", "tres."],
+        "also": [["La", "clase", "mañana", "es", "a las", "tres."]]
+      },
+      { "en": "It's a quarter to ten.", "tiles": ["Son", "las", "diez", "menos", "cuarto."] }
+    ],
+    "test": [
+      {
+        "q": "It is 8:30. Which sentence is right?",
+        "options": ["Es las ocho y media.", "Son las ocho y media.", "Son ocho y media.", "Son las ocho y cuarto."],
+        "answer": 1,
+        "why": "Eight is more than one hour, so you need son las. Y media adds the half hour."
+      },
+      {
+        "q": "The film starts at one. Complete the sentence: La película es ___ una.",
+        "options": ["a las", "son las", "a la"],
+        "answer": 2,
+        "why": "\"At\" a time is a. One o'clock takes la, not las, so it is a la una."
+      }
+    ],
+    "culture": "Days of the week have no capital letter in Spanish, and \"on Monday\" is simply el lunes. For a quarter to three, people in Spain say las tres menos cuarto, while in much of Latin America you hear un cuarto para las tres."
+  },
+  {
+    "slug": "say-what-you-like",
+    "title": "Say what you like: me gusta in Spanish",
+    "goal": "Say what you like and don't like, and ask a friend about their tastes.",
+    "description": "Talk about films, pets, chocolate and dancing in Spanish. Learn when to say me gusta and when me gustan, and how to agree or disagree with a friend.",
+    "intro": "Spanish doesn't really say \"I like dogs\". It says \"dogs please me\". That sounds strange at first, but it explains why you see me gusta in one sentence and me gustan in the next.",
+    "words": ["gustar", "el-cine", "el-perro", "la-playa", "mucho", "bailar", "el-gato", "el-chocolate"],
+    "grammar": {
+      "title": "Me gusta or me gustan?",
+      "body": [
+        "Me gusta el cine means \"I like the cinema\", word for word \"the cinema pleases me\". The thing you like decides the form. One thing takes gusta: me gusta la playa. More than one takes gustan: me gustan los perros. An activity takes gusta: me gusta bailar.",
+        "Change me to te to talk to a friend: ¿Te gusta el cine? To say you don't like something, put no first: No me gusta la playa.",
+        "Two mistakes are common. Don't say \"yo gusto\" for \"I like\". And don't leave out el, la, los or las: English says \"I like dogs\", but Spanish says me gustan los perros."
+      ],
+      "pattern": "me / te + gusta + one thing or activity, gustan + several things",
+      "examples": [
+        { "text": "Me gusta el cine.", "translation": "I like the cinema." },
+        { "text": "Me gustan los perros.", "translation": "I like dogs." },
+        { "text": "No me gusta la playa.", "translation": "I don't like the beach." }
+      ],
+      "tip": "Look at the thing, not at yourself. If you see los or las, you need gustan.",
+      "check": {
+        "q": "How do you say \"I like cats\"?",
+        "options": ["Me gusta los gatos.", "Me gustan los gatos.", "Yo gusto los gatos."],
+        "answer": 1,
+        "why": "Los gatos is more than one, so the verb is gustan. It doesn't matter that only you like them."
+      }
+    },
+    "dialogue": {
+      "scene": "Alba and Diego are friends. They are planning their weekend.",
+      "lines": [
+        { "who": "Alba", "text": "¿Te gusta bailar?", "translation": "Do you like dancing?" },
+        { "who": "Diego", "text": "No, no me gusta. ¿Y a ti?", "translation": "No, I don't. And you?" },
+        { "who": "Alba", "text": "A mí sí, me gusta mucho.", "translation": "I do, I like it a lot." },
+        { "who": "Diego", "text": "A mí me gusta el cine.", "translation": "I like the cinema." },
+        { "who": "Alba", "text": "¡A mí también! ¿Te gustan las películas de terror?", "translation": "Me too! Do you like horror films?" },
+        { "who": "Diego", "text": "¡Sí, me gustan mucho!", "translation": "Yes, I like them a lot!" }
+      ],
+      "check": {
+        "q": "What do Alba and Diego both like?",
+        "options": ["Dancing", "The beach", "The cinema"],
+        "answer": 2,
+        "why": "Diego says me gusta el cine, and Alba answers a mí también, \"me too\". Only Alba likes dancing."
+      }
+    },
+    "build": [
+      { "en": "I like the beach a lot.", "tiles": ["Me", "gusta", "mucho", "la", "playa."] },
+      { "en": "I don't like cats.", "tiles": ["No", "me", "gustan", "los", "gatos."] }
+    ],
+    "test": [
+      {
+        "q": "You want to ask a friend: \"Do you like chocolate?\"",
+        "options": ["¿Tú gustas el chocolate?", "¿Te gustas el chocolate?", "¿Te gusta el chocolate?", "¿Te gusta chocolate?"],
+        "answer": 2,
+        "why": "Chocolate is one thing, so you use gusta, with te for \"you\". Spanish also needs el here."
+      },
+      {
+        "q": "A friend says: Me gusta el cine. You like it too. What do you say?",
+        "options": ["A mí también.", "Yo también.", "Yo gusto también."],
+        "answer": 0,
+        "why": "With me gusta, \"me too\" is a mí también. Yo también goes with sentences such as vivo aquí."
+      }
+    ],
+    "culture": "Be careful with people. Me gustas, said to someone, usually means that you are attracted to them. To say that you like someone as a person, use me cae bien, which works in Spain and in Latin America."
+  }
+]

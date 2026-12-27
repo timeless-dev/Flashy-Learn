@@ -1,0 +1,208 @@
+import { ArrowLeft, ArrowRight, Play } from "lucide-react";
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { AudioButton } from "@/components/audio-button";
+import { JsonLd } from "@/components/json-ld";
+import { DeckSkeleton } from "@/components/page-skeletons";
+import { buttonVariants } from "@/components/ui/button";
+import { getLanguage, getTopics } from "@/lib/content";
+import { getLesson, getLessons, getLessonWords } from "@/lib/lessons";
+import type { LessonExample } from "@/lib/lessons/types";
+import { breadcrumbs, ORGANIZATION, pageMeta } from "@/lib/seo";
+import { absolute } from "@/lib/site";
+import { spokenTerm } from "@/lib/study-text";
+
+type Props = PageProps<"/[lang]/lessons/[slug]">;
+
+export function generateStaticParams({ params }: { params: { lang: string } }) {
+  const lessons = getLessons(params.lang);
+  return lessons.length ? lessons.map((l) => ({ slug: l.slug })) : [{ slug: "_" }];
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { lang, slug } = await params;
+  const [language, found] = [await getLanguage(lang), getLesson(lang, slug)];
+  if (!language || !found) return { title: "Lesson" };
+  return pageMeta({ title: lessonTitle(found.lesson.title, language.name, found.n), description: found.lesson.description, path: `/${lang}/lessons/${slug}` });
+}
+
+export default function LessonPage({ params }: Props) {
+  return (
+    <Suspense fallback={<DeckSkeleton />}>
+      <LessonArticle params={params} />
+    </Suspense>
+  );
+}
+
+/** Says the language once: some lesson titles already name it. */
+const lessonTitle = (title: string, language: string, n: number) => (title.includes(language) ? `${title} (lesson ${n})` : `${title}: ${language} lesson ${n}`);
+
+const H2 = ({ children }: { children: React.ReactNode }) => <h2 className="font-display text-3xl uppercase leading-none text-ink sm:text-4xl">{children}</h2>;
+
+function Sentence({ lang, line, who }: { lang: string; line: LessonExample; who?: string }) {
+  return (
+    <div className="flex items-start gap-3">
+      <div className="min-w-0 flex-1">
+        {who && <p className="mb-0.5 text-xs font-bold text-slate-600">{who}</p>}
+        <p lang={lang} className="font-kr text-lg font-bold leading-snug text-ink">{line.text}</p>
+        {line.roman && <p className="mt-0.5 text-sm italic text-slate-600">{line.roman}</p>}
+        <p className="mt-0.5 text-sm text-slate-700">{line.translation}</p>
+      </div>
+      <AudioButton text={line.text} />
+    </div>
+  );
+}
+
+async function LessonArticle({ params }: Pick<Props, "params">) {
+  const { lang, slug } = await params;
+  const found = getLesson(lang, slug);
+  const [language, words, topics] = await Promise.all([getLanguage(lang), getLessonWords(lang, [slug]), getTopics(lang)]);
+  if (!language || !found) notFound();
+  const { lesson, n, previous, next } = found;
+  const { grammar, dialogue } = lesson;
+  const path = `/${lang}/lessons/${slug}`;
+  const start = (
+    <Link href={`${path}/start`} className={buttonVariants({ size: "xl", variant: "dark" })}>
+      <Play className="size-4 fill-current" /> Start the interactive lesson
+    </Link>
+  );
+  // The topics most of this lesson's words belong to.
+  const count = new Map<string, number>();
+  for (const w of words) for (const t of w.topic_slugs) count.set(t, (count.get(t) ?? 0) + 1);
+  const related = topics.filter((t) => count.has(t.slug)).sort((a, b) => count.get(b.slug)! - count.get(a.slug)!).slice(0, 3);
+
+  return (
+    <article className="mx-auto max-w-3xl space-y-10">
+      <JsonLd
+        graph={[
+          {
+            "@type": "LearningResource",
+            name: lessonTitle(lesson.title, language.name, n),
+            description: lesson.description,
+            url: absolute(path),
+            inLanguage: "en",
+            about: { "@type": "Language", name: language.name, alternateName: lang },
+            learningResourceType: "Lesson",
+            educationalLevel: "Beginner",
+            teaches: lesson.goal,
+            timeRequired: "PT8M",
+            isAccessibleForFree: true,
+            provider: ORGANIZATION,
+            isPartOf: { "@type": "Course", name: `${language.name} for beginners`, description: `Short lessons for people who are new to ${language.name}.`, provider: ORGANIZATION, url: absolute(`/${lang}/lessons`) },
+          },
+          breadcrumbs([[`${language.name} lessons`, `/${lang}/lessons`], [lesson.title, path]]),
+        ]}
+      />
+      <header className="rounded-[2rem] bg-pop-sky p-6 text-ink sm:p-10">
+        <Link href={`/${lang}/lessons`} className="inline-flex min-h-8 items-center gap-1.5 text-sm font-bold hover:underline">
+          <ArrowLeft className="size-4" /> All {language.name} lessons
+        </Link>
+        <p className="mt-4 text-sm font-bold">
+          {language.name} lesson {n}
+        </p>
+        <h1 className="mt-1 text-balance font-display text-5xl uppercase leading-[0.9] sm:text-6xl">{lesson.title}</h1>
+        <p className="mt-4 max-w-xl text-lg font-medium leading-snug">{lesson.goal}</p>
+        <div className="mt-6">{start}</div>
+      </header>
+
+      <p className="font-kr text-lg leading-relaxed text-slate-700">{lesson.intro}</p>
+
+      <section className="space-y-4">
+        <H2>Words in this lesson</H2>
+        <ul className="divide-y divide-slate-100 rounded-3xl bg-card">
+          {words.map((w) => (
+            <li key={w.id} className="flex items-start gap-3 px-4 py-4 sm:px-5">
+              <div className="min-w-0 flex-1">
+                <h3 className="flex flex-wrap items-baseline gap-x-2">
+                  <span lang={lang} className="font-kr text-xl font-bold text-ink">{w.term}</span>
+                  {w.romanization && <span lang={language.has_romanization ? undefined : lang} className="text-sm font-normal italic text-slate-600">{w.romanization}</span>}
+                </h3>
+                <p className="text-base text-slate-800">{w.meaning}</p>
+                {w.example && (
+                  <p className="mt-1.5 text-sm text-slate-600">
+                    <span lang={lang} className="font-kr font-medium text-ink">{w.example}</span> {w.example_translation}
+                  </p>
+                )}
+              </div>
+              <AudioButton text={spokenTerm(w, lang)} audioUrl={w.audio_url} />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="space-y-4">
+        <H2>{grammar.title}</H2>
+        <p className="font-kr rounded-3xl bg-lemon p-4 text-center text-lg font-bold leading-snug text-ink">{grammar.pattern}</p>
+        <div className="font-kr space-y-3 text-base leading-relaxed text-slate-700">
+          {grammar.body.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+        </div>
+        <ul className="grid gap-2.5">
+          {grammar.examples.map((e) => (
+            <li key={e.text} className="rounded-3xl bg-card p-4">
+              <Sentence lang={lang} line={e} />
+            </li>
+          ))}
+        </ul>
+        <p className="font-kr rounded-2xl bg-pop-sky/40 p-4 text-sm font-medium leading-relaxed text-ink">
+          <b>Remember:</b> {grammar.tip}
+        </p>
+      </section>
+
+      <section className="space-y-4">
+        <H2>Conversation</H2>
+        <p className="text-base text-slate-700">{dialogue.scene}</p>
+        <ul className="grid gap-4 rounded-3xl bg-card p-5">
+          {dialogue.lines.map((l, i) => (
+            <li key={i}>
+              <Sentence lang={lang} line={l} who={l.who} />
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="space-y-3">
+        <H2>Good to know</H2>
+        <p className="font-kr text-base leading-relaxed text-slate-700">{lesson.culture}</p>
+      </section>
+
+      <section className="rounded-[2rem] bg-leaf p-6 text-ink sm:p-8">
+        <h2 className="font-display text-3xl uppercase leading-none sm:text-4xl">Now try it yourself</h2>
+        <p className="mt-3 max-w-xl text-base font-medium leading-snug">Practise these words, build two sentences and take a short test. It takes 5 to 8 minutes and needs no account.</p>
+        <div className="mt-5">{start}</div>
+      </section>
+
+      <nav aria-label="More lessons" className="grid gap-3 sm:grid-cols-2">
+        {previous && (
+          <Link href={`/${lang}/lessons/${previous.slug}`} className="rounded-3xl border-2 border-transparent bg-card p-4 hover:border-ink">
+            <span className="flex items-center gap-1 text-xs font-bold text-slate-600"><ArrowLeft className="size-3.5" /> Lesson {n - 1}</span>
+            <span className="mt-1 block font-bold text-ink">{previous.title}</span>
+          </Link>
+        )}
+        {next && (
+          <Link href={`/${lang}/lessons/${next.slug}`} className="rounded-3xl border-2 border-transparent bg-card p-4 hover:border-ink sm:col-start-2 sm:text-right">
+            <span className="flex items-center gap-1 text-xs font-bold text-slate-600 sm:justify-end">Lesson {n + 1} <ArrowRight className="size-3.5" /></span>
+            <span className="mt-1 block font-bold text-ink">{next.title}</span>
+          </Link>
+        )}
+      </nav>
+
+      {related.length > 0 && (
+        <p className="text-sm text-slate-700">
+          More words like these:{" "}
+          {related.map((t, i) => (
+            <span key={t.slug}>
+              {i > 0 && ", "}
+              <Link href={`/${lang}/topics/${t.slug}`} className="font-bold text-brand-700 underline underline-offset-4">
+                {language.name} {t.name.toLowerCase()} vocabulary
+              </Link>
+            </span>
+          ))}
+        </p>
+      )}
+    </article>
+  );
+}

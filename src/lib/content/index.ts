@@ -110,6 +110,13 @@ export async function getMockPapers(lang: string) {
   return buildPapers(await source.paperKeys(lang));
 }
 
+export async function getCardsByKeys(lang: string, keys: string[]) {
+  "use cache";
+  cacheLife("hours");
+  cacheTag(CONTENT_TAG);
+  return source.cardsByKeys(lang, keys);
+}
+
 // ── Uncached: per-session / random reads used by the API routes ──────────────
 
 export function getCardsByIds(lang: string, ids: string[]) {

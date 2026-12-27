@@ -149,6 +149,41 @@ braces that don't pair up, and readings or pinyin that don't fit their sentence.
 
 The routes (`/<lang>/…`), the exam pages and the progress tracking all work per language automatically.
 
+## Lessons
+
+Ten beginner lessons per language live in `content/<lang>/lessons.json` and are read straight from the repo: no migration, no seeding.
+The words in them are card `key`s, so a word edited or hidden in the admin panel changes in its lesson too.
+
+- **Edit or add:** change the JSON, then run `npm run content:check`. It finds unknown words, missing translations and broken questions.
+- **Results** are saved as quiz attempts (mode `lesson:<slug>`), about 100 bytes each.
+- **Design and reasons:** `docs/superpowers/specs/2026-12-27-lessons-design.md`
+
+### Changing lessons without losing anyone's progress
+
+Only the result of a finished test is saved: in `quiz_attempts` for signed-in learners, in the browser for guests (it moves to
+their account when they sign in). A result is tied to the lesson's `slug`, and a checkpoint's to its number (1 is lessons 1–5).
+
+1. **Never change a `slug` once the site is live.** The lesson would show as not passed, and its web address would break.
+2. **Add new lessons at the end.** In the middle, or in a new order, a passed checkpoint would cover different lessons.
+3. **Text, titles and questions are safe to change.**
+4. **Deleting a lesson** removes it from the list and breaks its web address. Its words stay in learners' flashcards.
+5. **Before adding lesson 11,** change `LESSON_COUNT` in `scripts/lessons-lib.mjs`. The check expects that exact number in every language.
+
+### Moving lessons to Supabase later
+
+Worth doing when lessons should be edited in the admin panel, or by someone who doesn't work with code. Size is not a reason.
+
+- Add a table with the language, the `slug`, the position and the lesson's content, and import the JSON files into it.
+- Keep every `slug` and the order the same, and all progress stays: `quiz_attempts` doesn't change.
+- `src/lib/lessons/index.ts` is the only file of the site that reads the JSON. Its functions would become async, so the pages that call them need an `await`.
+- Run the checks in `scripts/lessons-lib.mjs` before saving an edit, so a broken question can't go live.
+
+## Being found in search
+
+- **Set `NEXT_PUBLIC_SITE_URL`** to your own domain (e.g. `https://example.com`) before you build. Canonical links, the sitemap and share previews use it. Without it, Vercel's production address is used.
+- `/sitemap.xml` lists every lesson, topic, level and landing page. Submit it in Google Search Console and Bing Webmaster Tools.
+- Sessions, sign-in, settings and personal pages carry `noindex`. `/llms.txt` is a plain list of the main pages for AI tools that look for one; Google doesn't use it.
+
 ## Ranked exams and leaderboards
 
 Every 10 words a signed-in learner has learned unlock a ranked exam on those words. A retry asks all 10 again, the best run
@@ -183,8 +218,8 @@ supabase/migrations/     schema, RLS, views, RPCs, grants
 src/app/
   page.tsx               general landing page: what Flashy is and which languages it has
   learn/[language]/      landing page for one language, e.g. /learn/korean
-  [lang]/(main)/         dashboard, topics, levels, practice hub, alphabet, progress, leaderboard
-  [lang]/(focus)/        distraction-free study, quiz, match, exam and ranked sessions
+  [lang]/(main)/         dashboard, lessons, topics, levels, practice hub, alphabet, progress, leaderboard
+  [lang]/(focus)/        distraction-free lessons, study, quiz, match, exam and ranked sessions
   api/[lang]/            queue, practice, questions endpoints; api/revalidate
   admin/                 the admin panel; api/admin, api/visit
   auth/callback, login, settings

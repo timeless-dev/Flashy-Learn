@@ -1,5 +1,6 @@
 "use client";
 
+import { isLessonMode } from "../lessons/results";
 import { addDays, dayKey } from "../utils";
 import type {
   ActivityDelta,
@@ -18,6 +19,7 @@ const ACTIVITY = `${P}:activity`;
 const SETTINGS = `${P}:settings`;
 const QUIZ = `${P}:quiz`;
 const MAX_LOGS = 5000;
+const MAX_QUIZZES = 200;
 
 function read<T>(key: string, fallback: T): T {
   if (typeof window === "undefined") return fallback;
@@ -42,6 +44,7 @@ export const localStore: ProgressStore & {
   languagesWithProgress(): string[];
   allLogs(lang: string): ReviewLogEntry[];
   allActivity(): DailyActivity[];
+  allLessonAttempts(): QuizAttempt[];
   clearProgress(): void;
 } = {
   kind: "local",
@@ -112,7 +115,14 @@ export const localStore: ProgressStore & {
   async recordQuiz(attempt: QuizAttempt) {
     const all = read<QuizAttempt[]>(QUIZ, []);
     all.push({ ...attempt, created_at: new Date().toISOString() });
-    write(QUIZ, all.slice(-200));
+    // Lesson results decide which lessons show as passed, so only older quizzes make room.
+    const quizzes = all.filter((a) => !isLessonMode(a.mode));
+    const dropped = new Set(quizzes.slice(0, Math.max(0, quizzes.length - MAX_QUIZZES)));
+    write(QUIZ, all.filter((a) => !dropped.has(a)));
+  },
+
+  async loadLessonAttempts(lang) {
+    return read<QuizAttempt[]>(QUIZ, []).filter((a) => a.language_code === lang && isLessonMode(a.mode));
   },
 
   async loadSettings() {
@@ -138,6 +148,9 @@ export const localStore: ProgressStore & {
   },
   allActivity() {
     return Object.values(read<Record<string, DailyActivity>>(ACTIVITY, {}));
+  },
+  allLessonAttempts() {
+    return read<QuizAttempt[]>(QUIZ, []).filter((a) => isLessonMode(a.mode));
   },
   clearProgress() {
     for (const lang of this.languagesWithProgress()) {

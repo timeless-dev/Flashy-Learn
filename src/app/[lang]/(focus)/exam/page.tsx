@@ -3,8 +3,9 @@ import { Suspense } from "react";
 import { ExamSession } from "@/components/exam/exam-session";
 import { SessionSkeleton } from "@/components/session-ui";
 import { getExams, getLevels, getMockPapers, getQuestionStats } from "@/lib/content";
+import { NO_INDEX } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Exam practice" };
+export const metadata: Metadata = { title: "Exam practice", robots: NO_INDEX };
 
 export default function ExamPage({ params }: PageProps<"/[lang]/exam">) {
   return (

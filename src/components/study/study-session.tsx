@@ -9,6 +9,7 @@ import { toast } from "sonner";
 import { color } from "@/lib/colors";
 import { applyRating, getScheduler, isDue, previewIntervals, RATINGS } from "@/lib/progress/srs";
 import { newWordsLeft } from "@/lib/progress/practice";
+import type { LessonLinks } from "@/lib/lessons/links";
 import { useProgress } from "@/lib/progress/provider";
 import { today, xpFor } from "@/lib/progress/stats";
 import type { RatingValue, SrsRecord } from "@/lib/progress/types";
@@ -19,6 +20,7 @@ import type { Card, Level, Topic } from "@/lib/types";
 import { useNow } from "@/lib/use-now";
 import { cn, dayKey, formatInterval, scopeQuery, shuffle } from "@/lib/utils";
 import { useLanguage } from "../language-context";
+import { LearnThis } from "../lessons/lesson-link";
 import { MoonRabbit } from "../art/illustrations";
 import { SessionSkeleton, SessionTopBar } from "../session-ui";
 import { buttonVariants } from "../ui/button";
@@ -72,7 +74,7 @@ function interleave(due: QueueItem[], fresh: QueueItem[]): QueueItem[] {
   return out;
 }
 
-export function StudySession({ topics, levels }: { topics: Topic[]; levels: Level[] }) {
+export function StudySession({ topics, levels, lessons }: { topics: Topic[]; levels: Level[]; lessons: LessonLinks }) {
   const language = useLanguage();
   const lang = language.code;
   const search = useSearchParams();
@@ -103,7 +105,10 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
   const topicObj = topics.find((t) => t.slug === topic);
   const levelObj = levels.find((l) => l.slug === level);
   const scopeLabel = idsParam ? "Selected words" : topicObj?.name ?? (levelObj ? `${levelObj.tier ?? ""} ${levelObj.name}`.trim() : "All words");
-  const exitHref = topicObj ? `/${lang}/topics/${topicObj.slug}` : levelObj ? `/${lang}/levels/${levelObj.slug}` : `/${lang}`;
+  // Words missed in a lesson's test: afterwards the learner goes back to that test.
+  const lessonSlug = lessons.lessons.find((l) => l.slug === search.get("lesson"))?.slug;
+  const lessonTest = lessonSlug ? `/${lang}/lessons/${lessonSlug}/start?test=1` : null;
+  const exitHref = lessonTest ?? (topicObj ? `/${lang}/topics/${topicObj.slug}` : levelObj ? `/${lang}/levels/${levelObj.slug}` : `/${lang}`);
   const levelBySlug = useMemo(() => new Map(levels.map((l) => [l.slug, l])), [levels]);
   const topicBySlug = useMemo(() => new Map(topics.map((t) => [t.slug, t])), [topics]);
 
@@ -450,6 +455,8 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
           durationMs={Math.max(0, endedAt - startedAt)}
           dailyGoal={settings.dailyGoal}
           scope={{ topic, level }}
+          lessons={lessons}
+          lessonTest={lessonTest}
           onContinue={() => setLoadKey((k) => k + 1)}
           exitHref={exitHref}
         />
@@ -499,6 +506,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
             />
           </motion.div>
         </AnimatePresence>
+        {revealed && <LearnThis card={current.card} links={lessons} className="mt-3 text-center" />}
       </div>
 
       {/* Bottom dock: answer controls + completed stack */}

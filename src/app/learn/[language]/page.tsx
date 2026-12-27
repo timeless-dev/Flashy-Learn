@@ -14,6 +14,8 @@ import { SwipeDeck } from "@/components/landing/swipe-deck";
 import { color } from "@/lib/colors";
 import { getActiveLanguages, getCardCount, getExams, getLanguages, getLevels, getTopics } from "@/lib/content";
 import { landingHref, landingSlug } from "@/lib/landing";
+import { getLessons } from "@/lib/lessons";
+import { pageMeta } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
 /** Topic colours that are the same paint as a section under another name: such a topic would vanish on it. */
@@ -40,11 +42,11 @@ async function find(slug: string) {
 export async function generateMetadata({ params }: PageProps<"/learn/[language]">): Promise<Metadata> {
   const language = await find((await params).language);
   if (!language) return {};
-  return {
-    title: `Learn ${language.name}`,
-    description: language.tagline ?? undefined,
-    alternates: { canonical: landingHref(language) },
-  };
+  return pageMeta({
+    title: `Learn ${language.name} free: lessons and flashcards`,
+    description: `Learn ${language.name} online for free: ${getLessons(language.code).length} beginner lessons, vocabulary with audio, flashcards that remember for you, quizzes and exam practice. No account needed.`,
+    path: landingHref(language),
+  });
 }
 
 export default async function LanguageLandingPage({ params }: PageProps<"/learn/[language]">) {
@@ -53,10 +55,12 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
   const { code, tts_locale: locale } = language;
   const [languages, cards, levels, topics, exams] = await Promise.all([getLanguages(), getCardCount(code), getLevels(code), getTopics(code), getExams(code)]);
   const { paint, hero, play, ladder, round, goodbye } = landingFor(code);
+  const lessons = getLessons(code);
   const topicsPaint = paint?.topics ?? "bg-lemon";
   const Mascot = FRIENDS[code]?.Art;
   const cta = <ContinueCta languages={[language]} />;
   const nav: [string, string][] = [
+    ...(lessons.length ? [["#lessons", "Lessons"] as [string, string]] : []),
     ...(play || round ? [[play ? "#play" : "#round", "Play"] as [string, string]] : []),
     ...(levels.length ? [["#levels", "Levels"] as [string, string]] : []),
     ...(topics.length ? [["#topics", "Topics"] as [string, string]] : []),
@@ -102,6 +106,27 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
         cards={hero?.cards}
         cta={cta}
       />
+
+      {lessons.length > 0 && (
+        <section id="lessons" className="poster bg-pop-sky px-5 py-14 text-ink sm:px-10 sm:py-20 lg:px-16">
+          <div className="mx-auto max-w-4xl">
+            <h2 className="font-display text-center text-[clamp(3.4rem,13vw,8rem)] uppercase leading-[0.88]">Start from zero</h2>
+            <p className="mx-auto mt-5 max-w-lg text-balance text-center text-lg font-medium leading-snug">
+              {lessons.length} short {language.name} lessons for beginners. Each has a few words, one simple rule, a conversation and a test.
+            </p>
+            <ol className="mt-8 grid gap-2.5 sm:grid-cols-2">
+              {lessons.map((l, i) => (
+                <li key={l.slug}>
+                  <Link href={`/${code}/lessons/${l.slug}`} className="flex h-full items-center gap-3 rounded-3xl bg-cream p-3 pr-5 font-bold leading-snug transition hover:-rotate-1 hover:bg-card">
+                    <span className="grid size-11 shrink-0 place-items-center rounded-full bg-lemon font-display text-2xl leading-none">{i + 1}</span>
+                    {l.title}
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
 
       {play ? (
         <PlayArea id="play" locale={locale} className={paint?.play ?? "bg-candy"} tidyClassName="bottom-auto top-5">

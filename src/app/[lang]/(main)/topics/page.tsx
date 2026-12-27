@@ -2,9 +2,20 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { TopicsSection } from "@/components/dashboard/dashboard";
 import { CardGridSkeleton } from "@/components/page-skeletons";
-import { getCardCount, getTopics } from "@/lib/content";
+import { getCardCount, getLanguage, getTopics } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Topics" };
+export async function generateMetadata({ params }: PageProps<"/[lang]/topics">): Promise<Metadata> {
+  const { lang } = await params;
+  const [language, topics] = await Promise.all([getLanguage(lang), getTopics(lang)]);
+  if (!language) return {};
+  const names = topics.slice(0, 3).map((t) => t.name.toLowerCase());
+  return pageMeta({
+    title: `${language.name} vocabulary by topic`,
+    description: `${topics.length} free ${language.name} word lists for everyday situations, such as ${names.join(", ")}. Every word has audio, an example sentence and flashcards.`,
+    path: `/${lang}/topics`,
+  });
+}
 
 export default function TopicsPage({ params }: PageProps<"/[lang]/topics">) {
   return (

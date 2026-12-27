@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { NO_INDEX } from "@/lib/seo";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { Skeleton } from "@/components/ui/primitives";
@@ -6,7 +7,7 @@ import { LeaderboardView } from "@/components/ranked/leaderboard-view";
 import { getLanguage } from "@/lib/content";
 import { RANKED_SIZE } from "@/lib/ranked-size";
 
-export const metadata: Metadata = { title: "Leaderboard" };
+export const metadata: Metadata = { title: "Leaderboard", robots: NO_INDEX };
 
 export default function LeaderboardPage({ params }: PageProps<"/[lang]/leaderboard">) {
   return (

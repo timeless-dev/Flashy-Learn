@@ -1,0 +1,647 @@
+[
+  {
+    "slug": "say-hello",
+    "title": "Say hello and thank you in Chinese",
+    "goal": "Greet someone, thank them, say sorry and say goodbye with the right tones.",
+    "description": "Learn 你好, 谢谢, 对不起 and 再见 with audio and pinyin, and see how the four tones of Mandarin work. A free first Chinese lesson for beginners.",
+    "intro": "Your first Chinese words already do a lot: hello, thank you, sorry and goodbye. They also show you the biggest difference from English. In Mandarin, the melody of a syllable is part of the word. This lesson explains the four melodies, called tones, and a small change you hear every day in 你好.",
+    "words": ["ni-hao", "xiexie", "bu-keqi", "zaijian", "duibuqi", "mei-guanxi", "nin"],
+    "grammar": {
+      "title": "The four tones, and why 你好 sounds different",
+      "body": [
+        "Every syllable has a tone, and the mark over the vowel shows it. First tone (mā) is high and flat. Second tone (má) rises, like a surprised \"what?\". Third tone (mǎ) is low and dips. Fourth tone (mà) falls sharply, like a firm \"no!\". A syllable without a mark is short and light, like the second half of 谢谢 (xièxie).",
+        "Tones change the meaning: 妈 (mā) is mum and 马 (mǎ) is horse. English speakers often let their voice rise at the end of a question or when unsure. In Chinese that can turn a word into a different one, so keep each word's own tone.",
+        "One change to know now: when two third tones come together, the first one rises. 你好 is written nǐ hǎo, but you say ní hǎo. Pinyin doesn't show this change, so make it yourself when you speak."
+      ],
+      "pattern": "third tone + third tone → second tone + third tone (nǐ hǎo → ní hǎo)",
+      "examples": [
+        { "text": "你好！", "roman": "nǐ hǎo", "translation": "Hello! (Written nǐ hǎo, said ní hǎo.)" },
+        { "text": "再见！", "roman": "zàijiàn", "translation": "Goodbye! (Two falling tones.)" },
+        { "text": "不客气。", "roman": "bú kèqi", "translation": "You're welcome. (不 is bù in the dictionary, but it is said bú before a falling tone, and the pinyin here shows that.)" }
+      ],
+      "tip": "The marks draw the melody: ā stays flat, á goes up, ǎ dips, à goes down.",
+      "check": {
+        "q": "How do you say 你好 aloud?",
+        "options": ["Both syllables fall", "The first rises, the second is low", "Both syllables are high and flat"],
+        "answer": 1,
+        "why": "Both are third tones. When two meet, the first changes to a rising tone: ní hǎo."
+      }
+    },
+    "dialogue": {
+      "scene": "Anna is thirsty and walks into a small shop.",
+      "lines": [
+        { "who": "Shopkeeper", "text": "您好！", "roman": "nín hǎo", "translation": "Hello! (polite)" },
+        { "who": "Anna", "text": "你好！有水吗？", "roman": "nǐ hǎo! yǒu shuǐ ma", "translation": "Hello! Do you have water?" },
+        { "who": "Shopkeeper", "text": "对不起，没有。", "roman": "duìbuqǐ, méiyǒu", "translation": "Sorry, we don't." },
+        { "who": "Anna", "text": "没关系。谢谢！", "roman": "méi guānxi. xièxie", "translation": "That's OK. Thank you!" },
+        { "who": "Shopkeeper", "text": "不客气。再见！", "roman": "bú kèqi. zàijiàn", "translation": "You're welcome. Goodbye!" },
+        { "who": "Anna", "text": "再见！", "roman": "zàijiàn", "translation": "Goodbye!" }
+      ],
+      "check": {
+        "q": "Why does Anna say 没关系?",
+        "options": ["She wants to thank the shopkeeper", "She is leaving the shop", "She accepts the shopkeeper's apology"],
+        "answer": 2,
+        "why": "The shopkeeper says 对不起 because there is no water. 没关系 is the usual answer to an apology."
+      }
+    },
+    "build": [
+      { "en": "Thank you! Goodbye! (polite \"you\")", "tiles": ["谢谢", "您！", "再见！"], "roman": ["xièxie", "nín", "zàijiàn"] },
+      { "en": "That's OK. Goodbye, Anna! (Say her name first.)", "tiles": ["没关系。", "安娜，", "再见！"], "roman": ["méi guānxi", "Ānnà", "zàijiàn"], "also": [["安娜，", "没关系。", "再见！"]] }
+    ],
+    "test": [
+      {
+        "q": "Someone holds a door for you and you thank them. What will they probably answer?",
+        "options": ["不客气", "没关系", "对不起", "你好"],
+        "answer": 0,
+        "why": "不客气 answers 谢谢. 没关系 answers an apology, so it belongs with 对不起."
+      },
+      {
+        "q": "Which tone starts high and falls sharply?",
+        "options": ["The first tone, as in mā", "The second tone, as in má", "The third tone, as in mǎ", "The fourth tone, as in mà"],
+        "answer": 3,
+        "why": "The fourth tone falls, and its mark falls too: à. You hear it twice in 再见 (zàijiàn)."
+      }
+    ],
+    "culture": "Use 您好 instead of 你好 to show respect, for example to an older person or a customer. Close friends and family say 谢谢 to each other less often than English speakers do, because it can sound a little distant."
+  },
+  {
+    "slug": "introduce-yourself",
+    "title": "Introduce yourself in Chinese",
+    "goal": "Say your name, ask for someone else's and say you are happy to meet them.",
+    "description": "Say your name in Chinese and ask \"What's your name?\" with 叫 and 什么. Learn why Chinese question words stay in place, then practise a first meeting.",
+    "intro": "Meeting someone new takes three steps: say your name, ask for theirs and say it is nice to meet them. The verb you need is 叫, \"to be called\". You also learn how Chinese asks \"what\" questions, and it is easier than in English.",
+    "words": ["wo", "ni", "jiao", "shenme", "mingzi", "qingwen", "ne", "hen-gaoxing-renshi-ni"],
+    "grammar": {
+      "title": "Question words stay in place",
+      "body": [
+        "To say your name, use 我叫 and then the name: 我叫安娜, \"I am called Anna\". You don't need a word for \"am\", because 叫 already means \"to be called\".",
+        "To ask, put 什么, \"what\", exactly where the answer will go. 你叫安娜 becomes 你叫什么？, word for word \"you are called what?\". Nothing else moves, and there is no extra word like \"do\" or \"are\".",
+        "English speakers often start the question with 什么, because English starts with \"what\". In Chinese, keep the order of the answer. You can also add 名字, \"name\": 你叫什么名字？"
+      ],
+      "pattern": "person + 叫 + name → person + 叫 + 什么（名字）？",
+      "examples": [
+        { "text": "我叫安娜。", "roman": "wǒ jiào Ānnà", "translation": "My name is Anna." },
+        { "text": "你叫什么？", "roman": "nǐ jiào shénme", "translation": "What are you called?" },
+        { "text": "你叫什么名字？", "roman": "nǐ jiào shénme míngzi", "translation": "What's your name?" }
+      ],
+      "tip": "Say the answer first, then swap the name for 什么. That is your question.",
+      "check": {
+        "q": "How do you ask \"What's your name?\"",
+        "options": ["什么你叫名字？", "什么名字你叫？", "你叫什么名字？"],
+        "answer": 2,
+        "why": "什么 stays where the answer goes, after 叫: 你叫什么名字？"
+      }
+    },
+    "dialogue": {
+      "scene": "Li Ming and Anna sit next to each other at a dinner and have never met.",
+      "lines": [
+        { "who": "Li Ming", "text": "你好！请问，你叫什么名字？", "roman": "nǐ hǎo! qǐngwèn, nǐ jiào shénme míngzi", "translation": "Hello! May I ask, what's your name?" },
+        { "who": "Anna", "text": "我叫安娜。你呢？", "roman": "wǒ jiào Ānnà. nǐ ne", "translation": "My name is Anna. And you?" },
+        { "who": "Li Ming", "text": "我叫李明。", "roman": "wǒ jiào Lǐ Míng", "translation": "My name is Li Ming." },
+        { "who": "Anna", "text": "很高兴认识你！", "roman": "hěn gāoxìng rènshi nǐ", "translation": "Nice to meet you!" },
+        { "who": "Li Ming", "text": "我也很高兴认识你！", "roman": "wǒ yě hěn gāoxìng rènshi nǐ", "translation": "Nice to meet you too!" }
+      ],
+      "check": {
+        "q": "What does Anna want to know when she says 你呢？",
+        "options": ["Li Ming's name", "How Li Ming is feeling", "Where Li Ming is from"],
+        "answer": 0,
+        "why": "你呢？ throws the same question back. They were talking about names, so it asks for his name."
+      }
+    },
+    "build": [
+      { "en": "What's your name?", "tiles": ["你", "叫", "什么", "名字？"], "roman": ["nǐ", "jiào", "shénme", "míngzi"] },
+      { "en": "My name is Li Ming. And you?", "tiles": ["我", "叫", "李明。", "你", "呢？"], "roman": ["wǒ", "jiào", "Lǐ Míng", "nǐ", "ne"] }
+    ],
+    "test": [
+      {
+        "q": "Someone asks you: 你叫什么名字？ What do you answer?",
+        "options": ["你叫安娜。", "我叫安娜。", "我什么安娜。", "你好安娜。"],
+        "answer": 1,
+        "why": "Your answer keeps the order of the question. Only 你 changes to 我, and the name replaces 什么名字."
+      },
+      {
+        "q": "You have just said your name. What is the shortest way to ask for the other person's?",
+        "options": ["什么？", "你好？", "你呢？", "请问？"],
+        "answer": 2,
+        "why": "你呢？ means \"and you?\" and repeats your topic as a question. 什么？ alone sounds like you didn't hear something."
+      }
+    ],
+    "culture": "In Chinese names the family name comes first. 李明 (Lǐ Míng) is Mr. or Ms. Li, and 明 is the given name. In formal situations you may hear 您贵姓？ (nín guìxìng), a polite way to ask for someone's family name."
+  },
+  {
+    "slug": "who-you-are",
+    "title": "Say who you are in Chinese with 是",
+    "goal": "Say what you do and where you are from, and say what you are not.",
+    "description": "Use 是 and 不是 to say who you are in Chinese: student, teacher, friend or Chinese. One verb form for everyone, clear examples and a short dialogue.",
+    "intro": "You can say your name. Now say who you are: a student, a teacher, somebody's friend. English has am, is and are. Chinese has one word for all of them, 是, and it never changes.",
+    "words": ["shi", "bu", "xuesheng", "laoshi", "ta", "zhongguo", "ren", "pengyou"],
+    "grammar": {
+      "title": "是 and 不是: to be and not to be",
+      "body": [
+        "是 links a person or thing to a noun: 我是学生, \"I am a student\". It is the same for I, you, he, she and they. You also don't need a word for \"a\" or \"an\".",
+        "To say \"not\", put 不 before 是: 我不是老师, \"I am not a teacher\". English speakers often want to put \"not\" after the verb, as in \"am not\". In Chinese 不 always comes first.",
+        "不 is bù in the dictionary. Before a falling tone it is said bú, so 不是 is bú shì. The pinyin here shows this change."
+      ],
+      "pattern": "person + 是 / 不是 + noun",
+      "examples": [
+        { "text": "我是学生。", "roman": "wǒ shì xuésheng", "translation": "I am a student." },
+        { "text": "安娜是老师。", "roman": "Ānnà shì lǎoshī", "translation": "Anna is a teacher." },
+        { "text": "我不是老师。", "roman": "wǒ bú shì lǎoshī", "translation": "I am not a teacher." }
+      ],
+      "tip": "One 是 for am, is and are. For \"not\", 不 goes in front.",
+      "check": {
+        "q": "How do you say \"I am not a student\"?",
+        "options": ["我是不学生。", "我不是学生。", "不我是学生。"],
+        "answer": 1,
+        "why": "不 goes directly before 是: 我不是学生。"
+      }
+    },
+    "dialogue": {
+      "scene": "Wang Fang meets Tom at a party. Li Ming is standing nearby.",
+      "lines": [
+        { "who": "Wang Fang", "text": "你好！我叫王芳，我是中国人。", "roman": "nǐ hǎo! wǒ jiào Wáng Fāng, wǒ shì Zhōngguórén", "translation": "Hello! My name is Wang Fang and I'm Chinese." },
+        { "who": "Tom", "text": "你好！我叫汤姆，我是英国人。", "roman": "nǐ hǎo! wǒ jiào Tāngmǔ, wǒ shì Yīngguórén", "translation": "Hello! My name is Tom and I'm British." },
+        { "who": "Wang Fang", "text": "我是老师。你呢？", "roman": "wǒ shì lǎoshī. nǐ ne", "translation": "I'm a teacher. And you?" },
+        { "who": "Tom", "text": "我不是老师，我是学生。他叫什么名字？", "roman": "wǒ bú shì lǎoshī, wǒ shì xuésheng. tā jiào shénme míngzi", "translation": "I'm not a teacher, I'm a student. What's his name?" },
+        { "who": "Wang Fang", "text": "他叫李明。他是我朋友。", "roman": "tā jiào Lǐ Míng. tā shì wǒ péngyou", "translation": "His name is Li Ming. He's my friend." }
+      ],
+      "check": {
+        "q": "Which sentence is true?",
+        "options": ["Tom is a teacher.", "Li Ming is Tom's friend.", "Wang Fang is a teacher."],
+        "answer": 2,
+        "why": "Wang Fang says 我是老师. Tom says 我不是老师, and Li Ming is Wang Fang's friend."
+      }
+    },
+    "build": [
+      { "en": "I am not Chinese.", "tiles": ["我", "不", "是", "中国人。"], "roman": ["wǒ", "bú", "shì", "Zhōngguórén"] },
+      { "en": "He is my friend.", "tiles": ["他", "是", "我", "朋友。"], "roman": ["tā", "shì", "wǒ", "péngyou"] }
+    ],
+    "test": [
+      {
+        "q": "Your friend Li Ming is a student. How do you introduce him?",
+        "options": ["他是学生。", "他学生是。", "他叫学生。", "是他学生。"],
+        "answer": 0,
+        "why": "The order is person + 是 + noun. 叫 is for names, so 他叫学生 would mean he is called \"Student\"."
+      },
+      {
+        "q": "Someone thinks you are a teacher, but you aren't. What do you say?",
+        "options": ["我老师不是。", "我是不老师。", "我是老师。", "我不是老师。"],
+        "answer": 3,
+        "why": "不 comes before 是, and the noun comes last: 我不是老师。"
+      }
+    ],
+    "culture": "For nationality, add 人 to the country name: 中国 is China and 中国人 is a Chinese person. 老师 is also a way to address someone: pupils call their teacher by family name plus 老师, for example 王老师."
+  },
+  {
+    "slug": "yes-no-questions",
+    "title": "Ask yes or no questions in Chinese",
+    "goal": "Turn any simple sentence into a question and answer it naturally.",
+    "description": "Add 吗 to the end of a sentence and it becomes a yes or no question. Learn how to ask, how to answer without a word for yes, and practise with audio.",
+    "intro": "Do you study Chinese? Are you busy? In English you change the word order or add \"do\". In Chinese you add one small word at the end: 吗. You also learn how to answer, because Chinese has no single word that works like \"yes\".",
+    "words": ["ma", "mang", "ta-204", "yisheng", "dui", "ye", "xuexi", "hanyu"],
+    "grammar": {
+      "title": "Add 吗 to make a question",
+      "body": [
+        "Take a normal sentence and put 吗 at the end. 她是医生, \"she is a doctor\", becomes 她是医生吗？, \"is she a doctor?\". The order stays the same. Don't move the verb to the front as in English.",
+        "To answer yes, repeat the verb or the describing word from the question. 你忙吗？ gets 忙, \"busy\". For no, put 不 in front: 不忙. After a question with 是, answer 是 or 不是. You can also say 对, \"right\", when someone has guessed correctly.",
+        "Use 吗 only for yes or no questions. If there is already a question word such as 什么, leave 吗 out: 你叫什么名字？"
+      ],
+      "pattern": "sentence + 吗？",
+      "examples": [
+        { "text": "你忙吗？", "roman": "nǐ máng ma", "translation": "Are you busy?" },
+        { "text": "她是医生吗？", "roman": "tā shì yīshēng ma", "translation": "Is she a doctor?" },
+        { "text": "不是，她是老师。", "roman": "bú shì, tā shì lǎoshī", "translation": "No, she's a teacher." }
+      ],
+      "tip": "吗 works like a spoken question mark: it comes last and has no tone of its own.",
+      "check": {
+        "q": "How do you ask \"Are you a doctor?\"",
+        "options": ["你是医生吗？", "是你医生吗？", "吗你是医生？"],
+        "answer": 0,
+        "why": "Keep the normal order, 你是医生, and add 吗 at the end."
+      }
+    },
+    "dialogue": {
+      "scene": "Tom and Anna wait outside a classroom at a language school.",
+      "lines": [
+        { "who": "Tom", "text": "你好！你是学生吗？", "roman": "nǐ hǎo! nǐ shì xuésheng ma", "translation": "Hello! Are you a student?" },
+        { "who": "Anna", "text": "是。你学习汉语吗？", "roman": "shì. nǐ xuéxí Hànyǔ ma", "translation": "Yes. Do you study Chinese?" },
+        { "who": "Tom", "text": "对，我学习汉语。你呢？", "roman": "duì, wǒ xuéxí Hànyǔ. nǐ ne", "translation": "That's right, I study Chinese. And you?" },
+        { "who": "Anna", "text": "我也学习汉语。她是老师吗？", "roman": "wǒ yě xuéxí Hànyǔ. tā shì lǎoshī ma", "translation": "I study Chinese too. Is she the teacher?" },
+        { "who": "Tom", "text": "不是，她是医生。她也学习汉语。", "roman": "bú shì, tā shì yīshēng. tā yě xuéxí Hànyǔ", "translation": "No, she's a doctor. She studies Chinese too." }
+      ],
+      "check": {
+        "q": "What do Tom, Anna and the other woman have in common?",
+        "options": ["They are all doctors.", "They all study Chinese.", "They are all teachers."],
+        "answer": 1,
+        "why": "Tom says 我学习汉语, and 也, \"also\", tells you that Anna and the doctor do the same."
+      }
+    },
+    "build": [
+      { "en": "Is she a teacher?", "tiles": ["她", "是", "老师", "吗？"], "roman": ["tā", "shì", "lǎoshī", "ma"] },
+      { "en": "Do you study Chinese too?", "tiles": ["你", "也", "学习", "汉语", "吗？"], "roman": ["nǐ", "yě", "xuéxí", "Hànyǔ", "ma"] }
+    ],
+    "test": [
+      {
+        "q": "A friend asks: 你忙吗？ You have lots of free time. What do you answer?",
+        "options": ["不是。", "忙。", "不忙。", "忙吗。"],
+        "answer": 2,
+        "why": "Answer with the word from the question. 忙 is the key word here, so \"no\" is 不忙. 不是 answers questions with 是."
+      },
+      {
+        "q": "Which question is correct?",
+        "options": ["你叫什么名字吗？", "他是学生吗？", "是他学生吗？", "吗他是学生？"],
+        "answer": 1,
+        "why": "吗 goes at the end of a normal sentence. It isn't added when 什么 already makes the question."
+      }
+    ],
+    "culture": "他 (he) and 她 (she) are both said tā. You see the difference in writing, but when you listen, only the situation tells you who is meant."
+  },
+  {
+    "slug": "numbers-and-prices",
+    "title": "Chinese numbers, age and prices",
+    "goal": "Count things, ask what something costs and say how old you are.",
+    "description": "Count from one to ten in Chinese, buy apples and ask a child's age. Learn the measure word 个 and when \"two\" is 两 and not 二, with audio and a test.",
+    "intro": "Start with the numbers: 一 (yī) 1, 二 (èr) 2, 三 (sān) 3, 四 (sì) 4, 五 (wǔ) 5, 六 (liù) 6, 七 (qī) 7, 八 (bā) 8, 九 (jiǔ) 9, 十 (shí) 10. With these you can shop and talk about age. To count things, Chinese needs one more small word between the number and the thing.",
+    "words": ["ge", "liang", "pingguo", "ji", "yao", "sui", "kuai", "duoshao-qian"],
+    "grammar": {
+      "title": "Counting things with 个",
+      "body": [
+        "English says \"three apples\". Chinese says 三个苹果 (sān ge píngguǒ), a bit like \"three loaves of bread\" in English. The word in the middle is called a measure word. Different things have different ones, but 个 is the most common and the best one to start with. The noun has no plural ending.",
+        "English speakers often forget it and say 三苹果. The number needs its measure word. The same goes for 几, \"how many\": 几个苹果？",
+        "There are two words for \"two\". Use 二 when you count one, two, three or read out a number. Use 两 before a measure word, when there are two of something: 两个苹果."
+      ],
+      "pattern": "number + 个 + thing (two of something: 两个)",
+      "examples": [
+        { "text": "一个苹果", "roman": "yí ge píngguǒ", "translation": "one apple (一 is yī when you count, but yí in 一个. 个 is gè in the dictionary, but it is said lightly here: ge.)" },
+        { "text": "两个苹果", "roman": "liǎng ge píngguǒ", "translation": "two apples" },
+        { "text": "几个苹果？", "roman": "jǐ ge píngguǒ", "translation": "How many apples?" }
+      ],
+      "tip": "二 is for the number, 两 is for two of something.",
+      "check": {
+        "q": "How do you say \"two apples\"?",
+        "options": ["二个苹果", "两苹果", "两个苹果"],
+        "answer": 2,
+        "why": "Two of something is 两, and the measure word 个 must stand between it and the noun."
+      }
+    },
+    "dialogue": {
+      "scene": "Anna is at a fruit stall. Xiaoyu, the owner's child, is helping out.",
+      "lines": [
+        { "who": "Anna", "text": "你好！苹果多少钱？", "roman": "nǐ hǎo! píngguǒ duōshao qián", "translation": "Hello! How much are the apples?" },
+        { "who": "Xiaoyu", "text": "一个三块。你要几个？", "roman": "yí ge sān kuài. nǐ yào jǐ ge", "translation": "Three yuan each. How many do you want?" },
+        { "who": "Anna", "text": "我要两个。你几岁？", "roman": "wǒ yào liǎng ge. nǐ jǐ suì", "translation": "I want two. How old are you?" },
+        { "who": "Xiaoyu", "text": "我十岁。两个苹果，六块。", "roman": "wǒ shí suì. liǎng ge píngguǒ, liù kuài", "translation": "I'm ten. Two apples, six yuan." },
+        { "who": "Anna", "text": "谢谢！", "roman": "xièxie", "translation": "Thank you!" }
+      ],
+      "check": {
+        "q": "What does 三块 tell Anna?",
+        "options": ["The price of one apple", "The price of two apples", "The number of apples left"],
+        "answer": 0,
+        "why": "Xiaoyu says 一个三块: one costs three yuan. Two apples cost 六块."
+      }
+    },
+    "build": [
+      { "en": "I want two apples.", "tiles": ["我", "要", "两", "个", "苹果。"], "roman": ["wǒ", "yào", "liǎng", "ge", "píngguǒ"] },
+      { "en": "How many apples do you want?", "tiles": ["你", "要", "几", "个", "苹果？"], "roman": ["nǐ", "yào", "jǐ", "ge", "píngguǒ"] }
+    ],
+    "test": [
+      {
+        "q": "You want to know how old a small child is. What do you ask?",
+        "options": ["你几个？", "你几岁？", "你多少钱？", "你要几个？"],
+        "answer": 1,
+        "why": "几岁 asks for the years of age. 几 is used because you expect a small number."
+      },
+      {
+        "q": "When do you use 二 and not 两?",
+        "options": ["When you count: one, two, three", "When you order two of something with 个", "When you say that two people are coming", "When you buy two apples"],
+        "answer": 0,
+        "why": "二 is the number itself, as in counting. In the other cases there are two of something, so it is 两个."
+      }
+    ],
+    "culture": "People say 块 for the Chinese currency, but price tags usually show 元 (yuán) or the sign ¥. 你几岁？ is a question for children. Ask an adult 你多大？ (nǐ duō dà) instead."
+  },
+  {
+    "slug": "my-family",
+    "title": "Talk about your family in Chinese",
+    "goal": "Say who is in your family and ask others about theirs.",
+    "description": "Learn the Chinese words for mum, dad, brother and sister, and use 有 and 没有 to say who you have in your family. With a dialogue about a photo.",
+    "intro": "Family is a common topic when people get to know each other. You need the family words and one verb: 有, \"to have\". It is easy to use, but it has its own word for \"not\".",
+    "words": ["you", "meiyou", "gege", "haizi", "baba", "mama", "meimei", "he-78"],
+    "grammar": {
+      "title": "有 and 没有: to have and not to have",
+      "body": [
+        "有 means \"to have\" and is the same for everyone: 我有, 你有, 他有. When you say how many, use the number and 个: 我有一个哥哥, \"I have an older brother\".",
+        "\"Not have\" is 没有. You learned 不 for \"not\", so it is tempting to say 不有, but that is always wrong. 有 always takes 没 instead.",
+        "For a question, add 吗: 你有孩子吗？ Answer 有 for yes or 没有 for no. After 没有 you normally don't need a number: 我没有孩子, \"I don't have any children\"."
+      ],
+      "pattern": "person + 有 / 没有 + person or thing",
+      "examples": [
+        { "text": "我有一个哥哥。", "roman": "wǒ yǒu yí ge gēge", "translation": "I have an older brother." },
+        { "text": "我没有孩子。", "roman": "wǒ méiyǒu háizi", "translation": "I don't have any children." },
+        { "text": "你有哥哥吗？", "roman": "nǐ yǒu gēge ma", "translation": "Do you have an older brother?" }
+      ],
+      "tip": "不 goes with 是, 没 goes with 有: 不是, 没有.",
+      "check": {
+        "q": "How do you say \"I don't have an older brother\"?",
+        "options": ["我不有哥哥。", "我没有哥哥。", "我不是哥哥。"],
+        "answer": 1,
+        "why": "有 is made negative with 没, never with 不. 我不是哥哥 means \"I am not an older brother\"."
+      }
+    },
+    "dialogue": {
+      "scene": "Chen Jing shows Tom a family photo on her phone.",
+      "lines": [
+        { "who": "Chen Jing", "text": "他是我爸爸，她是我妈妈。", "roman": "tā shì wǒ bàba, tā shì wǒ māma", "translation": "He's my dad, and she's my mum." },
+        { "who": "Tom", "text": "你有哥哥吗？", "roman": "nǐ yǒu gēge ma", "translation": "Do you have an older brother?" },
+        { "who": "Chen Jing", "text": "有，我有一个哥哥和一个妹妹。你呢？", "roman": "yǒu, wǒ yǒu yí ge gēge hé yí ge mèimei. nǐ ne", "translation": "Yes, I have an older brother and a younger sister. And you?" },
+        { "who": "Tom", "text": "我没有哥哥，我有两个妹妹。", "roman": "wǒ méiyǒu gēge, wǒ yǒu liǎng ge mèimei", "translation": "I don't have an older brother. I have two younger sisters." },
+        { "who": "Chen Jing", "text": "她们几岁？", "roman": "tāmen jǐ suì", "translation": "How old are they?" },
+        { "who": "Tom", "text": "一个六岁，一个九岁。", "roman": "yí ge liù suì, yí ge jiǔ suì", "translation": "One is six and one is nine." }
+      ],
+      "check": {
+        "q": "Who has two younger sisters?",
+        "options": ["Chen Jing", "Both of them", "Tom"],
+        "answer": 2,
+        "why": "Tom says 我有两个妹妹. Chen Jing has one older brother and one younger sister."
+      }
+    },
+    "build": [
+      { "en": "I have two children.", "tiles": ["我", "有", "两", "个", "孩子。"], "roman": ["wǒ", "yǒu", "liǎng", "ge", "háizi"] },
+      { "en": "I don't have a younger sister.", "tiles": ["我", "没有", "妹妹。"], "roman": ["wǒ", "méiyǒu", "mèimei"] }
+    ],
+    "test": [
+      {
+        "q": "Someone asks: 你有孩子吗？ You have none. What do you answer?",
+        "options": ["不是。", "不有。", "不对。", "没有。"],
+        "answer": 3,
+        "why": "The question uses 有, so \"no\" is 没有. 不有 doesn't exist."
+      },
+      {
+        "q": "Which sentence says that you have one older brother?",
+        "options": ["我有一个哥哥。", "我是一个哥哥。", "我没有一个哥哥。", "我一个有哥哥。"],
+        "answer": 0,
+        "why": "The order is 有 + number + 个 + person. With 是 you would say that you are an older brother."
+      }
+    ],
+    "culture": "Chinese normally names brothers and sisters by age: 哥哥 (older) or 弟弟 (dìdi, younger) for brothers, 姐姐 (jiějie, older) or 妹妹 (younger) for sisters."
+  },
+  {
+    "slug": "order-food",
+    "title": "Order food and drink in Chinese",
+    "goal": "Say what you want to eat and drink, and order in a restaurant.",
+    "description": "Order dumplings and tea in Chinese. Use 想 and 要 to say what you want to eat or drink, understand the waiter's questions and ask if a dish is tasty.",
+    "intro": "You sit down in a restaurant and the waiter asks what you would like. With 想, \"would like to\", and the verbs for eat and drink you can answer in a full sentence. The same pattern works for anything else you want to do.",
+    "words": ["xiang", "chi", "he", "cha", "jiaozi", "mifan", "shui", "haochi"],
+    "grammar": {
+      "title": "想 or 要 + verb + what you want",
+      "body": [
+        "Put 想 before the action: 我想喝茶, \"I'd like to drink tea\". The order is the same as in English, but there is no word for \"to\", and the verbs never change.",
+        "要 works the same way and sounds more decided: 我要喝茶, \"I want to drink tea\" or \"I'm going to drink tea\". 想 is softer, so it is a good choice when you talk about a wish.",
+        "Don't leave out the verb after 想. English says \"I'd like tea\", but 我想茶 sounds as if you miss tea. Say 我想喝茶. For \"don't want to\", put 不 before 想: 我不想喝茶."
+      ],
+      "pattern": "person + 想 / 要 + verb + food or drink",
+      "examples": [
+        { "text": "我想喝茶。", "roman": "wǒ xiǎng hē chá", "translation": "I'd like to drink tea." },
+        { "text": "你想吃什么？", "roman": "nǐ xiǎng chī shénme", "translation": "What would you like to eat?" },
+        { "text": "我要喝茶。", "roman": "wǒ yào hē chá", "translation": "I want to drink tea." }
+      ],
+      "tip": "想 needs an action after it: 想吃 for food, 想喝 for drinks.",
+      "check": {
+        "q": "How do you say \"I'd like to drink tea\"?",
+        "options": ["我想茶。", "我喝想茶。", "我想喝茶。"],
+        "answer": 2,
+        "why": "想 comes first, then the verb 喝, then the drink. Without 喝 the sentence sounds as if you miss tea."
+      }
+    },
+    "dialogue": {
+      "scene": "Anna is in a small restaurant and the waiter comes to her table.",
+      "lines": [
+        { "who": "Waiter", "text": "您好！您想吃什么？", "roman": "nín hǎo! nín xiǎng chī shénme", "translation": "Hello! What would you like to eat?" },
+        { "who": "Anna", "text": "饺子好吃吗？", "roman": "jiǎozi hǎochī ma", "translation": "Are the dumplings good?" },
+        { "who": "Waiter", "text": "好吃！", "roman": "hǎochī", "translation": "Yes, they're tasty!" },
+        { "who": "Anna", "text": "好，我要吃饺子。", "roman": "hǎo, wǒ yào chī jiǎozi", "translation": "OK, I'll have the dumplings." },
+        { "who": "Waiter", "text": "您想喝什么？", "roman": "nín xiǎng hē shénme", "translation": "What would you like to drink?" },
+        { "who": "Anna", "text": "我想喝茶，谢谢。", "roman": "wǒ xiǎng hē chá, xièxie", "translation": "I'd like to drink tea, thank you." }
+      ],
+      "check": {
+        "q": "What does Anna order?",
+        "options": ["Dumplings and tea", "Rice and tea", "Dumplings and water"],
+        "answer": 0,
+        "why": "She says 我要吃饺子 for the food and 我想喝茶 for the drink."
+      }
+    },
+    "build": [
+      { "en": "I'd like to drink water.", "tiles": ["我", "想", "喝", "水。"], "roman": ["wǒ", "xiǎng", "hē", "shuǐ"] },
+      { "en": "I don't want to eat rice.", "tiles": ["我", "不", "想", "吃", "米饭。"], "roman": ["wǒ", "bù", "xiǎng", "chī", "mǐfàn"] }
+    ],
+    "test": [
+      {
+        "q": "The waiter asks: 您想喝什么？ Which answer fits?",
+        "options": ["我想吃饺子。", "我想喝水。", "米饭好吃。", "我是茶。"],
+        "answer": 1,
+        "why": "喝 is about drinks, so you answer with 喝 and a drink. 我想吃饺子 would answer 您想吃什么？"
+      },
+      {
+        "q": "You are not hungry and don't want dumplings. What do you say?",
+        "options": ["我想吃不饺子。", "我想吃饺子不。", "我没有饺子。", "我不想吃饺子。"],
+        "answer": 3,
+        "why": "不 stands before 想, and the rest keeps its order. 我没有饺子 means you don't have any dumplings."
+      }
+    ],
+    "culture": "In China people often order several dishes and share them, so food is put in the middle of the table. Cold water isn't always served: hot water or tea is very common with a meal."
+  },
+  {
+    "slug": "where-is-it",
+    "title": "Say where you are in Chinese",
+    "goal": "Ask where something is, say where you are and say where you are going.",
+    "description": "Ask \"where is it?\" in Chinese and understand the answer. Use 在 for where someone is and 去 for where they are going, with a phone call to practise.",
+    "intro": "Where are you? Where is the hospital? Where do you want to go? Two short words cover all of this: 在 for being in a place and 去 for going there. Both are followed directly by the place.",
+    "words": ["zai", "qu", "nar", "xuexiao", "jia", "shangdian", "yiyuan", "nar-140"],
+    "grammar": {
+      "title": "在 for being there, 去 for going there",
+      "body": [
+        "在 means \"to be at\" or \"to be in\". It already contains the verb, so you don't add 是: 我在学校, \"I am at school\". English speakers often say 我是在学校 or 我是学校 because they are looking for \"am\". For a place, 在 is enough.",
+        "去 means \"to go to\". The \"to\" is included, so the place follows directly: 我去学校, \"I'm going to school\".",
+        "To ask, put 哪儿, \"where\", in the position of the place: 你在哪儿？ and 你去哪儿？ As with 什么, the question word stays where the answer goes."
+      ],
+      "pattern": "person or thing + 在 + place; person + 去 + place",
+      "examples": [
+        { "text": "我在学校。", "roman": "wǒ zài xuéxiào", "translation": "I'm at school." },
+        { "text": "我去学校。", "roman": "wǒ qù xuéxiào", "translation": "I'm going to school." },
+        { "text": "你在哪儿？", "roman": "nǐ zài nǎr", "translation": "Where are you?" }
+      ],
+      "tip": "在 stays, 去 moves. Neither needs 是 or a word for \"to\".",
+      "check": {
+        "q": "How do you say \"I'm at school\"?",
+        "options": ["我在学校。", "我是学校。", "我去学校。"],
+        "answer": 0,
+        "why": "在 means \"to be at\". 我是学校 says that you are a school, and 我去学校 says that you are going there."
+      }
+    },
+    "dialogue": {
+      "scene": "Li Ming calls his friend Anna.",
+      "lines": [
+        { "who": "Li Ming", "text": "你好，安娜！你在哪儿？", "roman": "nǐ hǎo, Ānnà! nǐ zài nǎr", "translation": "Hi, Anna! Where are you?" },
+        { "who": "Anna", "text": "我在家。你呢？", "roman": "wǒ zài jiā. nǐ ne", "translation": "I'm at home. And you?" },
+        { "who": "Li Ming", "text": "我在学校。我想去商店，你去吗？", "roman": "wǒ zài xuéxiào. wǒ xiǎng qù shāngdiàn, nǐ qù ma", "translation": "I'm at school. I want to go to the shop. Are you coming?" },
+        { "who": "Anna", "text": "好！商店在哪儿？", "roman": "hǎo! shāngdiàn zài nǎr", "translation": "OK! Where is the shop?" },
+        { "who": "Li Ming", "text": "在医院那儿。", "roman": "zài yīyuàn nàr", "translation": "It's over by the hospital." }
+      ],
+      "check": {
+        "q": "Where is Anna during the call?",
+        "options": ["At school", "At home", "At the hospital"],
+        "answer": 1,
+        "why": "She says 我在家. Li Ming is the one at school, and the shop is by the hospital."
+      }
+    },
+    "build": [
+      { "en": "I want to go to the shop.", "tiles": ["我", "想", "去", "商店。"], "roman": ["wǒ", "xiǎng", "qù", "shāngdiàn"] },
+      { "en": "Is Li Ming at the hospital?", "tiles": ["李明", "在", "医院", "吗？"], "roman": ["Lǐ Míng", "zài", "yīyuàn", "ma"] }
+    ],
+    "test": [
+      {
+        "q": "You need the hospital. How do you ask where it is?",
+        "options": ["哪儿在医院？", "医院去哪儿？", "医院在哪儿？", "医院是在吗？"],
+        "answer": 2,
+        "why": "First the place you are looking for, then 在, then 哪儿. 医院去哪儿 would ask where the hospital is going."
+      },
+      {
+        "q": "A friend asks: 你去哪儿？ Which answer fits?",
+        "options": ["我去学校。", "我是学校。", "我有学校。", "我叫学校。"],
+        "answer": 0,
+        "why": "Keep 去 and replace 哪儿 with the place: 我去学校。"
+      }
+    ],
+    "culture": "哪儿 and 那儿 differ only in tone: nǎr (low, \"where\") and nàr (falling, \"there\"). The r ending is typical of northern China, and elsewhere you often hear 哪里 (nǎlǐ) and 那里 (nàlǐ). In a building, the most useful question is 洗手间在哪儿？ (xǐshǒujiān zài nǎr), \"Where's the restroom?\"."
+  },
+  {
+    "slug": "time-and-days",
+    "title": "Tell the time in Chinese",
+    "goal": "Ask the time and say when you do something today or tomorrow.",
+    "description": "Ask what time it is in Chinese, say when you work and sleep, and put today, tomorrow and eight o'clock in the right place: always before the verb.",
+    "intro": "You can already count, so telling the time is easy: number + 点. For 11 and 12, add to ten: 十一 (shíyī), 十二 (shí'èr). The new part is where the time goes in a sentence. English puts it at the end, as in \"I work tomorrow\". Chinese says when first and what second.",
+    "words": ["jintian", "mingtian", "dian", "shangban", "xianzai", "zaoshang", "wanshang", "shuijiao"],
+    "grammar": {
+      "title": "Time comes before the verb",
+      "body": [
+        "In Chinese, the time stands before the action: 我明天上班, \"I work tomorrow\". It can come right after the person or at the very start: 明天我上班 is also correct.",
+        "It can't go at the end. 我上班明天 follows English order and is a common mistake. There is also no word for \"at\" or \"on\": 我八点上班, \"I start work at eight\".",
+        "If you give more than one time word, go from big to small: day, part of the day, hour. \"Tomorrow at eight in the morning\" is 明天早上八点."
+      ],
+      "pattern": "person + time + verb (or: time + person + verb)",
+      "examples": [
+        { "text": "我今天上班。", "roman": "wǒ jīntiān shàngbān", "translation": "I'm working today." },
+        { "text": "明天我不上班。", "roman": "míngtiān wǒ bú shàngbān", "translation": "I'm not working tomorrow." },
+        { "text": "我明天八点上班。", "roman": "wǒ míngtiān bā diǎn shàngbān", "translation": "I start work at eight tomorrow." }
+      ],
+      "tip": "First when, then what.",
+      "check": {
+        "q": "How do you say \"I work tomorrow\"?",
+        "options": ["我上班明天。", "我明天上班。", "上班我明天。"],
+        "answer": 1,
+        "why": "The time word comes before the verb: 我明天上班 or 明天我上班."
+      }
+    },
+    "dialogue": {
+      "scene": "Two friends, Wang Fang and Li Ming, are out late in the evening.",
+      "lines": [
+        { "who": "Wang Fang", "text": "现在几点？", "roman": "xiànzài jǐ diǎn", "translation": "What time is it now?" },
+        { "who": "Li Ming", "text": "晚上十点。你明天上班吗？", "roman": "wǎnshang shí diǎn. nǐ míngtiān shàngbān ma", "translation": "Ten in the evening. Are you working tomorrow?" },
+        { "who": "Wang Fang", "text": "上班。我早上八点上班。你呢？", "roman": "shàngbān. wǒ zǎoshang bā diǎn shàngbān. nǐ ne", "translation": "Yes. I start work at eight in the morning. And you?" },
+        { "who": "Li Ming", "text": "我明天不上班。", "roman": "wǒ míngtiān bú shàngbān", "translation": "I'm not working tomorrow." },
+        { "who": "Wang Fang", "text": "你今天几点睡觉？", "roman": "nǐ jīntiān jǐ diǎn shuìjiào", "translation": "What time are you going to bed today?" },
+        { "who": "Li Ming", "text": "十二点！", "roman": "shí'èr diǎn", "translation": "Twelve o'clock!" }
+      ],
+      "check": {
+        "q": "Why can Li Ming go to bed late?",
+        "options": ["He starts work at twelve.", "He is already at home.", "He isn't working tomorrow."],
+        "answer": 2,
+        "why": "He says 我明天不上班. Wang Fang is the one who starts at eight."
+      }
+    },
+    "build": [
+      { "en": "I'm not working today.", "tiles": ["我", "今天", "不", "上班。"], "roman": ["wǒ", "jīntiān", "bú", "shàngbān"], "also": [["今天", "我", "不", "上班。"]] },
+      { "en": "I go to bed at eleven in the evening.", "tiles": ["我", "晚上", "十一点", "睡觉。"], "roman": ["wǒ", "wǎnshang", "shíyī diǎn", "shuìjiào"], "also": [["晚上", "我", "十一点", "睡觉。"], ["晚上", "十一点", "我", "睡觉。"]] }
+    ],
+    "test": [
+      {
+        "q": "Which sentence says that you go to bed at ten?",
+        "options": ["我睡觉十点。", "我睡觉在十点。", "十点睡觉我。", "我十点睡觉。"],
+        "answer": 3,
+        "why": "The time goes before the verb, without a word for \"at\": 我十点睡觉。"
+      },
+      {
+        "q": "You make a plan for tomorrow at eight in the morning. How do you say the time?",
+        "options": ["明天早上八点", "八点早上明天", "早上八点明天", "八点明天早上"],
+        "answer": 0,
+        "why": "Chinese goes from big to small: the day, the part of the day, then the hour."
+      }
+    ],
+    "culture": "Two o'clock is 两点 (liǎng diǎn), not 二点, because 点 counts the hours. In conversation people usually say the part of the day with a twelve-hour time, while train tickets and timetables use the 24-hour clock."
+  },
+  {
+    "slug": "likes-and-descriptions",
+    "title": "Likes and descriptions in Chinese",
+    "goal": "Say what you like, and describe people, animals and things.",
+    "description": "Say what you like with 喜欢 and describe a cat as big, small or pretty. Learn why Chinese uses 很 where English uses \"is\", with audio and examples.",
+    "intro": "In this last lesson you talk about what you like and give compliments. You need describing words such as big, small and pretty. There is one surprise: when you use them, the word 是 disappears.",
+    "words": ["hen", "da", "mao", "piaoliang", "xiao", "gou", "xihuan", "de"],
+    "grammar": {
+      "title": "Use 很, not 是, before a describing word",
+      "body": [
+        "是 links a person or thing to a noun: 她是医生. Before a describing word such as big or pretty you don't use it. You normally use 很 instead: 猫很大, \"the cat is big\".",
+        "很 is listed as \"very\", but here it is so weak that you often don't translate it. Without it, 猫大 sounds unfinished, as if you were comparing: the cat is big, but the dog is not. English speakers often say 猫是大, because they want a word for \"is\".",
+        "With 不 you don't need 很: 猫不大, \"the cat isn't big\". The same goes for questions with 吗: 猫大吗？"
+      ],
+      "pattern": "person or thing + 很 + describing word; not: 不 + describing word",
+      "examples": [
+        { "text": "猫很大。", "roman": "māo hěn dà", "translation": "The cat is big." },
+        { "text": "她很漂亮。", "roman": "tā hěn piàoliang", "translation": "She is pretty." },
+        { "text": "猫不大。", "roman": "māo bú dà", "translation": "The cat isn't big." }
+      ],
+      "tip": "是 + noun, 很 + describing word.",
+      "check": {
+        "q": "How do you say \"The dog is big\"?",
+        "options": ["狗是大。", "狗很大。", "狗大是。"],
+        "answer": 1,
+        "why": "大 is a describing word, so 很 links it to 狗. 是 is for nouns."
+      }
+    },
+    "dialogue": {
+      "scene": "Anna visits Wang Fang at home and sees her cat.",
+      "lines": [
+        { "who": "Anna", "text": "你的猫很漂亮！", "roman": "nǐ de māo hěn piàoliang", "translation": "Your cat is beautiful!" },
+        { "who": "Wang Fang", "text": "谢谢！你喜欢猫吗？", "roman": "xièxie! nǐ xǐhuan māo ma", "translation": "Thank you! Do you like cats?" },
+        { "who": "Anna", "text": "喜欢。我也喜欢狗。", "roman": "xǐhuan. wǒ yě xǐhuan gǒu", "translation": "Yes. I like dogs too." },
+        { "who": "Wang Fang", "text": "你有狗吗？", "roman": "nǐ yǒu gǒu ma", "translation": "Do you have a dog?" },
+        { "who": "Anna", "text": "有。我的狗很大。", "roman": "yǒu. wǒ de gǒu hěn dà", "translation": "Yes. My dog is big." },
+        { "who": "Wang Fang", "text": "我的猫不大，很小。", "roman": "wǒ de māo bú dà, hěn xiǎo", "translation": "My cat isn't big, it's small." }
+      ],
+      "check": {
+        "q": "What do we learn about Anna?",
+        "options": ["She has a big dog.", "She has a small cat.", "She doesn't like cats."],
+        "answer": 0,
+        "why": "She says 我的狗很大. The small cat is Wang Fang's, and Anna likes cats and dogs."
+      }
+    },
+    "build": [
+      { "en": "Your cat is pretty.", "tiles": ["你", "的", "猫", "很", "漂亮。"], "roman": ["nǐ", "de", "māo", "hěn", "piàoliang"] },
+      { "en": "My dog isn't big.", "tiles": ["我", "的", "狗", "不", "大。"], "roman": ["wǒ", "de", "gǒu", "bú", "dà"] }
+    ],
+    "test": [
+      {
+        "q": "Which sentence is correct?",
+        "options": ["学校是很。", "学校是大。", "学校很大。", "学校大是。"],
+        "answer": 2,
+        "why": "大 describes the school, so you use 很 and leave out 是: 学校很大。"
+      },
+      {
+        "q": "In which sentence do you need 是?",
+        "options": ["The cat is small.", "Anna is a teacher.", "The dog is big.", "She is pretty."],
+        "answer": 1,
+        "why": "\"Teacher\" is a noun, so it is 安娜是老师. The others use describing words, which take 很."
+      }
+    ],
+    "culture": "谢谢 is a perfectly good answer to a compliment. You may also hear the modest answer 哪里哪里 (nǎlǐ nǎlǐ), word for word \"where, where?\", which plays the compliment down. It is less common among young people."
+  }
+]

@@ -5,11 +5,18 @@ import { SCRIPT_GUIDES } from "@/components/alphabet/guides";
 import { ScriptGuide } from "@/components/alphabet/script-guide";
 import { AlphabetSkeleton } from "@/components/page-skeletons";
 import { getCharacters, getLanguage } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/alphabet">): Promise<Metadata> {
   const { lang } = await params;
   const language = await getLanguage(lang);
-  return { title: language?.script_name ? `${language.script_name} guide` : "Alphabet" };
+  if (!language?.script_name) return { title: "Alphabet" };
+  const letters = language.script_name === "Alphabet" ? `${language.name} alphabet` : language.script_name;
+  return pageMeta({
+    title: `${letters} for beginners: chart with audio`,
+    description: `See and hear every sound of the ${language.name === letters ? "script" : letters} in one free, interactive chart. Tap a character to hear it, then practise what you learned.`,
+    path: `/${lang}/alphabet`,
+  });
 }
 
 export default function AlphabetPage({ params }: PageProps<"/[lang]/alphabet">) {

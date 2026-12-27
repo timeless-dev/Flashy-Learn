@@ -1,0 +1,283 @@
+"use client";
+
+import { ArrowRight, BookOpen, Clock, Play } from "lucide-react";
+import Link from "next/link";
+import { useSearchParams } from "next/navigation";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { toast } from "sonner";
+import { buildExercise, checkpointTest, type Exercise, lessonTest, practiceRound, writtenExercise } from "@/lib/lessons/exercises";
+import { checkpointMode, lessonMode, passMark } from "@/lib/lessons/results";
+import type { Lesson } from "@/lib/lessons/types";
+import { useProgress } from "@/lib/progress/provider";
+import { usePractice } from "@/lib/progress/use-practice";
+import type { Card } from "@/lib/types";
+import { dayKey } from "@/lib/utils";
+import { useLanguage } from "../language-context";
+import { SessionSkeleton, SessionTopBar } from "../session-ui";
+import { Button, buttonVariants } from "../ui/button";
+import { BuildStep, ChoiceStep, MatchStep } from "./exercises";
+import { LessonResults } from "./lesson-results";
+import { DialogueStep, GrammarStep, WordStep } from "./teaching";
+
+type Step =
+  | { kind: "word"; card: Card; label: string }
+  | { kind: "exercise"; exercise: Exercise; test: boolean }
+  | { kind: "match"; cards: Card[] }
+  | { kind: "grammar" }
+  | { kind: "dialogue" }
+  | { kind: "test-intro"; count: number };
+
+export interface TestAnswer {
+  exercise: Exercise;
+  correct: boolean;
+}
+
+export type LessonPlayerProps = { cards: Card[] } & (
+  | { lesson: Lesson; n: number; next: { slug: string; title: string } | null; checkpoint?: undefined }
+  | { checkpoint: { n: number; from: number; to: number; lessons: Lesson[]; next: { slug: string; title: string } | null }; lesson?: undefined }
+);
+
+const asTest = (exercises: Exercise[]): Step[] => exercises.map((exercise) => ({ kind: "exercise", exercise, test: true }));
+
+function lessonSteps(lesson: Lesson, cards: Card[], testOnly: boolean): Step[] {
+  const test = asTest(lessonTest(lesson, cards));
+  if (testOnly) return test;
+  const first = cards.slice(0, 4);
+  const rest = cards.slice(4);
+  const word = (card: Card, i: number): Step => ({ kind: "word", card, label: `New word ${i + 1} of ${cards.length}` });
+  const practice = (exercise: Exercise): Step => ({ kind: "exercise", exercise, test: false });
+  return [
+    ...first.map(word),
+    ...practiceRound(first).map(practice),
+    { kind: "grammar" },
+    practice(writtenExercise(lesson.grammar.check, "grammar")),
+    practice(buildExercise(lesson.build[0], "build-practice")),
+    ...rest.map((c, i) => word(c, i + first.length)),
+    ...(rest.length > 1 ? [{ kind: "match" as const, cards: rest }] : []),
+    { kind: "dialogue" },
+    practice(writtenExercise(lesson.dialogue.check, "dialogue")),
+    { kind: "test-intro", count: test.length },
+    ...test,
+  ];
+}
+
+export function LessonPlayer(props: LessonPlayerProps) {
+  const { cards, lesson, checkpoint } = props;
+  const { code: lang, name, script_name } = useLanguage();
+  const { store, authReady } = useProgress();
+  const { countRight } = usePractice(lang);
+  const testLink = useSearchParams().get("test") === "1";
+
+  const [steps, setSteps] = useState<Step[] | null>(null);
+  const [index, setIndex] = useState(0);
+  const [ready, setReady] = useState(false);
+  const [lines, setLines] = useState(1);
+  const [answers, setAnswers] = useState<TestAnswer[]>([]);
+  const [learned, setLearned] = useState(0);
+  const [right, setRight] = useState(0);
+  const [durationMs, setDurationMs] = useState(0);
+  const startedAt = useRef(0);
+
+  const listHref = `/${lang}/lessons`;
+  const exitHref = lesson ? `${listHref}/${lesson.slug}` : listHref;
+  const title = lesson ? `Lesson ${props.n}: ${lesson.title}` : `Checkpoint: lessons ${checkpoint.from}–${checkpoint.to}`;
+  const step = steps?.[index];
+  const finished = !!steps && index >= steps.length;
+
+  const start = useCallback(
+    (testOnly: boolean) => {
+      setSteps(lesson ? lessonSteps(lesson, cards, testOnly) : asTest(checkpointTest(checkpoint.lessons, cards)));
+      setIndex(0);
+      setReady(false);
+      setLines(1);
+      setAnswers([]);
+      setLearned(0);
+      setRight(0);
+      startedAt.current = Date.now();
+      window.scrollTo(0, 0);
+    },
+    [lesson, checkpoint, cards],
+  );
+
+  const countWord = useCallback(
+    (card: Card) => {
+      countRight(card)
+        .then((now) => now && setLearned((n) => n + 1))
+        .catch((e) => toast.error(`Couldn't count this word: ${e.message}`));
+    },
+    [countRight],
+  );
+
+  const activity = useCallback(
+    (correct: boolean) => {
+      if (correct) setRight((n) => n + 1);
+      store
+        .bumpActivity(lang, dayKey(new Date()), { quiz_answers: 1, quiz_correct: correct ? 1 : 0, xp: correct ? 2 : 0 })
+        .catch((e) => toast.error(`Couldn't save: ${e.message}`));
+    },
+    [store, lang],
+  );
+
+  const answer = useCallback(
+    (correct: boolean) => {
+      if (step?.kind !== "exercise") return;
+      const { exercise, test } = step;
+      activity(correct);
+      if (correct && exercise.kind === "choice" && exercise.card) countWord(exercise.card);
+      if (test) setAnswers((a) => [...a, { exercise, correct }]);
+      setReady(true);
+    },
+    [step, activity, countWord],
+  );
+
+  const next = useCallback(() => {
+    if (!steps) return;
+    if (step?.kind === "dialogue" && lesson && lines < lesson.dialogue.lines.length) {
+      setLines((n) => n + 1);
+      return;
+    }
+    if (index + 1 >= steps.length) {
+      const time = Date.now() - startedAt.current;
+      setDurationMs(time);
+      store
+        .recordQuiz({
+          language_code: lang,
+          mode: lesson ? lessonMode(lesson.slug) : checkpointMode(checkpoint.n),
+          topic_slug: null,
+          level_slug: null,
+          total: answers.length,
+          correct: answers.filter((a) => a.correct).length,
+          duration_ms: time,
+        })
+        .catch((e) => toast.error(`Couldn't save your result: ${e.message}`));
+    }
+    setReady(false);
+    setIndex(index + 1);
+    window.scrollTo(0, 0);
+  }, [steps, step, lesson, checkpoint, lines, index, answers, store, lang]);
+
+  const waits = step?.kind === "exercise" || step?.kind === "match";
+  const canContinue = !!step && (!waits || ready);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      // A focused button or link handles Enter itself.
+      if (e.key !== "Enter" || !canContinue || (e.target as HTMLElement).closest?.("button, a")) return;
+      e.preventDefault();
+      next();
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [canContinue, next]);
+
+  if (!authReady) {
+    return (
+      <>
+        <SessionTopBar exitHref={exitHref} title={title} progress={0} total={1} />
+        <SessionSkeleton />
+      </>
+    );
+  }
+
+  if (!steps) {
+    const total = lesson ? passMark(Math.min(5, cards.length) + 3) : 0;
+    return (
+      <>
+        <SessionTopBar exitHref={exitHref} title={title} progress={0} total={1} />
+        <div className="mx-auto flex w-full max-w-md flex-1 flex-col items-center justify-center px-4 pb-16 pt-6 text-center">
+          <p className="text-sm font-bold text-slate-600">{lesson ? `${name} lesson ${props.n}` : `${name} checkpoint`}</p>
+          <h1 className="mt-2 text-balance font-display text-5xl uppercase leading-[0.92] text-ink sm:text-6xl">{lesson ? lesson.title : `Lessons ${checkpoint.from} to ${checkpoint.to}`}</h1>
+          <p className="mt-4 text-base leading-relaxed text-slate-700">
+            {lesson ? lesson.goal : "Ten questions on the words, rules and sentences so far. Eight right answers pass."}
+          </p>
+          {lesson && (
+            <p className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-lemon px-3.5 py-2 text-sm font-bold text-ink">
+              <Clock className="size-4" /> 5–8 min · {cards.length} words · {total} right answers pass
+            </p>
+          )}
+          {lesson && props.n === 1 && script_name && (
+            <p className="mt-5 rounded-2xl bg-pop-sky/40 p-4 text-sm leading-relaxed text-ink">
+              Can&apos;t read {script_name === "Alphabet" ? "the letters" : script_name} yet? You can still do this lesson: every word has audio. Or{" "}
+              <Link href={`/${lang}/alphabet`} className="font-bold underline underline-offset-4">
+                look at the guide first
+              </Link>
+              .
+            </p>
+          )}
+          <div className="mt-7 grid w-full gap-2">
+            <Button size="xl" onClick={() => start(testLink)}>
+              <Play className="size-4 fill-current" /> {lesson ? (testLink ? "Start the test" : "Start the lesson") : "Start the checkpoint"}
+            </Button>
+            {lesson && (
+              <Button size="xl" variant="outline" onClick={() => start(!testLink)}>
+                {testLink ? "Do the whole lesson again" : "I know this. Take the test"}
+              </Button>
+            )}
+            <Link href={exitHref} className={buttonVariants({ size: "lg", variant: "ghost" })}>
+              <BookOpen className="size-4" /> {lesson ? "Read it as a page instead" : "All lessons"}
+            </Link>
+          </div>
+        </div>
+      </>
+    );
+  }
+
+  if (finished) {
+    return (
+      <>
+        <SessionTopBar exitHref={listHref} title={title} progress={steps.length} total={steps.length} />
+        <LessonResults
+          answers={answers}
+          learned={learned}
+          xp={right * 2}
+          durationMs={durationMs}
+          lesson={lesson ? { slug: lesson.slug, title: lesson.title } : null}
+          next={lesson ? props.next : checkpoint.next}
+          onRetest={() => start(true)}
+        />
+      </>
+    );
+  }
+
+  const last = index + 1 >= steps.length;
+  const moreLines = step!.kind === "dialogue" && lesson && lines < lesson.dialogue.lines.length;
+  return (
+    <>
+      <SessionTopBar exitHref={exitHref} title={title} progress={index + (ready ? 1 : 0)} total={steps.length} />
+      <div key={index} className="mx-auto w-full max-w-xl flex-1 animate-fade-up px-4 pb-36 pt-4">
+        {step!.kind === "word" && <WordStep card={step!.card} label={step!.label} />}
+        {step!.kind === "exercise" &&
+          (step!.exercise.kind === "choice" ? <ChoiceStep exercise={step!.exercise} onAnswer={answer} /> : <BuildStep exercise={step!.exercise} onAnswer={answer} />)}
+        {step!.kind === "match" && (
+          <MatchStep
+            cards={step!.cards}
+            onRight={(card) => {
+              activity(true);
+              countWord(card);
+            }}
+            onDone={() => setReady(true)}
+          />
+        )}
+        {step!.kind === "grammar" && lesson && <GrammarStep grammar={lesson.grammar} />}
+        {step!.kind === "dialogue" && lesson && <DialogueStep dialogue={lesson.dialogue} shown={lines} />}
+        {step!.kind === "test-intro" && (
+          <div className="pt-16 text-center">
+            <h1 className="font-display text-5xl uppercase leading-[0.92] text-ink sm:text-6xl">Ready for the test?</h1>
+            <p className="mx-auto mt-4 max-w-sm text-base leading-relaxed text-slate-700">
+              {step!.count} questions. Get {passMark(step!.count)} right to pass. You can take it as often as you like.
+            </p>
+          </div>
+        )}
+      </div>
+      {canContinue && (
+        <div className="fixed inset-x-0 bottom-0 z-20 bg-gradient-to-t from-canvas via-canvas/95 to-transparent pb-[max(env(safe-area-inset-bottom),12px)] pt-6">
+          <div className="mx-auto max-w-xl px-4">
+            <Button size="xl" className="w-full" onClick={next}>
+              {last ? "See my result" : moreLines ? "Next line" : step!.kind === "test-intro" ? "Start the test" : step!.kind === "word" ? "Got it" : "Continue"} <ArrowRight className="size-4" />
+            </Button>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}

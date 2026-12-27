@@ -16,12 +16,19 @@ import { getCardCount, getExams, getLanguages, getTopics } from "@/lib/content";
 import { landingHref } from "@/lib/landing";
 import { MODES } from "@/lib/modes";
 import type { Language } from "@/lib/types";
+import { JsonLd } from "@/components/json-ld";
+import { ORGANIZATION, pageMeta } from "@/lib/seo";
+import { absolute } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 // Poster lettering for the Japanese and Chinese greetings. Only this page needs it.
 const cjkDisplay = Dela_Gothic_One({ variable: "--font-cjk-display", weight: "400", display: "swap", preload: false });
 
-export const metadata: Metadata = { alternates: { canonical: "/" } };
+export const metadata: Metadata = pageMeta({
+  title: "Learn Korean, Japanese, Chinese, Spanish or German free",
+  description: "Free beginner lessons, flashcards, quizzes and exam practice in five languages. Words come back just before you'd forget them. No account needed.",
+  path: "/",
+});
 
 const STEPS = [
   { title: "Meet a word", body: "Pick a topic you care about or an exam level. Every card has sound, an example and a memory hook.", look: "bg-lemon -rotate-1" },
@@ -104,6 +111,7 @@ export default async function Home() {
 
   return (
     <div className={cjkDisplay.variable}>
+      <JsonLd graph={[{ "@type": "WebSite", name: "Flashy", url: absolute("/"), inLanguage: "en", publisher: ORGANIZATION }]} />
       <LandingPage
         nav={[
           ["#languages", "Languages"],

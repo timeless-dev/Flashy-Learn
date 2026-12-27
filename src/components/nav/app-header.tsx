@@ -2,7 +2,7 @@
 
 import { useLanguage } from "../language-context";
 
-import { BarChart3, BookOpen, Check, ChevronDown, GraduationCap, Home, Languages, Layers, Swords, Trophy } from "lucide-react";
+import { BarChart3, BookOpen, Check, ChevronDown, GraduationCap, Home, Languages, Layers, NotebookText, Swords, Trophy } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
@@ -16,6 +16,7 @@ export function navItems(lang: Language) {
   const base = `/${lang.code}`;
   return [
     { href: base, label: "Home", icon: Home, exact: true },
+    { href: `${base}/lessons`, label: "Lessons", icon: NotebookText },
     { href: `${base}/topics`, label: "Topics", icon: Layers },
     { href: `${base}/levels`, label: "Levels", icon: GraduationCap },
     { href: `${base}/practice`, label: "Practice", icon: Swords },
@@ -49,7 +50,7 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
         aria-label="Change language"
       >
         <span className="font-display text-lg leading-none">{Array.from(current.native_name)[0] ?? <Languages className="size-4" />}</span>
-        <span className="hidden sm:inline lg:hidden xl:inline">{current.name}</span>
+        <span className="hidden sm:inline lg:hidden">{current.name}</span>
         <ChevronDown className="size-4 max-[359px]:hidden" strokeWidth={2.5} />
       </button>
       {open && (
@@ -99,7 +100,7 @@ export function AppHeader({ languages }: { languages: Language[] }) {
       <div className="mx-auto flex h-16 max-w-[69rem] items-center gap-3 rounded-[1.5rem] bg-tomato pl-4 pr-3 text-cream shadow-lift sm:pl-5">
         <Logo href={`/${language.code}`} className="[&>span:last-child]:max-sm:hidden" />
         <LanguageSwitcher current={language} languages={languages} />
-        <nav className="font-display hidden items-center text-lg uppercase leading-none lg:flex xl:gap-1 xl:text-xl" aria-label="Main">
+        <nav className="font-display hidden items-center text-lg uppercase leading-none lg:flex" aria-label="Main">
           {items.map((it) => {
             const active = isActive(pathname, it.href, it.exact);
             return (
@@ -107,7 +108,9 @@ export function AppHeader({ languages }: { languages: Language[] }) {
                 key={it.href}
                 href={it.href}
                 className={cn(
-                  "rounded-full px-2 py-2.5 transition xl:px-2.5",
+                  "rounded-full px-2 py-2.5 transition",
+                  // On smaller screens this one moves to the lessons page, where it is linked too.
+                  it.label === language.script_name && "hidden xl:inline",
                   active ? "bg-cream text-ink" : "text-cream hover:text-ink",
                 )}
               >
@@ -128,7 +131,8 @@ export function AppHeader({ languages }: { languages: Language[] }) {
 export function MobileNav() {
   const language = useLanguage();
   const pathname = usePathname();
-  const items = navItems(language).filter((i) => i.label !== language.script_name);
+  // Six fit. The script guide is on the lessons page, and the ranks are on the home page.
+  const items = navItems(language).filter((i) => i.label !== language.script_name && i.label !== "Ranks");
   return (
     <nav
       className="fixed inset-x-3 bottom-[max(env(safe-area-inset-bottom),0.75rem)] z-40 mx-auto max-w-md rounded-[1.75rem] bg-ink shadow-lift lg:hidden"

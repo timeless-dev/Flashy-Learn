@@ -232,6 +232,9 @@ export const demoSource: ContentSource = {
     const byId = new Map((await bundle(lang)).cards.filter((c) => set.has(c.id)).map((c) => [c.id, c]));
     return ids.map((id) => byId.get(id)).filter((c): c is Card => !!c);
   },
+  async cardsByKeys(lang, keys) {
+    return this.cardsByIds(lang, keys); // here a word's id is its key
+  },
   async newCards(lang, scope, excludeIds, limit) {
     const ex = new Set(excludeIds);
     return (await bundle(lang))

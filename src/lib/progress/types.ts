@@ -115,6 +115,8 @@ export interface ProgressStore {
   bumpActivity(lang: string, day: string, delta: ActivityDelta): Promise<void>;
   loadActivity(sinceDays: number): Promise<DailyActivity[]>;
   recordQuiz(attempt: QuizAttempt): Promise<void>;
+  /** Every attempt at a lesson or checkpoint in this language. */
+  loadLessonAttempts(lang: string): Promise<Pick<QuizAttempt, "mode" | "total" | "correct">[]>;
   loadSettings(): Promise<Partial<Settings> | null>;
   saveSettings(settings: Settings): Promise<void>;
 }

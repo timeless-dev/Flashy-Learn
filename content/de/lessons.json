@@ -1,0 +1,648 @@
+[
+  {
+    "slug": "greetings-and-thanks",
+    "title": "German greetings, please and thank you",
+    "goal": "Greet someone, say please and thank you, and choose the right word for \"you\".",
+    "description": "Learn how to say hello, please, thank you and goodbye in German, and when to say du or Sie. With audio, a short bakery conversation and a quick test.",
+    "intro": "A few short words take you through most small encounters in Germany: a greeting, bitte, danke and a goodbye. In this lesson you learn them and use them in a bakery. You also learn why German has more than one word for \"you\", and which one is safe with strangers.",
+    "words": ["hallo", "guten-morgen", "du", "sie", "danke", "bitte", "die-entschuldigung", "auf-wiedersehen"],
+    "grammar": {
+      "title": "Two words for \"you\": du and Sie",
+      "body": [
+        "Use du (say \"doo\") for one person you know well: a friend, someone in your family, or any child. Use Sie (say \"zee\") for adults you don't know, such as a shop assistant or an older neighbour. Sie works for one person or for several.",
+        "The verb, the action word, changes too. \"Come\" is kommst with du and kommen with Sie. For now, just notice it: du likes -st, Sie likes -en.",
+        "English has only one \"you\", so learners often say du to everyone. With a stranger that can sound too familiar. If you aren't sure, start with Sie. In writing, this Sie always has a capital S."
+      ],
+      "pattern": "du (friends, family, children) / Sie (adults you don't know)",
+      "examples": [
+        { "text": "Hallo Anna! Kommst du aus Berlin?", "translation": "Hi Anna! Are you from Berlin? (to a friend)" },
+        { "text": "Guten Morgen, Frau Weber! Kommen Sie aus Berlin?", "translation": "Good morning, Ms Weber! Are you from Berlin? (polite)" },
+        { "text": "Guten Morgen! Sind Sie Herr und Frau Klein?", "translation": "Good morning! Are you Mr and Mrs Klein? (polite, two people)" }
+      ],
+      "tip": "Last name, Sie. First name, usually du: Frau Weber is Sie, Anna is du.",
+      "check": {
+        "q": "You ask a stranger in the street for help. Which word for \"you\" do you use?",
+        "options": ["du", "Sie", "ich"],
+        "answer": 1,
+        "why": "An adult you don't know is Sie. Du is for friends, family and children."
+      }
+    },
+    "dialogue": {
+      "scene": "Jonas buys a bottle of water in a bakery in the morning.",
+      "lines": [
+        { "who": "Baker", "text": "Guten Morgen! Was möchten Sie?", "translation": "Good morning! What would you like?" },
+        { "who": "Jonas", "text": "Guten Morgen! Ein Wasser, bitte.", "translation": "Good morning! A water, please." },
+        { "who": "Baker", "text": "Bitte schön.", "translation": "Here you are." },
+        { "who": "Jonas", "text": "Danke! Auf Wiedersehen!", "translation": "Thank you! Goodbye!" },
+        { "who": "Baker", "text": "Auf Wiedersehen!", "translation": "Goodbye!" }
+      ],
+      "check": {
+        "q": "Why does the baker say Sie and not du?",
+        "options": ["Because it is morning", "Because Jonas is a child", "Because Jonas is a customer, not a friend"],
+        "answer": 2,
+        "why": "Shop staff normally say Sie to adult customers. The time of day makes no difference."
+      }
+    },
+    "build": [
+      { "en": "Good morning! A water, please.", "tiles": ["Guten Morgen!", "Ein", "Wasser,", "bitte."] },
+      { "en": "Excuse me, are you from Berlin? (to a stranger)", "tiles": ["Entschuldigung,", "kommen", "Sie", "aus", "Berlin?"] }
+    ],
+    "test": [
+      {
+        "q": "You talk to your friend's little son. How do you ask if he is from Berlin?",
+        "options": ["Kommst du aus Berlin?", "Kommen Sie aus Berlin?", "Kommen du aus Berlin?"],
+        "answer": 0,
+        "why": "Children are always du, and du goes with kommst. Kommen belongs to Sie."
+      },
+      {
+        "q": "You hold the door for someone, and they say \"Danke!\" What do you answer?",
+        "options": ["Entschuldigung!", "Guten Morgen!", "Hallo!", "Bitte!"],
+        "answer": 3,
+        "why": "Bitte has two jobs: it goes with a request, and it is also the normal answer to danke."
+      }
+    ],
+    "culture": "It is normal to greet the staff when you walk into a small shop and to say goodbye when you leave. Auf Wiedersehen is the polite goodbye. With friends, and in many shops too, you will hear the shorter Tschüss."
+  },
+  {
+    "slug": "introduce-yourself",
+    "title": "Introduce yourself in German",
+    "goal": "Say who you are, ask someone's name and say you're pleased to meet them.",
+    "description": "Say your name in German, ask \"What's your name?\" and use ich bin, du bist, ich heiße and du heißt with confidence. Includes audio and a first chat.",
+    "intro": "Meeting someone new takes three steps: say your name, ask theirs, and say you're pleased. German gives you two easy ways to say your name, and both are short. You will use them at a sports club, where everybody says du.",
+    "words": ["ich", "heissen", "sein", "wie-heisst-du", "freut-mich", "neu", "hier", "auch"],
+    "grammar": {
+      "title": "ich bin, du bist, ich heiße, du heißt",
+      "body": [
+        "Sein means \"to be\". Like English \"am\" and \"are\", it changes with the person: ich bin is \"I am\", du bist is \"you are\".",
+        "Heißen means \"to be called\", and it is the most common way to give your name: ich heiße Lena, du heißt Tim. The letter ß is a sharp s, so heiße sounds like \"HIGH-suh\".",
+        "Use one verb or the other, never both. Beginners often mix them and say \"Ich bin heiße Lena\". Say Ich bin Lena or Ich heiße Lena."
+      ],
+      "pattern": "ich bin / heiße + name, du bist / heißt + name",
+      "examples": [
+        { "text": "Ich heiße Lena.", "translation": "My name is Lena." },
+        { "text": "Ich bin Jonas. Wie heißt du?", "translation": "I'm Jonas. What's your name?" },
+        { "text": "Bist du Tim?", "translation": "Are you Tim?" }
+      ],
+      "tip": "Du loves -st: du bist, du kommst. In heißt, the ß already gives you the s, so only a t is added.",
+      "check": {
+        "q": "Which sentence is correct?",
+        "options": ["Ich heiße Paul.", "Ich bin heiße Paul.", "Ich heißt Paul."],
+        "answer": 0,
+        "why": "Ich goes with heiße. Heißt belongs to du, and bin can't stand next to heiße."
+      }
+    },
+    "dialogue": {
+      "scene": "Jonas and Lena meet at a sports club.",
+      "lines": [
+        { "who": "Jonas", "text": "Hallo! Ich bin Jonas. Wie heißt du?", "translation": "Hi! I'm Jonas. What's your name?" },
+        { "who": "Lena", "text": "Hallo Jonas! Ich heiße Lena.", "translation": "Hi Jonas! My name is Lena." },
+        { "who": "Jonas", "text": "Freut mich, Lena! Bist du neu hier?", "translation": "Nice to meet you, Lena! Are you new here?" },
+        { "who": "Lena", "text": "Ja, ich bin neu. Und du?", "translation": "Yes, I'm new. And you?" },
+        { "who": "Jonas", "text": "Ich bin auch neu hier.", "translation": "I'm new here too." }
+      ],
+      "check": {
+        "q": "Who is new at the club?",
+        "options": ["Only Lena", "Only Jonas", "Lena and Jonas"],
+        "answer": 2,
+        "why": "Lena says ich bin neu, and Jonas answers with auch, \"too\". So both are new."
+      }
+    },
+    "build": [
+      { "en": "I am new here.", "tiles": ["Ich", "bin", "neu", "hier."] },
+      { "en": "Hello! My name is Lena.", "tiles": ["Hallo!", "Ich", "heiße", "Lena."] }
+    ],
+    "test": [
+      {
+        "q": "Which word is missing? \"Du ___ neu hier.\"",
+        "options": ["bin", "bist", "heiße", "sein"],
+        "answer": 1,
+        "why": "Du goes with bist. Bin is only for ich, and sein is the form you find in a dictionary."
+      },
+      {
+        "q": "Someone tells you: \"Hallo, ich heiße Mia.\" What is a good reply?",
+        "options": ["Freut mich! Du bist Paul.", "Auf Wiedersehen! Ich bin Paul.", "Freut mich! Ich bin Paul."],
+        "answer": 2,
+        "why": "Freut mich is a friendly reply to a name. Then you give your own name with ich bin."
+      }
+    ],
+    "culture": "Adults often shake hands when they meet for the first time. In formal situations many people give only their last name, and the question becomes Wie heißen Sie?"
+  },
+  {
+    "slug": "things-around-you",
+    "title": "Der, die, das: things around you",
+    "goal": "Name everyday things with the right word for \"the\" and describe them.",
+    "description": "Why does German have three words for \"the\"? Learn der, die and das with a table, a bag, a book and other everyday things, plus audio and practice.",
+    "intro": "Look around you: a table, a bag, a phone. In German each of these things comes with its own word for \"the\". That sounds like extra work, but one good habit makes it much easier, and you can start it today.",
+    "words": ["der-tisch", "die-tasche", "das-buch", "gross", "das-handy", "der-schluessel", "klein", "da"],
+    "grammar": {
+      "title": "Three words for \"the\": der, die, das",
+      "body": [
+        "Every German noun, the name of a thing or person, belongs to one of three groups. The groups are called masculine (der), feminine (die) and neuter (das). \"The table\" is der Tisch, \"the bag\" is die Tasche, \"the book\" is das Buch.",
+        "The group belongs to the word, not to the thing. Nothing about a table is male. You usually can't guess it, so learn the little word together with the noun, as if it were one word.",
+        "English speakers often choose one word, usually die or das, and use it for everything. People will still understand you, but later grammar builds on these groups. Notice also that all German nouns start with a capital letter."
+      ],
+      "pattern": "der Tisch / die Tasche / das Buch + ist + groß",
+      "examples": [
+        { "text": "Der Tisch ist groß.", "translation": "The table is big." },
+        { "text": "Die Tasche ist neu.", "translation": "The bag is new." },
+        { "text": "Das Buch ist auch neu.", "translation": "The book is new too." }
+      ],
+      "tip": "Give each group a colour in your notes, for example blue for der, red for die and green for das.",
+      "check": {
+        "q": "Which sentence is correct?",
+        "options": ["Das Tasche ist groß.", "Die Tasche ist groß.", "Der Tasche ist groß."],
+        "answer": 1,
+        "why": "Tasche is a die word. Many nouns that end in -e are, but not all of them."
+      }
+    },
+    "dialogue": {
+      "scene": "Mia visits Paul at home and looks at his things.",
+      "lines": [
+        { "who": "Mia", "text": "Der Tisch ist groß!", "translation": "The table is big!" },
+        { "who": "Paul", "text": "Ja, und der Tisch ist neu.", "translation": "Yes, and the table is new." },
+        { "who": "Mia", "text": "Ist die Tasche auch neu?", "translation": "Is the bag new too?" },
+        { "who": "Paul", "text": "Nein, die Tasche ist alt.", "translation": "No, the bag is old." },
+        { "who": "Mia", "text": "Oh, wo ist mein Handy?", "translation": "Oh, where is my phone?" },
+        { "who": "Paul", "text": "Da ist das Handy!", "translation": "There's the phone!" }
+      ],
+      "check": {
+        "q": "What is new in Paul's home?",
+        "options": ["The bag", "The phone", "The table"],
+        "answer": 2,
+        "why": "Paul says der Tisch ist neu. The bag is alt, \"old\", and the phone is Mia's."
+      }
+    },
+    "build": [
+      { "en": "The bag is small.", "tiles": ["Die", "Tasche", "ist", "klein."] },
+      { "en": "The phone is small and new.", "tiles": ["Das", "Handy", "ist", "klein", "und", "neu."] }
+    ],
+    "test": [
+      {
+        "q": "Which word is missing? \"___ Schlüssel ist da.\"",
+        "options": ["Der", "Die", "Das"],
+        "answer": 0,
+        "why": "It is der Schlüssel. A key is a thing, but that doesn't make it a das word."
+      },
+      {
+        "q": "You hear a new noun, Lampe. What should you find out and learn with it?",
+        "options": ["Whether the thing is big or small", "Whether it is der, die or das", "Whether it needs a capital letter"],
+        "answer": 1,
+        "why": "The group is the part you can't see: it is die Lampe. The capital letter is no question, because every noun has one."
+      }
+    ],
+    "culture": "The German word for a mobile phone is Handy, said almost like English \"handy\". It looks English, but English speakers don't use it that way."
+  },
+  {
+    "slug": "yes-no-questions",
+    "title": "Ask yes or no questions in German",
+    "goal": "Ask simple questions, answer yes or no and say which languages you speak.",
+    "description": "Turn any German sentence into a yes or no question by moving one word. Practise with Sprechen Sie Deutsch?, short answers and a chat in the street.",
+    "intro": "\"Do you speak English?\" may be the first question you need on a trip. German questions like this are simpler than English ones, because there is no extra word like \"do\". You only move the verb, the action word.",
+    "words": ["sprechen", "deutsch", "lernen", "ja", "nein", "ein-bisschen", "englisch", "verstehen"],
+    "grammar": {
+      "title": "Yes or no questions: the verb goes first",
+      "body": [
+        "In a normal sentence the person comes first and the verb second: Sie sprechen Deutsch, \"You speak German\". For a yes or no question, swap them: Sprechen Sie Deutsch? The rest stays the same.",
+        "English needs a helper: \"Do you speak?\", \"Are you learning?\" German has no helper here. Don't look for a word for \"do\" or \"are\". Just start with the verb.",
+        "Two small notes. Languages used as names have a capital letter: Deutsch, Englisch. And sprechen changes its vowel with du: ask a friend Sprichst du Deutsch?"
+      ],
+      "pattern": "verb + person + rest?",
+      "examples": [
+        { "text": "Sprechen Sie Deutsch?", "translation": "Do you speak German? (polite)" },
+        { "text": "Lernst du Deutsch?", "translation": "Are you learning German? (to a friend)" },
+        { "text": "Ja, ich lerne Deutsch.", "translation": "Yes, I'm learning German. (an answer: the person comes first again)" }
+      ],
+      "tip": "Verb first, voice up at the end: that makes it a question.",
+      "check": {
+        "q": "How do you ask politely: \"Are you learning German?\"",
+        "options": ["Sind Sie lernen Deutsch?", "Tun Sie lernen Deutsch?", "Lernen Sie Deutsch?"],
+        "answer": 2,
+        "why": "Start with lernen itself. German uses no extra word for \"are\" or \"do\" here."
+      }
+    },
+    "dialogue": {
+      "scene": "Emma is a visitor and talks to Herr Becker in the street.",
+      "lines": [
+        { "who": "Emma", "text": "Entschuldigung, sprechen Sie Englisch?", "translation": "Excuse me, do you speak English?" },
+        { "who": "Herr Becker", "text": "Nein, leider nicht. Sprechen Sie Deutsch?", "translation": "No, unfortunately not. Do you speak German?" },
+        { "who": "Emma", "text": "Ja, ein bisschen. Ich lerne Deutsch.", "translation": "Yes, a little. I'm learning German." },
+        { "who": "Herr Becker", "text": "Sehr gut! Verstehen Sie mich?", "translation": "Very good! Do you understand me?" },
+        { "who": "Emma", "text": "Ja, ich verstehe Sie gut.", "translation": "Yes, I understand you well." }
+      ],
+      "check": {
+        "q": "Why do Emma and Herr Becker go on in German?",
+        "options": ["He doesn't speak English", "She doesn't speak English", "He is learning German"],
+        "answer": 0,
+        "why": "He answers Nein, leider nicht to Sprechen Sie Englisch? Emma is the one who is learning German."
+      }
+    },
+    "build": [
+      { "en": "Are you learning German too? (polite)", "tiles": ["Lernen", "Sie", "auch", "Deutsch?"] },
+      { "en": "Do you speak a little English? (polite)", "tiles": ["Sprechen", "Sie", "ein bisschen", "Englisch?"] }
+    ],
+    "test": [
+      {
+        "q": "Turn this into a question: \"Du bist neu hier.\"",
+        "options": ["Tust du neu hier?", "Bist du neu hier?", "Neu du bist hier?"],
+        "answer": 1,
+        "why": "The verb bist moves to the front, and du follows it. Nothing else changes."
+      },
+      {
+        "q": "Someone asks: \"Verstehen Sie Deutsch?\" You do. What do you answer?",
+        "options": ["Ja, verstehen Sie Deutsch.", "Nein, ich verstehe Deutsch.", "Ja, bin ich Deutsch.", "Ja, ich verstehe Deutsch."],
+        "answer": 3,
+        "why": "In the answer the person comes first and the verb second: ich verstehe."
+      }
+    ],
+    "culture": "German has a third answer, doch. It means \"yes, I do\" when the question has a \"not\" in it. If someone asks \"Don't you speak German?\" and you do, say Doch!"
+  },
+  {
+    "slug": "numbers-and-ordering",
+    "title": "Order food and count in German",
+    "goal": "Order food and drinks, say how many you want and ask for the bill.",
+    "description": "Order a coffee, a salad or a water in German, count your drinks and ask for the bill. Learn why ein turns into einen, with audio and a café scene.",
+    "intro": "One sentence starter, ich möchte, gets you food and drink anywhere. Add a number and you can order for the whole table: eins, zwei, drei, vier, fünf (one to five). There is one small change to watch, and it happens with der words only.",
+    "words": ["moechten", "ein-eine", "der-kaffee", "das-wasser", "der-salat", "zwei", "drei", "zahlen-bitte"],
+    "grammar": {
+      "title": "ein becomes einen",
+      "body": [
+        "\"A\" is ein for der and das words, and eine for die words: ein Kaffee, ein Wasser, eine Tasche.",
+        "When you want, have or buy something, that thing receives the action. In this role, der words change: ein becomes einen. So it is der Kaffee, but Ich möchte einen Kaffee. Grammar books call this role the accusative.",
+        "Only der words change. Die and das words stay as they are. English \"a\" makes no such change, so beginners often forget the ending and say \"Ich möchte ein Kaffee\"."
+      ],
+      "pattern": "Ich möchte + einen (der) / eine (die) / ein (das)",
+      "examples": [
+        { "text": "Ich möchte einen Kaffee.", "translation": "I would like a coffee. (der Kaffee)" },
+        { "text": "Ich möchte ein Wasser.", "translation": "I would like a water. (das Wasser)" },
+        { "text": "Ich möchte eine Tasche.", "translation": "I would like a bag. (die Tasche)" }
+      ],
+      "tip": "Only der words get the extra -en: der Kaffee, einen Kaffee.",
+      "check": {
+        "q": "Tee (tea) is a der word. Which sentence is correct?",
+        "options": ["Ich möchte ein Tee.", "Ich möchte eine Tee.", "Ich möchte einen Tee."],
+        "answer": 2,
+        "why": "Tee is a der word and it is the thing you want, so ein becomes einen."
+      }
+    },
+    "dialogue": {
+      "scene": "Anna orders lunch for herself and a friend, and pays later.",
+      "lines": [
+        { "who": "Waiter", "text": "Hallo! Was möchten Sie?", "translation": "Hello! What would you like?" },
+        { "who": "Anna", "text": "Ich möchte einen Salat und eine Pizza, bitte.", "translation": "I'd like a salad and a pizza, please." },
+        { "who": "Waiter", "text": "Gern. Möchten Sie auch ein Wasser?", "translation": "Certainly. Would you like a water too?" },
+        { "who": "Anna", "text": "Ja, zwei Wasser und zwei Kaffee, bitte.", "translation": "Yes, two waters and two coffees, please." },
+        { "who": "Waiter", "text": "Kommt sofort!", "translation": "Coming right up!" },
+        { "who": "Anna", "text": "Entschuldigung! Zahlen, bitte!", "translation": "Excuse me! The bill, please!" }
+      ],
+      "check": {
+        "q": "Why does Anna say einen Salat but eine Pizza?",
+        "options": ["Salat is a der word, Pizza is a die word", "She wants more than one salad", "The salad is bigger than the pizza"],
+        "answer": 0,
+        "why": "Der Salat changes to einen Salat. Die Pizza keeps eine, because only der words change."
+      }
+    },
+    "build": [
+      { "en": "I would like a coffee, please.", "tiles": ["Ich", "möchte", "einen", "Kaffee,", "bitte."] },
+      { "en": "I would like a salad and a water.", "tiles": ["Ich möchte", "einen", "Salat", "und", "ein", "Wasser."] }
+    ],
+    "test": [
+      {
+        "q": "Which sentence has a mistake?",
+        "options": ["Ich möchte ein Wasser.", "Ich möchte ein Salat.", "Ich möchte einen Kaffee.", "Ich möchte eine Tasche."],
+        "answer": 1,
+        "why": "It is der Salat, so it must be einen Salat. Wasser is a das word and keeps ein."
+      },
+      {
+        "q": "You and two friends each want a coffee. What do you say?",
+        "options": ["Zwei Kaffee, bitte.", "Drei Wasser, bitte.", "Einen Kaffee, bitte.", "Drei Kaffee, bitte."],
+        "answer": 3,
+        "why": "You plus two friends makes three. In an order, Kaffee stays the same after a number."
+      }
+    ],
+    "culture": "If you order just Wasser in a restaurant, you may well get sparkling water. Ask for stilles Wasser if you want it without bubbles. When you pay, you can say the total you want to give, with the tip already in it."
+  },
+  {
+    "slug": "family",
+    "title": "Talk about your family in German",
+    "goal": "Say who is in your family and ask others about theirs.",
+    "description": "Learn the German words for mother, father, brother, sister and child, and use haben to say who has what. With audio, a family photo chat and a test.",
+    "intro": "Family is a favourite topic when you get to know someone. With one verb, haben, you can say that you have a brother, a child or a dog. You also learn \"my\": mein for der and das words, meine for die words, as in mein Bruder and meine Schwester.",
+    "words": ["haben", "der-bruder", "die-schwester", "das-kind", "mein-meine", "die-mutter", "der-vater", "der-hund"],
+    "grammar": {
+      "title": "haben: to have",
+      "body": [
+        "Haben means \"to have\". It changes with the person: ich habe, du hast, er hat (he has), sie hat (she has). With the polite Sie it is haben.",
+        "Look at du hast and er hat: the b disappears. Beginners often keep it and say \"du habst\". Think of English \"has\", which lost its v from \"have\" in the same way.",
+        "What you have is the thing that receives the action, so der words take einen, just like when you order: Ich habe einen Bruder."
+      ],
+      "pattern": "ich habe / du hast / er, sie hat / Sie haben",
+      "examples": [
+        { "text": "Ich habe eine Schwester.", "translation": "I have a sister." },
+        { "text": "Hast du ein Kind?", "translation": "Do you have a child?" },
+        { "text": "Lena hat einen Bruder.", "translation": "Lena has a brother." }
+      ],
+      "tip": "Ich habe keeps the b. Hast and hat are short, like English \"has\".",
+      "check": {
+        "q": "You tell a friend: \"You have a sister.\" Which sentence is correct?",
+        "options": ["Du habst eine Schwester.", "Du hast eine Schwester.", "Du habe eine Schwester."],
+        "answer": 1,
+        "why": "With du, haben loses its b: du hast. Habe goes with ich."
+      }
+    },
+    "dialogue": {
+      "scene": "Lukas looks at a photo on Nele's phone.",
+      "lines": [
+        { "who": "Lukas", "text": "Wer ist das?", "translation": "Who is that?" },
+        { "who": "Nele", "text": "Das ist mein Bruder Ben. Er hat ein Kind.", "translation": "That's my brother Ben. He has a child." },
+        { "who": "Lukas", "text": "Schön! Und ist das deine Schwester?", "translation": "Lovely! And is that your sister?" },
+        { "who": "Nele", "text": "Nein, das ist meine Mutter! Hast du eine Schwester?", "translation": "No, that's my mother! Do you have a sister?" },
+        { "who": "Lukas", "text": "Ja, ich habe eine Schwester und einen Bruder.", "translation": "Yes, I have a sister and a brother." }
+      ],
+      "check": {
+        "q": "Who has a child?",
+        "options": ["Lukas", "Nele", "Ben"],
+        "answer": 2,
+        "why": "Nele says about her brother Ben: Er hat ein Kind."
+      }
+    },
+    "build": [
+      { "en": "My sister has a child.", "tiles": ["Meine", "Schwester", "hat", "ein", "Kind."] },
+      { "en": "Do you have a brother? (to a friend)", "tiles": ["Hast", "du", "einen", "Bruder?"] }
+    ],
+    "test": [
+      {
+        "q": "Which word is missing? \"Mein Vater ___ einen Hund.\"",
+        "options": ["hat", "habe", "hast", "haben"],
+        "answer": 0,
+        "why": "Mein Vater is one person you talk about, like \"he\", so the form is hat."
+      },
+      {
+        "q": "A friend asks: \"Hast du einen Hund?\" You have one. What do you answer?",
+        "options": ["Ja, ich hast einen Hund.", "Ja, ich habe ein Hund.", "Ja, ich habe einen Hund.", "Ja, ich bin einen Hund."],
+        "answer": 2,
+        "why": "Ich goes with habe, and Hund is a der word, so ein becomes einen."
+      }
+    ],
+    "culture": "To ask about brothers and sisters together, Germans use one word: Hast du Geschwister? It covers both, like \"siblings\", but it is an everyday word."
+  },
+  {
+    "slug": "daily-activities",
+    "title": "German verbs for everyday activities",
+    "goal": "Say what you, a friend or someone else is doing right now.",
+    "description": "Cook, drink, play, listen: learn everyday German verbs and the three endings -e, -st and -t that work for most of them. Audio and practice included.",
+    "intro": "What are you doing right now? To answer, you need verbs, the words for actions. Most German verbs follow one pattern, so when you know three endings, you can use hundreds of them.",
+    "words": ["kochen", "trinken", "machen", "spielen", "hoeren", "die-musik", "gerade", "der-fussball"],
+    "grammar": {
+      "title": "Three endings: -e, -st, -t",
+      "body": [
+        "In a dictionary, verbs end in -en: kochen, trinken, spielen. Take away the -en, and you have the part that stays the same: koch-, trink-, spiel-.",
+        "Then add an ending for the person. Ich takes -e: ich koche. Du takes -st: du kochst. One other person (he, she or a name) takes -t: Ben kocht.",
+        "German has no special form for \"I am cooking\". Ich koche means both \"I cook\" and \"I'm cooking\". English speakers often add a word for \"am\" and say \"Ich bin kochen\". Leave it out. If you want to stress \"right now\", add gerade."
+      ],
+      "pattern": "ich koch-e / du koch-st / Ben koch-t",
+      "examples": [
+        { "text": "Ich trinke Kaffee.", "translation": "I drink coffee. / I'm drinking coffee." },
+        { "text": "Du kochst gut.", "translation": "You cook well." },
+        { "text": "Mia macht Kaffee.", "translation": "Mia is making coffee." }
+      ],
+      "tip": "Say it like a rhythm: ich -e, du -st, er -t.",
+      "check": {
+        "q": "How do you say \"I'm cooking\"?",
+        "options": ["Ich koche.", "Ich bin koche.", "Ich kocht."],
+        "answer": 0,
+        "why": "Ich takes the ending -e, and there is no extra word for \"am\"."
+      }
+    },
+    "dialogue": {
+      "scene": "Jan calls his friend Mia on a Sunday.",
+      "lines": [
+        { "who": "Jan", "text": "Hallo Mia! Was machst du gerade?", "translation": "Hi Mia! What are you doing right now?" },
+        { "who": "Mia", "text": "Ich koche und höre Musik. Und du?", "translation": "I'm cooking and listening to music. And you?" },
+        { "who": "Jan", "text": "Ich trinke Kaffee. Kocht Ben auch?", "translation": "I'm drinking coffee. Is Ben cooking too?" },
+        { "who": "Mia", "text": "Nein, Ben spielt gerade Fußball.", "translation": "No, Ben is playing soccer right now." },
+        { "who": "Jan", "text": "Spielst du auch Fußball?", "translation": "Do you play soccer too?" },
+        { "who": "Mia", "text": "Ja, aber nicht gut!", "translation": "Yes, but not well!" }
+      ],
+      "check": {
+        "q": "What is Ben doing?",
+        "options": ["He is cooking", "He is playing soccer", "He is listening to music"],
+        "answer": 1,
+        "why": "Mia says Ben spielt gerade Fußball. She is the one who cooks and listens to music."
+      }
+    },
+    "build": [
+      { "en": "I'm listening to music right now.", "tiles": ["Ich", "höre", "gerade", "Musik."] },
+      { "en": "Ben is cooking and you are drinking coffee. (to a friend)", "tiles": ["Ben", "kocht", "und", "du", "trinkst", "Kaffee."] }
+    ],
+    "test": [
+      {
+        "q": "Which word is missing? \"Mia ___ Musik.\"",
+        "options": ["höre", "hörst", "hört", "hören"],
+        "answer": 2,
+        "why": "Mia is one other person, so the ending is -t."
+      },
+      {
+        "q": "Kaufen means \"to buy\". You ask a friend: \"What are you buying?\"",
+        "options": ["Was kaufst du?", "Was kauft du?", "Was bist du kaufen?", "Was kaufe du?"],
+        "answer": 0,
+        "why": "Take away -en and add -st for du: kaufst. The pattern works for new verbs too."
+      }
+    ],
+    "culture": "Most shops in Germany are closed on Sundays, so many people do their food shopping on Saturday. Sunday is also a day to keep noise down at home: drilling and mowing the lawn are generally not allowed."
+  },
+  {
+    "slug": "where-are-you-from",
+    "title": "Say where you're from in German",
+    "goal": "Ask where someone comes from and lives, and answer the same questions.",
+    "description": "Answer Woher kommst du? and Wo wohnst du? in German. Learn when to use aus and when to use in, then listen to two travellers talking on a train.",
+    "intro": "\"Where are you from?\" and \"Where do you live?\" come up in almost every first conversation. English uses \"where\" for both. German has two question words, and each one has a partner for the answer.",
+    "words": ["woher", "aus", "wo", "in", "kommen", "wohnen", "die-stadt", "deutschland"],
+    "grammar": {
+      "title": "woher and aus, wo and in",
+      "body": [
+        "Woher asks where someone is from. The answer uses aus, \"from\": Woher kommst du? Ich komme aus England. German normally says \"I come from\".",
+        "Wo asks where someone or something is. The answer for a city or country uses in: Wo wohnst du? Ich wohne in Berlin.",
+        "In English, \"from\" can stand at the end: \"Where are you from?\" Beginners copy this and say \"Wo bist du aus?\" That doesn't work in German. The \"from\" is already inside woher."
+      ],
+      "pattern": "woher? aus + place / wo? in + place",
+      "examples": [
+        { "text": "Woher kommst du?", "translation": "Where are you from?" },
+        { "text": "Ich komme aus England.", "translation": "I'm from England." },
+        { "text": "Wo wohnst du? In Berlin?", "translation": "Where do you live? In Berlin?" }
+      ],
+      "tip": "Woher is longer because it has a journey in it: from there to here. Wo stays in one place.",
+      "check": {
+        "q": "You want to know which country a new friend is from. What do you ask?",
+        "options": ["Wo bist du aus?", "Wo wohnst du?", "Woher kommst du?"],
+        "answer": 2,
+        "why": "Woher already means \"from where\". Wo wohnst du? asks where your friend lives now."
+      }
+    },
+    "dialogue": {
+      "scene": "Sofia and Paul start talking on a train.",
+      "lines": [
+        { "who": "Paul", "text": "Woher kommst du, Sofia?", "translation": "Where are you from, Sofia?" },
+        { "who": "Sofia", "text": "Ich komme aus Italien. Und du?", "translation": "I'm from Italy. And you?" },
+        { "who": "Paul", "text": "Ich komme aus Deutschland, aus Köln.", "translation": "I'm from Germany, from Cologne." },
+        { "who": "Sofia", "text": "Wohnst du in Köln?", "translation": "Do you live in Cologne?" },
+        { "who": "Paul", "text": "Nein, ich wohne in Leipzig. Die Stadt ist schön!", "translation": "No, I live in Leipzig. The city is beautiful!" },
+        { "who": "Sofia", "text": "Ja! Ich wohne auch in Leipzig!", "translation": "Yes! I live in Leipzig too!" }
+      ],
+      "check": {
+        "q": "What do we learn about Paul?",
+        "options": ["He comes from Leipzig and lives in Cologne", "He comes from Cologne and lives in Leipzig", "He comes from Italy and lives in Leipzig"],
+        "answer": 1,
+        "why": "Aus Köln tells you where he is from, in Leipzig tells you where he lives."
+      }
+    },
+    "build": [
+      { "en": "I'm from Germany.", "tiles": ["Ich", "komme", "aus", "Deutschland."] },
+      { "en": "Where do you live in Germany? (to a friend)", "tiles": ["Wo", "wohnst", "du", "in", "Deutschland?"] }
+    ],
+    "test": [
+      {
+        "q": "Someone asks: \"Wo wohnst du?\" Which answer fits?",
+        "options": ["Ich wohne in Hamburg.", "Ich komme aus Hamburg.", "Ich wohne aus Hamburg."],
+        "answer": 0,
+        "why": "Wo asks about the place where you live, so the answer uses wohne and in."
+      },
+      {
+        "q": "The answer is \"Aus Italien.\" What was the question?",
+        "options": ["Wo wohnst du?", "Wie heißt du?", "Bist du neu hier?", "Woher kommst du?"],
+        "answer": 3,
+        "why": "Aus is the partner of woher. After wo you would expect in."
+      }
+    ],
+    "culture": "German is an official language in Germany, Austria, Switzerland and a few other countries. A few country names need a word for \"the\", so people say aus der Schweiz (from Switzerland) and aus den USA (from the USA)."
+  },
+  {
+    "slug": "days-and-time",
+    "title": "Days and time: make plans in German",
+    "goal": "Say what you do today, tomorrow or on Monday, and agree on a time.",
+    "description": "Make plans in German with heute, morgen, am Montag and um acht Uhr. Learn why the verb always comes second, and arrange a trip to the cinema.",
+    "intro": "To make a plan you need a day and a time. Germans often put that information at the start of the sentence, and then something surprising happens to the word order. One simple rule explains it.",
+    "words": ["heute", "morgen", "arbeiten", "der-montag", "um-wie-viel-uhr", "acht", "das-kino", "gehen"],
+    "grammar": {
+      "title": "After a time word, the verb comes second",
+      "body": [
+        "In a German statement, the verb is in second place. You can start with the person: Ich arbeite heute. You can also start with the time: Heute arbeite ich. The verb stays second, so the person moves behind it.",
+        "English says \"Today I work\", and beginners copy that order: \"Heute ich arbeite\". To a German ear this is a clear mistake. Say the time, then the verb, then the person.",
+        "Use am with days and um with clock times: am Montag (on Monday), um acht Uhr (at eight o'clock). Am Montag counts as one place, even though it is two words. Another small thing: arbeiten adds an e to be easier to say, as in du arbeitest and Lena arbeitet."
+      ],
+      "pattern": "time + verb + person + rest",
+      "examples": [
+        { "text": "Heute arbeite ich.", "translation": "Today I'm working." },
+        { "text": "Morgen arbeitet Lena.", "translation": "Tomorrow Lena is working." },
+        { "text": "Am Montag arbeite ich nicht.", "translation": "On Monday I'm not working." }
+      ],
+      "tip": "The verb has a reserved seat: number two. Everyone else moves around it.",
+      "check": {
+        "q": "How do you say \"Tomorrow Lena is cooking\"?",
+        "options": ["Morgen Lena kocht.", "Morgen kocht Lena.", "Morgen Lena ist kochen."],
+        "answer": 1,
+        "why": "Morgen takes the first place, so the verb kocht comes next and Lena follows."
+      }
+    },
+    "dialogue": {
+      "scene": "Felix and Nora are friends and talk about their plans.",
+      "lines": [
+        { "who": "Felix", "text": "Arbeitest du heute, Nora?", "translation": "Are you working today, Nora?" },
+        { "who": "Nora", "text": "Ja, aber morgen gehe ich ins Kino.", "translation": "Yes, but tomorrow I'm going to the cinema." },
+        { "who": "Felix", "text": "Schön! Um wie viel Uhr?", "translation": "Nice! At what time?" },
+        { "who": "Nora", "text": "Um acht Uhr. Kommst du auch?", "translation": "At eight o'clock. Are you coming too?" },
+        { "who": "Felix", "text": "Ja, gern! Morgen arbeite ich nicht.", "translation": "Yes, I'd love to! I'm not working tomorrow." },
+        { "who": "Nora", "text": "Super! Bis morgen!", "translation": "Great! See you tomorrow!" }
+      ],
+      "check": {
+        "q": "What is the plan?",
+        "options": ["Cinema today at eight", "Work tomorrow at eight", "Cinema tomorrow at eight"],
+        "answer": 2,
+        "why": "Nora says morgen gehe ich ins Kino, and the time is um acht Uhr."
+      }
+    },
+    "build": [
+      { "en": "On Monday I'm working in Berlin.", "tiles": ["Am Montag", "arbeite", "ich", "in", "Berlin."] },
+      { "en": "Today I'm going to the cinema at eight.", "tiles": ["Heute", "gehe", "ich", "um acht", "ins Kino."] }
+    ],
+    "test": [
+      {
+        "q": "How do you say \"Today I'm playing soccer\"?",
+        "options": ["Heute spiele ich Fußball.", "Heute ich spiele Fußball.", "Heute ich Fußball spiele."],
+        "answer": 0,
+        "why": "Heute is in first place, so the verb spiele must be second and ich comes after it."
+      },
+      {
+        "q": "Which words are missing? \"Ich komme ___ Montag ___ acht Uhr.\"",
+        "options": ["um … am", "in … um", "am … in", "am … um"],
+        "answer": 3,
+        "why": "Days go with am and clock times go with um."
+      }
+    ],
+    "culture": "Be careful with halb, \"half\". Halb acht is 7:30, not 8:30, because Germans think of it as halfway to eight. Timetables and cinema programmes use the 24-hour clock, so eight in the evening is 20 Uhr."
+  },
+  {
+    "slug": "likes-and-dislikes",
+    "title": "Say what you like to do in German",
+    "goal": "Say what you like and don't like doing, and ask a friend the same.",
+    "description": "Talk about hobbies and food in German with one small word: gern. Learn where it goes, how to say you don't like something, and chat about free time.",
+    "intro": "Do you like reading, swimming or dancing? In English you need the verb \"like\". In German you say what you do and add one small word, gern. It is quick to learn, and Germans use it all the time.",
+    "words": ["gern", "lesen", "tanzen", "nicht", "schwimmen", "essen", "die-pizza", "sehr"],
+    "grammar": {
+      "title": "Verb + gern: I like doing it",
+      "body": [
+        "Gern means something like \"gladly\". Put it after the verb to say you like an activity: Ich lese means \"I read\", and Ich lese gern means \"I like reading\". If you name a thing, it usually comes after gern: Ich esse gern Pizza.",
+        "To say you don't like doing something, put nicht in front of gern: Ich tanze nicht gern. In a question the person comes between the verb and gern: Tanzt du gern? (Tanzen has a z before the ending, so du adds only -t: du tanzt.)",
+        "Gern is not a verb, so it can't do the work of \"like\" alone. Beginners say \"Ich gern Pizza\", but the action is missing. Ask yourself what you do with the pizza. You eat it: Ich esse gern Pizza."
+      ],
+      "pattern": "person + verb + (nicht) gern + thing",
+      "examples": [
+        { "text": "Ich lese gern.", "translation": "I like reading." },
+        { "text": "Tanzt du gern?", "translation": "Do you like dancing?" },
+        { "text": "Ich tanze nicht gern.", "translation": "I don't like dancing." }
+      ],
+      "tip": "First say what you do, then add gern: ich lese, ich lese gern.",
+      "check": {
+        "q": "How do you say \"I like drinking coffee\"?",
+        "options": ["Ich gern Kaffee.", "Ich bin gern Kaffee.", "Ich trinke gern Kaffee."],
+        "answer": 2,
+        "why": "You need the action, trinke, and gern comes after it."
+      }
+    },
+    "dialogue": {
+      "scene": "Max and Clara are new friends and talk about their free time.",
+      "lines": [
+        { "who": "Max", "text": "Clara, was machst du gern?", "translation": "Clara, what do you like doing?" },
+        { "who": "Clara", "text": "Ich lese gern und ich schwimme sehr gern.", "translation": "I like reading, and I really like swimming." },
+        { "who": "Max", "text": "Tanzt du auch gern?", "translation": "Do you like dancing too?" },
+        { "who": "Clara", "text": "Nein, ich tanze nicht gern. Und du?", "translation": "No, I don't like dancing. And you?" },
+        { "who": "Max", "text": "Ich auch nicht. Aber ich esse gern Pizza!", "translation": "Me neither. But I like eating pizza!" },
+        { "who": "Clara", "text": "Ich auch!", "translation": "Me too!" }
+      ],
+      "check": {
+        "q": "What do Max and Clara both dislike?",
+        "options": ["Dancing", "Reading", "Eating pizza"],
+        "answer": 0,
+        "why": "Clara says ich tanze nicht gern, and Max agrees with ich auch nicht, \"me neither\"."
+      }
+    },
+    "build": [
+      { "en": "I like listening to music.", "tiles": ["Ich", "höre", "gern", "Musik."] },
+      { "en": "Do you like playing soccer? (to a friend)", "tiles": ["Spielst", "du", "gern", "Fußball?"] }
+    ],
+    "test": [
+      {
+        "q": "How do you say \"I don't like cooking\"?",
+        "options": ["Ich nicht gern koche.", "Ich koche nicht gern.", "Ich bin nicht gern kochen."],
+        "answer": 1,
+        "why": "The verb koche stays in second place, and nicht stands in front of gern."
+      },
+      {
+        "q": "A friend asks: \"Schwimmst du gern?\" You love it. What do you answer?",
+        "options": ["Nein, nicht gern.", "Ja, ich bin gern.", "Ja, sehr gern!"],
+        "answer": 2,
+        "why": "Sehr makes gern stronger. In a short answer you can leave out the verb."
+      }
+    ],
+    "culture": "Gern is also a polite answer. If someone offers you a coffee, Ja, gern means \"Yes, I'd love one\". And when someone thanks you, you can say Gern geschehen, \"you're welcome\"."
+  }
+]

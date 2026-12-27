@@ -24,6 +24,8 @@ export interface ContentSource {
   /** One page of a topic's or level's words, most useful first, without the details. */
   listCards(lang: string, scope: Scope, limit: number, offset: number): Promise<ListCard[]>;
   cardsByIds(lang: string, ids: string[]): Promise<Card[]>;
+  /** The words with these keys that exist and aren't hidden, in the order asked for. */
+  cardsByKeys(lang: string, keys: string[]): Promise<Card[]>;
   newCards(lang: string, scope: Scope, excludeIds: string[], limit: number): Promise<Card[]>;
   randomCards(lang: string, scope: Scope, limit: number): Promise<Card[]>;
   randomQuestions(

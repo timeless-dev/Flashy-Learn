@@ -1,0 +1,105 @@
+// The questions of a lesson, made from its words and its written questions.
+
+import type { Card } from "../types";
+import { sameAnswer, sample, shuffle } from "../utils.ts";
+import type { Lesson, LessonQuestion, SentenceBuild } from "./types";
+
+export type WordQuestion = "meaning" | "reverse" | "listening";
+
+export interface ChoiceOption {
+  text: string;
+  roman?: string | null;
+  /** Shown once answered: what the option means, or how it's written. */
+  after?: string;
+}
+
+export interface ChoiceExercise {
+  kind: "choice";
+  id: string;
+  type: WordQuestion | "written";
+  /** The word it asks about. */
+  card?: Card;
+  q?: string;
+  options: ChoiceOption[];
+  answer: number;
+  why?: string;
+}
+
+export interface BuildExercise {
+  kind: "build";
+  id: string;
+  build: SentenceBuild;
+  /** The tiles as shown, by their place in the sentence. */
+  order: number[];
+}
+
+export type Exercise = ChoiceExercise | BuildExercise;
+
+const sound = (c: Card) => (c.pronunciation ?? c.term).replace(/[\s[\]]/g, "");
+
+/** A multiple-choice question about a word, or null when there aren't enough other words to choose from. */
+export function wordExercise(card: Card, pool: Card[], type: WordQuestion, id = `${type}-${card.id}`): ChoiceExercise | null {
+  const wrong: Card[] = [];
+  for (const c of shuffle(pool)) {
+    if (wrong.length === 3) break;
+    if (c.id === card.id || sameAnswer(c, card) || (type === "listening" && sound(c) === sound(card))) continue;
+    wrong.push(c);
+  }
+  if (wrong.length < 2) return null;
+  const options = shuffle([card, ...wrong]);
+  return {
+    kind: "choice",
+    id,
+    type,
+    card,
+    options: options.map((c) => (type === "reverse" ? { text: c.term, roman: c.romanization, after: c.meaning } : { text: c.meaning, after: c.term })),
+    answer: options.indexOf(card),
+  };
+}
+
+export function writtenExercise(q: LessonQuestion, id: string): ChoiceExercise {
+  const order = shuffle(q.options.map((_, i) => i));
+  return { kind: "choice", id, type: "written", q: q.q, options: order.map((i) => ({ text: q.options[i] })), answer: order.indexOf(q.answer), why: q.why };
+}
+
+export function buildExercise(build: SentenceBuild, id: string): BuildExercise {
+  const inOrder = build.tiles.map((_, i) => i);
+  // Never hand out the finished sentence.
+  let order = shuffle(inOrder);
+  for (let i = 0; i < 20 && isRightOrder(build, order); i++) order = shuffle(inOrder);
+  return { kind: "build", id, build, order };
+}
+
+/** True when these tiles, by their place in the sentence, make a right sentence. */
+export function isRightOrder(build: SentenceBuild, picked: number[]): boolean {
+  const made = picked.map((i) => build.tiles[i]).join("|");
+  return [build.tiles, ...(build.also ?? [])].some((s) => s.join("|") === made);
+}
+
+const ROUND: WordQuestion[] = ["meaning", "listening", "reverse"];
+
+function wordRound(cards: Card[], pool: Card[], count: number, id: string): ChoiceExercise[] {
+  const out: ChoiceExercise[] = [];
+  for (const card of sample(cards, cards.length)) {
+    if (out.length === count) break;
+    const type = ROUND[out.length % ROUND.length];
+    const e = wordExercise(card, pool, type, `${id}-${out.length}`);
+    if (e) out.push(e);
+  }
+  return out;
+}
+
+/** Quick questions right after the first words. */
+export const practiceRound = (cards: Card[]) => wordRound(cards, cards, 3, "practice");
+
+/** The test at the end of a lesson: 5 words, 2 written questions, 1 sentence. */
+export function lessonTest(lesson: Lesson, cards: Card[]): Exercise[] {
+  return [...wordRound(cards, cards, 5, "word"), ...lesson.test.map((q, i) => writtenExercise(q, `written-${i}`)), buildExercise(lesson.build[1], "build")];
+}
+
+/** 10 questions about several lessons: 6 words, 2 written questions, 2 sentences. */
+export function checkpointTest(lessons: Lesson[], cards: Card[]): Exercise[] {
+  const written = sample(lessons.flatMap((l) => l.test), 2);
+  const builds = sample(lessons.flatMap((l) => l.build), 2);
+  return [...wordRound(cards, cards, 6, "word"), ...written.map((q, i) => writtenExercise(q, `written-${i}`)), ...builds.map((b, i) => buildExercise(b, `build-${i}`))];
+}

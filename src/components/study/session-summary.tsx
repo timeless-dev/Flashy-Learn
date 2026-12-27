@@ -3,6 +3,7 @@
 import { ArrowRight, Clock, Repeat, Sparkles, Target, Zap } from "lucide-react";
 import { motion } from "motion/react";
 import Link from "next/link";
+import type { LessonLinks } from "@/lib/lessons/links";
 import { useActivity } from "@/lib/progress/hooks";
 import { items, today } from "@/lib/progress/stats";
 import type { RatingValue } from "@/lib/progress/types";
@@ -12,6 +13,7 @@ import { useNow } from "@/lib/use-now";
 import { formatDuration, scopeQuery } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
 import { Magpie } from "../art/illustrations";
+import { LessonThatHelps } from "../lessons/lesson-link";
 import { StatTile } from "../session-ui";
 import { buttonVariants } from "../ui/button";
 import { Ring } from "../ui/primitives";
@@ -36,6 +38,8 @@ export function SessionSummary({
   durationMs,
   dailyGoal,
   scope,
+  lessons,
+  lessonTest,
   onContinue,
   exitHref,
 }: {
@@ -44,6 +48,9 @@ export function SessionSummary({
   durationMs: number;
   dailyGoal: number;
   scope: { topic?: string | null; level?: string | null };
+  lessons: LessonLinks;
+  /** Set when these words were missed in a lesson's test: the way back to it. */
+  lessonTest: string | null;
   onContinue: () => void;
   exitHref: string;
 }) {
@@ -118,14 +125,21 @@ export function SessionSummary({
         </div>
       )}
 
+      {!lessonTest && <LessonThatHelps cards={struggled} links={lessons} />}
+
       <div className="mt-8 grid gap-2 sm:grid-cols-2">
+        {lessonTest && (
+          <Link href={lessonTest} className={buttonVariants({ size: "xl", className: "sm:col-span-2" })}>
+            Back to the lesson test <ArrowRight className="size-4" />
+          </Link>
+        )}
         <Link href={`/${lang}/quiz${scopeQuery({ ids, type: "mixed" })}`} className={buttonVariants({ size: "lg", variant: "secondary" })}>
           Quiz these words <ArrowRight className="size-4" />
         </Link>
-        <button type="button" onClick={onContinue} className={buttonVariants({ size: "lg" })}>
+        <button type="button" onClick={onContinue} className={buttonVariants({ size: "lg", variant: lessonTest ? "outline" : "primary" })}>
           Keep going
         </button>
-        <Link href={exitHref} className={buttonVariants({ size: "lg", variant: "ghost", className: "sm:col-span-2" })}>
+        <Link href={lessonTest ? `/${lang}/lessons` : exitHref} className={buttonVariants({ size: "lg", variant: "ghost", className: "sm:col-span-2" })}>
           Done for now
         </Link>
       </div>

@@ -8,6 +8,7 @@ import { WordList } from "@/components/deck/word-list";
 import { SectionHeader } from "@/components/ui/primitives";
 import { color } from "@/lib/colors";
 import { getDeckCards, getLanguage, getLevels, getTopic, getTopics } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
 export async function generateStaticParams({ params }: { params: { lang: string } }) {
   const topics = await getTopics(params.lang);
@@ -16,8 +17,13 @@ export async function generateStaticParams({ params }: { params: { lang: string 
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/topics/[slug]">): Promise<Metadata> {
   const { lang, slug } = await params;
-  const topic = await getTopic(lang, slug);
-  return { title: topic ? `${topic.name} vocabulary` : "Topic" };
+  const [language, topic] = await Promise.all([getLanguage(lang), getTopic(lang, slug)]);
+  if (!language || !topic) return { title: "Topic" };
+  return pageMeta({
+    title: `${topic.name} in ${language.name}: ${topic.card_count} words with audio`,
+    description: `${language.name} ${topic.name.toLowerCase()} vocabulary: ${topic.card_count} words and phrases with audio, English meanings and example sentences. Practise them with free flashcards and quizzes.`,
+    path: `/${lang}/topics/${slug}`,
+  });
 }
 
 export default function TopicPage({ params }: PageProps<"/[lang]/topics/[slug]">) {

@@ -6,6 +6,7 @@ import type {
   ActivityDelta,
   DailyActivity,
   ProgressStore,
+  QuizAttempt,
   ReviewLogEntry,
   SrsRecord,
 } from "./types";
@@ -19,6 +20,7 @@ function fail(what: string, error: { message: string } | null) {
 export function createRemoteStore(db: SupabaseClient, userId: string): ProgressStore & {
   upsertStates(recs: SrsRecord[]): Promise<void>;
   insertLogs(logs: ReviewLogEntry[]): Promise<void>;
+  insertQuizzes(attempts: QuizAttempt[]): Promise<void>;
 } {
   const store = {
     kind: "remote" as const,
@@ -130,6 +132,25 @@ export function createRemoteStore(db: SupabaseClient, userId: string): ProgressS
     async recordQuiz(attempt) {
       const { error } = await db.from("quiz_attempts").insert({ ...attempt, user_id: userId });
       fail("save quiz", error);
+    },
+
+    async insertQuizzes(attempts: QuizAttempt[]) {
+      if (!attempts.length) return;
+      const { error } = await db.from("quiz_attempts").insert(attempts.map((a) => ({ ...a, user_id: userId })));
+      fail("sync lessons", error);
+    },
+
+    async loadLessonAttempts(lang: string) {
+      const { data, error } = await db
+        .from("quiz_attempts")
+        .select("mode, total, correct")
+        .eq("user_id", userId)
+        .eq("language_code", lang)
+        .or("mode.like.lesson:*,mode.like.checkpoint:*")
+        .order("correct", { ascending: false }) // past the row limit, the best ones matter
+        .limit(PAGE);
+      fail("load lessons", error);
+      return data ?? [];
     },
 
     async loadSettings() {

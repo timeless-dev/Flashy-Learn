@@ -1,0 +1,647 @@
+[
+  {
+    "slug": "say-hello",
+    "title": "Say hello, thank you and goodbye",
+    "goal": "Greet someone politely, thank them and say goodbye the right way.",
+    "description": "Learn how to say hello, thank you, yes, no and goodbye in Korean, with audio, romanization, a short conversation and a quick test. Free for beginners.",
+    "intro": "Koreans greet each other with a small bow and one all-purpose word: 안녕하세요. In this lesson you learn it, plus how to thank, apologise and answer yes or no. You also meet a Korean surprise: there are two different goodbyes, and which one you use depends on who is leaving.",
+    "words": ["annyeonghaseyo", "ne", "aniyo", "gamsahamnida", "joesonghamnida", "annyeonghi-gaseyo", "annyeonghi-gyeseyo"],
+    "grammar": {
+      "title": "Two goodbyes: who is leaving?",
+      "body": [
+        "Both goodbyes start with 안녕히, which means \"in peace\". Only the end changes. 가세요 comes from 가다, to go. 계세요 comes from 계시다, a respectful word for to stay.",
+        "So look at the other person. If they are leaving, say 안녕히 가세요, \"go in peace\". If they are staying, for example a shopkeeper when you walk out, say 안녕히 계세요, \"stay in peace\".",
+        "If you both leave at the same time, each of you says 안녕히 가세요."
+      ],
+      "pattern": "안녕히 + 가세요 (they go) / 계세요 (they stay)",
+      "examples": [
+        { "text": "안녕히 가세요.", "roman": "annyeonghi gaseyo", "translation": "Goodbye. (You are staying, they are leaving.)" },
+        { "text": "안녕히 계세요.", "roman": "annyeonghi gyeseyo", "translation": "Goodbye. (You are leaving, they are staying.)" },
+        { "text": "네, 안녕히 가세요.", "roman": "ne, annyeonghi gaseyo", "translation": "Yes, goodbye. (Said to someone who is leaving.)" }
+      ],
+      "tip": "가 sounds like the start of \"go\": 가세요 is for the person who goes.",
+      "check": {
+        "q": "You leave a shop. The shopkeeper stays. What do you say?",
+        "options": ["안녕히 계세요", "안녕히 가세요", "안녕하세요"],
+        "answer": 0,
+        "why": "The shopkeeper is staying, so you wish them a peaceful stay: 안녕히 계세요."
+      }
+    },
+    "dialogue": {
+      "scene": "Mina buys a drink in a small shop and leaves.",
+      "lines": [
+        { "who": "Shopkeeper", "text": "안녕하세요!", "roman": "annyeonghaseyo", "translation": "Hello!" },
+        { "who": "Mina", "text": "안녕하세요. 물 주세요.", "roman": "annyeonghaseyo. mul juseyo", "translation": "Hello. Water, please." },
+        { "who": "Shopkeeper", "text": "네, 여기 있어요.", "roman": "ne, yeogi isseoyo", "translation": "Sure, here it is." },
+        { "who": "Mina", "text": "감사합니다. 안녕히 계세요.", "roman": "gamsahamnida. annyeonghi gyeseyo", "translation": "Thank you. Goodbye." },
+        { "who": "Shopkeeper", "text": "네, 안녕히 가세요.", "roman": "ne, annyeonghi gaseyo", "translation": "Goodbye." }
+      ],
+      "check": {
+        "q": "Why does the shopkeeper say 안녕히 가세요?",
+        "options": ["Because Mina is leaving", "Because the shopkeeper is leaving", "Because it is evening"],
+        "answer": 0,
+        "why": "Mina walks out, so the shopkeeper tells her to go in peace: 가세요 is for the person who goes."
+      }
+    },
+    "build": [
+      { "en": "Hello. Water, please.", "tiles": ["안녕하세요.", "물", "주세요."], "roman": ["annyeonghaseyo", "mul", "juseyo"] },
+      { "en": "Thank you. Goodbye. (You are leaving, they are staying.)", "tiles": ["감사합니다.", "안녕히", "계세요."], "roman": ["gamsahamnida", "annyeonghi", "gyeseyo"] }
+    ],
+    "test": [
+      {
+        "q": "A guest is leaving your home. What do you say?",
+        "options": ["안녕히 가세요", "안녕히 계세요", "감사합니다", "아니요"],
+        "answer": 0,
+        "why": "The guest is the one who goes, so it is 안녕히 가세요."
+      },
+      {
+        "q": "You step on someone's foot. What do you say?",
+        "options": ["감사합니다", "죄송합니다", "안녕하세요", "네"],
+        "answer": 1,
+        "why": "죄송합니다 is a polite apology. 감사합니다 means thank you."
+      }
+    ],
+    "culture": "A light nod goes with every greeting, thank you and goodbye. With older people or at work, bow a little deeper and give or take things with both hands."
+  },
+  {
+    "slug": "introduce-yourself",
+    "title": "Introduce yourself in Korean",
+    "goal": "Say your name, your job and where you are from, and ask the same.",
+    "description": "Introduce yourself in Korean: say your name, job and nationality with 이에요 and 예요, understand 은 and 는, and follow a first meeting with audio.",
+    "intro": "Meeting someone new takes only a few short sentences: who you are, what you do and where you are from. One small ending, 이에요 or 예요, does the work of \"am\", \"is\" and \"are\". Learn it once and you can use it for everybody.",
+    "words": ["jeo-i", "haksaeng", "hoesawon", "seonsaengnim", "ireum", "miguk", "saram", "mannaseo-bangapseumnida"],
+    "grammar": {
+      "title": "I am …: 은/는 and 이에요/예요",
+      "body": [
+        "Start with the person you are talking about and add 는 or 은. This small tag means \"as for\" and marks the topic. Use 는 after a vowel sound (저는, as for me) and 은 after a consonant (선생님은, as for the teacher).",
+        "Then say what the person is and attach the ending for \"am, is, are\". Use 이에요 after a consonant (학생이에요) and 예요 after a vowel (마크예요). It never changes for I, you or they. To ask a question, keep the same words and let your voice rise: 학생이에요?",
+        "English speakers often want to put \"am\" straight after \"I\". In Korean it always comes last, joined to the word before it with no space. There is also no word for \"a\" or \"an\"."
+      ],
+      "pattern": "person + 은/는, name or job + 이에요/예요",
+      "examples": [
+        { "text": "저는 학생이에요.", "roman": "jeoneun haksaengieyo", "translation": "I am a student." },
+        { "text": "저는 마크예요.", "roman": "jeoneun makeuyeyo", "translation": "I am Mark." },
+        { "text": "선생님은 미국 사람이에요.", "roman": "seonsaengnimeun miguk saramieyo", "translation": "The teacher is American." }
+      ],
+      "tip": "The longer ending goes with a consonant: 학생 ends in one, so it takes 이에요. 마크 ends in a vowel, so it takes the short 예요.",
+      "check": {
+        "q": "Your name is Sora (소라). How do you say who you are?",
+        "options": ["저는 소라이에요", "저는 소라예요", "저은 소라예요"],
+        "answer": 1,
+        "why": "저 and 소라 both end in a vowel, so they take 는 and 예요."
+      }
+    },
+    "dialogue": {
+      "scene": "Jimin and Mark meet for the first time at a language exchange.",
+      "lines": [
+        { "who": "Jimin", "text": "안녕하세요. 저는 지민이에요. 이름이 뭐예요?", "roman": "annyeonghaseyo. jeoneun jiminieyo. ireumi mwoyeyo?", "translation": "Hello. I'm Jimin. What's your name?" },
+        { "who": "Mark", "text": "저는 마크예요. 만나서 반갑습니다.", "roman": "jeoneun makeuyeyo. mannaseo bangapseumnida", "translation": "I'm Mark. Nice to meet you." },
+        { "who": "Jimin", "text": "만나서 반갑습니다. 마크 씨는 미국 사람이에요?", "roman": "mannaseo bangapseumnida. makeu ssineun miguk saramieyo?", "translation": "Nice to meet you. Are you American, Mark?" },
+        { "who": "Mark", "text": "네, 미국 사람이에요. 지민 씨는 학생이에요?", "roman": "ne, miguk saramieyo. jimin ssineun haksaengieyo?", "translation": "Yes, I'm American. Are you a student, Jimin?" },
+        { "who": "Jimin", "text": "아니요, 저는 회사원이에요.", "roman": "aniyo, jeoneun hoesawonieyo", "translation": "No, I'm an office worker." }
+      ],
+      "check": {
+        "q": "What do we learn about Jimin?",
+        "options": ["Jimin is a student", "Jimin is American", "Jimin works in an office"],
+        "answer": 2,
+        "why": "Mark asks 학생이에요? and Jimin answers 아니요, then says 회사원이에요."
+      }
+    },
+    "build": [
+      { "en": "I am American.", "tiles": ["저는", "미국", "사람이에요."], "roman": ["jeoneun", "miguk", "saramieyo"] },
+      { "en": "Yes, I am a student.", "tiles": ["네,", "저는", "학생이에요."], "roman": ["ne", "jeoneun", "haksaengieyo"] }
+    ],
+    "test": [
+      {
+        "q": "How do you say that Minsu (민수 씨) is a student?",
+        "options": ["민수 씨은 학생이에요", "민수 씨는 학생예요", "민수 씨는 학생이에요", "민수 씨은 학생예요"],
+        "answer": 2,
+        "why": "씨 ends in a vowel, so it takes 는. 학생 ends in a consonant, so it takes 이에요."
+      },
+      {
+        "q": "How do you turn 회사원이에요 into a question?",
+        "options": ["Let your voice rise at the end", "Move 이에요 to the front", "Add 네 at the end"],
+        "answer": 0,
+        "why": "The words and their order stay the same. Only your voice, or the question mark in writing, shows that it is a question."
+      }
+    ],
+    "culture": "Put 씨 after the first or full name of someone your age to be polite, but never after your own. For a teacher or boss, use their title instead. Koreans say the family name first: in 김민수, Kim is the family name."
+  },
+  {
+    "slug": "what-is-this",
+    "title": "What is this? Ask about things in Korean",
+    "goal": "Ask what something is and say what it is not.",
+    "description": "Point at anything and ask 이거 뭐예요? Learn to name everyday things in Korean and say what something is not with 이/가 아니에요, in one short lesson.",
+    "intro": "With one short question, 이거 뭐예요?, everything around you becomes a Korean lesson. You point, you ask, and someone tells you the word. You also learn to say what a thing is not, which helps when somebody guesses wrong.",
+    "words": ["igeo", "mwo", "anida", "chaek", "gabang", "jigap", "seonmul", "usan"],
+    "grammar": {
+      "title": "It is not …: 이/가 아니에요",
+      "body": [
+        "You know 책이에요, \"it is a book\". To say \"it is not a book\", use a separate word, 아니에요, which comes from 아니다. The thing before it gets a small tag: 이 after a consonant (책이), 가 after a vowel (마크가).",
+        "Two words look alike here. 아니요 is the answer \"no\". 아니에요 means \"is not\". You often need both: 아니요, 책이 아니에요.",
+        "A common mistake is to keep 이에요 and add a \"not\" to it. Don't. 아니에요 replaces 이에요 completely."
+      ],
+      "pattern": "thing + 이/가 아니에요",
+      "examples": [
+        { "text": "이거 뭐예요?", "roman": "igeo mwoyeyo?", "translation": "What is this?" },
+        { "text": "이거 책이 아니에요.", "roman": "igeo chaegi anieyo", "translation": "This is not a book." },
+        { "text": "저는 마크가 아니에요.", "roman": "jeoneun makeuga anieyo", "translation": "I am not Mark." }
+      ],
+      "tip": "You will also hear 이게 뭐예요? It means the same: 이게 is 이거 with the tag 이 melted into it.",
+      "check": {
+        "q": "How do you say \"It is not a bag\"?",
+        "options": ["가방 아니요", "가방이에요 아니에요", "가방이 아니에요"],
+        "answer": 2,
+        "why": "가방 ends in a consonant, so it takes 이, and 아니에요 stands in the place of 이에요."
+      }
+    },
+    "dialogue": {
+      "scene": "Minsu hands Sora a small wrapped box.",
+      "lines": [
+        { "who": "Sora", "text": "민수 씨, 이거 뭐예요?", "roman": "minsu ssi, igeo mwoyeyo?", "translation": "Minsu, what is this?" },
+        { "who": "Minsu", "text": "선물이에요.", "roman": "seonmurieyo", "translation": "It's a present." },
+        { "who": "Sora", "text": "책이에요?", "roman": "chaegieyo?", "translation": "Is it a book?" },
+        { "who": "Minsu", "text": "아니요, 책이 아니에요.", "roman": "aniyo, chaegi anieyo", "translation": "No, it's not a book." },
+        { "who": "Sora", "text": "그럼 가방이에요?", "roman": "geureom gabangieyo?", "translation": "Then is it a bag?" },
+        { "who": "Minsu", "text": "가방이 아니에요. 지갑이에요.", "roman": "gabangi anieyo. jigabieyo", "translation": "It's not a bag. It's a wallet." },
+        { "who": "Sora", "text": "감사합니다!", "roman": "gamsahamnida!", "translation": "Thank you!" }
+      ],
+      "check": {
+        "q": "What is in the box?",
+        "options": ["A book", "A wallet", "A bag"],
+        "answer": 1,
+        "why": "Minsu says 아니에요 to the book and the bag, and then 지갑이에요."
+      }
+    },
+    "build": [
+      { "en": "This is not a present.", "tiles": ["이거", "선물이", "아니에요."], "roman": ["igeo", "seonmuri", "anieyo"] },
+      { "en": "No, it is not an umbrella. It is a bag.", "tiles": ["아니요,", "우산이", "아니에요.", "가방이에요."], "roman": ["aniyo", "usani", "anieyo", "gabangieyo"] }
+    ],
+    "test": [
+      {
+        "q": "Someone asks you 학생이에요? You are an office worker. What do you answer?",
+        "options": ["네, 학생이에요", "아니요, 회사원이 아니에요", "네, 회사원이 아니에요", "아니요, 학생이 아니에요"],
+        "answer": 3,
+        "why": "First 아니요 for \"no\", then 학생이 아니에요, \"I am not a student\"."
+      },
+      {
+        "q": "커피 means coffee. What goes in the gap to say \"It is not coffee\"? 커피__ 아니에요",
+        "options": ["가", "이", "예요"],
+        "answer": 0,
+        "why": "커피 ends in a vowel, so the tag is 가. 이 follows a consonant, and 예요 is never used together with 아니에요."
+      }
+    ],
+    "culture": "아니에요 is also a modest reply when someone thanks you or praises your Korean. Then it means \"not at all\"."
+  },
+  {
+    "slug": "order-food-and-drink",
+    "title": "Order food and drink in Korean",
+    "goal": "Call the waiter, ask for the menu and order a meal politely.",
+    "description": "Order in a Korean restaurant or café with 주세요. Learn how to call the waiter, when to add 을 or 를, and what people say when the food arrives.",
+    "intro": "One word gets you fed in Korea: 주세요, \"please give me\". Say what you want, add 주세요, and you have a polite order. In this lesson you call the waiter, ask for the menu and order a full meal.",
+    "words": ["juseyo", "mul", "keopi", "bibimbap", "jeogiyo", "menyu", "gimchi", "masitge-deuseyo"],
+    "grammar": {
+      "title": "Please give me …: 을/를 주세요",
+      "body": [
+        "In Korean the thing you want comes first and 주세요 comes last: 물 주세요, \"water, please\". English speakers tend to start with \"please give me\", so remember to turn it around.",
+        "The full sentence has a small tag on the thing you want. It shows what the action is done to, here what is being given. Use 을 after a consonant (비빔밥을) and 를 after a vowel (커피를).",
+        "When people order, they often leave the tag out, so 커피 주세요 is just as polite as 커피를 주세요. Learn the tag anyway: you need it with many other verbs."
+      ],
+      "pattern": "thing + (을/를) 주세요",
+      "examples": [
+        { "text": "물 주세요.", "roman": "mul juseyo", "translation": "Water, please." },
+        { "text": "커피를 주세요.", "roman": "keopireul juseyo", "translation": "Coffee, please." },
+        { "text": "비빔밥을 주세요.", "roman": "bibimbabeul juseyo", "translation": "Bibimbap, please." }
+      ],
+      "tip": "를 starts with a consonant, so it follows a vowel. 을 starts with a vowel sound, so it follows a consonant. That keeps the words easy to say.",
+      "check": {
+        "q": "You want tea (차). Which order is right?",
+        "options": ["차을 주세요", "차를 주세요", "차가 주세요"],
+        "answer": 1,
+        "why": "차 ends in a vowel, so it takes 를. 차가 주세요 would make the tea the one who gives."
+      }
+    },
+    "dialogue": {
+      "scene": "Sora sits down in a small restaurant.",
+      "lines": [
+        { "who": "Sora", "text": "저기요! 메뉴 주세요.", "roman": "jeogiyo! menyu juseyo", "translation": "Excuse me! The menu, please." },
+        { "who": "Waiter", "text": "네, 여기 있어요.", "roman": "ne, yeogi isseoyo", "translation": "Sure, here it is." },
+        { "who": "Sora", "text": "비빔밥을 주세요. 그리고 물 주세요.", "roman": "bibimbabeul juseyo. geurigo mul juseyo", "translation": "Bibimbap, please. And water, please." },
+        { "who": "Waiter", "text": "네, 알겠습니다.", "roman": "ne, algetseumnida", "translation": "Yes, certainly." },
+        { "who": "Waiter", "text": "비빔밥이에요. 맛있게 드세요.", "roman": "bibimbabieyo. masitge deuseyo", "translation": "Here's your bibimbap. Enjoy your meal." },
+        { "who": "Sora", "text": "감사합니다.", "roman": "gamsahamnida", "translation": "Thank you." }
+      ],
+      "check": {
+        "q": "Sora says 비빔밥을 but only 물, with no tag. Why is that fine?",
+        "options": ["물 ends in a vowel", "Drinks never take a tag", "The tag is often left out when you order"],
+        "answer": 2,
+        "why": "물을 주세요 is correct too. In everyday orders people often drop 을 and 를."
+      }
+    },
+    "build": [
+      { "en": "Hello. Bibimbap, please.", "tiles": ["안녕하세요.", "비빔밥을", "주세요."], "roman": ["annyeonghaseyo", "bibimbabeul", "juseyo"] },
+      { "en": "Excuse me! Kimchi, please. Thank you.", "tiles": ["저기요!", "김치를", "주세요.", "감사합니다."], "roman": ["jeogiyo", "gimchireul", "juseyo", "gamsahamnida"] }
+    ],
+    "test": [
+      {
+        "q": "빵 means bread. What goes in the gap? 빵__ 주세요",
+        "options": ["를", "이", "을"],
+        "answer": 2,
+        "why": "빵 ends in a consonant, so it takes 을. 이 is not used for the thing you ask for."
+      },
+      {
+        "q": "You see 녹차 (green tea) on the menu. What is the normal way to order it?",
+        "options": ["녹차 주세요", "주세요 녹차", "녹차예요", "녹차 뭐예요?"],
+        "answer": 0,
+        "why": "The thing comes first and 주세요 closes the sentence. 녹차예요 only says \"it is green tea\"."
+      }
+    ],
+    "culture": "In most Korean restaurants water and small side dishes such as kimchi are free, and you can ask for more. Many tables have a button to call the staff, so you may not even need 저기요."
+  },
+  {
+    "slug": "numbers-and-prices",
+    "title": "Korean numbers and prices",
+    "goal": "Ask what something costs, understand the price and say how many you want.",
+    "description": "Why does Korean have two sets of numbers? Learn which one counts things and which one is for won, then ask the price and buy apples at a market.",
+    "intro": "Korean has two sets of numbers and uses both every day. When you shop you meet them side by side: one set for how many you want, the other for the price. Here you learn one to five in both, which is enough to start.",
+    "words": ["du-two", "gae-counter", "cheon-thousand", "won", "o-five", "man-ten-thousand", "eolmayeyo", "sagwa-apple"],
+    "grammar": {
+      "title": "Two sets of numbers: 개 or 원?",
+      "body": [
+        "To count things, use the native Korean numbers and the counting word 개, a bit like \"pieces\": 한 개, 두 개, 세 개, 네 개, 다섯 개 (one to five). When you count without 개, the first four are 하나, 둘, 셋, 넷. They get shorter before 개.",
+        "For money, use the numbers that came from Chinese, called Sino-Korean: 일, 이, 삼, 사, 오 (one to five). Put them before 천, thousand: 이천 원 is 2,000 won. For exactly 1,000, just say 천 원.",
+        "Large prices are the hard part for English speakers. Korean has its own word for 10,000: 만. So 10,000 won is 만 원, not \"ten thousand\", and 15,000 won is 만 오천 원."
+      ],
+      "pattern": "한, 두, 세 + 개 (things) / 일, 이, 삼 + 천 원 (money)",
+      "examples": [
+        { "text": "두 개 주세요.", "roman": "du gae juseyo", "translation": "Two, please." },
+        { "text": "천 원이에요.", "roman": "cheon wonieyo", "translation": "It's 1,000 won." },
+        { "text": "이천 원이에요.", "roman": "icheon wonieyo", "translation": "It's 2,000 won." }
+      ],
+      "tip": "Compare the two twos: 두 개 is two things, 이천 원 is two thousand won.",
+      "check": {
+        "q": "You want two of something. What do you say?",
+        "options": ["두 개 주세요", "이 개 주세요", "둘 개 주세요"],
+        "answer": 0,
+        "why": "Things are counted with native numbers, and 둘 becomes 두 before 개."
+      }
+    },
+    "dialogue": {
+      "scene": "Mark buys fruit at a market.",
+      "lines": [
+        { "who": "Seller", "text": "어서 오세요!", "roman": "eoseo oseyo!", "translation": "Welcome!" },
+        { "who": "Mark", "text": "안녕하세요. 사과 얼마예요?", "roman": "annyeonghaseyo. sagwa eolmayeyo?", "translation": "Hello. How much are the apples?" },
+        { "who": "Seller", "text": "한 개에 천 원이에요.", "roman": "han gaee cheon wonieyo", "translation": "They're 1,000 won each." },
+        { "who": "Mark", "text": "사과 다섯 개 주세요.", "roman": "sagwa daseot gae juseyo", "translation": "Five apples, please." },
+        { "who": "Seller", "text": "네, 오천 원이에요.", "roman": "ne, ocheon wonieyo", "translation": "Sure, that's 5,000 won." },
+        { "who": "Mark", "text": "여기 있어요. 안녕히 계세요.", "roman": "yeogi isseoyo. annyeonghi gyeseyo", "translation": "Here you are. Goodbye." }
+      ],
+      "check": {
+        "q": "Mark says 다섯 but the seller says 오. Both mean five. Why are they different?",
+        "options": ["오 is more polite than 다섯", "Mark counts apples, the seller counts money", "다섯 is only used for fruit"],
+        "answer": 1,
+        "why": "Things take native numbers (다섯 개). Prices take Sino-Korean numbers (오천 원)."
+      }
+    },
+    "build": [
+      { "en": "Two apples, please.", "tiles": ["사과", "두", "개", "주세요."], "roman": ["sagwa", "du", "gae", "juseyo"] },
+      { "en": "It's 15,000 won.", "tiles": ["만", "오천", "원이에요."], "roman": ["man", "ocheon", "wonieyo"] }
+    ],
+    "test": [
+      {
+        "q": "A drink costs 3,000 won. What does the seller say?",
+        "options": ["세천 원이에요", "삼만 원이에요", "셋천 원이에요", "삼천 원이에요"],
+        "answer": 3,
+        "why": "Prices use 일, 이, 삼, so 3,000 is 삼천. 삼만 is 30,000."
+      },
+      {
+        "q": "How do you say 10,000 won?",
+        "options": ["십천 원", "만 원", "천 원"],
+        "answer": 1,
+        "why": "Korean has its own word for 10,000, 만. Nobody says \"ten thousand\" as 십천."
+      }
+    ],
+    "culture": "Korean banknotes come in 1,000, 5,000, 10,000 and 50,000 won. Cards work almost everywhere, but some cash is handy at traditional markets."
+  },
+  {
+    "slug": "family-and-people",
+    "title": "Family in Korean: who do you have?",
+    "goal": "Talk about your family and say who you have or don't have.",
+    "description": "Talk about your family in Korean. Learn words for mother, father, brother and sister, and say \"I have\" or \"I don't have\" with 있어요 and 없어요.",
+    "intro": "Family comes up quickly when you get to know people in Korea. Two words carry the whole talk: 있어요, \"there is\", and 없어요, \"there isn't\". They also do the job of \"have\" and \"don't have\".",
+    "words": ["itda-exist", "eopda", "chingu", "namdongsaeng", "eonni", "eomeoni", "abeoji", "gajok"],
+    "grammar": {
+      "title": "I have, I don't have: 이/가 있어요, 없어요",
+      "body": [
+        "Korean says \"a younger brother exists\" where English says \"I have a younger brother\": 남동생이 있어요. For the opposite, use 없어요: 남동생이 없어요. In the word list you see the dictionary forms, 있다 and 없다.",
+        "The person or thing you have takes the tag 이 after a consonant (남동생이) or 가 after a vowel (친구가). If you want to say whose it is, start with that person and 은 or 는: 저는 남동생이 있어요.",
+        "Because English \"have\" takes an object, learners often say 남동생을 있어요. That is wrong. With 있어요 and 없어요, use 이 or 가."
+      ],
+      "pattern": "person or thing + 이/가 있어요 / 없어요",
+      "examples": [
+        { "text": "남동생이 있어요.", "roman": "namdongsaengi isseoyo", "translation": "I have a younger brother." },
+        { "text": "한국 친구가 있어요.", "roman": "hanguk chinguga isseoyo", "translation": "I have a Korean friend." },
+        { "text": "저는 남동생이 없어요.", "roman": "jeoneun namdongsaengi eopseoyo", "translation": "I don't have a younger brother." }
+      ],
+      "tip": "You already know 여기 있어요, \"here it is\". It is the same 있어요: the thing exists here.",
+      "check": {
+        "q": "How do you say \"I have a friend\"?",
+        "options": ["친구를 있어요", "친구이 있어요", "친구가 있어요"],
+        "answer": 2,
+        "why": "친구 ends in a vowel, so it takes 가. 를 doesn't go with 있어요."
+      }
+    },
+    "dialogue": {
+      "scene": "Jimin sees a photo on Sora's desk.",
+      "lines": [
+        { "who": "Jimin", "text": "이거 가족 사진이에요?", "roman": "igeo gajok sajinieyo?", "translation": "Is this a family photo?" },
+        { "who": "Sora", "text": "네. 아버지, 어머니, 언니예요.", "roman": "ne. abeoji, eomeoni, eonniyeyo", "translation": "Yes. It's my father, my mother and my older sister." },
+        { "who": "Jimin", "text": "소라 씨는 남동생이 있어요?", "roman": "sora ssineun namdongsaengi isseoyo?", "translation": "Do you have a younger brother, Sora?" },
+        { "who": "Sora", "text": "아니요, 없어요. 지민 씨는요?", "roman": "aniyo, eopseoyo. jimin ssineunyo?", "translation": "No, I don't. How about you, Jimin?" },
+        { "who": "Jimin", "text": "저는 남동생이 있어요. 학생이에요.", "roman": "jeoneun namdongsaengi isseoyo. haksaengieyo", "translation": "I have a younger brother. He's a student." }
+      ],
+      "check": {
+        "q": "Who has a younger brother?",
+        "options": ["Only Sora", "Only Jimin", "Both of them"],
+        "answer": 1,
+        "why": "Sora answers 없어요. Jimin says 남동생이 있어요."
+      }
+    },
+    "build": [
+      { "en": "I have a younger brother.", "tiles": ["저는", "남동생이", "있어요."], "roman": ["jeoneun", "namdongsaengi", "isseoyo"] },
+      { "en": "No, I don't have a Korean friend.", "tiles": ["아니요,", "한국", "친구가", "없어요."], "roman": ["aniyo", "hanguk", "chinguga", "eopseoyo"] }
+    ],
+    "test": [
+      {
+        "q": "시간 means time. How do you say \"I don't have time\"?",
+        "options": ["시간이 없어요", "시간이 아니에요", "시간을 없어요", "시간가 없어요"],
+        "answer": 0,
+        "why": "시간이 없어요 says that there is no time. 시간이 아니에요 would mean \"it is not time\"."
+      },
+      {
+        "q": "A friend asks 남동생이 있어요? You have one. What is a good short answer?",
+        "options": ["네, 남동생이 아니에요", "아니요, 있어요", "네, 있어요", "네, 없어요"],
+        "answer": 2,
+        "why": "Both people know who you mean, so you can leave out 남동생이 and just say 네, 있어요."
+      }
+    ],
+    "culture": "The word for an older sibling depends on who is speaking. A woman says 언니 for her older sister and 오빠 for her older brother, a man says 누나 and 형. Many people also use these words for close friends who are a little older."
+  },
+  {
+    "slug": "daily-verbs",
+    "title": "Korean verbs for every day",
+    "goal": "Say what you are doing now and what you do every day.",
+    "description": "Turn Korean dictionary verbs into real sentences. Learn the polite 아요 and 어요 endings with go, eat, watch, do and study, plus a chat about your day.",
+    "intro": "In a dictionary every Korean verb ends in 다: 가다, 먹다, 보다. Nobody talks to you like that, though. In this lesson you learn the polite everyday ending, and with it the question friends ask all the time: \"What are you doing?\"",
+    "words": ["hada", "gada", "meokda", "boda", "jigeum", "bap", "yeonghwa", "gongbuhada"],
+    "grammar": {
+      "title": "The polite ending: 아요 or 어요",
+      "body": [
+        "Take off 다 and look at the last vowel that is left. If it is ㅏ or ㅗ, add 아요. If it is another vowel, add 어요: 먹다 becomes 먹어요. When two vowels meet they usually melt together: 가 + 아요 is 가요, and 보 + 아요 is 봐요.",
+        "하다, to do, has its own form: 해요. That gives you many verbs at once, because lots of them end in 하다: 공부하다 becomes 공부해요.",
+        "One form fits I, you, we and they. It covers \"I eat\" and also \"I am eating\", so don't look for an extra word for \"am\". The verb always comes last, after the thing with 을 or 를."
+      ],
+      "pattern": "ㅏ, ㅗ + 아요 / other vowels + 어요 / 하다 → 해요",
+      "examples": [
+        { "text": "저는 학교에 가요.", "roman": "jeoneun hakgyoe gayo", "translation": "I go to school." },
+        { "text": "김치를 먹어요.", "roman": "gimchireul meogeoyo", "translation": "I eat kimchi." },
+        { "text": "뭐 해요?", "roman": "mwo haeyo?", "translation": "What are you doing?" }
+      ],
+      "tip": "ㅏ and ㅗ stick together: a verb with one of them takes 아요, which starts with ㅏ too.",
+      "check": {
+        "q": "읽다 means to read. What is the polite form?",
+        "options": ["읽어요", "읽아요", "읽다요"],
+        "answer": 0,
+        "why": "Without 다 you have 읽. Its vowel is ㅣ, not ㅏ or ㅗ, so it takes 어요."
+      }
+    },
+    "dialogue": {
+      "scene": "Mark calls Sora in the evening.",
+      "lines": [
+        { "who": "Mark", "text": "소라 씨, 지금 뭐 해요?", "roman": "sora ssi, jigeum mwo haeyo?", "translation": "Sora, what are you doing now?" },
+        { "who": "Sora", "text": "밥을 먹어요. 마크 씨는요?", "roman": "babeul meogeoyo. makeu ssineunyo?", "translation": "I'm eating. How about you, Mark?" },
+        { "who": "Mark", "text": "저는 한국어를 공부해요.", "roman": "jeoneun hangugeoreul gongbuhaeyo", "translation": "I'm studying Korean." },
+        { "who": "Sora", "text": "매일 공부해요?", "roman": "maeil gongbuhaeyo?", "translation": "Do you study every day?" },
+        { "who": "Mark", "text": "네, 매일 공부해요. 그리고 한국 영화를 봐요.", "roman": "ne, maeil gongbuhaeyo. geurigo hanguk yeonghwareul bwayo", "translation": "Yes, I study every day. And I watch Korean movies." }
+      ],
+      "check": {
+        "q": "What is Sora doing during the call?",
+        "options": ["Watching a movie", "Studying Korean", "Having a meal"],
+        "answer": 2,
+        "why": "Sora says 밥을 먹어요. 밥 is cooked rice, but it also stands for a meal in general."
+      }
+    },
+    "build": [
+      { "en": "Do you study Korean every day?", "tiles": ["매일", "한국어를", "공부해요?"], "roman": ["maeil", "hangugeoreul", "gongbuhaeyo"], "also": [["한국어를", "매일", "공부해요?"]] },
+      { "en": "I'm watching a movie now.", "tiles": ["지금", "영화를", "봐요."], "roman": ["jigeum", "yeonghwareul", "bwayo"], "also": [["영화를", "지금", "봐요."]] }
+    ],
+    "test": [
+      {
+        "q": "자다 means to sleep. What is the polite form?",
+        "options": ["자어요", "자다요", "자요", "재요"],
+        "answer": 2,
+        "why": "It works like 가다: 자 + 아요 melts into 자요."
+      },
+      {
+        "q": "Someone asks 지금 뭐 해요? You are having bibimbap. What do you say?",
+        "options": ["비빔밥이 먹어요", "비빔밥을 먹어요", "비빔밥을 먹다", "비빔밥을 있어요"],
+        "answer": 1,
+        "why": "The food takes 을 because you do something to it. 비빔밥이 먹어요 would mean that the bibimbap is eating."
+      }
+    ],
+    "culture": "Friends and colleagues may greet you with 밥 먹었어요?, \"Have you eaten?\" It is often just a friendly way to ask how you are, and 네, 먹었어요 is a fine answer."
+  },
+  {
+    "slug": "where-is-it",
+    "title": "Where is it? Places in Korean",
+    "goal": "Ask where something is and say where you are and what you do there.",
+    "description": "Ask where the restroom is, say where you are and what you do there. This lesson makes the difference between 에 and 에서 clear with a short phone call.",
+    "intro": "\"Where are you?\" and \"Where is the restroom?\" use the same little question in Korean. The answer needs a place and a tag after it. There are two of these tags, 에 and 에서, and the verb tells you which one to take.",
+    "words": ["eodi", "jip", "hakgyo", "kape", "hwajangsil", "yeop", "hoesa", "ilhada"],
+    "grammar": {
+      "title": "In, at, to: 에 or 에서?",
+      "body": [
+        "English puts \"at\" or \"to\" before a place. Korean puts a tag after it. Use 에 with 있어요 to say where someone or something is: 집에 있어요. Use 에 with 가요 too, for the place you are going to: 학교에 가요.",
+        "Use 에서 for the place where you do something, such as study, eat or work: 카페에서 공부해요.",
+        "The usual mistake is to use 에 for everything, because English says \"at\" in both \"I am at the café\" and \"I study at the café\". Look at the verb. Just being there or going there takes 에. An activity there takes 에서."
+      ],
+      "pattern": "place + 에 있어요, 가요 / place + 에서 + activity",
+      "examples": [
+        { "text": "집에 있어요.", "roman": "jibe isseoyo", "translation": "I'm at home." },
+        { "text": "학교에 가요.", "roman": "hakgyoe gayo", "translation": "I go to school." },
+        { "text": "카페에서 공부해요.", "roman": "kapeeseo gongbuhaeyo", "translation": "I study at a café." }
+      ],
+      "tip": "The longer tag goes with more action: 에서 when something is being done there.",
+      "check": {
+        "q": "How do you say \"I eat at home\"?",
+        "options": ["집에 밥을 먹어요", "집에서 밥을 먹어요", "집이 밥을 먹어요"],
+        "answer": 1,
+        "why": "Eating is an activity, so the place takes 에서."
+      }
+    },
+    "dialogue": {
+      "scene": "Sora calls Mark to find out where he is.",
+      "lines": [
+        { "who": "Sora", "text": "마크 씨, 지금 어디에 있어요?", "roman": "makeu ssi, jigeum eodie isseoyo?", "translation": "Mark, where are you now?" },
+        { "who": "Mark", "text": "카페에 있어요. 카페에서 공부해요.", "roman": "kapee isseoyo. kapeeseo gongbuhaeyo", "translation": "I'm at a café. I'm studying here." },
+        { "who": "Sora", "text": "카페가 어디에 있어요?", "roman": "kapega eodie isseoyo?", "translation": "Where is the café?" },
+        { "who": "Mark", "text": "학교 옆에 있어요. 소라 씨는 회사에 있어요?", "roman": "hakgyo yeope isseoyo. sora ssineun hoesae isseoyo?", "translation": "It's next to the school. Are you at the office, Sora?" },
+        { "who": "Sora", "text": "아니요, 집에 있어요. 오늘 집에서 일해요.", "roman": "aniyo, jibe isseoyo. oneul jibeseo ilhaeyo", "translation": "No, I'm at home. I'm working from home today." }
+      ],
+      "check": {
+        "q": "Sora says 집에 and then 집에서. Why does the tag change?",
+        "options": ["The second sentence is about working, an activity", "The second sentence is more polite", "The second sentence is about today"],
+        "answer": 0,
+        "why": "있어요 only says where Sora is, so it takes 에. 일해요 is something done there, so it takes 에서."
+      }
+    },
+    "build": [
+      { "en": "Where is the restroom?", "tiles": ["화장실이", "어디에", "있어요?"], "roman": ["hwajangsiri", "eodie", "isseoyo"], "also": [["어디에", "화장실이", "있어요?"]] },
+      { "en": "Are you working at the office now?", "tiles": ["지금", "회사에서", "일해요?"], "roman": ["jigeum", "hoesaeseo", "ilhaeyo"], "also": [["회사에서", "지금", "일해요?"]] }
+    ],
+    "test": [
+      {
+        "q": "Which tag says \"I go to the office\"? 회사__ 가요",
+        "options": ["에서", "이", "에"],
+        "answer": 2,
+        "why": "The place you are going to takes 에. With 가요, 에서 would mean that you start from the office."
+      },
+      {
+        "q": "A friend calls and asks where you are. You are in the library (도서관). What do you say?",
+        "options": ["도서관에 있어요", "도서관에서 있어요", "도서관이 있어요"],
+        "answer": 0,
+        "why": "To say where you are, use 에 있어요. 도서관이 있어요 means \"there is a library\"."
+      }
+    ],
+    "culture": "Subway stations in Korean cities usually have free public restrooms. Station exits are numbered, so people often arrange to meet at a certain exit."
+  },
+  {
+    "slug": "days-and-time",
+    "title": "Days and time: make plans in Korean",
+    "goal": "Tell the time and agree on a day and an hour to meet.",
+    "description": "Tell the time in Korean and arrange to meet someone. Learn how 시 and 분 work with the two number sets, and when a time word needs 에 and when not.",
+    "intro": "To make plans you need a day, an hour and one small tag, 에. The clock brings back both number sets from the prices lesson: one for the hours, the other for the minutes. At the end you can agree on a time to meet.",
+    "words": ["si-oclock", "bun-minute", "toyoil", "mannada", "oneul", "naeil", "myeot", "ohu"],
+    "grammar": {
+      "title": "On Saturday, at two: time + 에",
+      "body": [
+        "You know 에 from places. It also goes after a time, where English says \"on\" or \"at\": 토요일에, on Saturday, 두 시에, at two o'clock. If you give the day and the hour together, use 에 only once, at the end: 토요일 두 시에.",
+        "Some words never take 에: 오늘 (today), 내일 (tomorrow) and 지금 (now). English has no \"on\" there either. Learners who have just met 에 often add it by mistake.",
+        "For the hour, use the native numbers with 시: 한 시, 두 시, 세 시. For the minutes, use the Sino-Korean numbers with 분: 오 분, 십 분 (five, ten minutes). So 2:05 is 두 시 오 분."
+      ],
+      "pattern": "day or hour + 에, but 오늘 / 내일 / 지금 without 에",
+      "examples": [
+        { "text": "토요일에 만나요.", "roman": "toyoire mannayo", "translation": "Let's meet on Saturday." },
+        { "text": "두 시에 만나요.", "roman": "du sie mannayo", "translation": "Let's meet at two o'clock." },
+        { "text": "지금 두 시 오 분이에요.", "roman": "jigeum du si o bunieyo", "translation": "It's 2:05 now." }
+      ],
+      "tip": "Hours are few, so you count them like apples: 두 시, 두 개. Minutes go with the price numbers: 오 분, 오천 원.",
+      "check": {
+        "q": "How do you say \"I go to school today\"?",
+        "options": ["오늘에 학교에 가요", "오늘 학교에서 가요", "오늘 학교에 가요"],
+        "answer": 2,
+        "why": "오늘 stands alone, without 에. The school is where you are going, so it does take 에."
+      }
+    },
+    "dialogue": {
+      "scene": "Jimin wants to meet Sora this week.",
+      "lines": [
+        { "who": "Jimin", "text": "소라 씨, 내일 시간 있어요?", "roman": "sora ssi, naeil sigan isseoyo?", "translation": "Sora, do you have time tomorrow?" },
+        { "who": "Sora", "text": "아니요, 내일은 시간이 없어요.", "roman": "aniyo, naeireun sigani eopseoyo", "translation": "No, tomorrow I don't have time." },
+        { "who": "Jimin", "text": "그럼 토요일에 만나요.", "roman": "geureom toyoire mannayo", "translation": "Then let's meet on Saturday." },
+        { "who": "Sora", "text": "좋아요. 몇 시에 만나요?", "roman": "joayo. myeot sie mannayo?", "translation": "Great. What time shall we meet?" },
+        { "who": "Jimin", "text": "오후 두 시에 만나요.", "roman": "ohu du sie mannayo", "translation": "Let's meet at two in the afternoon." },
+        { "who": "Sora", "text": "네, 토요일에 만나요!", "roman": "ne, toyoire mannayo!", "translation": "OK, see you on Saturday!" }
+      ],
+      "check": {
+        "q": "When will they meet?",
+        "options": ["Tomorrow at 2 p.m.", "Saturday at 2 p.m.", "Saturday at 2 a.m."],
+        "answer": 1,
+        "why": "Sora has no time tomorrow, so they choose 토요일, 오후 두 시. 오후 is the time after noon."
+      }
+    },
+    "build": [
+      { "en": "What time shall we meet tomorrow?", "tiles": ["내일", "몇", "시에", "만나요?"], "roman": ["naeil", "myeot", "sie", "mannayo"] },
+      { "en": "Let's meet on Saturday at three in the afternoon.", "tiles": ["토요일", "오후", "세", "시에", "만나요."], "roman": ["toyoil", "ohu", "se", "sie", "mannayo"] }
+    ],
+    "test": [
+      {
+        "q": "The clock shows 3:10. How do you say it?",
+        "options": ["세 시 십 분이에요", "삼 시 십 분이에요", "세 시 열 분이에요", "삼 시 열 분이에요"],
+        "answer": 0,
+        "why": "The hour takes a native number (세 시), the minutes a Sino-Korean one (십 분)."
+      },
+      {
+        "q": "How do you say \"I watch a movie on Saturday\"?",
+        "options": ["토요일에서 영화를 봐요", "토요일이 영화를 봐요", "토요일을 영화가 봐요", "토요일에 영화를 봐요"],
+        "answer": 3,
+        "why": "A day takes 에. 에서 is for places where you do something, not for days like this."
+      }
+    ],
+    "culture": "In conversation Koreans use the 12-hour clock and add 오전 (a.m.) or 오후 (p.m.) when it isn't clear. Train tickets and timetables use the 24-hour clock."
+  },
+  {
+    "slug": "likes-and-wishes",
+    "title": "Say what you like and want to do",
+    "goal": "Tell someone what you like and what you want to do.",
+    "description": "Say \"I like\" and \"I want to\" in Korean. Learn 고 싶어요 with verbs you already know, talk about music and coffee, and plan a weekend with a friend.",
+    "intro": "Now you can talk about yourself in a more personal way: what you like, and what you want to do. \"I like\" is easy, because 좋아하다 works like 하다 and becomes 좋아해요. \"I want to\" is one ending that fits every action verb you have learned.",
+    "words": ["baeuda", "masida", "joahada", "hangugeo", "eumak", "deutda", "jumal", "gachi"],
+    "grammar": {
+      "title": "I want to …: 고 싶어요",
+      "body": [
+        "Take a verb, drop 다 and add 고 싶어요: 배우다, to learn, becomes 배우고 싶어요, \"I want to learn\". There is no choice between 아 and 어 here. The verb part stays as it is: 먹고 싶어요, 가고 싶어요.",
+        "Use it for your own wishes and to ask the person you are talking to: 뭐 하고 싶어요? When you talk about what somebody else wants, Korean uses a longer form, 고 싶어 해요. You can leave that for later.",
+        "English says \"I want coffee\", but 고 싶어요 needs a verb. So say what you want to do with the coffee: 커피를 마시고 싶어요, \"I want to drink coffee\"."
+      ],
+      "pattern": "verb without 다 + 고 싶어요",
+      "examples": [
+        { "text": "한국어를 배우고 싶어요.", "roman": "hangugeoreul baeugo sipeoyo", "translation": "I want to learn Korean." },
+        { "text": "커피를 마시고 싶어요.", "roman": "keopireul masigo sipeoyo", "translation": "I want to drink coffee." },
+        { "text": "영화를 좋아해요. 영화를 보고 싶어요.", "roman": "yeonghwareul joahaeyo. yeonghwareul bogo sipeoyo", "translation": "I like movies. I want to watch a movie." }
+      ],
+      "tip": "Start from the dictionary form, not from the 요 form: 먹다 gives 먹고 싶어요.",
+      "check": {
+        "q": "How do you say \"I want to eat kimchi\"?",
+        "options": ["김치를 먹어고 싶어요", "김치를 먹고 싶어요", "김치를 먹다 싶어요"],
+        "answer": 1,
+        "why": "Take 다 off 먹다 and add 고 싶어요 straight to 먹."
+      }
+    },
+    "dialogue": {
+      "scene": "Minsu and Mark talk about the weekend.",
+      "lines": [
+        { "who": "Minsu", "text": "마크 씨, 주말에 뭐 하고 싶어요?", "roman": "makeu ssi, jumare mwo hago sipeoyo?", "translation": "Mark, what do you want to do on the weekend?" },
+        { "who": "Mark", "text": "음악을 듣고 싶어요. 저는 한국 음악을 좋아해요.", "roman": "eumageul deutgo sipeoyo. jeoneun hanguk eumageul joahaeyo", "translation": "I want to listen to music. I like Korean music." },
+        { "who": "Minsu", "text": "저도 한국 음악을 좋아해요!", "roman": "jeodo hanguk eumageul joahaeyo!", "translation": "I like Korean music too!" },
+        { "who": "Mark", "text": "그리고 커피를 마시고 싶어요.", "roman": "geurigo keopireul masigo sipeoyo", "translation": "And I want to drink coffee." },
+        { "who": "Minsu", "text": "그럼 토요일에 같이 카페에 가요!", "roman": "geureom toyoire gachi kapee gayo!", "translation": "Then let's go to a café together on Saturday!" }
+      ],
+      "check": {
+        "q": "Why does Minsu suggest a café?",
+        "options": ["Mark wants to drink coffee", "Mark wants to study there", "Mark works in a café"],
+        "answer": 0,
+        "why": "Mark says 커피를 마시고 싶어요, so a café is a good plan."
+      }
+    },
+    "build": [
+      { "en": "I want to learn Korean.", "tiles": ["한국어를", "배우고", "싶어요."], "roman": ["hangugeoreul", "baeugo", "sipeoyo"] },
+      { "en": "I want to listen to music on the weekend.", "tiles": ["주말에", "음악을", "듣고", "싶어요."], "roman": ["jumare", "eumageul", "deutgo", "sipeoyo"], "also": [["음악을", "주말에", "듣고", "싶어요."]] }
+    ],
+    "test": [
+      {
+        "q": "You ask what a friend would like to do on the weekend, not what is already planned. What do you say?",
+        "options": ["주말에 뭐 해요?", "주말에 뭐 있어요?", "주말에 뭐 하고 싶어요?"],
+        "answer": 2,
+        "why": "고 싶어요 asks about a wish. 주말에 뭐 해요? asks what your friend is doing on the weekend."
+      },
+      {
+        "q": "Someone asks what drinks you enjoy in general. You are not asking for one now. What do you say?",
+        "options": ["커피를 마시고 싶어요", "커피를 좋아해요", "커피 주세요", "커피가 없어요"],
+        "answer": 1,
+        "why": "좋아해요 is about your taste in general. 마시고 싶어요 says you want to drink one, and 주세요 asks for one."
+      }
+    ],
+    "culture": "If you like music, try a 노래방: a private room with a karaoke machine that you rent with friends. You will find them in most Korean towns, and many have songs in English too."
+  }
+]

@@ -1,0 +1,649 @@
+[
+  {
+    "slug": "say-hello",
+    "title": "Say hello and thank you in Japanese",
+    "goal": "Greet someone at any time of day and thank them politely.",
+    "description": "Learn Japanese greetings for morning, afternoon and evening, how to say thank you and good night, and when ございます makes a phrase polite.",
+    "intro": "Japanese has a different greeting for morning, daytime and evening. In this lesson you learn all three, plus how to thank someone and say good night. You also learn one ending, ございます, that turns two friendly phrases into polite ones.",
+    "words": ["ohayou-gozaimasu", "arigatou-gozaimasu", "konnichi-wa", "konban-wa", "douzo", "dou-itashimashite", "oyasumi-nasai", "mata-ne"],
+    "grammar": {
+      "title": "ございます makes it polite",
+      "body": [
+        "おはよう means \"good morning\" and ありがとう means \"thanks\". Both are friendly and short. Add ございます and they become polite: おはようございます, ありがとうございます.",
+        "Use the short form with family and close friends. Use the long form with everyone else: teachers, shop staff, colleagues, people you have just met. If you are not sure, choose the long form.",
+        "A common mistake is to add ございます to every greeting. こんにちは and こんばんは never take it. They are fine with almost anyone just as they are."
+      ],
+      "pattern": "おはよう / ありがとう + ございます = polite",
+      "examples": [
+        { "text": "おはようございます。", "roman": "ohayou gozaimasu", "translation": "Good morning. (To a teacher or colleague.)" },
+        { "text": "おはよう。", "roman": "ohayou", "translation": "Morning. (To a friend or your family.)" },
+        { "text": "ありがとうございます。", "roman": "arigatou gozaimasu", "translation": "Thank you. (To someone you don't know well.)" }
+      ],
+      "tip": "Longer usually means more polite. The u at the end of ございます is almost silent, so it sounds like \"gozaimas\".",
+      "check": {
+        "q": "A stranger picks up your glove and gives it to you. What do you say?",
+        "options": ["ありがとう", "おはようございます", "ありがとうございます"],
+        "answer": 2,
+        "why": "You don't know this person, so the polite long form fits. ありがとう alone is for friends and family."
+      }
+    },
+    "dialogue": {
+      "scene": "In the morning, a teacher hands a student a worksheet.",
+      "lines": [
+        { "who": "Student", "text": "おはようございます。", "roman": "ohayou gozaimasu", "translation": "Good morning." },
+        { "who": "Teacher", "text": "おはよう。はい、どうぞ。", "roman": "ohayou. hai, douzo", "translation": "Morning. Here you are." },
+        { "who": "Student", "text": "ありがとうございます。", "roman": "arigatou gozaimasu", "translation": "Thank you." },
+        { "who": "Teacher", "text": "どういたしまして。", "roman": "dou itashimashite", "translation": "You're welcome." }
+      ],
+      "check": {
+        "q": "Why does only the student add ございます to おはよう?",
+        "options": ["The student is speaking to a teacher", "The student arrived later", "Only the first speaker may use it"],
+        "answer": 0,
+        "why": "A student speaks politely to a teacher. A teacher can use the short form with a student."
+      }
+    },
+    "build": [
+      { "en": "Good morning. Here you are. (Polite)", "tiles": ["おはよう", "ございます。", "どうぞ。"], "roman": ["ohayou", "gozaimasu", "douzo"] },
+      { "en": "Thank you. Good night. (Polite)", "tiles": ["ありがとう", "ございます。", "おやすみなさい。"], "roman": ["arigatou", "gozaimasu", "oyasumi nasai"] }
+    ],
+    "test": [
+      {
+        "q": "Which phrase can NOT take ございます?",
+        "options": ["おはよう", "こんにちは", "ありがとう"],
+        "answer": 1,
+        "why": "こんにちは is already complete and never takes ございます. The other two become polite with it."
+      },
+      {
+        "q": "It is 8 p.m. and you meet your neighbor on the street. What do you say?",
+        "options": ["おはようございます", "おやすみなさい", "どういたしまして", "こんばんは"],
+        "answer": 3,
+        "why": "こんばんは is the greeting when you meet someone in the evening. おやすみなさい is for parting at night or going to bed."
+      }
+    ],
+    "culture": "Textbooks often teach さようなら for \"goodbye\", but it can sound like a long parting. Friends usually say またね instead. A small bow goes well with polite greetings and thanks."
+  },
+  {
+    "slug": "introduce-yourself",
+    "title": "Introduce yourself in Japanese",
+    "goal": "Say your name and what you do when you meet someone.",
+    "description": "Meet someone new in Japanese: say your name and your job with the pattern 〜は〜です, use さん correctly, and follow a short first meeting with audio.",
+    "intro": "One pattern is enough for a first introduction: \"A is B\". With it you can say your name, your job and where you belong. You also learn what to say the first time you meet someone, and how to use さん after a name.",
+    "words": ["watashi", "gakusei", "isha", "nihonjin", "hajimemashite", "san-7151", "namae"],
+    "grammar": {
+      "title": "〜は〜です: A is B",
+      "body": [
+        "To say \"A is B\", put は after A and です after B: 私は学生です, \"I am a student\". は marks what you are talking about. です does the job of am, is or are, and it comes at the end.",
+        "は is normally read ha, but here it is said wa. Japanese also has no word for \"a\" or \"the\", so 学生 can be \"a student\" or \"the student\".",
+        "English speakers often start every sentence with 私は. When it is clear that you mean yourself, leave it out: 学生です is a full sentence."
+      ],
+      "pattern": "A は B です = A is B",
+      "examples": [
+        { "text": "私は学生です。", "roman": "watashi wa gakusei desu", "translation": "I am a student." },
+        { "text": "由美さんは医者です。", "roman": "yumi-san wa isha desu", "translation": "Yumi is a doctor." },
+        { "text": "健太さんは日本人です。", "roman": "kenta-san wa nihonjin desu", "translation": "Kenta is Japanese." }
+      ],
+      "tip": "です closes the sentence. The final u is almost silent: it sounds like \"dess\".",
+      "check": {
+        "q": "How do you say \"I am a doctor\"?",
+        "options": ["私です医者は", "私は医者です", "医者は私"],
+        "answer": 1,
+        "why": "First the topic with は, then what it is, and です at the very end: 私は医者です."
+      }
+    },
+    "dialogue": {
+      "scene": "Yumi and Kenta meet for the first time at a party.",
+      "lines": [
+        { "who": "Yumi", "text": "はじめまして。私は由美です。", "roman": "hajimemashite. watashi wa yumi desu", "translation": "Nice to meet you. I'm Yumi." },
+        {
+          "who": "Kenta",
+          "text": "はじめまして。健太です。よろしくお願いします。",
+          "roman": "hajimemashite. kenta desu. yoroshiku onegai shimasu",
+          "translation": "Nice to meet you. I'm Kenta. I look forward to getting to know you."
+        },
+        { "who": "Yumi", "text": "よろしくお願いします。私は学生です。", "roman": "yoroshiku onegai shimasu. watashi wa gakusei desu", "translation": "Likewise. I'm a student." },
+        { "who": "Kenta", "text": "私は医者です。", "roman": "watashi wa isha desu", "translation": "I'm a doctor." }
+      ],
+      "check": {
+        "q": "Kenta says only 健太です, without 私は. Why is that fine?",
+        "options": ["It is clear who Kenta is talking about", "Names never go with は", "Yumi is a close friend"],
+        "answer": 0,
+        "why": "Japanese leaves out what is already clear. This is a self-introduction, so 私は is not needed."
+      }
+    },
+    "build": [
+      { "en": "I am Japanese.", "tiles": ["私", "は", "日本人", "です。"], "roman": ["watashi", "wa", "nihonjin", "desu"] },
+      { "en": "Yumi is a student.", "tiles": ["由美さん", "は", "学生", "です。"], "roman": ["yumi-san", "wa", "gakusei", "desu"] }
+    ],
+    "test": [
+      {
+        "q": "Your name is Anna. How do you introduce yourself?",
+        "options": ["アンナさんです", "アンナは", "アンナです", "私はアンナさんです"],
+        "answer": 2,
+        "why": "Name + です is enough. さん shows respect to other people, so never add it to your own name."
+      },
+      {
+        "q": "In 健太さんは医者です, how is は said?",
+        "options": ["ha", "wa", "ho"],
+        "answer": 1,
+        "why": "When は marks the topic of a sentence, it is said wa, although it is written with the letter for ha."
+      }
+    ],
+    "culture": "People in Japan usually give their family name first, as in 田中由美 (Tanaka Yumi). Adults who have just met normally call each other by family name with さん. First names are more common among friends."
+  },
+  {
+    "slug": "yes-no-questions",
+    "title": "Ask yes or no questions in Japanese",
+    "goal": "Ask a simple question and answer it with yes or no.",
+    "description": "Turn any Japanese sentence into a question with か, answer with はい or いいえ, and say what you are not with じゃありません. Includes a talk about jobs.",
+    "intro": "In English you change the word order to ask a question. In Japanese you just add one small sound at the end. In this lesson you ask people about their jobs, answer yes or no, and correct a wrong guess politely.",
+    "words": ["hai", "iie", "sensei", "kaishain", "ryuugakusei", "shigoto", "nan", "sou-desu-ka"],
+    "grammar": {
+      "title": "か asks, じゃありません says no",
+      "body": [
+        "To make a question, add か to the end of the sentence. 先生です is \"I am a teacher\". 先生ですか is \"Are you a teacher?\". Nothing else moves.",
+        "To answer yes, say はい and repeat the sentence with です. To answer no, say いいえ and change です to じゃありません, \"am not, is not, are not\". In formal speech and writing you also meet ではありません, where は is said wa.",
+        "Don't move the verb to the front as in English. Also, Japanese usually ends a question with か and a normal full stop, 。, not a question mark."
+      ],
+      "pattern": "A は B ですか。 / A は B じゃありません。",
+      "examples": [
+        { "text": "先生ですか。", "roman": "sensei desu ka", "translation": "Are you a teacher?" },
+        { "text": "はい、先生です。", "roman": "hai, sensei desu", "translation": "Yes, I'm a teacher." },
+        { "text": "いいえ、会社員じゃありません。", "roman": "iie, kaishain ja arimasen", "translation": "No, I'm not an office worker." }
+      ],
+      "tip": "Think of か as a spoken question mark.",
+      "check": {
+        "q": "Someone asks 会社員ですか, but you are a student. What do you answer?",
+        "options": ["はい、会社員です", "はい、学生ですか", "いいえ、会社員じゃありません"],
+        "answer": 2,
+        "why": "The guess is wrong, so you start with いいえ and use じゃありません."
+      }
+    },
+    "dialogue": {
+      "scene": "Sakura and Naoki meet at an event for international students.",
+      "lines": [
+        { "who": "Sakura", "text": "直樹さんは先生ですか。", "roman": "naoki-san wa sensei desu ka", "translation": "Naoki, are you a teacher?" },
+        { "who": "Naoki", "text": "いいえ、先生じゃありません。", "roman": "iie, sensei ja arimasen", "translation": "No, I'm not a teacher." },
+        { "who": "Sakura", "text": "そうですか。お仕事は何ですか。", "roman": "sou desu ka. oshigoto wa nan desu ka", "translation": "I see. What is your job?" },
+        {
+          "who": "Naoki",
+          "text": "会社員です。さくらさんは学生ですか。",
+          "roman": "kaishain desu. sakura-san wa gakusei desu ka",
+          "translation": "I'm an office worker. Are you a student, Sakura?"
+        },
+        { "who": "Sakura", "text": "はい、学生です。", "roman": "hai, gakusei desu", "translation": "Yes, I'm a student." }
+      ],
+      "check": {
+        "q": "What does Sakura learn about Naoki?",
+        "options": ["Naoki teaches at a school", "Naoki works for a company", "Naoki is a student"],
+        "answer": 1,
+        "why": "先生じゃありません rules out teaching. Then Naoki says 会社員です, an office worker."
+      }
+    },
+    "build": [
+      { "en": "Yumi, are you an international student?", "tiles": ["由美さん", "は", "留学生", "ですか。"], "roman": ["yumi-san", "wa", "ryuugakusei", "desu ka"] },
+      { "en": "I am not a teacher.", "tiles": ["私", "は", "先生", "じゃ", "ありません。"], "roman": ["watashi", "wa", "sensei", "ja", "arimasen"] }
+    ],
+    "test": [
+      {
+        "q": "How do you turn 学生です into a question?",
+        "options": ["ですか学生", "学生ですか", "か学生です", "学生じゃありません"],
+        "answer": 1,
+        "why": "か goes at the very end and the rest of the sentence stays the same."
+      },
+      {
+        "q": "Someone asks 日本人ですか and the guess is right. Which answer fits?",
+        "options": ["いいえ、日本人です", "はい、日本人じゃありません", "はい、日本人ですか", "はい、日本人です"],
+        "answer": 3,
+        "why": "はい agrees, and です confirms it. いいえ goes with じゃありません."
+      }
+    ],
+    "culture": "Japanese speakers rarely use あなた (\"you\") with someone whose name they know. They use the name with さん instead, even when speaking directly to that person, as Sakura and Naoki do here."
+  },
+  {
+    "slug": "this-and-that",
+    "title": "This and that in Japanese: これ, それ, あれ",
+    "goal": "Point at things and ask what they are.",
+    "description": "Learn the three Japanese words for this and that, and choose the right one by asking who is closer. Ask \"what is that?\" about sweets and a temple.",
+    "intro": "English has two pointing words: this and that. Japanese has three, because it matters whether a thing is near you, near the other person, or far from both. With them you can ask the name of anything you see.",
+    "words": ["kore", "sore", "are", "kasa", "okashi", "otera", "hon", "eki"],
+    "grammar": {
+      "title": "これ, それ or あれ: who is closer?",
+      "body": [
+        "これ is for a thing near you, the speaker. それ is for a thing near the person you are talking to. あれ is for a thing away from both of you.",
+        "So the word can change with the speaker. If you hold an umbrella, you call it これ. The person facing you calls the same umbrella それ.",
+        "English speakers often use それ for everything that is \"that\". For a building across the street, away from you both, say あれ. These three words stand alone. They don't go directly in front of a noun, so これ本 for \"this book\" is wrong."
+      ],
+      "pattern": "これ / それ / あれ + は + 〜です",
+      "examples": [
+        { "text": "これは傘です。", "roman": "kore wa kasa desu", "translation": "This is an umbrella. (I'm holding it.)" },
+        { "text": "それは何ですか。", "roman": "sore wa nan desu ka", "translation": "What is that? (You're holding it.)" },
+        { "text": "あれはお寺ですか。", "roman": "are wa otera desu ka", "translation": "Is that a temple? (It's over there.)" }
+      ],
+      "tip": "Ko is close to me, so is close to you, a is away from us.",
+      "check": {
+        "q": "Your friend is holding a book. You ask about it. Which word do you use?",
+        "options": ["それ", "これ", "あれ"],
+        "answer": 0,
+        "why": "The book is near the person you are talking to, so it is それ."
+      }
+    },
+    "dialogue": {
+      "scene": "Yumi and Kenta are out for a walk. Kenta is holding a small box.",
+      "lines": [
+        { "who": "Yumi", "text": "健太さん、それは何ですか。", "roman": "kenta-san, sore wa nan desu ka", "translation": "Kenta, what is that?" },
+        { "who": "Kenta", "text": "これはお菓子です。どうぞ。", "roman": "kore wa okashi desu. douzo", "translation": "These are sweets. Have some." },
+        { "who": "Yumi", "text": "ありがとうございます。あれはお寺ですか。", "roman": "arigatou gozaimasu. are wa otera desu ka", "translation": "Thank you. Is that a temple over there?" },
+        { "who": "Kenta", "text": "いいえ、お寺じゃありません。あれは駅です。", "roman": "iie, otera ja arimasen. are wa eki desu", "translation": "No, it's not a temple. That's the station." },
+        { "who": "Yumi", "text": "そうですか。", "roman": "sou desu ka", "translation": "Oh, I see." }
+      ],
+      "check": {
+        "q": "Yumi calls the sweets それ, but Kenta calls them これ. Why?",
+        "options": ["Kenta is more polite", "Yumi doesn't know what they are", "Kenta is the one holding them"],
+        "answer": 2,
+        "why": "The sweets are near Kenta. For him they are これ, and for Yumi they are それ."
+      }
+    },
+    "build": [
+      { "en": "What is this?", "tiles": ["これ", "は", "何", "ですか。"], "roman": ["kore", "wa", "nan", "desu ka"] },
+      { "en": "That over there is a temple.", "tiles": ["あれ", "は", "お寺", "です。"], "roman": ["are", "wa", "otera", "desu"] }
+    ],
+    "test": [
+      {
+        "q": "You and a friend look at a mountain far away. How do you ask what it is?",
+        "options": ["これは何ですか", "あれは何ですか", "それは何ですか"],
+        "answer": 1,
+        "why": "The mountain is far from both of you, so it is あれ."
+      },
+      {
+        "q": "You are holding an umbrella. A friend asks それは何ですか. How do you begin your answer?",
+        "options": ["それは", "あれは", "何は", "これは"],
+        "answer": 3,
+        "why": "It is near you, so in your mouth それ becomes これ: これは傘です."
+      }
+    ],
+    "culture": "Many people in Japan bring back a box of sweets from a trip for colleagues or friends. These gifts are called お土産 (omiyage), and stations often have shops that sell them."
+  },
+  {
+    "slug": "numbers-and-shopping",
+    "title": "Numbers and shopping in Japanese",
+    "goal": "Ask for a price, understand it and buy something.",
+    "description": "Order a coffee in Japanese: ask how much it is, understand prices in yen, say how many you want and ask for it politely with をください.",
+    "intro": "Start by reading the numbers aloud: 一 ichi, 二 ni, 三 san, 四 yon, 五 go, 六 roku, 七 nana, 八 hachi, 九 kyuu, 十 juu. For prices, 百 hyaku is 100. Put a number before it for more: 二百 nihyaku is 200, 五百 gohyaku is 500. A few change their sound, like 三百 sanbyaku, 300. Now you are ready to order a coffee.",
+    "words": ["mizu", "koohii", "hitotsu", "futatsu", "sumimasen", "ikura-desu-ka", "hyaku", "en"],
+    "grammar": {
+      "title": "〜をください: please give me",
+      "body": [
+        "To ask for something in a shop or café, say the thing, then をください. お水をください means \"Water, please\". を marks the thing you want and is said o. You can also point and say これをください, \"This one, please\".",
+        "To say how many, put 一つ (one) or 二つ (two) after を: コーヒーを二つください. These counting words work for most things.",
+        "English puts the number first: \"two coffees\". In Japanese, the thing comes first and the number follows it."
+      ],
+      "pattern": "thing + を (+ how many) + ください",
+      "examples": [
+        { "text": "お水をください。", "roman": "omizu o kudasai", "translation": "Water, please." },
+        { "text": "コーヒーを二つください。", "roman": "koohii o futatsu kudasai", "translation": "Two coffees, please." },
+        { "text": "これを一つください。", "roman": "kore o hitotsu kudasai", "translation": "One of these, please." }
+      ],
+      "tip": "The お in お水 is a polite extra. People usually say お水 when they order water.",
+      "check": { "q": "Which word is missing? これ＿ください。", "options": ["は", "を", "か"], "answer": 1, "why": "を marks the thing you ask for: これをください." }
+    },
+    "dialogue": {
+      "scene": "A customer orders at a small coffee stand.",
+      "lines": [
+        { "who": "Customer", "text": "すみません。コーヒーはいくらですか。", "roman": "sumimasen. koohii wa ikura desu ka", "translation": "Excuse me. How much is a coffee?" },
+        { "who": "Clerk", "text": "二百円です。", "roman": "nihyakuen desu", "translation": "It's 200 yen." },
+        { "who": "Customer", "text": "じゃあ、コーヒーを二つください。", "roman": "jaa, koohii o futatsu kudasai", "translation": "Then two coffees, please." },
+        { "who": "Clerk", "text": "はい、四百円です。", "roman": "hai, yonhyakuen desu", "translation": "Sure, that's 400 yen." },
+        { "who": "Customer", "text": "はい、どうぞ。", "roman": "hai, douzo", "translation": "Here you are." },
+        { "who": "Clerk", "text": "ありがとうございます。", "roman": "arigatou gozaimasu", "translation": "Thank you." }
+      ],
+      "check": {
+        "q": "Why does the clerk say 四百円?",
+        "options": ["One coffee costs 400 yen", "The customer gave 400 yen by mistake", "The customer ordered two coffees"],
+        "answer": 2,
+        "why": "One coffee is 二百円, 200 yen. Two coffees, 二つ, make 四百円, 400 yen."
+      }
+    },
+    "build": [
+      { "en": "Two waters, please.", "tiles": ["お水", "を", "二つ", "ください。"], "roman": ["omizu", "o", "futatsu", "kudasai"], "also": [["二つ", "お水", "を", "ください。"]] },
+      { "en": "Excuse me. How much is this?", "tiles": ["すみません。", "これ", "は", "いくら", "ですか。"], "roman": ["sumimasen", "kore", "wa", "ikura", "desu ka"] }
+    ],
+    "test": [
+      {
+        "q": "You have seen the price and decided to buy the thing in your hand. What do you say?",
+        "options": ["これをください", "これはいくらですか", "これは何ですか", "これじゃありません"],
+        "answer": 0,
+        "why": "をください asks for the thing. いくらですか only asks about the price."
+      },
+      {
+        "q": "Which sentence orders one coffee?",
+        "options": ["コーヒーは一つですか", "一つはコーヒーです", "コーヒーを一つください"],
+        "answer": 2,
+        "why": "The thing with を comes first, then the number, then ください."
+      }
+    ],
+    "culture": "Many shops in Japan have a small tray at the checkout. Put your money there instead of in the clerk's hand. Price tags often show two prices, and the one marked 税込 includes tax."
+  },
+  {
+    "slug": "family-and-friends",
+    "title": "Talk about family and friends in Japanese",
+    "goal": "Show a photo and say who the people in it are.",
+    "description": "Use の to say my friend, my mother's name or a family photo in Japanese, and learn why your own father and someone else's father are different words.",
+    "intro": "Japanese has two sets of family words. For your own family you say 母 (mother) and 父 (father). For someone else's you say お母さん and お父さん, with a respectful さん. In this lesson you learn the words for your own family and link them with の.",
+    "words": ["tomodachi", "haha", "chichi", "kazoku", "shashin", "ane", "otouto"],
+    "grammar": {
+      "title": "の links two nouns, like 's",
+      "body": [
+        "の joins two words, and the first one tells you more about the second. It often means \"whose\", like 's in English: 母の写真, \"my mother's photo\". With 私 it gives \"my\": 私の友達, \"my friend\".",
+        "It also covers many uses of \"of\": 家族の写真 is \"a photo of the family\". The main thing always comes last. 家族の写真 is a kind of photo, not a kind of family.",
+        "Because English \"of\" works the other way round, English speakers often reverse the order. 友達の先生 is a friend's teacher, but 先生の友達 is the teacher's friend."
+      ],
+      "pattern": "A の B = A's B, the B of A",
+      "examples": [
+        { "text": "私の友達です。", "roman": "watashi no tomodachi desu", "translation": "This is my friend." },
+        { "text": "母の名前は由美です。", "roman": "haha no namae wa yumi desu", "translation": "My mother's name is Yumi." },
+        { "text": "父の友達は医者です。", "roman": "chichi no tomodachi wa isha desu", "translation": "My father's friend is a doctor." }
+      ],
+      "tip": "Read の as 's and the order is the same as in English: 母の名前, mother's name.",
+      "check": { "q": "How do you say \"my friend's name\"?", "options": ["友達の名前", "名前の友達", "友達は名前"], "answer": 0, "why": "The owner comes first, then の, then the thing: 友達の名前." }
+    },
+    "dialogue": {
+      "scene": "Naoki sees a photo on Sakura's desk.",
+      "lines": [
+        { "who": "Naoki", "text": "これは家族の写真ですか。", "roman": "kore wa kazoku no shashin desu ka", "translation": "Is this a photo of your family?" },
+        { "who": "Sakura", "text": "はい、私の家族です。これは父です。", "roman": "hai, watashi no kazoku desu. kore wa chichi desu", "translation": "Yes, it's my family. This is my father." },
+        { "who": "Naoki", "text": "お父さんは会社員ですか。", "roman": "otousan wa kaishain desu ka", "translation": "Is your father an office worker?" },
+        { "who": "Sakura", "text": "いいえ、父は先生です。", "roman": "iie, chichi wa sensei desu", "translation": "No, my father is a teacher." },
+        { "who": "Naoki", "text": "これはお姉さんですか。", "roman": "kore wa oneesan desu ka", "translation": "Is this your older sister?" },
+        { "who": "Sakura", "text": "いいえ、姉の友達です。", "roman": "iie, ane no tomodachi desu", "translation": "No, that's my older sister's friend." }
+      ],
+      "check": {
+        "q": "Naoki says お父さん, but Sakura says 父. Why?",
+        "options": ["They mean two different men", "Sakura is talking about her own father", "父 is the more polite word"],
+        "answer": 1,
+        "why": "You use 父 for your own father when you talk to others. For someone else's father you say お父さん."
+      }
+    },
+    "build": [
+      { "en": "This is a photo of my family.", "tiles": ["これは", "私", "の", "家族", "の", "写真です。"], "roman": ["kore wa", "watashi", "no", "kazoku", "no", "shashin desu"] },
+      { "en": "My younger brother's friend is a student.", "tiles": ["弟", "の", "友達", "は", "学生です。"], "roman": ["otouto", "no", "tomodachi", "wa", "gakusei desu"] }
+    ],
+    "test": [
+      {
+        "q": "姉の友達は先生です。 Who is the teacher?",
+        "options": ["My older sister", "My friend", "My friend's older sister", "My older sister's friend"],
+        "answer": 3,
+        "why": "The main word comes last: 姉の友達 is a friend, namely my older sister's."
+      },
+      {
+        "q": "Which one means \"my older sister's photo\"?",
+        "options": ["写真の姉", "姉は写真", "姉の写真"],
+        "answer": 2,
+        "why": "Owner + の + thing. 写真の姉 would be \"the older sister in the photo\"."
+      }
+    ],
+    "culture": "Japanese words for brothers and sisters show age. 姉 is an older sister and 妹 (imouto) is a younger one. 兄 (ani) is an older brother and 弟 is a younger one."
+  },
+  {
+    "slug": "daily-routine-verbs",
+    "title": "Everyday Japanese verbs: eat, drink, read",
+    "goal": "Say what you do and don't do every day.",
+    "description": "Say what you eat, drink, read and watch in Japanese. Learn the polite verb endings 〜ます and 〜ません and where to put を, with a breakfast chat.",
+    "intro": "The cards show verbs as you find them in a dictionary: 食べる, 飲む. In polite conversation they end in ます: 食べます, 飲みます. In this lesson you use four of these verbs to talk about your morning. Learn each ます form as you meet it.",
+    "words": ["taberu", "nomu", "pan", "ocha", "miru", "yomu", "terebi", "maiasa"],
+    "grammar": {
+      "title": "〜を〜ます: say what you do",
+      "body": [
+        "The verb goes at the end of the sentence, and the thing you eat, drink or read goes before it with を: パンを食べます, \"I eat bread\". を is said o.",
+        "ます is the polite ending for things you do regularly or will do. For \"don't\", change ます to ません: パンを食べません. For a question, add か: パンを食べますか.",
+        "English speakers often put the verb in the middle, as in \"I eat bread\". In Japanese, wait with the verb until the end. It doesn't change for I, you or they."
+      ],
+      "pattern": "thing + を + verb ます / ません",
+      "examples": [
+        { "text": "パンを食べます。", "roman": "pan o tabemasu", "translation": "I eat bread." },
+        { "text": "お茶を飲みます。", "roman": "ocha o nomimasu", "translation": "I drink tea." },
+        { "text": "パンを食べません。", "roman": "pan o tabemasen", "translation": "I don't eat bread." }
+      ],
+      "tip": "The four verbs of this lesson: 食べます tabemasu, 飲みます nomimasu, 見ます mimasu, 読みます yomimasu. And 何 (what) is said nani before を: 何を飲みますか.",
+      "check": {
+        "q": "How do you say \"I don't drink tea\"?",
+        "options": ["お茶を飲みます", "飲みませんお茶を", "お茶を飲みません"],
+        "answer": 2,
+        "why": "ません makes it negative, and the verb stays at the end."
+      }
+    },
+    "dialogue": {
+      "scene": "Yumi asks Kenta what mornings are like.",
+      "lines": [
+        { "who": "Yumi", "text": "毎朝、パンを食べますか。", "roman": "maiasa, pan o tabemasu ka", "translation": "Do you eat bread every morning?" },
+        { "who": "Kenta", "text": "いいえ、食べません。ご飯を食べます。", "roman": "iie, tabemasen. gohan o tabemasu", "translation": "No, I don't. I eat rice." },
+        { "who": "Yumi", "text": "何を飲みますか。", "roman": "nani o nomimasu ka", "translation": "What do you drink?" },
+        { "who": "Kenta", "text": "お茶を飲みます。", "roman": "ocha o nomimasu", "translation": "I drink tea." },
+        { "who": "Yumi", "text": "テレビを見ますか。", "roman": "terebi o mimasu ka", "translation": "Do you watch TV?" },
+        { "who": "Kenta", "text": "いいえ、見ません。本を読みます。", "roman": "iie, mimasen. hon o yomimasu", "translation": "No, I don't. I read a book." }
+      ],
+      "check": {
+        "q": "What does Kenta do in the morning?",
+        "options": ["Eats bread and reads", "Drinks tea and reads", "Drinks tea and watches TV"],
+        "answer": 1,
+        "why": "Kenta says お茶を飲みます and 本を読みます, but answers the questions about bread and TV with ません."
+      }
+    },
+    "build": [
+      { "en": "I don't drink coffee.", "tiles": ["コーヒー", "を", "飲みません。"], "roman": ["koohii", "o", "nomimasen"] },
+      { "en": "I read a book every morning.", "tiles": ["毎朝", "本", "を", "読みます。"], "roman": ["maiasa", "hon", "o", "yomimasu"], "also": [["本", "を", "毎朝", "読みます。"]] }
+    ],
+    "test": [
+      {
+        "q": "Someone asks テレビを見ますか. You never do. What do you answer?",
+        "options": ["いいえ、見ません", "いいえ、見ます", "はい、見ます", "いいえ、テレビじゃありません"],
+        "answer": 0,
+        "why": "Verbs say no with ません. じゃありません is the negative of です, not of a verb."
+      },
+      {
+        "q": "Which sentence has the right order for \"Yumi reads a book\"?",
+        "options": ["由美さんは読みます本を", "由美さんは本を読みます", "読みます由美さんは本を"],
+        "answer": 1,
+        "why": "The person comes first with は, then the thing with を, and the verb comes last."
+      }
+    ],
+    "culture": "Before eating, people in Japan say いただきます, and after the meal ごちそうさまでした. Both express thanks for the food. Many people say them even at home."
+  },
+  {
+    "slug": "places-and-going",
+    "title": "Say where you are going in Japanese",
+    "goal": "Say where you are going and what you do there.",
+    "description": "Going to the park or reading in the library? Learn when a Japanese place takes に or へ and when it takes で, with everyday places around town.",
+    "intro": "Small words after a place tell you if someone is going there or is already doing something there. In this lesson you learn the names of places in town, ask where someone is going, and say what you do when you get there.",
+    "words": ["iku", "toshokan", "konbini", "kau", "doko", "kouen", "gakkou"],
+    "grammar": {
+      "title": "に行きます or で: going or doing?",
+      "body": [
+        "With 行きます, \"go\", put に after the place: 図書館に行きます, \"I go to the library\". に marks where you end up. You can also hear へ, said e. With 行きます it means the same.",
+        "When you do something at a place, put で after it: 図書館で本を読みます, \"I read books at the library\". で marks where the action happens.",
+        "English speakers often use に for every \"in\" and \"at\". Look at the verb instead. If it is \"go\", use に. If it is eat, read, buy or another activity, use で."
+      ],
+      "pattern": "place + に / へ + 行きます; place + で + activity",
+      "examples": [
+        { "text": "図書館に行きます。", "roman": "toshokan ni ikimasu", "translation": "I go to the library." },
+        { "text": "図書館で本を読みます。", "roman": "toshokan de hon o yomimasu", "translation": "I read books at the library." },
+        { "text": "コンビニでパンを買います。", "roman": "konbini de pan o kaimasu", "translation": "I buy bread at the convenience store." }
+      ],
+      "tip": "に is like an arrow to the place. で is like a stage where something happens.",
+      "check": {
+        "q": "Which word is missing? 図書館＿お茶を飲みません。",
+        "options": ["に", "を", "で"],
+        "answer": 2,
+        "why": "Drinking is an activity that happens at the library, so the place takes で."
+      }
+    },
+    "dialogue": {
+      "scene": "Naoki meets Sakura on the street.",
+      "lines": [
+        { "who": "Naoki", "text": "さくらさん、どこに行きますか。", "roman": "sakura-san, doko ni ikimasu ka", "translation": "Sakura, where are you going?" },
+        { "who": "Sakura", "text": "公園に行きます。", "roman": "kouen ni ikimasu", "translation": "I'm going to the park." },
+        { "who": "Naoki", "text": "公園で何をしますか。", "roman": "kouen de nani o shimasu ka", "translation": "What are you going to do at the park?" },
+        { "who": "Sakura", "text": "本を読みます。直樹さんは？", "roman": "hon o yomimasu. naoki-san wa?", "translation": "I'm going to read a book. And you, Naoki?" },
+        {
+          "who": "Naoki",
+          "text": "コンビニに行きます。お茶を買います。",
+          "roman": "konbini ni ikimasu. ocha o kaimasu",
+          "translation": "I'm going to the convenience store. I'm going to buy tea."
+        }
+      ],
+      "check": {
+        "q": "Sakura says 公園に, but Naoki asks 公園で何をしますか. Why で?",
+        "options": ["The question is about an activity at the park", "The park is far away", "It is the first word of the question"],
+        "answer": 0,
+        "why": "します, \"do\", is an activity, so the place where it happens takes で."
+      }
+    },
+    "build": [
+      {
+        "en": "I buy water at the convenience store.",
+        "tiles": ["コンビニ", "で", "水", "を", "買います。"],
+        "roman": ["konbini", "de", "mizu", "o", "kaimasu"],
+        "also": [["水", "を", "コンビニ", "で", "買います。"]]
+      },
+      { "en": "I go to school every morning.", "tiles": ["毎朝", "学校", "に", "行きます。"], "roman": ["maiasa", "gakkou", "ni", "ikimasu"], "also": [["学校", "に", "毎朝", "行きます。"]] }
+    ],
+    "test": [
+      {
+        "q": "You want to say that you are on your way to the station. Which sentence is right?",
+        "options": ["駅で行きます", "駅に行きます", "駅を行きます", "駅は行きますか"],
+        "answer": 1,
+        "why": "The station is where you end up, so it takes に (or へ) with 行きます."
+      },
+      {
+        "q": "How is へ said in 公園へ行きます?",
+        "options": ["he", "ha", "ni", "e"],
+        "answer": 3,
+        "why": "As a direction word after a place, へ is said e, although it is written with the letter for he."
+      }
+    ],
+    "culture": "Most convenience stores in Japan are open day and night. Besides snacks and hot drinks, many have a cash machine, and you can pay bills or send parcels there."
+  },
+  {
+    "slug": "time-and-days",
+    "title": "Tell the time in Japanese",
+    "goal": "Ask the time and say when you do something.",
+    "description": "Ask what time it is, say o'clock and half past in Japanese, and learn why seven o'clock takes に but tomorrow does not. With a chat before bed.",
+    "intro": "To tell the time, put a number before 時, \"o'clock\". Most are regular: 五時 goji is five, 十時 juuji is ten. Learn three by heart: 四時 yoji (four), 七時 shichiji (seven) and 九時 kuji (nine). For half past, add 半.",
+    "words": ["ji", "okiru", "neru", "ashita", "han", "ima", "nichiyoubi", "kyou"],
+    "grammar": {
+      "title": "に says when: at seven, on Sunday",
+      "body": [
+        "Put に after a clock time to say when something happens: 七時に起きます, \"I get up at seven\". The same に works for days of the week: 日曜日に, \"on Sunday\".",
+        "Some time words don't take に: 今日 (today), 明日 (tomorrow), 今 (now) and 毎朝 (every morning). English is similar here. You say \"at seven\" and \"on Sunday\", but not \"at tomorrow\".",
+        "The usual mistake is to put に after 明日. Say 明日、六時に起きます: no に after \"tomorrow\", but に after \"six o'clock\"."
+      ],
+      "pattern": "clock time / day of the week + に + verb",
+      "examples": [
+        { "text": "七時に起きます。", "roman": "shichiji ni okimasu", "translation": "I get up at seven." },
+        { "text": "十一時に寝ます。", "roman": "juuichiji ni nemasu", "translation": "I go to bed at eleven." },
+        { "text": "明日、六時に起きます。", "roman": "ashita, rokuji ni okimasu", "translation": "Tomorrow I'm getting up at six." }
+      ],
+      "tip": "If English uses \"at\" or \"on\" before the time, Japanese usually uses に after it.",
+      "check": {
+        "q": "How do you say \"I go to bed at ten\"?",
+        "options": ["十時に寝ます", "十時で寝ます", "十時を寝ます"],
+        "answer": 0,
+        "why": "A clock time takes に. で is for the place where you do something."
+      }
+    },
+    "dialogue": {
+      "scene": "Yumi and her friend Kenta are staying at a hotel in the mountains. It is evening.",
+      "lines": [
+        { "who": "Yumi", "text": "今、何時ですか。", "roman": "ima, nanji desu ka", "translation": "What time is it now?" },
+        { "who": "Kenta", "text": "九時半です。", "roman": "kujihan desu", "translation": "It's half past nine." },
+        { "who": "Yumi", "text": "明日、何時に起きますか。", "roman": "ashita, nanji ni okimasu ka", "translation": "What time are you getting up tomorrow?" },
+        { "who": "Kenta", "text": "五時に起きます。山に行きます。", "roman": "goji ni okimasu. yama ni ikimasu", "translation": "I'm getting up at five. I'm going to the mountain." },
+        { "who": "Yumi", "text": "五時ですか。明日は日曜日ですよ。", "roman": "goji desu ka. ashita wa nichiyoubi desu yo", "translation": "At five? Tomorrow is Sunday, you know." },
+        { "who": "Kenta", "text": "はい。今日は十時に寝ます。", "roman": "hai. kyou wa juuji ni nemasu", "translation": "Yes. I'm going to bed at ten today." }
+      ],
+      "check": {
+        "q": "How long is it until Kenta goes to bed?",
+        "options": ["An hour and a half", "Half an hour", "One hour"],
+        "answer": 1,
+        "why": "It is 九時半, 9:30, and Kenta goes to bed at 十時, 10:00."
+      }
+    },
+    "build": [
+      { "en": "I get up at six thirty.", "tiles": ["六時半", "に", "起きます。"], "roman": ["rokujihan", "ni", "okimasu"] },
+      { "en": "Tomorrow I'm going to bed at nine.", "tiles": ["明日", "九時", "に", "寝ます。"], "roman": ["ashita", "kuji", "ni", "nemasu"], "also": [["九時", "に", "明日", "寝ます。"]] }
+    ],
+    "test": [
+      { "q": "Which sentence is correct?", "options": ["明日に行きます", "今に寝ます", "日曜日に行きます"], "answer": 2, "why": "Days of the week take に. 明日 and 今 stand alone, without に." },
+      { "q": "How do you read 七時?", "options": ["shichiji", "yoji", "kuji", "ichiji"], "answer": 0, "why": "七時 is shichiji. Yoji is four o'clock and kuji is nine o'clock." }
+    ],
+    "culture": "Timetables in Japan usually use the 24-hour clock, so a train at 15:00 leaves at three in the afternoon. In conversation people say 三時, sanji, and put 午後 (gogo, p.m.) in front if it isn't clear."
+  },
+  {
+    "slug": "likes",
+    "title": "Say what you like in Japanese",
+    "goal": "Say what you like and ask others about their taste.",
+    "description": "Talk about food, music, movies and pets in Japanese. Learn why the thing you like takes が with 好きです, and ask what kind someone likes with どんな.",
+    "intro": "Talking about what you like is an easy way to get to know someone. The word is 好き, and it works a little differently from the English verb \"like\". In this lesson you use it for food, animals, music and movies.",
+    "words": ["suki", "sushi", "neko", "inu", "ongaku", "eiga", "tabemono", "donna"],
+    "grammar": {
+      "title": "〜が好きです: I like ...",
+      "body": [
+        "Put が after the thing you like and end with 好きです: 猫が好きです, \"I like cats\". 好き is not a verb. It is closer to \"liked\" or \"favorite\", so it needs です, just like 学生です.",
+        "Because it goes with です, the negative is 好きじゃありません and the question is 好きですか. In a negative answer, が often becomes は: 猫は好きじゃありません.",
+        "English \"like\" is a verb, so many learners use を, as in パンを食べます. With 好きです, use が. If you need to say who likes it, start with 私は or a name with は."
+      ],
+      "pattern": "(person は) thing + が + 好きです",
+      "examples": [
+        { "text": "すしが好きです。", "roman": "sushi ga suki desu", "translation": "I like sushi." },
+        { "text": "私は猫が好きです。", "roman": "watashi wa neko ga suki desu", "translation": "I like cats." },
+        { "text": "犬が好きですか。", "roman": "inu ga suki desu ka", "translation": "Do you like dogs?" }
+      ],
+      "tip": "The u in 好き is almost silent, so it sounds like \"ski\".",
+      "check": {
+        "q": "How do you say \"I like dogs\"?",
+        "options": ["私は犬です", "犬が好きです", "犬を好きます"],
+        "answer": 1,
+        "why": "The thing you like takes が, and 好き needs です. 好きます is not how you say \"like\", and 私は犬です means \"I am a dog\"."
+      }
+    },
+    "dialogue": {
+      "scene": "Sakura and Naoki talk about what they like.",
+      "lines": [
+        { "who": "Sakura", "text": "直樹さんは、どんな音楽が好きですか。", "roman": "naoki-san wa, donna ongaku ga suki desu ka", "translation": "Naoki, what kind of music do you like?" },
+        { "who": "Naoki", "text": "ジャズが好きです。", "roman": "jazu ga suki desu", "translation": "I like jazz." },
+        {
+          "who": "Sakura",
+          "text": "どんな食べ物が好きですか。すしが好きですか。",
+          "roman": "donna tabemono ga suki desu ka. sushi ga suki desu ka",
+          "translation": "What kind of food do you like? Do you like sushi?"
+        },
+        {
+          "who": "Naoki",
+          "text": "いいえ、すしは好きじゃありません。ラーメンが好きです。",
+          "roman": "iie, sushi wa suki ja arimasen. raamen ga suki desu",
+          "translation": "No, I don't like sushi. I like ramen."
+        },
+        { "who": "Sakura", "text": "そうですか。私はすしが好きです。", "roman": "sou desu ka. watashi wa sushi ga suki desu", "translation": "I see. I like sushi." }
+      ],
+      "check": {
+        "q": "Which one does only one of them like?",
+        "options": ["Sushi", "Coffee", "Movies"],
+        "answer": 0,
+        "why": "Sakura says すしが好きです, but Naoki says すしは好きじゃありません. They don't talk about coffee or movies."
+      }
+    },
+    "build": [
+      { "en": "I like movies.", "tiles": ["私は", "映画", "が", "好きです。"], "roman": ["watashi wa", "eiga", "ga", "suki desu"] },
+      { "en": "What kind of food do you like?", "tiles": ["どんな", "食べ物", "が", "好き", "ですか。"], "roman": ["donna", "tabemono", "ga", "suki", "desu ka"] }
+    ],
+    "test": [
+      { "q": "Which word is missing? 音楽＿好きです。", "options": ["を", "に", "で", "が"], "answer": 3, "why": "With 好きです the thing you like takes が, not を." },
+      {
+        "q": "Someone asks どんな映画が好きですか. Which answer fits?",
+        "options": ["アニメが好きです", "はい、好きです", "映画を見ます"],
+        "answer": 0,
+        "why": "どんな asks \"what kind\", so you name a kind, such as anime. はい only answers a yes or no question."
+      }
+    ],
+    "culture": "Be careful when the \"thing\" is a person. 好きです said to someone face to face usually means \"I have feelings for you\", and it is a common way to start a relationship."
+  }
+]

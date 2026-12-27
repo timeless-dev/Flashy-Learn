@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { lessonResults } from "../lessons/results";
 import { useProgress } from "./provider";
 import type { DailyActivity, ProgressStore, ReviewLogEntry, SrsRecord } from "./types";
 
@@ -65,6 +66,13 @@ export function useSrsStates(lang: string) {
 export function useActivity(sinceDays = 400) {
   const r = useStoreData<DailyActivity[]>(`activity:${sinceDays}`, (s) => s.loadActivity(sinceDays), EMPTY);
   return { activity: r.data, loading: r.loading, error: r.error };
+}
+
+/** The learner's best result per lesson and checkpoint, by mode ("lesson:say-hello"). */
+export function useLessonResults(lang: string) {
+  const r = useStoreData<{ mode: string; total: number; correct: number }[]>(`lessons:${lang}`, (s) => s.loadLessonAttempts(lang), EMPTY);
+  const results = useMemo(() => lessonResults(r.data), [r.data]);
+  return { results, loading: r.loading };
 }
 
 export function useLogs(lang: string, sinceDays = 30) {

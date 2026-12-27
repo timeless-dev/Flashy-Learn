@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
+import type { LessonLinks } from "@/lib/lessons/links";
 import { useProgress } from "@/lib/progress/provider";
 import { usePractice } from "@/lib/progress/use-practice";
 import { practiceWords, type SessionWords } from "@/lib/session-words";
@@ -15,6 +16,7 @@ import type { Card, Level, Topic } from "@/lib/types";
 import { cn, dayKey, sameAnswer, scopeQuery, shuffle } from "@/lib/utils";
 import { useLanguage } from "../language-context";
 import { Magpie } from "../art/illustrations";
+import { LessonThatHelps } from "../lessons/lesson-link";
 import { SessionSkeleton, SessionTopBar, StatTile } from "../session-ui";
 import { SessionIntro } from "../study/session-intro";
 import { buttonVariants } from "../ui/button";
@@ -32,7 +34,7 @@ interface Tile {
   spoken?: string;
 }
 
-export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[] }) {
+export function MatchGame({ topics, levels, lessons }: { topics: Topic[]; levels: Level[]; lessons: LessonLinks }) {
   const language = useLanguage();
   const lang = language.code;
   const search = useSearchParams();
@@ -58,6 +60,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
   const saved = useRef(false);
   /** Words that were part of a wrong pair this round: matching them afterwards isn't counted as right. */
   const missed = useRef(new Set<string>());
+  const [missedCards, setMissedCards] = useState<Card[]>([]);
   const [learned, setLearned] = useState(0);
 
   const bestKey = `flashy:v1:match-best:${lang}:${topic ?? ""}:${level ?? ""}`;
@@ -98,6 +101,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
         setElapsed(0);
         saved.current = false;
         missed.current.clear();
+        setMissedCards([]);
         setLearned(0);
         const b = Number(localStorage.getItem(bestKey));
         setBest(Number.isFinite(b) && b > 0 ? b : null);
@@ -151,6 +155,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
       }
     } else {
       missed.current.add(selected.cardId).add(tile.cardId);
+      setMissedCards(cards?.filter((c) => missed.current.has(c.id)) ?? []);
       setMistakes((n) => n + 1);
       setWrong([selected.id, tile.id]);
       setSelected(null);
@@ -272,6 +277,9 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
                 </li>
               ))}
             </ul>
+            <div className="mx-auto max-w-sm">
+              <LessonThatHelps cards={missedCards} links={lessons} />
+            </div>
             <div className="mx-auto mt-8 grid max-w-sm gap-2">
               <button type="button" onClick={() => setLoadKey((k) => k + 1)} className={buttonVariants({ size: "lg" })}>
                 <RotateCcw className="size-4" /> Play again

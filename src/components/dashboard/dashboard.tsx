@@ -24,8 +24,8 @@ function FirstSteps({ language, words }: { language: Language; words: number }) 
     ...(language.script_name
       ? [{ href: `${base}/alphabet`, title: language.script_name === "Alphabet" ? "See the letters" : `Have a look at ${language.script_name}`, text: "Tap one to hear it. No need to memorise." }]
       : []),
+    { href: `${base}/lessons`, title: "Take lesson 1", text: "Your first words, one rule and a real conversation." },
     { href: `${base}/study`, title: `Learn ${pluralize(words, "word")}`, text: "See them first, then try the cards." },
-    { href: `${base}/quiz?type=meaning&count=5`, title: "Try a short quiz", text: "Five easy questions. Mistakes cost nothing." },
   ];
   return (
     <ol className="mt-6 grid gap-2">

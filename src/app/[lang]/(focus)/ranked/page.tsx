@@ -4,8 +4,9 @@ import { Suspense } from "react";
 import { RankedSession } from "@/components/ranked/ranked-session";
 import { SessionSkeleton } from "@/components/session-ui";
 import { getLanguage } from "@/lib/content";
+import { NO_INDEX } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Ranked exam" };
+export const metadata: Metadata = { title: "Ranked exam", robots: NO_INDEX };
 
 export default function RankedPage({ params }: PageProps<"/[lang]/ranked">) {
   return (

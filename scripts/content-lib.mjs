@@ -2,12 +2,13 @@
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { SCRIPT_GUIDES } from "../src/components/alphabet/guides.ts";
+import { lessonProblems } from "./lessons-lib.mjs";
 import { cardProblems } from "../src/lib/card-rules.ts";
 import { PAPER_FORMATS, PAPER_PREFIXES, parsePaperKey } from "../src/lib/mock-papers.ts";
 
 export const ROOT = resolve(import.meta.dirname, "..");
 export const CONTENT = join(ROOT, "content");
-const FILES = ["exams", "levels", "topics", "cards", "questions", "characters"];
+const FILES = ["exams", "levels", "topics", "cards", "questions", "characters", "lessons"];
 
 export function readJson(path, fallback = []) {
   if (!existsSync(path)) return fallback;
@@ -113,6 +114,8 @@ export function validate(bundle, languages) {
   const kinds = SCRIPT_GUIDES[lang]?.groups.map((g) => g.kind);
   if (kinds) for (const c of bundle.characters) if (!kinds.includes(c.kind)) e(`character ${c.char}: kind "${c.kind}" isn't one of ${kinds.join(", ")}`);
 
+  if (bundle.lessons?.length) for (const p of lessonProblems(lang, bundle.lessons, bundle.cards)) e(p);
+
   for (const p of paperProblems(bundle.questions)) e(p);
 
   for (const q of bundle.questions) {
@@ -138,6 +141,7 @@ export function summary(bundle) {
     cards: bundle.cards.length,
     questions: bundle.questions.length,
     characters: bundle.characters.length,
+    lessons: bundle.lessons.length,
     cardsPerLevel: count(bundle.cards, (c) => c.level),
     cardsPerTopic: count(bundle.cards, (c) => c.topics),
     questionsPerKind: count(bundle.questions, (q) => q.kind),

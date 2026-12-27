@@ -173,6 +173,14 @@ export const supabaseSource: ContentSource = {
     return valid.map((id) => byId.get(id)).filter((c): c is Card => !!c);
   },
 
+  async cardsByKeys(lang, keys) {
+    if (!keys.length) return [];
+    const db = getPublicSupabase();
+    const rows = check(await db.from("card_view").select("*").eq("language_code", lang).in("key", keys), "cardsByKeys") as Row[];
+    const byKey = new Map(rows.map((r) => [r.key, toCard(r)]));
+    return keys.map((key) => byKey.get(key)).filter((c): c is Card => !!c);
+  },
+
   async newCards(lang, scope, excludeIds, limit) {
     const db = getPublicSupabase();
     const rows = check(

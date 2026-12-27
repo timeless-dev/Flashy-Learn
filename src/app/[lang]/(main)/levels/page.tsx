@@ -6,9 +6,20 @@ import { Magpie } from "@/components/art/illustrations";
 import { LevelsSection } from "@/components/dashboard/dashboard";
 import { LevelsHeroSkeleton } from "@/components/page-skeletons";
 import { buttonVariants } from "@/components/ui/button";
-import { getExams, getLevels, getQuestionStats } from "@/lib/content";
+import { getExams, getLanguage, getLevels, getQuestionStats } from "@/lib/content";
+import { pageMeta } from "@/lib/seo";
 
-export const metadata: Metadata = { title: "Exam levels" };
+export async function generateMetadata({ params }: PageProps<"/[lang]/levels">): Promise<Metadata> {
+  const { lang } = await params;
+  const [language, exams, levels] = await Promise.all([getLanguage(lang), getExams(lang), getLevels(lang)]);
+  if (!language) return {};
+  const exam = exams[0]?.name;
+  return pageMeta({
+    title: exam ? `${exam} vocabulary lists and practice` : `${language.name} vocabulary by level`,
+    description: `Free ${language.name} word lists for ${levels.length} levels${exam ? ` of the ${exam} exam, with grammar, reading and listening practice questions` : ""}. Every word has audio and an example sentence.`,
+    path: `/${lang}/levels`,
+  });
+}
 
 export default function LevelsPage({ params }: PageProps<"/[lang]/levels">) {
   return (

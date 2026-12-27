@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { NO_INDEX } from "@/lib/seo";
 import { Suspense } from "react";
 import { ProgressView } from "@/components/dashboard/progress-view";
 import { CardGridSkeleton } from "@/components/page-skeletons";
 import { getCardCount, getLevels, getTopics } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Progress" };
+export const metadata: Metadata = { title: "Progress", robots: NO_INDEX };
 
 export default function ProgressPage({ params }: PageProps<"/[lang]/progress">) {
   return (

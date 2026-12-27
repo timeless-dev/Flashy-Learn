@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { clozeParts } from "@/lib/example";
+import type { LessonLinks } from "@/lib/lessons/links";
 import { useProgress } from "@/lib/progress/provider";
 import { usePractice } from "@/lib/progress/use-practice";
 import { practiceWords, type SessionWords } from "@/lib/session-words";
@@ -14,6 +15,7 @@ import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
 import { cn, dayKey, escapeRegExp, sample, sameAnswer, shuffle } from "@/lib/utils";
 import { useLanguage } from "../language-context";
+import { LearnThis } from "../lessons/lesson-link";
 import { SessionSkeleton, SessionTopBar } from "../session-ui";
 import { SessionIntro } from "../study/session-intro";
 import { buttonVariants } from "../ui/button";
@@ -95,7 +97,7 @@ function buildQuestions(items: Card[], pool: Card[], mode: QuizMode): QuizQuesti
   });
 }
 
-export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level[] }) {
+export function QuizSession({ topics, levels, lessons }: { topics: Topic[]; levels: Level[]; lessons: LessonLinks }) {
   const language = useLanguage();
   const lang = language.code;
   const search = useSearchParams();
@@ -289,6 +291,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
           durationMs={durationMs}
           mode={mode}
           scope={{ topic, level }}
+          lessons={lessons}
           onRestart={() => setLoadKey((k) => k + 1)}
           exitHref={exitHref}
         />
@@ -487,6 +490,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                   </p>
                 )}
                 {!wasCorrect && current.card.mnemonic && <p className="mt-2 text-xs text-slate-500">💡 {current.card.mnemonic}</p>}
+                {!wasCorrect && <LearnThis card={current.card} links={lessons} className="mt-1" />}
               </motion.div>
             )}
           </motion.div>

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
@@ -5,8 +6,14 @@ import { LevelsSection, TipCard, TodayCard, TopicsSection, WeekStrip } from "@/c
 import { ModeGrid } from "@/components/dashboard/mode-grid";
 import { RankedCard } from "@/components/ranked/ranked-card";
 import { DashboardSectionsSkeleton } from "@/components/page-skeletons";
+import { LessonsCard } from "@/components/lessons/lesson-path";
 import { SectionHeader, Skeleton } from "@/components/ui/primitives";
 import { getCardCount, getExams, getLanguage, getLevels, getTopics } from "@/lib/content";
+import { lessonRefs } from "@/lib/lessons";
+import { NO_INDEX } from "@/lib/seo";
+
+// The learner's own page. What Flashy offers for a language is on /learn/<language>.
+export const metadata: Metadata = { robots: NO_INDEX };
 
 type Params = PageProps<"/[lang]">["params"];
 
@@ -22,6 +29,9 @@ export default function LanguageHome({ params }: PageProps<"/[lang]">) {
           <TipCard />
         </div>
       </div>
+      <Suspense fallback={<Skeleton className="h-64 rounded-[2rem]" />}>
+        <Lessons params={params} />
+      </Suspense>
       <Suspense fallback={<Skeleton className="h-28 rounded-[2rem]" />}>
         <Ranked params={params} />
       </Suspense>
@@ -37,6 +47,11 @@ async function Today({ params }: { params: Params }) {
   const [language, totalCards] = await Promise.all([getLanguage(lang), getCardCount(lang)]);
   if (!language) notFound();
   return <TodayCard language={language} totalCards={totalCards} />;
+}
+
+async function Lessons({ params }: { params: Params }) {
+  const lessons = lessonRefs((await params).lang);
+  return lessons.length ? <LessonsCard lessons={lessons} /> : null;
 }
 
 async function Ranked({ params }: { params: Params }) {

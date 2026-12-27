@@ -3,10 +3,12 @@
 import { Check, Layers, RotateCcw, Sparkles, X } from "lucide-react";
 import { motion } from "motion/react";
 import Link from "next/link";
+import type { LessonLinks } from "@/lib/lessons/links";
 import { spokenTerm } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
 import { formatDuration, pluralize, scopeQuery } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
+import { LessonThatHelps } from "../lessons/lesson-link";
 import { StatTile } from "../session-ui";
 import { buttonVariants } from "../ui/button";
 import { Ring } from "../ui/primitives";
@@ -34,6 +36,7 @@ export function QuizResults({
   durationMs,
   mode,
   scope,
+  lessons,
   onRestart,
   exitHref,
 }: {
@@ -44,6 +47,7 @@ export function QuizResults({
   durationMs: number;
   mode: string;
   scope: { topic?: string | null; level?: string | null };
+  lessons: LessonLinks;
   onRestart: () => void;
   exitHref: string;
 }) {
@@ -110,6 +114,8 @@ export function QuizResults({
           </ul>
         </div>
       )}
+
+      <LessonThatHelps cards={mistakes.map((m) => m.card)} links={lessons} />
 
       <div className="mt-8 grid gap-2 sm:grid-cols-2">
         {mistakeIds.length > 0 ? (

@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
+import { NO_INDEX } from "@/lib/seo";
 import { Suspense } from "react";
 import { PracticeHub } from "@/components/dashboard/practice-hub";
 import { SectionSkeleton } from "@/components/page-skeletons";
 import { getExams, getLevels, getTopics } from "@/lib/content";
 
-export const metadata: Metadata = { title: "Practice" };
+export const metadata: Metadata = { title: "Practice", robots: NO_INDEX };
 
 export default function PracticePage({ params }: PageProps<"/[lang]/practice">) {
   return (
