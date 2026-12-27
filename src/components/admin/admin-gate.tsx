@@ -27,7 +27,7 @@ export function AdminGate({ children }: { children: React.ReactNode }) {
   if (authReady && !user) {
     return (
       <Notice title="Sign in first">
-        This page is for the people who run Flashy.
+        This page is for the people who run Wordopus.
         <Link href="/login?next=/admin" className={buttonVariants({ variant: "dark", size: "lg", className: "mt-6 flex" })}>
           Sign in
         </Link>

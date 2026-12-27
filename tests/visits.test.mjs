@@ -31,11 +31,11 @@ test("phones, tablets and computers are told apart", () => {
 });
 
 test("the source is the other site's name only", () => {
-  assert.equal(sourceOf("https://www.google.com/search?q=learn+korean", "flashy.app"), "google.com");
-  assert.equal(sourceOf("https://flashy.app/ko", "www.flashy.app"), "direct");
+  assert.equal(sourceOf("https://www.google.com/search?q=learn+korean", "wordopus.com"), "google.com");
+  assert.equal(sourceOf("https://wordopus.com/ko", "www.wordopus.com"), "direct");
   assert.equal(sourceOf("http://localhost:3000/ko", "localhost:3000"), "direct");
-  assert.equal(sourceOf("", "flashy.app"), "direct");
-  assert.equal(sourceOf("not a url", "flashy.app"), "direct");
+  assert.equal(sourceOf("", "wordopus.com"), "direct");
+  assert.equal(sourceOf("not a url", "wordopus.com"), "direct");
 });
 
 test("the language comes from the address", () => {

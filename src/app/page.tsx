@@ -17,8 +17,10 @@ import { landingHref } from "@/lib/landing";
 import { MODES } from "@/lib/modes";
 import type { Language } from "@/lib/types";
 import { JsonLd } from "@/components/json-ld";
-import { ORGANIZATION, pageMeta } from "@/lib/seo";
-import { absolute } from "@/lib/site";
+import { OctopusWithCards } from "@/components/art/octopus";
+import { getLessons } from "@/lib/lessons";
+import { pageMeta, siteGraph } from "@/lib/seo";
+import { OFFER, SITE_NAME } from "@/lib/site";
 import { cn } from "@/lib/utils";
 
 // Poster lettering for the Japanese and Chinese greetings. Only this page needs it.
@@ -32,7 +34,7 @@ export const metadata: Metadata = pageMeta({
 
 const STEPS = [
   { title: "Meet a word", body: "Pick a topic you care about or an exam level. Every card has sound, an example and a memory hook.", look: "bg-lemon -rotate-1" },
-  { title: "Pull it back", body: "Say the answer before you flip. Then tell Flashy how hard it was: again, hard, good or easy.", look: "bg-cream rotate-1" },
+  { title: "Pull it back", body: "Say the answer before you flip. Then tell Wordopus how hard it was: again, hard, good or easy.", look: "bg-cream rotate-1" },
   { title: "See it in time", body: "Easy words wait for weeks. Tricky ones return within minutes. You only review what is about to slip.", look: "bg-candy -rotate-1" },
 ];
 
@@ -46,6 +48,18 @@ const SCIENCE = [
 ];
 
 const list = (names: string[]) => new Intl.ListFormat("en-GB", { type: "conjunction" }).format(names);
+
+/** Short answers for someone, or an AI assistant, who has never heard of the site. */
+function about(open: Language[]): [question: string, answer: string][] {
+  const lessons = open.reduce((n, l) => n + getLessons(l.code).length, 0);
+  return [
+    ["What do I get?", `${SITE_NAME} is a website for learning the words of a new language and using them. Short lessons teach them, flashcards bring them back in time, and quizzes, games and exam practice show what stuck.`],
+    ["Which languages can I learn?", `${list(open.map((l) => l.name))}, with ${lessons} beginner lessons in total and word lists by topic and by level.`],
+    ["Is it free?", "Yes, and you can start without an account. Your progress is saved in your browser. A free account keeps it on all your devices."],
+    ["How do the flashcards help?", `After each card you say how hard it was. ${SITE_NAME} uses that to choose when you see it again, so easy words wait and tricky ones come back sooner.`],
+    ["Why an octopus?", "Its arms are covered in suckers, so whatever it picks up tends to stay picked up. We want your new words to do the same."],
+  ];
+}
 
 /** `half` is for a card that shares its row with another one on wide screens. */
 async function OpenLanguage({ language, half }: { language: Language; half: boolean }) {
@@ -111,7 +125,7 @@ export default async function Home() {
 
   return (
     <div className={cjkDisplay.variable}>
-      <JsonLd graph={[{ "@type": "WebSite", name: "Flashy", url: absolute("/"), inLanguage: "en", publisher: ORGANIZATION }]} />
+      <JsonLd graph={siteGraph(open.map((l) => l.name))} />
       <LandingPage
         nav={[
           ["#languages", "Languages"],
@@ -125,6 +139,7 @@ export default async function Home() {
       >
         <PosterHero
           className="bg-candy text-ink"
+          kicker={OFFER}
           title={
             <>
               Words
@@ -138,7 +153,7 @@ export default async function Home() {
                 say={fifth.f.hello}
                 locale={fifth.l.tts_locale}
                 meaning={`${fifth.f.hello} is hello in ${fifth.l.name}`}
-                className="absolute -right-10 top-[37%] w-16 sm:bottom-0 sm:right-1 sm:top-auto sm:w-28 lg:right-2 lg:w-32 xl:w-40"
+                className="absolute -right-10 top-[52%] w-16 sm:bottom-0 sm:right-1 sm:top-auto sm:w-28 lg:right-2 lg:w-32 xl:w-40"
                 bubbleClassName="left-auto right-0 lg:left-1/2 lg:right-auto"
               >
                 <fifth.f.Art className="w-full" />
@@ -146,7 +161,7 @@ export default async function Home() {
             )
           }
           blurb={
-            "Flashcards, quizzes and games for learning a language, timed so each word returns just before you’d forget it."
+            `Learn ${list(open.map((l) => l.name))}. Short lessons teach you the words, and flashcards bring each one back just before you’d forget it.`
           }
           cta={cta}
           cards={friends.map(({ l, f }) => ({
@@ -244,6 +259,21 @@ export default async function Home() {
               </div>
             ))}
           </div>
+        </section>
+
+        <section id="about" className="poster grid items-center gap-10 bg-tangerine px-5 py-14 text-ink sm:px-10 sm:py-20 lg:grid-cols-[2fr_3fr] lg:gap-16 lg:px-16">
+          <div className="text-center">
+            <h2 className="font-display text-[clamp(3.4rem,13vw,7rem)] uppercase leading-[0.88]">What is {SITE_NAME}?</h2>
+            <OctopusWithCards className="mx-auto mt-8 w-56 sm:w-72 lg:w-full lg:max-w-sm" />
+          </div>
+          <dl className="grid gap-3 sm:gap-4">
+            {about(open).map(([question, answer]) => (
+              <div key={question} className="rounded-[1.75rem] bg-cream p-6">
+                <dt className="font-display text-3xl uppercase leading-none">{question}</dt>
+                <dd className="mt-3 font-medium leading-snug">{answer}</dd>
+              </div>
+            ))}
+          </dl>
         </section>
 
         <Goodbye

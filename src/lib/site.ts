@@ -1,5 +1,13 @@
-// Where the site lives, for canonical links, the sitemap and shared previews.
+// What the site is called and where it lives, for titles, canonical links, the sitemap and shared previews.
 // NEXT_PUBLIC_SITE_URL is your own domain. On Vercel the project's production address is used until that is set.
+
+export const SITE_NAME = "Wordopus";
+/** Octopus arms have suckers. */
+export const TAGLINE = "Words that stick";
+/** Says plainly what the tagline doesn't. */
+export const OFFER = "Free language lessons, flashcards and quizzes";
+export const SITE_DESCRIPTION =
+  "Learn a language with short lessons, flashcards, quizzes and games that bring each word back just before you'd forget it. Free, and no account needed.";
 
 const configured = process.env.NEXT_PUBLIC_SITE_URL || process.env.VERCEL_PROJECT_PRODUCTION_URL || "http://localhost:3000";
 

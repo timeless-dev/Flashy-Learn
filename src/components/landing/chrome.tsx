@@ -1,10 +1,11 @@
 import Link from "next/link";
 import type { Language } from "@/lib/types";
 import { landingHref } from "@/lib/landing";
+import { TAGLINE } from "@/lib/site";
 import { Logo } from "../nav/logo";
 import { AccountLinks } from "./account-links";
 
-/** Page frame shared by the Flashy page and every language page. */
+/** Page frame shared by the Wordopus page and every language page. */
 export function LandingPage({
   nav,
   languages,
@@ -42,7 +43,10 @@ export function LandingPage({
       </header>
       <main className="contents">{children}</main>
       <footer className="flex flex-wrap items-center justify-between gap-4 px-4 py-6">
-        <Logo />
+        <div>
+          <Logo />
+          <p className="mt-1 text-sm font-bold">{TAGLINE}.</p>
+        </div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold" aria-label="Footer">
           <Link href="/#languages" className="hover:text-brand-600">
             Languages

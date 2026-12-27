@@ -5,7 +5,7 @@ import { Toaster } from "sonner";
 import { MotionProvider } from "@/components/motion-provider";
 import { VisitCounter } from "@/components/visit-counter";
 import { ProgressProvider } from "@/lib/progress/provider";
-import { SITE_URL } from "@/lib/site";
+import { SITE_DESCRIPTION, SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
 const jakarta = Plus_Jakarta_Sans({
@@ -41,13 +41,13 @@ const krDisplay = Bagel_Fat_One({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Flashy: learn a language with words that stick",
-    template: "%s · Flashy",
+    default: `${SITE_NAME}: learn a language with words that stick`,
+    template: `%s · ${SITE_NAME}`,
   },
-  description:
-    "Learn a language with flashcards, quizzes and games that bring each word back just before you'd forget it. Free, and no account needed.",
-  applicationName: "Flashy",
-  openGraph: { siteName: "Flashy", type: "website", locale: "en_US" },
+  description: SITE_DESCRIPTION,
+  applicationName: SITE_NAME,
+  appleWebApp: { title: SITE_NAME },
+  openGraph: { siteName: SITE_NAME, type: "website", locale: "en_US" },
   twitter: { card: "summary_large_image" },
 };
 

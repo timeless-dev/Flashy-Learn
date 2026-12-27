@@ -295,7 +295,7 @@ export function LoginForm() {
         )}
 
         <div className="mt-5 border-t-2 border-slate-100 pt-5 text-center">
-          <p className="mb-2 text-sm font-medium text-slate-600">{mode === "signin" ? "New to Flashy?" : "Already have an account?"}</p>
+          <p className="mb-2 text-sm font-medium text-slate-600">{mode === "signin" ? "New to Wordopus?" : "Already have an account?"}</p>
           <Button variant="secondary" size="lg" className="w-full" onClick={() => show(other)}>
             {mode === "signin" ? "Create a free account" : "Sign in instead"}
           </Button>

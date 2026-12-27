@@ -83,7 +83,7 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
             ),
           )}
           <Link href="/#languages" onClick={() => setOpen(false)} className="mt-1 block rounded-xl px-3 py-2.5 text-sm font-semibold text-brand-600 hover:bg-slate-50">
-            About Flashy and its languages
+            About Wordopus and its languages
           </Link>
         </div>
       )}
@@ -98,7 +98,7 @@ export function AppHeader({ languages }: { languages: Language[] }) {
   return (
     <header className="sticky top-0 z-40 px-3 pt-3 sm:px-5">
       <div className="mx-auto flex h-16 max-w-[69rem] items-center gap-3 rounded-[1.5rem] bg-tomato pl-4 pr-3 text-cream shadow-lift sm:pl-5">
-        <Logo href={`/${language.code}`} className="[&>span:last-child]:max-sm:hidden" />
+        <Logo href={`/${language.code}`} compact />
         <LanguageSwitcher current={language} languages={languages} />
         <nav className="font-display hidden items-center text-lg uppercase leading-none lg:flex" aria-label="Main">
           {items.map((it) => {

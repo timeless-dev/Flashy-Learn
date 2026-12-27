@@ -1,4 +1,4 @@
-// Flat, cut-paper illustrations drawn for Flashy. All are decorative: give the
+// Flat, cut-paper illustrations drawn for Wordopus. All are decorative: give the
 // parent the accessible name.
 import { CANDY, CREAM, INK, LEAF, LEMON, Svg, TANGERINE, TOMATO, type ArtProps } from "./kit";
 

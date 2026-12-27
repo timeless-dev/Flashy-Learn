@@ -1,4 +1,4 @@
-# Flashy — language flashcards that stay
+# Wordopus — language lessons and flashcards that stick
 
 A language-learning site built with **Next.js 16** (App Router, Cache Components) and **Supabase**. It teaches **Korean, Japanese,
 Chinese, Spanish and German**, each from the first words to the highest exam level. More languages can be added.
@@ -192,6 +192,8 @@ Worth doing when lessons should be edited in the admin panel, or by someone who 
 
 ## Being found in search
 
+- **Name, tagline and descriptions** are in `src/lib/site.ts`. Titles, share previews, the app manifest and structured data read them from there.
+- **The octopus** is drawn in `src/components/art/octopus-shapes.ts`. The logo and share picture use it directly. Run `npm run icons` after changing it to remake the icon files.
 - **Set `NEXT_PUBLIC_SITE_URL`** to your own domain (e.g. `https://example.com`) before you build. Canonical links, the sitemap and share previews use it. Without it, Vercel's production address is used.
 - `/sitemap.xml` lists every lesson, topic, level and landing page. Submit it in Google Search Console and Bing Webmaster Tools.
 - Sessions, sign-in, settings and personal pages carry `noindex`. `/llms.txt` is a plain list of the main pages for AI tools that look for one; Google doesn't use it.
@@ -228,7 +230,7 @@ content/                 JSON content (source of truth for seeding & demo mode)
 scripts/                 validate-content.mjs, seed.mjs
 supabase/migrations/     schema, RLS, views, RPCs, grants
 src/app/
-  page.tsx               general landing page: what Flashy is and which languages it has
+  page.tsx               general landing page: what Wordopus is and which languages it has
   learn/[language]/      landing page for one language, e.g. /learn/korean
   [lang]/(main)/         dashboard, lessons, topics, levels, practice hub, alphabet, progress, leaderboard
   [lang]/(focus)/        distraction-free lessons, study, quiz, match, exam and ranked sessions

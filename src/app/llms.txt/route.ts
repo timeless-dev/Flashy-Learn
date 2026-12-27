@@ -2,7 +2,7 @@ import { cacheLife, cacheTag } from "next/cache";
 import { CONTENT_TAG, getActiveLanguages } from "@/lib/content";
 import { landingHref } from "@/lib/landing";
 import { getLessons } from "@/lib/lessons";
-import { absolute } from "@/lib/site";
+import { absolute, SITE_NAME, TAGLINE } from "@/lib/site";
 
 async function text() {
   "use cache";
@@ -10,7 +10,7 @@ async function text() {
   cacheTag(CONTENT_TAG);
   const languages = await getActiveLanguages();
   return [
-    "# Flashy",
+    `# ${SITE_NAME}: ${TAGLINE.toLowerCase()}`,
     "",
     `> Free website for learning ${new Intl.ListFormat("en").format(languages.map((l) => l.name))}: short beginner lessons, flashcards with spaced repetition, quizzes and exam practice. No account needed.`,
     ...languages.flatMap((l) => [

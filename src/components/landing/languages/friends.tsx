@@ -1,7 +1,7 @@
 import { Pretzel } from "../../art/germany";
 import { Onigiri, Panda, Sun, Tiger } from "../../art/illustrations";
 
-/** The character, greeting and goodbye that stand for a language on the Flashy page. */
+/** The character, greeting and goodbye that stand for a language on the Wordopus page. */
 export interface Friend {
   Art: (p: { className?: string }) => React.ReactNode;
   hello: string;
@@ -10,7 +10,7 @@ export interface Friend {
   byeMeaning: string;
   /** Card colour, readable with ink text. */
   paint: string;
-  /** Poster colour of the language's own card on the Flashy page. */
+  /** Poster colour of the language's own card on the Wordopus page. */
   poster: string;
 }
 

@@ -12,7 +12,7 @@ import { getCardCount, getExams, getLanguage, getLevels, getTopics } from "@/lib
 import { lessonRefs } from "@/lib/lessons";
 import { NO_INDEX } from "@/lib/seo";
 
-// The learner's own page. What Flashy offers for a language is on /learn/<language>.
+// The learner's own page. What Wordopus offers for a language is on /learn/<language>.
 export const metadata: Metadata = { robots: NO_INDEX };
 
 type Params = PageProps<"/[lang]">["params"];

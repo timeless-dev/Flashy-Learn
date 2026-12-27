@@ -16,9 +16,13 @@ export function SimpleHeader() {
         {lang && (
           <Link
             href={`/${lang}`}
-            className="inline-flex h-10 items-center gap-1.5 rounded-full bg-cream px-4 text-sm font-bold text-ink hover:bg-card"
+            aria-label="Back to learning"
+            className="inline-flex h-10 shrink-0 items-center gap-1.5 rounded-full bg-cream px-4 text-sm font-bold text-ink hover:bg-card"
           >
-            <ArrowLeft className="size-4" /> Back to learning
+            <ArrowLeft className="size-4" />
+            <span>
+              Back<span className="max-[26rem]:hidden"> to learning</span>
+            </span>
           </Link>
         )}
       </div>

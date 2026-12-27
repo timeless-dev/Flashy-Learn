@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
   const language = await getLanguage(lang);
   if (!language) return {};
   return {
-    title: { default: `Learn ${language.name}`, template: `%s · ${language.name} · Flashy` },
+    title: { default: `Learn ${language.name}`, template: `%s · ${language.name} · Wordopus` },
     description: language.tagline ?? undefined,
   };
 }

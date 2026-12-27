@@ -40,7 +40,7 @@ function Sheet({ a, month, current }: { a: Audience; month: string; current: boo
     <article className="surface mx-auto max-w-3xl p-6 text-ink sm:p-10 print:max-w-none print:rounded-none print:bg-transparent print:p-0 print:shadow-none">
       <header className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-ink pb-4">
         <div>
-          <p className="font-display text-3xl uppercase leading-none">Flashy</p>
+          <p className="font-display text-3xl uppercase leading-none">Wordopus</p>
           <p className="mt-1 text-sm text-slate-700">Language flashcards, quizzes and exams. {window.location.host}</p>
         </div>
         <div className="text-right">
@@ -82,7 +82,7 @@ function Sheet({ a, month, current }: { a: Audience; month: string; current: boo
       <footer className="mt-7 border-t border-slate-300 pt-4 print:mt-3 print:pt-2">
         <Definitions />
         <p className="mt-3 text-xs leading-relaxed text-slate-600 print:mt-1.5 print:leading-snug">
-          Measured by Flashy itself, in UTC days. {a.since && `Counting began on ${fullDay(a.since)}. `}Bots, our own team and people who declined to be counted are left out.
+          Measured by Wordopus itself, in UTC days. {a.since && `Counting began on ${fullDay(a.since)}. `}Bots, our own team and people who declined to be counted are left out.
         </p>
       </footer>
     </article>

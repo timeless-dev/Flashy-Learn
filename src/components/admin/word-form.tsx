@@ -283,7 +283,7 @@ function WordForm({
       </Group>
 
       <Group title="Example">
-        {text("example", "Sentence", { area: true, own: true, className: "sm:col-span-2", hint: lang.code === "ko" ? "Flashy finds the word by itself. Use {braces} only if it marks the wrong part." : BRACES })}
+        {text("example", "Sentence", { area: true, own: true, className: "sm:col-span-2", hint: lang.code === "ko" ? "Wordopus finds the word by itself. Use {braces} only if it marks the wrong part." : BRACES })}
         {text("example_romanization", "Sentence in Latin letters", { area: true, own: lang.code === "ja" })}
         {text("example_translation", "Sentence in English", { area: true })}
       </Group>

@@ -48,7 +48,7 @@ export const SCRIPT_GUIDES: Record<string, ScriptGuideText> = {
     native: "かな",
     title: "Read kana in a week",
     intro:
-      "Japanese mixes three scripts. Start with the two kana: every kana stands for one sound, and only a few small words like は (wa) break the rule. With them you can read every word on Flashy, because kanji come with their kana reading.",
+      "Japanese mixes three scripts. Start with the two kana: every kana stands for one sound, and only a few small words like は (wa) break the rule. With them you can read every word on Wordopus, because kanji come with their kana reading.",
     steps: [
       { title: "Hiragana", body: "Round letters for Japanese words and word endings. Learn these 46 first.", demo: "さくら" },
       { title: "Katakana", body: "The same 46 sounds with straight strokes, for words from other languages.", demo: "コーヒー" },

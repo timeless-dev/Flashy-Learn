@@ -12,6 +12,7 @@ import type {
   SrsRecord,
 } from "./types";
 
+// The app's first name. Renaming the key would lose the progress of everyone learning without an account.
 const P = "flashy:v1";
 const srsKey = (lang: string) => `${P}:srs:${lang}`;
 const logsKey = (lang: string) => `${P}:logs:${lang}`;
