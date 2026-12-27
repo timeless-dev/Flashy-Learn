@@ -7,7 +7,7 @@ import { NO_INDEX } from "@/lib/seo";
 
 export const metadata: Metadata = { title: "Memory", robots: NO_INDEX };
 
-export default function MemoryPage({ params }: PageProps<"/[lang]/memory">) {
+export default function MemoryPage({ params }: PageProps<"/[lang]/games/memory">) {
   return (
     <Suspense fallback={<SessionSkeleton />}>
       <Session params={params} />
@@ -15,7 +15,7 @@ export default function MemoryPage({ params }: PageProps<"/[lang]/memory">) {
   );
 }
 
-async function Session({ params }: Pick<PageProps<"/[lang]/memory">, "params">) {
+async function Session({ params }: Pick<PageProps<"/[lang]/games/memory">, "params">) {
   const { lang } = await params;
   const [topics, levels] = await Promise.all([getTopics(lang), getLevels(lang)]);
   return <MemoryGame topics={topics} levels={levels} />;

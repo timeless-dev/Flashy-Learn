@@ -15,6 +15,7 @@ import { Button } from "../ui/button";
 const COPY = {
   cards: { before: "before the cards ask you", known: "to review" },
   quiz: { before: "before the quiz asks you", known: "you've met" },
+  match: { before: "before you match them", known: "you've met" },
   game: { before: "before you play", known: "you've met" },
 };
 
@@ -43,7 +44,7 @@ export function SessionIntro({ fresh, known, activity, onStart, children }: Sess
             <BookOpen className="size-5" /> See the {total === 1 ? "word" : "words"} first
           </Button>
           <Button size="xl" variant="outline" onClick={onStart}>
-            Go straight to the {activity} <ArrowRight className="size-5" />
+            {activity === "match" ? "Start matching" : `Go straight to the ${activity}`} <ArrowRight className="size-5" />
           </Button>
         </div>
       </div>

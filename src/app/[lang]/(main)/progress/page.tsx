@@ -13,7 +13,7 @@ export default function ProgressPage({ params }: PageProps<"/[lang]/progress">) 
       <div>
         <h1 className="font-display uppercase text-ink text-5xl leading-[0.9] sm:text-6xl">Your progress</h1>
         <p className="mt-1 max-w-2xl text-sm text-slate-500">
-          A word counts as <b>learned</b> once you&apos;ve got it right about twice, in flashcards, quizzes or games, and <b>mastered</b> when the scheduler predicts you&apos;ll
+          A word counts as <b>learned</b> once you&apos;ve got it right about twice, in flashcards, quizzes or Match pairs, and <b>mastered</b> when the scheduler predicts you&apos;ll
           remember it for three weeks or more.
         </p>
       </div>

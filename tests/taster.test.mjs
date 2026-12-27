@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { lessonTaster, mixed, tasterWords } from "../src/lib/lessons/taster.ts";
+import { lessonTaster, tasterWords } from "../src/lib/lessons/taster.ts";
 import { sameAnswer } from "../src/lib/utils.ts";
 
 const read = (path) => JSON.parse(readFileSync(new URL(`../content/${path}.json`, import.meta.url), "utf8"));
@@ -27,11 +27,4 @@ test("the first lesson of every language fills the landing page", () => {
     assert.ok(t.question.options[t.question.answer], code);
     assert.equal(t.dialogue.lines.length, 4, code);
   }
-});
-
-test("no meaning starts next to its own word", () => {
-  const items = ["a", "b", "c", "d"];
-  const out = mixed(items);
-  assert.deepEqual([...out].sort(), items);
-  out.forEach((x, i) => assert.notEqual(x, items[i]));
 });

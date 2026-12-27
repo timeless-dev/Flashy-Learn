@@ -4,7 +4,7 @@ import { Layers, RotateCcw } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { BOARDS, bestKey, deal, flip, hide, isBest, memoryWords, missed, newGame, pairsFor, shortMeaning, type BoardSize, type MemoryGame as Game, type MemoryTile } from "@/lib/memory";
+import { BOARDS, bestKey, deal, flip, hide, isBest, MAX_WORDS, memoryWords, missed, newGame, pairsFor, shortMeaning, type BoardSize, type MemoryGame as Game, type MemoryTile } from "@/lib/memory";
 import { useProgress } from "@/lib/progress/provider";
 import { usePractice, type PracticeWords } from "@/lib/progress/use-practice";
 import { practiceWords } from "@/lib/session-words";
@@ -18,7 +18,6 @@ import { SessionSkeleton, SessionTopBar, StatTile } from "../session-ui";
 import { SessionIntro } from "../study/session-intro";
 import { Button, buttonVariants } from "../ui/button";
 
-const MAX_WORDS = 50;
 /** How long two cards that don't match stay up. Flipping another card turns them back sooner. */
 const LOOK_MS = 1600;
 const WIDTH: Record<BoardSize, string> = { 10: "max-w-6xl", 6: "max-w-3xl", 4: "max-w-xl" };
@@ -62,7 +61,7 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
   const topicObj = topics.find((t) => t.slug === topic);
   const levelObj = levels.find((l) => l.slug === level);
   const scopeLabel = topicObj?.name ?? (levelObj ? `${levelObj.tier ?? ""} ${levelObj.name}`.trim() : `All ${language.name}`);
-  const exitHref = topicObj ? `/${lang}/topics/${topicObj.slug}` : levelObj ? `/${lang}/levels/${levelObj.slug}` : `/${lang}/practice`;
+  const exitHref = topicObj ? `/${lang}/topics/${topicObj.slug}` : levelObj ? `/${lang}/levels/${levelObj.slug}` : `/${lang}/games`;
 
   useEffect(() => {
     if (!authReady) return;

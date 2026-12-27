@@ -42,7 +42,7 @@ export function LoginForm() {
   const params = useSearchParams();
   const router = useRouter();
   const lang = useStoredString(LAST_LANG_KEY);
-  const next = safeNext(params.get("next")) ?? (lang ? `/${lang}` : "/#languages");
+  const next = safeNext(params.get("next")) ?? (lang ? `/${lang}` : "/languages");
   const { user, authReady } = useProgress();
   const db = getBrowserSupabase();
   const [mode, setMode] = useState<Mode>(params.get("mode") === "signup" ? "signup" : "signin");

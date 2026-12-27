@@ -7,7 +7,7 @@ import { MODES, modeHref } from "@/lib/modes";
 import type { Level, Topic } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "../language-context";
-import { MODE_ICONS_CLIENT } from "./mode-icons";
+import { MODE_ICONS } from "./mode-icons";
 
 type ScopeSel = { kind: "all" } | { kind: "topic"; slug: string } | { kind: "level"; slug: string };
 
@@ -71,7 +71,7 @@ export function PracticeHub({ topics, levels, examName }: { topics: Topic[]; lev
         </p>
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {MODES.filter((m) => m.id !== "exam" || sel.kind !== "topic").map((m) => {
-            const Icon = MODE_ICONS_CLIENT[m.id];
+            const Icon = MODE_ICONS[m.id];
             const c = color(m.color);
             const title = m.id === "exam" && examName ? `${examName} practice` : m.title;
             return (

@@ -12,13 +12,16 @@ async function text() {
   return [
     `# ${SITE_NAME}: ${TAGLINE.toLowerCase()}`,
     "",
-    `> Free website for learning ${new Intl.ListFormat("en").format(languages.map((l) => l.name))}: short beginner lessons, flashcards with spaced repetition, matching and memory games, quizzes and exam practice. No account needed.`,
+    `> Free website for learning ${new Intl.ListFormat("en").format(languages.map((l) => l.name))}: short beginner lessons, flashcards with spaced repetition, matching, quizzes, games and exam practice. No account needed.`,
+    "",
+    `- [All languages](${absolute("/languages")})`,
     ...languages.flatMap((l) => [
       "",
       `## ${l.name}`,
       "",
       `- [Learn ${l.name}](${absolute(landingHref(l))}): overview`,
       `- [${l.name} vocabulary by topic](${absolute(`/${l.code}/topics`)})`,
+      `- [${l.name} games](${absolute(`/${l.code}/games`)})`,
       `- [${l.name} vocabulary by level](${absolute(`/${l.code}/levels`)})`,
       ...getLessons(l.code).map((x, i) => `- [Lesson ${i + 1}: ${x.title}](${absolute(`/${l.code}/lessons/${x.slug}`)}): ${x.goal}`),
     ]),

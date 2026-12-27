@@ -12,7 +12,7 @@ export interface ModeInfo {
   query?: Record<string, string>;
 }
 
-// Each mode maps to a well-studied learning technique, shown in the UI so
+// Ways to practise. Each mode maps to a well-studied learning technique, shown in the UI so
 // learners understand *why* a mode helps (that understanding boosts motivation).
 export const MODES: ModeInfo[] = [
   {
@@ -68,14 +68,6 @@ export const MODES: ModeInfo[] = [
     path: "match",
   },
   {
-    id: "memory",
-    title: "Memory",
-    blurb: "Flip two cards and find each word with its English. The fewest tries wins.",
-    science: "Paired associates",
-    color: "teal",
-    path: "memory",
-  },
-  {
     id: "exam",
     title: "Exam practice",
     blurb: "Exam-style vocabulary, grammar, reading and listening questions.",
@@ -85,8 +77,17 @@ export const MODES: ModeInfo[] = [
   },
 ];
 
-/** Modes that are games; the others study or test. */
-export const GAMES: ModeId[] = ["match", "memory"];
+/** Games are for playing, and live on /[lang]/games. A new one also needs an icon and a page at its path. */
+export const GAMES: ModeInfo[] = [
+  {
+    id: "memory",
+    title: "Memory",
+    blurb: "Flip two cards and find each word with its English. The fewest tries wins.",
+    science: "Paired associates",
+    color: "teal",
+    path: "games/memory",
+  },
+];
 
 export function modeHref(lang: string, mode: ModeInfo, scope: { topic?: string | null; level?: string | null } = {}) {
   const params = new URLSearchParams(mode.query ?? {});

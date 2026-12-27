@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, Clock, Flame, Layers, Lightbulb, NotebookText, Puzzle, Target } from "lucide-react";
+import { ArrowRight, Clock, Dices, Flame, Layers, Lightbulb, NotebookText, Target } from "lucide-react";
 import Link from "next/link";
 import { useMemo } from "react";
 import { useActivity, useSrsStates } from "@/lib/progress/hooks";
@@ -8,6 +8,8 @@ import { newWordsLeft } from "@/lib/progress/practice";
 import { useProgress } from "@/lib/progress/provider";
 import { byDay, computeStreak, dueCount, items, masteryBy, nextDue, today } from "@/lib/progress/stats";
 import { GREETINGS, TIPS } from "@/lib/modes";
+import { levelColor } from "@/lib/colors";
+import { levelBadge } from "@/lib/study-text";
 import type { Language, Level, Topic } from "@/lib/types";
 import { addDays, cn, dayKey, formatInterval, pluralize } from "@/lib/utils";
 import { useNow } from "@/lib/use-now";
@@ -107,8 +109,8 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
               <Link href={`/${language.code}/lessons`} className={buttonVariants({ size: "xl", variant: "secondary", className: "px-5 sm:px-4" })}>
                 <NotebookText className="size-5" /> Learn a lesson
               </Link>
-              <Link href={`/${language.code}/practice`} className={buttonVariants({ size: "xl", variant: "dark", className: "px-5 sm:px-4" })}>
-                <Puzzle className="size-5" /> Go to games
+              <Link href={`/${language.code}/games`} className={buttonVariants({ size: "xl", variant: "dark", className: "px-5 sm:px-4" })}>
+                <Dices className="size-5" /> Go to games
               </Link>
             </div>
           )}
@@ -139,6 +141,7 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
 }
 
 export function WeekStrip() {
+  const { code } = useLanguage();
   const { activity } = useActivity(400);
   const { settings } = useProgress();
   const now = useNow();
@@ -154,8 +157,12 @@ export function WeekStrip() {
   return (
     <div className="surface p-5">
       <div className="flex items-center justify-between">
-        <h3 className="font-display uppercase text-ink text-2xl leading-none">This week</h3>
-        <span className="text-xs text-slate-400">{days.reduce((a, b) => a + b.n, 0)} items</span>
+        <h3 className="font-display uppercase text-ink text-2xl leading-none">
+          This week <span className="ml-1 font-sans text-xs font-medium normal-case text-slate-500">{days.reduce((a, b) => a + b.n, 0)} items</span>
+        </h3>
+        <Link href={`/${code}/progress`} className="text-sm font-semibold text-brand-600 hover:text-brand-700">
+          Progress
+        </Link>
       </div>
       <div className="mt-4 flex h-28 items-end justify-between gap-2">
         {days.map(({ d, n, isToday }) => (
@@ -198,7 +205,7 @@ export function TipCard() {
   );
 }
 
-export function LevelsSection({ lang, levels, examName, showLink = true }: { lang: string; levels: Level[]; examName?: string | null; showLink?: boolean }) {
+export function LevelsSection({ lang, levels, examName }: { lang: string; levels: Level[]; examName?: string | null }) {
   const { states } = useSrsStates(lang);
   const mastery = useMemo(() => masteryBy(states, "level"), [states]);
   if (!levels.length) return null;
@@ -207,13 +214,6 @@ export function LevelsSection({ lang, levels, examName, showLink = true }: { lan
       <SectionHeader
         title={examName ? `${examName} levels` : "Levels"}
         subtitle="Words filed under the exam level that expects them."
-        action={
-          showLink && (
-            <Link href={`/${lang}/levels`} className="text-sm font-semibold text-brand-600 hover:text-brand-700">
-              Details
-            </Link>
-          )
-        }
       />
       <div className="grid gap-6 lg:grid-cols-2">
         {groupLevels(levels).map(([tier, ls]) => (
@@ -227,6 +227,37 @@ export function LevelsSection({ lang, levels, examName, showLink = true }: { lan
           </div>
         ))}
       </div>
+    </section>
+  );
+}
+
+/** The levels in short, one tap away each. Their own page tells the rest. */
+export function LevelsPreview({ lang, levels, examName }: { lang: string; levels: Level[]; examName?: string | null }) {
+  if (!levels.length) return null;
+  return (
+    <section>
+      <SectionHeader
+        title={examName ? `Get ready for ${examName}` : "Learn by level"}
+        subtitle="Pick a level for its words and practice."
+        action={
+          <Link href={`/${lang}/levels`} className="shrink-0 text-sm font-semibold text-brand-600 hover:text-brand-700">
+            All about {examName ?? "levels"}
+          </Link>
+        }
+      />
+      <ul className="flex flex-wrap gap-2.5">
+        {levels.map((l) => (
+          <li key={l.slug}>
+            <Link
+              href={`/${lang}/levels/${l.slug}`}
+              aria-label={[l.tier, l.name].filter(Boolean).join(", ")}
+              className={cn("font-display grid h-16 min-w-16 place-items-center rounded-3xl px-4 text-4xl leading-none text-ink transition hover:-rotate-3 hover:scale-105", levelColor(l.sort_order).pop)}
+            >
+              {levelBadge(l)}
+            </Link>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

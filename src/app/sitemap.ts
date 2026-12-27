@@ -20,6 +20,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         landingHref(l),
         ...(lessons.length ? [`/${l.code}/lessons`, ...lessons.map((x) => `/${l.code}/lessons/${x.slug}`)] : []),
         ...(l.script_name && SCRIPT_GUIDES[l.code] ? [`/${l.code}/alphabet`] : []),
+        `/${l.code}/games`,
         `/${l.code}/topics`,
         ...topics.map((t) => `/${l.code}/topics/${t.slug}`),
         `/${l.code}/levels`,
@@ -27,5 +28,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       ];
     }),
   );
-  return ["/", ...perLanguage.flat()].map((path) => ({ url: absolute(path) }));
+  return ["/", "/languages", ...perLanguage.flat()].map((path) => ({ url: absolute(path) }));
 }

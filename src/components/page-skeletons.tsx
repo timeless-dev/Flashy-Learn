@@ -26,7 +26,7 @@ export function DashboardSectionsSkeleton() {
   return (
     <div className="space-y-10" aria-hidden>
       <SectionSkeleton count={4} />
-      <SectionSkeleton count={8} />
+      <Skeleton className="h-28" />
     </div>
   );
 }

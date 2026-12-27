@@ -9,7 +9,7 @@ import { LAST_LANG_KEY } from "../language-context";
 
 const TasterContext = createContext<{ tasters: Taster[]; current: Taster; pick: (code: string) => void } | null>(null);
 
-/** Shares one language between the lesson and the game on the page: the one picked, else the visitor's last, else the first. */
+/** Shares one language between the lesson and the games on the page: the one picked, else the visitor's last, else the first. */
 export function Tasters({ tasters, children }: { tasters: Taster[]; children: React.ReactNode }) {
   const [picked, pick] = useState<string | null>(null);
   const last = useStoredString(LAST_LANG_KEY);

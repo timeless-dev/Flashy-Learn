@@ -73,7 +73,7 @@ async function LevelsBody({ params }: Pick<PageProps<"/[lang]/levels">, "params"
         </div>
       </div>
       {levels.length ? (
-        <LevelsSection lang={lang} levels={levels} examName={exam?.name} showLink={false} />
+        <LevelsSection lang={lang} levels={levels} examName={exam?.name} />
       ) : (
         <p className="surface p-10 text-center text-sm text-slate-500">No levels yet — seed some content to get started.</p>
       )}

@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ModeGrid } from "@/components/dashboard/mode-grid";
 import { DeckHeader } from "@/components/deck/deck-header";
+import { PlayLinks } from "@/components/games/play-links";
 import { DeckSkeleton } from "@/components/page-skeletons";
 import { WordList } from "@/components/deck/word-list";
 import { buttonVariants } from "@/components/ui/button";
@@ -80,7 +81,8 @@ async function LevelDeck({ params }: Pick<PageProps<"/[lang]/levels/[slug]">, "p
             ) : null
           }
         />
-        <ModeGrid language={language} scope={{ level: slug }} compact />
+        <ModeGrid lang={lang} scope={{ level: slug }} />
+        <PlayLinks lang={lang} scope={{ level: slug }} />
       </section>
       <section>
         <SectionHeader title="Words" subtitle="Ordered from most to least common, so you learn the useful ones first." />

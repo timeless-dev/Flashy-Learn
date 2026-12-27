@@ -48,8 +48,8 @@ export function LandingPage({
           <p className="mt-1 text-sm font-bold">{TAGLINE}.</p>
         </div>
         <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-bold" aria-label="Footer">
-          <Link href="/#languages" className="hover:text-brand-600">
-            Languages
+          <Link href="/languages" className="hover:text-brand-600">
+            All languages
           </Link>
           {active.map((l) => (
             <Link key={l.code} href={landingHref(l)} className="hover:text-brand-600">

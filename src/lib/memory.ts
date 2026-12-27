@@ -10,6 +10,8 @@ export const BOARDS = [
   { size: 4, name: "Small" },
 ] as const;
 export type BoardSize = (typeof BOARDS)[number]["size"];
+/** Enough to fill the big board. */
+export const MAX_WORDS = 50;
 
 export interface MemoryTile {
   cardId: string;

@@ -98,7 +98,7 @@ export function LessonsCard({ lessons }: { lessons: LessonRef[] }) {
       </div>
       <div className="flex flex-col items-start rounded-[2rem] bg-leaf p-6 text-ink sm:p-7">
         <h2 className="font-display text-4xl uppercase leading-[0.92]">Practice words</h2>
-        <p className="mt-3 text-[15px] font-medium leading-snug">Know some already? Flashcards, quizzes and games keep words from slipping away. Miss one, and we show the lesson that teaches it.</p>
+        <p className="mt-3 text-[15px] font-medium leading-snug">Know some already? Flashcards, quizzes, matching and fill the blank keep words from slipping away. Miss one, and we show the lesson that teaches it.</p>
         <div className="mt-auto flex flex-wrap gap-2 pt-5">
           <Link href={`/${code}/study`} className={buttonVariants({ size: "lg", variant: "dark" })}>
             Flashcards <ArrowRight className="size-4" />

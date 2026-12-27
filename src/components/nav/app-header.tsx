@@ -2,27 +2,41 @@
 
 import { useLanguage } from "../language-context";
 
-import { BarChart3, BookOpen, Check, ChevronDown, GraduationCap, Home, Languages, Layers, NotebookText, Swords, Trophy } from "lucide-react";
+import { BarChart3, BookOpen, Check, ChevronDown, Dices, Ellipsis, Globe, GraduationCap, Home, Languages, Layers, NotebookText, Swords, Trophy } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import type { Language } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import { Dialog } from "../ui/dialog";
 import { AccountButton } from "./account-button";
 import { Logo } from "./logo";
 import { StreakChip } from "./streak-chip";
 
-export function navItems(lang: Language) {
+/** By language code. The exam is the name learners look for, so its levels go by it. */
+type ExamNames = Record<string, string>;
+
+interface NavItem {
+  href: string;
+  label: string;
+  icon: typeof Home;
+  exact?: boolean;
+  /** Behind the More button on phones, where the bar has room for five links and that button. */
+  more?: boolean;
+}
+
+function navItems(lang: Language, examNames: ExamNames): NavItem[] {
   const base = `/${lang.code}`;
   return [
     { href: base, label: "Home", icon: Home, exact: true },
     { href: `${base}/lessons`, label: "Lessons", icon: NotebookText },
     { href: `${base}/topics`, label: "Topics", icon: Layers },
-    { href: `${base}/levels`, label: "Levels", icon: GraduationCap },
+    { href: `${base}/levels`, label: examNames[lang.code] ?? "Levels", icon: GraduationCap, more: true },
     { href: `${base}/practice`, label: "Practice", icon: Swords },
-    ...(lang.script_name ? [{ href: `${base}/alphabet`, label: lang.script_name, icon: BookOpen }] : []),
-    { href: `${base}/progress`, label: "Progress", icon: BarChart3 },
-    { href: `${base}/leaderboard`, label: "Ranks", icon: Trophy },
+    { href: `${base}/games`, label: "Games", icon: Dices },
+    ...(lang.script_name ? [{ href: `${base}/alphabet`, label: lang.script_name, icon: BookOpen, more: true }] : []),
+    { href: `${base}/progress`, label: "Progress", icon: BarChart3, more: true },
+    { href: `${base}/leaderboard`, label: "Ranks", icon: Trophy, more: true },
   ];
 }
 
@@ -82,8 +96,8 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
               </div>
             ),
           )}
-          <Link href="/#languages" onClick={() => setOpen(false)} className="mt-1 block rounded-xl px-3 py-2.5 text-sm font-semibold text-brand-600 hover:bg-slate-50">
-            About Wordopus and its languages
+          <Link href="/languages" onClick={() => setOpen(false)} className="mt-1 block rounded-xl px-3 py-2.5 text-sm font-semibold text-brand-600 hover:bg-slate-50">
+            Explore all languages
           </Link>
         </div>
       )}
@@ -91,10 +105,10 @@ function LanguageSwitcher({ current, languages }: { current: Language; languages
   );
 }
 
-export function AppHeader({ languages }: { languages: Language[] }) {
+export function AppHeader({ languages, examNames }: { languages: Language[]; examNames: ExamNames }) {
   const language = useLanguage();
   const pathname = usePathname();
-  const items = navItems(language);
+  const items = navItems(language, examNames);
   return (
     <header className="sticky top-0 z-40 px-3 pt-3 sm:px-5">
       <div className="mx-auto flex h-16 max-w-[69rem] items-center gap-3 rounded-[1.5rem] bg-tomato pl-4 pr-3 text-cream shadow-lift sm:pl-5">
@@ -108,9 +122,9 @@ export function AppHeader({ languages }: { languages: Language[] }) {
                 key={it.href}
                 href={it.href}
                 className={cn(
-                  "rounded-full px-2 py-2.5 transition",
-                  // On smaller screens this one moves to the lessons page, where it is linked too.
-                  it.label === language.script_name && "hidden xl:inline",
+                  "rounded-full px-[0.4rem] py-2.5 transition",
+                  // No room for these on smaller screens: the lessons page links to the letters, the streak to the progress.
+                  (it.label === language.script_name || it.label === "Progress") && "hidden xl:inline",
                   active ? "bg-cream text-ink" : "text-cream hover:text-ink",
                 )}
               >
@@ -120,7 +134,7 @@ export function AppHeader({ languages }: { languages: Language[] }) {
           })}
         </nav>
         <div className="ml-auto flex items-center gap-2">
-          <StreakChip />
+          <StreakChip href={`/${language.code}/progress`} />
           <AccountButton compact />
         </div>
       </div>
@@ -128,37 +142,67 @@ export function AppHeader({ languages }: { languages: Language[] }) {
   );
 }
 
-export function MobileNav() {
+/** One place in the bar on phones: an icon over its name. */
+function Tab({ icon: Icon, label, active }: { icon: typeof Home; label: string; active: boolean }) {
+  return (
+    <span className={cn("flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold transition", active ? "text-lemon" : "text-cream/80 hover:text-cream")}>
+      <span className={cn("grid h-7 w-12 place-items-center rounded-full transition max-[380px]:w-10", active && "bg-lemon text-ink")}>
+        <Icon className="size-5" />
+      </span>
+      {label}
+    </span>
+  );
+}
+
+export function MobileNav({ examNames }: { examNames: ExamNames }) {
   const language = useLanguage();
   const pathname = usePathname();
-  // Six fit. The script guide is on the lessons page, and the ranks are on the home page.
-  const items = navItems(language).filter((i) => i.label !== language.script_name && i.label !== "Ranks");
+  const [open, setOpen] = useState(false);
+  const items = navItems(language, examNames);
+  const more = items.filter((it) => it.more);
+  const close = () => setOpen(false);
+  const row = "flex min-h-14 items-center gap-3 rounded-3xl px-4 py-3 font-bold max-[359px]:gap-2 max-[359px]:px-3 leading-tight text-ink transition";
   return (
     <nav
       className="fixed inset-x-3 bottom-[max(env(safe-area-inset-bottom),0.75rem)] z-40 mx-auto max-w-md rounded-[1.75rem] bg-ink shadow-lift lg:hidden"
       aria-label="Main"
     >
       <div className="grid grid-cols-6 px-1.5">
-        {items.map((it) => {
-          const active = isActive(pathname, it.href, it.exact);
-          const Icon = it.icon;
-          return (
-            <Link
-              key={it.href}
-              href={it.href}
-              className={cn(
-                "flex flex-col items-center gap-0.5 py-2.5 text-[11px] font-semibold transition",
-                active ? "text-lemon" : "text-cream/80 hover:text-cream",
-              )}
-            >
-              <span className={cn("grid h-7 w-12 place-items-center rounded-full transition max-[380px]:w-10", active && "bg-lemon text-ink")}>
-                <Icon className="size-5" />
-              </span>
-              {it.label}
-            </Link>
-          );
-        })}
+        {items
+          .filter((it) => !it.more)
+          .map((it) => {
+            const active = isActive(pathname, it.href, it.exact);
+            return (
+              <Link key={it.href} href={it.href} aria-current={active ? "page" : undefined}>
+                <Tab icon={it.icon} label={it.label} active={active} />
+              </Link>
+            );
+          })}
+        <button type="button" onClick={() => setOpen(true)} aria-haspopup="dialog" aria-expanded={open}>
+          <Tab icon={Ellipsis} label="More" active={more.some((it) => isActive(pathname, it.href))} />
+        </button>
       </div>
+      {open && (
+        <Dialog title="More" onClose={close} className="mb-[max(env(safe-area-inset-bottom),0.75rem)] lg:hidden">
+          <ul className="grid grid-cols-2 gap-2">
+            {more.map(({ href, label, icon: Icon }) => {
+              const active = isActive(pathname, href);
+              return (
+                <li key={href}>
+                  <Link href={href} onClick={close} aria-current={active ? "page" : undefined} className={cn(row, active ? "bg-lemon" : "bg-slate-100 hover:bg-lemon")}>
+                    <Icon className="size-5 shrink-0" /> {label}
+                  </Link>
+                </li>
+              );
+            })}
+            <li className="col-span-2">
+              <Link href="/languages" onClick={close} className={cn(row, "bg-slate-100 hover:bg-lemon")}>
+                <Globe className="size-5 shrink-0" /> All languages
+              </Link>
+            </li>
+          </ul>
+        </Dialog>
+      )}
     </nav>
   );
 }

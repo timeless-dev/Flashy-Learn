@@ -8,7 +8,7 @@ import { useStoredString } from "@/lib/use-stored";
 import { Button } from "./ui/button";
 
 /** Study screens keep their buttons at the bottom, where the notice would cover them. */
-const FOCUS = /^\/[a-z]{2}\/(?:(?:study|quiz|match|memory|exam|ranked)(?:\/|$)|lessons\/(?:[^/]+\/start|checkpoint\/))/;
+const FOCUS = /^\/[a-z]{2}\/(?:(?:study|quiz|match|exam|ranked)(?:\/|$)|games\/[^/]+|lessons\/(?:[^/]+\/start|checkpoint\/))/;
 
 const prerendering = () => (document as Document & { prerendering?: boolean }).prerendering === true;
 

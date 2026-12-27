@@ -168,7 +168,7 @@ export function MatchGame({ topics, levels, lessons }: { topics: Topic[]; levels
       <>
         <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={0} total={1} />
         <div className="mx-auto max-w-md px-4 pt-24 text-center">
-          <p className="text-lg font-bold text-ink">Couldn&apos;t load the game</p>
+          <p className="text-lg font-bold text-ink">Couldn&apos;t load the words</p>
           <p className="mt-1 text-sm text-slate-500">{error}</p>
         </div>
       </>
@@ -191,7 +191,7 @@ export function MatchGame({ topics, levels, lessons }: { topics: Topic[]; levels
     return (
       <>
         <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={0} total={cards.length} />
-        <SessionIntro {...intro} activity="game" onStart={start} />
+        <SessionIntro {...intro} activity="match" onStart={start} />
       </>
     );
   }

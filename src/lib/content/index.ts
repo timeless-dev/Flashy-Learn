@@ -36,6 +36,12 @@ export async function getExams(lang: string) {
   return source.exams(lang);
 }
 
+/** What the exam of each open language is called, by language code: "TOPIK" for Korean. */
+export async function getExamNames(): Promise<Record<string, string>> {
+  const named = await Promise.all((await getActiveLanguages()).map(async (l) => [l.code, (await getExams(l.code))[0]?.name] as const));
+  return Object.fromEntries(named.filter((n): n is [string, string] => !!n[1]));
+}
+
 export async function getLevels(lang: string) {
   "use cache";
   cacheLife("hours");

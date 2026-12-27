@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { ModeGrid } from "@/components/dashboard/mode-grid";
 import { DeckHeader } from "@/components/deck/deck-header";
+import { PlayLinks } from "@/components/games/play-links";
 import { DeckSkeleton } from "@/components/page-skeletons";
 import { WordList } from "@/components/deck/word-list";
 import { SectionHeader } from "@/components/ui/primitives";
@@ -58,7 +59,8 @@ async function TopicDeck({ params }: Pick<PageProps<"/[lang]/topics/[slug]">, "p
       />
       <section>
         <SectionHeader title="Practice this topic" />
-        <ModeGrid language={language} scope={{ topic: slug }} compact />
+        <ModeGrid lang={lang} scope={{ topic: slug }} />
+        <PlayLinks lang={lang} scope={{ topic: slug }} />
       </section>
       <section>
         <SectionHeader title="Words" subtitle="Tap a word for its example sentence, letters, mnemonic and notes." />

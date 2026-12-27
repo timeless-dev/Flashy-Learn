@@ -1,7 +1,9 @@
+import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Dela_Gothic_One, ZCOOL_QingKe_HuangYou } from "next/font/google";
 import { notFound } from "next/navigation";
+import { MemoryArt } from "@/components/games/memory-art";
 import { LandingPage } from "@/components/landing/chrome";
 import { ContinueCta } from "@/components/landing/continue-cta";
 import { Goodbye } from "@/components/landing/goodbye";
@@ -11,6 +13,7 @@ import { FRIENDS } from "@/components/landing/languages/friends";
 import { LevelStairs } from "@/components/landing/level-stairs";
 import { PlayArea } from "@/components/landing/play-area";
 import { SwipeDeck } from "@/components/landing/swipe-deck";
+import { buttonVariants } from "@/components/ui/button";
 import { color } from "@/lib/colors";
 import { getActiveLanguages, getCardCount, getExams, getLanguages, getLevels, getTopics } from "@/lib/content";
 import { landingHref, landingSlug } from "@/lib/landing";
@@ -61,10 +64,10 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
   const cta = <ContinueCta languages={[language]} />;
   const nav: [string, string][] = [
     ...(lessons.length ? [["#lessons", "Lessons"] as [string, string]] : []),
-    ...(play || round ? [[play ? "#play" : "#round", "Play"] as [string, string]] : []),
-    ...(levels.length ? [["#levels", "Levels"] as [string, string]] : []),
     ...(topics.length ? [["#topics", "Topics"] as [string, string]] : []),
-    ["/#learn", "How it works"],
+    ...(levels.length ? [["#levels", exams[0]?.name ?? "Levels"] as [string, string]] : []),
+    [`/${code}/games`, "Games"],
+    ["/languages", "All languages"],
   ];
 
   const stairs = levels.length > 0 && (
@@ -187,6 +190,17 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
           </div>
         </section>
       )}
+
+      <section id="games" className="poster grid items-center gap-8 bg-pop-teal px-5 py-14 text-ink sm:px-10 sm:py-20 lg:grid-cols-2 lg:gap-16 lg:px-16">
+        <div className="text-center lg:text-left">
+          <h2 className="font-display text-[clamp(3.4rem,13vw,8rem)] uppercase leading-[0.86]">Then play</h2>
+          <p className="mx-auto mt-6 max-w-md text-balance text-lg font-medium leading-snug lg:mx-0">Games make you quick with the words you know. Memory is ready to play, and more games are on the way.</p>
+          <Link href={`/${code}/games`} className={buttonVariants({ variant: "dark", size: "xl", className: "mt-7" })}>
+            Go to {language.name} games <ArrowRight className="size-5" />
+          </Link>
+        </div>
+        <MemoryArt lang={code} term={FRIENDS[code]?.hello ?? language.native_name} meaning={FRIENDS[code] ? "Hello" : language.name} className="mx-auto w-full max-w-lg" />
+      </section>
 
       <Goodbye
         title={goodbye?.title ?? "See you soon"}

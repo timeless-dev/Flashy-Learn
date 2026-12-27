@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
-import { LevelsSection, TipCard, TodayCard, TopicsSection, WeekStrip } from "@/components/dashboard/dashboard";
-import { ModeGrid } from "@/components/dashboard/mode-grid";
+import { LevelsPreview, TipCard, TodayCard, TopicsSection, WeekStrip } from "@/components/dashboard/dashboard";
+import { GamesSection } from "@/components/games/games-list";
+import { ScriptTile } from "@/components/alphabet/script-tile";
 import { RankedCard } from "@/components/ranked/ranked-card";
 import { DashboardSectionsSkeleton } from "@/components/page-skeletons";
 import { LessonsCard } from "@/components/lessons/lesson-path";
@@ -32,6 +33,9 @@ export default function LanguageHome({ params }: PageProps<"/[lang]">) {
       <Suspense fallback={<Skeleton className="h-64 rounded-[2rem]" />}>
         <Lessons params={params} />
       </Suspense>
+      <Suspense fallback={<Skeleton className="h-36 rounded-[2rem]" />}>
+        <Script params={params} />
+      </Suspense>
       <Suspense fallback={<Skeleton className="h-28 rounded-[2rem]" />}>
         <Ranked params={params} />
       </Suspense>
@@ -54,6 +58,11 @@ async function Lessons({ params }: { params: Params }) {
   return lessons.length ? <LessonsCard lessons={lessons} /> : null;
 }
 
+async function Script({ params }: { params: Params }) {
+  const language = await getLanguage((await params).lang);
+  return language?.script_name ? <ScriptTile lang={language.code} name={language.script_name} /> : null;
+}
+
 async function Ranked({ params }: { params: Params }) {
   const language = await getLanguage((await params).lang);
   return language ? <RankedCard language={language} /> : null;
@@ -61,16 +70,9 @@ async function Ranked({ params }: { params: Params }) {
 
 async function Sections({ params }: { params: Params }) {
   const { lang } = await params;
-  const [language, topics, levels, exams] = await Promise.all([getLanguage(lang), getTopics(lang), getLevels(lang), getExams(lang)]);
-  if (!language) notFound();
-  const examName = exams[0]?.name ?? null;
+  const [topics, levels, exams] = await Promise.all([getTopics(lang), getLevels(lang), getExams(lang)]);
   return (
     <div className="space-y-10">
-      <section>
-        <SectionHeader title="Practice your way" subtitle="Every mode uses a proven memory technique. Mix them for the best results." />
-        <ModeGrid language={language} examName={examName} />
-      </section>
-
       <section>
         <SectionHeader
           title="Learn by topic"
@@ -81,10 +83,12 @@ async function Sections({ params }: { params: Params }) {
             </Link>
           }
         />
-        <TopicsSection lang={lang} topics={topics} limit={8} />
+        <TopicsSection lang={lang} topics={topics} limit={4} />
       </section>
 
-      <LevelsSection lang={lang} levels={levels} examName={examName} />
+      <GamesSection lang={lang} />
+
+      <LevelsPreview lang={lang} levels={levels} examName={exams[0]?.name} />
     </div>
   );
 }

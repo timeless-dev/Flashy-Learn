@@ -1,4 +1,4 @@
-// What the landing page shows of a language: its first lesson in short, and words for a round of Match pairs.
+// What the landing page shows of a language: its first lesson in short, and a word for its games.
 
 import type { Card, Language } from "../types";
 import { spokenTerm } from "../study-text.ts";
@@ -29,7 +29,7 @@ const WORDS = 4;
 const EXAMPLES = 2;
 const LINES = 4;
 
-/** The first words of a lesson, without two that mean the same ("tú" and "usted"): in Match, either would be right. */
+/** The first words of a lesson, without two that mean the same ("tú" and "usted"): side by side, they only confuse. */
 export function tasterWords<T extends { term: string; meaning: string }>(cards: T[], n = WORDS): T[] {
   const words: T[] = [];
   for (const c of cards) if (words.length < n && !words.some((w) => sameAnswer(w, c))) words.push(c);
@@ -57,6 +57,3 @@ export function lessonTaster(language: Pick<Language, "code" | "name" | "tts_loc
     question: check,
   };
 }
-
-/** The same items in another order, the same one every time, so that the server and the browser agree on the first round. */
-export const mixed = <T,>(items: readonly T[]): T[] => [...items.filter((_, i) => i % 2 === 1), ...items.filter((_, i) => i % 2 === 0)];

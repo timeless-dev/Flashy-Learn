@@ -1,7 +1,7 @@
 import { ArrowLeftRight, BookOpen, FileCheck2, Grid3x3, Headphones, Layers, ListChecks, Puzzle, TextCursorInput } from "lucide-react";
 import type { ModeId } from "@/lib/modes";
 
-export const MODE_ICONS_CLIENT: Record<ModeId, typeof Layers> = {
+export const MODE_ICONS: Record<ModeId, typeof Layers> = {
   flashcards: Layers,
   meaning: ListChecks,
   reverse: ArrowLeftRight,
