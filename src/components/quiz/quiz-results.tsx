@@ -5,7 +5,7 @@ import { motion } from "motion/react";
 import Link from "next/link";
 import { spokenTerm } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
-import { formatDuration, scopeQuery } from "@/lib/utils";
+import { formatDuration, pluralize, scopeQuery } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
 import { StatTile } from "../session-ui";
 import { buttonVariants } from "../ui/button";
@@ -18,9 +18,19 @@ export interface QuizAnswer {
   chosen: Card;
 }
 
+/** After practice: how many words it made learned, or what it takes. */
+export function LearnedNote({ learned }: { learned: number }) {
+  return (
+    <p className="mt-4 inline-block rounded-2xl bg-leaf px-4 py-2 text-sm font-bold text-ink">
+      {learned > 0 ? `${pluralize(learned, "new word")} learned!` : "Get a new word right twice and it counts as learned."}
+    </p>
+  );
+}
+
 export function QuizResults({
   lang,
   answers,
+  learned,
   durationMs,
   mode,
   scope,
@@ -29,6 +39,8 @@ export function QuizResults({
 }: {
   lang: string;
   answers: QuizAnswer[];
+  /** Words that became learned in this quiz. */
+  learned: number;
   durationMs: number;
   mode: string;
   scope: { topic?: string | null; level?: string | null };
@@ -68,6 +80,7 @@ export function QuizResults({
             ? "Mistakes are useful: reviewing them now, while the memory is fresh, makes the correction stick."
             : "Retrieval practice like this is one of the strongest ways to cement vocabulary."}
         </p>
+        {correct > 0 && <LearnedNote learned={learned} />}
       </motion.div>
 
       <div className="mt-8 grid grid-cols-3 gap-3">

@@ -68,17 +68,30 @@ export interface Settings {
   speechRate: number;
   direction: Direction;
   sessionSize: number;
+  /** Which defaults these were saved with, so that readSettings can tell an old default from a choice. */
+  version: number;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
   dailyGoal: 30,
   newPerDay: 10,
-  romanization: "after-reveal",
+  romanization: "always",
   autoplayAudio: true,
   speechRate: 0.9,
   direction: "recognition",
   sessionSize: 20,
+  version: 2,
 };
+
+/**
+ * Saved settings on top of the defaults. Until version 2 romanization started as "after-reveal", and changing any
+ * setting saved that along with it, so an old "after-reveal" is taken for the old default. "never" was always a choice.
+ */
+export function readSettings(saved: Partial<Settings> | null): Settings {
+  const settings = { ...DEFAULT_SETTINGS, ...saved, version: DEFAULT_SETTINGS.version };
+  if ((saved?.version ?? 1) < 2 && settings.romanization === "after-reveal") settings.romanization = DEFAULT_SETTINGS.romanization;
+  return settings;
+}
 
 export interface QuizAttempt {
   language_code: string;

@@ -8,9 +8,11 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import { color } from "@/lib/colors";
 import { applyRating, getScheduler, isDue, previewIntervals, RATINGS } from "@/lib/progress/srs";
+import { newWordsLeft } from "@/lib/progress/practice";
 import { useProgress } from "@/lib/progress/provider";
 import { today, xpFor } from "@/lib/progress/stats";
 import type { RatingValue, SrsRecord } from "@/lib/progress/types";
+import { sessionWords } from "@/lib/session-words";
 import { spokenTerm } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
@@ -22,6 +24,7 @@ import { SessionSkeleton, SessionTopBar } from "../session-ui";
 import { buttonVariants } from "../ui/button";
 import { Kbd } from "../ui/primitives";
 import { Flashcard, type CardDirection } from "./flashcard";
+import { SessionIntro } from "./session-intro";
 import { SessionSummary, type ReviewResult } from "./session-summary";
 
 type Kind = "new" | "learning" | "review";
@@ -43,7 +46,7 @@ interface HistoryEntry extends ReviewResult {
   persist: Promise<void>;
 }
 
-type Phase = "loading" | "empty" | "studying" | "done" | "error";
+type Phase = "loading" | "empty" | "intro" | "studying" | "done" | "error";
 
 const RATING_STYLE: Record<RatingValue, string> = {
   1: "bg-pop-rose hover:brightness-95",
@@ -78,7 +81,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
   const idsParam = search.get("ids");
   const extra = Number(search.get("extra") ?? 0);
   const cram = search.get("cram") === "1";
-  const { store, settings, updateSettings, notifyChange, authReady } = useProgress();
+  const { store, settings, settingsReady, updateSettings, notifyChange, authReady } = useProgress();
 
   const [phase, setPhase] = useState<Phase>("loading");
   const [error, setError] = useState<string | null>(null);
@@ -86,6 +89,8 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
   const [states, setStates] = useState<Map<string, SrsRecord>>(new Map());
   const [history, setHistory] = useState<HistoryEntry[]>([]);
   const [revealed, setRevealed] = useState(false);
+  /** The learner's first flashcard session: the answer buttons explain themselves. */
+  const [first, setFirst] = useState(false);
   const [exitDir, setExitDir] = useState<1 | -1>(1);
   const [nextDueAt, setNextDueAt] = useState<number | null>(null);
   const [startedAt, setStartedAt] = useState<number>(0);
@@ -104,12 +109,12 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
 
   // ── Build the session ──────────────────────────────────────────────────────
   useEffect(() => {
-    if (!authReady) return;
+    if (!authReady || !settingsReady) return;
     let cancelled = false;
     (async () => {
       setPhase("loading");
       try {
-        const [sched, st, activity] = await Promise.all([getScheduler(), store.loadStates(lang), store.loadActivity(1)]);
+        const [sched, st, activity] = await Promise.all([getScheduler(), store.loadStates(lang), store.loadActivity(400)]);
         const now = new Date();
         const inScope = (r: SrsRecord) =>
           (!topic || (r.topic_slugs ?? []).includes(topic)) && (!level || r.level_slug === level);
@@ -126,7 +131,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
           const due = [...st.values()].filter((r) => isDue(r, now) && inScope(r));
           due.sort((a, b) => a.due.localeCompare(b.due));
           const newToday = today(activity, lang, now).new_cards;
-          const newLimit = extra > 0 ? extra : Math.max(0, settings.newPerDay - newToday);
+          const newLimit = extra > 0 ? extra : newWordsLeft(settings.newPerDay, newToday, st.size);
           body = {
             topic,
             level,
@@ -170,12 +175,12 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
         }
         setScheduler(sched);
         setStates(st);
+        setFirst(!activity.some((a) => a.reviews > 0));
         setQueue(q);
         setHistory([]);
         setRevealed(false);
         setNextDueAt(soonest);
-        setStartedAt(Date.now());
-        setPhase(q.length ? "studying" : "empty");
+        setPhase(q.length ? "intro" : "empty");
       } catch (e) {
         if (cancelled) return;
         setError((e as Error).message);
@@ -187,7 +192,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
     };
     // Settings are read once per session on purpose.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [authReady, store, lang, topic, level, idsParam, extra, cram, loadKey]);
+  }, [authReady, settingsReady, store, lang, topic, level, idsParam, extra, cram, loadKey]);
 
   // Refresh the rest of the app (dashboard counts, streak) when leaving.
   useEffect(() => () => notifyChange(), [notifyChange]);
@@ -202,6 +207,14 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
     if (!current || !scheduler) return null;
     return previewIntervals(scheduler, states.get(current.card.id), current.card, new Date());
   }, [current, scheduler, states]);
+
+  /** From the intro to the first card. The clock starts here, so looking through the words isn't timed. */
+  const start = useCallback(() => {
+    shownAt.current = Date.now();
+    setStartedAt(Date.now());
+    setPhase("studying");
+    window.scrollTo(0, 0);
+  }, []);
 
   const reveal = useCallback(() => {
     if (!current || revealed) return;
@@ -418,6 +431,15 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
     );
   }
 
+  if (phase === "intro") {
+    return (
+      <>
+        <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={0} total={queue.length} />
+        <SessionIntro {...sessionWords(queue)} onStart={start} />
+      </>
+    );
+  }
+
   if (phase === "done") {
     return (
       <>
@@ -443,7 +465,7 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
   return (
     <>
       <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={completed} total={completed + queue.length} right={topBarRight} />
-      <div className="mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pb-40 pt-4">
+      <div className={cn("mx-auto flex w-full max-w-xl flex-1 flex-col px-4 pt-4", first ? "pb-48" : "pb-40")}>
         <div className="mb-3 flex items-center justify-center gap-3 text-xs font-bold tabular-nums">
           <span className={cn("rounded-full px-2.5 py-1", current.kind === "new" ? "bg-pop-sky text-ink" : "text-slate-600")}>{counts.new} new</span>
           <span className={cn("rounded-full px-2.5 py-1", current.kind === "learning" ? "bg-lemon text-ink" : "text-slate-600")}>
@@ -491,20 +513,27 @@ export function StudySession({ topics, levels }: { topics: Topic[]; levels: Leve
               Show answer <Kbd className="ml-1 border-white/40 bg-transparent text-white">Space</Kbd>
             </button>
           ) : (
-            <div className="grid grid-cols-4 gap-2">
-              {RATINGS.map((r) => (
-                <button
-                  key={r.value}
-                  type="button"
-                  onClick={() => rate(r.value)}
-                  className={cn("flex flex-col items-center rounded-3xl py-2.5 text-ink transition active:scale-95", RATING_STYLE[r.value])}
-                >
-                  <span className="text-sm font-bold">{r.label}</span>
-                  <span className="text-[11px] font-semibold">{intervals ? formatInterval(intervals[r.value]) : "…"}</span>
-                  <Kbd className="mt-1 hidden sm:inline-flex">{r.value}</Kbd>
-                </button>
-              ))}
-            </div>
+            <>
+              {first && (
+                <p className="mb-2 text-center text-sm font-semibold text-ink">
+                  How well did you know it? <span className="font-medium text-slate-600">Missed words just come back sooner.</span>
+                </p>
+              )}
+              <div className="grid grid-cols-4 gap-2">
+                {RATINGS.map((r) => (
+                  <button
+                    key={r.value}
+                    type="button"
+                    onClick={() => rate(r.value)}
+                    className={cn("flex flex-col items-center rounded-3xl py-2.5 text-ink transition active:scale-95", RATING_STYLE[r.value])}
+                  >
+                    <span className="text-sm font-bold">{r.label}</span>
+                    <span className="text-[11px] font-semibold">{first ? r.hint : intervals ? formatInterval(intervals[r.value]) : "…"}</span>
+                    <Kbd className="mt-1 hidden sm:inline-flex">{r.value}</Kbd>
+                  </button>
+                ))}
+              </div>
+            </>
           )}
 
           <div className="mt-3 flex items-center justify-between gap-3">

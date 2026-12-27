@@ -4,17 +4,46 @@ import { ArrowRight, Clock, Flame, Lightbulb, Play, Sparkles, Target } from "luc
 import Link from "next/link";
 import { useMemo } from "react";
 import { useActivity, useSrsStates } from "@/lib/progress/hooks";
+import { newWordsLeft } from "@/lib/progress/practice";
 import { useProgress } from "@/lib/progress/provider";
 import { byDay, computeStreak, dueCount, items, masteryBy, nextDue, today } from "@/lib/progress/stats";
 import { GREETINGS, TIPS } from "@/lib/modes";
 import type { Language, Level, Topic } from "@/lib/types";
-import { addDays, cn, dayKey, formatInterval } from "@/lib/utils";
+import { addDays, cn, dayKey, formatInterval, pluralize } from "@/lib/utils";
 import { useNow } from "@/lib/use-now";
 import { MoonRabbit, Tiger } from "../art/illustrations";
 import { useLanguage } from "../language-context";
 import { buttonVariants } from "../ui/button";
 import { Ring, SectionHeader, Skeleton } from "../ui/primitives";
 import { LevelCard, TopicCard, groupLevels } from "../deck/deck-cards";
+
+/** Someone who hasn't met a word yet: what to do first, in order. Any step can be skipped. */
+function FirstSteps({ language, words }: { language: Language; words: number }) {
+  const base = `/${language.code}`;
+  const steps = [
+    ...(language.script_name
+      ? [{ href: `${base}/alphabet`, title: language.script_name === "Alphabet" ? "See the letters" : `Have a look at ${language.script_name}`, text: "Tap one to hear it. No need to memorise." }]
+      : []),
+    { href: `${base}/study`, title: `Learn ${pluralize(words, "word")}`, text: "See them first, then try the cards." },
+    { href: `${base}/quiz?type=meaning&count=5`, title: "Try a short quiz", text: "Five easy questions. Mistakes cost nothing." },
+  ];
+  return (
+    <ol className="mt-6 grid gap-2">
+      {steps.map((s, i) => (
+        <li key={s.href}>
+          <Link href={s.href} className="flex items-center gap-4 rounded-3xl bg-cream p-3 pr-5 text-ink transition hover:bg-card">
+            <span className="font-display grid size-12 shrink-0 place-items-center rounded-full bg-lemon text-2xl leading-none">{i + 1}</span>
+            <span className="min-w-0 flex-1">
+              <span className="block text-base font-bold leading-snug">{s.title}</span>
+              <span className="block text-sm font-medium leading-snug text-slate-600">{s.text}</span>
+            </span>
+            <ArrowRight className="size-5 shrink-0" />
+          </Link>
+        </li>
+      ))}
+    </ol>
+  );
+}
 
 export function TodayCard({ language, totalCards }: { language: Language; totalCards: number }) {
   const { settings } = useProgress();
@@ -27,7 +56,7 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
     const t = today(activity, language.code, now);
     const due = dueCount(states, now);
     const unseen = Math.max(0, totalCards - states.size);
-    const newLeft = Math.min(unseen, Math.max(0, settings.newPerDay - t.new_cards));
+    const newLeft = Math.min(unseen, newWordsLeft(settings.newPerDay, t.new_cards, states.size));
     const { streak, doneToday } = computeStreak(activity, now);
     const doneItems = items(today(activity, undefined, now));
     return { due, newLeft, streak, doneToday, doneItems, next: nextDue(states, now), started: states.size };
@@ -37,6 +66,7 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
   const total = stats.due + stats.newLeft;
   const minutes = Math.max(1, Math.round((stats.due * 8 + stats.newLeft * 15) / 60));
   const goalMet = stats.doneItems >= settings.dailyGoal;
+  const firstVisit = !busy && stats.started === 0 && stats.newLeft > 0;
 
   return (
     <section className="poster bg-tomato p-6 pt-10 text-cream sm:p-10">
@@ -44,7 +74,7 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
         <div className="max-w-lg flex-1">
           <p className="font-display text-2xl leading-none text-ink">{GREETINGS[language.code] ?? "Hello"}!</p>
           <h1 className="font-display text-balance mt-2 text-5xl uppercase leading-[0.88] sm:text-7xl">
-            {busy ? "Getting your cards ready" : total > 0 ? `Your ${language.name} is ready` : "All caught up!"}
+            {busy ? "Getting your cards ready" : firstVisit ? `Start your ${language.name} here` : total > 0 ? `Your ${language.name} is ready` : "All caught up!"}
           </h1>
 
           {busy ? (
@@ -52,6 +82,8 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
               <Skeleton className="h-9 w-24 rounded-full bg-cream/40" />
               <Skeleton className="h-9 w-24 rounded-full bg-cream/40" />
             </div>
+          ) : firstVisit ? (
+            <FirstSteps language={language} words={stats.newLeft} />
           ) : total > 0 ? (
             <div className="mt-6 flex flex-wrap gap-2 text-sm font-bold text-ink">
               <span className="rounded-full bg-lemon px-3.5 py-2">{stats.due} to review</span>
@@ -67,7 +99,7 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
             </p>
           )}
 
-          <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
+          {!firstVisit && <div className="mt-6 flex flex-col gap-2 sm:flex-row sm:flex-wrap">
             {total > 0 || busy ? (
               <Link href={`/${language.code}/study`} className={buttonVariants({ size: "xl", variant: "cream" })}>
                 <Play className="size-4 fill-current" /> {stats.started ? "Start session" : "Start learning"}
@@ -80,7 +112,7 @@ export function TodayCard({ language, totalCards }: { language: Language; totalC
             <Link href={`/${language.code}/quiz?type=mixed`} className={buttonVariants({ size: "xl", variant: "dark" })}>
               Quick quiz <ArrowRight className="size-4" />
             </Link>
-          </div>
+          </div>}
         </div>
 
         <div className="relative mt-20 shrink-0 rotate-2 rounded-[1.75rem] bg-lemon p-5 text-ink sm:mt-24">

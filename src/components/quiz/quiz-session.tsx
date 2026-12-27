@@ -7,7 +7,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
 import { clozeParts } from "@/lib/example";
 import { useProgress } from "@/lib/progress/provider";
-import { spokenTerm, termSize } from "@/lib/study-text";
+import { usePractice } from "@/lib/progress/use-practice";
+import { showsRomanization, spokenTerm, termSize } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
 import { cn, dayKey, escapeRegExp, sample, sameAnswer, shuffle } from "@/lib/utils";
@@ -101,13 +102,15 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
   const ids = search.get("ids");
   const mode = (search.get("type") as QuizMode) || "mixed";
   const count = Number(search.get("count") ?? 10);
-  const { store, settings, notifyChange, authReady } = useProgress();
+  const { store, settings, authReady } = useProgress();
+  const { load, countRight } = usePractice(lang);
 
   const [questions, setQuestions] = useState<QuizQuestion[] | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState<number | null>(null);
   const [answers, setAnswers] = useState<QuizAnswer[]>([]);
+  const [learned, setLearned] = useState(0);
   const [combo, setCombo] = useState(0);
   const [loadKey, setLoadKey] = useState(0);
   const startedAt = useRef(0);
@@ -120,20 +123,16 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
   const exitHref = topicObj ? `/${lang}/topics/${topicObj.slug}` : levelObj ? `/${lang}/levels/${levelObj.slug}` : `/${lang}`;
 
   useEffect(() => {
+    if (!authReady) return;
     let cancelled = false;
     (async () => {
       setQuestions(null);
       setError(null);
       try {
-        const params = new URLSearchParams({ count: String(count), pool: "80" });
-        if (topic) params.set("topic", topic);
-        if (level) params.set("level", level);
-        if (ids) params.set("ids", ids);
-        const res = await fetch(`/api/${lang}/practice?${params}`);
-        const data = (await res.json()) as { items?: Card[]; pool?: Card[]; error?: string };
-        if (!res.ok) throw new Error(data.error ?? `Request failed (${res.status})`);
+        const { items, pool } = await load({ topic, level, ids }, count, 80);
         if (cancelled) return;
-        setQuestions(buildQuestions(shuffle(data.items ?? []), data.pool ?? [], mode));
+        setQuestions(buildQuestions(shuffle(items), pool, mode));
+        setLearned(0);
         setIndex(0);
         setPicked(null);
         setAnswers([]);
@@ -147,9 +146,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
     return () => {
       cancelled = true;
     };
-  }, [lang, topic, level, ids, mode, count, loadKey]);
-
-  useEffect(() => () => notifyChange(), [notifyChange]);
+  }, [authReady, load, topic, level, ids, mode, count, loadKey]);
 
   const q = questions?.[index];
   const finished = !!questions && questions.length > 0 && index >= questions.length;
@@ -187,8 +184,13 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
       store
         .bumpActivity(lang, dayKey(new Date()), { quiz_answers: 1, quiz_correct: correct ? 1 : 0, xp: correct ? 2 : 0 })
         .catch((e) => toast.error(`Couldn't save: ${e.message}`));
+      if (correct) {
+        countRight(q.card)
+          .then((now) => now && setLearned((n) => n + 1))
+          .catch((e) => toast.error(`Couldn't count this word: ${e.message}`));
+      }
     },
-    [q, picked, store, lang, settings.autoplayAudio, settings.speechRate, language.tts_locale],
+    [q, picked, store, countRight, lang, settings.autoplayAudio, settings.speechRate, language.tts_locale],
   );
 
   const next = useCallback(() => {
@@ -263,6 +265,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
         <QuizResults
           lang={lang}
           answers={answers}
+          learned={learned}
           durationMs={durationMs}
           mode={mode}
           scope={{ topic, level }}
@@ -276,9 +279,10 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
   const current = q!;
   const answered = picked !== null;
   const wasCorrect = answered && picked === current.answer;
-  // Languages in Latin letters keep a word's other forms in this field: shown after answering, whatever the setting.
-  const roman = language.has_romanization ? settings.romanization : "after-reveal";
-  const showRoman = roman === "always" || (roman === "after-reveal" && answered);
+  const showRoman = showsRomanization(settings.romanization, language.has_romanization, answered);
+  // Under the words to choose from, for learners who can't read the script yet. The question is in English there, or a
+  // sentence with a gap that never shows its own romanization, so this says how a word sounds and not which one is right.
+  const optionRoman = language.has_romanization && showRoman;
   const size = lang === "ko" ? "text-5xl sm:text-7xl" : termSize(current.card.term, lang);
   const optionIsTerm = current.type === "reverse" || current.type === "cloze";
 
@@ -364,7 +368,10 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                     </button>
                   </div>
                   {answered ? (
-                    <p lang={lang} className="font-kr text-4xl font-black">{current.card.term}</p>
+                    <div>
+                      <p lang={lang} className="font-kr text-4xl font-black">{current.card.term}</p>
+                      {optionRoman && current.card.romanization && <p className="mt-1 text-sm font-medium text-ink/80">{current.card.romanization}</p>}
+                    </div>
                   ) : (
                     <p className="inline-flex items-center gap-1.5 text-sm text-ink/80">
                       <Headphones className="size-4" /> Listen, then choose the meaning
@@ -428,6 +435,7 @@ export function QuizSession({ topics, levels }: { topics: Topic[]; levels: Level
                       <span lang={optionIsTerm ? lang : undefined} className={cn("block font-semibold leading-snug text-ink", optionIsTerm && "font-kr text-lg")}>
                         {optionIsTerm ? opt.term : opt.meaning}
                       </span>
+                      {optionIsTerm && optionRoman && opt.romanization && <span className="block text-sm text-slate-600">{opt.romanization}</span>}
                       {answered && (
                         <span lang={optionIsTerm ? undefined : lang} className={cn("mt-0.5 block text-xs text-slate-500", !optionIsTerm && "font-kr")}>
                           {optionIsTerm ? opt.meaning : opt.term}

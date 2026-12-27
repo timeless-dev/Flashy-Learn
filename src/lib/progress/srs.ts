@@ -31,7 +31,7 @@ export function getScheduler(): Promise<Scheduler> {
 }
 
 export const RATINGS: { value: RatingValue; label: string; hint: string }[] = [
-  { value: Rating.Again as RatingValue, label: "Again", hint: "Forgot it" },
+  { value: Rating.Again as RatingValue, label: "Again", hint: "Didn't know" },
   { value: Rating.Hard as RatingValue, label: "Hard", hint: "Barely" },
   { value: Rating.Good as RatingValue, label: "Good", hint: "Got it" },
   { value: Rating.Easy as RatingValue, label: "Easy", hint: "Instant" },

@@ -165,7 +165,7 @@ export function SettingsForm() {
               ]}
             />
           </Row>
-          <Row title="Romanization" hint="Korean, Japanese and Chinese words in Latin letters. Helpful at first, but reading the real script is faster: try “after reveal” once you know it.">
+          <Row title="Romanization" hint="Korean, Japanese and Chinese words in Latin letters. On from the start to help you read. Once you know the script, try “after reveal”: you’ll read faster without it.">
             <Segmented<RomanizationMode>
               label="Romanization"
               value={settings.romanization}

@@ -1,12 +1,22 @@
 // How words and levels are shown, for every language.
 
 import { kanaToRomaji } from "./japanese.ts";
+import type { RomanizationMode } from "./progress/types";
 import { fold } from "./utils.ts";
 
 /** What a level is called on its badge: "Level 3" → 3, "N5" → N5, "Level 7–9" → 7–9. */
 export function levelBadge(level: { name: string; sort_order: number }): string {
   if (/^[A-Z]\d$/.test(level.name)) return level.name;
   return /\d+(?:[-–]\d+)?/.exec(level.name)?.[0] ?? String(level.sort_order);
+}
+
+/**
+ * Whether to show the romanization that goes with a word. Languages in Latin letters keep a word's other forms in that
+ * field instead ("die Hunde"), which would give the answer away: those wait for the answer, whatever the setting.
+ */
+export function showsRomanization(mode: RomanizationMode, hasRomanization: boolean, answered: boolean): boolean {
+  if (!hasRomanization) return answered;
+  return mode === "always" || (mode === "after-reveal" && answered);
 }
 
 const ARTICLE = /^(?:der|die|das|sich|el|la|los|las|un|una)\s+(?=\S)/i;

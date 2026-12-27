@@ -5,8 +5,10 @@ import { motion } from "motion/react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
+import { toast } from "sonner";
 import { useProgress } from "@/lib/progress/provider";
-import { spokenTerm } from "@/lib/study-text";
+import { usePractice } from "@/lib/progress/use-practice";
+import { showsRomanization, spokenTerm } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
 import { cn, dayKey, sameAnswer, scopeQuery, shuffle } from "@/lib/utils";
@@ -14,6 +16,7 @@ import { useLanguage } from "../language-context";
 import { Magpie } from "../art/illustrations";
 import { SessionSkeleton, SessionTopBar, StatTile } from "../session-ui";
 import { buttonVariants } from "../ui/button";
+import { LearnedNote } from "./quiz-results";
 
 const PAIRS = 6;
 
@@ -22,6 +25,7 @@ interface Tile {
   cardId: string;
   side: "term" | "meaning";
   label: string;
+  romanization?: string | null;
   /** What is said when the tile is tapped. */
   spoken?: string;
 }
@@ -32,7 +36,8 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
   const search = useSearchParams();
   const topic = search.get("topic");
   const level = search.get("level");
-  const { store, settings, notifyChange } = useProgress();
+  const { store, settings, authReady } = useProgress();
+  const { load, countRight } = usePractice(lang);
 
   const [cards, setCards] = useState<Card[] | null>(null);
   const [left, setLeft] = useState<Tile[]>([]);
@@ -47,6 +52,9 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
   const [loadKey, setLoadKey] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const saved = useRef(false);
+  /** Words that were part of a wrong pair this round: matching them afterwards isn't counted as right. */
+  const missed = useRef(new Set<string>());
+  const [learned, setLearned] = useState(0);
 
   const bestKey = `flashy:v1:match-best:${lang}:${topic ?? ""}:${level ?? ""}`;
   const topicObj = topics.find((t) => t.slug === topic);
@@ -55,32 +63,28 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
   const exitHref = topicObj ? `/${lang}/topics/${topicObj.slug}` : levelObj ? `/${lang}/levels/${levelObj.slug}` : `/${lang}/practice`;
 
   useEffect(() => {
+    if (!authReady) return;
     let cancelled = false;
     (async () => {
       setCards(null);
       setError(null);
       try {
-        const params = new URLSearchParams({ count: String(PAIRS), pool: String(PAIRS * 4) });
-        if (topic) params.set("topic", topic);
-        if (level) params.set("level", level);
-        const res = await fetch(`/api/${lang}/practice?${params}`);
-        const data = (await res.json()) as { items?: Card[]; pool?: Card[]; error?: string };
-        if (!res.ok) throw new Error(data.error ?? `Request failed (${res.status})`);
+        const data = await load({ topic, level, ids: null }, PAIRS, PAIRS * 4);
         if (cancelled) return;
         // Two words with a meaning in common can't share a round: either match would be right.
         const items: Card[] = [];
         const add = (c: Card) => {
           if (items.length < PAIRS && !items.some((x) => x.id === c.id || sameAnswer(x, c))) items.push(c);
         };
-        (data.items ?? []).forEach(add);
-        if (items.length < (data.items ?? []).length) {
+        data.items.forEach(add);
+        if (items.length < data.items.length) {
           // Fill the gaps from the same topic or level. The pool is topped up with other words when the scope is small.
-          (data.pool ?? [])
+          data.pool
             .filter((c) => (!topic || c.topic_slugs.includes(topic)) && (!level || c.level_slug === level))
             .forEach(add);
         }
         setCards(items);
-        setLeft(shuffle(items.map((c) => ({ id: `t-${c.id}`, cardId: c.id, side: "term" as const, label: c.term, spoken: spokenTerm(c, lang) }))));
+        setLeft(shuffle(items.map((c) => ({ id: `t-${c.id}`, cardId: c.id, side: "term" as const, label: c.term, romanization: c.romanization, spoken: spokenTerm(c, lang) }))));
         setRight(shuffle(items.map((c) => ({ id: `m-${c.id}`, cardId: c.id, side: "meaning" as const, label: c.meaning }))));
         setMatched(new Set());
         setSelected(null);
@@ -88,6 +92,8 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
         setStartAt(null);
         setElapsed(0);
         saved.current = false;
+        missed.current.clear();
+        setLearned(0);
         const b = Number(localStorage.getItem(bestKey));
         setBest(Number.isFinite(b) && b > 0 ? b : null);
       } catch (e) {
@@ -97,9 +103,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
     return () => {
       cancelled = true;
     };
-  }, [lang, topic, level, loadKey, bestKey]);
-
-  useEffect(() => () => notifyChange(), [notifyChange]);
+  }, [authReady, load, lang, topic, level, loadKey, bestKey]);
 
   const done = !!cards && cards.length > 0 && matched.size === cards.length;
 
@@ -134,7 +138,14 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
     if (selected.cardId === tile.cardId) {
       setMatched((m) => new Set(m).add(tile.cardId));
       setSelected(null);
+      const card = cards?.find((c) => c.id === tile.cardId);
+      if (card && !missed.current.has(card.id)) {
+        countRight(card)
+          .then((now) => now && setLearned((n) => n + 1))
+          .catch((e) => toast.error(`Couldn't count this word: ${e.message}`));
+      }
     } else {
+      missed.current.add(selected.cardId).add(tile.cardId);
       setMistakes((n) => n + 1);
       setWrong([selected.id, tile.id]);
       setSelected(null);
@@ -165,6 +176,8 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
   const seconds = (elapsed / 1000).toFixed(1);
   const isBest = done && best !== null ? elapsed <= best : done;
 
+  const showRoman = language.has_romanization && showsRomanization(settings.romanization, true, false);
+
   const renderTile = (t: Tile) => {
     const isMatched = matched.has(t.cardId);
     const isSel = selected?.id === t.id;
@@ -179,7 +192,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
         animate={isMatched ? { opacity: 0.25, scale: 0.96 } : { opacity: 1, scale: 1 }}
         lang={t.side === "term" ? lang : undefined}
         className={cn(
-          "flex min-h-16 w-full min-w-0 items-center justify-center rounded-3xl border-2 bg-card px-3 py-3 text-center transition-colors",
+          "flex min-h-16 w-full min-w-0 flex-col items-center justify-center rounded-3xl border-2 bg-card px-3 py-3 text-center transition-colors",
           t.side === "term" ? "font-kr text-xl font-bold text-ink" : "text-sm font-semibold text-slate-700",
           isSel && "-rotate-2 border-ink bg-lemon",
           isWrong && "animate-shake border-tomato bg-pop-rose/30",
@@ -188,6 +201,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
         )}
       >
         {t.label}
+        {showRoman && t.romanization && <span lang="en" className="font-sans text-xs font-medium text-slate-600">{t.romanization}</span>}
       </motion.button>
     );
   };
@@ -226,6 +240,7 @@ export function MatchGame({ topics, levels }: { topics: Topic[]; levels: Level[]
           <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} className="pt-6 text-center">
             <Magpie className="mx-auto w-44 animate-pop" />
             <h1 className="mt-5 font-display uppercase text-ink text-5xl leading-[0.92] sm:text-6xl">{isBest ? "New best time!" : "All matched!"}</h1>
+            <LearnedNote learned={learned} />
             <div className="mx-auto mt-6 grid max-w-sm grid-cols-3 gap-3">
               <StatTile label="Time" value={`${seconds}s`} />
               <StatTile label="Mistakes" value={mistakes} />

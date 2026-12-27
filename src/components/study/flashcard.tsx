@@ -5,7 +5,7 @@ import { motion, useMotionValue, useTransform, type PanInfo } from "motion/react
 import { useState } from "react";
 import type { ColorClasses } from "@/lib/colors";
 import type { RomanizationMode } from "@/lib/progress/types";
-import { firstHint, spokenTerm, termSize } from "@/lib/study-text";
+import { firstHint, showsRomanization, spokenTerm, termSize } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
@@ -59,9 +59,7 @@ export function Flashcard({
   const rightOpacity = useTransform(x, [30, 140], [0, 1]);
 
   const language = useLanguage();
-  // Languages in Latin letters show a word's other forms here instead, which would give the answer away.
-  const mode = language.has_romanization ? romanization : "after-reveal";
-  const showRoman = mode === "always" || (mode === "after-reveal" && revealed);
+  const showRoman = showsRomanization(romanization, language.has_romanization, revealed);
   const firstLetter = firstHint(card, language.code);
   const reading = readingOf(card, language.code);
   const spoken = spokenTerm(card, language.code);

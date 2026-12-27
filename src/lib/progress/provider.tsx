@@ -7,7 +7,7 @@ import { getBrowserSupabase } from "../supabase/client";
 import { isSupabaseConfigured } from "../supabase/config";
 import { localStore } from "./local-store";
 import { createRemoteStore } from "./supabase-store";
-import { DEFAULT_SETTINGS, type ProgressStore, type Settings } from "./types";
+import { DEFAULT_SETTINGS, readSettings, type ProgressStore, type Settings } from "./types";
 import { loadHiddenWords, visibleStore } from "./visible-store";
 
 interface ProgressContextValue {
@@ -15,6 +15,8 @@ interface ProgressContextValue {
   user: User | null;
   authReady: boolean;
   settings: Settings;
+  /** False until the settings saved on this device or account have been read. */
+  settingsReady: boolean;
   updateSettings: (patch: Partial<Settings>) => void;
   /** Increments whenever progress changes, so views can refetch. */
   version: number;
@@ -50,6 +52,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [authReady, setAuthReady] = useState(!isSupabaseConfigured);
   const [settings, setSettings] = useState<Settings>(DEFAULT_SETTINGS);
+  const [settingsFrom, setSettingsFrom] = useState<ProgressStore | null>(null);
   const [version, setVersion] = useState(0);
   const syncedFor = useRef<string | null>(null);
 
@@ -64,13 +67,16 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     const db = getBrowserSupabase();
     if (!db) return;
     let mounted = true;
+    // Supabase reports the same session again now and then (a renewed token, coming back to the tab). Keeping the user
+    // object keeps the store, so that a session in progress doesn't start over.
+    const show = (next: User | null) => setUser((prev) => (prev?.id === next?.id ? prev : next));
     db.auth.getSession().then(({ data }) => {
       if (!mounted) return;
-      setUser(data.session?.user ?? null);
+      show(data.session?.user ?? null);
       setAuthReady(true);
     });
     const { data: sub } = db.auth.onAuthStateChange((_event, session) => {
-      setUser(session?.user ?? null);
+      show(session?.user ?? null);
       setAuthReady(true);
     });
     return () => {
@@ -100,10 +106,11 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     (async () => {
       try {
         const saved = (await store.loadSettings()) ?? (store.kind === "remote" ? await localStore.loadSettings() : null);
-        if (!cancelled) setSettings({ ...DEFAULT_SETTINGS, ...(saved ?? {}) });
+        if (!cancelled) setSettings(readSettings(saved));
       } catch {
         if (!cancelled) setSettings(DEFAULT_SETTINGS);
       }
+      if (!cancelled) setSettingsFrom(store);
     })();
     return () => {
       cancelled = true;
@@ -131,9 +138,10 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     toast("Signed out");
   }, []);
 
+  const settingsReady = settingsFrom === store;
   const value = useMemo(
-    () => ({ store, user, authReady, settings, updateSettings, version, notifyChange, signOut }),
-    [store, user, authReady, settings, updateSettings, version, notifyChange, signOut],
+    () => ({ store, user, authReady, settings, settingsReady, updateSettings, version, notifyChange, signOut }),
+    [store, user, authReady, settings, settingsReady, updateSettings, version, notifyChange, signOut],
   );
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>;
