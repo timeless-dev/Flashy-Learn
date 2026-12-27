@@ -212,7 +212,7 @@ export function SettingsForm() {
           <div className="surface divide-y divide-slate-100">
             <Row
               title="Count my visits"
-              hint="We save a random ID with your visit times, pages per visit, country, device type, languages and the site you came from. It isn't linked to your name or account. We may share totals with ad partners. Turning this off removes the ID from this browser."
+              hint="We save a random ID with your visit times, pages per visit, country, device type, languages and the site you came from. It isn't linked to your name or account. Google Analytics counts visits for us too, with its own cookies. We may share totals with ad partners. Turning this off stops both and removes their IDs from this browser."
             >
               <Toggle
                 label="Count my visits"

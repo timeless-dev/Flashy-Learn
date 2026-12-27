@@ -8,7 +8,7 @@ import { useStoredString } from "@/lib/use-stored";
 import { Button } from "./ui/button";
 
 /** Study screens keep their buttons at the bottom, where the notice would cover them. */
-const FOCUS = /^\/[a-z]{2}\/(?:(?:study|quiz|match|exam|ranked)(?:\/|$)|lessons\/(?:[^/]+\/start|checkpoint\/))/;
+const FOCUS = /^\/[a-z]{2}\/(?:(?:study|quiz|match|memory|exam|ranked)(?:\/|$)|lessons\/(?:[^/]+\/start|checkpoint\/))/;
 
 const prerendering = () => (document as Document & { prerendering?: boolean }).prerendering === true;
 
@@ -82,7 +82,7 @@ export function VisitCounter() {
       className="fixed inset-x-3 bottom-24 z-40 mx-auto max-w-md rounded-[1.75rem] bg-card p-5 text-ink shadow-lift ring-2 ring-ink/10 sm:inset-x-auto sm:right-5 lg:bottom-5 print:hidden"
     >
       <h2 className="font-display text-2xl uppercase leading-none">Can we count your visit?</h2>
-      <p className="mt-2 text-sm leading-relaxed text-slate-600">We’d save a random ID with your visit times, pages per visit, country, device type, the languages you open and the site you came from. No name or email. We may share totals with ad partners, never your visits.</p>
+      <p className="mt-2 text-sm leading-relaxed text-slate-600">We’d save a random ID with your visit times, pages per visit, country, device type, the languages you open and the site you came from. Google Analytics counts visits for us too: it sets its own cookies and sends your visit to Google. No name or email. Ad partners may see totals, never your visits.</p>
       <div className="mt-4 grid grid-cols-2 gap-2">
         <Button variant="outline" onClick={() => decide(false)}>
           No thanks
