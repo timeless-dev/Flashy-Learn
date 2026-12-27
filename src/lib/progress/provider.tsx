@@ -44,7 +44,7 @@ async function moveGuestProgressToAccount(remote: ReturnType<typeof createRemote
   for (const a of localStore.allActivity()) {
     await remote.bumpActivity(a.language_code, a.day, a);
   }
-  await remote.insertQuizzes(localStore.allLessonAttempts());
+  await remote.insertQuizzes(localStore.attemptsToMove());
   localStore.clearProgress();
   return moved;
 }
@@ -91,7 +91,7 @@ export function ProgressProvider({ children }: { children: React.ReactNode }) {
     const db = getBrowserSupabase();
     if (!user || !db || syncedFor.current === user.id) return;
     syncedFor.current = user.id;
-    if (!localStore.languagesWithProgress().length && !localStore.allLessonAttempts().length) return;
+    if (!localStore.languagesWithProgress().length && !localStore.attemptsToMove().length) return;
     const remote = createRemoteStore(db, user.id);
     moveGuestProgressToAccount(remote)
       .then((n) => {

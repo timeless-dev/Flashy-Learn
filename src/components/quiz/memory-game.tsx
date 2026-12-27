@@ -1,11 +1,13 @@
 "use client";
 
-import { Layers, RotateCcw } from "lucide-react";
+import { Eye, EyeOff, Layers, RotateCcw } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
-import { BOARDS, bestKey, deal, flip, hide, isBest, MAX_WORDS, memoryWords, missed, newGame, pairsFor, shortMeaning, type BoardSize, type MemoryGame as Game, type MemoryTile } from "@/lib/memory";
+import { BOARDS, deal, flip, hide, isBest, MAX_WORDS, memoryWords, missed, newGame, pairsFor, shortMeaning, type BoardSize, type MemoryGame as Game, type MemoryTile } from "@/lib/memory";
+import type { GameBoard } from "@/lib/games";
 import { useProgress } from "@/lib/progress/provider";
+import { useBests } from "@/lib/progress/use-bests";
 import { usePractice, type PracticeWords } from "@/lib/progress/use-practice";
 import { practiceWords } from "@/lib/session-words";
 import { showsRomanization, spokenTerm } from "@/lib/study-text";
@@ -22,21 +24,23 @@ import { Button, buttonVariants } from "../ui/button";
 const LOOK_MS = 1600;
 const WIDTH: Record<BoardSize, string> = { 10: "max-w-6xl", 6: "max-w-3xl", 4: "max-w-xl" };
 
-function readBest(lang: string, pairs: number): number | null {
-  try {
-    const n = Number(localStorage.getItem(bestKey(lang, pairs)));
-    return Number.isInteger(n) && n > 0 ? n : null;
-  } catch {
-    return null;
-  }
-}
-
-function saveBest(lang: string, pairs: number, tries: number) {
-  try {
-    localStorage.setItem(bestKey(lang, pairs), String(tries));
-  } catch {
-    // Storage is off or full: the round still counts, it just isn't remembered.
-  }
+/** Turns the romanization on the cards on and off. */
+function RomanSwitch({ name, on, onChange, className }: { name: string; on: boolean; onChange: (on: boolean) => void; className?: string }) {
+  const Icon = on ? Eye : EyeOff;
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      aria-label={name}
+      title={`${name}: ${on ? "on" : "off"}`}
+      onClick={() => onChange(!on)}
+      className={cn("inline-flex h-9 items-center gap-1.5 rounded-full border-2 px-2.5 text-sm font-bold text-ink transition hover:border-ink", on ? "border-ink bg-lemon" : "border-transparent bg-card", className)}
+    >
+      <Icon className="size-4" />
+      <span className="hidden sm:inline">{name}</span>
+    </button>
+  );
 }
 
 /** Find each word and its English among cards that lie face down. The fewest tries is the best score. */
@@ -46,17 +50,29 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
   const search = useSearchParams();
   const topic = search.get("topic");
   const level = search.get("level");
-  const { store, settings, authReady } = useProgress();
+  const { store, settings, updateSettings, authReady } = useProgress();
   const { load } = usePractice(lang);
 
   const [data, setData] = useState<{ words: Card[]; met: PracticeWords["met"] } | null>(null);
   const [size, setSize] = useState<BoardSize>(BOARDS[0].size);
   const [tiles, setTiles] = useState<MemoryTile[] | null>(null);
   const [game, setGame] = useState<Game>(newGame);
+  /** When the first card was flipped. */
+  const [startAt, setStartAt] = useState(0);
   /** The best before this round, to compare with. */
-  const [best, setBest] = useState<number | null>(null);
+  const [before, setBefore] = useState<number | null>(null);
   const [round, setRound] = useState(0);
   const [error, setError] = useState<string | null>(null);
+
+  const board = (pairs: number): GameBoard => ({ game: "memory", lang, pairs });
+  const { best, saveRound } = useBests(data ? BOARDS.map((b) => board(pairsFor(b.size, data.words.length))) : []);
+
+  // The words of a language in Latin letters have nothing to romanize.
+  const roman = language.has_romanization && (settings.gameRomanization ?? showsRomanization(settings.romanization, true, false));
+  const romanSwitch = (className?: string) =>
+    language.has_romanization && (
+      <RomanSwitch name={lang === "zh" ? "Pinyin" : "Romanization"} on={roman} onChange={(on) => updateSettings({ gameRomanization: on })} className={className} />
+    );
 
   const topicObj = topics.find((t) => t.slug === topic);
   const levelObj = levels.find((l) => l.slug === level);
@@ -118,7 +134,6 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
 
   if (!tiles) {
     const start = () => {
-      setBest(readBest(lang, pairs));
       setGame(newGame);
       setTiles(deal(words.map((c) => c.id)));
       window.scrollTo(0, 0);
@@ -131,7 +146,7 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
             <p className="text-sm leading-relaxed text-slate-700">Flip two cards. If one is the word and the other its English, you keep the pair. Use as few tries as you can.</p>
             <div role="group" aria-label="Board" className="mt-4 grid grid-cols-3 gap-2">
               {BOARDS.map((b) => {
-                const score = readBest(lang, pairsFor(b.size, data.words.length));
+                const score = best(board(pairsFor(b.size, data.words.length)));
                 return (
                   <button
                     key={b.size}
@@ -149,6 +164,12 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
                 );
               })}
             </div>
+            {language.has_romanization && (
+              <div className="mt-4 flex items-center justify-between gap-3">
+                <p className="text-sm leading-snug text-slate-700">Can’t read the words yet? Show them in Latin letters too.</p>
+                {romanSwitch("shrink-0 [&>span]:inline")}
+              </div>
+            )}
           </div>
         </SessionIntro>
       </>
@@ -156,11 +177,11 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
   }
 
   const done = game.found.size === pairs;
-  const roman = language.has_romanization && showsRomanization(settings.romanization, true, false);
 
-  const pick = (at: number) => {
+  const pick = (at: number, time: number) => {
     const next = flip(game, tiles, at);
     if (next === game) return;
+    if (game === newGame) setStartAt(time);
     setGame(next);
     const tile = tiles[at];
     const card = byId.get(tile.cardId)!;
@@ -168,11 +189,14 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
     if (next.found.size === game.found.size) return;
     // Pairs count for the day's goal. They don't change when a word is reviewed: finding one can be luck.
     store.bumpActivity(lang, dayKey(new Date()), { quiz_answers: 1, quiz_correct: 1, xp: 1 }).catch(() => {});
-    if (next.found.size === pairs && isBest(next.tries, best)) saveBest(lang, pairs, next.tries);
+    if (next.found.size === pairs) {
+      setBefore(best(board(pairs)));
+      saveRound(board(pairs), { tries: next.tries, pairs, ms: time - startAt });
+    }
   };
 
   if (done) {
-    const record = isBest(game.tries, best);
+    const record = isBest(game.tries, before);
     return (
       <>
         <SessionTopBar exitHref={exitHref} title={scopeLabel} progress={pairs} total={pairs} />
@@ -181,10 +205,10 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
           <h1 className="mt-5 font-display text-5xl uppercase leading-[0.92] text-ink sm:text-6xl">{record ? "New best score!" : "All pairs found!"}</h1>
           <div className="mt-6 grid grid-cols-3 gap-3">
             <StatTile label="Tries" value={game.tries} />
-            <StatTile label="Best" value={record ? game.tries : best} />
+            <StatTile label="Best" value={record ? game.tries : before} />
             <StatTile label="XP" value={<span className="text-poppy">+{pairs}</span>} />
           </div>
-          {record && best !== null && <p className="mt-4 text-sm font-bold text-ink">Your best was {best}.</p>}
+          {record && before !== null && <p className="mt-4 text-sm font-bold text-ink">Your best was {before}.</p>}
           <div className="mt-8 grid gap-2">
             <button type="button" onClick={() => setRound((r) => r + 1)} className={buttonVariants({ size: "lg" })}>
               <RotateCcw className="size-4" /> Play again
@@ -213,9 +237,12 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
         progress={game.found.size}
         total={pairs}
         right={
-          <span className="inline-flex h-9 items-center rounded-full bg-card px-3 text-sm font-bold tabular-nums text-ink">
-            {game.tries} {game.tries === 1 ? "try" : "tries"}
-          </span>
+          <>
+            {romanSwitch()}
+            <span className="inline-flex h-9 items-center rounded-full bg-card px-3 text-sm font-bold tabular-nums text-ink">
+              {game.tries} {game.tries === 1 ? "try" : "tries"}
+            </span>
+          </>
         }
       />
       <h1 className="sr-only">Memory</h1>
@@ -257,11 +284,12 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
             const up = game.open.includes(i);
             const found = game.found.has(tile.cardId);
             const text = tile.side === "word" ? card.term : shortMeaning(card);
+            const reading = roman && tile.side === "word" ? card.romanization : null;
             return (
               <button
                 key={i}
                 type="button"
-                onClick={() => pick(i)}
+                onClick={(e) => pick(i, e.timeStamp)}
                 aria-disabled={found || undefined}
                 aria-label={`Card ${i + 1}: ${up || found ? text : "face down"}${found ? ", found" : ""}`}
                 // The board fits the screen if it can, below the bar and the two open cards.
@@ -278,11 +306,12 @@ export function MemoryGame({ topics, levels }: { topics: Topic[]; levels: Level[
                 {up && (
                   <span
                     lang={tile.side === "word" ? lang : undefined}
-                    className={cn("hidden px-1 leading-[1.1] @min-[4.25rem]:line-clamp-3", tile.side === "word" ? "font-kr font-bold" : "font-bold", text.length > 12 ? "text-xs" : "text-sm @min-[6rem]:text-base")}
+                    className={cn("hidden px-1 leading-[1.1]", reading ? "@min-[4.25rem]:line-clamp-2" : "@min-[4.25rem]:line-clamp-3", tile.side === "word" ? "font-kr font-bold" : "font-bold", text.length > 12 ? "text-xs" : "text-sm @min-[6rem]:text-base")}
                   >
                     {text}
                   </span>
                 )}
+                {up && reading && <span className="mt-0.5 hidden truncate px-1 text-xs font-semibold leading-tight @min-[4.25rem]:block">{reading}</span>}
               </button>
             );
           })}

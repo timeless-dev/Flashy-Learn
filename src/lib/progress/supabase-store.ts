@@ -1,7 +1,8 @@
 "use client";
 
 import type { SupabaseClient } from "@supabase/supabase-js";
-import { addDays, dayKey } from "../utils";
+import { gameMode, SCORE, type GameBoard } from "../games.ts";
+import { addDays, dayKey } from "../utils.ts";
 import type {
   ActivityDelta,
   DailyActivity,
@@ -137,7 +138,20 @@ export function createRemoteStore(db: SupabaseClient, userId: string): ProgressS
     async insertQuizzes(attempts: QuizAttempt[]) {
       if (!attempts.length) return;
       const { error } = await db.from("quiz_attempts").insert(attempts.map((a) => ({ ...a, user_id: userId })));
-      fail("sync lessons", error);
+      fail("sync lessons and games", error);
+    },
+
+    async loadBest(board: GameBoard) {
+      const score = SCORE[board.game];
+      let q = db.from("quiz_attempts").select("total, duration_ms").eq("user_id", userId).eq("language_code", board.lang).eq("mode", gameMode(board.game));
+      if (board.game === "memory") q = q.eq("correct", board.pairs);
+      else {
+        q = board.topic ? q.eq("topic_slug", board.topic) : q.is("topic_slug", null);
+        q = board.level ? q.eq("level_slug", board.level) : q.is("level_slug", null);
+      }
+      const { data, error } = await q.gt(score, 0).order(score, { ascending: true }).limit(1);
+      fail("load best score", error);
+      return data?.[0]?.[score] ?? null;
     },
 
     async loadLessonAttempts(lang: string) {

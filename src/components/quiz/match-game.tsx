@@ -4,10 +4,12 @@ import { RotateCcw, Timer, Volume2 } from "lucide-react";
 import { motion } from "motion/react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { toast } from "sonner";
 import type { LessonLinks } from "@/lib/lessons/links";
+import type { GameBoard } from "@/lib/games";
 import { useProgress } from "@/lib/progress/provider";
+import { useBests } from "@/lib/progress/use-bests";
 import { usePractice } from "@/lib/progress/use-practice";
 import { practiceWords, type SessionWords } from "@/lib/session-words";
 import { showsRomanization, spokenTerm } from "@/lib/study-text";
@@ -54,7 +56,6 @@ export function MatchGame({ topics, levels, lessons }: { topics: Topic[]; levels
   const [mistakes, setMistakes] = useState(0);
   const [startAt, setStartAt] = useState<number | null>(null);
   const [elapsed, setElapsed] = useState(0);
-  const [best, setBest] = useState<number | null>(null);
   const [loadKey, setLoadKey] = useState(0);
   const [error, setError] = useState<string | null>(null);
   const saved = useRef(false);
@@ -63,7 +64,9 @@ export function MatchGame({ topics, levels, lessons }: { topics: Topic[]; levels
   const [missedCards, setMissedCards] = useState<Card[]>([]);
   const [learned, setLearned] = useState(0);
 
-  const bestKey = `flashy:v1:match-best:${lang}:${topic ?? ""}:${level ?? ""}`;
+  const board = useMemo<GameBoard>(() => ({ game: "match", lang, topic, level }), [lang, topic, level]);
+  const { best: bestOn, saveRound } = useBests([board]);
+  const best = bestOn(board);
   const topicObj = topics.find((t) => t.slug === topic);
   const levelObj = levels.find((l) => l.slug === level);
   const scopeLabel = topicObj?.name ?? (levelObj ? `${levelObj.tier ?? ""} ${levelObj.name}`.trim() : `All ${language.name}`);
@@ -103,8 +106,6 @@ export function MatchGame({ topics, levels, lessons }: { topics: Topic[]; levels
         missed.current.clear();
         setMissedCards([]);
         setLearned(0);
-        const b = Number(localStorage.getItem(bestKey));
-        setBest(Number.isFinite(b) && b > 0 ? b : null);
       } catch (e) {
         if (!cancelled) setError((e as Error).message);
       }
@@ -112,7 +113,7 @@ export function MatchGame({ topics, levels, lessons }: { topics: Topic[]; levels
     return () => {
       cancelled = true;
     };
-  }, [authReady, load, lang, topic, level, loadKey, bestKey]);
+  }, [authReady, load, lang, topic, level, loadKey]);
 
   const done = !!cards && cards.length > 0 && matched.size === cards.length;
 
@@ -127,14 +128,12 @@ export function MatchGame({ topics, levels, lessons }: { topics: Topic[]; levels
     saved.current = true;
     const time = startAt ? Math.round(performance.now() - startAt) : 0;
     setElapsed(time);
-    if (time > 0 && (best === null || time < best)) {
-      localStorage.setItem(bestKey, String(time));
-    }
     const pairs = cards.length;
+    saveRound(board, { tries: pairs + mistakes, pairs, ms: time });
     store
       .bumpActivity(lang, dayKey(new Date()), { quiz_answers: pairs, quiz_correct: Math.max(0, pairs - mistakes), xp: pairs })
       .catch(() => {});
-  }, [done, cards, startAt, best, bestKey, mistakes, store, lang]);
+  }, [done, cards, startAt, board, saveRound, mistakes, store, lang]);
 
   const pick = (tile: Tile, at: number) => {
     if (matched.has(tile.cardId)) return;

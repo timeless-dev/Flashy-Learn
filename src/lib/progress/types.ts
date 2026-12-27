@@ -1,6 +1,8 @@
 // Progress (per-learner) data. Guests keep it in localStorage; signed-in
 // learners keep it in Supabase. Both stores implement ProgressStore.
 
+import type { GameBoard } from "../games";
+
 export type RatingValue = 1 | 2 | 3 | 4; // Again, Hard, Good, Easy
 
 /** The ts-fsrs card, with dates serialised as ISO strings. */
@@ -64,6 +66,8 @@ export interface Settings {
   dailyGoal: number; // items per day (reviews + quiz answers)
   newPerDay: number; // new flashcards introduced per day
   romanization: RomanizationMode;
+  /** Romanization on the cards of a game, once switched there. Until then a game goes by the setting above. */
+  gameRomanization?: boolean;
   autoplayAudio: boolean;
   speechRate: number;
   direction: Direction;
@@ -115,6 +119,8 @@ export interface ProgressStore {
   bumpActivity(lang: string, day: string, delta: ActivityDelta): Promise<void>;
   loadActivity(sinceDays: number): Promise<DailyActivity[]>;
   recordQuiz(attempt: QuizAttempt): Promise<void>;
+  /** The best score on a board: the fewest tries or the shortest time. */
+  loadBest(board: GameBoard): Promise<number | null>;
   /** Every attempt at a lesson or checkpoint in this language. */
   loadLessonAttempts(lang: string): Promise<Pick<QuizAttempt, "mode" | "total" | "correct">[]>;
   loadSettings(): Promise<Partial<Settings> | null>;

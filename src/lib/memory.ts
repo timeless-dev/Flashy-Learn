@@ -76,6 +76,5 @@ export const missed = (game: MemoryGame, tiles: MemoryTile[]): boolean => game.o
 
 export const hide = (game: MemoryGame): MemoryGame => ({ ...game, open: [] });
 
-/** Fewer tries is better. Boards with another number of pairs have their own best. */
+/** Fewer tries is better. */
 export const isBest = (tries: number, best: number | null): boolean => best === null || tries < best;
-export const bestKey = (lang: string, pairs: number): string => `flashy:v1:memory-best:${lang}:${pairs}`;

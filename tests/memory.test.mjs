@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
-import { bestKey, BOARDS, deal, flip, hide, isBest, memoryWords, missed, newGame, pairsFor, shortMeaning } from "../src/lib/memory.ts";
+import { BOARDS, deal, flip, hide, isBest, memoryWords, missed, newGame, pairsFor, shortMeaning } from "../src/lib/memory.ts";
 import { sameAnswer } from "../src/lib/utils.ts";
 
 const tiles = [
@@ -42,12 +42,10 @@ test("a whole game", () => {
   assert.equal(g.tries, 3);
 });
 
-test("the best is the fewest tries, and each board has its own", () => {
+test("the best is the fewest tries", () => {
   assert.ok(isBest(90, null));
   assert.ok(isBest(80, 90));
   assert.ok(!isBest(90, 90));
-  assert.notEqual(bestKey("ko", 50), bestKey("ko", 18));
-  assert.notEqual(bestKey("ko", 50), bestKey("ja", 50));
 });
 
 test("a board is always made of whole rows", () => {

@@ -1,7 +1,8 @@
 "use client";
 
-import { isLessonMode } from "../lessons/results";
-import { addDays, dayKey } from "../utils";
+import { bestRound, isGameMode, isOldBest, keepAttempts, oldBests } from "../games.ts";
+import { isLessonMode } from "../lessons/results.ts";
+import { addDays, dayKey } from "../utils.ts";
 import type {
   ActivityDelta,
   DailyActivity,
@@ -41,11 +42,24 @@ function write(key: string, value: unknown) {
   }
 }
 
+/** All attempts, after taking over best scores from when only those were saved. */
+function attempts(): QuizAttempt[] {
+  const all = read<QuizAttempt[]>(QUIZ, []);
+  if (typeof window === "undefined") return all;
+  const keys = Array.from({ length: window.localStorage.length }, (_, i) => window.localStorage.key(i) ?? "").filter(isOldBest);
+  if (!keys.length) return all;
+  const now = new Date().toISOString();
+  const taken = oldBests(keys.map((k) => [k, window.localStorage.getItem(k) ?? ""])).map((a) => ({ ...a, created_at: now }));
+  write(QUIZ, [...all, ...taken]);
+  for (const k of keys) window.localStorage.removeItem(k);
+  return [...all, ...taken];
+}
+
 export const localStore: ProgressStore & {
   languagesWithProgress(): string[];
   allLogs(lang: string): ReviewLogEntry[];
   allActivity(): DailyActivity[];
-  allLessonAttempts(): QuizAttempt[];
+  attemptsToMove(): QuizAttempt[];
   clearProgress(): void;
 } = {
   kind: "local",
@@ -114,12 +128,11 @@ export const localStore: ProgressStore & {
   },
 
   async recordQuiz(attempt: QuizAttempt) {
-    const all = read<QuizAttempt[]>(QUIZ, []);
-    all.push({ ...attempt, created_at: new Date().toISOString() });
-    // Lesson results decide which lessons show as passed, so only older quizzes make room.
-    const quizzes = all.filter((a) => !isLessonMode(a.mode));
-    const dropped = new Set(quizzes.slice(0, Math.max(0, quizzes.length - MAX_QUIZZES)));
-    write(QUIZ, all.filter((a) => !dropped.has(a)));
+    write(QUIZ, keepAttempts([...attempts(), { ...attempt, created_at: new Date().toISOString() }], MAX_QUIZZES));
+  },
+
+  async loadBest(board) {
+    return bestRound(attempts(), board);
   },
 
   async loadLessonAttempts(lang) {
@@ -150,10 +163,11 @@ export const localStore: ProgressStore & {
   allActivity() {
     return Object.values(read<Record<string, DailyActivity>>(ACTIVITY, {}));
   },
-  allLessonAttempts() {
-    return read<QuizAttempt[]>(QUIZ, []).filter((a) => isLessonMode(a.mode));
+  attemptsToMove() {
+    return attempts().filter((a) => isLessonMode(a.mode) || isGameMode(a.mode));
   },
   clearProgress() {
+    attempts(); // best scores from before are erased along with the rest
     for (const lang of this.languagesWithProgress()) {
       window.localStorage.removeItem(srsKey(lang));
       window.localStorage.removeItem(logsKey(lang));
