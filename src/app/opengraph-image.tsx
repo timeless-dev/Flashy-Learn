@@ -40,9 +40,10 @@ export default async function Image() {
             <img src={drawing("0 0 108 100", OCTOPUS)} width={91} height={84} alt="" style={{ marginTop: 6, marginRight: -6 }} />
             PUS
           </div>
-          <div style={{ display: "flex", flexDirection: "column", fontFamily: "Poster", fontSize: 148, fontWeight: 900, lineHeight: 0.88 }}>
-            <span>WORDS</span>
-            <span>THAT STICK</span>
+          <div style={{ display: "flex", flexDirection: "column", fontFamily: "Poster", fontSize: 122, fontWeight: 900, lineHeight: 0.88 }}>
+            {TAGLINE.toUpperCase().split(", ").map((word) => (
+              <span key={word}>{word}</span>
+            ))}
           </div>
           <div style={{ display: "flex", flexDirection: "column", fontFamily: "Text", fontSize: 26, fontWeight: 700, color: "#1c1210", lineHeight: 1.35 }}>
             <span>{OFFER}</span>

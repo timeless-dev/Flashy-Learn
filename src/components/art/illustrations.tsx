@@ -20,12 +20,14 @@ export function Tiger({ className }: ArtProps) {
       {/* muzzle */}
       <path d="M100 106c26 0 44 13 44 32s-18 32-44 32-44-13-44-32 18-32 44-32Z" fill={CREAM} />
       {/* eyes, looking different ways */}
-      <circle cx="68" cy="88" r="20" fill={CREAM} />
-      <circle cx="132" cy="88" r="20" fill={CREAM} />
-      <circle cx="68" cy="88" r="14" fill={LEMON} />
-      <circle cx="132" cy="88" r="14" fill={LEMON} />
-      <circle cx="73" cy="91" r="7" fill={INK} />
-      <circle cx="126" cy="85" r="7" fill={INK} />
+      <g className="mascot-eyes">
+        <circle cx="68" cy="88" r="20" fill={CREAM} />
+        <circle cx="132" cy="88" r="20" fill={CREAM} />
+        <circle cx="68" cy="88" r="14" fill={LEMON} />
+        <circle cx="132" cy="88" r="14" fill={LEMON} />
+        <circle cx="73" cy="91" r="7" fill={INK} />
+        <circle cx="126" cy="85" r="7" fill={INK} />
+      </g>
       {/* nose, mouth, whisker dots */}
       <path d="M86 112c0-6 28-6 28 0 0 7-8 13-14 13s-14-6-14-13Z" fill={TOMATO} />
       <path d="M100 125v10m0 0c-4 9-18 10-23 2m23-2c4 9 18 10 23 2" stroke={INK} strokeWidth="5" strokeLinecap="round" />
@@ -176,10 +178,12 @@ export function Onigiri({ className }: ArtProps) {
       <path d="M66 128c0-5 4-8 8-8h52c4 0 8 3 8 8v50H66Z" fill={INK} />
       <path d="M78 134v32" stroke={LEAF} strokeWidth="5" strokeLinecap="round" />
       {/* face */}
-      <circle cx="74" cy="82" r="8" fill={INK} />
-      <circle cx="126" cy="82" r="8" fill={INK} />
-      <circle cx="77" cy="79" r="2.6" fill={CREAM} />
-      <circle cx="129" cy="79" r="2.6" fill={CREAM} />
+      <g className="mascot-eyes">
+        <circle cx="74" cy="82" r="8" fill={INK} />
+        <circle cx="126" cy="82" r="8" fill={INK} />
+        <circle cx="77" cy="79" r="2.6" fill={CREAM} />
+        <circle cx="129" cy="79" r="2.6" fill={CREAM} />
+      </g>
       <path d="M88 92c2 10 22 10 24 0Z" fill={TOMATO} stroke={INK} strokeWidth="5" strokeLinejoin="round" />
       <ellipse cx="56" cy="99" rx="10" ry="7" fill={TANGERINE} />
       <ellipse cx="144" cy="99" rx="10" ry="7" fill={TANGERINE} />
@@ -198,10 +202,12 @@ export function Panda({ className }: ArtProps) {
       <path d="M100 20c50 0 86 32 86 78s-36 80-86 80-86-34-86-80 36-78 86-78Z" fill={CREAM} />
       <ellipse cx="62" cy="96" rx="21" ry="28" transform="rotate(28 62 96)" fill={INK} />
       <ellipse cx="138" cy="96" rx="21" ry="28" transform="rotate(-28 138 96)" fill={INK} />
-      <circle cx="68" cy="90" r="11" fill={CREAM} />
-      <circle cx="132" cy="90" r="11" fill={CREAM} />
-      <circle cx="71" cy="92" r="6" fill={INK} />
-      <circle cx="129" cy="88" r="6" fill={INK} />
+      <g className="mascot-eyes">
+        <circle cx="68" cy="90" r="11" fill={CREAM} />
+        <circle cx="132" cy="90" r="11" fill={CREAM} />
+        <circle cx="71" cy="92" r="6" fill={INK} />
+        <circle cx="129" cy="88" r="6" fill={INK} />
+      </g>
       <path d="M87 117c0-6 26-6 26 0 0 7-7 12-13 12s-13-5-13-12Z" fill={INK} />
       <path d="M100 128v8m0 0c-4 8-16 9-21 2m21-2c4 8 16 9 21 2" stroke={INK} strokeWidth="5" strokeLinecap="round" />
       <ellipse cx="42" cy="130" rx="11" ry="8" fill={CANDY} />

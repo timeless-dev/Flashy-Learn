@@ -15,7 +15,6 @@ const SPOTS = [
 export function PosterHero({
   className,
   title,
-  kicker,
   sticker,
   blurb,
   cta,
@@ -25,8 +24,6 @@ export function PosterHero({
   /** Paint and text colour. */
   className: string;
   title: React.ReactNode;
-  /** A plain line above the headline, part of the main heading: says what the page is about. */
-  kicker?: string;
   /** Something perched on the headline. */
   sticker?: React.ReactNode;
   blurb: React.ReactNode;
@@ -39,8 +36,6 @@ export function PosterHero({
       <div className="relative mx-auto text-center">
         <div className="relative mx-auto w-fit">
           <h1 className="font-display text-[clamp(4.4rem,23vw,8rem)] uppercase leading-[0.86] sm:text-[clamp(7rem,12.5vw,11rem)]">
-            {/* as wide as the headline, never wider: the sticker is placed against its edge */}
-            {kicker && <span className="mb-5 block w-0 min-w-full text-balance font-sans text-lg font-extrabold normal-case leading-tight sm:text-xl">{kicker} </span>}
             {title}
           </h1>
           {sticker}

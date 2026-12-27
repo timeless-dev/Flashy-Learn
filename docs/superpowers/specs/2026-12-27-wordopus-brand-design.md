@@ -15,7 +15,7 @@ The juggler is the same octopus, so it serves as the larger mascot on the homepa
 
 ## Design
 
-- **Tagline:** "Words that stick." Octopus arms have suckers. Plain line beside it: "Free language lessons, flashcards and quizzes."
+- **Motto:** "Learn, remember, play." The opening poster says it word by word over the mascots, who turn their signs to show what a word means. Plain line beside it: "Free language lessons, flashcards and quizzes."
 - **Logo:** WORD + octopus + PUS in the poster lettering. On phones the header inside a language shows the octopus alone.
 - **Icons:** the octopus on a tomato tile, for browser tabs, phone home screens and installed apps.
 - **Share picture:** tagline, plain line, languages, mascot, in the poster lettering.

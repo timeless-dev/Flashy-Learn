@@ -8,11 +8,10 @@ import { LandingPage } from "@/components/landing/chrome";
 import { ContinueCta } from "@/components/landing/continue-cta";
 import { FadingWord } from "@/components/landing/fading-word";
 import { Goodbye } from "@/components/landing/goodbye";
-import { PosterHero } from "@/components/landing/hero";
 import { FRIENDS } from "@/components/landing/languages/friends";
 import { LessonTaster } from "@/components/landing/lesson-taster";
 import { MemoryTeaser } from "@/components/landing/memory-teaser";
-import { WordSticker } from "@/components/landing/play-area";
+import { MottoHero } from "@/components/landing/motto-hero";
 import { TasterLanguages, Tasters } from "@/components/landing/tasters";
 import { buttonVariants } from "@/components/ui/button";
 import { color } from "@/lib/colors";
@@ -21,7 +20,8 @@ import { landingHref } from "@/lib/landing";
 import { MODES } from "@/lib/modes";
 import type { Language } from "@/lib/types";
 import { JsonLd } from "@/components/json-ld";
-import { OctopusWithCards } from "@/components/art/octopus";
+import { CANDY } from "@/components/art/kit";
+import { Octopus, OctopusWithCards } from "@/components/art/octopus";
 import { getLessons, getLessonWords } from "@/lib/lessons";
 import { lessonTaster } from "@/lib/lessons/taster";
 import { pageMeta, siteGraph } from "@/lib/seo";
@@ -57,9 +57,11 @@ const SHOWN = 10;
 
 const list = (names: string[]) => new Intl.ListFormat("en-GB", { type: "conjunction" }).format(names);
 
+const countLessons = (open: Language[]) => open.reduce((n, l) => n + getLessons(l.code).length, 0);
+
 /** Short answers for someone, or an AI assistant, who has never heard of the site. */
 function about(open: Language[]): [question: string, answer: string][] {
-  const lessons = open.reduce((n, l) => n + getLessons(l.code).length, 0);
+  const lessons = countLessons(open);
   return [
     ["What do I get?", `${SITE_NAME} is a website for learning a new language in three ways. Short lessons teach you words and how to use them, flashcards bring them back in time, and games make you quick with them. Memory is ready to play, and more games are on the way. Quizzes, matching and exam practice show what stuck.`],
     ["Which languages can I learn?", `${list(open.map((l) => l.name))}, with ${lessons} beginner lessons in total and word lists by topic and by level.`],
@@ -102,8 +104,7 @@ export default async function Home() {
   const open = languages.filter((l) => l.is_active);
   const tasters = await getTasters(open);
   const friends = languages.flatMap((l) => (FRIENDS[l.code] ? [{ l, f: FRIENDS[l.code] }] : []));
-  // Four greetings are cards in the opening poster; a fifth sits on the headline.
-  const fifth = friends[4];
+  const lessons = countLessons(open);
   const cta = <ContinueCta languages={open} pickHref="#languages" />;
 
   const page = (
@@ -120,43 +121,34 @@ export default async function Home() {
         target={open}
         pickHref="#languages"
       >
-        <PosterHero
-          className="bg-candy text-ink"
-          kicker={OFFER}
-          title={
-            <>
-              Words
-              <br className="sm:hidden" /> that
-              <br /> stick
-            </>
-          }
-          sticker={
-            fifth && (
-              <WordSticker
-                say={fifth.f.hello}
-                locale={fifth.l.tts_locale}
-                meaning={`${fifth.f.hello} is hello in ${fifth.l.name}`}
-                className="absolute -right-10 top-[52%] w-16 sm:bottom-0 sm:right-1 sm:top-auto sm:w-28 lg:right-2 lg:w-32 xl:w-40"
-                bubbleClassName="left-auto right-0 lg:left-1/2 lg:right-auto"
-              >
-                <fifth.f.Art className="w-full" />
-              </WordSticker>
-            )
-          }
-          blurb={
-            // narrower than the hero allows, or it slips under the cards beside it
-            <span className="mx-auto block max-w-96">{`Learn ${list(open.map((l) => l.name))} with short lessons, remember it with flashcards and play with the words you know.`}</span>
-          }
+        <MottoHero
+          intro={`${OFFER} for ${list(open.map((l) => l.name))}`}
+          parts={[
+            { word: "Learn", detail: `${lessons} short lessons, one simple rule each.`, href: tasters.length ? "#learn" : "#languages", paint: "bg-pop-sky" },
+            { word: "Remember", detail: "Flashcards return before you forget them.", href: "#remember", paint: "bg-leaf" },
+            { word: "Play", detail: "Games with words you know.", href: "#play", paint: "bg-lemon" },
+          ]}
           cta={cta}
-          cards={friends.map(({ l, f }) => ({
-            term: f.hello,
-            romanization: f.helloRoman,
-            meaning: "Hello",
-            label: l.name,
-            locale: l.tts_locale,
-            paint: f.paint,
-            art: <f.Art className="w-28 sm:w-36" />,
-          }))}
+          friends={[
+            ...friends.slice(0, 5).map(({ l, f }) => ({
+              name: l.name,
+              locale: l.tts_locale,
+              art: <f.Art />,
+              words: [{ term: f.hello, romanization: f.helloRoman, meaning: "Hello!" }, ...f.cheers],
+              paws: f.paws,
+            })),
+            {
+              host: true,
+              name: SITE_NAME,
+              locale: "en-US",
+              art: <Octopus />,
+              words: [
+                { term: "Tap a sign!", meaning: "Like this!", romanization: "well done" },
+                { term: "Pick one!", meaning: "All free!", romanization: "no account needed" },
+              ],
+              paws: CANDY,
+            },
+          ]}
         />
 
         <section id="languages" className="px-1 py-12 sm:px-4 sm:py-16">

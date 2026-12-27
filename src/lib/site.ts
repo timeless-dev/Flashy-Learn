@@ -2,8 +2,8 @@
 // NEXT_PUBLIC_SITE_URL is your own domain. On Vercel the project's production address is used until that is set.
 
 export const SITE_NAME = "Wordopus";
-/** Octopus arms have suckers. */
-export const TAGLINE = "Words that stick";
+/** The motto: lessons, flashcards and games. */
+export const TAGLINE = "Learn, remember, play";
 /** Says plainly what the tagline doesn't. */
 export const OFFER = "Free language lessons, flashcards and games";
 export const SITE_DESCRIPTION =

@@ -1,7 +1,7 @@
 // Drawings for the German page. Decorative, like all art here.
 import { CANDY, CREAM, INK, LEAF, LEMON, Svg, TANGERINE, TOMATO, type ArtProps } from "./kit";
 
-const CRUST = "#b5651d";
+export const CRUST = "#b5651d";
 
 /** Pretzel with a face. Stands for German. */
 export function Pretzel({ className }: ArtProps) {
@@ -20,10 +20,12 @@ export function Pretzel({ className }: ArtProps) {
       <path d="M24 88l5 6M40 118l7 1M186 90l-5 5M168 116l-6 4M82 40l6 4M126 42l5-5M66 142l6-3M142 138l5 5M60 164l6 3" stroke="#fffdf6" strokeWidth="7" strokeLinecap="round" />
       {/* face, at the crossing */}
       <circle cx="105" cy="98" r="35" fill={CRUST} />
-      <circle cx="92" cy="92" r="7" fill={INK} />
-      <circle cx="118" cy="92" r="7" fill={INK} />
-      <circle cx="94.500" cy="89.500" r="2.300" fill={CREAM} />
-      <circle cx="120.500" cy="89.500" r="2.300" fill={CREAM} />
+      <g className="mascot-eyes">
+        <circle cx="92" cy="92" r="7" fill={INK} />
+        <circle cx="118" cy="92" r="7" fill={INK} />
+        <circle cx="94.500" cy="89.500" r="2.300" fill={CREAM} />
+        <circle cx="120.500" cy="89.500" r="2.300" fill={CREAM} />
+      </g>
       <path d="M94 104c3 11 19 11 22 0Z" fill={TOMATO} stroke={INK} strokeWidth="4.500" strokeLinejoin="round" />
       <circle cx="80" cy="105" r="6" fill={TANGERINE} />
       <circle cx="130" cy="105" r="6" fill={TANGERINE} />
