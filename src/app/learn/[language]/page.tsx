@@ -91,8 +91,7 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
   );
 
   return (
-    <div data-study={code} className={cn("contents font-sans", FONTS[code])}>
-    <LandingPage nav={nav} languages={languages} target={[language]}>
+    <LandingPage nav={nav} languages={languages} target={[language]} study={code} className={cn("font-sans", FONTS[code])}>
       <PosterHero
         locale={locale}
         className={paint?.hero ?? "bg-tomato text-cream"}
@@ -214,6 +213,5 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
         cta={cta}
       />
     </LandingPage>
-    </div>
   );
 }

@@ -63,7 +63,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${jakarta.variable} ${notoKr.variable} ${londrina.variable} ${krDisplay.variable} h-full`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${jakarta.variable} ${notoKr.variable} ${londrina.variable} ${krDisplay.variable} h-full`}>
       <body className="min-h-full">
         <MotionProvider>
           <ProgressProvider>{children}</ProgressProvider>
