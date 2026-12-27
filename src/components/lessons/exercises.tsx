@@ -9,6 +9,7 @@ import { showsRomanization, spokenTerm, termSize } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card } from "@/lib/types";
 import { cn, shuffle } from "@/lib/utils";
+import { Readable } from "../readable";
 import { useLanguage } from "../language-context";
 import { Button } from "../ui/button";
 
@@ -48,7 +49,8 @@ export function Feedback({ correct, children }: { correct: boolean; children?: R
   );
 }
 
-export function ChoiceStep({ exercise, onAnswer }: { exercise: ChoiceExercise; onAnswer: (correct: boolean) => void }) {
+/** `active` is off while the learner looks back at an earlier step, so that number keys don't answer this one unseen. */
+export function ChoiceStep({ exercise, active, onAnswer }: { exercise: ChoiceExercise; active: boolean; onAnswer: (correct: boolean) => void }) {
   const { code, name, has_romanization } = useLanguage();
   const { settings } = useProgress();
   const say = useSay();
@@ -77,6 +79,7 @@ export function ChoiceStep({ exercise, onAnswer }: { exercise: ChoiceExercise; o
   );
 
   useEffect(() => {
+    if (!active) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.metaKey || e.ctrlKey || e.altKey) return;
       const i = ["1", "2", "3", "4"].indexOf(e.key);
@@ -84,7 +87,7 @@ export function ChoiceStep({ exercise, onAnswer }: { exercise: ChoiceExercise; o
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [choose]);
+  }, [active, choose]);
 
   const optionIsTerm = type === "reverse";
   return (
@@ -158,7 +161,7 @@ export function ChoiceStep({ exercise, onAnswer }: { exercise: ChoiceExercise; o
             card && (
               <p>
                 <b lang={code} className="font-kr">{card.term}</b> means “{card.meaning}”.
-                {picked !== answer && card.mnemonic && <span className="mt-1 block text-slate-600">💡 {card.mnemonic}</span>}
+                {picked !== answer && card.mnemonic && <span className="mt-1 block text-slate-600">💡 <Readable text={card.mnemonic} /></span>}
               </p>
             )
           )}

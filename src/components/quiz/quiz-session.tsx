@@ -14,6 +14,7 @@ import { showsRomanization, spokenTerm, termSize } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card, Level, Topic } from "@/lib/types";
 import { cn, dayKey, escapeRegExp, sample, sameAnswer, shuffle } from "@/lib/utils";
+import { Readable } from "../readable";
 import { useLanguage } from "../language-context";
 import { LearnThis } from "../lessons/lesson-link";
 import { SessionSkeleton, SessionTopBar } from "../session-ui";
@@ -489,7 +490,7 @@ export function QuizSession({ topics, levels, lessons }: { topics: Topic[]; leve
                     {current.card.example_translation && <span className="block text-slate-500">{current.card.example_translation}</span>}
                   </p>
                 )}
-                {!wasCorrect && current.card.mnemonic && <p className="mt-2 text-xs text-slate-500">💡 {current.card.mnemonic}</p>}
+                {!wasCorrect && current.card.mnemonic && <p className="mt-2 text-xs text-slate-500">💡 <Readable text={current.card.mnemonic} /></p>}
                 {!wasCorrect && <LearnThis card={current.card} links={lessons} className="mt-1" />}
               </motion.div>
             )}

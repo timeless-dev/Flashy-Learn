@@ -7,6 +7,7 @@ import { useProgress } from "@/lib/progress/provider";
 import { showsRomanization, termSize } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import { Readable } from "../readable";
 import { AudioButton } from "../audio-button";
 import { ExampleSentence, PronunciationLine, TermBreakdown } from "../card-bits";
 import { useLanguage } from "../language-context";
@@ -45,8 +46,8 @@ export function WordStep({ card, label }: { card: Card; label: string }) {
         </div>
         {(card.notes || card.mnemonic) && (
           <div className="mt-3 rounded-2xl bg-lemon/40 p-3.5 text-left text-sm leading-relaxed text-ink">
-            {card.mnemonic && <p>💡 {card.mnemonic}</p>}
-            {card.notes && <p className={cn("font-kr", card.mnemonic && "mt-1.5")}>{card.notes}</p>}
+            {card.mnemonic && <p>💡 <Readable text={card.mnemonic} /></p>}
+            {card.notes && <p className={cn("font-kr", card.mnemonic && "mt-1.5")}><Readable text={card.notes} /></p>}
           </div>
         )}
       </div>

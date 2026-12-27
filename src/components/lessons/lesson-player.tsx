@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowRight, BookOpen, Clock, Play } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpen, Clock, Play } from "lucide-react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -69,7 +69,9 @@ export function LessonPlayer(props: LessonPlayerProps) {
   const testLink = useSearchParams().get("test") === "1";
 
   const [steps, setSteps] = useState<Step[] | null>(null);
+  // How far the learner got, and the step on screen: an earlier one after going back.
   const [index, setIndex] = useState(0);
+  const [view, setView] = useState(0);
   const [ready, setReady] = useState(false);
   const [lines, setLines] = useState(1);
   const [answers, setAnswers] = useState<TestAnswer[]>([]);
@@ -88,6 +90,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
     (testOnly: boolean) => {
       setSteps(lesson ? lessonSteps(lesson, cards, testOnly) : asTest(checkpointTest(checkpoint.lessons, cards)));
       setIndex(0);
+      setView(0);
       setReady(false);
       setLines(1);
       setAnswers([]);
@@ -132,6 +135,11 @@ export function LessonPlayer(props: LessonPlayerProps) {
 
   const next = useCallback(() => {
     if (!steps) return;
+    if (view < index) {
+      setView(view + 1);
+      window.scrollTo(0, 0);
+      return;
+    }
     if (step?.kind === "dialogue" && lesson && lines < lesson.dialogue.lines.length) {
       setLines((n) => n + 1);
       return;
@@ -153,11 +161,25 @@ export function LessonPlayer(props: LessonPlayerProps) {
     }
     setReady(false);
     setIndex(index + 1);
+    setView(index + 1);
     window.scrollTo(0, 0);
-  }, [steps, step, lesson, checkpoint, lines, index, answers, store, lang]);
+  }, [steps, step, lesson, checkpoint, lines, index, view, answers, store, lang]);
 
   const waits = step?.kind === "exercise" || step?.kind === "match";
-  const canContinue = !!step && (!waits || ready);
+  const canContinue = !!step && (view < index || !waits || ready);
+
+  // From the test you can look back at its own questions, but not at the lesson.
+  const shown = steps?.[view];
+  const before = steps?.[view - 1];
+  const inTest = shown?.kind === "exercise" && shown.test;
+  const canStepBack = !!before && (!inTest || (before.kind === "exercise" && before.test));
+  // Nothing is done yet on the first step, so it can go back to the start screen.
+  const canRestart = index === 0 && !ready;
+  const back = () => {
+    if (canStepBack) setView(view - 1);
+    else setSteps(null);
+    window.scrollTo(0, 0);
+  };
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -244,37 +266,47 @@ export function LessonPlayer(props: LessonPlayerProps) {
   return (
     <>
       <SessionTopBar exitHref={exitHref} title={title} progress={index + (ready ? 1 : 0)} total={steps.length} />
-      <div key={index} className="mx-auto w-full max-w-xl flex-1 animate-fade-up px-4 pb-36 pt-4">
-        {step!.kind === "word" && <WordStep card={step!.card} label={step!.label} />}
-        {step!.kind === "exercise" &&
-          (step!.exercise.kind === "choice" ? <ChoiceStep exercise={step!.exercise} onAnswer={answer} /> : <BuildStep exercise={step!.exercise} onAnswer={answer} />)}
-        {step!.kind === "match" && (
-          <MatchStep
-            cards={step!.cards}
-            onRight={(card) => {
-              activity(true);
-              countWord(card);
-            }}
-            onDone={() => setReady(true)}
-          />
-        )}
-        {step!.kind === "grammar" && lesson && <GrammarStep grammar={lesson.grammar} />}
-        {step!.kind === "dialogue" && lesson && <DialogueStep dialogue={lesson.dialogue} shown={lines} />}
-        {step!.kind === "test-intro" && (
-          <div className="pt-16 text-center">
-            <h1 className="font-display text-5xl uppercase leading-[0.92] text-ink sm:text-6xl">Ready for the test?</h1>
-            <p className="mx-auto mt-4 max-w-sm text-base leading-relaxed text-slate-700">
-              {step!.count} questions. Get {passMark(step!.count)} right to pass. You can take it as often as you like.
-            </p>
-          </div>
-        )}
-      </div>
-      {canContinue && (
-        <div className="fixed inset-x-0 bottom-0 z-20 bg-gradient-to-t from-canvas via-canvas/95 to-transparent pb-[max(env(safe-area-inset-bottom),12px)] pt-6">
-          <div className="mx-auto max-w-xl px-4">
-            <Button size="xl" className="w-full" onClick={next}>
-              {last ? "See my result" : moreLines ? "Next line" : step!.kind === "test-intro" ? "Start the test" : step!.kind === "word" ? "Got it" : "Continue"} <ArrowRight className="size-4" />
-            </Button>
+      {/* Earlier steps stay in place, so that going back shows them with their answers. */}
+      {steps.slice(0, index + 1).map((s, i) => (
+        <div key={i} hidden={i !== view} className="mx-auto w-full max-w-xl flex-1 animate-fade-up px-4 pb-36 pt-4">
+          {s.kind === "word" && <WordStep card={s.card} label={s.label} />}
+          {s.kind === "exercise" &&
+            (s.exercise.kind === "choice" ? <ChoiceStep exercise={s.exercise} active={i === view} onAnswer={answer} /> : <BuildStep exercise={s.exercise} onAnswer={answer} />)}
+          {s.kind === "match" && (
+            <MatchStep
+              cards={s.cards}
+              onRight={(card) => {
+                activity(true);
+                countWord(card);
+              }}
+              onDone={() => setReady(true)}
+            />
+          )}
+          {s.kind === "grammar" && lesson && <GrammarStep grammar={lesson.grammar} />}
+          {s.kind === "dialogue" && lesson && <DialogueStep dialogue={lesson.dialogue} shown={lines} />}
+          {s.kind === "test-intro" && (
+            <div className="pt-16 text-center">
+              <h1 className="font-display text-5xl uppercase leading-[0.92] text-ink sm:text-6xl">Ready for the test?</h1>
+              <p className="mx-auto mt-4 max-w-sm text-base leading-relaxed text-slate-700">
+                {s.count} questions. Get {passMark(s.count)} right to pass. You can take it as often as you like.
+              </p>
+            </div>
+          )}
+        </div>
+      ))}
+      {(canContinue || canStepBack || canRestart) && (
+        <div className="pointer-events-none fixed inset-x-0 bottom-0 z-20 bg-gradient-to-t from-canvas via-canvas/95 to-transparent pb-[max(env(safe-area-inset-bottom),12px)] pt-6">
+          <div className="mx-auto flex max-w-xl gap-2 px-4 [&>button]:pointer-events-auto">
+            {(canStepBack || canRestart) && (
+              <Button size="xl" variant="outline" className="shrink-0" onClick={back}>
+                <ArrowLeft className="size-4" /> Back
+              </Button>
+            )}
+            {canContinue && (
+              <Button size="xl" className="min-w-0 flex-1" onClick={next}>
+                {view < index ? "Continue" : last ? "See my result" : moreLines ? "Next line" : shown!.kind === "test-intro" ? "Start the test" : shown!.kind === "word" ? "Got it" : "Continue"} <ArrowRight className="size-4" />
+              </Button>
+            )}
           </div>
         </div>
       )}

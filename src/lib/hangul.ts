@@ -73,3 +73,90 @@ const RR_FINAL: Record<string, string> = {
 export function romanizeSyllable(s: Syllable): string {
   return `${RR_INITIAL[s.initial] ?? ""}${RR_MEDIAL[s.medial] ?? ""}${RR_FINAL[s.final] ?? ""}`;
 }
+
+// ── Romanization of whole words, with the sound changes between syllables ───
+
+/** A final that is two letters: what stays, and what moves on to a following vowel. */
+const SPLIT: Record<string, [string, string]> = {
+  ㄳ: ["ㄱ", "ㅅ"], ㄵ: ["ㄴ", "ㅈ"], ㄶ: ["ㄴ", "ㅎ"], ㄺ: ["ㄹ", "ㄱ"], ㄻ: ["ㄹ", "ㅁ"], ㄼ: ["ㄹ", "ㅂ"],
+  ㄽ: ["ㄹ", "ㅅ"], ㄾ: ["ㄹ", "ㅌ"], ㄿ: ["ㄹ", "ㅍ"], ㅀ: ["ㄹ", "ㅎ"], ㅄ: ["ㅂ", "ㅅ"],
+};
+const ASPIRATED: Record<string, string> = { ㄱ: "ㅋ", ㄷ: "ㅌ", ㅂ: "ㅍ", ㅈ: "ㅊ" };
+const NASAL: Record<string, string> = { k: "ng", t: "n", p: "m" };
+
+function romanizeWord(word: string): string {
+  const s = Array.from(word).map((ch) => decompose(ch) ?? ch);
+  let out = "";
+  for (let i = 0; i < s.length; i++) {
+    const cur = s[i];
+    if (typeof cur === "string") {
+      out += cur;
+      continue;
+    }
+    const next = s[i + 1];
+    const tail = (() => {
+      const f = cur.final;
+      if (!f) return "";
+      if (!next || typeof next === "string") return RR_FINAL[f];
+      const [stay, move] = SPLIT[f] ?? ["", f];
+      const start = next.initial;
+      if (start === "ㅇ") {
+        if (f === "ㅇ") return "ng";
+        next.initial = "";
+        if (move === "ㅎ") return stay ? RR_LINK[stay] : "";
+        // 같이 is said gachi, 굳이 guji.
+        const said = (next.medial === "ㅣ" || next.medial === "ㅕ") && (move === "ㄷ" || move === "ㅌ") ? (move === "ㄷ" ? "j" : "ch") : RR_INITIAL[move];
+        return (stay ? RR_FINAL[stay] : "") + said;
+      }
+      if (move === "ㅎ") {
+        const rest = stay ? RR_FINAL[stay] : "";
+        if (ASPIRATED[start]) next.initial = ASPIRATED[start];
+        else if (start === "ㄴ") {
+          if (stay === "ㄹ") next.initial = "ㄹ!";
+          else if (!stay) return "n";
+        }
+        return rest;
+      }
+      // 닫히다 is said dachida, 읽고 ilgo.
+      if (move === "ㄷ" && start === "ㅎ" && (next.medial === "ㅣ" || next.medial === "ㅕ")) {
+        next.initial = "ㅊ";
+        return "";
+      }
+      if (f === "ㄺ" && start === "ㄱ") return "l";
+      const sound = RR_FINAL[f];
+      if (start === "ㅎ" && ASPIRATED[move === "ㅅ" ? "ㄷ" : move]) {
+        next.initial = "";
+        return (stay ? RR_FINAL[stay] : "") + RR_INITIAL[ASPIRATED[move === "ㅅ" ? "ㄷ" : move]];
+      }
+      if (NASAL[sound] && (start === "ㄴ" || start === "ㅁ" || start === "ㄹ")) {
+        if (start === "ㄹ") next.initial = "ㄴ";
+        return NASAL[sound];
+      }
+      if (start === "ㄹ" && (sound === "n" || sound === "l")) {
+        next.initial = "ㄹ!";
+        return "l";
+      }
+      if (start === "ㄴ" && sound === "l") {
+        next.initial = "ㄹ!";
+        return "l";
+      }
+      if (start === "ㄹ" && (sound === "m" || sound === "ng")) next.initial = "ㄴ";
+      return sound;
+    })();
+    const head = cur.initial === "" ? "" : cur.initial === "ㄹ!" ? "l" : RR_INITIAL[cur.initial];
+    out += head + RR_MEDIAL[cur.medial] + tail;
+  }
+  return out;
+}
+const RR_LINK: Record<string, string> = { ㄴ: "n", ㄹ: "r" };
+
+/** Korean text the way it is said, in Latin letters: 감사합니다 → gamsahamnida. Everything that isn't Hangul stays. */
+export function romanizeKorean(text: string): string {
+  return (
+    text
+      .replace(/[\uac00-\ud7a3]+/g, romanizeWord)
+      // The loose letters of an ending: -(으)ㄹ게요.
+      .replace(/[ㄱ-ㅎ]/g, (c) => RR_FINAL[c] || RR_INITIAL[c])
+      .replace(/[ㅏ-ㅣ]/g, (c) => RR_MEDIAL[c])
+  );
+}

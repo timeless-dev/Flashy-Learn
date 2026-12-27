@@ -8,6 +8,7 @@ import { statusOf, type CardStatus } from "@/lib/progress/srs";
 import { searcher, spokenTerm } from "@/lib/study-text";
 import type { CardDetail, Level, ListCard, Topic } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import { Readable } from "../readable";
 import { AudioButton } from "../audio-button";
 import { ExampleSentence, readingOf, TermBreakdown } from "../card-bits";
 import { ReportWord } from "../report-word";
@@ -216,12 +217,12 @@ function OpenedWord({ lang, card, detail, onRetry }: { lang: string; card: ListC
           )}
           {detail.mnemonic && (
             <p className="flex gap-2 rounded-xl bg-lemon/50 p-2.5 text-ink">
-              <Lightbulb className="mt-0.5 size-4 shrink-0" /> {detail.mnemonic}
+              <Lightbulb className="mt-0.5 size-4 shrink-0" /> <span><Readable text={detail.mnemonic} /></span>
             </p>
           )}
           {detail.notes && (
             <p className="flex gap-2 rounded-xl bg-card p-2.5 text-slate-600">
-              <StickyNote className="mt-0.5 size-4 shrink-0 text-slate-400" /> {detail.notes}
+              <StickyNote className="mt-0.5 size-4 shrink-0 text-slate-400" /> <span><Readable text={detail.notes} /></span>
             </p>
           )}
           <ReportWord cardId={card.id} term={card.term} className="-ml-3" />

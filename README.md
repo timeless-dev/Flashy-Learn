@@ -158,6 +158,18 @@ The words in them are card `key`s, so a word edited or hidden in the admin panel
 - **Results** are saved as quiz attempts (mode `lesson:<slug>`), about 100 bytes each.
 - **Design and reasons:** `docs/superpowers/specs/2026-12-27-lessons-design.md`
 
+### Pronunciation in brackets
+
+Beginners can't read Hangul, kana or characters yet, so every Korean, Japanese or Chinese word in an English text is shown with its
+pronunciation: 안녕히 (annyeonghi). This covers lessons, notes, memory tips, exam explanations, the script guide and topic descriptions.
+
+- **Write texts without it.** The site adds it when it shows them (`src/lib/content/readings.ts`), so the database stays as it is.
+- **After changing Japanese or Chinese texts,** run `npm run readings` and commit `content/<lang>/readings.json`. `npm run content:check` reminds you.
+  A Japanese or Chinese text that is only changed in the admin panel shows new phrases without it until then. Korean always works.
+- **A reading you write yourself wins:** "僕 (ぼく)" is shown as "僕 (boku, ぼく)", and "很 (hěn)" stays as it is.
+- **Accuracy:** `npm run readings -- --test` compares the method with card examples it hasn't seen.
+- Learners who turn romanization off in the settings don't see it in notes, tips and exam explanations.
+
 ### Changing lessons without losing anyone's progress
 
 Only the result of a finished test is saved: in `quiz_attempts` for signed-in learners, in the browser for guests (it moves to

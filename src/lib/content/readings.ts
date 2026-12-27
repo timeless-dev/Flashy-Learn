@@ -1,0 +1,72 @@
+import "server-only";
+import ja from "../../../content/ja/readings.json";
+import ko from "../../../content/ko/readings.json";
+import zh from "../../../content/zh/readings.json";
+import { romanizeKorean } from "../hangul";
+import type { Lesson, LessonQuestion } from "../lessons/types";
+import { kanaToRomaji } from "../japanese";
+import { addReadings, showReadings } from "../readings";
+import type { Card, Question } from "../types";
+
+// Adds the pronunciation to Korean, Japanese and Chinese words in our English texts, when they are read. The texts
+// themselves stay as they were written, so the admin panel shows and saves them without it.
+// The readings come from `npm run readings`; Korean ones are worked out here, apart from the words that break the rules.
+const MAPS: Record<string, Record<string, string>> = { ko, ja, zh };
+
+const lookup = (lang: string) => (run: string): string | undefined =>
+  lang === "ko" ? romanizeKorean(run.replace(/[\uac00-\ud7a3]+/g, (w) => MAPS.ko[w] ?? w)) : (MAPS[lang][run] ?? (lang === "ja" && /^[\u3041-\u30ff\s〜？！。、]+$/.test(run) ? kanaToRomaji(run) : undefined));
+
+function marked<T extends string | null | undefined>(text: T, lang: string, card?: Card): T {
+  if (!text || !MAPS[lang]) return text;
+  const find = lookup(lang);
+  // A card knows best how its own word is read.
+  return addReadings(text, lang, (run) => (card && run === card.term && card.romanization ? card.romanization : find(run))) as T;
+}
+
+/** Always with the pronunciation, for text that has no romanization setting. */
+export const withReadings = <T extends string | null | undefined>(text: T, lang: string): T => {
+  const out = marked(text, lang);
+  return (out ? showReadings(out, true) : out) as T;
+};
+
+/** Notes and tips keep the marks, so that <Readable> can follow the learner's romanization setting. */
+export const readableCard = (c: Card): Card => ({
+  ...c,
+  meaning: withReadings(c.meaning, c.language_code),
+  notes: marked(c.notes, c.language_code, c),
+  mnemonic: marked(c.mnemonic, c.language_code, c),
+});
+
+export const readableQuestion = (q: Question): Question => ({
+  ...q,
+  explanation: marked(q.explanation, q.language_code),
+  passage_translation: marked(q.passage_translation, q.language_code),
+});
+
+/** A question about how something is said must not give the answer away. */
+export const asksSound = (q: string) => /\b(?:is|are) \S+ said\b|\baloud\b|how do you read/i.test(q);
+
+export function readableLesson(l: Lesson, lang: string): Lesson {
+  if (!MAPS[lang]) return l;
+  const r = (text: string) => withReadings(text, lang);
+  const question = (q: LessonQuestion): LessonQuestion => (asksSound(q.q) ? { ...q, why: r(q.why) } : { ...q, q: r(q.q), options: q.options.map(r), why: r(q.why) });
+  const example = <T extends { translation: string }>(e: T): T => ({ ...e, translation: r(e.translation) });
+  return {
+    ...l,
+    title: r(l.title),
+    goal: r(l.goal),
+    description: r(l.description),
+    intro: r(l.intro),
+    culture: r(l.culture),
+    grammar: {
+      title: r(l.grammar.title),
+      body: l.grammar.body.map(r),
+      pattern: r(l.grammar.pattern),
+      examples: l.grammar.examples.map(example),
+      tip: r(l.grammar.tip),
+      check: question(l.grammar.check),
+    },
+    dialogue: { scene: r(l.dialogue.scene), lines: l.dialogue.lines.map(example), check: question(l.dialogue.check) },
+    test: l.test.map(question),
+  };
+}

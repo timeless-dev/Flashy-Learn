@@ -5,11 +5,15 @@ import ja from "../../../content/ja/lessons.json";
 import ko from "../../../content/ko/lessons.json";
 import zh from "../../../content/zh/lessons.json";
 import { getCardsByKeys } from "../content";
+import { readableLesson } from "../content/readings";
 import { CHECKPOINT_EVERY, type LessonLinks, type LessonRef } from "./links";
 import type { Lesson } from "./types";
 
 // Lessons are read from the repo, not from Supabase: only their words come from there.
-const LESSONS: Record<string, Lesson[]> = { ko, ja, zh, es, de };
+// The pronunciation is added to the words in their explanations here.
+const LESSONS: Record<string, Lesson[]> = Object.fromEntries(
+  Object.entries({ ko, ja, zh, es, de } as Record<string, Lesson[]>).map(([lang, lessons]) => [lang, lessons.map((l) => readableLesson(l, lang))]),
+);
 
 export const getLessons = (lang: string): Lesson[] => LESSONS[lang] ?? [];
 

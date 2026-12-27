@@ -4,6 +4,7 @@ import { isSupabaseConfigured } from "../supabase/config";
 import { buildPapers } from "../mock-papers";
 import type { CardDetail, ListCard, QuestionKind, Scope } from "../types";
 import { demoSource } from "./demo";
+import { readableCard, readableQuestion, withReadings } from "./readings";
 import { supabaseSource } from "./supabase";
 
 // Content is public and rarely changes, so it is cached for hours and tagged
@@ -46,7 +47,7 @@ export async function getTopics(lang: string) {
   "use cache";
   cacheLife("hours");
   cacheTag(CONTENT_TAG);
-  return source.topics(lang);
+  return (await source.topics(lang)).map((t) => ({ ...t, description: withReadings(t.description, lang) }));
 }
 
 export async function getTopic(lang: string, slug: string) {
@@ -84,7 +85,7 @@ export async function getDeckCards(lang: string, scope: Scope) {
   for (;;) {
     const page = await source.listCards(lang, deck, PAGE_SIZE, cards.length);
     cards.push(...page);
-    if (page.length < PAGE_SIZE) return cards;
+    if (page.length < PAGE_SIZE) return cards.map((c) => ({ ...c, meaning: withReadings(c.meaning, lang) }));
   }
 }
 
@@ -92,7 +93,12 @@ export async function getCharacters(lang: string) {
   "use cache";
   cacheLife("hours");
   cacheTag(CONTENT_TAG);
-  return source.characters(lang);
+  return (await source.characters(lang)).map((c) => ({
+    ...c,
+    sound_hint: withReadings(c.sound_hint, lang),
+    mnemonic: withReadings(c.mnemonic, lang),
+    example_meaning: withReadings(c.example_meaning, lang),
+  }));
 }
 
 export async function getQuestionStats(lang: string) {
@@ -114,18 +120,18 @@ export async function getCardsByKeys(lang: string, keys: string[]) {
   "use cache";
   cacheLife("hours");
   cacheTag(CONTENT_TAG);
-  return source.cardsByKeys(lang, keys);
+  return (await source.cardsByKeys(lang, keys)).map(readableCard);
 }
 
 // ── Uncached: per-session / random reads used by the API routes ──────────────
 
-export function getCardsByIds(lang: string, ids: string[]) {
-  return source.cardsByIds(lang, ids);
+export async function getCardsByIds(lang: string, ids: string[]) {
+  return (await source.cardsByIds(lang, ids)).map(readableCard);
 }
 
 /** What an opened row of a word list shows, for each id that exists. */
 export async function getCardDetails(lang: string, ids: string[]): Promise<CardDetail[]> {
-  const cards = await source.cardsByIds(lang, ids);
+  const cards = await getCardsByIds(lang, ids);
   return cards.map((c) => ({
     id: c.id,
     pronunciation: c.pronunciation,
@@ -140,22 +146,22 @@ export async function getCardDetails(lang: string, ids: string[]): Promise<CardD
   }));
 }
 
-export function getNewCards(lang: string, scope: Scope, excludeIds: string[], limit: number) {
-  return source.newCards(lang, scope, excludeIds, limit);
+export async function getNewCards(lang: string, scope: Scope, excludeIds: string[], limit: number) {
+  return (await source.newCards(lang, scope, excludeIds, limit)).map(readableCard);
 }
 
-export function getRandomCards(lang: string, scope: Scope, limit: number) {
-  return source.randomCards(lang, scope, limit);
+export async function getRandomCards(lang: string, scope: Scope, limit: number) {
+  return (await source.randomCards(lang, scope, limit)).map(readableCard);
 }
 
-export function getPaperQuestions(lang: string, paper: string) {
-  return source.paperQuestions(lang, paper);
+export async function getPaperQuestions(lang: string, paper: string) {
+  return (await source.paperQuestions(lang, paper)).map(readableQuestion);
 }
 
-export function getRandomQuestions(
+export async function getRandomQuestions(
   lang: string,
   filter: { level?: string | null; kind?: QuestionKind | null },
   limit: number,
 ) {
-  return source.randomQuestions(lang, filter, limit);
+  return (await source.randomQuestions(lang, filter, limit)).map(readableQuestion);
 }

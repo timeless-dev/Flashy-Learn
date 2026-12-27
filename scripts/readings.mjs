@@ -1,0 +1,308 @@
+// Works out how the Korean, Japanese and Chinese in our English texts is said, and writes content/<lang>/readings.json.
+//   npm run readings            all three
+//   npm run readings -- --test  also compares the method with the readings on the cards
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { createRequire } from "node:module";
+import path from "node:path";
+import { romanizeKorean } from "../src/lib/hangul.ts";
+import { isHan, splitPinyin, toneOf } from "../src/lib/chinese.ts";
+import { furigana, kanaSound, kanaToRomaji, plainReading } from "../src/lib/japanese.ts";
+import { textsWithReadings } from "./readings-lib.mjs";
+import { scriptRuns } from "../src/lib/readings.ts";
+
+// Corrections by hand, for a whole phrase as it stands in the text.
+const FIXES = {
+  ja: { 就活: "shuukatsu", では: "de wa", 日本: "nihon", 時: "ji", アンナです: "anna desu", 今に寝ます: "ima ni nemasu" },
+  zh: {},
+  ko: {},
+};
+
+const require = createRequire(import.meta.url);
+const TEST = process.argv.includes("--test");
+const read = (lang, file) => (existsSync(`content/${lang}/${file}.json`) ? JSON.parse(readFileSync(`content/${lang}/${file}.json`, "utf8")) : []);
+const plain = (s) => s.toLowerCase().replace(/[^\p{L}\p{M}]/gu, "").normalize("NFC");
+const halves = (cards) => {
+  const all = cards.filter((c) => c.example && c.example_romanization);
+  return [all.filter((_, i) => i % 2), all.filter((_, i) => i % 2 === 0)];
+};
+const SIGNS = { "，": ",", "、": ",", "。": ".", "？": "?", "！": "!", "：": ":", "「": '"', "」": '"', "『": '"', "』": '"', "（": "(", "）": ")", "＿": "_" };
+const tidy = (s) => s.replace(/[，、。？！：「」『』（）＿]/g, (c) => SIGNS[c]).replace(/\s+([,.?!:)])/g, "$1").replace(/([(])\s+/g, "$1").replace(/\s*([/_])\s*/g, "$1").replace(/~\s+/g, "~").replace(/…(\s*…)+/g, "…").replace(/\s+/g, " ").trim();
+const cardsOf = (lang) => read(lang, "cards").map((c) => ({ ...c, example: (c.example ?? "").replace(/[{}]/g, "") }));
+
+/** Counts how each word is read, and gives the reading it has nearly every time. */
+function dictionary() {
+  const all = new Map();
+  return {
+    add(word, reading, weight = 1) {
+      const r = all.get(word) ?? all.set(word, new Map()).get(word);
+      r.set(reading, (r.get(reading) ?? 0) + weight);
+    },
+    /** `sure`: the share of cases the most common reading needs. */
+    get(word, sure = 0.75) {
+      const r = all.get(word);
+      if (!r) return null;
+      const total = [...r.values()].reduce((a, b) => a + b, 0);
+      const [best, n] = [...r].sort((a, b) => b[1] - a[1])[0];
+      return n / total >= sure ? best : null;
+    },
+  };
+}
+
+function report(lang, cards, say, want) {
+  let right = 0;
+  let words = 0;
+  const wrong = [];
+  for (const c of cards) {
+    const [got, good] = [say(c.example), want(c)].map((s) => s.split(/\s+/).map(plain).filter(Boolean));
+    const rest = [...got];
+    let hit = 0;
+    for (const w of good) if (rest.includes(w)) hit += rest.splice(rest.indexOf(w), 1).length;
+    words += good.length;
+    right += hit;
+    if (got.join("") !== good.join("")) wrong.push(`${c.example}\n     got  ${say(c.example)}\n     want ${want(c)}`);
+  }
+  console.log(`${lang}: ${((100 * right) / words).toFixed(1)}% of words right, ${cards.length - wrong.length} of ${cards.length} unseen sentences right to the letter`);
+  for (const w of wrong.filter((_, i) => i % Math.ceil(wrong.length / 25) === 0)) console.log("   " + w);
+}
+
+/** A phrase that is a card itself is read as on the card: こんにちは is konnichiwa, not konnichiha. */
+function fromCards(lang, cards, runs) {
+  const own = new Map();
+  const terms = new Set(cards.map((c) => c.term));
+  const note = (word, reading) => {
+    if (!word || [...word].length < 2) return;
+    // Words that are written the same but read differently are left to the context.
+    own.set(word, own.has(word) && plain(own.get(word)) !== plain(reading) ? null : (own.get(word) ?? reading));
+  };
+  for (const c of cards) if (c.romanization) note(c.term, c.romanization);
+  if (lang === "ja") for (const c of cards) if (c.romanization && c.pronunciation && !terms.has(c.pronunciation)) note(c.pronunciation, c.romanization);
+  const found = {};
+  for (const run of runs) {
+    const [, word, end] = /^(.*?)([。？！]*)$/s.exec(run);
+    if (own.get(word)) found[run] = own.get(word) + end.replace("。", ".").replace("？", "?").replace("！", "!");
+  }
+  return found;
+}
+
+const makers = {
+  // Korean follows rules; only the words that break them are written down.
+  ko(cards) {
+    const odd = {};
+    const add = (word, reading) => {
+      const [rule, said] = [plain(romanizeKorean(word)), plain(reading)];
+      // A different first letter comes from the word before it: 할 일이 is hal liri.
+      if (/^[\uac00-\ud7a3]+$/.test(word) && rule !== said && rule[0] === said[0]) odd[word] = reading.toLowerCase().replace(/[^a-z]/g, "");
+    };
+    for (const c of cards) {
+      const words = c.example.split(/\s+/);
+      const said = (c.example_romanization ?? "").split(/\s+/);
+      if (words.length === said.length) words.forEach((w, i) => add(w.replace(/[^\uac00-\ud7a3]/g, ""), said[i]));
+    }
+    for (const c of cards) if (c.romanization) add(c.term, c.romanization);
+    if (TEST) console.log(`ko: ${Object.keys(odd).length} words don't follow the rules`);
+    return odd;
+  },
+
+  zh(cards, runs) {
+    const { pinyin } = require("pinyin-pro");
+    const learn = (list) => {
+      const dict = dictionary();
+      for (const c of cards) if (c.romanization) dict.add(c.term, c.romanization.toLowerCase(), 3);
+      // The words of an example sentence, matched with their pinyin one character at a time.
+      for (const c of list) {
+        const chars = [...c.example].filter(isHan);
+        let i = 0;
+        const words = (c.example_romanization ?? "").toLowerCase().split(/[^\p{L}\p{M}'’]+/u).filter(Boolean);
+        const parts = splitPinyin(words.join(" "), chars.length);
+        if (!parts) continue;
+        for (const w of words) {
+          let n = 0;
+          for (let l = 0; i + n < parts.length && l < w.replace(/['’]/g, "").length; n++) l += parts[i + n].length;
+          dict.add(chars.slice(i, i + n).join(""), w);
+          i += n;
+        }
+      }
+      return dict;
+    };
+    const maker = (dict) => (text) => {
+      const chars = [...text];
+      const single = pinyin(text, { type: "array", toneSandhi: false, nonZh: "spaced" });
+      const usual = single.length === chars.length ? single : chars.map((c) => pinyin(c));
+      const out = [];
+      for (let i = 0; i < chars.length; ) {
+        let n = Math.min(8, chars.length - i);
+        let r = null;
+        for (; n > 0; n--) {
+          const w = chars.slice(i, i + n).join("");
+          if ([...w].every(isHan) && (r = dict.get(w, n === 1 ? 0.9 : 0.6))) break;
+        }
+        if (!r) [n, r] = [1, usual[i]];
+        out.push({ word: chars.slice(i, i + n).join(""), r });
+        i += n;
+      }
+      // 一 and 不 change their tone with the next syllable, unless 一 is a number.
+      out.forEach((w, i) => {
+        const next = out[i + 1];
+        if (!next || !isHan(next.word[0])) return;
+        const tone = next.word[0] === "个" ? 4 : toneOf(splitPinyin(next.r, [...next.word].length)?.[0] ?? next.r);
+        const before = out[i - 1]?.word ?? "";
+        if (w.word === "得" && isHan(before.at(-1) ?? "")) w.r = /^(我|你|您|他|她|我们|你们|他们|她们|就|都|也|还|总|必|非|可)$/.test(before) ? "děi" : "de";
+        if (w.word === "地" && [...before].length > 1) w.r = "de";
+        if (w.word === "只") w.r = /[一二两三四五六七八九十几这那每]$/.test(before) ? "zhī" : "zhǐ";
+        if (w.word === "不") w.r = tone === 4 ? "bú" : "bù";
+        if (w.word === "一" && !/[第十百千零一二三四五六七八九]/.test(out[i - 1]?.word.at(-1) ?? "") && !/^[月二三四五六七八九十零]/.test(next.word)) w.r = tone === 4 ? "yí" : tone ? "yì" : "yī";
+      });
+      return tidy(out.map((w) => w.r).join(" "));
+    };
+    if (TEST) {
+      const [a, b] = halves(cards);
+      report("zh", b, maker(learn(a)), (c) => c.example_romanization);
+    }
+    const dict = learn(cards);
+    const say = maker(dict);
+    return Object.fromEntries(runs.map((r) => [r, say(r)]).filter(([, v]) => /[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/i.test(v) && !/[\u2e80-\u9fff]/.test(v)));
+  },
+
+  async ja(cards, runs) {
+    const kuromoji = require("kuromoji");
+    const dicPath = path.join(path.dirname(require.resolve("kuromoji/package.json")), "dict");
+    const tokenizer = await new Promise((ok, fail) => kuromoji.builder({ dicPath }).build((e, t) => (e ? fail(e) : ok(t))));
+    const kanji = /[\u3400-\u9fff々]/;
+    const learn = (list) => {
+      const dict = dictionary();
+      for (const c of cards) if (c.pronunciation) dict.add(c.term, c.pronunciation.trim(), 3);
+      for (const c of list) {
+        // Each word of the reading with the piece of text it belongs to.
+        const parts = furigana(c.example, c.example_romanization ?? "");
+        if (!parts) continue;
+        const spaced = (c.example_romanization ?? "").trim().split(/\s+/);
+        let [p, inPart, word] = [0, 0, ""];
+        for (const w of spaced) {
+          let left = plainReading(w).length;
+          word = "";
+          let clean = true;
+          while (left > 0 && p < parts.length) {
+            const size = [...(parts[p].ruby ?? parts[p].text)].length;
+            const take = Math.min(left, size - inPart);
+            if (parts[p].ruby && take < size) clean = false;
+            word += parts[p].ruby ? (inPart === 0 ? parts[p].text : "") : [...parts[p].text].slice(inPart, inPart + take).join("");
+            left -= take;
+            inPart += take;
+            if (inPart >= size) [p, inPart] = [p + 1, 0];
+          }
+          const [text, reading] = [word, plainReading(w)].map((x) => x.replace(/[、。！？「」『』（）…]/g, ""));
+          if (clean && /^[おご]?[\u3400-\u9fff]/.test(text)) dict.add(text, reading);
+        }
+      }
+      return dict;
+    };
+    /** 正しく from 正しい: the kanji keep their reading, the ending changes. */
+    const ending = (t, dict) => {
+      const known = t.basic_form !== t.surface_form && !/^来/.test(t.surface_form) && dict.get(t.basic_form, 0.6);
+      const [word, base] = [t.surface_form, t.basic_form].map((x) => /^(.*[\u3400-\u9fff々])(.*)$/.exec(x));
+      return known && word && base && word[1] === base[1] && known.endsWith(base[2]) ? known.slice(0, known.length - base[2].length) + word[2] : null;
+    };
+    const maker = (dict) => (text) => {
+      // 〜は〜です: every gap starts a new word, and a particle after it is said as one.
+      if (/[〜～]/.test(text)) {
+        const pieces = text.split(/[〜～]/);
+        return tidy(pieces.map((p) => (/[\p{L}]/u.test(p) ? p.replace(/^は(?!い[っるりまろれ]|い$|[じずなっんらや])/, "は ").replace(/^へ(?=と|の|$)/, "へ ") : p)).map((p) => (/^(は|へ) /.test(p) ? `${p[0] === "は" ? "wa" : "e"} ${p.slice(2) ? plainSay(dict)(p.slice(2)) : ""}` : p ? plainSay(dict)(p) : "")).join(" ~")).replace(/~ +/g, "~");
+      }
+      return plainSay(dict)(text);
+    };
+    const kanaWords = new Set(cards.flatMap((c) => [c.term, plainReading(c.pronunciation ?? "")]).filter((w) => w.length > 1));
+    /** わたしは → わたし は, きれいでは → きれい で は: for texts that are written with spaces already. */
+    const cutKana = (piece) => {
+      const [, word, end] = /^(.*?)([。？！、]*)$/.exec(piece);
+      if (kanaWords.has(word)) return piece;
+      const m = /^(..+?)(です|でした|ですか|(?:で|に|と|から|まで)は|では|は|へ|を|が|に|で|と|も|の|から|まで)$/.exec(word);
+      if (!m || (/^(て|に|で|と|も|の)$/.test(m[2]) && !kanaWords.has(m[1]) && m[1].length < 3)) return piece;
+      return `${cutKana(m[1])} ${m[2].replace(/^(で|に|と|から|まで)は$/, "$1 は").replace("ですか", "です か")}${end}`;
+    };
+    /** Kana in one piece. を is always a particle, and は is one in では, には, とは and ては before these endings. */
+    const sayKana = (text) =>
+      tidy(
+        text
+          .split("を")
+          .map((p) =>
+            p
+              .replace(/^(それ|これ|あれ|どれ|なに|それだけ|じつ|また|おなまえ|おつり|おに|ふく)は(?=.|$)/, "$1 WA ")
+              .replace(/(だけで|で|に|と|て)は(?=$|[。、]|ない|なか|なら|あり|いられ|いけ|おか|すま)/g, " $1 WA ")
+              .split(/( WA )/)
+              .map((x) => (x === " WA " ? " wa " : kanaSound(x.trim())))
+              .join(""),
+          )
+          .join(" o "),
+      );
+    const plainSay = (dict) => (text) => {
+      if (/^[\u3041-\u30ff\s。？！、]+$/.test(text)) {
+        if (/\s/.test(text.trim())) return tidy(kanaToRomaji(text.trim().split(/\s+/).map(cutKana).join(" ")));
+        if (kanaWords.has(text) || (text.length < 6 && !/[はへを]./.test(text) && !/.[はへを]$/.test(text))) return sayKana(text);
+        // A word the tokenizer doesn't know falls apart into scraps: then it is one word.
+        const parts = tokenizer.tokenize(text);
+        if (parts.some((t, i) => (/っ$/.test(t.surface_form) && !/^[てたちと]/.test(parts[i + 1]?.surface_form ?? "")) || /^[ゃゅょっん]/.test(t.surface_form) || (t.surface_form.length === 1 && !/助|記号|接頭/.test(t.pos)))) return sayKana(text);
+      }
+      const tokens = tokenizer.tokenize(text);
+      let out = "";
+      let last = null;
+      for (let i = 0; i < tokens.length; ) {
+        const t = tokens[i];
+        // The longest word we know that ends where a token ends.
+        let [n, r] = [Math.min(7, tokens.length - i), null];
+        for (; n > 0; n--) {
+          const w = tokens.slice(i, i + n).map((x) => x.surface_form).join("");
+          const part = n === 1 && (t.pos_detail_1 === "接尾" || last?.pos === "接頭詞" || (last?.pos === "名詞" && t.pos === "名詞" && [...w].length === 1));
+          if (kanji.test(w) && !part && (r = dict.get(w, 0.6))) break;
+        }
+        if (t.surface_form === "九" && n <= 1 && tokens[i + 1]?.surface_form.startsWith("時")) [n, r] = [1, "く"];
+        if (t.surface_form === "何" && n <= 1 && /^(で|です|でし|でしょ|と|の|だ|時|分|人|月|年|曜|回|度|歳|個|枚|本|冊|階|円|日)/.test(tokens[i + 1]?.surface_form ?? "")) [n, r] = [1, "なん"];
+        const known = !!r;
+        const base = known ? null : ending(t, dict);
+        if (base) [n, r] = [1, base];
+        else if (!known) {
+          n = 1;
+          r = t.surface_form;
+          if (t.reading && t.reading !== "*") r = /[\u30a1-\u30fa]/.test(r) ? t.reading : t.reading.replace(/[\u30a1-\u30f6]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60));
+          if (t.surface_form === "日本") r = "にほん";
+          // Numbers and 何 change with what follows: 九時 kuji, 四百 yonhyaku, 何ですか nan desu ka.
+          const after = tokens[i + 1]?.surface_form ?? "";
+          if (t.surface_form === "四") r = /^[時年人]/.test(after) ? "よ" : after.startsWith("月") ? "し" : "よん";
+          if (t.surface_form === "七" && /^[百千万十円分]/.test(after)) r = "なな";
+          // こんにちは: the は in it is said wa.
+          if ((t.pos !== "助詞" || t.surface_form.length > 1) && /ハ$/.test(t.reading ?? "") && /ワ$/.test(t.pronunciation ?? "")) r = r.replace(/は$/, "わ");
+        }
+        const end = tokens[i + n - 1];
+        const verb = /動詞|形容詞|助動詞/.test(last?.pos ?? "");
+        const joins =
+          !last || t.pos === "記号" || t.pos_detail_1 === "接尾" || last.pos === "接頭詞" ||
+          (t.pos === "助動詞" && verb && !/^(です|でし|だ|だっ|な|で|なら|でしょ|だろ)$/.test(t.surface_form)) ||
+          (t.pos_detail_1 === "接続助詞" && /^(て|で|ば|ちゃ|じゃ)$/.test(t.surface_form) && verb) ||
+          (last.pos_detail_1 === "数" && (t.pos_detail_1 === "数" || t.pos_detail_2 === "助数詞"));
+        out += (joins ? "" : " ") + r;
+        last = end;
+        i += n;
+      }
+      return tidy(kanaToRomaji(out.trim()));
+    };
+    if (TEST) {
+      const [a, b] = halves(cards);
+      report("ja", b, maker(learn(a)), (c) => kanaToRomaji(c.example_romanization));
+    }
+    const dict = learn(cards);
+    const say = maker(dict);
+    // One kanji that is no word by itself has several readings, and which one depends on the word it is taken from.
+    const words = new Set(cards.map((c) => c.term));
+    const unsure = (r) => /^[\u3400-\u9fff]$/.test(r) && !words.has(r);
+    return Object.fromEntries(runs.map((r) => [r, unsure(r) ? "" : say(r)]).filter(([, v]) => /[a-z]/.test(v) && !/[\u3040-\u9fff]/.test(v)));
+  },
+};
+
+await Promise.all(Object.keys(makers).map(async (lang) => {
+  const runs = [...new Set(textsWithReadings(lang, (file) => read(lang, file)).flatMap((t) => scriptRuns(t, lang).map((r) => r.run)))].sort();
+  const cards = cardsOf(lang);
+  const map = await makers[lang](cards, runs);
+  if (lang !== "ko") Object.assign(map, fromCards(lang, cards, runs));
+  const rows = Object.entries({ ...map, ...FIXES[lang] }).sort(([a], [b]) => (a < b ? -1 : 1)).map(([k, v]) => `${JSON.stringify(k)}:${JSON.stringify(v)}`);
+  writeFileSync(`content/${lang}/readings.json`, `{\n${rows.join(",\n")}\n}\n`);
+  console.log(`${lang}: ${rows.length} readings for ${runs.length} pieces of text`);
+}));

@@ -3,6 +3,7 @@ import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { SCRIPT_GUIDES } from "../src/components/alphabet/guides.ts";
 import { lessonProblems } from "./lessons-lib.mjs";
+import { missingReadings } from "./readings-lib.mjs";
 import { cardProblems } from "../src/lib/card-rules.ts";
 import { PAPER_FORMATS, PAPER_PREFIXES, parsePaperKey } from "../src/lib/mock-papers.ts";
 
@@ -115,6 +116,9 @@ export function validate(bundle, languages) {
   if (kinds) for (const c of bundle.characters) if (!kinds.includes(c.kind)) e(`character ${c.char}: kind "${c.kind}" isn't one of ${kinds.join(", ")}`);
 
   if (bundle.lessons?.length) for (const p of lessonProblems(lang, bundle.lessons, bundle.cards)) e(p);
+
+  const unread = missingReadings(lang, (file) => bundle[file] ?? [], readJson(join(CONTENT, lang, "readings.json"), {}));
+  if (unread.length) e(`${unread.length} phrases have no pronunciation yet (such as ${unread[0]}): run "npm run readings"`);
 
   for (const p of paperProblems(bundle.questions)) e(p);
 

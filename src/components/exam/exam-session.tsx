@@ -28,6 +28,7 @@ import { speak, spokenText, stopSpeaking } from "@/lib/tts";
 import type { Exam, Level, MockPaper, Question, QuestionKind, QuestionStats } from "@/lib/types";
 import { useNow } from "@/lib/use-now";
 import { cn, dayKey, formatDuration } from "@/lib/utils";
+import { Readable } from "../readable";
 import { useLanguage } from "../language-context";
 import { SessionSkeleton, SessionTopBar, StatTile } from "../session-ui";
 import { buttonVariants } from "../ui/button";
@@ -528,7 +529,7 @@ export function ExamSession({
                           {CIRCLED[a.chosen]} {a.q.options[a.chosen]?.text}
                         </p>
                       ))}
-                    {a.q.explanation && <p className="mt-1.5 text-xs leading-relaxed text-slate-500">{a.q.explanation}</p>}
+                    {a.q.explanation && <p className="mt-1.5 text-xs leading-relaxed text-slate-500"><Readable text={a.q.explanation} /></p>}
                   </div>
                 </div>
               </li>
@@ -650,7 +651,7 @@ export function ExamSession({
               <div className="mt-4 rounded-2xl bg-slate-50 p-5">
                 <p lang={lang} className="font-kr whitespace-pre-line text-[17px] leading-loose text-ink">{q.passage}</p>
                 {(showTranslation || answered) && q.passage_translation && (
-                  <p className="mt-2 border-t border-slate-200 pt-2 text-sm text-slate-500">{q.passage_translation}</p>
+                  <p className="mt-2 border-t border-slate-200 pt-2 text-sm text-slate-500"><Readable text={q.passage_translation} /></p>
                 )}
               </div>
             )}
@@ -704,7 +705,7 @@ export function ExamSession({
               className={cn("mt-4 rounded-2xl p-4 text-sm leading-relaxed", picked === q.answer ? "bg-pop-emerald/30 text-ink" : "bg-lemon/50 text-ink")}
             >
               <p className="font-bold">{picked === q.answer ? "Correct! +3 XP" : `The answer is ${CIRCLED[q.answer]}`}</p>
-              <p className="mt-1">{q.explanation}</p>
+              <p className="mt-1"><Readable text={q.explanation} /></p>
             </motion.div>
           )}
         </motion.div>

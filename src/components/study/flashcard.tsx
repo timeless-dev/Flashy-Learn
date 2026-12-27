@@ -8,6 +8,7 @@ import type { RomanizationMode } from "@/lib/progress/types";
 import { firstHint, showsRomanization, spokenTerm, termSize } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
 import { cn } from "@/lib/utils";
+import { Readable } from "../readable";
 import { AudioButton } from "../audio-button";
 import { ExampleSentence, PronunciationLine, readingOf, TermBreakdown } from "../card-bits";
 import { useLanguage } from "../language-context";
@@ -201,7 +202,7 @@ export function Flashcard({
               )}
               {card.mnemonic && (
                 <p className="flex gap-2 text-sm leading-relaxed text-ink">
-                  <Lightbulb className="mt-0.5 size-4 shrink-0" /> {card.mnemonic}
+                  <Lightbulb className="mt-0.5 size-4 shrink-0" /> <span><Readable text={card.mnemonic} /></span>
                 </p>
               )}
             </div>
@@ -218,7 +219,7 @@ export function Flashcard({
               )}
               {card.notes && (
                 <p className="flex gap-2 text-sm leading-relaxed text-slate-700">
-                  <StickyNote className="mt-0.5 size-4 shrink-0 text-slate-500" /> {card.notes}
+                  <StickyNote className="mt-0.5 size-4 shrink-0 text-slate-500" /> <span><Readable text={card.notes} /></span>
                 </p>
               )}
             </div>
