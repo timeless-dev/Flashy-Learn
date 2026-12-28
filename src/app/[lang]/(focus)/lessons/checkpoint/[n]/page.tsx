@@ -25,9 +25,11 @@ async function Player({ params }: Pick<Props, "params">) {
   const lessons = checkpointLessons(lang, n);
   if (!lessons.length) notFound();
   const from = (n - 1) * CHECKPOINT_EVERY + 1;
+  const unit = unitRefs(lang)[n - 1];
+  const name = unit ? { title: `Unit ${n} checkpoint`, heading: unit.title } : { title: `Checkpoint: lessons ${from}–${from + lessons.length - 1}`, heading: `Lessons ${from} to ${from + lessons.length - 1}` };
   const next = getLessons(lang)[n * CHECKPOINT_EVERY];
   const cards = await getLessonWords(lang, lessons.map((l) => l.slug));
   return (
-    <LessonPlayer key={n} cards={cards} checkpoint={{ id: unitRefs(lang)[n - 1]?.id ?? n, n, from, to: from + lessons.length - 1, lessons, next: next ? { slug: next.slug, title: next.title } : null }} />
+    <LessonPlayer key={n} cards={cards} checkpoint={{ id: unit?.id ?? n, ...name, lessons, next: next ? { slug: next.slug, title: next.title } : null }} />
   );
 }

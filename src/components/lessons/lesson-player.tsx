@@ -32,8 +32,8 @@ export interface TestAnswer {
 }
 
 export type LessonPlayerProps = { cards: Card[] } & (
-  | { lesson: Lesson; n: number; next: { slug: string; title: string } | null; checkpoint?: undefined }
-  | { checkpoint: { id: number | string; n: number; from: number; to: number; lessons: Lesson[]; next: { slug: string; title: string } | null }; lesson?: undefined }
+  | { lesson: Lesson; n: number; no: string; next: { slug: string; title: string } | null; checkpoint?: undefined }
+  | { checkpoint: { id: number | string; title: string; heading: string; lessons: Lesson[]; next: { slug: string; title: string } | null }; lesson?: undefined }
 );
 
 const asTest = (exercises: Exercise[]): Step[] => exercises.map((exercise) => ({ kind: "exercise", exercise, test: true }));
@@ -107,7 +107,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
 
   const listHref = `/${lang}/lessons`;
   const exitHref = lesson ? `${listHref}/${lesson.slug}` : listHref;
-  const title = lesson ? `Lesson ${props.n}: ${lesson.title}` : `Checkpoint: lessons ${checkpoint.from}–${checkpoint.to}`;
+  const title = lesson ? `Lesson ${props.no}: ${lesson.title}` : checkpoint.title;
   const step = steps?.[index];
   const finished = !!steps && index >= steps.length;
   const allLines = (step?.kind === "dialogue" ? lesson?.dialogue?.lines.length : step?.kind === "grow" ? lesson?.grow?.length : 0) ?? 0;
@@ -234,8 +234,8 @@ export function LessonPlayer(props: LessonPlayerProps) {
       <>
         <SessionTopBar exitHref={exitHref} title={title} progress={0} total={1} />
         <div className="mx-auto flex w-full max-w-md flex-1 flex-col items-center justify-center px-4 pb-16 pt-6 text-center">
-          <p className="text-sm font-bold text-slate-600">{lesson ? `${name} lesson ${props.n}` : `${name} checkpoint`}</p>
-          <h1 className="mt-2 text-balance font-display text-5xl uppercase leading-[0.92] text-ink sm:text-6xl">{lesson ? lesson.title : `Lessons ${checkpoint.from} to ${checkpoint.to}`}</h1>
+          <p className="text-sm font-bold text-slate-600">{lesson ? `${name} lesson ${props.no}` : `${name}: ${checkpoint.title}`}</p>
+          <h1 className="mt-2 text-balance font-display text-5xl uppercase leading-[0.92] text-ink sm:text-6xl">{lesson ? lesson.title : checkpoint.heading}</h1>
           <p className="mt-4 text-base leading-relaxed text-slate-700">
             {lesson ? lesson.goal : "Ten questions on the words, rules and sentences so far. Eight right answers pass."}
           </p>

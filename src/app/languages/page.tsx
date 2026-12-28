@@ -45,7 +45,7 @@ export default async function LanguagesPage() {
       >
         <section className="px-1 pb-10 pt-10 sm:px-4 sm:pt-14">
           <h1 className="font-display text-balance text-center text-[clamp(3.2rem,12vw,7rem)] uppercase leading-[0.88]">Find your language</h1>
-          <p className="mx-auto mb-7 mt-4 max-w-lg text-balance text-center text-lg font-medium leading-snug">Look around first, or start with lesson 1 right away.</p>
+          <p className="mx-auto mb-7 mt-4 max-w-lg text-balance text-center text-lg font-medium leading-snug">Look around first, or start with the first lesson right away.</p>
           <LanguageExplorer languages={entries} />
         </section>
       </LandingPage>

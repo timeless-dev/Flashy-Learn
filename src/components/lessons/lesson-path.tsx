@@ -22,8 +22,8 @@ function LessonRow({ lesson: l, results, upNext }: { lesson: LessonRef; results:
       href={`/${code}/lessons/${l.slug}`}
       className={cn("group flex items-center gap-4 rounded-[1.75rem] border-2 bg-card p-4 transition hover:border-ink", upNext ? "border-tomato" : "border-transparent")}
     >
-      <span className={cn("grid size-12 shrink-0 place-items-center rounded-full font-display text-2xl leading-none text-ink", done ? "bg-leaf" : "bg-lemon")}>
-        {done ? <Check className="size-6" strokeWidth={3} aria-label="Passed" /> : l.n}
+      <span className={cn("grid size-12 shrink-0 place-items-center rounded-full font-display leading-none text-ink", l.no.includes(".") ? "text-xl" : "text-2xl", done ? "bg-leaf" : "bg-lemon")}>
+        {done ? <Check className="size-6" strokeWidth={3} aria-label="Passed" /> : l.no}
       </span>
       <span className="min-w-0 flex-1">
         <span className="font-kr block text-lg font-bold leading-snug text-ink">{l.title}</span>
@@ -35,7 +35,7 @@ function LessonRow({ lesson: l, results, upNext }: { lesson: LessonRef; results:
   );
 }
 
-function CheckpointRow({ n, passed, from, to }: { n: number; passed: boolean; from: number; to: number }) {
+function CheckpointRow({ n, title, passed }: { n: number; title: string; passed: boolean }) {
   const { code } = useLanguage();
   return (
     <Link href={`/${code}/lessons/checkpoint/${n}`} className="group mb-3 flex items-center gap-4 rounded-[1.75rem] border-2 border-transparent bg-pop-sky/40 p-4 transition hover:border-ink">
@@ -44,7 +44,7 @@ function CheckpointRow({ n, passed, from, to }: { n: number; passed: boolean; fr
       </span>
       <span className="min-w-0 flex-1">
         <span className="block text-lg font-bold leading-snug text-ink">
-          Checkpoint: lessons {from}–{to}
+          {title}
         </span>
         <span className="mt-0.5 block text-sm leading-snug text-slate-700">Ten mixed questions to see what stayed.</span>
       </span>
@@ -101,7 +101,7 @@ function UnitList({ units, lessons, results, upNext }: { units: UnitRef[]; lesso
                     <span className="block text-xl font-bold leading-snug">{u.title}</span>
                     <span className="mt-0.5 block text-sm leading-snug text-slate-700">{u.goal}</span>
                     <span className="mt-1 block text-xs font-bold text-slate-700">
-                      Lessons {u.from}–{u.to} · {count} of {own.length} passed
+                      Unit {i + 1} · {count} of {own.length} lessons passed
                     </span>
                   </span>
                   <ChevronDown className={cn("size-6 shrink-0 transition", open && "rotate-180")} />
@@ -115,7 +115,7 @@ function UnitList({ units, lessons, results, upNext }: { units: UnitRef[]; lesso
                     </li>
                   ))}
                   <li className="-mb-3">
-                    <CheckpointRow n={i + 1} passed={checkpointPassed(results, u)} from={u.from} to={u.to} />
+                    <CheckpointRow n={i + 1} title={`Unit ${i + 1} checkpoint`} passed={checkpointPassed(results, u)} />
                   </li>
                 </ol>
               </div>
@@ -151,7 +151,7 @@ export function LessonPath({ lessons, units }: { lessons: LessonRef[]; units: Un
             return (
               <li key={l.slug} className="contents">
                 <LessonRow lesson={l} results={results} upNext={upNext === l} />
-                {checkpoint && <CheckpointRow n={checkpoint} passed={checkpointPassed(results, { id: checkpoint })} from={l.n - CHECKPOINT_EVERY + 1} to={l.n} />}
+                {checkpoint && <CheckpointRow n={checkpoint} title={`Checkpoint: lessons ${l.n - CHECKPOINT_EVERY + 1}–${l.n}`} passed={checkpointPassed(results, { id: checkpoint })} />}
               </li>
             );
           })}
@@ -174,10 +174,10 @@ export function LessonsCard({ lessons }: { lessons: LessonRef[] }) {
         <p className="mt-3 text-[15px] font-medium leading-snug">
           New to {name}? {lessons.length} short lessons with words, one simple rule at a time, a conversation and a test.
         </p>
-        <p className="mt-3 min-h-5 text-sm font-bold">{!loading && (next ? (count ? `${count} of ${lessons.length} passed` : "Start with lesson 1") : "All lessons passed!")}</p>
+        <p className="mt-3 min-h-5 text-sm font-bold">{!loading && (next ? (count ? `${count} of ${lessons.length} passed` : `Start with lesson ${next.no}`) : "All lessons passed!")}</p>
         <div className="mt-auto flex flex-wrap gap-2 pt-5">
           <Link href={next ? `/${code}/lessons/${next.slug}/start` : `/${code}/lessons`} className={buttonVariants({ size: "lg", variant: "dark" })}>
-            {next ? `Lesson ${next.n}` : "Look back"} <ArrowRight className="size-4" />
+            {next ? `Lesson ${next.no}` : "Look back"} <ArrowRight className="size-4" />
           </Link>
           <Link href={`/${code}/lessons`} className={buttonVariants({ size: "lg", variant: "cream" })}>
             All lessons

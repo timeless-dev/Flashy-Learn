@@ -1,7 +1,7 @@
 import { cacheLife, cacheTag } from "next/cache";
 import { CONTENT_TAG, getActiveLanguages } from "@/lib/content";
 import { landingHref } from "@/lib/landing";
-import { getLessons } from "@/lib/lessons";
+import { lessonRefs } from "@/lib/lessons";
 import { absolute, SITE_NAME, TAGLINE } from "@/lib/site";
 
 async function text() {
@@ -23,7 +23,7 @@ async function text() {
       `- [${l.name} vocabulary by topic](${absolute(`/${l.code}/topics`)})`,
       `- [${l.name} games](${absolute(`/${l.code}/games`)})`,
       `- [${l.name} vocabulary by level](${absolute(`/${l.code}/levels`)})`,
-      ...getLessons(l.code).map((x, i) => `- [Lesson ${i + 1}: ${x.title}](${absolute(`/${l.code}/lessons/${x.slug}`)}): ${x.goal}`),
+      ...lessonRefs(l.code).map((x) => `- [Lesson ${x.no}: ${x.title}](${absolute(`/${l.code}/lessons/${x.slug}`)}): ${x.goal}`),
     ]),
     "",
   ].join("\n");

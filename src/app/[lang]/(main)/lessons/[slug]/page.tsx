@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { lang, slug } = await params;
   const [language, found] = [await getLanguage(lang), getLesson(lang, slug)];
   if (!language || !found) return { title: "Lesson" };
-  return pageMeta({ title: lessonTitle(found.lesson.title, language.name, found.n), description: found.lesson.description, path: `/${lang}/lessons/${slug}` });
+  return pageMeta({ title: lessonTitle(found.lesson.title, language.name, found.no), description: found.lesson.description, path: `/${lang}/lessons/${slug}` });
 }
 
 export default function LessonPage({ params }: Props) {
@@ -40,7 +40,7 @@ export default function LessonPage({ params }: Props) {
 }
 
 /** Says the language once: some lesson titles already name it. */
-const lessonTitle = (title: string, language: string, n: number) => (title.includes(language) ? `${title} (lesson ${n})` : `${title}: ${language} lesson ${n}`);
+const lessonTitle = (title: string, language: string, no: string) => (title.includes(language) ? `${title} (lesson ${no})` : `${title}: ${language} lesson ${no}`);
 
 const H2 = ({ children }: { children: React.ReactNode }) => <h2 className="font-display text-3xl uppercase leading-none text-ink sm:text-4xl">{children}</h2>;
 
@@ -63,7 +63,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
   const found = getLesson(lang, slug);
   const [language, words, topics] = await Promise.all([getLanguage(lang), getLessonWords(lang, [slug]), getTopics(lang)]);
   if (!language || !found) notFound();
-  const { lesson, n, previous, next } = found;
+  const { lesson, no, previous, next } = found;
   const { grammar, dialogue, sentence, letters, sounds, grow, mistakes, story } = lesson;
   const minutes = lessonMinutes(lesson);
   const path = `/${lang}/lessons/${slug}`;
@@ -83,7 +83,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
         graph={[
           {
             "@type": "LearningResource",
-            name: lessonTitle(lesson.title, language.name, n),
+            name: lessonTitle(lesson.title, language.name, no),
             description: lesson.description,
             url: absolute(path),
             inLanguage: "en",
@@ -104,7 +104,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
           <ArrowLeft className="size-4" /> All {language.name} lessons
         </Link>
         <p className="mt-4 text-sm font-bold">
-          {language.name} lesson {n}
+          {language.name} lesson {no}
         </p>
         <h1 className="mt-1 text-balance font-display text-5xl uppercase leading-[0.9] sm:text-6xl">{lesson.title}</h1>
         <p className="mt-4 max-w-xl text-lg font-medium leading-snug">{lesson.goal}</p>
@@ -253,13 +253,13 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
       <nav aria-label="More lessons" className="grid gap-3 sm:grid-cols-2">
         {previous && (
           <Link href={`/${lang}/lessons/${previous.slug}`} className="rounded-3xl border-2 border-transparent bg-card p-4 hover:border-ink">
-            <span className="flex items-center gap-1 text-xs font-bold text-slate-600"><ArrowLeft className="size-3.5" /> Lesson {n - 1}</span>
+            <span className="flex items-center gap-1 text-xs font-bold text-slate-600"><ArrowLeft className="size-3.5" /> Lesson {previous.no}</span>
             <span className="mt-1 block font-bold text-ink">{previous.title}</span>
           </Link>
         )}
         {next && (
           <Link href={`/${lang}/lessons/${next.slug}`} className="rounded-3xl border-2 border-transparent bg-card p-4 hover:border-ink sm:col-start-2 sm:text-right">
-            <span className="flex items-center gap-1 text-xs font-bold text-slate-600 sm:justify-end">Lesson {n + 1} <ArrowRight className="size-3.5" /></span>
+            <span className="flex items-center gap-1 text-xs font-bold text-slate-600 sm:justify-end">Lesson {next.no} <ArrowRight className="size-3.5" /></span>
             <span className="mt-1 block font-bold text-ink">{next.title}</span>
           </Link>
         )}

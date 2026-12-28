@@ -6,7 +6,7 @@ import zh from "../../../content/zh/lessons.json";
 import { getCardsByKeys } from "../content";
 import { readableLesson } from "../content/readings";
 import { KOREAN } from "./korean";
-import { CHECKPOINT_EVERY, type LessonLinks, type LessonRef, type UnitRef } from "./links";
+import { CHECKPOINT_EVERY, lessonNumber, type LessonLinks, type LessonRef, type UnitRef } from "./links";
 import type { Lesson, Unit } from "./types";
 
 // Lessons are read from the repo, not from Supabase: only their words come from there.
@@ -20,15 +20,19 @@ const LESSONS: Record<string, Lesson[]> = Object.fromEntries(
 
 export const getLessons = (lang: string): Lesson[] => LESSONS[lang] ?? [];
 
-/** A lesson with its number (from 1) and its neighbours. */
+/** The number learners see for the lesson at this place, from 0. */
+const numberAt = (lang: string, i: number) => lessonNumber(i, lang in UNITS);
+
+/** A lesson with its place (from 1), the number learners see, and its neighbours. */
 export function getLesson(lang: string, slug: string) {
   const all = getLessons(lang);
   const i = all.findIndex((l) => l.slug === slug);
-  return i < 0 ? null : { lesson: all[i], n: i + 1, previous: all[i - 1] ?? null, next: all[i + 1] ?? null };
+  const at = (j: number) => (all[j] ? { slug: all[j].slug, title: all[j].title, no: numberAt(lang, j) } : null);
+  return i < 0 ? null : { lesson: all[i], n: i + 1, no: numberAt(lang, i), previous: at(i - 1), next: at(i + 1) };
 }
 
 export const lessonRefs = (lang: string): LessonRef[] =>
-  getLessons(lang).map((l, i) => ({ slug: l.slug, title: l.title, goal: l.goal, n: i + 1 }));
+  getLessons(lang).map((l, i) => ({ slug: l.slug, title: l.title, goal: l.goal, n: i + 1, no: numberAt(lang, i) }));
 
 /** The units of a course, or none. */
 export function unitRefs(lang: string): UnitRef[] {
@@ -43,7 +47,7 @@ export const tasterLesson = (lang: string): Lesson | undefined => getLessons(lan
 export function lessonLinks(lang: string): LessonLinks {
   const lessons = getLessons(lang);
   return {
-    lessons: lessons.map((l) => ({ slug: l.slug, title: l.title })),
+    lessons: lessons.map((l, i) => ({ slug: l.slug, title: l.title, no: numberAt(lang, i) })),
     words: Object.fromEntries(lessons.flatMap((l, i) => l.words.map((key) => [key, i]))),
   };
 }

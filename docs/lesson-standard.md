@@ -11,6 +11,7 @@ takes it apart, and shows the grammar on top of it. Rules come from the sentence
 ## The course
 
 - **100 lessons in 20 units of 5.** A checkpoint closes each unit, and the fifth lesson of a unit has a short story.
+- **Lessons are numbered by unit:** 2.3 is the third lesson of unit 2. The numbers follow from the order of the files.
 - **Four stages of 25 lessons:** Start from zero, Everyday life, Real conversations, Speak freely.
 - **One new idea per lesson.** A lesson only uses grammar from earlier lessons and its own.
 - **The first units teach the script** when English speakers can't read it. Every word there uses only letters taught so far.

@@ -25,7 +25,7 @@ async function Player({ params }: Pick<Props, "params">) {
   const { lang, slug } = await params;
   const found = getLesson(lang, slug);
   if (!found) notFound();
-  const { lesson, n, next } = found;
+  const { lesson, n, no, next } = found;
   const cards = await getLessonWords(lang, [slug]);
-  return <LessonPlayer key={slug} lesson={lesson} n={n} cards={cards} next={next && { slug: next.slug, title: next.title }} />;
+  return <LessonPlayer key={slug} lesson={lesson} n={n} no={no} cards={cards} next={next} />;
 }

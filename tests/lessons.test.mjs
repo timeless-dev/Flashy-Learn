@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { buildExercise, checkpointTest, isRightOrder, lessonTest, practiceRound, wordExercise, writtenExercise } from "../src/lib/lessons/exercises.ts";
-import { bestLesson, lessonFor, nextLesson } from "../src/lib/lessons/links.ts";
+import { bestLesson, lessonFor, lessonNumber, nextLesson } from "../src/lib/lessons/links.ts";
 import { checkpointPassed, lessonResults, passMark } from "../src/lib/lessons/results.ts";
 import { sameAnswer } from "../src/lib/utils.ts";
 import { fileURLToPath } from "node:url";
@@ -55,6 +55,13 @@ test("the next lesson follows what was passed, and nobody is sent back to the fi
   assert.equal(next(...old), "this-that-over-there"); // the first lesson that is new to them
   assert.equal(next(lessons.at(-1).slug), "hangul-first-letters"); // nothing after it: what is left
   assert.equal(next(...lessons.map((l) => l.slug)), undefined);
+});
+
+test("lessons are numbered by unit, and in a short course from 1", () => {
+  assert.deepEqual([0, 4, 5, 99].map((i) => lessonNumber(i, true)), ["1.1", "1.5", "2.1", "20.5"]);
+  assert.deepEqual([0, 9].map((i) => lessonNumber(i, false)), ["1", "10"]);
+  // Every lesson has the number of the unit it stands in.
+  data.ko.lessons.forEach((l, i) => assert.ok(UNITS[Number(lessonNumber(i, true).split(".")[0]) - 1].lessons.some((x) => x.slug === l.slug), l.slug));
 });
 
 test("letters join into blocks, and a consonant before a vowel starts the next one", () => {
@@ -184,8 +191,8 @@ test("the best attempt counts, a pass stays a pass, and other quizzes are ignore
 });
 
 test("a missed word leads to its lesson, and results suggest the lesson with the most of them", () => {
-  const links = { lessons: [{ slug: "a", title: "A" }, { slug: "b", title: "B" }], words: { x: 0, y: 1, z: 1 } };
-  assert.deepEqual(lessonFor(links, "x"), { n: 1, slug: "a", title: "A" });
+  const links = { lessons: [{ slug: "a", title: "A", no: "1.1" }, { slug: "b", title: "B", no: "1.2" }], words: { x: 0, y: 1, z: 1 } };
+  assert.deepEqual(lessonFor(links, "x"), { slug: "a", title: "A", no: "1.1" });
   assert.equal(lessonFor(links, "unknown"), null);
   assert.equal(bestLesson(links, ["x", "y", "z"]).slug, "b");
   assert.equal(bestLesson(links, ["x", "y"]).slug, "a");
