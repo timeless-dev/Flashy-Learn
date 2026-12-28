@@ -1,0 +1,437 @@
+{
+  "slug": "first-words",
+  "title": "Your first conversations",
+  "goal": "Greet people, say who you are and ask what things are.",
+  "stage": "Start from zero",
+  "oldCheckpoint": 1,
+  "lessons": [
+    {
+      "slug": "say-hello",
+      "title": "Say hello, thank you and goodbye",
+      "goal": "Greet someone politely, thank them and say goodbye the right way.",
+      "description": "Learn how to say hello, thank you, yes, no and goodbye in Korean, with audio, romanization, a short conversation and a quick test. Free for beginners.",
+      "intro": "Koreans greet each other with a small bow and one all-purpose word: 안녕하세요. In this lesson you learn it, plus how to thank, apologise and answer yes or no. You also meet a Korean surprise: there are two different goodbyes, and which one you use depends on who is leaving.",
+      "sentence": {
+        "text": "안녕히 계세요.",
+        "translation": "Goodbye. (Said to the person who stays.)",
+        "parts": [
+          { "t": "안녕히", "means": "in peace", "note": "You know the start of this word from 안녕하세요. 안녕 is peace or well-being." },
+          { "t": "계세요", "means": "please stay", "grammar": true, "note": "A respectful way to say \"stay\". Swap it for 가세요, \"please go\", when the other person is the one leaving." }
+        ]
+      },
+      "words": ["annyeonghaseyo", "ne", "aniyo", "gamsahamnida", "joesonghamnida", "annyeonghi-gaseyo", "annyeonghi-gyeseyo"],
+      "grammar": {
+        "title": "Two goodbyes: who is leaving?",
+        "body": [
+          "Both goodbyes start with 안녕히, which means \"in peace\". Only the end changes. 가세요 comes from 가다, to go. 계세요 comes from 계시다, a respectful word for to stay.",
+          "So look at the other person. If they are leaving, say 안녕히 가세요, \"go in peace\". If they are staying, for example a shopkeeper when you walk out, say 안녕히 계세요, \"stay in peace\".",
+          "If you both leave at the same time, each of you says 안녕히 가세요."
+        ],
+        "pattern": "안녕히 + 가세요 (they go) / 계세요 (they stay)",
+        "table": {
+          "head": ["Who leaves?", "You say"],
+          "rows": [["Only you", "안녕히 계세요"], ["Only the other person", "안녕히 가세요"], ["Both of you", "안녕히 가세요"]]
+        },
+        "examples": [
+          { "text": "안녕히 가세요.", "roman": "annyeonghi gaseyo", "translation": "Goodbye. (You are staying, they are leaving.)" },
+          { "text": "안녕히 계세요.", "roman": "annyeonghi gyeseyo", "translation": "Goodbye. (You are leaving, they are staying.)" },
+          { "text": "네, 안녕히 가세요.", "roman": "ne, annyeonghi gaseyo", "translation": "Yes, goodbye. (Said to someone who is leaving.)" }
+        ],
+        "tip": "가 sounds like the start of \"go\": 가세요 is for the person who goes.",
+        "check": { "q": "You leave a shop. The shopkeeper stays. What do you say?", "options": ["안녕히 계세요", "안녕히 가세요", "안녕하세요"], "answer": 0, "why": "The shopkeeper is staying, so you wish them a peaceful stay: 안녕히 계세요." }
+      },
+      "fill": [
+        { "text": "감사합니다. 안녕히 __.", "translation": "Thank you. Goodbye. (You walk out of a café.)", "options": ["가세요", "하세요", "계세요"], "answer": 2, "why": "The café worker stays, so you wish them a peaceful stay: 계세요." },
+        { "text": "안녕히 __.", "translation": "Goodbye. (Your guest walks out of your home.)", "options": ["계세요", "가세요", "하세요"], "answer": 1, "why": "The guest goes, so it is 가세요, from 가다, to go." },
+        { "text": "안녕__! 물 주세요.", "translation": "Hello! Water, please.", "options": ["하세요", "히 가세요", "히 계세요"], "answer": 0, "why": "The greeting is 안녕하세요. 안녕히 only starts the two goodbyes." }
+      ],
+      "build": [
+        { "en": "Hello. Water, please.", "tiles": ["안녕하세요.", "물", "주세요."], "roman": ["annyeonghaseyo", "mul", "juseyo"] },
+        { "en": "Thank you. Goodbye. (You are leaving, they are staying.)", "tiles": ["감사합니다.", "안녕히", "계세요."], "roman": ["gamsahamnida", "annyeonghi", "gyeseyo"] },
+        { "en": "Yes, thank you. Goodbye. (They are leaving.)", "tiles": ["네,", "감사합니다.", "안녕히", "가세요."] }
+      ],
+      "grow": [
+        { "text": "감사합니다.", "translation": "Thank you.", "note": "One word is already a full, polite sentence." },
+        { "text": "네, 감사합니다.", "translation": "Yes, thank you.", "note": "네 goes in front. It means yes, and also \"I heard you\"." },
+        { "text": "네, 감사합니다. 안녕히 계세요.", "translation": "Yes, thank you. Goodbye.", "note": "Add the goodbye last. You are the one leaving, so you say 계세요." }
+      ],
+      "mistakes": [
+        { "en": "Goodbye. (You leave the shop.)", "wrong": "안녕히 가세요.", "right": "안녕히 계세요.", "why": "가세요 tells the shopkeeper to go. They stay, so say 계세요." },
+        { "en": "Hello! (You arrive.)", "wrong": "안녕히 계세요!", "right": "안녕하세요!", "why": "안녕히 계세요 is only for leaving. When you arrive, it is 안녕하세요." }
+      ],
+      "dialogue": {
+        "scene": "Mina buys a drink in a small shop and leaves.",
+        "lines": [
+          { "who": "Shopkeeper", "text": "안녕하세요!", "roman": "annyeonghaseyo", "translation": "Hello!" },
+          { "who": "Mina", "text": "안녕하세요. 물 주세요.", "roman": "annyeonghaseyo. mul juseyo", "translation": "Hello. Water, please." },
+          { "who": "Shopkeeper", "text": "네, 여기 있어요.", "roman": "ne, yeogi isseoyo", "translation": "Sure, here it is." },
+          { "who": "Mina", "text": "감사합니다. 안녕히 계세요.", "roman": "gamsahamnida. annyeonghi gyeseyo", "translation": "Thank you. Goodbye." },
+          { "who": "Shopkeeper", "text": "네, 안녕히 가세요.", "roman": "ne, annyeonghi gaseyo", "translation": "Goodbye." }
+        ],
+        "check": {
+          "q": "Why does the shopkeeper say 안녕히 가세요?",
+          "options": ["Because Mina is leaving", "Because the shopkeeper is leaving", "Because it is evening"],
+          "answer": 0,
+          "why": "Mina walks out, so the shopkeeper tells her to go in peace: 가세요 is for the person who goes."
+        }
+      },
+      "test": [
+        { "q": "A guest is leaving your home. What do you say?", "options": ["안녕히 가세요", "안녕히 계세요", "감사합니다", "아니요"], "answer": 0, "why": "The guest is the one who goes, so it is 안녕히 가세요." },
+        { "q": "You step on someone's foot. What do you say?", "options": ["감사합니다", "죄송합니다", "안녕하세요", "네"], "answer": 1, "why": "죄송합니다 is a polite apology. 감사합니다 means thank you." }
+      ],
+      "culture": "A light nod goes with every greeting, thank you and goodbye. With older people or at work, bow a little deeper and give or take things with both hands."
+    },
+    {
+      "slug": "introduce-yourself",
+      "title": "Introduce yourself in Korean",
+      "goal": "Say your name, your job and where you are from, and ask the same.",
+      "description": "Introduce yourself in Korean: say your name, job and nationality with 이에요 and 예요, understand 은 and 는, and follow a first meeting with audio.",
+      "intro": "Meeting someone new takes only a few short sentences: who you are, what you do and where you are from. One small ending, 이에요 or 예요, does the work of \"am\", \"is\" and \"are\". Learn it once and you can use it for everybody.",
+      "sentence": {
+        "text": "저는 학생이에요.",
+        "translation": "I am a student.",
+        "parts": [
+          { "t": "저", "means": "I", "note": "The polite word for \"I\". It is safe with everybody." },
+          { "t": "는", "means": "marks the topic", "grammar": true, "note": "It says \"as for me\". After a consonant it is 은." },
+          { "t": "학생", "means": "student", "note": "No \"a\" in front: Korean has no word for it." },
+          { "t": "이에요", "means": "am, is, are", "grammar": true, "note": "It comes last and is joined to the word before it. After a vowel it is 예요." }
+        ]
+      },
+      "words": ["jeo-i", "haksaeng", "hoesawon", "seonsaengnim", "ireum", "miguk", "saram", "mannaseo-bangapseumnida"],
+      "grammar": {
+        "title": "I am …: 은/는 and 이에요/예요",
+        "body": [
+          "Start with the person you are talking about and add 는 or 은. This small tag means \"as for\" and marks the topic. Use 는 after a vowel sound (저는, as for me) and 은 after a consonant (선생님은, as for the teacher).",
+          "Then say what the person is and attach the ending for \"am, is, are\". Use 이에요 after a consonant (학생이에요) and 예요 after a vowel (마크예요). It never changes for I, you or they. To ask a question, keep the same words and let your voice rise: 학생이에요?",
+          "English speakers often want to put \"am\" straight after \"I\". In Korean it always comes last, joined to the word before it with no space. There is also no word for \"a\" or \"an\"."
+        ],
+        "pattern": "person + 은/는, name or job + 이에요/예요",
+        "table": {
+          "head": ["The word ends in …", "As for …", "… am, is, are"],
+          "rows": [["a consonant: 학생", "학생은", "학생이에요"], ["a consonant: 선생님", "선생님은", "선생님이에요"], ["a vowel: 마크", "마크는", "마크예요"], ["a vowel: 저", "저는", "저예요"]]
+        },
+        "examples": [
+          { "text": "저는 학생이에요.", "roman": "jeoneun haksaengieyo", "translation": "I am a student." },
+          { "text": "저는 마크예요.", "roman": "jeoneun makeuyeyo", "translation": "I am Mark." },
+          { "text": "선생님은 미국 사람이에요.", "roman": "seonsaengnimeun miguk saramieyo", "translation": "The teacher is American." }
+        ],
+        "tip": "The longer ending goes with a consonant: 학생 ends in one, so it takes 이에요. 마크 ends in a vowel, so it takes the short 예요.",
+        "check": { "q": "Your name is Sora (소라). How do you say who you are?", "options": ["저는 소라이에요", "저는 소라예요", "저은 소라예요"], "answer": 1, "why": "저 and 소라 both end in a vowel, so they take 는 and 예요." }
+      },
+      "fill": [
+        { "text": "저__ 회사원이에요.", "translation": "I am an office worker.", "options": ["는", "은", "이에요"], "answer": 0, "why": "저 ends in a vowel, so the topic marker is 는." },
+        { "text": "선생님__ 미국 사람이에요.", "translation": "The teacher is American.", "options": ["는", "은", "예요"], "answer": 1, "why": "선생님 ends in the consonant ㅁ, so it takes 은." },
+        { "text": "저는 소라__.", "translation": "I am Sora.", "options": ["이에요", "예요", "은"], "answer": 1, "why": "소라 ends in a vowel, so the short 예요 follows." }
+      ],
+      "build": [
+        { "en": "I am American.", "tiles": ["저는", "미국", "사람이에요."], "roman": ["jeoneun", "miguk", "saramieyo"] },
+        { "en": "Yes, I am a student.", "tiles": ["네,", "저는", "학생이에요."], "roman": ["ne", "jeoneun", "haksaengieyo"] },
+        { "en": "The teacher is American.", "tiles": ["선생님은", "미국", "사람이에요."] }
+      ],
+      "grow": [
+        { "text": "학생이에요.", "translation": "I am a student.", "note": "This is a whole sentence. When it is clear who you mean, Korean leaves out \"I\"." },
+        { "text": "저는 학생이에요.", "translation": "I am a student.", "note": "저는 goes in front to make clear that you talk about yourself." },
+        { "text": "안녕하세요. 저는 학생이에요.", "translation": "Hello. I am a student.", "note": "Start with the greeting, as Koreans do." },
+        { "text": "안녕하세요. 저는 학생이에요. 만나서 반갑습니다.", "translation": "Hello. I am a student. Nice to meet you.", "note": "만나서 반갑습니다 rounds off a first meeting. Now you have a full introduction." }
+      ],
+      "mistakes": [
+        { "en": "I am a student.", "wrong": "저는 이에요 학생.", "right": "저는 학생이에요.", "why": "이에요 is not a separate word like \"am\". It comes last, joined to 학생." },
+        { "en": "I am Mark.", "wrong": "저는 마크이에요.", "right": "저는 마크예요.", "why": "마크 ends in a vowel, so use the short form 예요." }
+      ],
+      "dialogue": {
+        "scene": "Jimin and Mark meet for the first time at a language exchange.",
+        "lines": [
+          { "who": "Jimin", "text": "안녕하세요. 저는 지민이에요. 이름이 뭐예요?", "roman": "annyeonghaseyo. jeoneun jiminieyo. ireumi mwoyeyo?", "translation": "Hello. I'm Jimin. What's your name?" },
+          { "who": "Mark", "text": "저는 마크예요. 만나서 반갑습니다.", "roman": "jeoneun makeuyeyo. mannaseo bangapseumnida", "translation": "I'm Mark. Nice to meet you." },
+          { "who": "Jimin", "text": "만나서 반갑습니다. 마크 씨는 미국 사람이에요?", "roman": "mannaseo bangapseumnida. makeu ssineun miguk saramieyo?", "translation": "Nice to meet you. Are you American, Mark?" },
+          { "who": "Mark", "text": "네, 미국 사람이에요. 지민 씨는 학생이에요?", "roman": "ne, miguk saramieyo. jimin ssineun haksaengieyo?", "translation": "Yes, I'm American. Are you a student, Jimin?" },
+          { "who": "Jimin", "text": "아니요, 저는 회사원이에요.", "roman": "aniyo, jeoneun hoesawonieyo", "translation": "No, I'm an office worker." }
+        ],
+        "check": { "q": "What do we learn about Jimin?", "options": ["Jimin is a student", "Jimin is American", "Jimin works in an office"], "answer": 2, "why": "Mark asks 학생이에요? and Jimin answers 아니요, then says 회사원이에요." }
+      },
+      "test": [
+        {
+          "q": "How do you say that Minsu (민수 씨) is a student?",
+          "options": ["민수 씨은 학생이에요", "민수 씨는 학생예요", "민수 씨는 학생이에요", "민수 씨은 학생예요"],
+          "answer": 2,
+          "why": "씨 ends in a vowel, so it takes 는. 학생 ends in a consonant, so it takes 이에요."
+        },
+        {
+          "q": "How do you turn 회사원이에요 into a question?",
+          "options": ["Let your voice rise at the end", "Move 이에요 to the front", "Add 네 at the end"],
+          "answer": 0,
+          "why": "The words and their order stay the same. Only your voice, or the question mark in writing, shows that it is a question."
+        }
+      ],
+      "culture": "Put 씨 after the first or full name of someone your age to be polite, but never after your own. For a teacher or boss, use their title instead. Koreans say the family name first: in 김민수, Kim is the family name."
+    },
+    {
+      "slug": "what-is-this",
+      "title": "What is this? Ask about things in Korean",
+      "goal": "Ask what something is and say what it is not.",
+      "description": "Point at anything and ask 이거 뭐예요? Learn to name everyday things in Korean and say what something is not with 이/가 아니에요, in one short lesson.",
+      "intro": "With one short question, 이거 뭐예요?, everything around you becomes a Korean lesson. You point, you ask, and someone tells you the word. You also learn to say what a thing is not, which helps when somebody guesses wrong.",
+      "sentence": {
+        "text": "이거는 물이 아니에요.",
+        "translation": "This is not water.",
+        "parts": [
+          { "t": "이거", "means": "this (thing)", "note": "For something close to you." },
+          { "t": "는", "means": "marks the topic", "note": "\"As for this …\"" },
+          { "t": "물", "means": "water" },
+          { "t": "이", "means": "marks what it is not", "grammar": true, "note": "이 after a consonant, 가 after a vowel. It joins the word in front of 아니에요." },
+          { "t": "아니에요", "means": "is not", "grammar": true, "note": "The opposite of 이에요. It is a word of its own, so it has a space before it." }
+        ]
+      },
+      "words": ["igeo", "mwo", "anida", "chaek", "gabang", "jigap", "seonmul", "usan"],
+      "grammar": {
+        "title": "It is not …: 이/가 아니에요",
+        "body": [
+          "You know 책이에요, \"it is a book\". To say \"it is not a book\", use a separate word, 아니에요, which comes from 아니다. The thing before it gets a small tag: 이 after a consonant (책이), 가 after a vowel (마크가).",
+          "Two words look alike here. 아니요 is the answer \"no\". 아니에요 means \"is not\". You often need both: 아니요, 책이 아니에요.",
+          "A common mistake is to keep 이에요 and add a \"not\" to it. Don't. 아니에요 replaces 이에요 completely."
+        ],
+        "pattern": "thing + 이/가 아니에요",
+        "table": {
+          "head": ["The word ends in …", "It is …", "It is not …"],
+          "rows": [["a consonant: 물", "물이에요", "물이 아니에요"], ["a consonant: 책", "책이에요", "책이 아니에요"], ["a vowel: 커피", "커피예요", "커피가 아니에요"], ["a vowel: 마크", "마크예요", "마크가 아니에요"]]
+        },
+        "examples": [
+          { "text": "이거 뭐예요?", "roman": "igeo mwoyeyo?", "translation": "What is this?" },
+          { "text": "이거 책이 아니에요.", "roman": "igeo chaegi anieyo", "translation": "This is not a book." },
+          { "text": "저는 마크가 아니에요.", "roman": "jeoneun makeuga anieyo", "translation": "I am not Mark." }
+        ],
+        "tip": "You will also hear 이게 뭐예요? It means the same: 이게 is 이거 with the tag 이 melted into it.",
+        "check": { "q": "How do you say \"It is not a bag\"?", "options": ["가방 아니요", "가방이에요 아니에요", "가방이 아니에요"], "answer": 2, "why": "가방 ends in a consonant, so it takes 이, and 아니에요 stands in the place of 이에요." }
+      },
+      "fill": [
+        { "text": "이거는 책__ 아니에요.", "translation": "This is not a book.", "options": ["이", "가", "이에요"], "answer": 0, "why": "책 ends in a consonant, so 이 comes before 아니에요." },
+        { "text": "저는 가수__ 아니에요.", "translation": "I am not a singer.", "options": ["이", "가", "예요"], "answer": 1, "why": "가수 ends in a vowel, so it takes 가." },
+        { "text": "이거는 __예요?", "translation": "What is this?", "options": ["뭐", "네", "저"], "answer": 0, "why": "뭐 means \"what\". It stands where the answer will stand: 이거는 책이에요." }
+      ],
+      "build": [
+        { "en": "This is not a present.", "tiles": ["이거", "선물이", "아니에요."], "roman": ["igeo", "seonmuri", "anieyo"] },
+        { "en": "No, it is not an umbrella. It is a bag.", "tiles": ["아니요,", "우산이", "아니에요.", "가방이에요."], "roman": ["aniyo", "usani", "anieyo", "gabangieyo"] },
+        { "en": "I am not a student.", "tiles": ["저는", "학생이", "아니에요."] }
+      ],
+      "grow": [
+        { "text": "지갑이에요.", "translation": "It is a wallet.", "note": "Point at something and name it. That is already a sentence." },
+        { "text": "이거는 지갑이에요.", "translation": "This is a wallet.", "note": "이거는 in front says which thing you mean." },
+        { "text": "아니요, 이거는 지갑이에요.", "translation": "No, this is a wallet.", "note": "아니요 answers a question somebody asked." },
+        { "text": "아니요, 이거는 가방이 아니에요. 지갑이에요.", "translation": "No, this is not a bag. It is a wallet.", "note": "First say what it is not, then what it is. The second sentence doesn't need 이거는 again." }
+      ],
+      "mistakes": [
+        { "en": "I am not a student.", "wrong": "저는 아니에요 학생.", "right": "저는 학생이 아니에요.", "why": "아니에요 comes last. What you are not stands right before it, with 이 or 가." },
+        { "en": "This is not a wallet.", "wrong": "이거는 지갑 아니요.", "right": "이거는 지갑이 아니에요.", "why": "아니요 only answers a yes or no question. To say that something is not so, use 이 or 가 and 아니에요." }
+      ],
+      "dialogue": {
+        "scene": "Minsu hands Sora a small wrapped box.",
+        "lines": [
+          { "who": "Sora", "text": "민수 씨, 이거 뭐예요?", "roman": "minsu ssi, igeo mwoyeyo?", "translation": "Minsu, what is this?" },
+          { "who": "Minsu", "text": "선물이에요.", "roman": "seonmurieyo", "translation": "It's a present." },
+          { "who": "Sora", "text": "책이에요?", "roman": "chaegieyo?", "translation": "Is it a book?" },
+          { "who": "Minsu", "text": "아니요, 책이 아니에요.", "roman": "aniyo, chaegi anieyo", "translation": "No, it's not a book." },
+          { "who": "Sora", "text": "그럼 가방이에요?", "roman": "geureom gabangieyo?", "translation": "Then is it a bag?" },
+          { "who": "Minsu", "text": "가방이 아니에요. 지갑이에요.", "roman": "gabangi anieyo. jigabieyo", "translation": "It's not a bag. It's a wallet." },
+          { "who": "Sora", "text": "감사합니다!", "roman": "gamsahamnida!", "translation": "Thank you!" }
+        ],
+        "check": { "q": "What is in the box?", "options": ["A book", "A wallet", "A bag"], "answer": 1, "why": "Minsu says 아니에요 to the book and the bag, and then 지갑이에요." }
+      },
+      "test": [
+        {
+          "q": "Someone asks you 학생이에요? You are an office worker. What do you answer?",
+          "options": ["네, 학생이에요", "아니요, 회사원이 아니에요", "네, 회사원이 아니에요", "아니요, 학생이 아니에요"],
+          "answer": 3,
+          "why": "First 아니요 for \"no\", then 학생이 아니에요, \"I am not a student\"."
+        },
+        {
+          "q": "커피 means coffee. What goes in the gap to say \"It is not coffee\"? 커피__ 아니에요",
+          "options": ["가", "이", "예요"],
+          "answer": 0,
+          "why": "커피 ends in a vowel, so the tag is 가. 이 follows a consonant, and 예요 is never used together with 아니에요."
+        }
+      ],
+      "culture": "아니에요 is also a modest reply when someone thanks you or praises your Korean. Then it means \"not at all\"."
+    },
+    {
+      "slug": "this-that-over-there",
+      "title": "This, that and that one over there",
+      "goal": "Point at things near you, near someone else and far from you both.",
+      "description": "Learn this, that and that over there in Korean: 이, 그 and 저 before a noun, and 이것, 그것 and 저것 on their own, with audio, practice and a quick test.",
+      "intro": "English has two words for pointing: this and that. Korean has three, because it matters where the other person is. Close to you, close to them, or far from you both: once you see that picture, shopping and asking about things gets easy.",
+      "sentence": {
+        "text": "그 연필은 제 연필이에요.",
+        "translation": "That pencil is my pencil.",
+        "parts": [
+          { "t": "그", "means": "that (near you)", "grammar": true, "note": "The pencil is close to the person you talk to. 이 is close to the speaker, 저 is far from both." },
+          { "t": "연필", "means": "pencil", "note": "The pointing word stands in front, with a space: 그 연필." },
+          { "t": "은", "means": "marks the topic", "note": "은, because 연필 ends in a consonant." },
+          { "t": "제", "means": "my", "note": "The polite \"my\". It belongs to 저, I." },
+          { "t": "연필", "means": "pencil" },
+          { "t": "이에요", "means": "is" }
+        ]
+      },
+      "words": ["igeot", "geugeot", "jeogeot", "chaeksang", "gongchaek", "yeonpil", "bolpen", "jiugae"],
+      "grammar": {
+        "title": "이, 그, 저: where is it?",
+        "body": [
+          "Put 이, 그 or 저 in front of the thing, with a space: 이 책, this book. 이 is for what is near you. 그 is for what is near the person you talk to. 저 is for what is far from you both, so you would point at it.",
+          "When you don't name the thing, use 이것, 그것 and 저것. 것 means \"thing\", so 이것 is \"this thing\". When people speak, they shorten them to 이거, 그거 and 저거. You met 이거 in the last lesson.",
+          "그 has a second job. It points at something you have just talked about, even if nobody can see it: 그 사람, that person we mentioned."
+        ],
+        "pattern": "이 / 그 / 저 + thing",
+        "table": {
+          "head": ["Where?", "+ a word", "On its own"],
+          "rows": [["near me", "이 책", "이것 (이거)"], ["near you", "그 책", "그것 (그거)"], ["far from us both", "저 책", "저것 (저거)"]]
+        },
+        "examples": [
+          { "text": "이 볼펜은 제 볼펜이에요.", "translation": "This pen is my pen." },
+          { "text": "그것은 뭐예요?", "translation": "What is that (near you)?" },
+          { "text": "저 사람은 선생님이에요.", "translation": "That person over there is a teacher." }
+        ],
+        "tip": "이 is in your hand, 그 is in their hand, 저 is across the street.",
+        "check": { "q": "Your friend is holding a book. How do you say \"that book\"?", "options": ["이 책", "그 책", "저 책"], "answer": 1, "why": "The book is near your friend, the person you talk to, so it is 그 책." }
+      },
+      "fill": [
+        { "text": "__ 공책은 제 공책이에요.", "translation": "This notebook (in my hand) is my notebook.", "options": ["이", "그", "저"], "answer": 0, "why": "What you hold is near you, so it is 이." },
+        { "text": "__ 사람은 회사원이에요.", "translation": "That person (far from us both) is an office worker.", "options": ["이", "그", "저"], "answer": 2, "why": "Far from you both is 저." },
+        { "text": "그것은 지우개__ 아니에요.", "translation": "That is not an eraser.", "options": ["이", "가", "은"], "answer": 1, "why": "지우개 ends in a vowel, so 가 stands before 아니에요." }
+      ],
+      "build": [
+        { "en": "This pencil is my pencil.", "tiles": ["이", "연필은", "제", "연필이에요."] },
+        { "en": "That person over there is a teacher.", "tiles": ["저", "사람은", "선생님이에요."] },
+        { "en": "That (near you) is not a notebook.", "tiles": ["그것은", "공책이", "아니에요."] }
+      ],
+      "grow": [
+        { "text": "책상이에요.", "translation": "It is a desk.", "note": "Name the thing first." },
+        { "text": "제 책상이에요.", "translation": "It is my desk.", "note": "제, my, goes right before what is yours." },
+        { "text": "이것은 제 책상이에요.", "translation": "This is my desk.", "note": "이것은 says which thing you mean, so it opens the sentence." },
+        {
+          "text": "이것은 제 책상이에요. 저것은 선생님 책상이에요.",
+          "translation": "This is my desk. That one over there is the teacher's desk.",
+          "note": "A second sentence with 저것 for the desk far away. 선생님 책상 is simply \"teacher desk\": the owner stands first."
+        }
+      ],
+      "mistakes": [
+        { "en": "What is this?", "wrong": "이는 뭐예요?", "right": "이것은 뭐예요?", "why": "이 can't stand alone. It needs a word behind it: 이것, this thing, or 이 책, this book." },
+        { "en": "This pen is a present.", "wrong": "볼펜 이는 선물이에요.", "right": "이 볼펜은 선물이에요.", "why": "이 comes before the thing, and 은 comes after it." }
+      ],
+      "dialogue": {
+        "scene": "Sora and Mark sort out what is on the desk after class.",
+        "lines": [
+          { "who": "Sora", "text": "마크 씨, 그 볼펜은 마크 씨 볼펜이에요?", "translation": "Mark, is that pen yours?" },
+          { "who": "Mark", "text": "네, 이 볼펜은 제 볼펜이에요.", "translation": "Yes, this pen is mine." },
+          { "who": "Sora", "text": "이 지우개는요?", "translation": "And this eraser?" },
+          { "who": "Mark", "text": "그 지우개는 제 지우개가 아니에요.", "translation": "That eraser is not mine." },
+          { "who": "Sora", "text": "저 가방은 뭐예요?", "translation": "What is that bag over there?" },
+          { "who": "Mark", "text": "저 가방은 선생님 가방이에요!", "translation": "That bag is the teacher's bag!" }
+        ],
+        "check": {
+          "q": "Why does Mark say 이 볼펜 when Sora says 그 볼펜?",
+          "options": ["They mean two different pens", "The pen is near Mark and not near Sora", "Mark is being less polite"],
+          "answer": 1,
+          "why": "It is one pen. It is near Mark, so for him it is 이. For Sora it is near the other person, so it is 그."
+        }
+      },
+      "test": [
+        { "q": "You point at a mountain far away. Which one do you use?", "options": ["이 산", "그 산", "저 산"], "answer": 2, "why": "It is far from you and from the person next to you, so it is 저." },
+        { "q": "What does 그것 mean?", "options": ["this thing", "that thing near you", "my thing", "what"], "answer": 1, "why": "그 is near the person you talk to and 것 is \"thing\"." }
+      ],
+      "culture": "Pointing at a person with one finger is rude in Korea. Use your open hand instead. And for people, politeness changes the word too: 이분 and 저분 are respectful forms of \"this person\" and \"that person over there\"."
+    },
+    {
+      "slug": "how-korean-sounds",
+      "title": "Why Korean sounds unlike its spelling",
+      "goal": "Hear and say polite phrases the way Koreans really say them.",
+      "description": "Why does Korean sound different from how it is written? Learn the three sound changes behind 감사합니다 and 괜찮아요, with audio, polite phrases and a quick test.",
+      "intro": "You can read every letter, but 감사합니다 doesn't sound the way it looks. That isn't bad luck: blocks change each other a little when they meet, always in the same way. Three small rules explain most of what you hear, and eight polite phrases show them all.",
+      "sentence": {
+        "text": "아니에요, 괜찮아요.",
+        "translation": "No, it's okay.",
+        "parts": [
+          { "t": "아니에요", "means": "not at all", "note": "You know it as \"is not\". On its own, it also waves away a thank you or a sorry." },
+          { "t": "괜찮아요", "means": "it's okay", "grammar": true, "note": "Written with ㅎ, but nobody says it: before a vowel ㅎ goes quiet, and the ㄴ moves over." }
+        ]
+      },
+      "words": ["gomapseumnida", "mianhamnida", "sillyehamnida", "gwaenchanayo", "chukahamnida", "algetseumnida", "majayo", "anieyo"],
+      "grammar": {
+        "title": "Three rules for what you hear",
+        "body": [
+          "Rule 1: a final consonant moves over to a vowel. When the next block starts with the silent ㅇ, the consonant fills that empty place. 맞아요 sounds like 마자요, 이름이 like 이르미.",
+          "Rule 2: ㅂ before ㄴ or ㅁ turns into ㅁ. Your lips are closed for both, and the nose takes over. That is why every phrase with 습니다 or 합니다 ends in \"mnida\". In the same way ㄱ before ㄴ or ㅁ sounds like ㅇ: 한국말 is said \"hangungmal\".",
+          "Rule 3: ㅎ is weak. Before a vowel it disappears, as in 괜찮아요. Next to ㄱ, ㄷ or ㅈ it turns them into the breathy ㅋ, ㅌ, ㅊ. 축하합니다 therefore sounds like 추카함니다.",
+          "You don't have to think about this while you talk. Say the phrases aloud a few times and your mouth finds the easy way by itself."
+        ],
+        "pattern": "final + ㅇ → moves over · ㅂ + ㄴ → ㅁ + ㄴ · ㅎ + vowel → silent",
+        "table": {
+          "head": ["Written", "Sounds like", "Why"],
+          "rows": [["맞아요", "마자요", "ㅈ moves over"], ["고맙습니다", "고맙슴니다", "ㅂ before ㄴ is ㅁ"], ["괜찮아요", "괜차나요", "ㅎ is silent, ㄴ moves over"], ["축하합니다", "추카함니다", "ㄱ and ㅎ make ㅋ"]]
+        },
+        "examples": [
+          { "text": "고맙습니다.", "translation": "Thank you." },
+          { "text": "네, 맞아요.", "translation": "Yes, that's right." },
+          { "text": "축하합니다!", "translation": "Congratulations!" }
+        ],
+        "tip": "Korean mouths are lazy in a clever way: every change makes the word easier to say.",
+        "check": { "q": "Why does 합니다 sound like \"hamnida\"?", "options": ["ㅂ turns into ㅁ before ㄴ", "ㅎ goes quiet", "The spelling is old and wrong"], "answer": 0, "why": "ㅂ before ㄴ becomes ㅁ, so 합 sounds like \"ham\"." }
+      },
+      "fill": [
+        { "text": "미안__.", "translation": "I'm sorry.", "options": ["합니다", "아요", "하세요"], "answer": 0, "why": "미안합니다 is the polite apology. Remember that 합 sounds like \"ham\" here." },
+        { "text": "네, 알겠__.", "translation": "Yes, I understand.", "options": ["합니다", "습니다", "아요"], "answer": 1, "why": "알겠습니다 is one fixed phrase: \"understood\". Its ending is said \"seumnida\"." },
+        { "text": "아니에요, 괜찮__.", "translation": "No, it's okay.", "options": ["아요", "습니까", "예요"], "answer": 0, "why": "괜찮아요 ends in 아요. The ㅎ in the middle is written but not said." }
+      ],
+      "build": [
+        { "en": "Yes, I understand. Thank you.", "tiles": ["네,", "알겠습니다.", "고맙습니다."] },
+        { "en": "Excuse me. Is this a café?", "tiles": ["실례합니다.", "여기가", "카페예요?"] },
+        { "en": "No, that's right.", "tiles": ["아니에요,", "그거", "맞아요."] }
+      ],
+      "grow": [
+        { "text": "괜찮아요.", "translation": "It's okay.", "note": "The one phrase you will use every day. The ㅎ is silent." },
+        { "text": "네, 괜찮아요.", "translation": "Yes, it's okay.", "note": "네 goes in front, as always." },
+        { "text": "네, 괜찮아요. 고맙습니다.", "translation": "Yes, I'm fine. Thank you.", "note": "Listen to the end: 습니다 is said \"seumnida\"." }
+      ],
+      "mistakes": [
+        { "en": "No, thank you. (Someone offers you food.)", "wrong": "아니요!", "right": "아니요, 괜찮아요.", "why": "A bare 아니요 sounds sharp. 괜찮아요 makes the refusal kind." },
+        { "en": "Congratulations!", "wrong": "죽하합니다!", "right": "축하합니다!", "why": "The first letter is the breathy ㅊ. Give it a puff of air: chu-ka-ham-ni-da." }
+      ],
+      "dialogue": {
+        "scene": "Mark bumps into Sora in front of the classroom.",
+        "lines": [
+          { "who": "Mark", "text": "아, 미안합니다! 괜찮아요?", "translation": "Oh, I'm sorry! Are you okay?" },
+          { "who": "Sora", "text": "네, 괜찮아요. 아, 마크 씨! 오늘 생일 맞아요?", "translation": "Yes, I'm fine. Oh, Mark! It's your birthday today, right?" },
+          { "who": "Mark", "text": "네, 맞아요.", "translation": "Yes, that's right." },
+          { "who": "Sora", "text": "축하합니다! 이거 선물이에요.", "translation": "Congratulations! This is a present." },
+          { "who": "Mark", "text": "와, 고맙습니다!", "translation": "Wow, thank you!" },
+          { "who": "Sora", "text": "아니에요.", "translation": "You're welcome." }
+        ],
+        "check": {
+          "q": "What does Sora mean by 아니에요 at the end?",
+          "options": ["The present isn't for Mark", "You're welcome", "It isn't his birthday"],
+          "answer": 1,
+          "why": "After a thank you, 아니에요 means \"it was nothing\", like \"you're welcome\"."
+        }
+      },
+      "story": {
+        "title": "My desk",
+        "lines": [
+          { "text": "안녕하세요. 저는 마크예요.", "translation": "Hello. I'm Mark." },
+          { "text": "저는 미국 사람이에요.", "translation": "I'm American." },
+          { "text": "이것은 제 책상이에요.", "translation": "This is my desk." },
+          { "text": "이 공책은 제 공책이에요.", "translation": "This notebook is my notebook." },
+          { "text": "그런데 이 볼펜은 제 볼펜이 아니에요.", "translation": "But this pen is not my pen." },
+          { "text": "소라 씨 볼펜이에요. 미안합니다, 소라 씨!", "translation": "It's Sora's pen. I'm sorry, Sora!" }
+        ],
+        "check": { "q": "Whose pen is on the desk?", "options": ["Mark's", "Sora's", "The teacher's"], "answer": 1, "why": "Mark says 제 볼펜이 아니에요, not my pen, and then 소라 씨 볼펜이에요." }
+      },
+      "test": [
+        {
+          "q": "Which rule changes the sound of 감사합니다?",
+          "options": ["ㅂ before ㄴ sounds like ㅁ", "ㅎ before a vowel is silent", "ㅊ loses its puff of air"],
+          "answer": 0,
+          "why": "합니다 has ㅂ right before ㄴ, so you hear \"hamnida\"."
+        },
+        { "q": "Someone thanks you. What can you answer?", "options": ["실례합니다", "축하합니다", "아니에요", "미안합니다"], "answer": 2, "why": "아니에요, \"it's nothing\", is the everyday answer to a thank you." }
+      ],
+      "culture": "Koreans have two ways to say thank you politely: 감사합니다 and 고맙습니다. Both are fine with everyone. 감사합니다 is heard more in shops and at work, and 고맙습니다 feels a little warmer."
+    }
+  ]
+}

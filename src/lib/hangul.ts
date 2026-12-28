@@ -53,6 +53,24 @@ export function hasHangul(text: string | null | undefined): boolean {
   return !!text && /[\uac00-\ud7a3]/.test(text);
 }
 
+/** Loose letters put together into blocks: ㅁㅜㄴ → 문. Every block has to start with a consonant, ㅇ included. */
+export function joinLetters(letters: string[]): string {
+  let out = "";
+  for (let i = 0; i < letters.length; ) {
+    const block = MEDIALS.includes(letters[i + 1]) ? compose(letters[i], letters[i + 1]) : null;
+    if (!block) {
+      out += letters[i++];
+      continue;
+    }
+    const last = letters[i + 2];
+    // A consonant with a vowel behind it starts the next block.
+    const closed = last && !MEDIALS.includes(letters[i + 3]) ? compose(letters[i], letters[i + 1], last) : null;
+    out += closed ?? block;
+    i += closed ? 3 : 2;
+  }
+  return out;
+}
+
 // Revised Romanization values for each jamo (initial / final position).
 const RR_INITIAL: Record<string, string> = {
   ㄱ: "g", ㄲ: "kk", ㄴ: "n", ㄷ: "d", ㄸ: "tt", ㄹ: "r", ㅁ: "m", ㅂ: "b", ㅃ: "pp",

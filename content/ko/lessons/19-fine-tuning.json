@@ -1,0 +1,566 @@
+{
+  "slug": "fine-tuning",
+  "title": "Say it with more detail",
+  "goal": "Link ideas the way Korean speakers do.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "while-doing",
+      "title": "Listen while you walk: doing two things",
+      "goal": "Say that one person does two things at the same time.",
+      "description": "Learn to say \"while\" in Korean with (으)면서: listen while you walk, sing while you cook. With a clear table, audio, a funny dialogue and a quick test.",
+      "intro": "You drink coffee and read the news. You walk and listen to music. We do two things at once all day long, and Korean has a neat little ending for it. It looks almost like \"if\", so watch the last block.",
+      "sentence": {
+        "text": "저는 음악을 들으면서 걸어가요.",
+        "translation": "I listen to music while I walk.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "음악", "means": "music" },
+          { "t": "을", "means": "marks what you hear" },
+          { "t": "들으", "means": "to listen", "note": "듣다 changes its ㄷ to ㄹ before a vowel: 듣 + 으 → 들으." },
+          { "t": "면서", "means": "while", "grammar": true, "note": "After a consonant it is 으면서. This half is what goes on in the background." },
+          { "t": "걸어가요", "means": "walk (somewhere)", "note": "The main action comes last, with the ending for the whole sentence." }
+        ]
+      },
+      "words": ["georeogada", "memo", "gita-guitar", "beolda", "jolda", "dongsie", "hwajanghada"],
+      "grammar": {
+        "title": "While doing: (으)면서",
+        "body": [
+          "Add 면서 to a stem that ends in a vowel or ㄹ, and 으면서 after any other consonant. The first half is what goes on in the background, and the main action comes last.",
+          "면서 never shows the time. Only the last verb does: 커피를 마시면서 신문을 읽었어요, \"I read the paper while drinking coffee\".",
+          "One and the same person has to do both things. If two people do two things, use (으)ㄹ 때: 제가 요리할 때 남동생이 청소했어요, \"my brother cleaned while I cooked\".",
+          "Describing words can take it too. Then it means \"both … and …\": 싸면서 맛있어요, \"it's cheap and good at the same time\"."
+        ],
+        "pattern": "background action + (으)면서 + main action",
+        "table": {
+          "head": ["Verb", "Rule", "While …"],
+          "rows": [
+            ["보다", "vowel + 면서", "보면서"],
+            ["일하다", "vowel + 면서", "일하면서"],
+            ["먹다", "consonant + 으면서", "먹으면서"],
+            ["만들다", "ㄹ + 면서", "만들면서"],
+            ["울다", "ㄹ + 면서", "울면서"],
+            ["듣다", "ㄷ changes to ㄹ", "들으면서"],
+            ["걷다", "ㄷ changes to ㄹ", "걸으면서"]
+          ]
+        },
+        "examples": [
+          { "text": "커피를 마시면서 신문을 읽어요.", "translation": "I read the newspaper while drinking coffee." },
+          { "text": "유나 씨는 기타를 치면서 노래를 불렀어요.", "translation": "Yuna sang while playing the guitar." },
+          { "text": "일하면서 한국어를 배우고 있어요.", "translation": "I'm learning Korean while working." }
+        ],
+        "tip": "면 alone is \"if\". With 서 behind it, it is \"while\".",
+        "check": { "q": "How do you say \"I watched TV while eating\"?", "options": ["먹었으면서 텔레비전을 봤어요", "먹으면서 텔레비전을 봤어요", "먹으면 텔레비전을 봤어요"], "answer": 1, "why": "면서 joins the bare stem. The past is only shown once, in 봤어요." }
+      },
+      "fill": [
+        { "text": "전화하__ 메모를 했어요.", "translation": "I took notes while I was on the phone.", "options": ["으면서", "면", "면서"], "answer": 2, "why": "전화하 ends in a vowel, so it takes 면서. 면 would mean \"if\"." },
+        { "text": "지민 씨는 음악을 __ 화장해요.", "translation": "Jimin puts on makeup while listening to music.", "options": ["들으면서", "듣면서", "듣으면서"], "answer": 0, "why": "듣다 changes to 들 before a vowel, so it is 들으면서." },
+        { "text": "마크 씨는 울__ 영화를 봤어요.", "translation": "Mark watched the film crying.", "options": ["으면서", "면", "면서"], "answer": 2, "why": "울다 ends in ㄹ, and ㄹ takes the short 면서." }
+      ],
+      "build": [
+        { "en": "I read a book while drinking coffee.", "tiles": ["커피를", "마시면서", "책을", "읽어요."] },
+        {
+          "en": "Please don't use your phone while driving.",
+          "tiles": ["운전하면서", "휴대폰을", "사용하지", "마세요."],
+          "also": [["휴대폰을", "운전하면서", "사용하지", "마세요."]]
+        },
+        {
+          "en": "Junho earns money while going to school.",
+          "tiles": ["준호 씨는", "학교에", "다니면서", "돈을", "벌어요."],
+          "also": [["학교에", "다니면서", "준호 씨는", "돈을", "벌어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "메모를 해요.", "translation": "I take notes.", "note": "This is the main action, so it will stay at the end." },
+        { "text": "들으면서 메모를 해요.", "translation": "I take notes while listening.", "note": "The background action goes in front, with 으면서." },
+        { "text": "수업을 들으면서 메모를 해요.", "translation": "I take notes while listening to the class.", "note": "수업을 belongs to 들으면서, so it stands right before it." },
+        { "text": "저는 수업을 들으면서 메모를 해요.", "translation": "I take notes while listening to the class.", "note": "저는 opens the sentence, because you do both." },
+        { "text": "저는 수업을 들으면서 메모를 하지만 가끔 졸아요.", "translation": "I take notes while listening to the class, but sometimes I nod off.", "note": "해요 becomes 하지만, and the honest part follows." }
+      ],
+      "mistakes": [
+        { "en": "I ate while watching a film.", "wrong": "영화를 봤으면서 먹었어요.", "right": "영화를 보면서 먹었어요.", "why": "No past in front of 면서. 먹었어요 at the end tells the time for both." },
+        { "en": "My little brother cleaned while I cooked.", "wrong": "제가 요리하면서 남동생이 청소했어요.", "right": "제가 요리할 때 남동생이 청소했어요.", "why": "면서 needs one person who does both. With two people, use (으)ㄹ 때." }
+      ],
+      "dialogue": {
+        "scene": "Hana finds Tom half asleep in a café, with his books and a guitar.",
+        "lines": [
+          { "who": "Hana", "text": "톰 씨, 왜 카페에서 졸고 있어요?", "translation": "Tom, why are you nodding off in a café?" },
+          { "who": "Tom", "text": "아, 하나 씨. 요즘 학교에 다니면서 아르바이트도 해요.", "translation": "Oh, Hana. These days I have a part-time job while going to school." },
+          { "who": "Hana", "text": "힘들지요?", "translation": "That's tough, isn't it?" },
+          { "who": "Tom", "text": "네, 돈을 벌면서 공부하는 것은 쉽지 않아요. 그리고 기타도 배워요.", "translation": "Yes, studying while earning money isn't easy. And I'm learning the guitar, too." },
+          { "who": "Hana", "text": "기타요? 언제 연습해요?", "translation": "The guitar? When do you practice?" },
+          { "who": "Tom", "text": "공부하면서 쳐요. 동시에 하면 시간이 남아요.", "translation": "I play while I study. If I do both at the same time, I have time left over." },
+          { "who": "Hana", "text": "그래서 시험 결과는요?", "translation": "And your exam results?" },
+          { "who": "Tom", "text": "음, 선생님이 기타는 집에 놓고 오라고 하셨어요.", "translation": "Well, the teacher told me to leave the guitar at home." }
+        ],
+        "check": {
+          "q": "Why is Tom so tired?",
+          "options": ["He plays in a band every night", "He studies and works at the same time", "He has had a cold for days"],
+          "answer": 1,
+          "why": "학교에 다니면서 아르바이트도 해요: he goes to school and has a job."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 졸면서 수업을 들었어요 mean?",
+          "options": ["I kept nodding off during the class", "I took a nap after the class", "I missed the class because I overslept"],
+          "answer": 0,
+          "why": "면서 says that both happened at the same time: nodding off and listening."
+        },
+        {
+          "q": "What is wrong with 제가 노래하면서 유나 씨가 기타를 쳤어요?",
+          "options": ["노래하다 can't take 면서", "Two different people do the two things", "It needs 노래했으면서"],
+          "answer": 1,
+          "why": "면서 only works for one person who does both."
+        }
+      ],
+      "culture": "먹방 is short for 먹는 방송, an \"eating broadcast\": somebody eats a big meal while talking to the people who watch. It started online in Korea around 2010, and many viewers have it on while they eat alone."
+    },
+    {
+      "slug": "set-the-scene",
+      "title": "Set the scene: the all-purpose link",
+      "goal": "Give the background first, then make your point.",
+      "description": "Learn 는데 and (으)ㄴ데, the link Korean speakers use most: give the background, then ask, suggest or add a soft \"but\". With a table, audio and practice.",
+      "intro": "Listen to any Korean chat and you hear 는데 in every second sentence. It has no single English word. It tells the listener: this was the background, now comes what I really want to say. Use it, and your Korean stops sounding like a list of facts.",
+      "sentence": {
+        "text": "티셔츠를 샀는데 사이즈가 작아요.",
+        "translation": "I bought a T-shirt, but the size is too small.",
+        "parts": [
+          { "t": "티셔츠", "means": "T-shirt" },
+          { "t": "를", "means": "marks what you bought" },
+          { "t": "샀", "means": "bought", "note": "사다 in the past, without 어요." },
+          { "t": "는데", "means": "and, but, so", "grammar": true, "note": "It says: that was the background, now comes the point." },
+          { "t": "사이즈", "means": "size" },
+          { "t": "가", "means": "marks the subject" },
+          { "t": "작아요", "means": "is small" }
+        ]
+      },
+      "words": ["tisyeocheu", "saijeu", "saero", "saenggida", "geuncheo", "yuhaenghada", "saek", "gyohwanhada"],
+      "grammar": {
+        "title": "Background first: 는데 and (으)ㄴ데",
+        "body": [
+          "The first half sets the scene, the second half is your point: a question, a suggestion, a request or some news. 지금 시장에 가는데 같이 갈래요? is \"I'm going to the market now. Do you want to come?\"",
+          "Often the point is a little surprising, and then English says \"but\". It is a softer \"but\" than 지만, which sets two things directly against each other.",
+          "The form is the one you use before a noun, plus 데. Verbs and 있다, 없다 take 는데. Describing words take ㄴ데 or 은데. Nouns take 인데. Every past form takes 는데.",
+          "You can also stop after it and add 요: 저는 빨간색이 좋은데요, \"well, I like red …\". The listener understands that there is more behind it."
+        ],
+        "pattern": "background + 는데 / (으)ㄴ데 + your point",
+        "table": {
+          "head": ["Word", "What to add", "The background"],
+          "rows": [
+            ["가다", "verb + 는데", "가는데"],
+            ["살다", "ㄹ drops + 는데", "사는데"],
+            ["맛있다", "있다 + 는데", "맛있는데"],
+            ["비싸다", "describing word + ㄴ데", "비싼데"],
+            ["작다", "describing word + 은데", "작은데"],
+            ["춥다", "ㅂ changes: 추운", "추운데"],
+            ["길다", "ㄹ drops: 긴", "긴데"],
+            ["학생이다", "noun + 인데", "학생인데"],
+            ["샀다", "past + 는데", "샀는데"]
+          ]
+        },
+        "examples": [
+          { "text": "집 근처에 카페가 새로 생겼는데 커피가 맛있어요.", "translation": "A new café has opened near my home, and the coffee is good." },
+          { "text": "지금 시장에 가는데 같이 갈래요?", "translation": "I'm going to the market now. Do you want to come?" },
+          { "text": "이 색이 유행하는데 저는 별로 안 좋아해요.", "translation": "This color is in fashion, but I don't like it much." }
+        ],
+        "tip": "You already use it: 그런데, \"but, by the way\", is this ending as a word of its own.",
+        "check": { "q": "비싸다 is a describing word. Which form is right?", "options": ["비싼데", "비싸는데", "비싸은데"], "answer": 0, "why": "The form before a noun is 비싼, so with 데 it is 비싼데." }
+      },
+      "fill": [
+        { "text": "준호 씨는 요리사__ 집에서는 요리를 안 해요.", "translation": "Junho is a cook, but at home he doesn't cook.", "options": ["는데", "은데", "인데"], "answer": 2, "why": "요리사 is a noun, so it takes 인데." },
+        { "text": "밖이 __ 산책할까요?", "translation": "It's warm outside. Shall we take a walk?", "options": ["따뜻한데", "따뜻하는데", "따뜻는데"], "answer": 0, "why": "따뜻하다 is a describing word: 따뜻한 + 데." },
+        { "text": "어제 서점에 __ 문이 닫혀 있었어요.", "translation": "I went to the bookshop yesterday, but it was closed.", "options": ["갔은데", "갔는데", "갔인데"], "answer": 1, "why": "All past forms take 는데." }
+      ],
+      "build": [
+        { "en": "I bought the shoes, but the size is too small.", "tiles": ["구두를", "샀는데", "사이즈가", "작아요."] },
+        { "en": "It's raining. Shall we take a taxi?", "tiles": ["비가", "오는데", "택시를", "탈까요?"] },
+        {
+          "en": "A new restaurant has opened near my home, and it's good.",
+          "tiles": ["집", "근처에", "식당이", "새로", "생겼는데", "맛있어요."],
+          "also": [["집", "근처에", "새로", "식당이", "생겼는데", "맛있어요."], ["식당이", "집", "근처에", "새로", "생겼는데", "맛있어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "비싸요.", "translation": "It's expensive.", "note": "This is the point, so it stays at the end." },
+        { "text": "예쁜데 비싸요.", "translation": "It's pretty, but expensive.", "note": "The background goes in front: 예쁜 + 데." },
+        { "text": "색이 예쁜데 비싸요.", "translation": "The color is pretty, but it's expensive.", "note": "색이 says what is pretty about it." },
+        { "text": "이 티셔츠는 색이 예쁜데 너무 비싸요.", "translation": "This T-shirt has a pretty color, but it's too expensive.", "note": "Start with the thing you talk about. 너무 makes 비싸요 stronger." },
+        {
+          "text": "이 티셔츠는 색이 예쁜데 너무 비싸요. 할인 안 해요?",
+          "translation": "This T-shirt has a pretty color, but it's too expensive. Is there no discount?",
+          "note": "With the scene set, you can ask what you wanted to ask all along."
+        }
+      ],
+      "mistakes": [
+        { "en": "It's cold. Shall we go in?", "wrong": "춥는데 들어갈까요?", "right": "추운데 들어갈까요?", "why": "춥다 is a describing word. Before a noun it is 추운, so it is 추운데." },
+        { "en": "I'm a student, but I have a job, too.", "wrong": "저는 학생는데 일도 해요.", "right": "저는 학생인데 일도 해요.", "why": "After a noun you need 이다, so it is 인데." }
+      ],
+      "dialogue": {
+        "scene": "Sora goes back to a clothes shop with the T-shirt she bought.",
+        "lines": [
+          { "who": "Sora", "text": "안녕하세요. 어제 여기에서 티셔츠를 샀는데 사이즈가 작아요. 교환할 수 있어요?", "translation": "Hello. I bought a T-shirt here yesterday, but the size is too small. Can I exchange it?" },
+          { "who": "Clerk", "text": "네, 교환해 드릴게요. 큰 사이즈는 파란색만 남아 있는데 괜찮으세요?", "translation": "Yes, I'll exchange it for you. In the large size there is only blue left. Is that all right?" },
+          { "who": "Sora", "text": "파란색이요? 저는 빨간색이 좋은데요.", "translation": "Blue? Well, I like red …" },
+          { "who": "Clerk", "text": "요즘 파란색이 유행하는데 한번 입어 보세요.", "translation": "Blue is in fashion these days. Do try it on." },
+          { "who": "Sora", "text": "와, 이 색도 예쁘네요! 그럼 파란색으로 교환해 주세요.", "translation": "Wow, this color is pretty too! Then please change it for the blue one." },
+          { "who": "Clerk", "text": "네. 그런데 손님, 이 구두도 오늘 할인하는데 한번 신어 보세요.", "translation": "Sure. By the way, these shoes are on sale today, too. Do try them on." },
+          { "who": "Sora", "text": "아니요, 저는 교환만 하러 왔는데요!", "translation": "No, I only came to exchange something!" }
+        ],
+        "check": {
+          "q": "Why does Sora go back to the shop?",
+          "options": ["She doesn't like the color", "The T-shirt was too expensive", "The T-shirt is too small"],
+          "answer": 2,
+          "why": "She says 사이즈가 작아요. The red was fine for her."
+        }
+      },
+      "test": [
+        {
+          "q": "What goes in the gap? 지금 노래방에 __ 같이 갈래요? (I'm going there now. Want to come?)",
+          "options": ["간데", "가는데", "갔은데", "가지만"],
+          "answer": 1,
+          "why": "가다 is a verb, so the background is 가는데. Then comes the invitation."
+        },
+        {
+          "q": "In 비가 오는데 집에 있을까요?, what does the first half do?",
+          "options": ["It says what will happen if it rains", "It says when the rain will stop", "It gives the background for the suggestion"],
+          "answer": 2,
+          "why": "는데 only sets the scene. The suggestion 집에 있을까요? is the point."
+        }
+      ],
+      "culture": "Shoe sizes in Korea are given in millimeters: 240, 265 and so on, the length of your foot. Clothes in small shops often come in just one size, called 프리 사이즈, \"free size\"."
+    },
+    {
+      "slug": "even-if",
+      "title": "Even if it's hard",
+      "goal": "Say that something doesn't change the result, whatever happens.",
+      "description": "Say \"even if\" and \"no matter how\" in Korean with 아/어도 and 아무리. See how to build it from the 요 form, with audio, a dialogue, practice and a test.",
+      "intro": "It rains, and you go out anyway. You try hard, and it still doesn't work. For all these stubborn moments Korean uses 아/어도. You know it already from asking for permission, where 앉아도 돼요? really means \"is it okay even if I sit down?\"",
+      "sentence": {
+        "text": "아무리 힘들어도 포기하지 마세요.",
+        "translation": "However hard it is, don't give up.",
+        "parts": [
+          { "t": "아무리", "means": "no matter how", "grammar": true, "note": "It warns the listener that 아/어도 is coming." },
+          { "t": "힘들", "means": "to be hard", "note": "힘들다 without 다." },
+          { "t": "어도", "means": "even if", "grammar": true, "note": "아 or 어 is chosen as in the 요 form, and 도, \"even\", follows." },
+          { "t": "포기하", "means": "to give up" },
+          { "t": "지 마세요", "means": "please don't" }
+        ]
+      },
+      "words": ["amuri", "noryeokada", "silpaehada", "geuraedo", "seonggonghada", "chamda", "hwanaeda", "gyeolguk"],
+      "grammar": {
+        "title": "Even if: 아/어도",
+        "body": [
+          "Take the 요 form, drop 요 and add 도: 가요 → 가도, 먹어요 → 먹어도, 노력해요 → 노력해도. After a noun it is 이어도, or 여도 after a vowel.",
+          "It says that the first half doesn't change the second. It works for things that are true (\"even though\") and for things you only imagine (\"even if\"). The last verb shows the time: 노력해도 안 됐어요, \"I tried hard, but it didn't work\".",
+          "Put 아무리 in front to make it \"no matter how\": 아무리 비싸도, \"no matter how expensive\". 아무리 always needs the 도 later on.",
+          "그래도, \"even so\", is the same idea as a word of its own. It starts a new sentence."
+        ],
+        "pattern": "(아무리) + word + 아/어도",
+        "table": {
+          "head": ["Word", "요 form", "Even if …"],
+          "rows": [["가다", "가요", "가도"], ["먹다", "먹어요", "먹어도"], ["노력하다", "노력해요", "노력해도"], ["바쁘다", "바빠요", "바빠도"], ["춥다", "추워요", "추워도"], ["듣다", "들어요", "들어도"], ["모르다", "몰라요", "몰라도"], ["학생이다", "학생이에요", "학생이어도"]]
+        },
+        "examples": [
+          { "text": "비가 와도 산책해요.", "translation": "I go for a walk even if it rains." },
+          { "text": "아무리 찾아도 열쇠가 없어요.", "translation": "No matter how much I look, the key isn't there." },
+          { "text": "실패해도 괜찮아요.", "translation": "It's okay even if you fail." }
+        ],
+        "tip": "도 means \"also\". 비가 와도: I go when it's sunny, and also when it rains.",
+        "check": { "q": "How do you say \"even if it's expensive\"?", "options": ["비싸도", "비싸아도", "비싸면도"], "answer": 0, "why": "The 요 form is 비싸요. Take away 요 and add 도." }
+      },
+      "fill": [
+        {
+          "text": "약을 __ 머리가 아파요.",
+          "translation": "My head hurts even though I'm taking medicine.",
+          "options": ["먹으면", "먹어서", "먹어도"],
+          "answer": 2,
+          "why": "The medicine doesn't change anything, so it is 도. 먹으면 is \"if I take it\"."
+        },
+        { "text": "__ 바빠도 전화해 주세요.", "translation": "No matter how busy you are, please call.", "options": ["별로", "아무리", "점점"], "answer": 1, "why": "아무리 and 아/어도 are a pair: \"no matter how\"." },
+        {
+          "text": "노력했어요. __ 실패했어요.",
+          "translation": "I tried hard. Even so, I failed.",
+          "options": ["그래도", "그래서", "그럼"],
+          "answer": 0,
+          "why": "The result isn't what you would expect, so it is 그래도. 그래서 would mean \"that's why\"."
+        }
+      ],
+      "build": [
+        { "en": "It's okay even if you fail this time.", "tiles": ["이번에", "실패해도", "괜찮아요."] },
+        { "en": "Even if it rains, I'll go hiking.", "tiles": ["비가", "와도", "등산을", "갈", "거예요."] },
+        { "en": "No matter how tired I am, I study Korean.", "tiles": ["아무리", "피곤해도", "한국어를", "공부해요."] }
+      ],
+      "grow": [
+        { "text": "포기하지 않아요.", "translation": "I don't give up.", "note": "The result stands at the end." },
+        { "text": "힘들어도 포기하지 않아요.", "translation": "I don't give up even if it's hard.", "note": "힘들어요 without 요, plus 도." },
+        { "text": "아무리 힘들어도 포기하지 않아요.", "translation": "I don't give up, no matter how hard it is.", "note": "아무리 goes in front and makes 도 stronger." },
+        { "text": "아무리 힘들어도 꿈을 포기하지 않아요.", "translation": "I don't give up my dream, no matter how hard it is.", "note": "꿈을 stands right before the verb it belongs to." },
+        { "text": "저는 아무리 힘들어도 꿈을 포기하지 않아요.", "translation": "I don't give up my dream, no matter how hard it is.", "note": "저는 opens the sentence and shows that you speak about yourself." }
+      ],
+      "mistakes": [
+        { "en": "I'll go even if it rains.", "wrong": "비가 오도 갈 거예요.", "right": "비가 와도 갈 거예요.", "why": "도 doesn't join the bare stem. Start from the 요 form: 와요 → 와도." },
+        { "en": "No matter how hard I try, it doesn't work.", "wrong": "아무리 노력하면 안 돼요.", "right": "아무리 노력해도 안 돼요.", "why": "아무리 needs 아/어도. With 면 it is a plain \"if\", and the two don't fit together." }
+      ],
+      "dialogue": {
+        "scene": "Junho's favorite baseball team played again last night.",
+        "lines": [
+          { "who": "Yuna", "text": "준호 씨, 어제 야구 봤어요? 누가 이겼어요?", "translation": "Junho, did you watch the baseball yesterday? Who won?" },
+          { "who": "Junho", "text": "우리 팀이 결국 또 졌어요. 벌써 열 번 졌어요.", "translation": "Our team lost again in the end. That's ten times already." },
+          { "who": "Yuna", "text": "그럼 오늘은 안 볼 거지요?", "translation": "So you won't watch today, right?" },
+          { "who": "Junho", "text": "아니요, 아무리 져도 봐요.", "translation": "No, I watch no matter how often they lose." },
+          { "who": "Yuna", "text": "와, 화도 안 내네요!", "translation": "Wow, you don't even get angry!" },
+          { "who": "Junho", "text": "화내도 결과는 안 바뀌어요. 그래서 그냥 참아요.", "translation": "Getting angry doesn't change the result. So I just put up with it." },
+          { "who": "Yuna", "text": "대단하네요. 그래도 내년에는 이길지도 몰라요.", "translation": "That's impressive. Still, they might win next year." },
+          { "who": "Junho", "text": "네, 저는 작년에도 그렇게 말했어요.", "translation": "Yes. I said that last year, too." }
+        ],
+        "check": { "q": "What does Junho do when his team loses?", "options": ["He gets angry", "He keeps watching", "He looks for a new team"], "answer": 1, "why": "아무리 져도 봐요: he watches, no matter how often they lose." }
+      },
+      "test": [
+        { "q": "What goes in the gap? 아무리 비싸__ 사고 싶어요.", "options": ["도", "면", "서", "고"], "answer": 0, "why": "아무리 always goes with 아/어도: \"no matter how expensive it is\"." },
+        {
+          "q": "What does 몰라도 괜찮아요 mean?",
+          "options": ["I don't know if it's okay", "I'm sorry, I don't know", "It's okay if you don't know"],
+          "answer": 2,
+          "why": "모르다 + 아도 is \"even if you don't know\", and 괜찮아요 says that it doesn't matter."
+        }
+      ],
+      "culture": "A Korean proverb says 열 번 찍어 안 넘어가는 나무 없다: there is no tree that doesn't fall when you chop it ten times. People say it to cheer up somebody who wants to give up."
+    },
+    {
+      "slug": "this-or-that",
+      "title": "Read or watch a film: say or",
+      "goal": "Give two choices, for things and for actions.",
+      "description": "Two ways to say \"or\" in Korean: 거나 joins actions, (이)나 joins things. Talk about weekends and days off with examples, audio, a dialogue and a quick test.",
+      "intro": "What do you do on a day off? Read or watch a film, go fishing or take a nap? Korean has two little words for \"or\". One joins actions, the other joins things. English uses the same word for both, so you have to look at what you are joining.",
+      "sentence": {
+        "text": "휴일에는 만화를 읽거나 영화를 봐요.",
+        "translation": "On days off I read comics or watch films.",
+        "parts": [
+          { "t": "휴일", "means": "day off" },
+          { "t": "에는", "means": "on (days off)", "note": "에 for the time, and 는 to set days off apart from other days." },
+          { "t": "만화", "means": "comics" },
+          { "t": "를", "means": "marks what you read" },
+          { "t": "읽", "means": "to read", "note": "읽다 without 다." },
+          { "t": "거나", "means": "or", "grammar": true, "note": "It joins the stem directly. Nothing changes before it." },
+          { "t": "영화", "means": "film" },
+          { "t": "를", "means": "marks what you watch" },
+          { "t": "봐요", "means": "watch" }
+        ]
+      },
+      "words": ["hyuil", "manhwa", "natjam", "naksi", "pyeongil", "geim", "ttoneun", "sopa"],
+      "grammar": {
+        "title": "Or: 거나 for actions, (이)나 for things",
+        "body": [
+          "Between actions or descriptions, put 거나 on the stem of the first one: 읽거나, 자거나. It is the same after a vowel and a consonant, and irregular words keep their shape: 듣거나, 춥거나. The last verb carries the ending for both.",
+          "Between things, use 나 after a vowel and 이나 after a consonant: 커피나 차, 게임이나 만화. A particle comes only once, after the last thing: 버스나 택시로.",
+          "또는 also means \"or\". You find it in writing, on forms and signs.",
+          "Careful with questions. \"Coffee or tea?\", when you want one answer, is two short questions in Korean: 커피 마실래요, 차 마실래요? If you ask 커피나 차 마실래요?, you offer \"something like coffee or tea\"."
+        ],
+        "pattern": "action + 거나 + action · thing + (이)나 + thing",
+        "table": {
+          "head": ["Join", "What to add", "… or …"],
+          "rows": [
+            ["읽다", "거나", "읽거나"],
+            ["자다", "거나", "자거나"],
+            ["듣다", "거나, no change", "듣거나"],
+            ["춥다", "거나, no change", "춥거나"],
+            ["커피", "나 (vowel)", "커피나 차"],
+            ["만화", "나 (vowel)", "만화나 게임"],
+            ["게임", "이나 (consonant)", "게임이나 만화"],
+            ["평일", "이나 (consonant)", "평일이나 휴일"]
+          ]
+        },
+        "examples": [
+          { "text": "주말에는 낚시를 하거나 등산을 가요.", "translation": "At the weekend I go fishing or hiking." },
+          { "text": "저녁에는 빵이나 과일을 먹어요.", "translation": "In the evening I eat bread or fruit." },
+          { "text": "버스나 지하철로 오세요.", "translation": "Please come by bus or subway." }
+        ],
+        "tip": "거나 has more letters, for the word with more action. Things only get a light (이)나.",
+        "check": { "q": "How do you say \"coffee or tea\"?", "options": ["커피나 차", "커피이나 차", "커피하고 차"], "answer": 0, "why": "커피 ends in a vowel, so it takes 나. 하고 would mean \"and\"." }
+      },
+      "fill": [
+        { "text": "소파에서 낮잠을 자__ 만화를 봐요.", "translation": "I take a nap on the sofa or look at comics.", "options": ["나", "거나", "이나"], "answer": 1, "why": "자다 is an action, so \"or\" is 거나." },
+        {
+          "text": "저는 게임__ 만화를 좋아하는 친구를 찾고 있어요.",
+          "translation": "I'm looking for a friend who likes games or comics.",
+          "options": ["나", "거나", "이나"],
+          "answer": 2,
+          "why": "게임 is a thing and ends in a consonant, so it takes 이나."
+        },
+        { "text": "금요일이나 토요일__ 만납시다.", "translation": "Let's meet on Friday or Saturday.", "options": ["나", "에", "거나"], "answer": 1, "why": "The particle for the day comes once, after the last day." }
+      ],
+      "build": [
+        { "en": "On days off I play games or take a nap.", "tiles": ["휴일에는", "게임을", "하거나", "낮잠을", "자요."] },
+        { "en": "Please come by bus or taxi.", "tiles": ["버스나", "택시로", "오세요."] },
+        { "en": "In the evening I read a book or listen to music.", "tiles": ["저녁에는", "책을", "읽거나", "음악을", "들어요."] }
+      ],
+      "grow": [
+        { "text": "영화를 봐요.", "translation": "I watch films.", "note": "One action to start with." },
+        { "text": "만화를 읽거나 영화를 봐요.", "translation": "I read comics or watch films.", "note": "The new action goes in front and gets 거나." },
+        { "text": "소파에서 만화를 읽거나 영화를 봐요.", "translation": "I read comics or watch films on the sofa.", "note": "The place counts for both actions, so it opens the sentence." },
+        { "text": "휴일에는 소파에서 만화를 읽거나 영화를 봐요.", "translation": "On days off I read comics or watch films on the sofa.", "note": "Time before place." }
+      ],
+      "mistakes": [
+        { "en": "I drink coffee or tea.", "wrong": "커피거나 차를 마셔요.", "right": "커피나 차를 마셔요.", "why": "거나 joins actions. Coffee and tea are things, so use 나." },
+        {
+          "en": "Coffee or tea? (You want one answer.)",
+          "wrong": "커피나 차 마실래요?",
+          "right": "커피 마실래요, 차 마실래요?",
+          "why": "With 나 you offer \"a drink of some kind\", and the answer may be just 네. For a real choice, ask twice."
+        }
+      ],
+      "dialogue": {
+        "scene": "Jimin and Mark find out how different their days off are.",
+        "lines": [
+          { "who": "Jimin", "text": "마크 씨는 휴일에 보통 뭐 해요?", "translation": "Mark, what do you usually do on days off?" },
+          { "who": "Mark", "text": "낚시를 하거나 등산을 가요. 지민 씨는요?", "translation": "I go fishing or hiking. How about you, Jimin?" },
+          { "who": "Jimin", "text": "저는 소파에서 낮잠을 자거나 게임을 해요.", "translation": "I take a nap on the sofa or play games." },
+          { "who": "Mark", "text": "밖에 안 나가요?", "translation": "You don't go out?" },
+          { "who": "Jimin", "text": "나가요. 편의점이나 카페에 가요.", "translation": "I do. I go to the convenience store or a café." },
+          { "who": "Mark", "text": "하하. 내일 휴일인데 같이 낚시하러 갈래요? 아주 조용해요.", "translation": "Haha. Tomorrow is a holiday. Do you want to go fishing with me? It's very quiet." },
+          { "who": "Jimin", "text": "조용해요? 그럼 배에서 낮잠을 자도 돼요?", "translation": "Quiet? Then may I take a nap in the boat?" },
+          { "who": "Mark", "text": "네, 낚시는 제가 할게요. 지민 씨는 푹 자세요!", "translation": "Yes, I'll do the fishing. You get a good sleep!" }
+        ],
+        "check": {
+          "q": "What makes fishing sound good to Jimin?",
+          "options": ["Eating fresh fish", "The walk to the water", "A quiet place for a nap"],
+          "answer": 2,
+          "why": "Mark says 조용해요, and Jimin asks straight away about a nap in the boat."
+        }
+      },
+      "test": [
+        { "q": "What goes in the gap? 저는 보통 음악을 __ 책을 읽어요. (listen or read)", "options": ["들거나", "들어나", "듣이나", "듣거나"], "answer": 3, "why": "거나 starts with a consonant, so 듣다 keeps its ㄷ." },
+        { "q": "How do you say \"a pencil or a pen\"?", "options": ["연필나 볼펜", "연필거나 볼펜", "연필이나 볼펜", "연필도 볼펜"], "answer": 2, "why": "연필 is a thing and ends in a consonant: 이나." }
+      ],
+      "culture": "When certain public holidays in Korea fall on a weekend, the next working day is free instead. It is called 대체 공휴일, a \"substitute holiday\", and people look for them as soon as the new calendar is out."
+    },
+    {
+      "slug": "how-long-since",
+      "title": "How long has it been?",
+      "goal": "Say how long ago something began and how long it lasted.",
+      "description": "How long has it been? Learn (으)ㄴ 지 … 됐어요 and 동안 in Korean to say when something began and how long it lasted, with audio, a dialogue and a story.",
+      "intro": "How long have you been learning Korean? You will hear this question from every new friend, so it's good to have an answer ready. English uses one word, \"for\", in many places. Korean asks first: does the time run until now, or is it a stretch with an end?",
+      "sentence": {
+        "text": "한국에 온 지 육 개월 됐어요.",
+        "translation": "It's been six months since I came to Korea.",
+        "parts": [
+          { "t": "한국", "means": "Korea" },
+          { "t": "에", "means": "to" },
+          { "t": "온", "means": "came", "grammar": true, "note": "오다 + ㄴ → 온, the form for a finished action before a noun." },
+          { "t": "지", "means": "since", "grammar": true, "note": "A word of its own here, so it has a space before it." },
+          { "t": "육", "means": "six" },
+          { "t": "개월", "means": "months", "note": "It counts a length of time, with 일, 이, 삼." },
+          { "t": "됐어요", "means": "it has become", "grammar": true, "note": "From 되다. The time has grown to six months." }
+        ]
+      },
+      "words": ["doeda", "dongan", "gaewol", "orae", "hanguk", "yuhaksaeng", "geudongan"],
+      "grammar": {
+        "title": "Since and for: (으)ㄴ 지, 동안",
+        "body": [
+          "To say how much time has passed since something began, put the verb in the (으)ㄴ form, add 지, then the time and 됐어요. You also ask that way: 온 지 얼마나 됐어요?, \"how long has it been since you came?\"",
+          "Months and years count with 일, 이, 삼: 육 개월, 이 년. Hours count with 한, 두, 세: 두 시간. 오래 alone means \"for a long time\": 오래 기다렸어요. Together with 됐어요 it is written as one word: 오래됐어요, \"it's been a long time\".",
+          "동안, \"for, during\", goes behind a length of time and says how long something went on: 육 개월 동안 배웠어요. Behind a verb it is 는 동안, \"while\": 아기가 자는 동안, \"while the baby sleeps\". Here two different people may do the two things.",
+          "Don't mix it up with 는지 in 어디에 있는지 몰라요. That one has no space and closes a question."
+        ],
+        "pattern": "verb + (으)ㄴ 지 + time + 됐어요 · time + 동안",
+        "table": {
+          "head": ["Verb", "Since …", "It's been … since …"],
+          "rows": [["오다", "온 지", "온 지 일 년 됐어요"], ["배우다", "배운 지", "배운 지 삼 개월 됐어요"], ["먹다", "먹은 지", "먹은 지 두 시간 됐어요"], ["살다", "산 지", "산 지 오 년 됐어요"], ["만들다", "만든 지", "만든 지 오래됐어요"], ["듣다", "들은 지", "들은 지 한 시간 됐어요"]]
+        },
+        "examples": [
+          { "text": "한국어를 배운 지 얼마나 됐어요?", "translation": "How long have you been learning Korean?" },
+          { "text": "우리는 결혼한 지 십 년 됐어요.", "translation": "It's been ten years since we got married." },
+          { "text": "방학 동안 매일 수영했어요.", "translation": "I swam every day during the school vacation." }
+        ],
+        "tip": "지 starts a stopwatch that is still running. 동안 is a box of time with a beginning and an end.",
+        "check": {
+          "q": "You started learning Korean three months ago. What do you say?",
+          "options": ["한국어를 배우는 지 삼 개월 됐어요", "한국어를 배운 지 삼 개월 됐어요", "한국어를 배운 동안 삼 개월 됐어요"],
+          "answer": 1,
+          "why": "The start lies behind you, so it is the (으)ㄴ form: 배운 지."
+        }
+      },
+      "fill": [
+        { "text": "여기에 산 __ 오 년 됐어요.", "translation": "I've lived here for five years.", "options": ["지", "동안", "때"], "answer": 0, "why": "The time runs from the start until now, and 됐어요 follows: 산 지." },
+        { "text": "두 시간 __ 기다렸어요.", "translation": "I waited for two hours.", "options": ["지", "동안", "때"], "answer": 1, "why": "The waiting went on for two hours and is over. That is 동안." },
+        { "text": "점심을 __ 지 한 시간 됐어요.", "translation": "It's been an hour since I had lunch.", "options": ["먹은", "먹는", "먹을"], "answer": 0, "why": "The start is a finished action, so it is 먹은." }
+      ],
+      "build": [
+        { "en": "It's been a year since I came here.", "tiles": ["여기에", "온", "지", "일", "년", "됐어요."] },
+        { "en": "How long have you been learning Korean?", "tiles": ["한국어를", "배운", "지", "얼마나", "됐어요?"] },
+        {
+          "en": "I lived in Korea for three years.",
+          "tiles": ["삼", "년", "동안", "한국에서", "살았어요."],
+          "also": [["한국에서", "삼", "년", "동안", "살았어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "오래됐어요.", "translation": "It's been a long time.", "note": "The time stands at the end. 오래 and 됐어요 are written together." },
+        { "text": "산 지 오래됐어요.", "translation": "I've lived here for a long time.", "note": "What began then goes in front: 살다 → 산 지." },
+        { "text": "한국에 산 지 오래됐어요.", "translation": "I've lived in Korea for a long time.", "note": "The place comes before its verb." },
+        { "text": "한국에 산 지 오래됐는데 아직 제주도에 못 가 봤어요.", "translation": "I've lived in Korea for a long time, but I haven't been to Jeju Island yet.", "note": "는데 turns it into the background for something surprising." }
+      ],
+      "mistakes": [
+        { "en": "I've been learning Korean for six months.", "wrong": "한국어를 배우는 지 육 개월 됐어요.", "right": "한국어를 배운 지 육 개월 됐어요.", "why": "You are still learning, but 지 looks at the moment you began. That is past: 배운." },
+        { "en": "I slept for eight hours.", "wrong": "여덟 시간 지 잤어요.", "right": "여덟 시간 동안 잤어요.", "why": "지 can't follow a time. How long something went on is 동안." }
+      ],
+      "dialogue": {
+        "scene": "Sora runs into Tom on the street. They haven't met for ages.",
+        "lines": [
+          { "who": "Sora", "text": "톰 씨! 그동안 잘 지냈어요?", "translation": "Tom! How have you been all this time?" },
+          { "who": "Tom", "text": "네, 잘 지냈어요! 우리가 마지막으로 만난 지 얼마나 됐지요?", "translation": "Yes, I've been well! How long has it been since we last met?" },
+          { "who": "Sora", "text": "일 년 됐어요. 그동안 뭐 했어요?", "translation": "It's been a year. What have you been doing?" },
+          { "who": "Tom", "text": "육 개월 동안 학교에서 한국어를 공부했어요.", "translation": "I studied Korean at a school for six months." },
+          { "who": "Sora", "text": "와, 그래서 한국어를 정말 잘하네요!", "translation": "Wow, that's why your Korean is so good!" },
+          { "who": "Tom", "text": "아니에요. 아직도 어디가 왼쪽이고 어디가 오른쪽인지 자주 잊어버려요.", "translation": "Not at all. I still often forget which is left and which is right." },
+          { "who": "Sora", "text": "하하. 그런데 지금 어디에 가요?", "translation": "Haha. So where are you going now?" },
+          { "who": "Tom", "text": "식당에요. 식당을 찾기 시작한 지 한 시간 됐어요.", "translation": "To a restaurant. It's been an hour since I started looking for it." }
+        ],
+        "check": {
+          "q": "How long has it been since Sora and Tom last met?",
+          "options": ["Six months", "An hour", "A year"],
+          "answer": 2,
+          "why": "Sora says 일 년 됐어요. Six months is how long Tom studied, and an hour is how long he has been looking."
+        }
+      },
+      "story": {
+        "title": "The café near my home",
+        "lines": [
+          { "text": "저는 유학생이에요. 한국에 온 지 일 년 됐어요.", "translation": "I'm an international student. It's been a year since I came to Korea." },
+          { "text": "처음에는 친구가 없어서 심심했어요.", "translation": "At first I was bored, because I had no friends." },
+          { "text": "휴일에는 방에서 만화를 보거나 낮잠을 잤어요.", "translation": "On days off I looked at comics or took naps in my room." },
+          { "text": "그런데 집 근처에 작은 카페가 새로 생겼어요.", "translation": "But then a small new café opened near my home." },
+          { "text": "저는 매일 거기에서 커피를 마시면서 숙제를 했어요.", "translation": "Every day I did my homework there while drinking coffee." },
+          { "text": "카페 주인이 저한테 어디에서 왔냐고 물었어요.", "translation": "The owner of the café asked me where I came from." },
+          { "text": "한국어로 대답했는데 실수를 많이 했어요.", "translation": "I answered in Korean, but I made a lot of mistakes." },
+          { "text": "그래도 주인은 천천히 말해 주고 많이 도와줬어요.", "translation": "Even so, the owner spoke slowly for me and helped me a lot." },
+          { "text": "육 개월 동안 그 카페에서 한국어를 배웠어요.", "translation": "For six months I learned Korean in that café." },
+          { "text": "지금은 제가 거기에서 아르바이트를 해요!", "translation": "Now I have a part-time job there!" }
+        ],
+        "check": {
+          "q": "How did the storyteller learn Korean?",
+          "options": ["By talking with the café owner", "In an evening class", "From comics at home"],
+          "answer": 0,
+          "why": "The owner asked questions, spoke slowly and helped. 그 카페에서 한국어를 배웠어요."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 부산에서 일 년 동안 살았어요 mean?",
+          "options": ["I moved to Busan a year ago and still live there", "I lived in Busan for a year", "I will live in Busan for a year"],
+          "answer": 1,
+          "why": "동안 is a stretch of time, and 살았어요 shows that it is over. If you still live there, say 산 지 일 년 됐어요."
+        },
+        {
+          "q": "How do you ask \"How long has it been since you came?\"",
+          "options": ["오는지 얼마나 됐어요?", "온 동안 얼마나 됐어요?", "올 지 얼마나 됐어요?", "온 지 얼마나 됐어요?"],
+          "answer": 3,
+          "why": "The coming is done, so it is 온, then a space and 지."
+        }
+      ],
+      "culture": "Many Korean couples count the days they are together, not only the years. 사귄 지 백 일 됐어요, \"we've been together for 100 days\", is a reason for a small present or a nice dinner."
+    }
+  ]
+}

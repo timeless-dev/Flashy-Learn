@@ -2,10 +2,11 @@
 
 import { ArrowRight, Layers, RotateCcw } from "lucide-react";
 import Link from "next/link";
+import { builtText } from "@/lib/lessons/exercises";
 import { passMark } from "@/lib/lessons/results";
 import { spokenTerm } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
-import { formatDuration, pluralize, scopeQuery } from "@/lib/utils";
+import { cn, formatDuration, pluralize, scopeQuery } from "@/lib/utils";
 import { AudioButton } from "../audio-button";
 import { useLanguage } from "../language-context";
 import { LearnedNote } from "../quiz/quiz-results";
@@ -39,7 +40,7 @@ export function LessonResults({
   const wrong = answers.filter((a) => !a.correct);
   const missed = wrong.map((a) => (a.exercise.kind === "choice" ? a.exercise.card : undefined)).filter((c): c is Card => !!c);
   const notes = wrong.flatMap(({ exercise: e }): { q: string; a: string; why?: string }[] =>
-    e.kind === "build" ? [{ q: e.build.en, a: e.build.tiles.join(lang === "ja" || lang === "zh" ? "" : " ")}] : e.type === "written" ? [{ q: e.q!, a: e.options[e.answer].text, why: e.why }] : [],
+    e.kind === "build" ? [{ q: e.build.en, a: builtText(e.build, e.build.tiles, lang) }] : e.type === "written" ? [{ q: e.q!, a: e.options[e.answer].text, why: e.why }] : [],
   );
   const study = `/${lang}/study${scopeQuery({ ids: missed.map((c) => c.id), lesson: lesson?.slug })}`;
 
@@ -93,8 +94,8 @@ export function LessonResults({
 
       <div className="mt-8 grid gap-2">
         {passed && next && (
-          <Link href={`/${lang}/lessons/${next.slug}/start`} className={buttonVariants({ size: "xl" })}>
-            <span className="truncate">Next: {next.title}</span> <ArrowRight className="size-4 shrink-0" />
+          <Link href={`/${lang}/lessons/${next.slug}/start`} className={cn(buttonVariants({ size: "xl" }), "h-auto min-h-14 min-w-0 whitespace-normal py-3 text-left")}>
+            <span className="min-w-0">Next: {next.title}</span> <ArrowRight className="size-4 shrink-0" />
           </Link>
         )}
         {missed.length > 0 && (

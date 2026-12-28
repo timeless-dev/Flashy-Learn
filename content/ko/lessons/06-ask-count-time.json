@@ -1,0 +1,523 @@
+{
+  "slug": "ask-count-time",
+  "title": "Questions, counting and time",
+  "goal": "Ask real questions and make a plan with a day, a time and a date.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "say-what-you-dont-do",
+      "title": "Say what you don't do",
+      "goal": "Say that you don't do something, and ask others what they don't do.",
+      "description": "Learn how to say you don't do something in Korean with one tiny word, 안. See where it goes, why 운동 안 해요 splits in two, and practise with audio.",
+      "intro": "So far you can say what you do. Now you need the other half: I don't eat meat, I don't cook, I'm not sleeping. Korean does it with one tiny word, 안, and the only thing you have to learn is where to put it.",
+      "sentence": {
+        "text": "저는 고기를 안 먹어요.",
+        "translation": "I don't eat meat.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "고기", "means": "meat" },
+          { "t": "를", "means": "marks what you eat", "note": "The thing you eat keeps its tag, also when you don't eat it." },
+          { "t": "안", "means": "not, don't", "grammar": true, "note": "One small word right before the verb, with a space on both sides." },
+          { "t": "먹어요", "means": "eat", "note": "The verb stays exactly as it was." }
+        ]
+      },
+      "words": ["jada", "sada", "undonghada", "ikda", "sul", "sinmun", "cheongsohada", "yorihada"],
+      "grammar": {
+        "title": "Not doing it: 안 before the verb",
+        "body": [
+          "Put 안 right before the verb and the sentence turns negative. 먹어요 is \"I eat\", 안 먹어요 is \"I don't eat\". It also covers \"doesn't\" and \"am not …ing\": 안 자요 can mean \"I don't sleep\", \"she doesn't sleep\" or \"I'm not sleeping\".",
+          "Many verbs are a noun plus 하다: 운동하다 is literally \"to do exercise\". There the real verb is only 하다, so 안 goes into the middle: 운동 안 해요, 청소 안 해요, 요리 안 해요.",
+          "있어요 and 이에요 don't use 안, because they have opposites of their own. 있어요 becomes 없어요, and 이에요 or 예요 becomes 아니에요."
+        ],
+        "pattern": "안 + verb / noun + 안 + 해요",
+        "table": {
+          "head": ["Dictionary form", "I do", "I don't"],
+          "rows": [["자다", "자요", "안 자요"], ["사다", "사요", "안 사요"], ["읽다", "읽어요", "안 읽어요"], ["오다", "와요", "안 와요"], ["운동하다", "운동해요", "운동 안 해요"], ["요리하다", "요리해요", "요리 안 해요"], ["있다", "있어요", "없어요"]]
+        },
+        "examples": [
+          { "text": "아빠는 신문을 안 읽어요.", "translation": "Dad doesn't read the newspaper." },
+          { "text": "고양이가 지금 안 자요.", "translation": "The cat isn't sleeping now." },
+          { "text": "언니는 청소 안 해요.", "translation": "My older sister doesn't clean." }
+        ],
+        "tip": "안 holds on to the verb like a magnet. With 운동하다 the verb is 하다, so that is where the magnet sticks.",
+        "check": { "q": "How do you say \"I don't clean\"?", "options": ["안 청소해요", "청소 안 해요", "청소해요 안"], "answer": 1, "why": "청소하다 is 청소 plus 하다. 안 goes right before the verb part: 청소 안 해요." }
+      },
+      "fill": [
+        { "text": "저는 술을 __ 사요.", "translation": "I don't buy alcohol.", "options": ["아니요", "없어요", "안"], "answer": 2, "why": "안 is the word that turns a verb negative. 아니요 is only the answer \"no\"." },
+        { "text": "지금 운동 __.", "translation": "I'm not working out now.", "options": ["안 해요", "해요 안", "안 하다"], "answer": 0, "why": "안 stands before 해요. 하다 is the dictionary form and can't end a polite sentence." },
+        { "text": "우리 집에 개가 __.", "translation": "We don't have a dog at home.", "options": ["안 있어요", "없어요", "아니에요"], "answer": 1, "why": "있어요 has its own opposite, 없어요. 아니에요 would mean \"is not\"." }
+      ],
+      "build": [
+        { "en": "No, I'm not sleeping now.", "tiles": ["아니요,", "지금", "안", "자요."] },
+        { "en": "My mom's friend doesn't cook.", "tiles": ["어머니", "친구는", "요리", "안", "해요."] },
+        {
+          "en": "I don't buy the newspaper.",
+          "tiles": ["저는", "신문을", "안", "사요."],
+          "also": [["신문을", "저는", "안", "사요."]]
+        }
+      ],
+      "grow": [
+        { "text": "읽어요.", "translation": "I read.", "note": "Start with the verb. It will stay at the end." },
+        { "text": "안 읽어요.", "translation": "I don't read.", "note": "안 goes right before the verb." },
+        { "text": "책을 안 읽어요.", "translation": "I don't read books.", "note": "What you don't read comes in front of 안, with its tag 을." },
+        { "text": "집에서 책을 안 읽어요.", "translation": "I don't read books at home.", "note": "The place comes before the thing, with 에서 because reading is an activity." },
+        { "text": "저는 보통 집에서 책을 안 읽어요.", "translation": "I usually don't read books at home.", "note": "Who and how often go to the front. 안 still hasn't let go of 읽어요." }
+      ],
+      "mistakes": [
+        { "en": "I don't study.", "wrong": "안 공부해요.", "right": "공부 안 해요.", "why": "공부하다 is \"to do study\". 안 goes before the doing part, 해요." },
+        { "en": "I am not a student.", "wrong": "저는 학생 안 이에요.", "right": "저는 학생이 아니에요.", "why": "안 goes with verbs, not with nouns. For \"am not\" plus a noun, use 이/가 아니에요." }
+      ],
+      "dialogue": {
+        "scene": "Yuna calls Tom in the evening.",
+        "lines": [
+          { "who": "Yuna", "text": "톰 씨, 지금 뭐 해요? 운동해요?", "translation": "Tom, what are you doing now? Are you working out?" },
+          { "who": "Tom", "text": "아니요, 운동 안 해요. 책을 읽어요.", "translation": "No, I'm not working out. I'm reading a book." },
+          { "who": "Yuna", "text": "뭐 읽어요?", "translation": "What are you reading?" },
+          { "who": "Tom", "text": "요리책을 읽어요.", "translation": "I'm reading a cookbook." },
+          { "who": "Yuna", "text": "와! 매일 집에서 요리해요?", "translation": "Wow! Do you cook at home every day?" },
+          { "who": "Tom", "text": "아니요, 요리 안 해요. 매일 김밥을 사요.", "translation": "No, I don't cook. I buy gimbap every day." }
+        ],
+        "check": {
+          "q": "What is odd about Tom's book?",
+          "options": ["Tom reads about cooking but doesn't cook", "Tom doesn't like to read cookbooks at all", "Tom wants to give the book to Yuna"],
+          "answer": 0,
+          "why": "Tom reads a 요리책, a cookbook, and then says 요리 안 해요."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"I don't sleep at the office\"?", "options": ["안 회사에서 자요", "회사에서 자요 안", "회사에서 안 자요", "회사에서 없어요"], "answer": 2, "why": "The place comes first, then 안 right before the verb." },
+        { "q": "Which sentence has a mistake?", "options": ["술을 안 사요", "신문을 안 읽어요", "저는 안 운동해요", "시계가 없어요"], "answer": 2, "why": "운동하다 is 운동 plus 하다, so it splits: 운동 안 해요." }
+      ],
+      "culture": "When Koreans drink together, they fill each other's glasses and not their own. If you don't drink, say 저는 술 안 마셔요, \"I don't drink alcohol\", and ask for a soft drink. You can still join every toast with it."
+    },
+    {
+      "slug": "question-words",
+      "title": "Who, when, why, how: ask in Korean",
+      "goal": "Ask who, when, why, how and which, and put the question word in the right place.",
+      "description": "Ask who, when, why, how and which in Korean. Learn where question words go, why who has two forms, and how 무슨 and 어느 differ, with audio and a quiz.",
+      "intro": "You can already ask what and where. With six more small words you can ask almost anything: who, when, why, how, what kind and which. Good news: you don't have to turn the sentence around as you do in English.",
+      "sentence": {
+        "text": "마크 씨는 언제 신문을 읽어요?",
+        "translation": "When do you read the newspaper, Mark?",
+        "parts": [
+          { "t": "마크 씨", "means": "Mark", "note": "Koreans often use the name instead of \"you\"." },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "언제", "means": "when", "grammar": true, "note": "It stands where the answer will stand. Swap it for 매일 and you have the answer." },
+          { "t": "신문", "means": "newspaper" },
+          { "t": "을", "means": "marks what is read" },
+          { "t": "읽어요", "means": "read", "note": "The verb is last, also in a question. Your voice rises." }
+        ]
+      },
+      "words": ["nugu", "eonje", "wae", "museun", "eoneu", "eotteoke", "chatda", "malhada"],
+      "grammar": {
+        "title": "Question words stay where the answer goes",
+        "body": [
+          "English moves the question word to the front: \"Where are you going?\" Korean leaves it in the place of the answer. 카페에 가요 is \"I'm going to a café\", so the question is 어디에 가요? Only one word changes.",
+          "누구 means who. When this person does something, you would expect 누구 plus 가, but that has shrunk to 누가: 누가 와요? \"Who is coming?\" In other places it stays 누구: 누구를 찾아요? \"Who are you looking for?\" 누구예요? \"Who is it?\"",
+          "무슨 and 어느 can't stand alone. They need a noun behind them, just like 이 and 그. 무슨 asks what kind of thing it is: 무슨 책이에요? 어느 asks you to pick one out of several: 어느 나라 사람이에요?"
+        ],
+        "pattern": "statement with the answer → same sentence with the question word",
+        "table": {
+          "head": ["Word", "It asks", "Example"],
+          "rows": [
+            ["누구", "who", "누구예요?"],
+            ["누가", "who (does it)", "누가 와요?"],
+            ["언제", "when", "언제 가요?"],
+            ["어디", "where", "어디에 있어요?"],
+            ["뭐", "what", "뭐 해요?"],
+            ["왜", "why", "왜 안 먹어요?"],
+            ["어떻게", "how", "학교에 어떻게 가요?"],
+            ["무슨 + noun", "what kind of", "무슨 영화를 봐요?"],
+            ["어느 + noun", "which one", "어느 가방이에요?"]
+          ]
+        },
+        "examples": [
+          { "text": "언제 집에 와요?", "translation": "When are you coming home?" },
+          { "text": "누가 커피를 사요?", "translation": "Who is buying the coffee?" },
+          { "text": "어느 나라 사람이에요?", "translation": "Which country are you from?" }
+        ],
+        "tip": "Think of the answer first, then swap one word. 학교에 가요 → 어디에 가요?",
+        "check": { "q": "Your friend is expecting a guest. How do you ask \"Who is coming?\"", "options": ["누구가 와요?", "누구를 와요?", "누가 와요?"], "answer": 2, "why": "누구 and 가 melt into 누가 when the person does something." }
+      },
+      "fill": [
+        { "text": "보통 __ 책을 읽어요?", "translation": "What kind of books do you usually read?", "options": ["뭐", "무슨", "왜"], "answer": 1, "why": "A noun follows, so you need 무슨. 뭐 stands on its own: 뭐 읽어요?" },
+        { "text": "__ 말해요?", "translation": "Who is speaking?", "options": ["누가", "누구가", "누구를"], "answer": 0, "why": "The person does the speaking, so it is 누가, the short form of 누구 and 가." },
+        { "text": "휴대폰을 __ 찾아요?", "translation": "Why are you looking for the phone?", "options": ["언제", "어떻게", "왜"], "answer": 2, "why": "왜 asks for the reason. 언제 asks when, 어떻게 asks how." }
+      ],
+      "build": [
+        {
+          "en": "Who is looking for the teacher?",
+          "tiles": ["누가", "선생님을", "찾아요?"],
+          "also": [["선생님을", "누가", "찾아요?"]]
+        },
+        { "en": "What country is the teacher from?", "tiles": ["선생님은", "어느", "나라", "사람이에요?"] },
+        {
+          "en": "Why aren't you eating the bread?",
+          "tiles": ["왜", "빵을", "안", "먹어요?"],
+          "also": [["빵을", "왜", "안", "먹어요?"]]
+        }
+      ],
+      "grow": [
+        { "text": "가요?", "translation": "Are you going?", "note": "One verb and a rising voice make a question." },
+        { "text": "어떻게 가요?", "translation": "How do you go?", "note": "어떻게 goes before the verb, where the answer would be." },
+        { "text": "학교에 어떻게 가요?", "translation": "How do you get to school?", "note": "The place comes in front, with 에 for \"to\"." },
+        { "text": "유나 씨는 학교에 어떻게 가요?", "translation": "How do you get to school, Yuna?", "note": "The person opens the sentence. In English \"how\" is first, here it waits." },
+        { "text": "유나 씨는 매일 학교에 어떻게 가요?", "translation": "How do you get to school every day, Yuna?", "note": "매일 tells how often and goes near the front." }
+      ],
+      "mistakes": [
+        { "en": "What book is it?", "wrong": "뭐 책이에요?", "right": "무슨 책이에요?", "why": "뭐 can't stand in front of a noun. Before 책 you need 무슨." },
+        { "en": "Who is cooking?", "wrong": "누구가 요리해요?", "right": "누가 요리해요?", "why": "누구 and 가 always melt into 누가." }
+      ],
+      "dialogue": {
+        "scene": "Junho and Hana are in a café. Hana looks under the table.",
+        "lines": [
+          { "who": "Junho", "text": "하나 씨, 뭐 찾아요?", "translation": "Hana, what are you looking for?" },
+          { "who": "Hana", "text": "제 지갑을 찾아요.", "translation": "I'm looking for my wallet." },
+          { "who": "Junho", "text": "보통 어느 가방에 있어요?", "translation": "Which bag is it usually in?" },
+          { "who": "Hana", "text": "이 가방에 있어요. 그런데 지금은 없어요!", "translation": "It's in this bag. But it isn't there now!" },
+          { "who": "Junho", "text": "그럼 누가 커피를 사요?", "translation": "Then who is buying the coffee?" },
+          { "who": "Hana", "text": "준호 씨, 그거 뭐예요? 제 지갑 아니에요?", "translation": "Junho, what's that? Isn't that my wallet?" },
+          { "who": "Junho", "text": "아, 네. 여기 있어요!", "translation": "Oh, yes. Here it is!" }
+        ],
+        "check": { "q": "Where is the wallet?", "options": ["In Hana's bag", "At home", "With Junho"], "answer": 2, "why": "Hana sees it and asks 제 지갑 아니에요? Junho gives it back with 여기 있어요." }
+      },
+      "test": [
+        { "q": "You want to know the reason. Which question do you ask?", "options": ["왜 안 와요?", "언제 와요?", "누가 와요?"], "answer": 0, "why": "왜 is why. 언제 asks for the time and 누가 for the person." },
+        {
+          "q": "There are three bags on the table. You ask which one is Mark's.",
+          "options": ["뭐 가방이 마크 씨 가방이에요?", "누가 마크 씨 가방이에요?", "왜 마크 씨 가방이에요?", "어느 가방이 마크 씨 가방이에요?"],
+          "answer": 3,
+          "why": "You pick one out of several, so it is 어느. 뭐 can't stand in front of a noun."
+        }
+      ],
+      "culture": "A neighbour in the elevator may ask you 어디 가요?, \"Where are you going?\" It's mostly a friendly hello, not curiosity. A short answer such as \"to the shop\" is plenty, and you can ask the same back."
+    },
+    {
+      "slug": "count-people-and-things",
+      "title": "Count people and things",
+      "goal": "Count friends, cats and cups, and say how old someone is.",
+      "description": "Count people, animals and cups in Korean. Learn the native numbers 1 to 20, the short forms 한, 두, 세, 네 and the most useful counting words, with audio.",
+      "intro": "You know the numbers for prices and phone numbers. To count people, cats, cups and years of age, Koreans use the other set, and they add a small counting word after the number. You have already done it with apples: 사과 두 개.",
+      "sentence": {
+        "text": "친구 세 명이 와요.",
+        "translation": "Three friends are coming.",
+        "parts": [
+          { "t": "친구", "means": "friend", "note": "No plural needed: the number says there are more." },
+          { "t": "세", "means": "three", "grammar": true, "note": "Short for 셋. It loses its end in front of a counting word." },
+          { "t": "명", "means": "counts people", "grammar": true, "note": "Like \"persons\" in \"three persons\"." },
+          { "t": "이", "means": "marks who is coming", "note": "The tag goes after the whole group of words." },
+          { "t": "와요", "means": "come", "note": "오 + 아요 → 와요." }
+        ]
+      },
+      "words": ["set", "net-four", "myeong", "sal", "daseot", "yeoseot", "ilgop", "yeodeol", "ahop", "yeol"],
+      "grammar": {
+        "title": "Thing, number, counting word",
+        "body": [
+          "Korean counts the way English counts paper: not \"three papers\" but \"three sheets of paper\". Every kind of thing has its counting word: 명 for people, 마리 for animals, 잔 for cups and glasses, 살 for years of age, and 개 for most other things.",
+          "The order is turned around compared with English. First the thing, then the number, then the counting word: 고양이 두 마리, \"two cats\".",
+          "Before a counting word, five numbers get shorter: 하나, 둘, 셋, 넷 become 한, 두, 세, 네, and 스물 (twenty) becomes 스무. All the others stay as they are: 다섯 명, 열 살.",
+          "After ten you put the numbers together: 열 and 하나 make 열하나, eleven. The ending gets shorter here too: 열한 명, 열두 살."
+        ],
+        "pattern": "thing + number + 명 / 마리 / 잔 / 살 / 개",
+        "table": {
+          "head": ["Number", "Alone", "With a counting word", "Meaning"],
+          "rows": [
+            ["1", "하나", "한 명", "one person"],
+            ["2", "둘", "두 마리", "two animals"],
+            ["3", "셋", "세 잔", "three cups"],
+            ["4", "넷", "네 살", "four years old"],
+            ["5", "다섯", "다섯 명", "five people"],
+            ["6", "여섯", "여섯 개", "six things"],
+            ["7", "일곱", "일곱 살", "seven years old"],
+            ["8", "여덟", "여덟 명", "eight people"],
+            ["9", "아홉", "아홉 개", "nine things"],
+            ["10", "열", "열 명", "ten people"],
+            ["11", "열하나", "열한 살", "eleven years old"],
+            ["20", "스물", "스무 살", "twenty years old"]
+          ]
+        },
+        "examples": [
+          { "text": "커피 세 잔 주세요.", "translation": "Three coffees, please." },
+          { "text": "고양이 두 마리가 있어요.", "translation": "I have two cats." },
+          { "text": "저는 스무 살이에요.", "translation": "I am twenty years old." }
+        ],
+        "tip": "The first four numbers lose their tail before a counting word: 하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네.",
+        "check": { "q": "How do you say \"four students\"?", "options": ["학생 넷 명", "네 명 학생", "학생 네 명"], "answer": 2, "why": "First the thing, then the number, then the counting word. 넷 becomes 네 before 명." }
+      },
+      "fill": [
+        { "text": "제 여동생은 __ 살이에요.", "translation": "My younger sister is eight years old.", "options": ["팔", "여덟", "열여덟"], "answer": 1, "why": "Age with 살 takes native numbers: 여덟. 열여덟 would be eighteen." },
+        { "text": "물 __ 잔 주세요.", "translation": "Two glasses of water, please.", "options": ["두", "둘", "이"], "answer": 0, "why": "잔 is a counting word, so 둘 gets shorter: 두 잔." },
+        { "text": "집에 개가 세 __ 있어요.", "translation": "There are three dogs at home.", "options": ["명", "잔", "마리"], "answer": 2, "why": "Animals are counted with 마리. 명 is only for people." }
+      ],
+      "build": [
+        { "en": "Four coffees, please.", "tiles": ["커피", "네", "잔", "주세요."] },
+        { "en": "I have two younger brothers.", "tiles": ["저는", "남동생이", "두", "명", "있어요."] },
+        {
+          "en": "There are five cats at Grandma's house.",
+          "tiles": ["할머니", "집에", "고양이가", "다섯", "마리", "있어요."],
+          "also": [["고양이가", "할머니", "집에", "다섯", "마리", "있어요."], ["고양이가", "다섯", "마리", "할머니", "집에", "있어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "친구가 와요.", "translation": "A friend is coming.", "note": "The person who comes takes 가." },
+        { "text": "친구 세 명이 와요.", "translation": "Three friends are coming.", "note": "The number and 명 follow the noun. The tag moves behind them and becomes 이." },
+        { "text": "친구 세 명이 집에 와요.", "translation": "Three friends are coming to my home.", "note": "The place where they come takes 에." },
+        { "text": "친구 세 명하고 개 한 마리가 집에 와요.", "translation": "Three friends and a dog are coming to my home.", "note": "하고 adds one more guest. The dog gets its own counting word." }
+      ],
+      "mistakes": [
+        { "en": "three people", "wrong": "셋 명", "right": "세 명", "why": "Before a counting word 셋 becomes 세. The long form is for counting without one." },
+        { "en": "I am twenty years old.", "wrong": "저는 이십 살이에요.", "right": "저는 스무 살이에요.", "why": "살 goes with native numbers. Twenty is 스물, and before 살 it is 스무." }
+      ],
+      "dialogue": {
+        "scene": "Mark looks at a family picture on Hana's wall.",
+        "lines": [
+          { "who": "Mark", "text": "와, 하나 씨 가족은 열 명이에요?", "translation": "Wow, are there ten people in your family, Hana?" },
+          { "who": "Hana", "text": "네. 할아버지, 할머니, 부모님, 오빠 네 명, 여동생, 저예요.", "translation": "Yes. Grandfather, Grandmother, my parents, four older brothers, my younger sister and me." },
+          { "who": "Mark", "text": "여동생은 학생이에요?", "translation": "Is your younger sister a student?" },
+          { "who": "Hana", "text": "아니요, 다섯 살이에요.", "translation": "No, she's five years old." },
+          { "who": "Mark", "text": "이 고양이도 가족이에요?", "translation": "Is this cat family too?" },
+          { "who": "Hana", "text": "네! 그럼 우리는 열한 명이에요.", "translation": "Yes! Then there are eleven of us." }
+        ],
+        "check": { "q": "How many older brothers does Hana have?", "options": ["Four", "Five", "Ten"], "answer": 0, "why": "Hana says 오빠 네 명, four older brothers. 다섯 살 is the age of the sister." }
+      },
+      "test": [
+        {
+          "q": "You are four people in a restaurant. How do you ask for four glasses of water?",
+          "options": ["물 넷 잔 주세요", "물 네 명 주세요", "네 물 잔 주세요", "물 네 잔 주세요"],
+          "answer": 3,
+          "why": "Thing, number, counting word: 물 네 잔. 명 would count people."
+        },
+        { "q": "How do you say \"twelve people\"?", "options": ["열둘 명", "열두 명", "두열 명"], "answer": 1, "why": "Ten comes first, then two, and 둘 becomes 두 before 명." }
+      ],
+      "culture": "Koreans used to be one year old at birth and everyone got a year older on New Year's Day. Since June 2023 the law counts age as in most other countries, from birthday to birthday. In daily life you still meet people who give you both numbers."
+    },
+    {
+      "slug": "days-and-time",
+      "title": "Days and time: make plans in Korean",
+      "goal": "Tell the time and agree on a day and an hour to meet.",
+      "description": "Tell the time in Korean and arrange to meet someone. Learn how 시 and 분 work with the two number sets, and when a time word needs 에 and when not.",
+      "intro": "To make plans you need a day, an hour and one small tag, 에. The clock brings back both number sets from the prices lesson: one for the hours, the other for the minutes. At the end you can agree on a time to meet.",
+      "sentence": {
+        "text": "토요일 두 시에 만나요.",
+        "translation": "Let's meet on Saturday at two.",
+        "parts": [
+          { "t": "토요일", "means": "Saturday" },
+          { "t": "두", "means": "two", "note": "The hour takes a native number, in its short form." },
+          { "t": "시", "means": "o'clock" },
+          { "t": "에", "means": "on, at", "grammar": true, "note": "One 에 for the whole time, at the very end." },
+          { "t": "만나요", "means": "let's meet", "note": "The normal polite form. With a friend it also works as a suggestion." }
+        ]
+      },
+      "words": ["si-oclock", "bun-minute", "toyoil", "mannada", "oneul", "naeil", "myeot", "ohu"],
+      "grammar": {
+        "title": "On Saturday, at two: time + 에",
+        "body": [
+          "You know 에 from places. It also goes after a time, where English says \"on\" or \"at\": 토요일에, on Saturday, 두 시에, at two o'clock. If you give the day and the hour together, use 에 only once, at the end: 토요일 두 시에.",
+          "Some words never take 에: 오늘 (today), 내일 (tomorrow) and 지금 (now). English has no \"on\" there either. Learners who have just met 에 often add it by mistake.",
+          "For the hour, use the native numbers with 시: 한 시, 두 시, 세 시. For the minutes, use the Sino-Korean numbers with 분: 오 분, 십 분 (five, ten minutes). So 2:05 is 두 시 오 분."
+        ],
+        "pattern": "day or hour + 에, but 오늘 / 내일 / 지금 without 에",
+        "table": {
+          "head": ["When?", "In Korean", "With 에?"],
+          "rows": [
+            ["on Saturday", "토요일에", "yes"],
+            ["in the afternoon", "오후에", "yes"],
+            ["at two o'clock", "두 시에", "yes"],
+            ["at 3:10", "세 시 십 분에", "yes, once"],
+            ["on Saturday at four", "토요일 네 시에", "yes, once"],
+            ["today", "오늘", "no"],
+            ["tomorrow", "내일", "no"],
+            ["now", "지금", "no"]
+          ]
+        },
+        "examples": [
+          { "text": "토요일에 만나요.", "roman": "toyoire mannayo", "translation": "Let's meet on Saturday." },
+          { "text": "두 시에 만나요.", "roman": "du sie mannayo", "translation": "Let's meet at two o'clock." },
+          { "text": "지금 두 시 오 분이에요.", "roman": "jigeum du si o bunieyo", "translation": "It's 2:05 now." }
+        ],
+        "tip": "Hours are few, so you count them like apples: 두 시, 두 개. Minutes go with the price numbers: 오 분, 오천 원.",
+        "check": { "q": "How do you say \"I go to school today\"?", "options": ["오늘에 학교에 가요", "오늘 학교에서 가요", "오늘 학교에 가요"], "answer": 2, "why": "오늘 stands alone, without 에. The school is where you are going, so it does take 에." }
+      },
+      "fill": [
+        { "text": "지금 세 시 __ 분이에요.", "translation": "It's 3:20 now.", "options": ["스무", "이십", "스물"], "answer": 1, "why": "Minutes take the Sino-Korean numbers, the ones you use for prices: 이십 분." },
+        { "text": "__ 뭐 해요?", "translation": "What are you doing today?", "options": ["오늘에", "오늘을", "오늘"], "answer": 2, "why": "오늘 stands alone. It never takes 에." },
+        { "text": "토요일 다섯 __에 만나요.", "translation": "Let's meet on Saturday at five.", "options": ["시", "분", "살"], "answer": 0, "why": "시 is for the hour on the clock. 다섯 is a native number, so it can't be minutes." }
+      ],
+      "build": [
+        { "en": "What time shall we meet tomorrow?", "tiles": ["내일", "몇", "시에", "만나요?"], "roman": ["naeil", "myeot", "sie", "mannayo"] },
+        { "en": "Let's meet on Saturday at three in the afternoon.", "tiles": ["토요일", "오후", "세", "시에", "만나요."], "roman": ["toyoil", "ohu", "se", "sie", "mannayo"] },
+        { "en": "It's 4:30 now.", "tiles": ["지금", "네", "시", "삼십", "분이에요."] }
+      ],
+      "grow": [
+        { "text": "만나요.", "translation": "Let's meet.", "note": "The verb alone is already a suggestion." },
+        { "text": "토요일에 만나요.", "translation": "Let's meet on Saturday.", "note": "The day goes in front, with 에." },
+        { "text": "토요일 두 시에 만나요.", "translation": "Let's meet on Saturday at two.", "note": "Add the hour after the day. 에 moves to the end of the time." },
+        { "text": "토요일 오후 두 시에 만나요.", "translation": "Let's meet on Saturday at two in the afternoon.", "note": "오후 goes before the hour. Korean goes from big to small: day, part of the day, hour." },
+        { "text": "토요일 오후 두 시에 카페에서 만나요.", "translation": "Let's meet at the café on Saturday at two in the afternoon.", "note": "The place comes after the time. It takes 에서, because you do something there." }
+      ],
+      "mistakes": [
+        { "en": "See you tomorrow!", "wrong": "내일에 만나요!", "right": "내일 만나요!", "why": "내일, 오늘 and 지금 never take 에." },
+        { "en": "It's three o'clock.", "wrong": "삼 시예요.", "right": "세 시예요.", "why": "Hours take native numbers: 한 시, 두 시, 세 시. 삼 is for the minutes." }
+      ],
+      "dialogue": {
+        "scene": "Jimin wants to meet Sora this week.",
+        "lines": [
+          { "who": "Jimin", "text": "소라 씨, 내일 시간 있어요?", "roman": "sora ssi, naeil sigan isseoyo?", "translation": "Sora, do you have time tomorrow?" },
+          { "who": "Sora", "text": "아니요, 내일은 시간이 없어요.", "roman": "aniyo, naeireun sigani eopseoyo", "translation": "No, tomorrow I don't have time." },
+          { "who": "Jimin", "text": "그럼 토요일에 만나요.", "roman": "geureom toyoire mannayo", "translation": "Then let's meet on Saturday." },
+          { "who": "Sora", "text": "좋아요. 몇 시에 만나요?", "roman": "joayo. myeot sie mannayo?", "translation": "Great. What time shall we meet?" },
+          { "who": "Jimin", "text": "오후 두 시에 만나요.", "roman": "ohu du sie mannayo", "translation": "Let's meet at two in the afternoon." },
+          { "who": "Sora", "text": "네, 토요일에 만나요!", "roman": "ne, toyoire mannayo!", "translation": "OK, see you on Saturday!" }
+        ],
+        "check": {
+          "q": "When will they meet?",
+          "options": ["Tomorrow at 2 p.m.", "Saturday at 2 p.m.", "Saturday at 2 a.m."],
+          "answer": 1,
+          "why": "Sora has no time tomorrow, so they choose 토요일, 오후 두 시. 오후 is the time after noon."
+        }
+      },
+      "test": [
+        {
+          "q": "The clock shows 3:10. How do you say it?",
+          "options": ["세 시 십 분이에요", "삼 시 십 분이에요", "세 시 열 분이에요", "삼 시 열 분이에요"],
+          "answer": 0,
+          "why": "The hour takes a native number (세 시), the minutes a Sino-Korean one (십 분)."
+        },
+        {
+          "q": "How do you say \"I watch a movie on Saturday\"?",
+          "options": ["토요일에서 영화를 봐요", "토요일이 영화를 봐요", "토요일을 영화가 봐요", "토요일에 영화를 봐요"],
+          "answer": 3,
+          "why": "A day takes 에. 에서 is for places where you do something, not for days like this."
+        }
+      ],
+      "culture": "In conversation Koreans use the 12-hour clock and add 오전 (a.m.) or 오후 (p.m.) when it isn't clear. Train tickets and timetables use the 24-hour clock."
+    },
+    {
+      "slug": "dates-and-birthdays",
+      "title": "Dates and birthdays in Korean",
+      "goal": "Say and ask for a date, and tell people when your birthday is.",
+      "description": "Say dates in Korean: the year, month and day in the right order, the two odd months 유월 and 시월, and how to ask when a birthday is. With audio and a story.",
+      "intro": "Months in Korean are a gift: they have no names, only numbers. January is \"one month\", December is \"twelve month\". With the numbers you use for prices you can say any date, and at the end of the lesson you read your first birthday story.",
+      "sentence": {
+        "text": "제 생일은 시월 삼 일이에요.",
+        "translation": "My birthday is October 3rd.",
+        "parts": [
+          { "t": "제", "means": "my" },
+          { "t": "생일", "means": "birthday" },
+          { "t": "은", "means": "marks the topic" },
+          { "t": "시월", "means": "October", "grammar": true, "note": "십 plus 월. The ㅂ of 십 is dropped, to make it easier to say." },
+          { "t": "삼", "means": "three", "note": "A Sino-Korean number, as with prices." },
+          { "t": "일", "means": "day of the month", "grammar": true, "note": "It sounds like 일, one, but here it counts days." },
+          { "t": "이에요", "means": "is" }
+        ]
+      },
+      "words": ["wol-month", "il-day", "saengil", "myeochil", "nyeon-year", "jangnyeon", "olhae", "naenyeon"],
+      "grammar": {
+        "title": "From big to small: year, month, day",
+        "body": [
+          "A Korean date goes from the biggest part to the smallest: first the year with 년, then the month with 월, then the day with 일. All three take Sino-Korean numbers, the ones from prices: 이천이십 년 오월 오 일 is May 5th, 2020.",
+          "The months are number plus 월. Only two of them are irregular. June is 유월, not 육월, and October is 시월, not 십월.",
+          "If something happens on a date, add 에 once at the end: 오월 오 일에 만나요. 작년 (last year) and 내년 (next year) take 에 as well. 올해 (this year) usually stands alone, like 오늘.",
+          "To ask for the day, say 며칠이에요? If you want to know the month too, say 몇 월 며칠이에요? Only the month has 몇 as a separate word. 며칠 is one word."
+        ],
+        "pattern": "number + 년, number + 월, number + 일 (+ 에)",
+        "table": {
+          "head": ["Month", "Korean", "Month", "Korean"],
+          "rows": [
+            ["January", "일월", "July", "칠월"],
+            ["February", "이월", "August", "팔월"],
+            ["March", "삼월", "September", "구월"],
+            ["April", "사월", "October", "시월 (!)"],
+            ["May", "오월", "November", "십일월"],
+            ["June", "유월 (!)", "December", "십이월"]
+          ]
+        },
+        "examples": [
+          { "text": "오늘은 유월 이십 일이에요.", "translation": "Today is June 20th." },
+          { "text": "오늘이 몇 월 며칠이에요?", "translation": "What's the date today?" },
+          { "text": "내년 삼월에 한국에 가요.", "translation": "I'm going to Korea in March next year." }
+        ],
+        "tip": "Six and ten lose their tail before 월: 유월, 시월. The other ten months are plain numbers.",
+        "check": { "q": "How do you say \"June 5th\"?", "options": ["육월 오 일", "유월 오 일", "오 일 유월"], "answer": 1, "why": "The month comes first, and June is the irregular 유월." }
+      },
+      "fill": [
+        { "text": "제 생일은 구월 십 __이에요.", "translation": "My birthday is September 10th.", "options": ["일", "월", "년"], "answer": 0, "why": "The day of the month is counted with 일. 월 is the month, 년 the year." },
+        { "text": "__ 이월에 한국에 가요.", "translation": "I'm going to Korea in February next year.", "options": ["작년", "올해", "내년"], "answer": 2, "why": "내년 is next year. 작년 is last year and 올해 is this year." },
+        {
+          "text": "소라 씨 생일은 __ 월이에요?",
+          "translation": "What month is Sora's birthday in?",
+          "options": ["며칠", "몇", "언제"],
+          "answer": 1,
+          "why": "몇 asks for a number, and 월 says it is the month. 며칠 already means \"which day\"."
+        }
+      ],
+      "build": [
+        { "en": "When is Minsu's birthday?", "tiles": ["민수 씨", "생일이", "언제예요?"] },
+        { "en": "Today is November 11th.", "tiles": ["오늘은", "십일월", "십일", "일이에요."] },
+        {
+          "en": "I'm going to Korea in March next year.",
+          "tiles": ["내년", "삼월에", "한국에", "가요."],
+          "also": [["한국에", "내년", "삼월에", "가요."]]
+        }
+      ],
+      "grow": [
+        { "text": "생일이에요.", "translation": "It's a birthday.", "note": "A noun plus 이에요 is a full sentence." },
+        { "text": "제 생일이에요.", "translation": "It's my birthday.", "note": "제 goes right before the thing that is yours." },
+        { "text": "오늘은 제 생일이에요.", "translation": "Today is my birthday.", "note": "What you talk about opens the sentence: 오늘 plus 은." },
+        { "text": "오늘은 유월 육 일, 제 생일이에요.", "translation": "Today is June 6th, my birthday.", "note": "The date follows 오늘은. Look at the two sixes: 유월, but 육 일." },
+        { "text": "오늘은 유월 육 일, 제 생일이에요. 선물 주세요!", "translation": "Today is June 6th, my birthday. Presents, please!", "note": "And now the most important part." }
+      ],
+      "mistakes": [
+        { "en": "October", "wrong": "십월", "right": "시월", "why": "The ㅂ of 십 disappears before 월. In the same way June is 유월." },
+        { "en": "My birthday is May 3rd.", "wrong": "제 생일은 삼 일 오월이에요.", "right": "제 생일은 오월 삼 일이에요.", "why": "Korean goes from big to small, so the month always comes before the day." }
+      ],
+      "dialogue": {
+        "scene": "Tom and Yuna are at a café in December.",
+        "lines": [
+          { "who": "Tom", "text": "유나 씨, 오늘이 며칠이에요?", "translation": "Yuna, what's the date today?" },
+          { "who": "Yuna", "text": "십이월 이십사 일이에요. 왜요?", "translation": "It's December 24th. Why?" },
+          { "who": "Tom", "text": "아! 내일이 소라 씨 생일이에요!", "translation": "Oh! Tomorrow is Sora's birthday!" },
+          { "who": "Yuna", "text": "와, 크리스마스가 생일이에요?", "translation": "Wow, is Sora's birthday on Christmas?" },
+          { "who": "Tom", "text": "네. 그런데 저는 선물이 없어요!", "translation": "Yes. But I don't have a present!" },
+          { "who": "Yuna", "text": "지금 가게에 가요. 선물 두 개 사요!", "translation": "Let's go to a shop now. Let's buy two presents!" }
+        ],
+        "check": {
+          "q": "Why does Yuna say two presents?",
+          "options": ["Tom and Yuna want one each", "It's Christmas and Sora's birthday", "Sora's brother has a birthday too"],
+          "answer": 1,
+          "why": "Sora's birthday is on 크리스마스, so one day needs two presents."
+        }
+      },
+      "story": {
+        "title": "Where is Junho?",
+        "lines": [
+          { "text": "오늘은 시월 십 일, 토요일이에요.", "translation": "Today is Saturday, October 10th." },
+          { "text": "오늘은 준호 씨 생일이에요. 준호 씨는 스무 살이에요.", "translation": "Today is Junho's birthday. Junho is twenty." },
+          { "text": "오후 세 시에 친구 네 명이 준호 씨 집에 와요.", "translation": "At three in the afternoon, four friends come to Junho's home." },
+          { "text": "소라 씨하고 마크 씨는 케이크를 사요. 준호 씨 어머니는 요리해요.", "translation": "Sora and Mark buy a cake. Junho's mother cooks." },
+          { "text": "그런데 준호 씨가 집에 없어요. 어디에 있어요? 왜 안 와요?", "translation": "But Junho isn't at home. Where is he? Why isn't he coming?" },
+          { "text": "준호 씨는 학교에서 공부해요.", "translation": "Junho is studying at school." },
+          { "text": "마크 씨가 전화해요. \"준호 씨! 지금 어디예요?\"", "translation": "Mark calls: \"Junho! Where are you now?\"" },
+          { "text": "\"학교예요. 왜요? 오늘이 며칠이에요?\"", "translation": "\"I'm at school. Why? What's the date today?\"" }
+        ],
+        "check": {
+          "q": "Why isn't Junho at home?",
+          "options": ["Junho is buying a cake", "Junho has to work today", "Junho doesn't remember the date"],
+          "answer": 2,
+          "why": "Junho is studying and asks 오늘이 며칠이에요? The birthday slipped their mind."
+        }
+      },
+      "test": [
+        {
+          "q": "You are filling in a form and don't know today's date. What do you ask?",
+          "options": ["지금 몇 시예요?", "오늘이 며칠이에요?", "오늘이 누구예요?", "생일이 언제예요?"],
+          "answer": 1,
+          "why": "며칠 asks for the day of the month. 몇 시 asks for the time."
+        },
+        { "q": "How do you say \"in June last year\"?", "options": ["유월 작년에", "내년 유월에", "작년 육월에", "작년 유월에"], "answer": 3, "why": "The year comes before the month, last year is 작년, and June is 유월." }
+      ],
+      "culture": "On their birthday Koreans eat 미역국, seaweed soup. Mothers eat this soup after giving birth, so it is also a way to think of your mother. \"Did you eat seaweed soup?\" is a common birthday question."
+    }
+  ]
+}

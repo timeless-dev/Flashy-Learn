@@ -22,8 +22,8 @@ import type { Language } from "@/lib/types";
 import { JsonLd } from "@/components/json-ld";
 import { CANDY } from "@/components/art/kit";
 import { Octopus, OctopusWithCards } from "@/components/art/octopus";
-import { getLessons, getLessonWords } from "@/lib/lessons";
-import { lessonTaster } from "@/lib/lessons/taster";
+import { getLessons, getLessonWords, tasterLesson } from "@/lib/lessons";
+import { lessonTaster, type Taster } from "@/lib/lessons/taster";
 import { pageMeta, siteGraph } from "@/lib/seo";
 import { OFFER, SITE_NAME } from "@/lib/site";
 import { cn } from "@/lib/utils";
@@ -64,7 +64,7 @@ function about(open: Language[]): [question: string, answer: string][] {
   const lessons = countLessons(open);
   return [
     ["What do I get?", `${SITE_NAME} is a website for learning a new language in three ways. Short lessons teach you words and how to use them, flashcards bring them back in time, and games make you quick with them. Memory is ready to play, and more games are on the way. Quizzes, matching and exam practice show what stuck.`],
-    ["Which languages can I learn?", `${list(open.map((l) => l.name))}, with ${lessons} beginner lessons in total and word lists by topic and by level.`],
+    ["Which languages can I learn?", `${list(open.map((l) => l.name))}, with ${lessons} lessons in total and word lists by topic and by level.`],
     ["Is it free?", "Yes, and you can start without an account. Your progress is saved in your browser. A free account keeps it on all your devices."],
     ["How do the flashcards help?", `After each card you say how hard it was. ${SITE_NAME} uses that to choose when you see it again, so easy words wait and tricky ones come back sooner.`],
     ["Why an octopus?", "Its arms are covered in suckers, so whatever it picks up tends to stay picked up. We want your new words to do the same."],
@@ -88,15 +88,15 @@ function LanguageTile({ language: l }: { language: Language }) {
   );
 }
 
-/** The first lesson of each language, to try on this page. A language whose words can't be shown is left out. */
+/** The first conversation of each language, to try on this page. A language whose words can't be shown is left out. */
 async function getTasters(open: Language[]) {
   const all = await Promise.all(
     open.map(async (l) => {
-      const lesson = getLessons(l.code)[0];
+      const lesson = tasterLesson(l.code);
       return lesson && lessonTaster(l, lesson, await getLessonWords(l.code, [lesson.slug]));
     }),
   );
-  return all.filter((t) => t && t.words.length > 1);
+  return all.filter((t): t is Taster => !!t && t.words.length > 1);
 }
 
 export default async function Home() {

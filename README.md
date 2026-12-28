@@ -155,12 +155,19 @@ The routes (`/<lang>/…`), the exam pages and the progress tracking all work pe
 
 ## Lessons
 
-Ten beginner lessons per language live in `content/<lang>/lessons.json` and are read straight from the repo: no migration, no seeding.
+**Korean has the full course: 100 lessons in 20 units,** from the first letter to telling your own story. The other languages have ten
+beginner lessons each, and move to the full course one at a time. [docs/lesson-standard.md](docs/lesson-standard.md) says what a full
+course is made of and how to write one.
+
+- **Full course:** one file per unit in `content/<lang>/lessons/NN-<slug>.json`, listed in teaching order in `src/lib/lessons/korean.ts`.
+- **Short course:** `content/<lang>/lessons.json`.
+
+Lessons are read straight from the repo: no migration, no seeding.
 The words in them are card `key`s, so a word edited or hidden in the admin panel changes in its lesson too.
 
 - **Edit or add:** change the JSON, then run `npm run content:check`. It finds unknown words, missing translations and broken questions.
 - **Results** are saved as quiz attempts (mode `lesson:<slug>`), about 100 bytes each.
-- **Design and reasons:** `docs/superpowers/specs/2026-12-27-lessons-design.md`
+- **Design and reasons:** `docs/superpowers/specs/2026-12-27-lessons-design.md` and `2026-12-28-korean-course-design.md`
 
 ### Pronunciation in brackets
 
@@ -177,13 +184,15 @@ pronunciation: 안녕히 (annyeonghi). This covers lessons, notes, memory tips, 
 ### Changing lessons without losing anyone's progress
 
 Only the result of a finished test is saved: in `quiz_attempts` for signed-in learners, in the browser for guests (it moves to
-their account when they sign in). A result is tied to the lesson's `slug`, and a checkpoint's to its number (1 is lessons 1–5).
+their account when they sign in). A result is tied to the lesson's `slug`. A checkpoint's is tied to its unit's `slug`, or in a short course to its number (1 is lessons 1–5).
 
-1. **Never change a `slug` once the site is live.** The lesson would show as not passed, and its web address would break.
-2. **Add new lessons at the end.** In the middle, or in a new order, a passed checkpoint would cover different lessons.
+1. **Never change a `slug` once the site is live,** of a lesson or a unit. It would show as not passed, and a lesson's web address would break.
+2. **In a short course, add new lessons at the end.** In the middle, a passed checkpoint would cover different lessons. In a full course,
+   lessons can move, as long as a unit keeps teaching the same things.
 3. **Text, titles and questions are safe to change.**
 4. **Deleting a lesson** removes it from the list and breaks its web address. Its words stay in learners' flashcards.
-5. **Before adding lesson 11,** change `LESSON_COUNT` in `scripts/lessons-lib.mjs`. The check expects that exact number in every language.
+5. **When a language gets the full course,** add it to `LESSON_COUNT` in `scripts/lessons-lib.mjs` and to `UNITS` in `src/lib/lessons/index.ts`.
+   Keep the slugs of its first ten lessons. Give two units `"oldCheckpoint": 1` and `2`: whoever passed that checkpoint in the short course keeps it there.
 
 ### Moving lessons to Supabase later
 

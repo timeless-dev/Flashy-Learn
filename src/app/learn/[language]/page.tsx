@@ -17,7 +17,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { color } from "@/lib/colors";
 import { getActiveLanguages, getCardCount, getExams, getLanguages, getLevels, getTopics } from "@/lib/content";
 import { landingHref, landingSlug } from "@/lib/landing";
-import { getLessons } from "@/lib/lessons";
+import { getLessons, unitRefs } from "@/lib/lessons";
 import { pageMeta } from "@/lib/seo";
 import { cn } from "@/lib/utils";
 
@@ -59,6 +59,9 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
   const [languages, cards, levels, topics, exams] = await Promise.all([getLanguages(), getCardCount(code), getLevels(code), getTopics(code), getExams(code)]);
   const { paint, hero, play, ladder, round, goodbye } = landingFor(code);
   const lessons = getLessons(code);
+  // A long course shows its units, a short one its lessons.
+  const units = unitRefs(code);
+  const steps = units.length ? units.map((u) => ({ href: `/${code}/lessons#${u.id}`, label: u.title })) : lessons.map((l) => ({ href: `/${code}/lessons/${l.slug}`, label: l.title }));
   const topicsPaint = paint?.topics ?? "bg-lemon";
   const Mascot = FRIENDS[code]?.Art;
   const cta = <ContinueCta languages={[language]} />;
@@ -114,14 +117,16 @@ export default async function LanguageLandingPage({ params }: PageProps<"/learn/
           <div className="mx-auto max-w-4xl">
             <h2 className="font-display text-center text-[clamp(3.4rem,13vw,8rem)] uppercase leading-[0.88]">Start from zero</h2>
             <p className="mx-auto mt-5 max-w-lg text-balance text-center text-lg font-medium leading-snug">
-              {lessons.length} short {language.name} lessons for beginners. Each has a few words, one simple rule, a conversation and a test.
+              {units.length
+                ? `${lessons.length} ${language.name} lessons in ${units.length} units, from the first letter to telling your own story. Read a little, try it, read on.`
+                : `${lessons.length} short ${language.name} lessons for beginners. Each has a few words, one simple rule, a conversation and a test.`}
             </p>
             <ol className="mt-8 grid gap-2.5 sm:grid-cols-2">
-              {lessons.map((l, i) => (
-                <li key={l.slug}>
-                  <Link href={`/${code}/lessons/${l.slug}`} className="flex h-full items-center gap-3 rounded-3xl bg-cream p-3 pr-5 font-bold leading-snug transition hover:-rotate-1 hover:bg-card">
+              {steps.map(({ href, label }, i) => (
+                <li key={href}>
+                  <Link href={href} className="flex h-full items-center gap-3 rounded-3xl bg-cream p-3 pr-5 font-bold leading-snug transition hover:-rotate-1 hover:bg-card">
                     <span className="grid size-11 shrink-0 place-items-center rounded-full bg-lemon font-display text-2xl leading-none">{i + 1}</span>
-                    {l.title}
+                    {label}
                   </Link>
                 </li>
               ))}

@@ -3,7 +3,7 @@
 import { ArrowDown, Check, Headphones, Snail, Volume2, X } from "lucide-react";
 import { motion } from "motion/react";
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { type BuildExercise, type ChoiceExercise, isRightOrder } from "@/lib/lessons/exercises";
+import { type BuildExercise, builtText, type ChoiceExercise, isRightOrder } from "@/lib/lessons/exercises";
 import { useProgress } from "@/lib/progress/provider";
 import { showsRomanization, spokenTerm, termSize } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
@@ -13,7 +13,9 @@ import { Readable } from "../readable";
 import { useLanguage } from "../language-context";
 import { Button } from "../ui/button";
 
-const PAINT = { meaning: "bg-pop-emerald", reverse: "bg-pop-sky", listening: "bg-candy", written: "bg-lemon", build: "bg-tangerine" };
+const PAINT = { meaning: "bg-pop-emerald", reverse: "bg-pop-sky", listening: "bg-candy", written: "bg-lemon", build: "bg-tangerine", fill: "bg-tangerine", sound: "bg-candy", mistake: "bg-pop-sky" };
+
+const PROMPT = { meaning: "What does this mean?", listening: "What did you hear?", written: "Choose the right answer", fill: "Fill the gap", sound: "Which block did you hear?", mistake: "Which one is right?" };
 
 /** Says text in the language being learned, at the learner's speed. */
 export function useSay() {
@@ -61,8 +63,8 @@ export function ChoiceStep({ exercise, active, onAnswer }: { exercise: ChoiceExe
   const roman = has_romanization && showsRomanization(settings.romanization, true, answered);
 
   useEffect(() => {
-    if (type !== "listening" || !card) return;
-    const t = window.setTimeout(() => say.card(card), 250);
+    if (type !== "sound" && (type !== "listening" || !card)) return;
+    const t = window.setTimeout(() => (card ? say.card(card) : say.text(exercise.text!)), 250);
     return () => window.clearTimeout(t);
     // Once, on arrival.
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -72,10 +74,14 @@ export function ChoiceStep({ exercise, active, onAnswer }: { exercise: ChoiceExe
     (i: number) => {
       if (picked !== null || i >= options.length) return;
       setPicked(i);
-      if (card && type !== "listening" && settings.autoplayAudio) say.card(card);
+      if (settings.autoplayAudio) {
+        if (card && type !== "listening") say.card(card);
+        else if (type === "fill") say.text(exercise.text!.replace("__", options[answer].text));
+        else if (type === "mistake") say.text(options[answer].text);
+      }
       onAnswer(i === answer);
     },
-    [picked, options.length, card, type, settings.autoplayAudio, say, onAnswer, answer],
+    [picked, options, card, type, exercise.text, settings.autoplayAudio, say, onAnswer, answer],
   );
 
   useEffect(() => {
@@ -89,15 +95,45 @@ export function ChoiceStep({ exercise, active, onAnswer }: { exercise: ChoiceExe
     return () => window.removeEventListener("keydown", onKey);
   }, [active, choose]);
 
-  const optionIsTerm = type === "reverse";
+  const optionIsTerm = type === "reverse" || type === "fill" || type === "sound" || type === "mistake";
+  const gap = type === "fill" ? exercise.text!.split("__") : null;
   return (
     <div>
       <Prompt>
-        {type === "meaning" ? "What does this mean?" : type === "reverse" ? `How do you say this in ${name}?` : type === "listening" ? "What did you hear?" : "Choose the right answer"}
+        {type === "reverse" ? `How do you say this in ${name}?` : PROMPT[type]}
       </Prompt>
       <div className={cn("mt-5 rounded-[2rem] p-6 text-center text-ink sm:p-10", PAINT[type])}>
-        {type === "written" && <p className="text-balance text-xl font-bold leading-snug sm:text-2xl">{exercise.q}</p>}
-        {type === "reverse" && <p className="font-display text-balance text-5xl uppercase leading-[0.95] sm:text-6xl">{card!.meaning}</p>}
+        {(type === "written" || type === "mistake") && <p className="font-kr text-balance text-xl font-bold leading-snug sm:text-2xl">{exercise.q}</p>}
+        {gap && (
+          <>
+            <p lang={code} className="font-kr text-balance text-2xl font-black leading-relaxed sm:text-3xl">
+              {gap[0]}
+              <span className={cn("mx-0.5 inline-block min-w-14 border-b-4 border-ink px-1", answered && "rounded-t-lg bg-cream")}>{answered ? options[answer].text : <>&nbsp;</>}</span>
+              {gap[1]}
+            </p>
+            {roman && !answered && exercise.roman && <p className="mt-2 text-sm font-medium text-ink/80">{exercise.roman}</p>}
+            <p className="mt-2 text-balance text-base font-semibold">{exercise.q}</p>
+          </>
+        )}
+        {type === "sound" && (
+          <>
+            <button type="button" onClick={() => say.text(exercise.text!)} aria-label="Play audio" className="mx-auto grid size-20 place-items-center rounded-full bg-ink text-cream transition hover:bg-slate-700 active:scale-95">
+              <Volume2 className="size-9" />
+            </button>
+            {!answered &&
+              (spelled ? (
+                <p className="mt-3 text-2xl font-bold">{options[answer].after}</p>
+              ) : (
+                <button type="button" onClick={() => setSpelled(true)} className="mt-3 inline-flex min-h-10 items-center gap-1.5 text-sm font-semibold underline decoration-ink/30 underline-offset-4">
+                  <Headphones className="size-4" /> Can&apos;t listen now? Show the sound
+                </button>
+              ))}
+          </>
+        )}
+        {type === "reverse" && (
+          // A long word like "neighborhood" has to fit a phone.
+          <p className={cn("font-display text-balance break-words uppercase leading-[0.95] sm:text-6xl", card!.meaning.split(" ").some((w) => w.length > 11) ? "text-4xl" : "text-5xl")}>{card!.meaning}</p>
+        )}
         {type === "listening" && (
           <div className="mb-3 flex items-center justify-center gap-3">
             <button type="button" onClick={() => say.card(card!)} aria-label="Play audio" className="grid size-20 place-items-center rounded-full bg-ink text-cream transition hover:bg-slate-700 active:scale-95">
@@ -181,13 +217,13 @@ export function BuildStep({ exercise, onAnswer }: { exercise: BuildExercise; onA
   const [result, setResult] = useState<boolean | null>(null);
   const answered = result !== null;
   const roman = has_romanization && showsRomanization(settings.romanization, true, answered);
-  const joiner = code === "ja" || code === "zh" ? "" : " ";
-  const sentence = build.tiles.join(joiner);
+  const made = (picked: number[]) => builtText(build, picked.map((i) => build.tiles[i]), code);
+  const sentence = builtText(build, build.tiles, code);
 
   const check = () => {
     const right = isRightOrder(build, placed);
     setResult(right);
-    if (settings.autoplayAudio) say.text(right ? placed.map((i) => build.tiles[i]).join(joiner) : sentence);
+    if (settings.autoplayAudio) say.text(right ? made(placed) : sentence);
     onAnswer(right);
   };
 
@@ -207,9 +243,10 @@ export function BuildStep({ exercise, onAnswer }: { exercise: BuildExercise; onA
 
   return (
     <div>
-      <Prompt>Build the sentence</Prompt>
+      <Prompt>{build.spell ? "Build the word" : "Build the sentence"}</Prompt>
       <div className={cn("mt-5 rounded-[2rem] p-6 text-center text-ink", PAINT.build)}>
         <p className="text-balance text-2xl font-bold leading-snug">{build.en}</p>
+        {build.spell && <p lang={code} aria-live="polite" className="font-kr mt-2 min-h-16 text-5xl font-black leading-tight">{made(placed)}</p>}
       </div>
       <div
         className={cn(
@@ -218,19 +255,20 @@ export function BuildStep({ exercise, onAnswer }: { exercise: BuildExercise; onA
           answered && (result ? "border-solid border-leaf bg-pop-emerald/25" : "animate-shake border-solid border-tomato bg-pop-rose/25"),
         )}
       >
-        {placed.length ? placed.map((i) => tile(i, () => setPlaced((p) => p.filter((x) => x !== i)), "Take back")) : <p className="w-full text-center text-sm font-semibold text-slate-500">Tap the words in the right order</p>}
+        {placed.length ? placed.map((i) => tile(i, () => setPlaced((p) => p.filter((x) => x !== i)), "Take back")) : <p className="w-full text-center text-sm font-semibold text-slate-500">Tap the {build.spell ? "letters" : "words"} in the right order</p>}
       </div>
       <div className="mt-4 flex min-h-16 flex-wrap justify-center gap-2">{order.filter((i) => !placed.includes(i)).map((i) => tile(i, () => setPlaced((p) => [...p, i]), "Add"))}</div>
       {!answered && (
         <Button size="lg" variant="dark" className="mt-4 w-full" disabled={placed.length < build.tiles.length} onClick={check}>
-          Check my sentence
+          Check my {build.spell ? "word" : "sentence"}
         </Button>
       )}
       {answered && (
         <Feedback correct={result}>
           <p>
-            {!result && "The right order is: "}
-            <b lang={code} className="font-kr">{result ? placed.map((i) => build.tiles[i]).join(joiner) : sentence}</b>
+            {!result && (build.spell ? "It is spelled: " : "The right order is: ")}
+            <b lang={code} className="font-kr">{result ? made(placed) : sentence}</b>
+            {build.spell && !result && <span lang={code} className="font-kr"> ({build.tiles.join(" + ")})</span>}
           </p>
         </Feedback>
       )}

@@ -5,9 +5,9 @@ import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { toast } from "sonner";
-import { buildExercise, checkpointTest, type Exercise, lessonTest, practiceRound, writtenExercise } from "@/lib/lessons/exercises";
+import { buildExercise, checkpointTest, type Exercise, fillExercise, lessonTest, mistakeExercise, practiceRound, soundRound, writtenExercise } from "@/lib/lessons/exercises";
 import { checkpointMode, lessonMode, passMark } from "@/lib/lessons/results";
-import type { Lesson } from "@/lib/lessons/types";
+import { type Lesson, lessonMinutes } from "@/lib/lessons/types";
 import { useProgress } from "@/lib/progress/provider";
 import { usePractice } from "@/lib/progress/use-practice";
 import type { Card } from "@/lib/types";
@@ -17,14 +17,13 @@ import { SessionSkeleton, SessionTopBar } from "../session-ui";
 import { Button, buttonVariants } from "../ui/button";
 import { BuildStep, ChoiceStep, MatchStep } from "./exercises";
 import { LessonResults } from "./lesson-results";
-import { DialogueStep, GrammarStep, WordStep } from "./teaching";
+import { DialogueStep, GrammarStep, GrowStep, LettersStep, SentenceStep, SoundsStep, StoryStep, WordStep } from "./teaching";
 
 type Step =
   | { kind: "word"; card: Card; label: string }
   | { kind: "exercise"; exercise: Exercise; test: boolean }
   | { kind: "match"; cards: Card[] }
-  | { kind: "grammar" }
-  | { kind: "dialogue" }
+  | { kind: "sentence" | "letters" | "sounds" | "grammar" | "grow" | "dialogue" | "story" }
   | { kind: "test-intro"; count: number };
 
 export interface TestAnswer {
@@ -34,7 +33,7 @@ export interface TestAnswer {
 
 export type LessonPlayerProps = { cards: Card[] } & (
   | { lesson: Lesson; n: number; next: { slug: string; title: string } | null; checkpoint?: undefined }
-  | { checkpoint: { n: number; from: number; to: number; lessons: Lesson[]; next: { slug: string; title: string } | null }; lesson?: undefined }
+  | { checkpoint: { id: number | string; n: number; from: number; to: number; lessons: Lesson[]; next: { slug: string; title: string } | null }; lesson?: undefined }
 );
 
 const asTest = (exercises: Exercise[]): Step[] => exercises.map((exercise) => ({ kind: "exercise", exercise, test: true }));
@@ -46,18 +45,43 @@ function lessonSteps(lesson: Lesson, cards: Card[], testOnly: boolean): Step[] {
   const rest = cards.slice(4);
   const word = (card: Card, i: number): Step => ({ kind: "word", card, label: `New word ${i + 1} of ${cards.length}` });
   const practice = (exercise: Exercise): Step => ({ kind: "exercise", exercise, test: false });
+  const { letters, sounds, sentence, grow, fill = [], mistakes = [], story, dialogue, build } = lesson;
+  // One by one, so that there is always something to do between two things to read.
+  const gap = (i: number) => fill.slice(i, i + 1).map((f) => practice(fillExercise(f, `fill-${i}`)));
+  const finish: Step[] = [{ kind: "test-intro", count: test.length }, ...test];
+  if (letters) {
+    return [
+      { kind: "letters" },
+      { kind: "grammar" },
+      practice(writtenExercise(lesson.grammar.check, "grammar")),
+      ...(sounds ? [{ kind: "sounds" as const }, ...soundRound(sounds).map(practice)] : []),
+      ...first.map(word),
+      ...practiceRound(first).map(practice),
+      practice(buildExercise(build[0], "build-practice")),
+      ...rest.map((c, i) => word(c, i + first.length)),
+      ...(rest.length > 1 ? [{ kind: "match" as const, cards: rest }] : []),
+      ...build.slice(2).map((b, i) => practice(buildExercise(b, `build-more-${i}`))),
+      ...finish,
+    ];
+  }
   return [
+    ...(sentence ? [{ kind: "sentence" as const }] : []),
     ...first.map(word),
     ...practiceRound(first).map(practice),
     { kind: "grammar" },
     practice(writtenExercise(lesson.grammar.check, "grammar")),
-    practice(buildExercise(lesson.build[0], "build-practice")),
+    ...gap(0),
+    practice(buildExercise(build[0], "build-practice")),
+    ...(grow ? [{ kind: "grow" as const }] : []),
+    ...gap(1),
     ...rest.map((c, i) => word(c, i + first.length)),
     ...(rest.length > 1 ? [{ kind: "match" as const, cards: rest }] : []),
-    { kind: "dialogue" },
-    practice(writtenExercise(lesson.dialogue.check, "dialogue")),
-    { kind: "test-intro", count: test.length },
-    ...test,
+    ...mistakes.map((m, i) => practice(mistakeExercise(m, `mistake-${i}`))),
+    ...build.slice(2).map((b, i) => practice(buildExercise(b, `build-more-${i}`))),
+    ...(dialogue ? [{ kind: "dialogue" as const }, practice(writtenExercise(dialogue.check, "dialogue"))] : []),
+    ...gap(2),
+    ...(story ? [{ kind: "story" as const }, practice(writtenExercise(story.check, "story"))] : []),
+    ...finish,
   ];
 }
 
@@ -73,6 +97,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   const [index, setIndex] = useState(0);
   const [view, setView] = useState(0);
   const [ready, setReady] = useState(false);
+  // How much of a conversation or a growing sentence is on screen.
   const [lines, setLines] = useState(1);
   const [answers, setAnswers] = useState<TestAnswer[]>([]);
   const [learned, setLearned] = useState(0);
@@ -85,6 +110,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   const title = lesson ? `Lesson ${props.n}: ${lesson.title}` : `Checkpoint: lessons ${checkpoint.from}–${checkpoint.to}`;
   const step = steps?.[index];
   const finished = !!steps && index >= steps.length;
+  const allLines = (step?.kind === "dialogue" ? lesson?.dialogue?.lines.length : step?.kind === "grow" ? lesson?.grow?.length : 0) ?? 0;
 
   const start = useCallback(
     (testOnly: boolean) => {
@@ -140,7 +166,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
       window.scrollTo(0, 0);
       return;
     }
-    if (step?.kind === "dialogue" && lesson && lines < lesson.dialogue.lines.length) {
+    if (lines < allLines) {
       setLines((n) => n + 1);
       return;
     }
@@ -150,7 +176,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
       store
         .recordQuiz({
           language_code: lang,
-          mode: lesson ? lessonMode(lesson.slug) : checkpointMode(checkpoint.n),
+          mode: lesson ? lessonMode(lesson.slug) : checkpointMode(checkpoint.id),
           topic_slug: null,
           level_slug: null,
           total: answers.length,
@@ -160,10 +186,11 @@ export function LessonPlayer(props: LessonPlayerProps) {
         .catch((e) => toast.error(`Couldn't save your result: ${e.message}`));
     }
     setReady(false);
+    setLines(1);
     setIndex(index + 1);
     setView(index + 1);
     window.scrollTo(0, 0);
-  }, [steps, step, lesson, checkpoint, lines, index, view, answers, store, lang]);
+  }, [steps, lesson, checkpoint, lines, allLines, index, view, answers, store, lang]);
 
   const waits = step?.kind === "exercise" || step?.kind === "match";
   const canContinue = !!step && (view < index || !waits || ready);
@@ -214,10 +241,10 @@ export function LessonPlayer(props: LessonPlayerProps) {
           </p>
           {lesson && (
             <p className="mt-4 inline-flex items-center gap-1.5 rounded-full bg-lemon px-3.5 py-2 text-sm font-bold text-ink">
-              <Clock className="size-4" /> 5–8 min · {cards.length} words · {total} right answers pass
+              <Clock className="size-4" /> {lessonMinutes(lesson)} min · {cards.length} words · {total} right answers pass
             </p>
           )}
-          {lesson && props.n === 1 && script_name && (
+          {lesson && props.n === 1 && script_name && !lesson.letters && (
             <p className="mt-5 rounded-2xl bg-pop-sky/40 p-4 text-sm leading-relaxed text-ink">
               Can&apos;t read {script_name === "Alphabet" ? "the letters" : script_name} yet? You can still do this lesson: every word has audio. Or{" "}
               <Link href={`/${lang}/alphabet`} className="font-bold underline underline-offset-4">
@@ -262,7 +289,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
   }
 
   const last = index + 1 >= steps.length;
-  const moreLines = step!.kind === "dialogue" && lesson && lines < lesson.dialogue.lines.length;
+  const moreLines = lines < allLines;
   return (
     <>
       <SessionTopBar exitHref={exitHref} title={title} progress={index + (ready ? 1 : 0)} total={steps.length} />
@@ -283,7 +310,12 @@ export function LessonPlayer(props: LessonPlayerProps) {
             />
           )}
           {s.kind === "grammar" && lesson && <GrammarStep grammar={lesson.grammar} />}
-          {s.kind === "dialogue" && lesson && <DialogueStep dialogue={lesson.dialogue} shown={lines} />}
+          {s.kind === "sentence" && lesson?.sentence && <SentenceStep sentence={lesson.sentence} />}
+          {s.kind === "letters" && lesson?.letters && <LettersStep letters={lesson.letters} />}
+          {s.kind === "sounds" && lesson?.sounds && <SoundsStep sounds={lesson.sounds} />}
+          {s.kind === "grow" && lesson?.grow && <GrowStep steps={lesson.grow} shown={i < index ? lesson.grow.length : lines} />}
+          {s.kind === "dialogue" && lesson?.dialogue && <DialogueStep dialogue={lesson.dialogue} shown={i < index ? lesson.dialogue.lines.length : lines} />}
+          {s.kind === "story" && lesson?.story && <StoryStep story={lesson.story} />}
           {s.kind === "test-intro" && (
             <div className="pt-16 text-center">
               <h1 className="font-display text-5xl uppercase leading-[0.92] text-ink sm:text-6xl">Ready for the test?</h1>
@@ -304,7 +336,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
             )}
             {canContinue && (
               <Button size="xl" className="min-w-0 flex-1" onClick={next}>
-                {view < index ? "Continue" : last ? "See my result" : moreLines ? "Next line" : shown!.kind === "test-intro" ? "Start the test" : shown!.kind === "word" ? "Got it" : "Continue"} <ArrowRight className="size-4" />
+                {view < index ? "Continue" : last ? "See my result" : moreLines ? (step!.kind === "grow" ? "Make it longer" : "Next line") : shown!.kind === "test-intro" ? "Start the test" : shown!.kind === "word" ? "Got it" : "Continue"} <ArrowRight className="size-4" />
               </Button>
             )}
           </div>

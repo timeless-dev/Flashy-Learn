@@ -1,0 +1,569 @@
+{
+  "slug": "make-plans",
+  "title": "Make plans together",
+  "goal": "Invite, suggest, decide and say what a plan is for.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "shall-we",
+      "title": "Shall we have lunch? Suggest something",
+      "goal": "Suggest a plan, ask for ideas and agree on something together.",
+      "description": "Learn how to say shall we in Korean with 을까요 and ㄹ까요. Suggest lunch, a concert or a hike, ask how about with 어때요, and practice with audio.",
+      "intro": "You can talk about your own plans. Now you bring someone else in. With 을까요 or ㄹ까요 you put an idea on the table and leave the decision to both of you, which makes it one of the friendliest endings in Korean.",
+      "sentence": {
+        "text": "같이 점심을 먹을까요?",
+        "translation": "Shall we have lunch together?",
+        "parts": [
+          { "t": "같이", "means": "together", "note": "It makes clear that you mean both of you." },
+          { "t": "점심", "means": "lunch" },
+          { "t": "을", "means": "marks what you eat" },
+          { "t": "먹", "means": "eat", "note": "The stem of 먹다." },
+          { "t": "을까요", "means": "shall we?", "grammar": true, "note": "을까요 after a consonant. After a vowel, ㄹ slips under the last block: 가다 becomes 갈까요?" }
+        ]
+      },
+      "words": ["jeomsim", "eottaeyo", "jota", "nolda", "deungsan", "konseoteu", "sikdang", "naengmyeon"],
+      "grammar": {
+        "title": "(으)ㄹ까요? Shall we?",
+        "body": [
+          "Take the stem. After a consonant add 을까요: 먹을까요? After a vowel put ㄹ under the last block and add 까요: 가 becomes 갈까요? If the stem already ends in ㄹ, just add 까요: 놀까요? You know this pattern from 을 거예요.",
+          "Who is meant? With 같이 or 우리 it is \"shall we\". With 제가 you offer to do something: 제가 창문을 닫을까요? Shall I close the window?",
+          "If neither of you can decide, you only wonder: 내일 비가 올까요? Will it rain tomorrow, what do you think?",
+          "To suggest a thing and not an action, say its name and 어때요: 냉면 어때요? How about naengmyeon? A good answer to all of these is 좋아요!"
+        ],
+        "pattern": "vowel + ㄹ까요? · consonant + 을까요?",
+        "table": {
+          "head": ["Verb", "Shall we …?", "Why"],
+          "rows": [
+            ["가다 to go", "갈까요?", "ㄹ goes under 가"],
+            ["보다 to watch", "볼까요?", "ㄹ goes under 보"],
+            ["먹다 to eat", "먹을까요?", "ends in a consonant"],
+            ["앉다 to sit", "앉을까요?", "ends in a consonant"],
+            ["놀다 to hang out", "놀까요?", "has its ㄹ already"],
+            ["듣다 to listen", "들을까요?", "ㄷ turns into ㄹ"]
+          ]
+        },
+        "examples": [
+          { "text": "토요일에 등산할까요?", "translation": "Shall we go hiking on Saturday?" },
+          { "text": "무슨 영화를 볼까요?", "translation": "What film shall we watch?" },
+          { "text": "제가 창문을 닫을까요?", "translation": "Shall I close the window?" }
+        ],
+        "tip": "까 sounds like a little question by itself. When you hear 까요 at the end, someone wants to know what you think.",
+        "check": { "q": "How do you say \"Shall we make gimbap?\" (만들다)", "options": ["김밥을 만들을까요?", "김밥을 만들까요?", "김밥을 만드까요?"], "answer": 1, "why": "만들 already ends in ㄹ, so 까요 follows directly." }
+      },
+      "fill": [
+        { "text": "여기 __?", "translation": "Shall we sit here?", "options": ["앉을까요", "앉까요", "앉아까요"], "answer": 0, "why": "앉 ends in a consonant, so it needs 을 before 까요." },
+        { "text": "같이 음악을 __?", "translation": "Shall we listen to music together?", "options": ["듣을까요", "듣까요", "들을까요"], "answer": 2, "why": "을 starts with a vowel, so the ㄷ of 듣다 turns into ㄹ: 들을까요." },
+        { "text": "오늘 콘서트에 __?", "translation": "Shall we go to the concert today?", "options": ["가을까요", "갈까요", "가까요"], "answer": 1, "why": "가 ends in a vowel. ㄹ goes under the block and gives 갈." }
+      ],
+      "build": [
+        {
+          "en": "Shall we have naengmyeon for lunch?",
+          "tiles": ["점심에", "냉면을", "먹을까요?"],
+          "also": [["냉면을", "점심에", "먹을까요?"]]
+        },
+        {
+          "en": "Where shall we meet tomorrow?",
+          "tiles": ["내일", "어디에서", "만날까요?"],
+          "also": [["어디에서", "내일", "만날까요?"]]
+        },
+        { "en": "The weather is nice. Shall we go to the park?", "tiles": ["날씨가", "좋아요.", "공원에", "갈까요?"] }
+      ],
+      "grow": [
+        { "text": "갈까요?", "translation": "Shall we go?", "note": "One verb is enough when both of you know where." },
+        { "text": "콘서트에 갈까요?", "translation": "Shall we go to a concert?", "note": "The place goes in front, with 에." },
+        { "text": "같이 콘서트에 갈까요?", "translation": "Shall we go to a concert together?", "note": "같이 makes it an invitation." },
+        { "text": "토요일에 같이 콘서트에 갈까요?", "translation": "Shall we go to a concert together on Saturday?", "note": "The time goes to the front." },
+        { "text": "시간이 있으면 토요일에 같이 콘서트에 갈까요?", "translation": "If you have time, shall we go to a concert together on Saturday?", "note": "A polite way out for the other person: 시간이 있으면, if you have time." }
+      ],
+      "mistakes": [
+        { "en": "The weather is nice. Shall we go out for a walk?", "wrong": "날씨가 좋아서 산책할까요?", "right": "날씨가 좋아요. 산책할까요?", "why": "A suggestion can't follow a reason with 서, just like a request. Make two sentences." },
+        { "en": "Shall we eat? (You ask a friend.)", "wrong": "먹어까요?", "right": "먹을까요?", "why": "까요 doesn't join the 어요 form. It needs the stem and 을: 먹 + 을까요." }
+      ],
+      "dialogue": {
+        "scene": "Junho calls Yuna. They want to spend some time together.",
+        "lines": [
+          { "who": "Junho", "text": "유나 씨, 토요일에 같이 놀까요?", "translation": "Yuna, shall we hang out on Saturday?" },
+          { "who": "Yuna", "text": "좋아요! 뭐 할까요?", "translation": "Great! What shall we do?" },
+          { "who": "Junho", "text": "등산 어때요?", "translation": "How about hiking?" },
+          { "who": "Yuna", "text": "음… 등산은 힘들어요. 콘서트는 어때요?", "translation": "Um … hiking is tiring. How about a concert?" },
+          { "who": "Junho", "text": "콘서트는 비싸요. 식당에 가서 냉면을 먹을까요?", "translation": "Concerts are expensive. Shall we go to a restaurant and have naengmyeon?" },
+          { "who": "Yuna", "text": "네, 냉면 좋아요!", "translation": "Yes, naengmyeon sounds good!" },
+          { "who": "Junho", "text": "그럼 지금 갈까요?", "translation": "Then shall we go now?" },
+          { "who": "Yuna", "text": "준호 씨, 오늘은 월요일이에요!", "translation": "Junho, today is Monday!" }
+        ],
+        "check": {
+          "q": "What do they agree on in the end?",
+          "options": ["Going hiking", "Eating naengmyeon", "Going to a concert"],
+          "answer": 1,
+          "why": "Hiking is too tiring and the concert too expensive. To the noodles Yuna says 냉면 좋아요!"
+        }
+      },
+      "test": [
+        {
+          "q": "Someone looks tired at the wheel. You offer: \"Shall I drive?\"",
+          "options": ["제가 운전하세요", "제가 운전했어요", "제가 운전할까요?", "제가 운전하고 싶어요?"],
+          "answer": 2,
+          "why": "제가 with ㄹ까요 is an offer. It leaves the decision to the other person."
+        },
+        {
+          "q": "You walk past a restaurant and your friend says 냉면 어때요? What does your friend want?",
+          "options": ["To suggest naengmyeon", "To know how naengmyeon is made", "To say that they don't like naengmyeon"],
+          "answer": 0,
+          "why": "A thing with 어때요? is a suggestion: \"how about …?\""
+        }
+      ],
+      "culture": "냉면 comes ice-cold, often with a pair of scissors to cut the long noodles. There are two famous styles, named after cities in the north: Pyongyang style in a clear, mild broth and Hamhung style with a hot red sauce."
+    },
+    {
+      "slug": "lets-and-want-to",
+      "title": "Let's go! Do you want to?",
+      "goal": "Ask what someone feels like doing, say what you'd like, and say let's.",
+      "description": "Ask do you want to in Korean with 을래요, say let's with 읍시다, and find out who you should not say it to. With a snack bar dialogue, audio and practice.",
+      "intro": "What do you want to drink? I'll have green tea. Everyone, let's order! Around a table you need two endings all the time: 을래요 for what someone feels like, and 읍시다 for \"let's\". One is warm and light, the other needs some care.",
+      "sentence": {
+        "text": "떡볶이를 먹을래요?",
+        "translation": "Do you want to eat tteokbokki?",
+        "parts": [
+          { "t": "떡볶이", "means": "tteokbokki", "note": "Chewy rice cakes in a spicy red sauce." },
+          { "t": "를", "means": "marks what you eat" },
+          { "t": "먹", "means": "eat" },
+          { "t": "을래요", "means": "do you want to?", "grammar": true, "note": "을래요 after a consonant, ㄹ래요 after a vowel. It asks what the other person feels like right now." }
+        ]
+      },
+      "words": ["tteokbokki", "sikida", "nokcha", "yeoreobun", "eumnyosu", "ppalli", "meonjeo", "nagada"],
+      "grammar": {
+        "title": "(으)ㄹ래요? and (으)ㅂ시다",
+        "body": [
+          "(으)ㄹ래요 is built like 을까요: 가다 becomes 갈래요, 먹다 becomes 먹을래요. As a question it means \"do you want to?\". As an answer it tells what you have picked: 저는 녹차 마실래요, I'll have green tea.",
+          "It is close to 고 싶어요, but quicker and lighter. 고 싶어요 is a wish, 을래요 is a choice you make on the spot. Use it with friends and people you know, not with your boss.",
+          "(으)ㅂ시다 means \"let's\". After a vowel, ㅂ slips under the last block: 갑시다. After a consonant it is 읍시다: 먹읍시다. A stem in ㄹ loses its ㄹ: 만들다 becomes 만듭시다.",
+          "Be careful with 갑시다. It fits a group of equals, but to someone older or higher up it sounds bossy. Ask them with 을까요 instead."
+        ],
+        "pattern": "stem + (으)ㄹ래요? · stem + (으)ㅂ시다",
+        "table": {
+          "head": ["Verb", "Do you want to?", "Let's"],
+          "rows": [["가다 to go", "갈래요?", "갑시다"], ["시키다 to order", "시킬래요?", "시킵시다"], ["먹다 to eat", "먹을래요?", "먹읍시다"], ["앉다 to sit", "앉을래요?", "앉읍시다"], ["만들다 to make", "만들래요?", "만듭시다"], ["듣다 to listen", "들을래요?", "들읍시다"]]
+        },
+        "examples": [
+          { "text": "뭐 마실래요?", "translation": "What do you want to drink?" },
+          { "text": "저는 녹차 마실래요.", "translation": "I'll have green tea." },
+          { "text": "여러분, 빨리 갑시다!", "translation": "Everyone, let's go quickly!" }
+        ],
+        "tip": "까요 asks \"what do you think?\", 래요 asks \"what do you feel like?\", and 시다 has already decided.",
+        "check": {
+          "q": "Your hiking group is hungry. How do you say \"Let's eat!\"?",
+          "options": ["먹습시다!", "먹을래요!", "먹읍시다!"],
+          "answer": 2,
+          "why": "After a consonant it is 읍시다. 습 belongs to other endings, and 먹을래요 only says what you want yourself."
+        }
+      },
+      "fill": [
+        { "text": "뭐 __?", "translation": "What do you want to drink?", "options": ["마시을래요", "마실래요", "마십시다"], "answer": 1, "why": "마시 ends in a vowel, so ㄹ goes under the block: 마실래요. 마십시다 would mean \"let's drink\"." },
+        {
+          "text": "여러분, 책을 __!",
+          "translation": "Everyone, let's read the book!",
+          "options": ["읽읍시다", "읽습시다", "읽시다"],
+          "answer": 0,
+          "why": "읽 ends in a consonant, so \"let's\" is 읍시다. Only a stem that ends in a vowel, like 가, can take ㅂ under its own block."
+        },
+        {
+          "text": "저는 먼저 집에 __.",
+          "translation": "I'm going to go home first.",
+          "options": ["갑시다", "갈까요", "갈래요"],
+          "answer": 2,
+          "why": "저는 says that it is about you alone. 갈래요 tells what you have picked. 갑시다 means \"let's go\", and 갈까요 asks a question."
+        }
+      ],
+      "build": [
+        {
+          "en": "Do you want to go out together in the evening?",
+          "tiles": ["저녁에", "같이", "나갈래요?"],
+          "also": [["같이", "저녁에", "나갈래요?"]]
+        },
+        {
+          "en": "Everyone, let's order the drinks first.",
+          "tiles": ["여러분,", "음료수를", "먼저", "시킵시다."],
+          "also": [["여러분,", "먼저", "음료수를", "시킵시다."]]
+        },
+        {
+          "en": "Then I'll have green tea.",
+          "tiles": ["그럼", "저는", "녹차", "마실래요."],
+          "also": [["저는", "그럼", "녹차", "마실래요."]]
+        }
+      ],
+      "grow": [
+        { "text": "먹을래요?", "translation": "Do you want to eat?", "note": "The shortest invitation at any table." },
+        { "text": "떡볶이를 먹을래요?", "translation": "Do you want to eat tteokbokki?", "note": "What you eat goes before the verb." },
+        { "text": "나가서 떡볶이를 먹을래요?", "translation": "Do you want to go out and eat tteokbokki?", "note": "나가다 becomes 나가서: you go out, and there you eat." },
+        { "text": "지금 안 바쁘면 나가서 떡볶이를 먹을래요?", "translation": "If you're not busy now, do you want to go out and eat tteokbokki?", "note": "A condition with 면 opens the sentence and leaves the other person a choice." }
+      ],
+      "mistakes": [
+        { "en": "Shall we go? (You talk to your teacher.)", "wrong": "선생님, 갑시다.", "right": "선생님, 갈까요?", "why": "갑시다 tells people what happens next. To a teacher, ask a question with 을까요." },
+        { "en": "Let's make kimchi.", "wrong": "김치를 만들읍시다.", "right": "김치를 만듭시다.", "why": "A stem that ends in ㄹ drops it before ㅂ시다: 만들, 만드, 만듭시다." }
+      ],
+      "dialogue": {
+        "scene": "Hana and Tom sit down in a small snack bar. The food comes fast.",
+        "lines": [
+          { "who": "Hana", "text": "톰 씨, 뭐 먹을래요?", "translation": "Tom, what do you want to eat?" },
+          { "who": "Tom", "text": "저는 떡볶이 먹을래요!", "translation": "I'll have tteokbokki!" },
+          { "who": "Hana", "text": "여기 떡볶이는 매워요. 괜찮아요?", "translation": "The tteokbokki here is spicy. Is that okay?" },
+          { "who": "Tom", "text": "네, 괜찮아요. 빨리 시킵시다!", "translation": "Yes, it's fine. Let's order quickly!" },
+          { "who": "Hana", "text": "음료수도 시킬래요?", "translation": "Do you want to order a drink, too?" },
+          { "who": "Tom", "text": "아니요, 괜찮아요.", "translation": "No, thank you." },
+          { "who": "Hana", "text": "아, 떡볶이가 나왔어요. 톰 씨가 먼저 드세요.", "translation": "Oh, the tteokbokki is here. You go first, Tom." },
+          { "who": "Tom", "text": "아, 매워요! 저기요, 우유 주세요! 빨리요!", "translation": "Ow, that's spicy! Excuse me, milk, please! Quickly!" }
+        ],
+        "check": {
+          "q": "Why does Tom ask for milk after all?",
+          "options": ["The water is finished", "The food is too spicy", "Hana doesn't want a drink"],
+          "answer": 1,
+          "why": "Tom said 괜찮아요 to everything, then took a bite: 아, 매워요!"
+        }
+      },
+      "test": [
+        {
+          "q": "Who should you not say 갑시다 to?",
+          "options": ["Your boss", "Friends in your hiking club", "A classmate of your age"],
+          "answer": 0,
+          "why": "읍시다 sounds bossy to someone older or higher up. Ask with 갈까요 instead."
+        },
+        {
+          "q": "A friend asks 커피 마실래요? What does the friend mean?",
+          "options": ["I drank coffee", "Do you want some coffee?", "Coffee is what I like", "Please make me some coffee"],
+          "answer": 1,
+          "why": "을래요 with a question mark asks what you feel like right now."
+        }
+      ],
+      "culture": "Water is free in Korean restaurants, but you often get it yourself. Look for a sign that says 물은 셀프, \"water is self\". 셀프 is the English word self, and it means that nobody will bring it to you."
+    },
+    {
+      "slug": "go-to-do",
+      "title": "Go somewhere to do something",
+      "goal": "Say what you are going, coming or heading out for.",
+      "description": "Say why you are going somewhere in Korean: 사러 가요, 먹으러 가요, 놀러 오세요. Learn when 러 works and when it doesn't, with audio, a dialogue and a quiz.",
+      "intro": "Where are you going, and what for? In English a small \"to\" does the job: I'm going to the post office to send a letter. Korean has an ending just for this, 러 or 으러, and it only works together with coming and going.",
+      "sentence": {
+        "text": "편지를 보내러 우체국에 가요.",
+        "translation": "I'm going to the post office to send a letter.",
+        "parts": [
+          { "t": "편지", "means": "letter" },
+          { "t": "를", "means": "marks what you send" },
+          { "t": "보내", "means": "send", "note": "The stem of 보내다." },
+          { "t": "러", "means": "in order to", "grammar": true, "note": "러 after a vowel or ㄹ, 으러 after other consonants. It says what the trip is for." },
+          { "t": "우체국", "means": "post office" },
+          { "t": "에", "means": "to" },
+          { "t": "가요", "means": "go", "grammar": true, "note": "After 러 you need a verb of coming or going." }
+        ]
+      },
+      "words": ["ucheguk", "pyeonji", "baekhwajeom", "batda", "jareuda", "miyongsil", "danyeooda", "yakguk"],
+      "grammar": {
+        "title": "(으)러 가요: go to do something",
+        "body": [
+          "Drop 다 and add 러 after a vowel: 사러, to buy. After a consonant add 으러: 먹으러, to eat. A stem in ㄹ takes only 러: 놀러. It is the same split as with 면 and 으면.",
+          "Then comes a verb of coming or going, like 가다, 오다, 나가다 or 다녀오다. No other kind of verb will do. \"I bought a book to learn Korean\" doesn't work with 러, because buying isn't going anywhere.",
+          "The place can stand before or after the reason: 우체국에 편지를 보내러 가요 is just as good. The time is shown only by the moving verb: 사러 갔어요, I went to buy.",
+          "One phrase you will hear a lot is 놀러 오세요. Word for word it is \"come to play\", but it means \"come over some time\"."
+        ],
+        "pattern": "stem + (으)러 + 가다 / 오다 / 나가다 / 다녀오다",
+        "table": {
+          "head": ["Verb", "In order to …", "Example"],
+          "rows": [
+            ["사다 to buy", "사러", "빵을 사러 가요"],
+            ["자르다 to cut", "자르러", "머리를 자르러 가요"],
+            ["먹다 to eat", "먹으러", "점심을 먹으러 나가요"],
+            ["받다 to receive", "받으러", "선물을 받으러 와요"],
+            ["놀다 to hang out", "놀러", "친구 집에 놀러 가요"],
+            ["듣다 to listen", "들으러", "음악을 들으러 가요"]
+          ]
+        },
+        "examples": [
+          { "text": "옷을 사러 백화점에 갔어요.", "translation": "I went to the department store to buy clothes." },
+          { "text": "머리를 자르러 미용실에 가요.", "translation": "I'm going to the hair salon to get my hair cut." },
+          { "text": "우리 집에 놀러 오세요!", "translation": "Come over to our place!" }
+        ],
+        "tip": "러 always has its shoes on: it is only happy when a verb of coming or going follows.",
+        "check": { "q": "How do you say \"I'm going out to eat\"?", "options": ["먹으러 나가요", "먹러 나가요", "먹어러 나가요"], "answer": 0, "why": "먹 ends in a consonant, so it takes 으러." }
+      },
+      "fill": [
+        {
+          "text": "약을 __ 약국에 가요.",
+          "translation": "I'm going to the pharmacy to buy medicine.",
+          "options": ["사으러", "사고", "사러"],
+          "answer": 2,
+          "why": "사 ends in a vowel, so only 러 follows. 사고 would mean that you buy it first and go there later."
+        },
+        { "text": "점심을 __ 식당에 갔어요.", "translation": "I went to the restaurant to have lunch.", "options": ["먹으러", "먹러", "먹었으러"], "answer": 0, "why": "먹 ends in a consonant, so it is 으러. Only 갔어요 shows the past." },
+        { "text": "친구가 선물을 __ 왔어요.", "translation": "My friend came to get the present.", "options": ["받러", "받으러", "받아러"], "answer": 1, "why": "The stem 받 ends in a consonant. 러 never joins the 아요 form." }
+      ],
+      "build": [
+        {
+          "en": "I'm going to the market to buy fruit.",
+          "tiles": ["과일을", "사러", "시장에", "가요."],
+          "also": [["시장에", "과일을", "사러", "가요."]]
+        },
+        {
+          "en": "I went to the post office and back to send a letter.",
+          "tiles": ["편지를", "보내러", "우체국에", "다녀왔어요."],
+          "also": [["우체국에", "편지를", "보내러", "다녀왔어요."]]
+        },
+        { "en": "Did you come to get your hair cut?", "tiles": ["머리를", "자르러", "왔어요?"] }
+      ],
+      "grow": [
+        { "text": "백화점에 갔어요.", "translation": "I went to the department store.", "note": "The trip and the place." },
+        { "text": "선물을 사러 백화점에 갔어요.", "translation": "I went to the department store to buy a present.", "note": "What the trip was for goes in front, with 러." },
+        { "text": "어머니 선물을 사러 백화점에 갔어요.", "translation": "I went to the department store to buy a present for my mother.", "note": "어머니 stands right before 선물. Two nouns side by side need nothing in between." },
+        {
+          "text": "어제 어머니 생일 선물을 사러 백화점에 갔어요.",
+          "translation": "Yesterday I went to the department store to buy a birthday present for my mother.",
+          "note": "The time opens the sentence, and 생일 says which kind of present."
+        }
+      ],
+      "mistakes": [
+        { "en": "I came to see a film.", "wrong": "영화를 봐러 왔어요.", "right": "영화를 보러 왔어요.", "why": "러 joins the stem 보, not the form from 봐요." },
+        { "en": "I went to the shop to buy milk.", "wrong": "우유를 샀으러 가게에 갔어요.", "right": "우유를 사러 가게에 갔어요.", "why": "The past belongs to the last verb only. 러 never follows a past form." }
+      ],
+      "dialogue": {
+        "scene": "Minsu meets Hana in the street. Hana is carrying a big bag.",
+        "lines": [
+          { "who": "Minsu", "text": "하나 씨, 어디 다녀왔어요?", "translation": "Hana, where have you been?" },
+          { "who": "Hana", "text": "어머니 선물을 사러 백화점에 다녀왔어요.", "translation": "I went to the department store to buy a present for my mother." },
+          { "who": "Minsu", "text": "뭐 샀어요?", "translation": "What did you buy?" },
+          { "who": "Hana", "text": "예쁜 구두를 샀어요!", "translation": "I bought some pretty shoes!" },
+          { "who": "Minsu", "text": "어머니 구두예요?", "translation": "Are they your mother's shoes?" },
+          { "who": "Hana", "text": "아니요, 이거는 제 구두예요.", "translation": "No, these are my shoes." },
+          { "who": "Minsu", "text": "그럼 어머니 선물은요?", "translation": "Then what about your mother's present?" },
+          { "who": "Hana", "text": "내일 다시 사러 갈 거예요!", "translation": "I'm going back tomorrow to buy it!" }
+        ],
+        "check": {
+          "q": "What is in Hana's bag?",
+          "options": ["A present for Hana's mother", "A letter from the post office", "Shoes for Hana"],
+          "answer": 2,
+          "why": "Hana went for a present, but says 제 구두예요: they are Hana's own shoes."
+        }
+      },
+      "test": [
+        { "q": "책을 빌리러 … Which verb can follow?", "options": ["읽어요", "가요", "공부해요", "앉아요"], "answer": 1, "why": "After 러 only coming and going work: 책을 빌리러 가요, I'm going to borrow a book." },
+        {
+          "q": "What does 친구가 우리 집에 놀러 왔어요 mean?",
+          "options": ["My friend came over to spend time with me", "My friend and I went out to play sports", "My friend moved into our house"],
+          "answer": 0,
+          "why": "놀러 오다 is to come over for a visit, just to have a good time together."
+        }
+      ],
+      "culture": "A Korean 우체국 does more than send letters. It is also a bank, where people keep savings accounts and take out insurance. You find it by its red sign with the outline of a flying swallow."
+    },
+    {
+      "slug": "plan-and-decide",
+      "title": "I'm going to, I've decided to",
+      "goal": "Talk about what you intend to do and what you have decided.",
+      "description": "Talk about plans and decisions in Korean: 려고 해요 for what you intend to do, 기로 했어요 for what you have decided. With audio, a dialogue and practice.",
+      "intro": "Some plans are still in your head: I'm thinking of moving. Others are settled: we've decided to get married. Korean keeps the two apart. You learn 으려고 해요 for the plan and 기로 했어요 for the decision.",
+      "sentence": {
+        "text": "내년에 이사하려고 해요.",
+        "translation": "I'm planning to move next year.",
+        "parts": [
+          { "t": "내년", "means": "next year" },
+          { "t": "에", "means": "marks the time" },
+          { "t": "이사하", "means": "move house", "note": "The stem of 이사하다." },
+          { "t": "려고", "means": "with the plan to", "grammar": true, "note": "려고 after a vowel or ㄹ, 으려고 after other consonants." },
+          { "t": "해요", "means": "do", "grammar": true, "note": "Together they mean \"I'm planning to\". 해요 carries the time and the politeness." }
+        ]
+      },
+      "words": ["gyehoek", "isahada", "gyeolhonhada", "moeuda", "salda", "danida", "jigeop", "saenggakada"],
+      "grammar": {
+        "title": "(으)려고 해요 and 기로 했어요",
+        "body": [
+          "(으)려고 해요 says what you intend to do. After a vowel or ㄹ add 려고, after other consonants 으려고: 가려고 해요, 먹으려고 해요. You have a plan, but it can still change.",
+          "기로 했어요 says that it is decided. 기로 joins every stem without any change: 가기로 했어요, 먹기로 했어요. Because the decision has already been made, it is nearly always in the past. It is also the way to talk about something you agreed on together.",
+          "How does this fit with 을 거예요? That one simply tells what will happen. 려고 해요 shows the intention behind it, and 기로 했어요 the moment you made up your mind.",
+          "If you decide against something, put 안 before the verb: 안 가기로 했어요, I decided not to go."
+        ],
+        "pattern": "stem + (으)려고 해요 · stem + 기로 했어요",
+        "table": {
+          "head": ["Verb", "I'm planning to", "I've decided to"],
+          "rows": [
+            ["이사하다 to move", "이사하려고 해요", "이사하기로 했어요"],
+            ["배우다 to learn", "배우려고 해요", "배우기로 했어요"],
+            ["찾다 to look for", "찾으려고 해요", "찾기로 했어요"],
+            ["먹다 to eat", "먹으려고 해요", "먹기로 했어요"],
+            ["살다 to live", "살려고 해요", "살기로 했어요"],
+            ["듣다 to listen", "들으려고 해요", "듣기로 했어요"]
+          ]
+        },
+        "examples": [
+          { "text": "돈을 모으려고 해요.", "translation": "I'm planning to save money." },
+          { "text": "우리는 내년에 결혼하기로 했어요.", "translation": "We've decided to get married next year." },
+          { "text": "학교에 자전거로 다니기로 했어요.", "translation": "I've decided to go to school by bike." }
+        ],
+        "tip": "려고 is a pencil, 기로 is a pen. What is written with 기로 is meant to stay.",
+        "check": { "q": "You and a friend agreed to meet on Friday. What do you say?", "options": ["금요일에 만나러 했어요", "금요일에 만나기로 했어요", "금요일에 만나고 했어요"], "answer": 1, "why": "An agreement is a decision that has been made: 만나기로 했어요." }
+      },
+      "fill": [
+        { "text": "한국에서 __ 해요.", "translation": "I'm planning to live in Korea.", "options": ["살려고", "살으려고", "살러고"], "answer": 0, "why": "살 ends in ㄹ, so it takes only 려고, with no 으." },
+        { "text": "우리는 봄에 __ 했어요.", "translation": "We've decided to get married in spring.", "options": ["결혼하러", "결혼해기로", "결혼하기로"], "answer": 2, "why": "기로 joins the bare stem 결혼하. 러 only works with coming and going." },
+        { "text": "저녁에 라면을 __ 해요.", "translation": "I'm planning to eat ramyeon in the evening.", "options": ["먹려고", "먹으려고", "먹어려고"], "answer": 1, "why": "먹 ends in a consonant, so 으 slips in before 려고." }
+      ],
+      "build": [
+        { "en": "I'm planning to go hiking on the weekend.", "tiles": ["주말에", "등산하려고", "해요."] },
+        { "en": "I've decided to live with a friend.", "tiles": ["친구하고", "같이", "살기로", "했어요."] },
+        { "en": "I'm planning to save money and travel.", "tiles": ["돈을", "모아서", "여행하려고", "해요."] }
+      ],
+      "grow": [
+        { "text": "배우려고 해요.", "translation": "I'm planning to learn.", "note": "The verb of your plan and 려고 해요." },
+        { "text": "한국어를 배우려고 해요.", "translation": "I'm planning to learn Korean.", "note": "What you learn goes in front." },
+        { "text": "올해 한국어를 열심히 배우려고 해요.", "translation": "This year I'm planning to study Korean hard.", "note": "The time opens the sentence, and how you do it stands close to the verb." },
+        {
+          "text": "올해 한국어를 열심히 배워서 한국에서 살려고 해요.",
+          "translation": "This year I'm planning to study Korean hard and then live in Korea.",
+          "note": "The first step links up with 서, because the second one builds on it. 려고 해요 moves to the end."
+        }
+      ],
+      "mistakes": [
+        { "en": "I decided not to buy it.", "wrong": "사기로 안 했어요.", "right": "안 사기로 했어요.", "why": "You did decide. What you don't do is buy, so 안 stands before 사기로." },
+        { "en": "I'm planning to look for a job.", "wrong": "직업을 찾려고 해요.", "right": "직업을 찾으려고 해요.", "why": "찾 ends in a consonant, so it takes 으려고." }
+      ],
+      "dialogue": {
+        "scene": "It is the third of January. Yuna asks Mark about the new year.",
+        "lines": [
+          { "who": "Yuna", "text": "마크 씨, 올해 계획이 뭐예요?", "translation": "Mark, what are your plans for this year?" },
+          { "who": "Mark", "text": "운동하려고 해요. 그래서 매일 일찍 일어나기로 했어요!", "translation": "I'm planning to exercise. So I've decided to get up early every day!" },
+          { "who": "Yuna", "text": "와! 오늘은 몇 시에 일어났어요?", "translation": "Wow! What time did you get up today?" },
+          { "who": "Mark", "text": "열한 시에 일어났어요.", "translation": "I got up at eleven." },
+          { "who": "Yuna", "text": "열한 시요?", "translation": "At eleven?" },
+          { "who": "Mark", "text": "네. 침대에서 계획을 열심히 생각했어요.", "translation": "Yes. I was in bed, thinking hard about my plan." },
+          { "who": "Yuna", "text": "그럼 운동은 언제 시작할 거예요?", "translation": "So when will you start exercising?" },
+          { "who": "Mark", "text": "내일부터 하기로 했어요!", "translation": "I've decided to start tomorrow!" }
+        ],
+        "check": {
+          "q": "What has Mark done for the plan so far?",
+          "options": ["Got up early every day", "Gone to exercise twice", "Only thought about it"],
+          "answer": 2,
+          "why": "Mark got up at eleven and says 계획을 열심히 생각했어요. The exercise starts tomorrow."
+        }
+      },
+      "test": [
+        {
+          "q": "You and your family talked it over, and now it is settled. How do you say \"We've decided to move\"?",
+          "options": ["이사하기로 했어요", "이사하러 갔어요", "이사할까요?", "이사하고 싶어요"],
+          "answer": 0,
+          "why": "기로 했어요 is for a decision that has been made. 고 싶어요 would only be a wish."
+        },
+        {
+          "q": "Someone says 여행을 가려고 해요. What do you know?",
+          "options": ["They are back from a trip", "They are planning a trip", "They want you to come along"],
+          "answer": 1,
+          "why": "려고 해요 shows an intention. The trip is planned, but it hasn't happened yet."
+        }
+      ],
+      "culture": "Koreans have a word for plans like Mark's: 작심삼일, \"a decision that lasts three days\". People use it with a smile when someone gives up a new habit soon after New Year."
+    },
+    {
+      "slug": "only-and-nothing-but",
+      "title": "Only one left: say only in two ways",
+      "goal": "Say that there is only a little of something, and that it isn't enough.",
+      "description": "Two ways to say only in Korean: 만 and 밖에. Learn why 밖에 always needs a negative verb, ask for just a little, and read a short story with audio.",
+      "intro": "Only one ticket, only coins, just a little, please. Korean has two ways to say \"only\". 만 is easy and works everywhere. 밖에 adds a sigh, \"nothing but that\", and has one strict rule that surprises every English speaker.",
+      "sentence": {
+        "text": "지갑에 동전밖에 없어요.",
+        "translation": "There are only coins in my wallet.",
+        "parts": [
+          { "t": "지갑", "means": "wallet" },
+          { "t": "에", "means": "in" },
+          { "t": "동전", "means": "coins" },
+          { "t": "밖에", "means": "nothing but", "grammar": true, "note": "It joins the word in front, with no space. It looks like 밖에, outside: \"outside of coins\"." },
+          { "t": "없어요", "means": "there isn't", "grammar": true, "note": "The verb must be negative, even though English says \"there are\"." }
+        ]
+      },
+      "words": ["jogeum", "namda", "dongjeon", "hyeongeum", "pyo-ticket", "jari-seat", "mulgeon", "geunyang"],
+      "grammar": {
+        "title": "만 and 밖에: two ways to say only",
+        "body": [
+          "만 goes right behind the word: 물만 마셔요, I only drink water. It takes the place of 은, 는, 이, 가, 을 and 를, but stays behind 에 and 에서: 집에서만, only at home. The verb is a normal one.",
+          "밖에 also goes right behind the word, but the verb after it has to be negative: 없어요, 안, 못 or 몰라요. 물밖에 안 마셔요 is literally \"outside of water, I don't drink\". In English that is still \"I only drink water\".",
+          "What is the difference? 만 just states it. 밖에 says that it is less than you would like or expect: 현금이 조금밖에 없어요, I have only a little cash, and that is a problem.",
+          "When you ask for something, only 만 works: 조금만 주세요, just a little, please."
+        ],
+        "pattern": "word + 만 + verb · word + 밖에 + negative verb",
+        "table": {
+          "head": ["Only …", "만 + normal verb", "밖에 + negative verb"],
+          "rows": [
+            ["only cash", "현금만 있어요", "현금밖에 없어요"],
+            ["only water", "물만 마셔요", "물밖에 안 마셔요"],
+            ["only one is left", "하나만 남았어요", "하나밖에 안 남았어요"],
+            ["slept only three hours", "세 시간만 잤어요", "세 시간밖에 못 잤어요"],
+            ["just a little, please", "조금만 주세요", "not possible"]
+          ]
+        },
+        "examples": [
+          { "text": "현금만 받아요.", "translation": "We only take cash." },
+          { "text": "자리가 하나밖에 없어요.", "translation": "There is only one seat." },
+          { "text": "조금만 주세요.", "translation": "Just a little, please." }
+        ],
+        "tip": "밖에 and a \"no\" always travel together. If you hear 밖에, wait for 안, 못 or 없어요.",
+        "check": { "q": "How do you say \"I only have coins\"?", "options": ["동전밖에 있어요", "동전밖에 없어요", "동전만 없어요"], "answer": 1, "why": "밖에 needs the negative 없어요. 동전만 없어요 would mean that coins are the one thing you don't have." }
+      },
+      "fill": [
+        { "text": "저는 주말__ 운동해요.", "translation": "I only exercise on weekends.", "options": ["에만", "만에", "밖에"], "answer": 0, "why": "만 stays behind 에: 주말에만. 밖에 would need a negative verb." },
+        { "text": "표가 하나__ 남았어요.", "translation": "Only one ticket is left.", "options": ["밖에", "도", "만"], "answer": 2, "why": "남았어요 is a normal verb without \"not\", so only 만 fits. With 밖에 it would be 안 남았어요." },
+        { "text": "돈이 천 원밖에 __.", "translation": "I only have 1,000 won.", "options": ["있어요", "없어요", "남았어요"], "answer": 1, "why": "After 밖에 the verb is always negative: 없어요." }
+      ],
+      "build": [
+        { "en": "Just a little kimchi, please.", "tiles": ["김치를", "조금만", "주세요."] },
+        { "en": "There are only coins in the bag.", "tiles": ["가방에", "동전밖에", "없어요."] },
+        { "en": "I only slept three hours yesterday.", "tiles": ["어제", "세", "시간밖에", "못", "잤어요."] }
+      ],
+      "grow": [
+        { "text": "자리가 없어요.", "translation": "There are no seats.", "note": "A plain negative sentence." },
+        { "text": "자리가 하나밖에 없어요.", "translation": "There is only one seat.", "note": "하나밖에 goes before 없어요. Now it means \"none, except one\"." },
+        { "text": "콘서트 자리가 하나밖에 없어요.", "translation": "There is only one seat for the concert.", "note": "콘서트 in front says which seats you mean." },
+        { "text": "콘서트 자리가 하나밖에 없어서 혼자 갔어요.", "translation": "There was only one seat for the concert, so I went alone.", "note": "없어요 becomes 없어서 and gives the reason. The past waits for 갔어요." }
+      ],
+      "mistakes": [
+        { "en": "I only have cash.", "wrong": "현금밖에 있어요.", "right": "현금밖에 없어요.", "why": "English keeps \"have\" positive. After 밖에 Korean needs the negative: 없어요." },
+        { "en": "I only drink water.", "wrong": "물을만 마셔요.", "right": "물만 마셔요.", "why": "만 takes the place of 을. Put it directly behind 물." }
+      ],
+      "dialogue": {
+        "scene": "Junho finds a hat at a market stall and looks into a nearly empty wallet.",
+        "lines": [
+          { "who": "Junho", "text": "이 모자 얼마예요?", "translation": "How much is this hat?" },
+          { "who": "Seller", "text": "만 원이에요. 하나밖에 안 남았어요!", "translation": "It's 10,000 won. There's only one left!" },
+          { "who": "Junho", "text": "카드 괜찮아요?", "translation": "Is a card okay?" },
+          { "who": "Seller", "text": "미안해요. 현금만 받아요.", "translation": "I'm sorry. I only take cash." },
+          { "who": "Junho", "text": "현금은 조금밖에 없어요. 오천 원하고 동전만 있어요.", "translation": "I only have a little cash. I have just 5,000 won and some coins." },
+          { "who": "Seller", "text": "음… 그럼 그냥 오천 원만 주세요.", "translation": "Hm … then just give me 5,000 won." },
+          { "who": "Junho", "text": "와, 감사합니다!", "translation": "Wow, thank you!" }
+        ],
+        "check": { "q": "How much does Junho pay in the end?", "options": ["5,000 won", "10,000 won", "Only some coins"], "answer": 0, "why": "The seller gives in: 그냥 오천 원만 주세요, just give me 5,000 won." }
+      },
+      "story": {
+        "title": "Only one ticket",
+        "lines": [
+          { "text": "민수 씨하고 토요일에 콘서트에 가기로 했어요.", "translation": "Minsu and I decided to go to a concert on Saturday." },
+          { "text": "그래서 제가 표를 사러 갔어요.", "translation": "So I went to buy the tickets." },
+          { "text": "그런데 표가 하나밖에 안 남았어요!", "translation": "But there was only one ticket left!" },
+          { "text": "혼자 가면 재미없어요. 그래서 표를 안 사고 돌아왔어요.", "translation": "It's no fun to go alone. So I came back without buying the ticket." },
+          { "text": "민수 씨가 말했어요. \"괜찮아요. 그냥 떡볶이 먹으러 갈까요?\"", "translation": "Minsu said, \"It's okay. Shall we just go and eat tteokbokki?\"" },
+          { "text": "식당에도 자리가 하나밖에 없었어요.", "translation": "At the restaurant, too, there was only one seat." },
+          { "text": "우리는 떡볶이를 사서 공원에 갔어요. 공원에는 자리가 많았어요.", "translation": "We bought tteokbokki and went to the park. In the park there were lots of seats." },
+          { "text": "음악을 듣고 떡볶이를 먹었어요. 제일 재미있는 콘서트였어요!", "translation": "We listened to music and ate tteokbokki. It was the best concert ever!" }
+        ],
+        "check": {
+          "q": "Where do they eat in the end?",
+          "options": ["At the concert", "In a restaurant", "In the park"],
+          "answer": 2,
+          "why": "The concert has one ticket and the restaurant one seat, so they buy the food and go to the park: 공원에 갔어요."
+        }
+      },
+      "test": [
+        { "q": "Fill the gap: 저는 테니스를 조금__ 못 쳐요. (I can only play tennis a little.)", "options": ["만", "밖에", "도", "까지"], "answer": 1, "why": "못 makes the verb negative, and the meaning is \"only\". That calls for 밖에." },
+        {
+          "q": "Someone fills your plate, and you want just a little. What do you say?",
+          "options": ["조금밖에 주세요", "조금밖에 없어요", "조금만 주세요"],
+          "answer": 2,
+          "why": "In a request only 만 works. 조금밖에 없어요 would tell them that you have only a little."
+        }
+      ],
+      "culture": "Korea pays for nearly everything by card or phone, even a single coffee. At market stalls and street food carts, though, cash still helps. Many sellers also write a bank account number on a piece of cardboard, so that you can send the money from your phone."
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "slug": "first-verbs",
+  "title": "Your first verbs",
+  "goal": "Say what you do, how often and where.",
+  "stage": "Start from zero",
+  "oldCheckpoint": 2,
+  "lessons": [
+    {
+      "slug": "and-also",
+      "title": "And, also: 하고 and 도 with food",
+      "goal": "Ask for several things at once and add one more with \"also\".",
+      "description": "Say and, too and also in Korean with 하고 and 도. Order bread and eggs, add a tea, and learn which small tags 도 replaces, with audio and a short quiz.",
+      "intro": "One thing is rarely enough: you want bread and eggs, and a coffee too. Korean uses two tiny pieces for this, 하고 for \"and\" and 도 for \"too\". Both stick to the end of a word and never change their shape, which makes them a gift for learners.",
+      "sentence": {
+        "text": "빵하고 계란 주세요. 차도 주세요.",
+        "translation": "Bread and eggs, please. Tea too, please.",
+        "parts": [
+          { "t": "빵", "means": "bread" },
+          { "t": "하고", "means": "and", "grammar": true, "note": "It sticks to the first thing, with no space before it." },
+          { "t": "계란", "means": "egg", "note": "Korean doesn't need a plural here. 계란 is one egg or many." },
+          { "t": "주세요", "means": "please give me" },
+          { "t": "차", "means": "tea" },
+          { "t": "도", "means": "too, also", "grammar": true, "note": "It stands where 를 would stand." },
+          { "t": "주세요", "means": "please give me" }
+        ]
+      },
+      "words": ["ppang", "gyeran", "gwail", "ramyeon", "gimbap", "cha-tea", "kolla", "chijeu"],
+      "grammar": {
+        "title": "하고 joins, 도 adds",
+        "body": [
+          "Put 하고 after the first thing to join it to the second: 김밥하고 라면, gimbap and ramyeon. It is the same after a vowel and after a consonant. It joins things and people, not whole sentences.",
+          "도 means \"too\" or \"also\". In English \"too\" often waits until the end of the sentence. In Korean 도 goes right after the thing you add: 차도 주세요, tea too, please.",
+          "도 takes the place of the tags 은/는, 이/가 and 을/를. So 저는 becomes 저도, and 계란이 becomes 계란도. Never use both.",
+          "Watch which word gets 도. 저도 여동생이 있어요 means that I have a younger sister, like you. 저는 여동생도 있어요 means that I have a younger sister as well as, for example, a brother."
+        ],
+        "pattern": "A하고 B / thing or person + 도",
+        "table": {
+          "head": ["Tag", "Without \"too\"", "With \"too\""],
+          "rows": [["은/는", "저는 학생이에요", "저도 학생이에요"], ["은/는", "이 빵은 선물이에요", "이 빵도 선물이에요"], ["이/가", "과일이 있어요", "과일도 있어요"], ["이/가", "치즈가 없어요", "치즈도 없어요"], ["을/를", "계란을 주세요", "계란도 주세요"], ["을/를", "콜라를 주세요", "콜라도 주세요"]]
+        },
+        "examples": [
+          { "text": "김밥하고 라면 주세요.", "translation": "Gimbap and ramyeon, please." },
+          { "text": "저도 학생이에요.", "translation": "I'm a student too." },
+          { "text": "빵이 있어요. 과일도 있어요.", "translation": "There is bread. There is fruit too." }
+        ],
+        "tip": "도 is jealous: when it comes, 은, 는, 이, 가, 을 and 를 have to go.",
+        "check": { "q": "Mark is American, and so are you. What do you say?", "options": ["저는도 미국 사람이에요", "저도 미국 사람이에요", "저하고 미국 사람이에요"], "answer": 1, "why": "도 replaces 는, so 저는 becomes 저도." }
+      },
+      "fill": [
+        { "text": "빵__ 치즈 주세요.", "translation": "Bread and cheese, please.", "options": ["하고", "도", "를"], "answer": 0, "why": "하고 joins two things: bread and cheese." },
+        { "text": "지민 씨__ 회사원이에요.", "translation": "Jimin is an office worker too.", "options": ["는", "하고", "도"], "answer": 2, "why": "도 is \"too\". It takes the place of 는." },
+        { "text": "김밥이 있어요. 라면__ 있어요.", "translation": "There is gimbap. There is ramyeon too.", "options": ["이", "도", "을"], "answer": 1, "why": "You add ramyeon to the list, so 도 stands where 이 was." }
+      ],
+      "build": [
+        { "en": "Gimbap and cola, please.", "tiles": ["김밥하고", "콜라", "주세요."] },
+        { "en": "I have a younger sister too. (Like you.)", "tiles": ["저도", "여동생이", "있어요."] },
+        { "en": "I have tea and bread.", "tiles": ["저는", "차하고", "빵이", "있어요."] }
+      ],
+      "grow": [
+        { "text": "라면 주세요.", "translation": "Ramyeon, please.", "note": "The simplest order." },
+        { "text": "라면하고 김밥 주세요.", "translation": "Ramyeon and gimbap, please.", "note": "하고 sticks to 라면 and joins the next dish." },
+        { "text": "저기요, 라면하고 김밥 주세요.", "translation": "Excuse me, ramyeon and gimbap, please.", "note": "Get attention first." },
+        { "text": "저기요, 라면하고 김밥 주세요. 콜라도 주세요.", "translation": "Excuse me, ramyeon and gimbap, please. Cola too, please.", "note": "You remember one more thing: 도 adds it to what you ordered." }
+      ],
+      "mistakes": [
+        { "en": "I'm a student too.", "wrong": "저는도 학생이에요.", "right": "저도 학생이에요.", "why": "도 takes the place of 는. You can't have both." },
+        { "en": "Coffee too, please.", "wrong": "도 커피 주세요.", "right": "커피도 주세요.", "why": "도 is not a word of its own like \"also\". It sticks to the end of what you add." }
+      ],
+      "dialogue": {
+        "scene": "It is raining. Hana visits Tom and is hungry.",
+        "lines": [
+          { "who": "Hana", "text": "톰 씨, 라면 있어요?", "translation": "Tom, do you have ramyeon?" },
+          { "who": "Tom", "text": "네, 있어요. 김치도 있어요.", "translation": "Yes, I do. I have kimchi too." },
+          { "who": "Hana", "text": "와! 계란도 있어요?", "translation": "Wow! Do you have eggs too?" },
+          { "who": "Tom", "text": "네, 계란하고 치즈도 있어요. 그런데 물이 없어요.", "translation": "Yes, I have eggs and cheese too. But there's no water." },
+          { "who": "Hana", "text": "물이 없어요?", "translation": "There's no water?" },
+          { "who": "Tom", "text": "네. 콜라하고 주스가 있어요.", "translation": "Right. I have cola and juice." },
+          { "who": "Hana", "text": "콜라 라면… 아니요, 괜찮아요.", "translation": "Cola ramyeon… No, thank you." }
+        ],
+        "check": { "q": "What does Tom not have?", "options": ["Water", "Eggs", "Cheese"], "answer": 0, "why": "물이 없어요: there is no water, so there will be no ramyeon either." }
+      },
+      "test": [
+        {
+          "q": "Yuna orders coffee. You want coffee too. What do you say?",
+          "options": ["저는 커피도 주세요", "저하고 커피 주세요", "저도 커피 주세요"],
+          "answer": 2,
+          "why": "You are the one who is added, so 도 goes on 저. 커피도 would mean that you want coffee on top of something else."
+        },
+        { "q": "How do you say \"bread and tea\"?", "options": ["빵이하고 차", "빵하고 차", "빵 차하고"], "answer": 1, "why": "하고 goes straight on the first word, with no other tag, and the second word follows." }
+      ],
+      "culture": "Ramyeon and gimbap are a classic pair at small, cheap restaurants called 분식집. Many Korean convenience stores have hot water and a few tables, so you can eat your cup of ramyeon right there."
+    },
+    {
+      "slug": "daily-verbs",
+      "title": "Korean verbs for every day",
+      "goal": "Say what you are doing now and what you do every day.",
+      "description": "Turn Korean dictionary verbs into real sentences. Learn the polite 아요 and 어요 endings with go, eat, watch, do and study, plus a chat about your day.",
+      "intro": "In a dictionary every Korean verb ends in 다: 가다, 먹다, 보다. Nobody talks to you like that, though. In this lesson you learn the polite everyday ending, and with it the question friends ask all the time: \"What are you doing?\"",
+      "sentence": {
+        "text": "저는 지금 밥을 먹어요.",
+        "translation": "I am eating now.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "지금", "means": "now", "note": "It says when, so it comes before the action." },
+          { "t": "밥", "means": "meal; rice" },
+          { "t": "을", "means": "marks what you eat", "note": "The same tag as in 비빔밥을 주세요." },
+          { "t": "먹", "means": "eat", "grammar": true, "note": "What is left of 먹다 without 다." },
+          { "t": "어요", "means": "polite ending", "grammar": true, "note": "어요, because the last vowel is ㅓ. After ㅏ or ㅗ it is 아요." }
+        ]
+      },
+      "words": ["hada", "gada", "meokda", "boda", "jigeum", "bap", "yeonghwa", "gongbuhada"],
+      "grammar": {
+        "title": "The polite ending: 아요 or 어요",
+        "body": [
+          "Take off 다 and look at the last vowel that is left. If it is ㅏ or ㅗ, add 아요. If it is another vowel, add 어요: 먹다 becomes 먹어요. When two vowels meet they usually melt together: 가 + 아요 is 가요, and 보 + 아요 is 봐요.",
+          "하다, to do, has its own form: 해요. That gives you many verbs at once, because lots of them end in 하다: 공부하다 becomes 공부해요.",
+          "One form fits I, you, we and they. It covers \"I eat\" and also \"I am eating\", so don't look for an extra word for \"am\". The verb always comes last, after the thing with 을 or 를."
+        ],
+        "pattern": "ㅏ, ㅗ + 아요 / other vowels + 어요 / 하다 → 해요",
+        "table": {
+          "head": ["Dictionary", "Last vowel", "Polite form"],
+          "rows": [
+            ["가다 (to go)", "ㅏ → 아요", "가요"],
+            ["보다 (to see)", "ㅗ → 아요", "봐요"],
+            ["먹다 (to eat)", "ㅓ → 어요", "먹어요"],
+            ["있다 (to exist)", "ㅣ → 어요", "있어요"],
+            ["하다 (to do)", "its own form", "해요"],
+            ["공부하다 (to study)", "its own form", "공부해요"]
+          ]
+        },
+        "examples": [
+          { "text": "저는 영화를 봐요.", "translation": "I'm watching a movie." },
+          { "text": "김치를 먹어요.", "roman": "gimchireul meogeoyo", "translation": "I eat kimchi." },
+          { "text": "뭐 해요?", "roman": "mwo haeyo?", "translation": "What are you doing?" }
+        ],
+        "tip": "ㅏ and ㅗ stick together: a verb with one of them takes 아요, which starts with ㅏ too.",
+        "check": { "q": "읽다 means to read. What is the polite form?", "options": ["읽어요", "읽아요", "읽다요"], "answer": 0, "why": "Without 다 you have 읽. Its vowel is ㅣ, not ㅏ or ㅗ, so it takes 어요." }
+      },
+      "fill": [
+        { "text": "저는 영화를 __.", "translation": "I'm watching a movie.", "options": ["봐요", "보어요", "보다"], "answer": 0, "why": "The vowel in 보 is ㅗ, so it takes 아요, and 보 + 아요 melts into 봐요." },
+        { "text": "제 친구는 지금 공부__.", "translation": "My friend is studying now.", "options": ["하요", "해요", "하아요"], "answer": 1, "why": "하다 has its own form, 해요. So 공부하다 becomes 공부해요." },
+        { "text": "저는 김밥__ 먹어요.", "translation": "I eat gimbap.", "options": ["이", "를", "을"], "answer": 2, "why": "What you eat takes 을 or 를. 김밥 ends in a consonant, so it is 을." }
+      ],
+      "build": [
+        { "en": "Does Minsu study Korean?", "tiles": ["민수 씨는", "한국어를", "공부해요?"] },
+        {
+          "en": "I'm watching a movie now.",
+          "tiles": ["지금", "영화를", "봐요."],
+          "roman": ["jigeum", "yeonghwareul", "bwayo"],
+          "also": [["영화를", "지금", "봐요."]]
+        },
+        { "en": "My friend is eating bread and eggs.", "tiles": ["제", "친구는", "빵하고", "계란을", "먹어요."] }
+      ],
+      "grow": [
+        { "text": "먹어요.", "translation": "I'm eating.", "note": "One verb is a full sentence. Who eats is clear from the situation." },
+        { "text": "비빔밥을 먹어요.", "translation": "I'm eating bibimbap.", "note": "What you eat goes before the verb, with 을 or 를." },
+        { "text": "지금 비빔밥을 먹어요.", "translation": "I'm eating bibimbap now.", "note": "The time comes early in the sentence." },
+        { "text": "저는 지금 비빔밥을 먹어요.", "translation": "I'm eating bibimbap now.", "note": "저는 opens the sentence. The verb is still at the very end." }
+      ],
+      "mistakes": [
+        { "en": "I'm eating kimchi.", "wrong": "저는 먹어요 김치를.", "right": "저는 김치를 먹어요.", "why": "The verb closes the sentence. What you eat comes before it." },
+        { "en": "I'm watching a movie.", "wrong": "영화를 보다.", "right": "영화를 봐요.", "why": "보다 is the form in the dictionary. When you talk to people, change the ending to 아요 or 어요." }
+      ],
+      "dialogue": {
+        "scene": "Mark calls Sora in the evening.",
+        "lines": [
+          { "who": "Mark", "text": "소라 씨, 지금 뭐 해요?", "roman": "sora ssi, jigeum mwo haeyo?", "translation": "Sora, what are you doing now?" },
+          { "who": "Sora", "text": "밥을 먹어요. 마크 씨는요?", "roman": "babeul meogeoyo. makeu ssineunyo?", "translation": "I'm eating. How about you, Mark?" },
+          { "who": "Mark", "text": "저는 한국어를 공부해요.", "roman": "jeoneun hangugeoreul gongbuhaeyo", "translation": "I'm studying Korean." },
+          { "who": "Sora", "text": "매일 공부해요?", "roman": "maeil gongbuhaeyo?", "translation": "Do you study every day?" },
+          { "who": "Mark", "text": "네, 매일 공부해요. 그리고 한국 영화를 봐요.", "roman": "ne, maeil gongbuhaeyo. geurigo hanguk yeonghwareul bwayo", "translation": "Yes, I study every day. And I watch Korean movies." }
+        ],
+        "check": {
+          "q": "What is Sora doing during the call?",
+          "options": ["Watching a movie", "Studying Korean", "Having a meal"],
+          "answer": 2,
+          "why": "Sora says 밥을 먹어요. 밥 is cooked rice, but it also stands for a meal in general."
+        }
+      },
+      "test": [
+        { "q": "자다 means to sleep. What is the polite form?", "options": ["자어요", "자다요", "자요", "재요"], "answer": 2, "why": "It works like 가다: 자 + 아요 melts into 자요." },
+        {
+          "q": "Someone asks 지금 뭐 해요? You are having bibimbap. What do you say?",
+          "options": ["비빔밥이 먹어요", "비빔밥을 먹어요", "비빔밥을 먹다", "비빔밥을 있어요"],
+          "answer": 1,
+          "why": "The food takes 을 because you do something to it. 비빔밥이 먹어요 would mean that the bibimbap is eating."
+        }
+      ],
+      "culture": "Friends and colleagues may greet you with 밥 먹었어요?, \"Have you eaten?\" It is often just a friendly way to ask how you are, and 네, 먹었어요 is a fine answer."
+    },
+    {
+      "slug": "short-forms-and-habits",
+      "title": "Every day, often, sometimes: your habits",
+      "goal": "Say how often you do things and use the short forms of common verbs.",
+      "description": "Talk about your habits in Korean with every day, often and sometimes, and learn how vowels melt together in verbs like 와요, 줘요 and 기다려요. With audio.",
+      "intro": "Why is it 와요 and not 오아요? When a verb ends in a vowel, it melts together with the ending, and the word gets shorter. There are only a few patterns. With four small words for \"how often\", you can then talk about your whole week.",
+      "sentence": {
+        "text": "저는 매일 버스를 기다려요.",
+        "translation": "I wait for the bus every day.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "매일", "means": "every day", "note": "It comes before the action, never at the end." },
+          { "t": "버스", "means": "bus" },
+          { "t": "를", "means": "marks what you wait for", "note": "English waits \"for\" the bus. In Korean the bus simply takes 를." },
+          { "t": "기다려요", "means": "wait", "grammar": true, "note": "기다리 + 어요 → 기다려요: ㅣ and ㅓ melt into ㅕ." }
+        ]
+      },
+      "words": ["oda", "juda", "gidarida", "ireonada", "maeil", "jaju", "gakkeum", "botong"],
+      "grammar": {
+        "title": "Vowels that melt together",
+        "body": [
+          "You know 가요 and 봐요. Now look at how they are made. When the verb without 다 ends in a vowel, that vowel meets 아요 or 어요, and the two become one block.",
+          "If both vowels are the same, one is enough: 가 + 아요 → 가요, 일어나 + 아요 → 일어나요. ㅗ and ㅏ become ㅘ: 오 + 아요 → 와요. ㅜ and ㅓ become ㅝ: 주 + 어요 → 줘요. ㅣ and ㅓ become ㅕ: 기다리 + 어요 → 기다려요.",
+          "If the verb without 다 ends in a consonant, nothing melts: 먹어요, 있어요.",
+          "Words for how often go before the verb: 자주 와요. If there is an object, they can stand before or after it: 자주 영화를 봐요 or 영화를 자주 봐요. The verb always stays last."
+        ],
+        "pattern": "ㅏ + ㅏ → ㅏ · ㅗ + ㅏ → ㅘ · ㅜ + ㅓ → ㅝ · ㅣ + ㅓ → ㅕ",
+        "table": {
+          "head": ["Dictionary", "What meets", "Polite form"],
+          "rows": [
+            ["가다 (to go)", "가 + 아요", "가요"],
+            ["일어나다 (to get up)", "일어나 + 아요", "일어나요"],
+            ["오다 (to come)", "오 + 아요", "와요"],
+            ["보다 (to see)", "보 + 아요", "봐요"],
+            ["주다 (to give)", "주 + 어요", "줘요"],
+            ["기다리다 (to wait)", "기다리 + 어요", "기다려요"],
+            ["먹다 (to eat)", "먹 + 어요", "먹어요"]
+          ]
+        },
+        "examples": [
+          { "text": "제 친구는 자주 와요.", "translation": "My friend comes often." },
+          { "text": "남동생은 지금 일어나요.", "translation": "My younger brother is getting up now." },
+          { "text": "언니는 가끔 옷을 줘요.", "translation": "My older sister sometimes gives me clothes." }
+        ],
+        "tip": "You learned ㅘ and ㅝ as two vowels said quickly. That is just what happens here: say 오아요 fast and you get 와요.",
+        "check": { "q": "배우다 means to learn. What is the polite form?", "options": ["배우요", "배와요", "배워요"], "answer": 2, "why": "The last vowel is ㅜ, so it takes 어요, and ㅜ + ㅓ melts into ㅝ." }
+      },
+      "fill": [
+        { "text": "친구가 지금 __.", "translation": "My friend is coming now.", "options": ["오아요", "와요", "오요"], "answer": 1, "why": "오 + 아요 melts into 와요." },
+        { "text": "저는 친구를 __.", "translation": "I'm waiting for a friend.", "options": ["기다려요", "기다리요", "기다라요"], "answer": 0, "why": "기다리 + 어요: ㅣ and ㅓ melt into ㅕ." },
+        { "text": "저는 __ 영화를 봐요.", "translation": "I sometimes watch movies.", "options": ["매일", "자주", "가끔"], "answer": 2, "why": "가끔 is sometimes. 자주 is often and 매일 is every day." }
+      ],
+      "build": [
+        { "en": "My friend comes often.", "tiles": ["제", "친구는", "자주", "와요."] },
+        {
+          "en": "I usually eat fruit.",
+          "tiles": ["저는", "보통", "과일을", "먹어요."],
+          "also": [["저는", "과일을", "보통", "먹어요."], ["보통", "저는", "과일을", "먹어요."]]
+        },
+        {
+          "en": "Do you wait for the bus every day?",
+          "tiles": ["매일", "버스를", "기다려요?"],
+          "also": [["버스를", "매일", "기다려요?"]]
+        }
+      ],
+      "grow": [
+        { "text": "봐요.", "translation": "I watch.", "note": "보 + 아요, melted together." },
+        { "text": "영화를 봐요.", "translation": "I watch movies.", "note": "What you watch goes before the verb, with 를." },
+        { "text": "영화를 자주 봐요.", "translation": "I often watch movies.", "note": "자주 likes to stand right before the verb." },
+        { "text": "저는 영화를 자주 봐요.", "translation": "I often watch movies.", "note": "저는 opens the sentence." },
+        { "text": "저는 친구하고 영화를 자주 봐요.", "translation": "I often watch movies with a friend.", "note": "With a person, 하고 can also mean \"with\". So you know more than you thought." }
+      ],
+      "mistakes": [
+        { "en": "My friend comes every day.", "wrong": "제 친구는 매일 오아요.", "right": "제 친구는 매일 와요.", "why": "오 and 아 always melt into 와. Nobody says or writes 오아요." },
+        { "en": "I often watch movies.", "wrong": "저는 영화를 봐요 자주.", "right": "저는 영화를 자주 봐요.", "why": "In English \"often\" can come at the end. In Korean nothing follows the verb." }
+      ],
+      "dialogue": {
+        "scene": "Mark sees Yuna alone in a café, with two coffees on the table.",
+        "lines": [
+          { "who": "Mark", "text": "유나 씨, 지금 뭐 해요?", "translation": "Yuna, what are you doing?" },
+          { "who": "Yuna", "text": "친구를 기다려요.", "translation": "I'm waiting for a friend." },
+          { "who": "Mark", "text": "친구가 여기 자주 와요?", "translation": "Does your friend come here often?" },
+          { "who": "Yuna", "text": "네, 매일 와요. 저는 매일 기다려요.", "translation": "Yes, every day. And every day I wait." },
+          { "who": "Mark", "text": "이 커피는 친구 커피예요?", "translation": "Is this your friend's coffee?" },
+          { "who": "Yuna", "text": "네. 제 친구는 가끔 케이크를 줘요.", "translation": "Yes. My friend sometimes gives me cake." },
+          { "who": "Mark", "text": "케이크요? 저도 기다려요!", "translation": "Cake? I'm waiting too!" }
+        ],
+        "check": {
+          "q": "What do we learn about Yuna's friend?",
+          "options": ["The friend comes on time every day", "The friend sometimes brings cake", "The friend is Mark"],
+          "answer": 1,
+          "why": "가끔 케이크를 줘요. And 저는 매일 기다려요 tells you that this friend is not very punctual."
+        }
+      },
+      "test": [
+        { "q": "주다 means to give. What is the polite form?", "options": ["줘요", "주요", "주아요"], "answer": 0, "why": "ㅜ takes 어요, and 주 + 어요 melts into 줘요." },
+        { "q": "마시다 means to drink. What is the polite form?", "options": ["마시요", "마사요", "마셔요"], "answer": 2, "why": "It works like 기다리다: ㅣ + ㅓ melts into ㅕ, so 마시 + 어요 is 마셔요." }
+      ],
+      "culture": "When someone calls you, English answers \"I'm coming!\" Korean answers 지금 가요, \"I'm going now\". 오다 is only for moving towards the place where the speaker is, so if you leave your place to go to someone, you use 가다."
+    },
+    {
+      "slug": "where-is-it",
+      "title": "Where is it? Places in Korean",
+      "goal": "Ask where something is and say where you are and what you do there.",
+      "description": "Ask where the restroom is, say where you are and what you do there. This lesson makes the difference between 에 and 에서 clear with a short phone call.",
+      "intro": "\"Where are you?\" and \"Where is the restroom?\" use the same little question in Korean. The answer needs a place and a tag after it. There are two of these tags, 에 and 에서, and the verb tells you which one to take.",
+      "sentence": {
+        "text": "저는 카페에서 공부해요.",
+        "translation": "I study at a café.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "카페", "means": "café" },
+          { "t": "에서", "means": "at, in (where you do it)", "grammar": true, "note": "It follows the place, because something is done there. For just being there it is 에." },
+          { "t": "공부해요", "means": "study", "note": "This is the activity. It decides that you need 에서." }
+        ]
+      },
+      "words": ["eodi", "jip", "hakgyo", "kape", "hwajangsil", "yeop", "hoesa", "ilhada"],
+      "grammar": {
+        "title": "In, at, to: 에 or 에서?",
+        "body": [
+          "English puts \"at\" or \"to\" before a place. Korean puts a tag after it. Use 에 with 있어요 to say where someone or something is: 집에 있어요. Use 에 with 가요 too, for the place you are going to: 학교에 가요.",
+          "Use 에서 for the place where you do something, such as study, eat or work: 카페에서 공부해요.",
+          "The usual mistake is to use 에 for everything, because English says \"at\" in both \"I am at the café\" and \"I study at the café\". Look at the verb. Just being there or going there takes 에. An activity there takes 에서."
+        ],
+        "pattern": "place + 에 있어요, 가요 / place + 에서 + activity",
+        "table": {
+          "head": ["Place", "Be there", "Go there", "Do something there"],
+          "rows": [["집", "집에 있어요", "집에 가요", "집에서 먹어요"], ["학교", "학교에 있어요", "학교에 가요", "학교에서 공부해요"], ["회사", "회사에 있어요", "회사에 가요", "회사에서 일해요"], ["카페", "카페에 있어요", "카페에 가요", "카페에서 기다려요"], ["어디?", "어디에 있어요?", "어디에 가요?", "어디에서 일해요?"]]
+        },
+        "examples": [
+          { "text": "집에 있어요.", "roman": "jibe isseoyo", "translation": "I'm at home." },
+          { "text": "학교에 가요.", "roman": "hakgyoe gayo", "translation": "I go to school." },
+          { "text": "카페에서 공부해요.", "roman": "kapeeseo gongbuhaeyo", "translation": "I study at a café." }
+        ],
+        "tip": "The longer tag goes with more action: 에서 when something is being done there.",
+        "check": { "q": "How do you say \"I eat at home\"?", "options": ["집에 밥을 먹어요", "집에서 밥을 먹어요", "집이 밥을 먹어요"], "answer": 1, "why": "Eating is an activity, so the place takes 에서." }
+      },
+      "fill": [
+        { "text": "저는 지금 집__ 있어요.", "translation": "I'm at home now.", "options": ["에서", "에", "을"], "answer": 1, "why": "있어요 only says where you are, so the place takes 에." },
+        { "text": "소라 씨는 회사__ 일해요.", "translation": "Sora works at a company.", "options": ["에", "가", "에서"], "answer": 2, "why": "Working is an activity, so the place takes 에서." },
+        { "text": "저는 자주 카페__ 가요.", "translation": "I often go to a café.", "options": ["에", "에서", "가"], "answer": 0, "why": "The place you go to takes 에." }
+      ],
+      "build": [
+        {
+          "en": "Where is the restroom?",
+          "tiles": ["화장실이", "어디에", "있어요?"],
+          "roman": ["hwajangsiri", "eodie", "isseoyo"],
+          "also": [["어디에", "화장실이", "있어요?"]]
+        },
+        {
+          "en": "Are you working at the office now?",
+          "tiles": ["지금", "회사에서", "일해요?"],
+          "roman": ["jigeum", "hoesaeseo", "ilhaeyo"],
+          "also": [["회사에서", "지금", "일해요?"]]
+        },
+        { "en": "My friend is going to school.", "tiles": ["제", "친구는", "학교에", "가요."] }
+      ],
+      "grow": [
+        { "text": "공부해요.", "translation": "I study.", "note": "Start with the verb." },
+        { "text": "카페에서 공부해요.", "translation": "I study at a café.", "note": "Where do you do it? The place takes 에서 and goes before the verb." },
+        { "text": "학교 옆 카페에서 공부해요.", "translation": "I study at a café next to the school.", "note": "Which café? The description goes in front: \"school side café\"." },
+        { "text": "저는 보통 학교 옆 카페에서 공부해요.", "translation": "I usually study at a café next to the school.", "note": "Who and how often come first: 저는, then 보통." }
+      ],
+      "mistakes": [
+        { "en": "I'm at home.", "wrong": "집에서 있어요.", "right": "집에 있어요.", "why": "Being somewhere is not an activity. With 있어요, use the short 에." },
+        { "en": "I study at school.", "wrong": "학교에 공부해요.", "right": "학교에서 공부해요.", "why": "Studying is something you do there, so you need 에서." }
+      ],
+      "dialogue": {
+        "scene": "Sora calls Mark to find out where he is.",
+        "lines": [
+          { "who": "Sora", "text": "마크 씨, 지금 어디에 있어요?", "roman": "makeu ssi, jigeum eodie isseoyo?", "translation": "Mark, where are you now?" },
+          { "who": "Mark", "text": "카페에 있어요. 카페에서 공부해요.", "roman": "kapee isseoyo. kapeeseo gongbuhaeyo", "translation": "I'm at a café. I'm studying here." },
+          { "who": "Sora", "text": "카페가 어디에 있어요?", "roman": "kapega eodie isseoyo?", "translation": "Where is the café?" },
+          { "who": "Mark", "text": "학교 옆에 있어요. 소라 씨는 회사에 있어요?", "roman": "hakgyo yeope isseoyo. sora ssineun hoesae isseoyo?", "translation": "It's next to the school. Are you at the office, Sora?" },
+          { "who": "Sora", "text": "아니요, 집에 있어요. 오늘 집에서 일해요.", "roman": "aniyo, jibe isseoyo. oneul jibeseo ilhaeyo", "translation": "No, I'm at home. I'm working from home today." }
+        ],
+        "check": {
+          "q": "Sora says 집에 and then 집에서. Why does the tag change?",
+          "options": ["The second sentence is about working, an activity", "The second sentence is more polite", "The second sentence is about today"],
+          "answer": 0,
+          "why": "있어요 only says where Sora is, so it takes 에. 일해요 is something done there, so it takes 에서."
+        }
+      },
+      "test": [
+        { "q": "Which tag says \"I go to the office\"? 회사__ 가요", "options": ["에서", "이", "에"], "answer": 2, "why": "The place you are going to takes 에. With 가요, 에서 would mean that you start from the office." },
+        {
+          "q": "A friend calls and asks where you are. You are in the library (도서관). What do you say?",
+          "options": ["도서관에 있어요", "도서관에서 있어요", "도서관이 있어요"],
+          "answer": 0,
+          "why": "To say where you are, use 에 있어요. 도서관이 있어요 means \"there is a library\"."
+        }
+      ],
+      "culture": "Subway stations in Korean cities usually have free public restrooms. Station exits are numbered, so people often arrange to meet at a certain exit."
+    },
+    {
+      "slug": "on-under-behind",
+      "title": "On, under, behind: where things are",
+      "goal": "Say exactly where something is and find what you have lost.",
+      "description": "On, under, in, behind and between in Korean: learn 위, 아래, 안, 뒤 and 사이 with 에 있어요, help Tom find a hat and read a short story about a cat.",
+      "intro": "\"It's in the café\" is a good start, but where is your wallet: on the table, under it, or behind it? Korean uses little place words such as 위 and 아래 for this. They work like \"top\" and \"bottom\", and they come after the thing, not before it.",
+      "sentence": {
+        "text": "고양이가 침대 아래에 있어요.",
+        "translation": "The cat is under the bed.",
+        "parts": [
+          { "t": "고양이", "means": "cat" },
+          { "t": "가", "means": "marks who is there" },
+          { "t": "침대", "means": "bed", "note": "The bed comes first …" },
+          { "t": "아래", "means": "bottom, under", "grammar": true, "note": "… and then the part of it you mean: \"bed's bottom\"." },
+          { "t": "에", "means": "at", "grammar": true, "note": "The tag for where something is." },
+          { "t": "있어요", "means": "is (there)" }
+        ]
+      },
+      "words": ["wi-top", "arae", "an-inside", "bak-outside", "dwi", "sai", "chimdae", "goyangi"],
+      "grammar": {
+        "title": "Thing + place word + 에 있어요",
+        "body": [
+          "English puts \"under\" before the bed. Korean turns it around: 침대 아래, \"the bed's underside\". You already know the pattern from 학교 옆, next to the school. No tag goes between the two words.",
+          "Then add 에 있어요, as with every place: 침대 아래에 있어요, it is under the bed. If it isn't there, use 없어요. And if it isn't there either, 도 follows 에: 침대 아래에도 없어요.",
+          "\"Between\" needs two things, so join them with 하고 and put 사이 at the end: 책상하고 의자 사이에, between the desk and the chair.",
+          "For \"under\" you will also hear 밑: 침대 밑에. In everyday talk it means the same as 아래."
+        ],
+        "pattern": "thing + 위 / 아래 / 앞 / 뒤 / 옆 / 안 / 밖 + 에 있어요",
+        "table": {
+          "head": ["Place word", "With 책상 or 집", "Meaning"],
+          "rows": [
+            ["위", "책상 위에", "on the desk"],
+            ["아래", "책상 아래에", "under the desk"],
+            ["앞", "책상 앞에", "in front of the desk"],
+            ["뒤", "책상 뒤에", "behind the desk"],
+            ["옆", "책상 옆에", "next to the desk"],
+            ["안", "집 안에", "inside the house"],
+            ["밖", "집 밖에", "outside the house"],
+            ["사이", "책상하고 침대 사이에", "between the desk and the bed"]
+          ]
+        },
+        "examples": [
+          { "text": "책이 책상 위에 있어요.", "translation": "The book is on the desk." },
+          { "text": "화장실은 카페 뒤에 있어요.", "translation": "The restroom is behind the café." },
+          { "text": "지갑이 가방 안에 없어요.", "translation": "The wallet isn't in the bag." }
+        ],
+        "tip": "Think of the place word as a part of the thing: the bed's top, the bed's bottom, the bed's side. Like every owner, the bed comes first.",
+        "check": { "q": "How do you say \"under the chair\"?", "options": ["아래 의자에", "의자에 아래", "의자 아래에"], "answer": 2, "why": "First the thing, then the place word, and 에 at the very end." }
+      },
+      "fill": [
+        { "text": "고양이가 책상 __에 있어요.", "translation": "The cat is on the desk.", "options": ["위", "아래", "뒤"], "answer": 0, "why": "위 is the top, so 책상 위에 is on the desk." },
+        { "text": "지갑이 가방 __에 있어요.", "translation": "The wallet is in the bag.", "options": ["밖", "옆", "안"], "answer": 2, "why": "안 is the inside. 밖 is the opposite, the outside." },
+        { "text": "가게는 학교__ 교회 사이에 있어요.", "translation": "The shop is between the school and the church.", "options": ["에", "하고", "가"], "answer": 1, "why": "사이 needs two things, and 하고 joins them." }
+      ],
+      "build": [
+        {
+          "en": "The cat is under the bed.",
+          "tiles": ["고양이가", "침대", "아래에", "있어요."],
+          "also": [["침대", "아래에", "고양이가", "있어요."]]
+        },
+        { "en": "The restroom is behind the school.", "tiles": ["화장실은", "학교", "뒤에", "있어요."] },
+        { "en": "The bag is between the desk and the chair.", "tiles": ["가방은", "책상하고", "의자", "사이에", "있어요."] }
+      ],
+      "grow": [
+        { "text": "침대에 있어요.", "translation": "It's on the bed.", "note": "에 alone says where. Often that is enough." },
+        { "text": "침대 위에 있어요.", "translation": "It's on top of the bed.", "note": "위 makes it exact. It slips in between the bed and 에." },
+        { "text": "고양이가 침대 위에 있어요.", "translation": "The cat is on the bed.", "note": "Who is there? 고양이, with 가, goes in front." },
+        { "text": "고양이가 지금 제 침대 위에 있어요.", "translation": "The cat is on my bed now.", "note": "제 stands before 침대, and 지금 before the whole place." }
+      ],
+      "mistakes": [
+        { "en": "The book is on the desk.", "wrong": "책이 위 책상에 있어요.", "right": "책이 책상 위에 있어요.", "why": "The order is the other way round from English: first the desk, then \"on\"." },
+        { "en": "The wallet is in the bag.", "wrong": "지갑이 가방 안 있어요.", "right": "지갑이 가방 안에 있어요.", "why": "The place word still needs 에. Without it the sentence falls apart." }
+      ],
+      "dialogue": {
+        "scene": "Tom has to leave and makes a quick video call to Hana.",
+        "lines": [
+          { "who": "Tom", "text": "하나 씨, 제 모자가 없어요!", "translation": "Hana, my hat is gone!" },
+          { "who": "Hana", "text": "침대 위에 있어요?", "translation": "Is it on the bed?" },
+          { "who": "Tom", "text": "아니요, 없어요. 침대 아래에 고양이가 있어요.", "translation": "No, it isn't. There's a cat under the bed." },
+          { "who": "Hana", "text": "그럼 문 뒤는요?", "translation": "Then what about behind the door?" },
+          { "who": "Tom", "text": "문 뒤에 우산이 있어요. 모자는 없어요.", "translation": "There's an umbrella behind the door. No hat." },
+          { "who": "Hana", "text": "톰 씨… 모자는 톰 씨 머리 위에 있어요!", "translation": "Tom… the hat is on your head!" }
+        ],
+        "check": { "q": "Where is the hat?", "options": ["Behind the door", "On Tom's head", "Under the bed"], "answer": 1, "why": "Hana can see it in the video call: 톰 씨 머리 위에 있어요." }
+      },
+      "story": {
+        "title": "Where is Nabi?",
+        "lines": [
+          { "text": "우리 고양이 이름은 나비예요.", "translation": "Our cat's name is Nabi." },
+          { "text": "나비는 보통 제 침대 위에 있어요.", "translation": "Nabi is usually on my bed." },
+          { "text": "그런데 지금 침대 위에 없어요. 침대 아래에도 없어요.", "translation": "But now Nabi isn't on the bed. Nabi isn't under the bed either." },
+          { "text": "저는 부엌에 가요. 의자 뒤를 봐요. 나비는 없어요.", "translation": "I go to the kitchen. I look behind the chair. No Nabi." },
+          { "text": "어? 김밥도 없어요!", "translation": "Huh? The gimbap is gone too!" },
+          { "text": "나비는 어디에 있어요? 집 밖에 있어요?", "translation": "Where is Nabi? Outside the house?" },
+          { "text": "문하고 의자 사이에 여동생 가방이 있어요.", "translation": "My little sister's bag is between the door and the chair." },
+          { "text": "저는 가방 안을 봐요.", "translation": "I look inside the bag." },
+          { "text": "나비가 가방 안에 있어요. 나비는 가방 안에서 김밥을 먹어요!", "translation": "Nabi is in the bag. Nabi is eating the gimbap in there!" }
+        ],
+        "check": {
+          "q": "What happened to the gimbap?",
+          "options": ["The little sister ate it", "It is still in the kitchen", "The cat took it into the bag"],
+          "answer": 2,
+          "why": "가방 안에서 김밥을 먹어요: the cat is eating it inside the bag."
+        }
+      },
+      "test": [
+        { "q": "What does 집 밖에 있어요 mean?", "options": ["I'm behind the house", "I'm outside the house", "I'm in the house"], "answer": 1, "why": "밖 is the outside. Inside would be 집 안에." },
+        { "q": "How do you say \"next to the bed\"?", "options": ["침대 옆에", "옆 침대에", "침대에 옆"], "answer": 0, "why": "The bed comes first. 옆 침대에 means \"in the next bed\"." }
+      ],
+      "culture": "Many Korean homes are heated from below. The system is called 온돌, and it makes the floor a warm place to sit, eat and even sleep on a thick mat. That is one more reason to take off your shoes at the door."
+    }
+  ]
+}

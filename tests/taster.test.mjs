@@ -2,6 +2,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { lessonTaster, tasterWords } from "../src/lib/lessons/taster.ts";
+import { fileURLToPath } from "node:url";
+import { readLessons } from "../scripts/lessons-lib.mjs";
 import { sameAnswer } from "../src/lib/utils.ts";
 
 const read = (path) => JSON.parse(readFileSync(new URL(`../content/${path}.json`, import.meta.url), "utf8"));
@@ -15,10 +17,10 @@ test("words that mean the same are never shown together", () => {
   assert.deepEqual(tasterWords(cards).map((c) => c.term), ["tú", "gracias"]);
 });
 
-test("the first lesson of every language fills the landing page", () => {
+test("the first conversation of every language fills the landing page", () => {
   for (const code of ["ko", "ja", "zh", "es", "de"]) {
     const byKey = new Map(read(`${code}/cards`).map((c) => [c.key, c]));
-    const lesson = read(`${code}/lessons`)[0];
+    const lesson = readLessons(fileURLToPath(new URL(`../content/${code}`, import.meta.url))).find((l) => l.dialogue);
     const has_romanization = ["ko", "ja", "zh"].includes(code);
     const t = lessonTaster({ code, name: code, tts_locale: code, has_romanization }, lesson, lesson.words.map((k) => byKey.get(k)));
     assert.equal(t.words.length, 4, code);

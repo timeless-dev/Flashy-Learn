@@ -1,8 +1,9 @@
 // The questions of a lesson, made from its words and its written questions.
 
 import type { Card } from "../types";
+import { hasHangul, joinLetters, romanizeKorean } from "../hangul.ts";
 import { sameAnswer, sample, shuffle } from "../utils.ts";
-import type { Lesson, LessonQuestion, SentenceBuild } from "./types";
+import type { FillGap, Lesson, LessonQuestion, Mistake, SentenceBuild } from "./types";
 
 export type WordQuestion = "meaning" | "reverse" | "listening";
 
@@ -16,10 +17,13 @@ export interface ChoiceOption {
 export interface ChoiceExercise {
   kind: "choice";
   id: string;
-  type: WordQuestion | "written";
+  type: WordQuestion | "written" | "fill" | "sound" | "mistake";
   /** The word it asks about. */
   card?: Card;
   q?: string;
+  /** The sentence with a gap, or the block to listen to. */
+  text?: string;
+  roman?: string;
   options: ChoiceOption[];
   answer: number;
   why?: string;
@@ -61,6 +65,37 @@ export function writtenExercise(q: LessonQuestion, id: string): ChoiceExercise {
   const order = shuffle(q.options.map((_, i) => i));
   return { kind: "choice", id, type: "written", q: q.q, options: order.map((i) => ({ text: q.options[i] })), answer: order.indexOf(q.answer), why: q.why };
 }
+
+const termOption = (text: string): ChoiceOption => (hasHangul(text) ? { text, roman: romanizeKorean(text) } : { text });
+
+/** A gap to fill. */
+export function fillExercise(f: FillGap, id: string): ChoiceExercise {
+  const order = shuffle(f.options.map((_, i) => i));
+  return { kind: "choice", id, type: "fill", q: f.translation, text: f.text, roman: f.roman, options: order.map((i) => termOption(f.options[i])), answer: order.indexOf(f.answer), why: f.why };
+}
+
+/** The right sentence next to the one learners often say. */
+export function mistakeExercise(m: Mistake, id: string): ChoiceExercise {
+  const options = shuffle([m.right, m.wrong]);
+  return { kind: "choice", id, type: "mistake", q: m.en, options: options.map(termOption), answer: options.indexOf(m.right), why: m.why };
+}
+
+/** Blocks that sound the same today (애 and 에, 왜 and 웨) can't be told apart by ear. */
+const heard = (block: string) => romanizeKorean(block).replace(/wae|oe/g, "we").replace(/ae/g, "e");
+
+/** "Which block did you hear?" */
+export function soundRound(sounds: string[], count = 3): ChoiceExercise[] {
+  return sample(sounds, count).map((text, n) => {
+    const wrong: string[] = [];
+    for (const s of shuffle(sounds)) if (wrong.length < 3 && ![text, ...wrong].some((x) => heard(x) === heard(s))) wrong.push(s);
+    const options = shuffle([text, ...wrong]);
+    return { kind: "choice", id: `sound-${n}`, type: "sound", text, options: options.map((o) => ({ text: o, after: romanizeKorean(o) })), answer: options.indexOf(text), why: `${text} is said “${romanizeKorean(text)}”.` };
+  });
+}
+
+/** The finished sentence or word. */
+export const builtText = (build: SentenceBuild, tiles: string[], lang: string): string =>
+  build.spell ? (lang === "ko" ? joinLetters(tiles) : tiles.join("")) : tiles.join(lang === "ja" || lang === "zh" ? "" : " ");
 
 export function buildExercise(build: SentenceBuild, id: string): BuildExercise {
   const inOrder = build.tiles.map((_, i) => i);

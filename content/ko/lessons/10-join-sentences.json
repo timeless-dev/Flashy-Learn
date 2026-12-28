@@ -1,0 +1,584 @@
+{
+  "slug": "join-sentences",
+  "title": "Join your sentences",
+  "goal": "Say more in one breath: and, but, because, if.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "and-then",
+      "title": "I wash and then I sleep: join with and",
+      "goal": "Put two or more actions into one sentence, in the order they happen.",
+      "description": "Learn how to say and in Korean between two verbs. Join actions with 고, start a new sentence with 그리고, and talk about your evening routine with audio.",
+      "intro": "So far each of your sentences did one thing. Real talk strings them together: I wash and eat, I watch TV and sleep. In Korean you need just one small piece for that, 고, and it is the easiest ending you will ever learn.",
+      "sentence": {
+        "text": "손을 씻고 밥을 먹어요.",
+        "translation": "I wash my hands and then I eat.",
+        "parts": [
+          { "t": "손", "means": "hand, hands" },
+          { "t": "을", "means": "marks what you wash", "note": "을, because 손 ends in a consonant." },
+          { "t": "씻", "means": "wash", "note": "The stem of 씻다: the verb without 다." },
+          { "t": "고", "means": "and, and then", "grammar": true, "note": "It joins straight onto the stem. No 아요, no 어요, no change." },
+          { "t": "밥", "means": "rice, a meal" },
+          { "t": "을", "means": "marks what you eat" },
+          { "t": "먹어요", "means": "eat", "note": "Only the last verb gets the polite ending. It speaks for the whole sentence." }
+        ]
+      },
+      "words": ["ssitda", "sesuhada", "syawohada", "geurigo", "ppallaehada", "sseuda-write", "ilgi-diary", "tellebijeon"],
+      "grammar": {
+        "title": "Verb + 고: and, and then",
+        "body": [
+          "Take the first verb, drop 다 and add 고. That is all: 씻다 becomes 씻고, 보다 becomes 보고. It makes no difference whether the stem ends in a vowel or a consonant, and verbs that change shape before 아요 or 어요 stay calm here: 듣다 is simply 듣고.",
+          "With actions, 고 usually means \"and then\", so tell them in the order they happen. With describing words it just adds one more: 크고 예뻐요, it is big and pretty.",
+          "The last verb does the work for everyone. It shows the politeness and the time: 샤워하고 잤어요 means \"I took a shower and slept\". Both things are in the past, but only 잤어요 says so.",
+          "Want to stop and start a new sentence instead? Then use the word 그리고: 샤워해요. 그리고 자요."
+        ],
+        "pattern": "stem + 고 + the next verb",
+        "table": {
+          "head": ["Verb", "With 아요 / 어요", "With 고"],
+          "rows": [["씻다 to wash", "씻어요", "씻고"], ["보다 to watch", "봐요", "보고"], ["쓰다 to write", "써요", "쓰고"], ["듣다 to listen", "들어요", "듣고"], ["춥다 to be cold", "추워요", "춥고"], ["만들다 to make", "만들어요", "만들고"]]
+        },
+        "examples": [
+          { "text": "세수하고 밥을 먹어요.", "translation": "I wash my face and then I eat." },
+          { "text": "샤워하고 잤어요.", "translation": "I took a shower and went to sleep." },
+          { "text": "이 방은 크고 예뻐요.", "translation": "This room is big and pretty." }
+        ],
+        "tip": "고 is like the hook between two train wagons. The engine at the end, the last verb, pulls them all.",
+        "check": { "q": "How do you say \"I watch TV and sleep\"?", "options": ["텔레비전을 봐고 자요", "텔레비전을 봐요고 자요", "텔레비전을 보고 자요"], "answer": 2, "why": "고 joins the bare stem. 보다 without 다 is 보, so it is 보고." }
+      },
+      "fill": [
+        { "text": "저는 손을 __ 밥을 먹어요.", "translation": "I wash my hands and then I eat.", "options": ["씻어고", "씻고", "씻으고"], "answer": 1, "why": "The stem of 씻다 is 씻, and 고 follows it directly. Nothing comes in between." },
+        {
+          "text": "샤워하고 텔레비전을 __.",
+          "translation": "I took a shower and watched TV.",
+          "options": ["봤어요", "봐요", "보고"],
+          "answer": 0,
+          "why": "The last verb shows the time for both actions. \"Watched\" is past, so it is 봤어요."
+        },
+        {
+          "text": "저는 일기를 써요. __ 자요.",
+          "translation": "I write in my diary. And then I sleep.",
+          "options": ["하고", "고", "그리고"],
+          "answer": 2,
+          "why": "A new sentence starts here, so you need the full word 그리고. 고 can only hang on a verb, and 하고 joins two things, like 빵하고 우유."
+        }
+      ],
+      "build": [
+        { "en": "I do the laundry and watch TV.", "tiles": ["빨래하고", "텔레비전을", "봐요."] },
+        { "en": "Yesterday I took a shower and wrote in my diary.", "tiles": ["어제", "샤워하고", "일기를", "썼어요."] },
+        { "en": "This house is big and pretty.", "tiles": ["이", "집은", "크고", "예뻐요."] }
+      ],
+      "grow": [
+        { "text": "자요.", "translation": "I sleep.", "note": "Start with what comes last. This verb will stay at the end." },
+        { "text": "일기를 쓰고 자요.", "translation": "I write in my diary and then I sleep.", "note": "쓰다 gets 고 and goes in front, because it happens first." },
+        { "text": "샤워하고 일기를 쓰고 자요.", "translation": "I take a shower, write in my diary and then sleep.", "note": "You can hang on one more 고. Keep the order of your evening." },
+        { "text": "저는 매일 샤워하고 일기를 쓰고 자요.", "translation": "Every day I take a shower, write in my diary and then sleep.", "note": "Who and how often open the sentence." }
+      ],
+      "mistakes": [
+        { "en": "I wash my face and sleep.", "wrong": "세수해요고 자요.", "right": "세수하고 자요.", "why": "고 never follows a finished 요 form. Go back to the stem 세수하 and add 고." },
+        { "en": "I ate and watched TV.", "wrong": "밥을 먹었어요하고 텔레비전을 봤어요.", "right": "밥을 먹고 텔레비전을 봤어요.", "why": "하고 joins things, like 커피하고 빵. Between two actions it is 고 on the stem." }
+      ],
+      "dialogue": {
+        "scene": "Sora asks Tom about his evenings.",
+        "lines": [
+          { "who": "Sora", "text": "톰 씨는 저녁에 보통 뭐 해요?", "translation": "Tom, what do you usually do in the evening?" },
+          { "who": "Tom", "text": "운동하고 샤워해요. 그리고 일기를 써요.", "translation": "I exercise and take a shower. And I write in my diary." },
+          { "who": "Sora", "text": "와, 매일 운동해요?", "translation": "Wow, do you exercise every day?" },
+          { "who": "Tom", "text": "아니요. 보통 텔레비전을 보고 자요.", "translation": "No. Usually I watch TV and sleep." },
+          { "who": "Sora", "text": "운동은 언제 했어요?", "translation": "When did you exercise?" },
+          { "who": "Tom", "text": "음… 지난달에 했어요.", "translation": "Um … last month." }
+        ],
+        "check": {
+          "q": "What does Tom really do most evenings?",
+          "options": ["Exercise and take a shower", "Do the laundry", "Watch TV and go to sleep"],
+          "answer": 2,
+          "why": "The honest answer starts with 보통, usually: 텔레비전을 보고 자요."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you join 듣다 (to listen) to the next verb?",
+          "options": ["들어고", "듣고", "들으고", "듣아고"],
+          "answer": 1,
+          "why": "듣다 only changes before a vowel, as in 들어요. 고 starts with a consonant, so the stem stays 듣."
+        },
+        {
+          "q": "Someone says 이 가방은 작고 예뻐요. What do you learn about the bag?",
+          "options": ["It is small and pretty", "It is small but heavy", "It is smaller than the other one"],
+          "answer": 0,
+          "why": "고 simply adds the second description to the first: small and pretty."
+        }
+      ],
+      "culture": "In many Korean homes the shower has no walls around it, so the whole bathroom floor gets wet. That is why a pair of rubber slippers waits by the bathroom door. Leave them there when you come out."
+    },
+    {
+      "slug": "but-however",
+      "title": "Tasty but expensive: say but in Korean",
+      "goal": "Say two things that pull in different directions in one sentence.",
+      "description": "How do you say but in Korean? Join two ideas with 지만, start a sentence with 하지만 or 그런데, and talk about good and bad sides with audio and practice.",
+      "intro": "Few things are only good or only bad. A room is small but clean, a cake is expensive but delicious. One ending, 지만, lets you say both sides at once, and two little words help you start a fresh sentence with \"but\".",
+      "sentence": {
+        "text": "이 케이크는 비싸지만 맛있어요.",
+        "translation": "This cake is expensive but delicious.",
+        "parts": [
+          { "t": "이", "means": "this" },
+          { "t": "케이크", "means": "cake" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "비싸", "means": "expensive", "note": "The stem of 비싸다, without 다." },
+          { "t": "지만", "means": "but", "grammar": true, "note": "It joins the stem, just like 고. The surprise comes after it." },
+          { "t": "맛있어요", "means": "is delicious", "note": "From 맛있다. The last word carries the polite ending." }
+        ]
+      },
+      "words": ["masitda", "jopda", "hajiman", "geureonde", "neolda", "kkaekkeutada", "gakkapda", "meolda"],
+      "grammar": {
+        "title": "… 지만: but",
+        "body": [
+          "지만 works like 고: drop 다 and add it to the stem. 좁다 becomes 좁지만, 비싸다 becomes 비싸지만. The first half is what you admit, the second half is what you really want to say.",
+          "One thing is different from 고. When the first half is in the past, 지만 shows it: 비쌌지만 맛있었어요, it was expensive but delicious. Take the past form, drop 어요 and add 지만: 비쌌어요, 비쌌지만.",
+          "To start a new sentence with \"but\", use 하지만 or 그런데. 하지만 is a clear \"but\" and common in writing. 그런데 is softer, and you hear it all day long. It can also change the subject, like \"by the way\"."
+        ],
+        "pattern": "stem (or past stem) + 지만",
+        "table": {
+          "head": ["Word", "… but", "was / did … but"],
+          "rows": [
+            ["비싸다 to be expensive", "비싸지만", "비쌌지만"],
+            ["맛있다 to be delicious", "맛있지만", "맛있었지만"],
+            ["좁다 to be cramped", "좁지만", "좁았지만"],
+            ["멀다 to be far", "멀지만", "멀었지만"],
+            ["가깝다 to be near", "가깝지만", "가까웠지만"],
+            ["듣다 to listen", "듣지만", "들었지만"]
+          ]
+        },
+        "examples": [
+          { "text": "제 방은 좁지만 깨끗해요.", "translation": "My room is small but clean." },
+          { "text": "학교는 멀지만 지하철역은 가까워요.", "translation": "The school is far, but the subway station is near." },
+          { "text": "어제는 바빴지만 재미있었어요.", "translation": "Yesterday was busy but fun." }
+        ],
+        "tip": "Look inside 하지만 and you find 지만. The long word starts a sentence, the short one hangs on a verb.",
+        "check": { "q": "How do you say \"It is far but pretty\"?", "options": ["멀지만 예뻐요", "멀어지만 예뻐요", "멀어요. 지만 예뻐요"], "answer": 0, "why": "지만 joins the bare stem 멀, and it can't stand alone at the start of a sentence." }
+      },
+      "fill": [
+        { "text": "이 방은 __ 깨끗해요.", "translation": "This room is small but clean.", "options": ["좁아지만", "좁으지만", "좁지만"], "answer": 2, "why": "The stem of 좁다 is 좁. 지만 follows it with nothing in between." },
+        {
+          "text": "이 커피는 맛있어요. __ 비싸요.",
+          "translation": "This coffee is delicious. But it is expensive.",
+          "options": ["하지만", "지만", "그리고"],
+          "answer": 0,
+          "why": "A new sentence needs the full word 하지만. 지만 has to hang on a verb, and 그리고 means \"and\"."
+        },
+        {
+          "text": "저는 열심히 __ 잘 못했어요.",
+          "translation": "I practiced hard but didn't do well.",
+          "options": ["연습해지만", "연습했지만", "연습했어요지만"],
+          "answer": 1,
+          "why": "The practicing is over, so 지만 goes on the past stem: 연습했어요 without 어요, plus 지만."
+        }
+      ],
+      "build": [
+        { "en": "My house is far but spacious.", "tiles": ["우리", "집은", "멀지만", "넓어요."] },
+        { "en": "This kimchi is spicy but delicious.", "tiles": ["이", "김치는", "맵지만", "맛있어요."] },
+        { "en": "The subway is fast. But the bus is cheaper.", "tiles": ["지하철은", "빨라요.", "하지만", "버스가", "더", "싸요."] }
+      ],
+      "grow": [
+        { "text": "제 방은 좁아요.", "translation": "My room is small.", "note": "First the thing you have to admit." },
+        { "text": "제 방은 좁지만 깨끗해요.", "translation": "My room is small but clean.", "note": "좁아요 turns into 좁지만, and the good news follows." },
+        { "text": "제 방은 좁지만 깨끗하고 예뻐요.", "translation": "My room is small but clean and pretty.", "note": "고 from the last lesson adds a second good point." },
+        { "text": "제 방은 좁지만 깨끗하고 예뻐요. 그런데 지하철역이 멀어요.", "translation": "My room is small but clean and pretty. But the subway station is far away.", "note": "그런데 opens a new sentence with one more problem." }
+      ],
+      "mistakes": [
+        { "en": "It is delicious, but it is expensive.", "wrong": "맛있어요. 지만 비싸요.", "right": "맛있지만 비싸요.", "why": "지만 is an ending, not a word. Hang it on 맛있, or start the new sentence with 하지만." },
+        {
+          "en": "I went to the shop, but there was no milk.",
+          "wrong": "가게에 가지만 우유가 없었어요.",
+          "right": "가게에 갔지만 우유가 없었어요.",
+          "why": "You went, so the first half needs the past too: 갔지만. 지만 can't leave the time to the last verb the way 고 does."
+        }
+      ],
+      "dialogue": {
+        "scene": "Minsu has found a flat and shows it to Yuna.",
+        "lines": [
+          { "who": "Minsu", "text": "이 집은 넓고 깨끗해요!", "translation": "This place is spacious and clean!" },
+          { "who": "Yuna", "text": "네. 그런데 지하철역이 멀어요.", "translation": "Yes. But the subway station is far." },
+          { "who": "Minsu", "text": "지하철역은 멀지만 버스가 자주 와요.", "translation": "The station is far, but the bus comes often." },
+          { "who": "Yuna", "text": "화장실은 좁아요.", "translation": "The bathroom is small." },
+          { "who": "Minsu", "text": "좁지만 깨끗해요!", "translation": "Small but clean!" },
+          { "who": "Yuna", "text": "이 집은 얼마예요?", "translation": "How much is this place?" },
+          { "who": "Minsu", "text": "음… 비싸지만 예뻐요!", "translation": "Um … it's expensive but pretty!" },
+          { "who": "Yuna", "text": "민수 씨가 사세요!", "translation": "You buy it, Minsu!" }
+        ],
+        "check": {
+          "q": "What is Yuna's first problem with the place?",
+          "options": ["It isn't clean", "The subway station is far away", "The bus never comes"],
+          "answer": 1,
+          "why": "Yuna starts with 그런데, but, and then says 지하철역이 멀어요."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"It was cold but fun\"?", "options": ["추워지만 재미있었어요", "추웠어요지만 재미있었어요", "추웠지만 재미있었어요"], "answer": 2, "why": "Take 추웠어요, drop 어요 and add 지만: 추웠지만." },
+        {
+          "q": "You are talking about a film. Suddenly your friend says 그런데 지금 몇 시예요? What does 그런데 mean here?",
+          "options": ["By the way", "That's why", "And then"],
+          "answer": 0,
+          "why": "그런데 also changes the subject. Here your friend moves on to a new question, like \"by the way\"."
+        }
+      ],
+      "culture": "Flats in Korea are officially measured in square metres, but many people still think in 평, an old unit of about 3.3 square metres. If someone tells you a flat has 20평, that is roughly 66 square metres."
+    },
+    {
+      "slug": "because-so",
+      "title": "Because I'm tired: give a reason",
+      "goal": "Explain why you did something, and say sorry for being late.",
+      "description": "Say because and so in Korean: give a reason with 아서 and 어서, start a sentence with 그래서, and learn why 늦어서 미안해요 has no past tense in it.",
+      "intro": "Why are you late? Why aren't you eating? People ask for reasons all day, and a sentence without one can sound cold. In this lesson you put the reason first and the result after it, with 아서 or 어서.",
+      "sentence": {
+        "text": "피곤해서 집에 있었어요.",
+        "translation": "I was tired, so I stayed at home.",
+        "parts": [
+          { "t": "피곤해서", "means": "tired, so …", "grammar": true, "note": "피곤하다 + 아서 melts into 피곤해서. Think of 피곤해요 and swap 요 for 서." },
+          { "t": "집", "means": "home" },
+          { "t": "에", "means": "at" },
+          { "t": "있었어요", "means": "was, stayed", "note": "The past is only here, at the end. The reason in front stays without it." }
+        ]
+      },
+      "words": ["pigonhada", "neutda", "mianhada", "geuraeseo", "gamgi", "byeongwon", "baebureuda", "himdeulda"],
+      "grammar": {
+        "title": "아서 / 어서: so, because",
+        "body": [
+          "Take the 아요 or 어요 form you already know, drop 요 and add 서. 늦어요 becomes 늦어서, 바빠요 becomes 바빠서. All the irregular forms come along for free: 추워요, 추워서.",
+          "The reason always comes first: 바빠서 못 가요, \"I'm busy, so I can't go\". English can turn that around with \"because\", Korean keeps this order.",
+          "Two things to remember. First, no past before 서, even if it is long over: 늦어서 미안해요, never 늦었어서. Second, no request after it. Say it in two sentences: 추워요. 창문을 닫아 주세요.",
+          "그래서 does the same job at the start of a new sentence: 피곤해요. 그래서 집에 있어요."
+        ],
+        "pattern": "아요 / 어요 form without 요 + 서",
+        "table": {
+          "head": ["Word", "Polite form", "As a reason"],
+          "rows": [
+            ["피곤하다 to be tired", "피곤해요", "피곤해서"],
+            ["늦다 to be late", "늦어요", "늦어서"],
+            ["힘들다 to be tiring", "힘들어요", "힘들어서"],
+            ["아프다 to hurt", "아파요", "아파서"],
+            ["춥다 to be cold", "추워요", "추워서"],
+            ["배부르다 to be full", "배불러요", "배불러서"],
+            ["걷다 to walk", "걸어요", "걸어서"]
+          ]
+        },
+        "examples": [
+          { "text": "늦어서 미안해요.", "translation": "I'm sorry I'm late." },
+          { "text": "감기에 걸려서 병원에 갔어요.", "translation": "I caught a cold, so I went to the doctor." },
+          { "text": "배불러서 못 먹어요.", "translation": "I'm full, so I can't eat." }
+        ],
+        "tip": "서 is short for \"so\" in your head: 피곤해서, \"tired, so …\".",
+        "check": { "q": "How do you say \"I was busy, so I didn't go\"?", "options": ["바빴어서 안 갔어요", "바빠서 안 갔어요", "바쁘서 안 갔어요"], "answer": 1, "why": "Take 바빠요, drop 요 and add 서. The past appears only at the end, in 갔어요." }
+      },
+      "fill": [
+        {
+          "text": "어제 __ 운동을 안 했어요.",
+          "translation": "I was tired yesterday, so I didn't exercise.",
+          "options": ["피곤했어서", "피곤하서", "피곤해서"],
+          "answer": 2,
+          "why": "No past before 서. 했어요 at the end already tells you when it was."
+        },
+        {
+          "text": "날씨가 추워요. __ 집에 있어요.",
+          "translation": "The weather is cold. So I'm staying at home.",
+          "options": ["하지만", "그래서", "아서"],
+          "answer": 1,
+          "why": "그래서 starts a new sentence with the result. 아서 has to hang on a verb, and 하지만 means \"but\"."
+        },
+        { "text": "머리가 __ 약을 먹었어요.", "translation": "My head hurt, so I took some medicine.", "options": ["아파서", "아프서", "아파요서"], "answer": 0, "why": "아프다 loses its ㅡ: 아파요. Take off 요 and add 서." }
+      ],
+      "build": [
+        { "en": "I'm busy, so I can't meet my friend.", "tiles": ["바빠서", "친구를", "못", "만나요."] },
+        { "en": "I had a cold, so I didn't go to work.", "tiles": ["감기에", "걸려서", "회사에", "안", "갔어요."] },
+        { "en": "I did the laundry and cleaned. So I'm tired.", "tiles": ["빨래하고", "청소했어요.", "그래서", "피곤해요."] }
+      ],
+      "grow": [
+        { "text": "학교에 안 갔어요.", "translation": "I didn't go to school.", "note": "This is the result. It stays at the end." },
+        { "text": "아파서 학교에 안 갔어요.", "translation": "I was sick, so I didn't go to school.", "note": "The reason goes in front: 아파요 turns into 아파서." },
+        { "text": "어제 아파서 학교에 안 갔어요.", "translation": "I was sick yesterday, so I didn't go to school.", "note": "The time opens the sentence." },
+        { "text": "어제 아파서 학교에 안 가고 병원에 갔어요.", "translation": "I was sick yesterday, so I didn't go to school and went to the doctor.", "note": "고 adds what you did instead. Only the last verb is in the past." }
+      ],
+      "mistakes": [
+        { "en": "I'm sorry I'm late.", "wrong": "늦었어서 미안해요.", "right": "늦어서 미안해요.", "why": "English thinks \"I was late\". Korean never puts the past before 서." },
+        {
+          "en": "It's cold. Please close the window.",
+          "wrong": "추워서 창문을 닫으세요.",
+          "right": "추워요. 창문을 닫으세요.",
+          "why": "A request can't follow a reason with 서. Make two sentences for now. A form that fits comes later in the course."
+        }
+      ],
+      "dialogue": {
+        "scene": "Yuna puts a plate in front of Junho.",
+        "lines": [
+          { "who": "Yuna", "text": "준호 씨, 케이크 드세요!", "translation": "Junho, have some cake!" },
+          { "who": "Junho", "text": "고맙습니다. 그런데 배불러서 못 먹어요.", "translation": "Thank you. But I'm full, so I can't eat it." },
+          { "who": "Yuna", "text": "뭐 먹었어요?", "translation": "What did you eat?" },
+          { "who": "Junho", "text": "라면하고 김밥을 먹었어요. 그래서 배불러요.", "translation": "I had ramyeon and gimbap. So I'm full." },
+          { "who": "Yuna", "text": "이거 치즈 케이크예요. 제가 만들었어요.", "translation": "This is cheesecake. I made it." },
+          { "who": "Junho", "text": "치즈 케이크요? 치즈 케이크는 먹을 수 있어요!", "translation": "Cheesecake? Cheesecake I can eat!" }
+        ],
+        "check": { "q": "Why does Junho say no at first?", "options": ["Junho has a cold", "Junho doesn't like cake", "Junho is full"], "answer": 2, "why": "배불러서 못 먹어요 gives the reason first: full, so no room for cake." }
+      },
+      "test": [
+        {
+          "q": "Your teacher asks 왜 늦었어요? The bus didn't come. What do you say?",
+          "options": ["버스가 안 와서 늦었어요", "버스가 안 왔어서 늦었어요", "늦어서 버스가 안 왔어요", "버스가 안 와요서 늦었어요"],
+          "answer": 0,
+          "why": "Reason first, with 와서, then the result. The past is only at the end. 늦어서 버스가 안 왔어요 would mean the bus stayed away because you were late."
+        },
+        {
+          "q": "Fill the gap: 목이 아파요. __ 병원에 갔어요. (My throat hurts. So I went to the doctor.)",
+          "options": ["하지만", "그래서", "그리고", "어서"],
+          "answer": 1,
+          "why": "\"So\" between two sentences is 그래서. It points back at the reason you just gave."
+        }
+      ],
+      "culture": "병원 is any place with a doctor, from a huge hospital to a two-room clinic above a café. With a simple cold, Koreans often walk into a small clinic without an appointment and pick up the medicine in the pharmacy next door."
+    },
+    {
+      "slug": "go-and-do",
+      "title": "Go to the market and buy food",
+      "goal": "Tell steps that belong together, and choose between 가서 and 가고.",
+      "description": "Learn the Korean link for steps that belong together: 가서, 만나서 and 사서. See when to use 아서 or 어서 and when 고 is right, with audio and practice.",
+      "intro": "You know 아서 and 어서 for reasons. The same ending has a second job: it links two steps when the second one needs the first. You go to the market, and there you buy vegetables. You also find out why 고 can't always do that.",
+      "sentence": {
+        "text": "시장에 가서 채소를 샀어요.",
+        "translation": "I went to the market and bought vegetables.",
+        "parts": [
+          { "t": "시장", "means": "market" },
+          { "t": "에", "means": "to" },
+          { "t": "가서", "means": "go, and there …", "grammar": true, "note": "가다 + 아서 becomes 가서. The buying happens at the place you went to." },
+          { "t": "채소", "means": "vegetables" },
+          { "t": "를", "means": "marks what you buy" },
+          { "t": "샀어요", "means": "bought", "note": "The past is only here. It counts for both steps." }
+        ]
+      },
+      "words": ["sijang-market", "chaeso", "seojeom", "sogogi", "doraoda", "neota", "sogeum", "modu"],
+      "grammar": {
+        "title": "가서 or 가고? Steps that belong together",
+        "body": [
+          "You make the form as in the last lesson: 가요, 가서. But now nobody asks why. 아서 and 어서 say that the first step sets up the second. You use its place, its person or its result: 시장에 가서 (and there), 친구를 만나서 (and with them), 빵을 만들어서 (and that bread).",
+          "고 only puts things in a row: 밥을 먹고 텔레비전을 봤어요. The meal has nothing to do with the TV. So compare: 친구를 만나서 영화를 봤어요, we watched it together. 친구를 만나고 영화를 봤어요, I met a friend, and later I watched a film.",
+          "With 가다, 오다 and 일어나다 you nearly always want 서, because what follows happens there, or once you are up.",
+          "As before, there is no past in front of 서. But unlike a reason, a step can be followed by a request: 여기 앉아서 기다리세요."
+        ],
+        "pattern": "first step + 아서 / 어서 + what you do with it",
+        "table": {
+          "head": ["Verb", "+ 아서 / 어서", "The next step uses …"],
+          "rows": [
+            ["가다 to go", "시장에 가서 사요", "the place"],
+            ["만나다 to meet", "친구를 만나서 산책해요", "the person"],
+            ["만들다 to make", "빵을 만들어서 먹어요", "the thing you made"],
+            ["사다 to buy", "과일을 사서 먹어요", "the thing you bought"],
+            ["앉다 to sit", "앉아서 이야기해요", "the way you sit"],
+            ["일어나다 to get up", "일어나서 세수해요", "being up"]
+          ]
+        },
+        "examples": [
+          { "text": "서점에 가서 책을 샀어요.", "translation": "I went to the bookstore and bought a book." },
+          { "text": "소고기를 사서 요리했어요.", "translation": "I bought beef and cooked it." },
+          { "text": "여기 앉아서 기다리세요.", "translation": "Please sit here and wait." }
+        ],
+        "tip": "Can you say \"there\", \"with them\" or \"with it\" in the second half? Then it is 서.",
+        "check": {
+          "q": "You got up and then washed your face. What do you say?",
+          "options": ["일어나서 세수했어요", "일어났어서 세수했어요", "세수해서 일어났어요"],
+          "answer": 0,
+          "why": "Getting up comes first and makes the rest possible: 일어나서. The past waits for the last verb."
+        }
+      },
+      "fill": [
+        {
+          "text": "시장에 __ 소고기를 샀어요.",
+          "translation": "I went to the market and bought beef there.",
+          "options": ["갔어서", "가서", "가고"],
+          "answer": 1,
+          "why": "You buy it at the place you went to, so the steps belong together: 가서. No past before 서."
+        },
+        {
+          "text": "밥을 __ 텔레비전을 봤어요.",
+          "translation": "I ate, and after that I watched TV.",
+          "options": ["먹어서", "먹으고", "먹고"],
+          "answer": 2,
+          "why": "These are two separate things in a row, so 고 is right. 먹어서 would sound like \"because I ate\"."
+        },
+        { "text": "소금을 __ 먹어요.", "translation": "I put salt in and eat it.", "options": ["넣어서", "넣서", "넣아서"], "answer": 0, "why": "넣다 is 넣어요 in the polite form, so it becomes 넣어서." }
+      ],
+      "build": [
+        {
+          "en": "I went to the bookstore and bought a notebook.",
+          "tiles": ["서점에", "가서", "공책을", "샀어요."],
+          "also": [["공책을", "서점에", "가서", "샀어요."]]
+        },
+        { "en": "I met a friend and drank coffee with them.", "tiles": ["친구를", "만나서", "커피를", "마셨어요."] },
+        {
+          "en": "Everyone came back home and had dinner.",
+          "tiles": ["모두", "집에", "돌아와서", "저녁을", "먹었어요."],
+          "also": [["집에", "모두", "돌아와서", "저녁을", "먹었어요."], ["집에", "돌아와서", "모두", "저녁을", "먹었어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "시장에 갔어요.", "translation": "I went to the market.", "note": "One step, finished." },
+        { "text": "시장에 가서 소고기를 샀어요.", "translation": "I went to the market and bought beef.", "note": "갔어요 becomes 가서, because you buy the beef there." },
+        { "text": "시장에 가서 소고기하고 채소를 샀어요.", "translation": "I went to the market and bought beef and vegetables.", "note": "Two things are joined with 하고, as you know from food." },
+        { "text": "시장에 가서 소고기하고 채소를 사고 집에 돌아왔어요.", "translation": "I went to the market, bought beef and vegetables, and came back home.", "note": "고 is enough here: coming home is simply the next thing you did." }
+      ],
+      "mistakes": [
+        { "en": "I went to the café and drank tea.", "wrong": "카페에 가고 차를 마셨어요.", "right": "카페에 가서 차를 마셨어요.", "why": "You drink the tea in that café, so the steps belong together: 가서." },
+        { "en": "I washed my hands and ate.", "wrong": "손을 씻어서 밥을 먹었어요.", "right": "손을 씻고 밥을 먹었어요.", "why": "Washing and eating are two steps in a row. 씻어서 would sound like the reason why you ate." }
+      ],
+      "dialogue": {
+        "scene": "Minsu has cooked for Sora and puts a big pot on the table.",
+        "lines": [
+          { "who": "Minsu", "text": "제가 찌개를 만들었어요. 맛있게 드세요!", "translation": "I made a stew. Enjoy your meal!" },
+          { "who": "Sora", "text": "와! 어떻게 만들었어요?", "translation": "Wow! How did you make it?" },
+          { "who": "Minsu", "text": "시장에 가서 소고기하고 채소를 샀어요.", "translation": "I went to the market and bought beef and vegetables." },
+          { "who": "Sora", "text": "그리고요?", "translation": "And then?" },
+          { "who": "Minsu", "text": "집에 돌아와서 물에 모두 넣었어요.", "translation": "I came back home and put it all in water." },
+          { "who": "Sora", "text": "음… 소금도 넣었어요?", "translation": "Um … did you put in salt, too?" },
+          { "who": "Minsu", "text": "소금요? 아! 소금을 안 샀어요.", "translation": "Salt? Oh! I didn't buy any salt." },
+          { "who": "Sora", "text": "괜찮아요. 제가 가게에 가서 사 올게요.", "translation": "It's okay. I'll go to the shop and get some." }
+        ],
+        "check": { "q": "What is wrong with the stew?", "options": ["It has no salt in it", "There are no vegetables in it", "The beef is too old"], "answer": 0, "why": "Minsu forgot it at the market: 소금을 안 샀어요." }
+      },
+      "test": [
+        {
+          "q": "친구를 만나서 영화를 봤어요. What does 만나서 tell you?",
+          "options": ["The film was over when they met", "They watched the film together", "The friend was the reason to leave"],
+          "answer": 1,
+          "why": "With 서 the second step uses the first: you met the friend, and with them you watched the film."
+        },
+        {
+          "q": "How do you say \"I bought fruit and ate it\"?",
+          "options": ["과일을 샀어서 먹었어요", "과일을 먹어서 샀어요", "과일을 사서 먹었어요", "과일을 사요서 먹었어요"],
+          "answer": 2,
+          "why": "사다 becomes 사서, and the fruit you bought is what you eat. The past comes only at the end."
+        }
+      ],
+      "culture": "Gwangjang Market in Seoul has been open since 1905. People go there for fabric, but above all to eat: you sit on a bench at a stall, elbow to elbow with strangers, and the cook fries mung bean pancakes right in front of you."
+    },
+    {
+      "slug": "if-and-when",
+      "title": "If you have time: say if in Korean",
+      "goal": "Talk about what happens if or when something is so, and make a wish.",
+      "description": "Say if in Korean with 면 and 으면. Learn the ending, talk about plans that depend on something, and make wishes with 으면 좋겠어요, with audio and a story.",
+      "intro": "If it snows, if you have time, when you get home: many plans hang on something else. Korean uses one ending for all of these, 면 or 으면. Add one more word and it even makes a wish.",
+      "sentence": {
+        "text": "돈이 있으면 여행하고 싶어요.",
+        "translation": "If I have money, I want to travel.",
+        "parts": [
+          { "t": "돈", "means": "money" },
+          { "t": "이", "means": "marks what there is" },
+          { "t": "있", "means": "have, be there", "note": "The stem of 있다." },
+          { "t": "으면", "means": "if", "grammar": true, "note": "으면 after a consonant, 면 after a vowel." },
+          { "t": "여행하", "means": "travel" },
+          { "t": "고 싶어요", "means": "want to" }
+        ]
+      },
+      "words": ["don", "iljjik", "dochakada", "nun-snow", "jilmun", "geureom", "kkok", "baram"],
+      "grammar": {
+        "title": "(으)면: if, when",
+        "body": [
+          "Drop 다 and look at the end of the stem. After a vowel add 면: 가면. After a consonant add 으면: 있으면. After ㄹ it is only 면: 만들면. Because 으 is a vowel, the verbs that change shape do so here: 듣다 becomes 들으면, 춥다 becomes 추우면.",
+          "English has to choose between \"if\" and \"when\". 면 covers both, as long as the thing may happen or happens every time: 비가 오면 집에 있어요. For something that happened once in the past you can't use it.",
+          "A request may follow: 도착하면 문자 보내세요. That is a big difference from 아서 and 어서.",
+          "Add 좋겠어요 and you have a wish: 눈이 오면 좋겠어요, \"it would be nice if it snowed\", so \"I hope it snows\"."
+        ],
+        "pattern": "vowel or ㄹ + 면, other consonants + 으면",
+        "table": {
+          "head": ["Verb", "If, when …", "Why"],
+          "rows": [
+            ["가다 to go", "가면", "ends in a vowel"],
+            ["먹다 to eat", "먹으면", "ends in a consonant"],
+            ["만들다 to make", "만들면", "ㄹ takes only 면"],
+            ["바쁘다 to be busy", "바쁘면", "ends in a vowel"],
+            ["듣다 to listen", "들으면", "ㄷ turns into ㄹ"],
+            ["춥다 to be cold", "추우면", "ㅂ turns into 우"]
+          ]
+        },
+        "examples": [
+          { "text": "집에 도착하면 문자 보내 주세요.", "translation": "Please text me when you get home." },
+          { "text": "질문이 있으면 말해 주세요.", "translation": "If you have a question, please tell me." },
+          { "text": "내일 눈이 오면 좋겠어요.", "translation": "I hope it snows tomorrow." }
+        ],
+        "tip": "면 doesn't like to stand right after a consonant, so 으 slips in between: 먹 + 으 + 면. ㄹ is so soft that it doesn't need the help.",
+        "check": { "q": "How do you say \"if you make it\"? (만들다)", "options": ["만들으면", "만들면", "만들어면"], "answer": 1, "why": "A stem that ends in ㄹ takes only 면, as if it ended in a vowel." }
+      },
+      "fill": [
+        { "text": "시간이 __ 공원에 가요.", "translation": "If I have time, I go to the park.", "options": ["있으면", "있면", "있어면"], "answer": 0, "why": "있 ends in a consonant, so 으 slips in: 있으면." },
+        { "text": "음악을 __ 춤추고 싶어요.", "translation": "When I listen to music, I want to dance.", "options": ["듣으면", "듣면", "들으면"], "answer": 2, "why": "으면 starts with a vowel, so the ㄷ of 듣다 turns into ㄹ, as in 들어요." },
+        { "text": "내일 비가 안 오__ 좋겠어요.", "translation": "I hope it doesn't rain tomorrow.", "options": ["으면", "면", "고"], "answer": 1, "why": "오 ends in a vowel, so it is only 면. 면 좋겠어요 makes a wish." }
+      ],
+      "build": [
+        { "en": "If it snows, I'll stay at home.", "tiles": ["눈이", "오면", "집에", "있을", "거예요."] },
+        {
+          "en": "When you arrive, be sure to send a text message.",
+          "tiles": ["도착하면", "꼭", "문자를", "보내세요."],
+          "also": [["도착하면", "문자를", "꼭", "보내세요."]]
+        },
+        { "en": "I wish I had a lot of money.", "tiles": ["돈이", "많으면", "좋겠어요."] }
+      ],
+      "grow": [
+        { "text": "산에 갈 거예요.", "translation": "I'm going to go to the mountains.", "note": "A plan, with nothing in its way." },
+        { "text": "내일 산에 갈 거예요.", "translation": "I'm going to go to the mountains tomorrow.", "note": "The day goes to the front." },
+        { "text": "내일 일찍 일어나면 산에 갈 거예요.", "translation": "If I get up early tomorrow, I'm going to go to the mountains.", "note": "The condition comes before the plan, never after it." },
+        { "text": "내일 일찍 일어나고 안 추우면 산에 갈 거예요.", "translation": "If I get up early tomorrow and it isn't cold, I'm going to go to the mountains.", "note": "고 joins two conditions. Only the second one gets 면." }
+      ],
+      "mistakes": [
+        { "en": "If I have money, I'll buy it.", "wrong": "돈이 있면 살 거예요.", "right": "돈이 있으면 살 거예요.", "why": "있 ends in a consonant. Put 으 in between." },
+        { "en": "When I got home, I went to sleep.", "wrong": "집에 도착하면 잤어요.", "right": "집에 도착해서 잤어요.", "why": "This happened once and is over, so it isn't 면. Use the link from the last lesson: 도착해서." }
+      ],
+      "dialogue": {
+        "scene": "Tom looks out of the window with a big smile. Yuna wonders why.",
+        "lines": [
+          { "who": "Tom", "text": "내일 눈이 오면 좋겠어요!", "translation": "I hope it snows tomorrow!" },
+          { "who": "Yuna", "text": "왜요?", "translation": "Why?" },
+          { "who": "Tom", "text": "눈이 오면 회사에 안 가요.", "translation": "If it snows, I don't go to work." },
+          { "who": "Yuna", "text": "톰 씨, 내일은 토요일이에요.", "translation": "Tom, tomorrow is Saturday." },
+          { "who": "Tom", "text": "아… 그럼 눈이 안 오면 좋겠어요.", "translation": "Oh … then I hope it doesn't snow." },
+          { "who": "Yuna", "text": "왜요?", "translation": "Why?" },
+          { "who": "Tom", "text": "토요일에는 자전거를 타고 싶어요!", "translation": "On Saturday I want to ride my bike!" }
+        ],
+        "check": {
+          "q": "Why does Tom suddenly not want any snow?",
+          "options": ["Tom has to work on Saturday", "Tom is afraid of the cold", "Tom has no work and wants to cycle"],
+          "answer": 2,
+          "why": "On Saturday there is no work to miss, and 자전거를 타고 싶어요: Tom wants to ride a bike."
+        }
+      },
+      "story": {
+        "title": "First snow",
+        "lines": [
+          { "text": "오늘은 토요일이에요. 저는 일찍 일어났어요.", "translation": "Today is Saturday. I got up early." },
+          { "text": "세수하고 창문을 열었어요. 눈이 왔어요!", "translation": "I washed my face and opened the window. It had snowed!" },
+          { "text": "그래서 친구를 만나서 산에 갔어요.", "translation": "So I met a friend and we went to the mountains." },
+          { "text": "산은 추웠지만 예뻤어요.", "translation": "The mountain was cold but pretty." },
+          { "text": "그런데 길이 멀고 바람도 불어서 힘들었어요.", "translation": "But the way was long and the wind was blowing, too, so it was hard." },
+          { "text": "산 위에 도착해서 커피를 마셨어요. 제일 맛있는 커피였어요!", "translation": "We arrived at the top and drank coffee. It was the best coffee ever!" },
+          { "text": "집에 돌아와서 샤워하고 일기를 썼어요.", "translation": "I came back home, took a shower and wrote in my diary." },
+          { "text": "내일도 눈이 오면 좋겠어요. 하지만 내일은 집에 있을 거예요.", "translation": "I hope it snows tomorrow, too. But tomorrow I'll stay at home." }
+        ],
+        "check": {
+          "q": "What is the plan for tomorrow?",
+          "options": ["Staying at home", "Going back up the mountain", "Having coffee with the friend"],
+          "answer": 0,
+          "why": "The wish is more snow, but the plan follows 하지만: 집에 있을 거예요."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you say \"If you're busy, don't come\"?",
+          "options": ["바빠면 오지 마세요", "바쁘으면 오지 마세요", "바쁘면 오지 마세요", "바빠서 오지 마세요"],
+          "answer": 2,
+          "why": "바쁘 ends in a vowel, so add 면. 바빠서 gives a reason, and no request can follow it."
+        },
+        {
+          "q": "What does 파티가 재미있으면 좋겠어요 mean?",
+          "options": ["The party was good and fun", "I hope the party is fun", "If the party is fun, I'll go"],
+          "answer": 1,
+          "why": "면 좋겠어요 is a wish: it would be nice if the party were fun."
+        }
+      ],
+      "culture": "The first snow of the winter, 첫눈, is a small event in Korea. People message each other when it falls, and couples like to promise to meet on that day. A popular saying is that love lasts if you are together at the first snow."
+    }
+  ]
+}

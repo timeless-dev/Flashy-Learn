@@ -3,8 +3,10 @@ import { scriptRuns } from "../src/lib/readings.ts";
 // The English texts that get pronunciations. src/lib/content/readings.ts adds them to the same fields.
 const lessonTexts = (l) => [
   l.title, l.goal, l.description, l.intro, l.culture, l.grammar.title, l.grammar.pattern, l.grammar.tip, ...l.grammar.body,
-  ...l.grammar.examples.map((e) => e.translation), l.dialogue.scene, ...l.dialogue.lines.map((x) => x.translation),
-  ...[l.grammar.check, l.dialogue.check, ...l.test].flatMap((q) => [q.q, q.why, ...q.options]),
+  ...l.grammar.examples.map((e) => e.translation), l.dialogue?.scene, ...(l.dialogue?.lines ?? []).map((x) => x.translation),
+  ...(l.sentence?.parts ?? []).map((p) => p.note), ...(l.grow ?? []).flatMap((g) => [g.translation, g.note]), ...[...(l.fill ?? []), ...(l.mistakes ?? [])].map((x) => x.why),
+  l.story?.title, ...(l.story?.lines ?? []).map((x) => x.translation),
+  ...[l.grammar.check, l.dialogue?.check, l.story?.check, ...l.test].filter(Boolean).flatMap((q) => [q.q, q.why, ...q.options]),
 ];
 
 export function textsWithReadings(lang, read) {

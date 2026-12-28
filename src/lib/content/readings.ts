@@ -3,7 +3,7 @@ import ja from "../../../content/ja/readings.json";
 import ko from "../../../content/ko/readings.json";
 import zh from "../../../content/zh/readings.json";
 import { romanizeKorean } from "../hangul";
-import type { Lesson, LessonQuestion } from "../lessons/types";
+import type { Lesson, LessonQuestion, SentenceBuild } from "../lessons/types";
 import { kanaToRomaji } from "../japanese";
 import { addReadings, showReadings } from "../readings";
 import type { Card, Question } from "../types";
@@ -46,11 +46,23 @@ export const readableQuestion = (q: Question): Question => ({
 /** A question about how something is said must not give the answer away. */
 export const asksSound = (q: string) => /\b(?:is|are) \S+ said\b|\baloud\b|how do you read/i.test(q);
 
+/** How a Korean sentence is said. Lessons don't write it down: it follows from the spelling. */
+const koreanSound = (text: string) => romanizeKorean(text.replace(/[\uac00-\ud7a3]+/g, (w) => MAPS.ko[w] ?? w)).replace(/\.$/, "");
+
+function withRoman<T extends { text: string; roman?: string }>(e: T, lang: string): T {
+  return lang === "ko" && !e.roman ? { ...e, roman: koreanSound(e.text) } : e;
+}
+
+function buildWithRoman(b: SentenceBuild, lang: string): SentenceBuild {
+  return lang === "ko" && !b.roman && !b.spell ? { ...b, roman: b.tiles.map((t) => koreanSound(t).replace(/[.,!?]$/, "")) } : b;
+}
+
 export function readableLesson(l: Lesson, lang: string): Lesson {
   if (!MAPS[lang]) return l;
   const r = (text: string) => withReadings(text, lang);
-  const question = (q: LessonQuestion): LessonQuestion => (asksSound(q.q) ? { ...q, why: r(q.why) } : { ...q, q: r(q.q), options: q.options.map(r), why: r(q.why) });
-  const example = <T extends { translation: string }>(e: T): T => ({ ...e, translation: r(e.translation) });
+  // Who learns the letters has to read them without help.
+  const question = (q: LessonQuestion): LessonQuestion => (l.letters || asksSound(q.q) ? { ...q, why: r(q.why) } : { ...q, q: r(q.q), options: q.options.map(r), why: r(q.why) });
+  const example = <T extends { text: string; roman?: string; translation: string }>(e: T): T => withRoman({ ...e, translation: r(e.translation) }, lang);
   return {
     ...l,
     title: r(l.title),
@@ -59,6 +71,7 @@ export function readableLesson(l: Lesson, lang: string): Lesson {
     intro: r(l.intro),
     culture: r(l.culture),
     grammar: {
+      ...l.grammar,
       title: r(l.grammar.title),
       body: l.grammar.body.map(r),
       pattern: r(l.grammar.pattern),
@@ -66,7 +79,14 @@ export function readableLesson(l: Lesson, lang: string): Lesson {
       tip: r(l.grammar.tip),
       check: question(l.grammar.check),
     },
-    dialogue: { scene: r(l.dialogue.scene), lines: l.dialogue.lines.map(example), check: question(l.dialogue.check) },
+    dialogue: l.dialogue && { scene: r(l.dialogue.scene), lines: l.dialogue.lines.map(example), check: question(l.dialogue.check) },
+    build: l.build.map((b) => buildWithRoman(b, lang)),
     test: l.test.map(question),
+    sentence: l.sentence && { ...example(l.sentence), parts: l.sentence.parts.map((p) => ({ ...p, note: p.note && r(p.note) })) },
+    grow: l.grow?.map((g) => ({ ...example(g), note: r(g.note) })),
+    fill: l.fill?.map((f) => ({ ...withRoman(f, lang), why: r(f.why) })),
+    mistakes: l.mistakes?.map((m) => ({ ...m, why: r(m.why) })),
+    story: l.story && { title: r(l.story.title), lines: l.story.lines.map(example), check: question(l.story.check) },
+    letters: l.letters,
   };
 }

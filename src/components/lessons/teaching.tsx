@@ -2,7 +2,8 @@
 
 import { Eye, EyeOff, Lightbulb, Volume2 } from "lucide-react";
 import { useEffect, useState } from "react";
-import type { Lesson, LessonExample } from "@/lib/lessons/types";
+import { added } from "@/lib/lessons/parts";
+import type { GrowStep as Grown, KeySentence, Lesson, LessonExample, Letter, Story } from "@/lib/lessons/types";
 import { useProgress } from "@/lib/progress/provider";
 import { showsRomanization, termSize } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
@@ -12,6 +13,9 @@ import { AudioButton } from "../audio-button";
 import { ExampleSentence, PronunciationLine, TermBreakdown } from "../card-bits";
 import { useLanguage } from "../language-context";
 import { useSay } from "./exercises";
+import { GrammarTable } from "./grammar-table";
+import { LetterList, SoundGrid } from "./letters";
+import { SentenceParts } from "./sentence-parts";
 
 /** Meeting a new word: hear it, see it in a sentence. */
 export function WordStep({ card, label }: { card: Card; label: string }) {
@@ -84,6 +88,116 @@ function Line({ line, roman, open, onToggle }: { line: LessonExample; roman: boo
   );
 }
 
+function Heading({ label, title, children }: { label?: string; title: string; children?: React.ReactNode }) {
+  return (
+    <header className="mb-5 text-center">
+      {label && <p className="mb-2 text-sm font-bold text-slate-600">{label}</p>}
+      <h1 className="text-balance font-display text-4xl uppercase leading-[0.95] text-ink sm:text-5xl">{title}</h1>
+      {children && <p className="mx-auto mt-3 max-w-md text-balance text-base font-medium leading-snug text-slate-700">{children}</p>}
+    </header>
+  );
+}
+
+/** The lesson starts here: one real sentence, taken apart. */
+export function SentenceStep({ sentence }: { sentence: KeySentence }) {
+  return (
+    <div>
+      <Heading title="Start with a sentence">Tap each piece to see what it does. The yellow ones are what this lesson is about.</Heading>
+      <SentenceParts sentence={sentence} />
+    </div>
+  );
+}
+
+export function LettersStep({ letters }: { letters: Letter[] }) {
+  return (
+    <div>
+      <Heading title="New letters">Look at the shape and say the sound aloud.</Heading>
+      <LetterList letters={letters} />
+    </div>
+  );
+}
+
+export function SoundsStep({ sounds }: { sounds: string[] }) {
+  return (
+    <div>
+      <Heading title="Tap and listen">Read each block first, then tap it to hear if you were right.</Heading>
+      <SoundGrid sounds={sounds} />
+    </div>
+  );
+}
+
+/** One sentence that gets longer, with the new words marked. */
+export function GrowStep({ steps, shown }: { steps: Grown[]; shown: number }) {
+  const { code, has_romanization } = useLanguage();
+  const { settings } = useProgress();
+  const say = useSay();
+  const roman = has_romanization && settings.romanization !== "never";
+
+  useEffect(() => {
+    const t = window.setTimeout(() => {
+      if (settings.autoplayAudio) say.text(steps[shown - 1].text);
+      if (shown > 1) window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+    }, 200);
+    return () => window.clearTimeout(t);
+    // Only when a step appears.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [shown]);
+
+  return (
+    <div>
+      <Heading title="Make it longer">Start small and add one thing at a time. Say each one aloud.</Heading>
+      <ol className="grid gap-3" aria-live="polite">
+        {steps.slice(0, shown).map((s, n) => (
+          <li key={s.text} className="animate-fade-up rounded-3xl bg-card p-4">
+            <div className="flex items-start gap-3">
+              <div className="min-w-0 flex-1">
+                <p lang={code} className="font-kr text-xl font-bold leading-relaxed text-ink">
+                  {added(s.text, steps[n - 1]?.text).map(({ word, fresh }, i) => (
+                    <span key={i}>
+                      {i > 0 && " "}
+                      {fresh ? <mark className="rounded-lg bg-lemon px-1 text-ink">{word}</mark> : word}
+                    </span>
+                  ))}
+                </p>
+                {roman && s.roman && <p className="mt-0.5 text-sm italic text-slate-600">{s.roman}</p>}
+                <p className="mt-0.5 text-sm text-slate-700">{s.translation}</p>
+              </div>
+              <AudioButton text={s.text} />
+            </div>
+            <p className="font-kr mt-2 border-t border-slate-100 pt-2 text-sm leading-relaxed text-slate-700">{s.note}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+/** A short text to read alone. Meanings stay hidden until asked for. */
+export function StoryStep({ story }: { story: Story }) {
+  const { has_romanization } = useLanguage();
+  const { settings } = useProgress();
+  const say = useSay();
+  const [open, setOpen] = useState<number[]>([]);
+  const roman = has_romanization && settings.romanization === "always";
+  return (
+    <div>
+      <Heading label="Read a story" title={story.title}>You know enough to read this. Try it before you look at the meanings.</Heading>
+      <div className="mb-4 text-center">
+        <button type="button" onClick={() => say.text(story.lines.map((l) => l.text).join(" "))} className="inline-flex min-h-10 items-center gap-1.5 rounded-full bg-candy px-5 text-sm font-bold text-ink hover:brightness-95">
+          <Volume2 className="size-4" /> Listen to all of it
+        </button>
+      </div>
+      <ul className="grid gap-4 rounded-[2rem] bg-card p-5">
+        {story.lines.map((l, i) => (
+          <li key={i}>
+            <Line line={l} roman={roman} open={open.includes(i)} onToggle={() => setOpen((o) => [...o, i])} />
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export function GrammarStep({ grammar }: { grammar: Lesson["grammar"] }) {
   const { has_romanization } = useLanguage();
   const { settings } = useProgress();
@@ -98,6 +212,11 @@ export function GrammarStep({ grammar }: { grammar: Lesson["grammar"] }) {
           <p key={p}>{p}</p>
         ))}
       </div>
+      {grammar.table && (
+        <div className="mt-5">
+          <GrammarTable table={grammar.table} />
+        </div>
+      )}
       <ul className="mt-5 grid gap-2.5">
         {grammar.examples.map((e) => (
           <li key={e.text} className="rounded-3xl bg-card p-4">
@@ -113,7 +232,7 @@ export function GrammarStep({ grammar }: { grammar: Lesson["grammar"] }) {
 }
 
 /** A conversation that appears line by line, each one spoken. Meanings stay hidden until asked for. */
-export function DialogueStep({ dialogue, shown }: { dialogue: Lesson["dialogue"]; shown: number }) {
+export function DialogueStep({ dialogue, shown }: { dialogue: NonNullable<Lesson["dialogue"]>; shown: number }) {
   const { has_romanization } = useLanguage();
   const { settings } = useProgress();
   const say = useSay();

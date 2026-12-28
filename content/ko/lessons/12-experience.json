@@ -1,0 +1,543 @@
+{
+  "slug": "experience",
+  "title": "Now, before and ever",
+  "goal": "Say what is happening, what you've tried and when.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "happening-now",
+      "title": "What are you doing right now?",
+      "goal": "Say what is going on right now, and what is already done or not done yet.",
+      "description": "Say what you are doing right now in Korean with 고 있어요, and use 아직 and 벌써 for still, not yet and already. With audio, practice and a quick test.",
+      "intro": "\"What are you doing?\" is what friends ask on the phone all day long. You could answer with the plain present, but Korean also has a form that says \"I'm in the middle of it\". Add two small words, 아직 and 벌써, and you can say how far along you are.",
+      "sentence": {
+        "text": "저는 아직 숙제를 하고 있어요.",
+        "translation": "I am still doing my homework.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "아직", "means": "still", "note": "It stands before the thing it is about. Together with \"not\", it means \"not yet\"." },
+          { "t": "숙제", "means": "homework" },
+          { "t": "를", "means": "marks what you do" },
+          { "t": "하고", "means": "doing", "grammar": true, "note": "하다 without 다, plus 고. You know this 고 from 고 싶어요." },
+          { "t": "있어요", "means": "am, is, are (in the middle of)", "grammar": true, "note": "The same 있어요 as in \"there is\". After 고 it says that the action is going on." }
+        ]
+      },
+      "words": ["ajik", "beolsseo", "sukje", "yojeum", "junbihada", "agi", "ulda", "utda"],
+      "grammar": {
+        "title": "In the middle of it: 고 있어요",
+        "body": [
+          "Take the verb without 다 and add 고 있어요: 하다 → 하고 있어요, to be doing. Nothing changes in front of 고, so the irregular verbs give you no trouble here: 듣다 → 듣고 있어요. For \"was doing\", change only the end: 하고 있었어요.",
+          "English needs \"am doing\" for right now. Korean is more relaxed: 뭐 해요? already means \"What are you doing?\" Use 고 있어요 when you want to show that something is going on at this moment, or these days: 요즘 영어를 배우고 있어요. It is for actions, so it doesn't work with describing words like 바쁘다.",
+          "아직 and 벌써 tell how far things are. 아직 하고 있어요: I'm still doing it. 벌써 했어요: I've already done it. 아직 안 했어요: I haven't done it yet. Look at the last one. English says \"haven't done\", and Korean uses 안 with the past."
+        ],
+        "pattern": "verb without 다 + 고 있어요",
+        "table": {
+          "head": ["Verb", "I do", "I am doing"],
+          "rows": [["준비하다", "준비해요", "준비하고 있어요"], ["웃다", "웃어요", "웃고 있어요"], ["울다", "울어요", "울고 있어요"], ["쓰다", "써요", "쓰고 있어요"], ["듣다", "들어요", "듣고 있어요"], ["부르다", "불러요", "부르고 있어요"]]
+        },
+        "examples": [
+          { "text": "아기가 울고 있어요.", "translation": "The baby is crying." },
+          { "text": "요즘 한국어를 배우고 있어요.", "translation": "I'm learning Korean these days." },
+          { "text": "준호 씨는 아직 안 왔어요.", "translation": "Junho hasn't come yet." }
+        ],
+        "tip": "있어요 says that something is there. In 하고 있어요, you are right there, in the middle of doing it.",
+        "check": { "q": "Which one means \"I'm listening to music\"?", "options": ["음악을 들고 있어요", "음악을 듣고 있어요", "음악을 듣고 싶어요"], "answer": 1, "why": "듣다 keeps its ㄷ before 고. 듣고 싶어요 means \"I want to listen\"." }
+      },
+      "fill": [
+        { "text": "아기가 지금 __ 있어요.", "translation": "The baby is crying now.", "options": ["우고", "울고", "울어"], "answer": 1, "why": "울다 without 다 is 울, and nothing changes before 고." },
+        { "text": "저는 __ 숙제를 안 했어요.", "translation": "I haven't done my homework yet.", "options": ["벌써", "자주", "아직"], "answer": 2, "why": "아직 with 안 and the past means \"not yet\"." },
+        { "text": "지금 저녁을 준비하고 __.", "translation": "I'm preparing dinner right now.", "options": ["있어요", "싶어요", "했어요"], "answer": 0, "why": "고 있어요 says that it is going on. 고 싶어요 would mean that you want to do it." }
+      ],
+      "build": [
+        {
+          "en": "The baby is smiling now.",
+          "tiles": ["아기가", "지금", "웃고", "있어요."],
+          "also": [["지금", "아기가", "웃고", "있어요."]]
+        },
+        {
+          "en": "I'm learning English these days.",
+          "tiles": ["요즘", "영어를", "배우고", "있어요."],
+          "also": [["영어를", "요즘", "배우고", "있어요."]]
+        },
+        {
+          "en": "No, the class hasn't finished yet.",
+          "tiles": ["아니요,", "수업이", "아직", "안", "끝났어요."],
+          "also": [["아니요,", "아직", "수업이", "안", "끝났어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "숙제를 해요.", "translation": "I do my homework.", "note": "The plain present. It can mean every day or right now." },
+        { "text": "숙제를 하고 있어요.", "translation": "I'm doing my homework.", "note": "고 있어요 makes it clear: you are in the middle of it." },
+        { "text": "아직 숙제를 하고 있어요.", "translation": "I'm still doing my homework.", "note": "아직 goes in front and says that it isn't over." },
+        { "text": "아직 숙제를 하고 있어서 못 나가요.", "translation": "I'm still doing my homework, so I can't go out.", "note": "있어요 turns into 있어서 to give the reason. What follows from it comes last." }
+      ],
+      "mistakes": [
+        { "en": "I haven't eaten yet.", "wrong": "아직 안 먹어요.", "right": "아직 안 먹었어요.", "why": "\"Not yet\" takes the past in Korean, because you look back at what didn't happen so far." },
+        { "en": "I'm busy right now.", "wrong": "지금 바쁘고 있어요.", "right": "지금 바빠요.", "why": "고 있어요 is for actions. 바쁘다 describes how you are, so the plain present is enough." }
+      ],
+      "dialogue": {
+        "scene": "Yuna and Junho want to go hiking. Yuna calls from the subway station.",
+        "lines": [
+          { "who": "Yuna", "text": "준호 씨, 지금 뭐 하고 있어요?", "translation": "Junho, what are you doing right now?" },
+          { "who": "Junho", "text": "준비하고 있어요. 유나 씨는요?", "translation": "I'm getting ready. And you?" },
+          { "who": "Yuna", "text": "저는 벌써 지하철역에 도착했어요.", "translation": "I've already arrived at the subway station." },
+          { "who": "Junho", "text": "벌써요? 저는 아직 집에 있어요.", "translation": "Already? I'm still at home." },
+          { "who": "Yuna", "text": "그럼 언제 출발할 거예요?", "translation": "Then when are you going to leave?" },
+          { "who": "Junho", "text": "음, 아직 샤워를 안 했어요.", "translation": "Um, I haven't showered yet." },
+          { "who": "Yuna", "text": "준호 씨!", "translation": "Junho!" }
+        ],
+        "check": { "q": "How far is Junho?", "options": ["On the way to the station", "Already at the station", "At home and not ready"], "answer": 2, "why": "Junho says 아직 집에 있어요, still at home, and hasn't showered yet." }
+      },
+      "test": [
+        {
+          "q": "Minsu (민수 씨) is in the kitchen, in the middle of cooking. What do you say?",
+          "options": ["민수 씨는 벌써 요리했어요", "민수 씨는 요리하고 싶어요", "민수 씨는 요리하고 있어요", "민수 씨는 요리할 거예요"],
+          "answer": 2,
+          "why": "고 있어요 is for something that is going on right now."
+        },
+        {
+          "q": "Someone looks at the clock and says 벌써 열 시예요? What do they feel?",
+          "options": ["It is later than they thought", "It is earlier than they thought", "It isn't ten o'clock yet"],
+          "answer": 0,
+          "why": "벌써 shows that something came sooner than you expected: ten o'clock already?"
+        }
+      ],
+      "culture": "When a Korean friend texts you \"What are you doing?\", they rarely want a report. It is a way to say hello, and very often the first step of an invitation. So don't be surprised if dinner plans follow."
+    },
+    {
+      "slug": "try-it",
+      "title": "Try it: have a taste, have a look",
+      "goal": "Invite someone to try something, and say what you have tried yourself.",
+      "description": "Invite people to try something in Korean with 아/어 보세요, and say what you have tried with 아/어 봤어요. With real examples, audio and a quick test.",
+      "intro": "At a market, in a clothes shop or at a friend's table, you will hear 보세요 again and again: taste it, put it on, have a listen. One verb you already know, 보다, turns any action into \"try it and see\".",
+      "sentence": {
+        "text": "이 불고기를 한번 먹어 보세요.",
+        "translation": "Try this bulgogi.",
+        "parts": [
+          { "t": "이", "means": "this" },
+          { "t": "불고기", "means": "bulgogi" },
+          { "t": "를", "means": "marks what you try" },
+          { "t": "한번", "means": "just once, just try", "note": "It makes the invitation light and friendly." },
+          { "t": "먹어", "means": "eat", "grammar": true, "note": "먹다 in the form you know from 먹어요, without 요." },
+          { "t": "보세요", "means": "and see (please)", "grammar": true, "note": "보다, to see, with the polite 세요. Eat it and see what it's like." }
+        ]
+      },
+      "words": ["hanbeon-try", "bulgogi", "mat", "jejudo", "taegwondo", "jeongmal", "gugyeonghada", "noraebang"],
+      "grammar": {
+        "title": "Do it and see: 아/어 보다",
+        "body": [
+          "보다 means to see. After another verb it means \"do it and see how it is\", so: to try. Take the present and drop 요: 먹어요 → 먹어, 가요 → 가, 들어요 → 들어. Leave a space and add 보다: 먹어 보다, 가 보다, 들어 보다.",
+          "아/어 보세요 invites someone: 입어 보세요, try it on. 아/어 봤어요 says that you have done it and know what it is like: 불고기를 먹어 봤어요, I've tried bulgogi. If you haven't had the chance, say 못 먹어 봤어요.",
+          "English says \"try the bulgogi\" and leaves out what you do with it. Korean always names the action: you eat it, wear it or listen to it, and then comes 보다."
+        ],
+        "pattern": "verb with 아/어 + 보세요 (try it) / 봤어요 (I've tried it)",
+        "table": {
+          "head": ["Verb", "Present", "Try it", "I've tried it"],
+          "rows": [
+            ["먹다", "먹어요", "먹어 보세요", "먹어 봤어요"],
+            ["가다", "가요", "가 보세요", "가 봤어요"],
+            ["마시다", "마셔요", "마셔 보세요", "마셔 봤어요"],
+            ["배우다", "배워요", "배워 보세요", "배워 봤어요"],
+            ["듣다", "들어요", "들어 보세요", "들어 봤어요"],
+            ["부르다", "불러요", "불러 보세요", "불러 봤어요"],
+            ["하다", "해요", "해 보세요", "해 봤어요"]
+          ]
+        },
+        "examples": [
+          { "text": "이 구두를 한번 신어 보세요.", "translation": "Try these shoes on." },
+          { "text": "저는 제주도에 가 봤어요.", "translation": "I've been to Jeju Island." },
+          { "text": "태권도를 배워 보고 싶어요.", "translation": "I'd like to try learning taekwondo." }
+        ],
+        "tip": "With 보다 itself, one is enough: 한번 보세요, have a look.",
+        "check": {
+          "q": "You want a friend to try listening to a song. What do you say?",
+          "options": ["한번 듣어 보세요", "한번 들어 보세요", "한번 듣고 보세요"],
+          "answer": 1,
+          "why": "Start from the present 들어요 and drop 요: 들어 보세요. 듣다 changes its ㄷ before a vowel."
+        }
+      },
+      "fill": [
+        { "text": "이 치마를 한번 __ 보세요.", "translation": "Try this skirt on.", "options": ["입어", "입고", "입을"], "answer": 0, "why": "입어요 without 요 is 입어. Then comes 보세요." },
+        { "text": "저는 제주도에 가 __.", "translation": "I've been to Jeju Island.", "options": ["있어요", "싶어요", "봤어요"], "answer": 2, "why": "가 봤어요 says that you went and know what it is like there." },
+        { "text": "차 맛이 정말 좋아요. 한번 __ 보세요.", "translation": "The tea tastes really good. Have a sip.", "options": ["마시고", "마셔", "마실"], "answer": 1, "why": "마셔요 without 요 is 마셔." }
+      ],
+      "build": [
+        {
+          "en": "Try this bulgogi.",
+          "tiles": ["이", "불고기를", "한번", "먹어", "보세요."],
+          "also": [["한번", "이", "불고기를", "먹어", "보세요."]]
+        },
+        {
+          "en": "I haven't had the chance to go to Jeju Island yet.",
+          "tiles": ["제주도에", "아직", "못", "가", "봤어요."],
+          "also": [["아직", "제주도에", "못", "가", "봤어요."]]
+        },
+        {
+          "en": "I'd like to try learning taekwondo too.",
+          "tiles": ["저도", "태권도를", "배워", "보고", "싶어요."],
+          "also": [["태권도를", "저도", "배워", "보고", "싶어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "먹어 보세요.", "translation": "Try it.", "note": "먹다 plus 보세요: eat it and see." },
+        { "text": "한번 먹어 보세요.", "translation": "Just try it.", "note": "한번 stands before the verb and sounds inviting." },
+        { "text": "이 불고기를 한번 먹어 보세요.", "translation": "Try this bulgogi.", "note": "What they should try goes in front, with 를." },
+        { "text": "맛이 정말 좋아요. 이 불고기를 한번 먹어 보세요.", "translation": "It tastes really good. Try this bulgogi.", "note": "Tell them why first. 맛 is the taste, and 정말 stands before the word it makes stronger." }
+      ],
+      "mistakes": [
+        { "en": "Try the kimchi.", "wrong": "김치를 먹고 보세요.", "right": "김치를 먹어 보세요.", "why": "고 lines up two separate actions: eat, and then look at something. To try is 아/어 보다." },
+        { "en": "Have you tried bulgogi?", "wrong": "불고기를 봤어요?", "right": "불고기를 먹어 봤어요?", "why": "봤어요 alone only means \"saw\". Say what you do with it first: 먹어." }
+      ],
+      "dialogue": {
+        "scene": "Hana shows Tom a market on Jeju Island.",
+        "lines": [
+          { "who": "Hana", "text": "톰 씨, 천천히 구경하고 이것도 한번 먹어 보세요.", "translation": "Tom, take your time to look around, and try this too." },
+          { "who": "Tom", "text": "맛이 어때요? 매워요?", "translation": "What does it taste like? Is it spicy?" },
+          { "who": "Hana", "text": "조금 매워요. 하지만 정말 맛있어요.", "translation": "It's a little spicy. But it's really tasty." },
+          { "who": "Tom", "text": "그럼 먹어 볼게요. 아, 물! 물 주세요!", "translation": "Then I'll try it. Ah, water! Water, please!" },
+          { "who": "Hana", "text": "미안해요! 많이 매워요?", "translation": "I'm sorry! Is it very spicy?" },
+          { "who": "Tom", "text": "네, 정말 매워요. 하나 더 주세요!", "translation": "Yes, it's really spicy. One more, please!" }
+        ],
+        "check": {
+          "q": "What does Tom think of the food?",
+          "options": ["It is too spicy to finish", "It is spicy, but Tom wants more", "It isn't spicy at all"],
+          "answer": 1,
+          "why": "Tom says 정말 매워요 and then asks for another one: 하나 더 주세요."
+        }
+      },
+      "test": [
+        {
+          "q": "A shop assistant holds out a pair of shoes and says 한번 신어 보세요. What do they want you to do?",
+          "options": ["Take your shoes off", "Try the shoes on", "Pay for the shoes", "Look at the shoes"],
+          "answer": 1,
+          "why": "신다 is to wear on your feet, and 어 보세요 invites you to try it."
+        },
+        {
+          "q": "Which one says that you have eaten bulgogi and know what it is like?",
+          "options": ["불고기를 먹어 보세요", "불고기를 먹고 있어요", "불고기를 먹고 싶어요", "불고기를 먹어 봤어요"],
+          "answer": 3,
+          "why": "아/어 봤어요 is for things you have tried."
+        }
+      ],
+      "culture": "In a 노래방 you don't sing in front of strangers. You rent a small private room with your friends, pick songs from a huge list, and usually find a tambourine waiting. It is a classic last stop after dinner."
+    },
+    {
+      "slug": "have-you-ever",
+      "title": "Have you ever been to Korea?",
+      "goal": "Ask about someone's experiences and say what you have never done.",
+      "description": "Ask \"Have you ever …?\" in Korean with 적이 있어요 and say \"never\" with 적이 없어요. Clear rules, a verb table, a short conversation and a quick test.",
+      "intro": "\"Have you ever been abroad?\" \"Have you ever skied?\" Questions like these start the best conversations. Korean asks them in a surprising way: is there a time when you did it?",
+      "sentence": {
+        "text": "외국에서 지갑을 잃어버린 적이 있어요.",
+        "translation": "I once lost my wallet abroad.",
+        "parts": [
+          { "t": "외국", "means": "foreign country" },
+          { "t": "에서", "means": "in, at" },
+          { "t": "지갑", "means": "wallet" },
+          { "t": "을", "means": "marks what you lost" },
+          { "t": "잃어버린", "means": "lost", "grammar": true, "note": "잃어버리다 + ㄴ. This ㄴ says that it has happened." },
+          { "t": "적", "means": "a time, an experience", "grammar": true, "note": "It only appears in this expression, so learn it as a block." },
+          { "t": "이", "means": "marks what there is" },
+          { "t": "있어요", "means": "there is", "grammar": true, "note": "Such a time exists. If it doesn't, say 없어요." }
+        ]
+      },
+      "words": ["oeguk", "ireobeorida", "dachida", "bae-boat", "seuki", "yumyeonghada", "bangmulgwan", "dongmurwon"],
+      "grammar": {
+        "title": "I have, I have never: (으)ㄴ 적이 있어요, 없어요",
+        "body": [
+          "적 is a time in your life when something happened. So 간 적이 있어요 is, word for word, \"there is a time that I went\": I have been there. If there is no such time, 있어요 becomes 없어요: 간 적이 없어요, I have never been there.",
+          "Before 적, the verb takes ㄴ after a vowel and 은 after a consonant: 가다 → 간, 먹다 → 먹은. You know both endings from 큰 and 작은. ㄹ drops out, 만들다 → 만든, and ㄷ turns into ㄹ, 듣다 → 들은.",
+          "This is for your experience in general. As soon as you say which day it was, use the plain past: 어제 갔어요. You will often hear it together with 보다 from the last lesson: 먹어 본 적이 있어요? Have you ever tried it?"
+        ],
+        "pattern": "verb + (으)ㄴ 적이 있어요 (I have) / 없어요 (I have never)",
+        "table": {
+          "head": ["Verb", "With (으)ㄴ", "I have …", "I have never …"],
+          "rows": [
+            ["가다", "간", "간 적이 있어요", "간 적이 없어요"],
+            ["다치다", "다친", "다친 적이 있어요", "다친 적이 없어요"],
+            ["먹다", "먹은", "먹은 적이 있어요", "먹은 적이 없어요"],
+            ["입다", "입은", "입은 적이 있어요", "입은 적이 없어요"],
+            ["듣다", "들은", "들은 적이 있어요", "들은 적이 없어요"],
+            ["만들다", "만든", "만든 적이 있어요", "만든 적이 없어요"]
+          ]
+        },
+        "examples": [
+          { "text": "한국에 간 적이 있어요?", "translation": "Have you ever been to Korea?" },
+          { "text": "저는 스키를 탄 적이 없어요.", "translation": "I have never skied." },
+          { "text": "유명한 가수를 만난 적이 있어요.", "translation": "I once met a famous singer." }
+        ],
+        "tip": "Count the times in your head. One or more: 있어요. Zero: 없어요.",
+        "check": {
+          "q": "How do you say \"I have never been on a boat\"?",
+          "options": ["배를 탄 적이 없어요", "배를 안 탄 적이 있어요", "배를 탄 적이 있어요"],
+          "answer": 0,
+          "why": "There is no such time, so 없어요 does the work of \"never\". The verb itself stays positive."
+        }
+      },
+      "fill": [
+        { "text": "이 노래를 __ 적이 있어요?", "translation": "Have you ever heard this song?", "options": ["듣은", "들은", "들어"], "answer": 1, "why": "ㄷ turns into ㄹ before a vowel: 듣다 → 들은." },
+        { "text": "저는 다리를 다친 적이 __.", "translation": "I have never hurt my leg.", "options": ["아니에요", "안 해요", "없어요"], "answer": 2, "why": "Never means that there is no such time: 적이 없어요." },
+        { "text": "이 박물관에 __ 적이 있어요.", "translation": "I've been to this museum before.", "options": ["간", "가고", "갈"], "answer": 0, "why": "가다 ends in a vowel without 다, so it takes ㄴ: 간." }
+      ],
+      "build": [
+        { "en": "Have you ever been abroad?", "tiles": ["외국에", "간", "적이", "있어요?"] },
+        { "en": "I have never met a famous person.", "tiles": ["유명한", "사람을", "만난", "적이", "없어요."] },
+        {
+          "en": "I once lost my umbrella at the zoo.",
+          "tiles": ["동물원에서", "우산을", "잃어버린", "적이", "있어요."],
+          "also": [["우산을", "동물원에서", "잃어버린", "적이", "있어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "배를 탄 적이 있어요.", "translation": "I've been on a boat before.", "note": "타다 + ㄴ is 탄. 적이 있어요 says that it happened at some time." },
+        { "text": "큰 배를 탄 적이 있어요.", "translation": "I've been on a big boat before.", "note": "The describing word stands right before the boat." },
+        { "text": "제주도에서 큰 배를 탄 적이 있어요.", "translation": "I've been on a big boat on Jeju Island.", "note": "The place goes in front, with 에서." },
+        {
+          "text": "제주도에서 큰 배를 탄 적이 있지만, 비행기를 탄 적은 없어요.",
+          "translation": "I've been on a big boat on Jeju Island, but I've never been on a plane.",
+          "note": "지만 joins the second half. 적은 instead of 적이 sets the plane against the boat."
+        }
+      ],
+      "mistakes": [
+        { "en": "I went to the museum yesterday.", "wrong": "어제 박물관에 간 적이 있어요.", "right": "어제 박물관에 갔어요.", "why": "You name the day, so it is a plain report, not an experience. Use the past." },
+        { "en": "I have never eaten bulgogi.", "wrong": "불고기를 먹은 적이 안 있어요.", "right": "불고기를 먹은 적이 없어요.", "why": "있어요 has its own opposite, 없어요. 안 있어요 doesn't exist here." }
+      ],
+      "dialogue": {
+        "scene": "Jimin plans a day out in winter and asks Mark along.",
+        "lines": [
+          { "who": "Jimin", "text": "마크 씨, 스키를 탄 적이 있어요?", "translation": "Mark, have you ever skied?" },
+          { "who": "Mark", "text": "네, 있어요. 그런데 다리를 다쳤어요.", "translation": "Yes, I have. But I hurt my leg." },
+          { "who": "Jimin", "text": "그럼 배는 어때요? 배를 탄 적이 있어요?", "translation": "Then how about a boat? Have you ever been on one?" },
+          { "who": "Mark", "text": "네. 배에서 휴대폰을 잃어버렸어요.", "translation": "Yes. I lost my phone on the boat." },
+          { "who": "Jimin", "text": "음, 그럼 동물원에 갈까요?", "translation": "Um, then shall we go to the zoo?" },
+          { "who": "Mark", "text": "좋아요! 동물원에서는 다친 적이 없어요.", "translation": "Great! I've never been hurt at a zoo." },
+          { "who": "Jimin", "text": "아직요!", "translation": "Not yet!" }
+        ],
+        "check": { "q": "What happened to Mark on a boat?", "options": ["Mark got hurt", "Mark lost a phone", "Mark met a famous person"], "answer": 1, "why": "Mark says 배에서 휴대폰을 잃어버렸어요. The hurt leg was from skiing." }
+      },
+      "test": [
+        {
+          "q": "Which sentence talks about experience in general?",
+          "options": ["지난주에 스키를 탔어요", "지금 스키를 타고 있어요", "스키를 탄 적이 있어요", "내일 스키를 탈 거예요"],
+          "answer": 2,
+          "why": "적이 있어요 doesn't say when. The others are about last week, right now and tomorrow."
+        },
+        {
+          "q": "What does 이 영화를 본 적이 없어요 mean?",
+          "options": ["I'm not watching this film", "I don't want to see this film", "I can't watch this film", "I have never seen this film"],
+          "answer": 3,
+          "why": "본 is 보다 + ㄴ, and 적이 없어요 says that there was no such time."
+        }
+      ],
+      "culture": "The flight between Seoul and Jeju Island is one of the busiest air routes in the world. If you have time, you can also go by boat: ferries sail to Jeju from ports on the south coast, such as Mokpo and Wando."
+    },
+    {
+      "slug": "when-i-was-young",
+      "title": "When I was young: say when",
+      "goal": "Say when something happens or happened, and talk about your childhood.",
+      "description": "Say \"when\" in Korean with 때: 방학 때, 갈 때 and 어렸을 때. Talk about your childhood and your feelings, with a verb table, audio and a quick test.",
+      "intro": "\"When I was young\", \"when I'm bored\", \"when I arrived\": stories are full of moments like these. Korean has one little noun for all of them, 때, and it stands at the end of its part, not at the start like \"when\".",
+      "sentence": {
+        "text": "어렸을 때 바다가 무서웠어요.",
+        "translation": "When I was young, I was scared of the sea.",
+        "parts": [
+          { "t": "어렸을", "means": "was young", "grammar": true, "note": "어리다 in the past is 어렸어요. Take 어렸 and add 을." },
+          { "t": "때", "means": "the time when", "grammar": true, "note": "A noun: the time when I was young. It closes the first part of the sentence." },
+          { "t": "바다", "means": "sea" },
+          { "t": "가", "means": "marks what is scary", "note": "In Korean the sea is scary, so 바다 gets 가 and not 를." },
+          { "t": "무서웠어요", "means": "was scary", "note": "무섭다 swaps ㅂ for 우, like 덥다 and 맵다." }
+        ]
+      },
+      "words": ["ttae", "eorida", "museopda", "simsimhada", "chodeunghaksaeng", "gibun", "seulpeuda", "haengbokhada"],
+      "grammar": {
+        "title": "The time when: 때 and (으)ㄹ 때",
+        "body": [
+          "때 is \"the time when\". After a noun it needs nothing else: 방학 때, during the vacation, and 초등학생 때, when I was in elementary school. Days and clock times are different. They keep 에: 토요일에, 두 시에.",
+          "After a verb or a describing word, use (으)ㄹ 때, with the same ㄹ as in 갈 수 있어요: 가다 → 갈 때, 먹다 → 먹을 때, 춥다 → 추울 때. A word that already ends in ㄹ adds nothing: 만들다 → 만들 때.",
+          "For a time that is over, build the past and add 을 때: 어렸어요 → 어렸을 때, 도착했어요 → 도착했을 때.",
+          "(으)면 says \"if\", and it may never happen. 때 says \"at the time when\", so you know that it does: 심심하면 is if you get bored, 심심할 때 is whenever you are."
+        ],
+        "pattern": "noun + 때 · verb + (으)ㄹ 때 · past + 을 때",
+        "table": {
+          "head": ["Word", "When I …", "When I … (past)"],
+          "rows": [["가다", "갈 때", "갔을 때"], ["먹다", "먹을 때", "먹었을 때"], ["어리다", "어릴 때", "어렸을 때"], ["슬프다", "슬플 때", "슬펐을 때"], ["무섭다", "무서울 때", "무서웠을 때"], ["듣다", "들을 때", "들었을 때"], ["만들다", "만들 때", "만들었을 때"], ["행복하다", "행복할 때", "행복했을 때"]]
+        },
+        "examples": [
+          { "text": "심심할 때 음악을 들어요.", "translation": "When I'm bored, I listen to music." },
+          { "text": "초등학생 때 제주도에 살았어요.", "translation": "When I was in elementary school, I lived on Jeju Island." },
+          { "text": "집에 도착했을 때 아기가 울고 있었어요.", "translation": "When I got home, the baby was crying." }
+        ],
+        "tip": "Read it backwards: 어렸을 때 is \"young, the time\". \"When\" comes last.",
+        "check": { "q": "How do you say \"when I am sad\"?", "options": ["슬프 때", "슬퍼 때", "슬플 때"], "answer": 2, "why": "슬프다 ends in a vowel without 다, so ㄹ slips under it: 슬플 때." }
+      },
+      "fill": [
+        { "text": "기분이 __ 때 노래방에 가요.", "translation": "When I'm in a good mood, I go to a karaoke room.", "options": ["좋고", "좋을", "좋아"], "answer": 1, "why": "좋다 has a final consonant, so it takes 을 before 때." },
+        { "text": "방학 __ 뭐 했어요?", "translation": "What did you do during the vacation?", "options": ["때", "적", "면"], "answer": 0, "why": "때 stands directly after a noun: 방학 때." },
+        { "text": "제가 __ 때 우리 집에 고양이가 있었어요.", "translation": "When I was young, we had a cat at home.", "options": ["어리고", "어려서", "어렸을"], "answer": 2, "why": "It is long over, so take the past 어렸 and add 을." }
+      ],
+      "build": [
+        {
+          "en": "When I'm bored, I draw pictures.",
+          "tiles": ["심심할", "때", "그림을", "그려요."],
+          "also": [["그림을", "심심할", "때", "그려요."]]
+        },
+        {
+          "en": "What do you usually do when you are sad?",
+          "tiles": ["슬플", "때", "보통", "뭐", "해요?"],
+          "also": [["보통", "슬플", "때", "뭐", "해요?"]]
+        },
+        { "en": "When I was young, I was scared of dogs.", "tiles": ["어렸을", "때", "개가", "무서웠어요."] }
+      ],
+      "grow": [
+        { "text": "바다가 무서웠어요.", "translation": "I was scared of the sea.", "note": "The sea was scary: 바다 takes 가." },
+        { "text": "어렸을 때 바다가 무서웠어요.", "translation": "When I was young, I was scared of the sea.", "note": "The time comes first. 때 closes it." },
+        { "text": "어렸을 때 바다가 무서웠지만, 지금은 좋아해요.", "translation": "When I was young, I was scared of the sea, but now I like it.", "note": "지만 turns the sentence around. 지금은 sets now against then." },
+        {
+          "text": "어렸을 때 바다가 무서웠지만, 지금은 심심할 때 바다에 가요.",
+          "translation": "When I was young, I was scared of the sea, but now I go to the sea when I'm bored.",
+          "note": "A second 때 in the same sentence, this time without the past."
+        }
+      ],
+      "mistakes": [
+        { "en": "When I was young, I was often bored.", "wrong": "때 저는 어렸어요, 자주 심심했어요.", "right": "저는 어렸을 때 자주 심심했어요.", "why": "때 is not a word that opens a sentence like \"when\". It comes after the verb." },
+        { "en": "See you on Saturday.", "wrong": "토요일 때 만나요.", "right": "토요일에 만나요.", "why": "Days and clock times take 에. 때 is for events and phases of life, like 방학 때." }
+      ],
+      "dialogue": {
+        "scene": "Sora finds an old photo at Junho's place.",
+        "lines": [
+          { "who": "Sora", "text": "준호 씨, 이 아이는 누구예요?", "translation": "Junho, who is this child?" },
+          { "who": "Junho", "text": "저예요! 초등학생 때 사진이에요.", "translation": "That's me! It's a photo from when I was in elementary school." },
+          { "who": "Sora", "text": "정말요? 그런데 왜 울고 있어요?", "translation": "Really? But why are you crying?" },
+          { "who": "Junho", "text": "그때 개가 정말 무서웠어요.", "translation": "I was really scared of dogs back then." },
+          { "who": "Sora", "text": "개요? 개가 어디에 있어요?", "translation": "Dogs? Where is the dog?" },
+          { "who": "Junho", "text": "여기요. 제 뒤에 작은 개가 있어요.", "translation": "Here. There's a small dog behind me." },
+          { "who": "Sora", "text": "아, 이 개도 울고 있어요!", "translation": "Oh, this dog is crying too!" }
+        ],
+        "check": {
+          "q": "Why is Junho crying in the photo?",
+          "options": ["Junho was bored", "Junho was scared of the dog", "Junho had lost a dog"],
+          "answer": 1,
+          "why": "Junho says 그때 개가 정말 무서웠어요. 그때 is \"that time\", back then."
+        }
+      },
+      "test": [
+        { "q": "Which one means \"when I arrived\"?", "options": ["도착해서 때", "도착했 때", "도착하고 때", "도착했을 때"], "answer": 3, "why": "The past 도착했 needs 을 before 때." },
+        {
+          "q": "A friend says 심심할 때 우리 집에 오세요. When should you visit?",
+          "options": ["When you are bored", "When you are happy", "When they are young"],
+          "answer": 0,
+          "why": "심심하다 is to be bored, and 심심할 때 is whenever you are."
+        }
+      ],
+      "culture": "Korean children start school in March, not in autumn. They spend six years in elementary school, three in middle school and three in high school. So the first day of school can still be freezing cold."
+    },
+    {
+      "slug": "before-and-after",
+      "title": "Before you eat, after you finish",
+      "goal": "Put two actions in order, and say \"ago\" and \"in an hour\".",
+      "description": "Say before and after in Korean: 먹기 전에, 먹은 후에, an hour ago and in ten minutes. With a verb table, a short story, audio and a quick test.",
+      "intro": "Doctors, teachers and parents all love these two words: before and after. With 전에 and 후에 you can put any two actions in order. The same words also give you \"ago\" and \"in ten minutes\".",
+      "sentence": {
+        "text": "밥을 먹기 전에 비누로 손을 씻어요.",
+        "translation": "Before I eat, I wash my hands with soap.",
+        "parts": [
+          { "t": "밥", "means": "rice, a meal" },
+          { "t": "을", "means": "marks what you eat" },
+          { "t": "먹기", "means": "eating", "grammar": true, "note": "기 turns 먹다 into a thing: eating." },
+          { "t": "전에", "means": "before", "grammar": true, "note": "전 is \"before\" and 에 is the time marker. Before eating." },
+          { "t": "비누", "means": "soap" },
+          { "t": "로", "means": "with", "note": "The 로 you know from 버스로: it shows what you use." },
+          { "t": "손", "means": "hand" },
+          { "t": "을", "means": "marks what you wash" },
+          { "t": "씻어요", "means": "wash" }
+        ]
+      },
+      "words": ["jeon-before", "hu-after", "binu", "sugeon", "dakda", "siksahada", "chulbalhada", "joreopada"],
+      "grammar": {
+        "title": "기 전에 and (으)ㄴ 후에",
+        "body": [
+          "For \"before\", take the verb without 다 and add 기 전에: 가기 전에, 먹기 전에, 듣기 전에. Nothing changes, and it is never in the past. The end of the sentence tells when it all happened: 먹기 전에 손을 씻었어요, I washed my hands before I ate.",
+          "For \"after\", use (으)ㄴ 후에: 간 후에, 먹은 후에. It is the same form as in 간 적이 있어요. That makes sense, because the first action is already done.",
+          "Nouns and lengths of time need no ending: 식사 전에, before the meal, and 졸업 후에, after graduation. 한 시간 전에 is an hour ago, and 한 시간 후에 is in an hour."
+        ],
+        "pattern": "verb + 기 전에 (before) / verb + (으)ㄴ 후에 (after)",
+        "table": {
+          "head": ["Verb", "Before …", "After …"],
+          "rows": [["출발하다", "출발하기 전에", "출발한 후에"], ["가다", "가기 전에", "간 후에"], ["먹다", "먹기 전에", "먹은 후에"], ["닦다", "닦기 전에", "닦은 후에"], ["듣다", "듣기 전에", "들은 후에"], ["만들다", "만들기 전에", "만든 후에"]]
+        },
+        "examples": [
+          { "text": "출발하기 전에 전화해 주세요.", "translation": "Please call me before you leave." },
+          { "text": "졸업한 후에 외국에서 일하고 싶어요.", "translation": "After I graduate, I'd like to work abroad." },
+          { "text": "버스가 십 분 전에 출발했어요.", "translation": "The bus left ten minutes ago." }
+        ],
+        "tip": "Before: it hasn't happened yet, so you say 기, the bare idea of doing it. After: it is done, so you say ㄴ.",
+        "check": { "q": "How do you say \"after eating\"?", "options": ["먹기 후에", "먹은 후에", "먹은 전에"], "answer": 1, "why": "후에 follows the form with (으)ㄴ. 기 belongs to 전에." }
+      },
+      "fill": [
+        { "text": "자기 __ 책을 읽어요.", "translation": "I read a book before I sleep.", "options": ["전에", "후에", "때"], "answer": 0, "why": "기 only goes with 전에, before." },
+        { "text": "비누로 손을 씻은 __ 수건으로 닦으세요.", "translation": "After you wash your hands with soap, dry them with a towel.", "options": ["전에", "적에", "후에"], "answer": 2, "why": "씻은 is done, so 후에 follows." },
+        { "text": "영화가 __ 후에 저녁을 먹을까요?", "translation": "Shall we have dinner after the film is over?", "options": ["끝나기", "끝난", "끝날"], "answer": 1, "why": "끝나다 + ㄴ is 끝난. 후에 always takes this form." }
+      ],
+      "build": [
+        {
+          "en": "Wash your hands before you eat.",
+          "tiles": ["식사하기", "전에", "손을", "씻으세요."],
+          "also": [["손을", "식사하기", "전에", "씻으세요."]]
+        },
+        { "en": "After I graduate, I'd like to travel.", "tiles": ["졸업한", "후에", "여행하고", "싶어요."] },
+        {
+          "en": "The bus left ten minutes ago.",
+          "tiles": ["버스가", "십", "분", "전에", "출발했어요."],
+          "also": [["십", "분", "전에", "버스가", "출발했어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "손을 씻어요.", "translation": "I wash my hands.", "note": "A short sentence to start with." },
+        { "text": "비누로 손을 씻어요.", "translation": "I wash my hands with soap.", "note": "What you use goes in front, with 로." },
+        { "text": "밥을 먹기 전에 비누로 손을 씻어요.", "translation": "Before I eat, I wash my hands with soap.", "note": "The \"before\" part opens the sentence." },
+        {
+          "text": "밥을 먹기 전에 비누로 손을 씻고 수건으로 닦아요.",
+          "translation": "Before I eat, I wash my hands with soap and dry them with a towel.",
+          "note": "씻고 joins one more action. 닦다 is to wipe, so it is also what you do with a towel."
+        }
+      ],
+      "mistakes": [
+        { "en": "I ate before I left.", "wrong": "출발했기 전에 밥을 먹었어요.", "right": "출발하기 전에 밥을 먹었어요.", "why": "There is no past before 기 전에. The verb at the end already shows it." },
+        { "en": "I play after I do my homework.", "wrong": "숙제를 하기 후에 놀아요.", "right": "숙제를 한 후에 놀아요.", "why": "후에 needs the finished form: 하다 → 한." }
+      ],
+      "dialogue": {
+        "scene": "Hana and Minsu share a flat. Jimin is coming over.",
+        "lines": [
+          { "who": "Hana", "text": "민수 씨, 지민 씨가 언제 와요?", "translation": "Minsu, when is Jimin coming?" },
+          { "who": "Minsu", "text": "한 시간 후에 와요.", "translation": "In an hour." },
+          { "who": "Hana", "text": "그럼 지민 씨가 오기 전에 청소할까요?", "translation": "Then shall we clean before Jimin comes?" },
+          { "who": "Minsu", "text": "네. 저는 책상을 닦을게요.", "translation": "Yes. I'll wipe the desk." },
+          { "who": "Hana", "text": "민수 씨, 잠깐! 그거 제 수건이에요!", "translation": "Minsu, wait! That's my towel!" },
+          { "who": "Minsu", "text": "아, 미안해요. 청소한 후에 빨래할게요!", "translation": "Oh, I'm sorry. I'll do the laundry after we've cleaned!" }
+        ],
+        "check": { "q": "What does Minsu wipe the desk with?", "options": ["Hana's towel", "A bar of soap", "An old newspaper"], "answer": 0, "why": "Hana shouts 그거 제 수건이에요, \"that's my towel\"." }
+      },
+      "story": {
+        "title": "The bag that stayed on the boat",
+        "lines": [
+          { "text": "저는 지난달에 졸업했어요.", "translation": "I graduated last month." },
+          { "text": "졸업한 후에 제주도에 여행을 가기로 했어요.", "translation": "After I graduated, I decided to take a trip to Jeju Island." },
+          { "text": "어렸을 때 제주도에 간 적이 있지만, 배를 탄 적은 없었어요.", "translation": "I had been to Jeju when I was young, but I had never been on a boat." },
+          { "text": "그래서 배를 한번 타 보고 싶었어요.", "translation": "So I wanted to try taking a boat." },
+          { "text": "배가 출발하기 전에 김밥하고 주스를 샀어요.", "translation": "Before the boat left, I bought gimbap and juice." },
+          { "text": "배에서 바다를 볼 때 정말 행복했어요.", "translation": "When I looked at the sea from the boat, I was really happy." },
+          { "text": "그런데 도착한 후에 가방을 찾았지만 없었어요.", "translation": "But after I arrived, I looked for my bag and it wasn't there." },
+          { "text": "제 가방은 아직 배에 있었어요!", "translation": "My bag was still on the boat!" },
+          { "text": "저는 지금 가방을 기다리고 있어요.", "translation": "I'm waiting for my bag right now." }
+        ],
+        "check": { "q": "Why is the writer waiting?", "options": ["The boat hasn't left yet", "A friend is late", "The bag is still on the boat"], "answer": 2, "why": "제 가방은 아직 배에 있었어요: the bag was still on the boat." }
+      },
+      "test": [
+        { "q": "A packet of medicine says 식사 전. When do you take it?", "options": ["After a meal", "During a meal", "Before a meal", "Before you sleep"], "answer": 2, "why": "식사 is a meal and 전 is before." },
+        { "q": "What does 두 시간 전에 mean?", "options": ["in two hours", "two hours ago", "at two o'clock", "for two hours"], "answer": 1, "why": "After a length of time, 전에 means ago. In two hours is 두 시간 후에." }
+      ],
+      "culture": "Korean pharmacies often pack your medicine in small paper bags, one for each dose. The classic instruction is 식후 30분: thirty minutes after a meal. You can read it now: 식 is the 식 of 식사, and 후 is after."
+    }
+  ]
+}

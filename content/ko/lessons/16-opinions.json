@@ -1,0 +1,557 @@
+{
+  "slug": "opinions",
+  "title": "Reasons and opinions",
+  "goal": "Explain why, say what you think and react.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "since-so",
+      "title": "It's raining, so take a taxi",
+      "goal": "Give a reason and then tell someone what to do, or suggest it.",
+      "description": "Learn 니까 in Korean: give a reason before a suggestion or a request, see how it differs from 아서, and practise with traffic, rain and slippery roads.",
+      "intro": "You can already give a reason with 아서/어서: 피곤해서 집에 가요. But that form refuses to work when advice, a request or a \"let's\" comes next. For those moments Korean has 니까, and this lesson shows you when to pick which.",
+      "sentence": {
+        "text": "비가 오니까 택시를 타세요.",
+        "translation": "It's raining, so take a taxi.",
+        "parts": [
+          { "t": "비", "means": "rain" },
+          { "t": "가", "means": "marks who or what does it" },
+          { "t": "오", "means": "come", "note": "The verb 오다 without 다. In Korean, rain \"comes\"." },
+          { "t": "니까", "means": "so, since", "grammar": true, "note": "It closes the reason. After a consonant it is 으니까." },
+          { "t": "택시", "means": "taxi" },
+          { "t": "를", "means": "marks the object" },
+          { "t": "타세요", "means": "please take", "note": "This is advice, and that is why the reason ends in 니까 and not in 아서." }
+        ]
+      },
+      "words": ["makida", "mikkeureopda", "wiheomhada", "josimhada", "bokjapada", "geumbang", "chulgeunhada", "toegeunhada"],
+      "grammar": {
+        "title": "A reason for a request: (으)니까",
+        "body": [
+          "Drop 다 and add 니까 after a vowel, 으니까 after a consonant: 막히다 gives 막히니까, 먹다 gives 먹으니까. The words that change shape do it here too: 덥다 gives 더우니까, 듣다 gives 들으니까, and 멀다 loses its ㄹ and becomes 머니까. After a noun it is (이)니까: 주말이니까, since it's the weekend.",
+          "Use 니까 when you go on to tell somebody what to do or suggest something: (으)세요, 지 마세요, (으)ㄹ까요?, (으)ㅂ시다. 아서/어서 can't stand before these. So it is 비가 오니까 택시를 타세요, never 비가 와서 택시를 타세요.",
+          "니까 can also carry the past, which 아서/어서 can't: 회의가 끝났으니까 퇴근합시다. The meeting is over, so let's leave work.",
+          "Keep 아서/어서 for thanks and apologies: 늦어서 죄송합니다. With 니까 it would sound as if you were arguing your case."
+        ],
+        "pattern": "reason + (으)니까 + advice, request or suggestion",
+        "table": {
+          "head": ["Word", "+ (으)니까", "Meaning"],
+          "rows": [
+            ["막히다", "막히니까", "since it's jammed"],
+            ["먹다", "먹으니까", "since I eat"],
+            ["듣다", "들으니까", "since I listen"],
+            ["멀다", "머니까", "since it's far"],
+            ["미끄럽다", "미끄러우니까", "since it's slippery"],
+            ["끝났다", "끝났으니까", "since it ended"],
+            ["주말이다", "주말이니까", "since it's the weekend"]
+          ]
+        },
+        "examples": [
+          { "text": "길이 미끄러우니까 조심하세요.", "translation": "The road is slippery, so be careful." },
+          { "text": "지금 버스는 복잡하니까 지하철을 탈까요?", "translation": "The buses are crowded now, so shall we take the subway?" },
+          { "text": "숙제가 끝났으니까 영화를 봅시다.", "translation": "The homework is done, so let's watch a film." }
+        ],
+        "tip": "Look at what comes next. If you want the other person to do something, the reason needs 니까.",
+        "check": {
+          "q": "How do you say \"It's cold, so close the window\"?",
+          "options": ["추워서 창문을 닫으세요", "추우니까 창문을 닫으세요", "춥으니까 창문을 닫으세요"],
+          "answer": 1,
+          "why": "A request follows, so 아서/어서 is out. And 춥다 changes its ㅂ to 우: 추우니까."
+        }
+      },
+      "fill": [
+        {
+          "text": "여기는 위험__ 들어가지 마세요.",
+          "translation": "It's dangerous here, so don't go in.",
+          "options": ["해서", "하지만", "하니까"],
+          "answer": 2,
+          "why": "지 마세요 tells someone what not to do. Before that, the reason takes 니까: 위험하니까."
+        },
+        { "text": "식당이 __ 택시를 탑시다.", "translation": "The restaurant is far, so let's take a taxi.", "options": ["머니까", "멀으니까", "멀니까"], "answer": 0, "why": "멀다 loses its ㄹ before 니까, just as 길다 becomes 긴: 머니까." },
+        { "text": "늦__ 죄송합니다.", "translation": "I'm sorry I'm late.", "options": ["으니까", "어서", "었으니까"], "answer": 1, "why": "Apologies take 아서/어서. 니까 would sound like an excuse." }
+      ],
+      "build": [
+        { "en": "The road is jammed, so let's take the subway.", "tiles": ["길이", "막히니까", "지하철을", "탑시다."] },
+        { "en": "It's dangerous, so don't go in alone.", "tiles": ["위험하니까", "혼자", "들어가지", "마세요."] },
+        { "en": "I go to work early tomorrow, so let's go home.", "tiles": ["내일", "일찍", "출근하니까", "집에", "갑시다."] }
+      ],
+      "grow": [
+        { "text": "택시를 타세요.", "translation": "Take a taxi.", "note": "Start with the advice. In Korean it will stay at the very end." },
+        { "text": "비가 오니까 택시를 타세요.", "translation": "It's raining, so take a taxi.", "note": "The reason goes in front and is closed with 니까." },
+        { "text": "지금 비가 오니까 택시를 타세요.", "translation": "It's raining now, so take a taxi.", "note": "지금 opens the sentence and says when." },
+        { "text": "지금 비가 오고 길이 미끄러우니까 택시를 타세요.", "translation": "It's raining now and the road is slippery, so take a taxi.", "note": "Two reasons are joined with 고. Only the last one needs 니까." }
+      ],
+      "mistakes": [
+        { "en": "It's hot, so open the window.", "wrong": "더워서 창문을 여세요.", "right": "더우니까 창문을 여세요.", "why": "여세요 is a request, and 아서/어서 can't stand before one. Use 니까." },
+        { "en": "Thank you for helping me.", "wrong": "도와주니까 고마워요.", "right": "도와줘서 고마워요.", "why": "With thank you and sorry it is the other way round: they take 아서/어서." }
+      ],
+      "dialogue": {
+        "scene": "Six o'clock at the office. Junho wants to go home.",
+        "lines": [
+          { "who": "Junho", "text": "유나 씨, 여섯 시예요. 퇴근합시다!", "translation": "Yuna, it's six o'clock. Let's leave work!" },
+          { "who": "Yuna", "text": "지금은 길이 막히니까 일곱 시에 나갈까요?", "translation": "The roads are jammed now, so shall we go out at seven?" },
+          { "who": "Junho", "text": "그럼 지하철을 타요. 금방 도착할 거예요.", "translation": "Then let's take the subway. We'll be there in no time." },
+          { "who": "Yuna", "text": "지하철도 지금은 복잡해요.", "translation": "The subway is crowded now too." },
+          { "who": "Junho", "text": "그럼 저녁 시간이니까 먼저 떡볶이를 먹을까요?", "translation": "Then, since it's dinner time, shall we have tteokbokki first?" },
+          { "who": "Yuna", "text": "좋아요! 어제 커피를 사 줬으니까 오늘은 제가 살게요.", "translation": "Good idea! You bought me coffee yesterday, so today it's on me." },
+          { "who": "Junho", "text": "그럼 저는 김밥도 시킬게요!", "translation": "Then I'll order gimbap too!" }
+        ],
+        "check": {
+          "q": "Why don't they go home straight away?",
+          "options": ["There is still work to do", "Roads and trains are full", "It's raining outside"],
+          "answer": 1,
+          "why": "The road is jammed, 길이 막히니까, and the subway is crowded too, 복잡해요."
+        }
+      },
+      "test": [
+        {
+          "q": "Which one says \"I'm tired, so let's take a taxi\"?",
+          "options": ["피곤하면 택시를 탑시다", "피곤해서 택시를 탑시다", "피곤하니까 택시를 탑시다"],
+          "answer": 2,
+          "why": "탑시다 is a suggestion, so the reason takes 니까. 피곤하면 would mean \"if you're tired\"."
+        },
+        { "q": "How do you join 듣다 and 니까?", "options": ["들으니까", "듣으니까", "듣니까", "들니까"], "answer": 0, "why": "The ㄷ of 듣다 turns into ㄹ when a vowel follows, and 으 is that vowel: 들으니까." }
+      ],
+      "culture": "In Seoul the slowest way home at six is often a taxi. Many big roads have a lane only for buses in the middle, so a bus drives past the cars that stand in the jam."
+    },
+    {
+      "slug": "because-of",
+      "title": "Because of the traffic",
+      "goal": "Say what caused something, with a single word or a whole sentence.",
+      "description": "Say \"because of\" in Korean with 때문에 after a noun and 기 때문에 after a verb. Clear rules, a table, common mistakes and a dialogue about being late.",
+      "intro": "Sometimes the reason is one word: the rain, the traffic, the noise. English says \"because of\", and Korean puts 때문에 behind that word. With one small addition it works for whole sentences as well.",
+      "sentence": {
+        "text": "태풍 때문에 여행을 취소했어요.",
+        "translation": "I cancelled the trip because of the typhoon.",
+        "parts": [
+          { "t": "태풍", "means": "typhoon", "note": "The reason comes first and takes no particle." },
+          { "t": "때문에", "means": "because of", "grammar": true, "note": "It stands after the reason, with a space. English does it the other way round." },
+          { "t": "여행", "means": "trip" },
+          { "t": "을", "means": "marks the object" },
+          { "t": "취소했어요", "means": "cancelled" }
+        ]
+      },
+      "words": ["sago", "gyotong", "taepung", "chwisohada", "gojang", "soeum", "jigakada", "sori"],
+      "grammar": {
+        "title": "때문에 and 기 때문에",
+        "body": [
+          "After a noun, put 때문에 with a space and no particle: 비 때문에, because of the rain. 저 때문에 is \"because of me\".",
+          "A verb or a describing word needs 기 first. You know 기 from 읽기 and 말하기: it turns a verb into a thing. So 막히다 becomes 막히기 때문에. Nothing else in the word changes: 춥기 때문에, 듣기 때문에. The past fits in too: 늦었기 때문에.",
+          "Watch the difference with people. 학생 때문에 means that a student is the cause. 학생이기 때문에 means \"because I am a student\".",
+          "Like 아서/어서, this form can't go before a request or a suggestion. It also sounds a little serious, so you will read it more than you hear it. At the end of a sentence it becomes 때문이에요: 비 때문이에요, it's because of the rain."
+        ],
+        "pattern": "noun + 때문에 · verb without 다 + 기 때문에",
+        "table": {
+          "head": ["The reason", "+ 때문에", "Meaning"],
+          "rows": [
+            ["비", "비 때문에", "because of the rain"],
+            ["사고", "사고 때문에", "because of an accident"],
+            ["막히다", "막히기 때문에", "because it's jammed"],
+            ["듣다", "듣기 때문에", "because I listen"],
+            ["춥다", "춥기 때문에", "because it's cold"],
+            ["늦었다", "늦었기 때문에", "because I was late"],
+            ["학생이다", "학생이기 때문에", "because I'm a student"]
+          ]
+        },
+        "examples": [
+          { "text": "교통사고 때문에 길이 막혀요.", "translation": "The road is jammed because of a traffic accident." },
+          { "text": "큰 소리 때문에 아기가 울었어요.", "translation": "The baby cried because of a loud sound." },
+          { "text": "내일 시험이 있기 때문에 공부해야 돼요.", "translation": "I have to study because I have an exam tomorrow." }
+        ],
+        "tip": "A thing takes 때문에 straight away. A verb has to become a thing first, and 기 does that.",
+        "check": { "q": "How do you say \"I was late because of the rain\"?", "options": ["비가 때문에 늦었어요", "비기 때문에 늦었어요", "비 때문에 늦었어요"], "answer": 2, "why": "비 is a noun, so it needs neither a particle nor 기: 비 때문에." }
+      },
+      "fill": [
+        {
+          "text": "버스 고장 __ 지각했어요.",
+          "translation": "I was late because of a bus breakdown.",
+          "options": ["기 때문에", "때문에", "때"],
+          "answer": 1,
+          "why": "고장 is a noun, so plain 때문에 follows. 기 is only for verbs and describing words."
+        },
+        { "text": "길이 __ 때문에 지하철을 타요.", "translation": "I take the subway because the road is jammed.", "options": ["막히기", "막혀서", "막히는"], "answer": 0, "why": "막히다 is a verb. Take off 다 and add 기 before 때문에." },
+        {
+          "text": "저는 __ 돈이 별로 없어요.",
+          "translation": "I don't have much money because I'm a student.",
+          "options": ["학생 때문에", "학생기 때문에", "학생이기 때문에"],
+          "answer": 2,
+          "why": "\"Because I am a student\" needs \"am\": 이다 becomes 이기 때문에. 학생 때문에 blames some student."
+        }
+      ],
+      "build": [
+        {
+          "en": "The plane couldn't leave because of the typhoon.",
+          "tiles": ["태풍", "때문에", "비행기가", "못", "떠났어요."],
+          "also": [["비행기가", "태풍", "때문에", "못", "떠났어요."]]
+        },
+        { "en": "I can't sleep because of the noise.", "tiles": ["소음", "때문에", "잘", "수", "없어요."] },
+        { "en": "I took a taxi because I was late.", "tiles": ["늦었기", "때문에", "택시를", "탔어요."] }
+      ],
+      "grow": [
+        { "text": "취소했어요.", "translation": "I cancelled it.", "note": "The verb alone is a full sentence when it's clear what you cancelled." },
+        { "text": "여행을 취소했어요.", "translation": "I cancelled the trip.", "note": "What you cancelled goes in front of the verb, with 을." },
+        { "text": "태풍 때문에 여행을 취소했어요.", "translation": "I cancelled the trip because of the typhoon.", "note": "The reason opens the sentence, and 때문에 stands behind it." },
+        { "text": "태풍 때문에 제주도 여행을 취소했어요.", "translation": "I cancelled the trip to Jeju because of the typhoon.", "note": "제주도 goes right before 여행, like \"Jeju trip\" in English." }
+      ],
+      "mistakes": [
+        { "en": "I was late because of a traffic accident.", "wrong": "교통사고가 때문에 늦었어요.", "right": "교통사고 때문에 늦었어요.", "why": "때문에 follows the bare noun. Leave out 이/가." },
+        { "en": "The road is jammed, so let's take the subway.", "wrong": "길이 막히기 때문에 지하철을 탑시다.", "right": "길이 막히니까 지하철을 탑시다.", "why": "탑시다 is a suggestion. Only 니까 can give a reason for that." }
+      ],
+      "dialogue": {
+        "scene": "Friday, in the Korean class. Tom opens the door ten minutes after the start.",
+        "lines": [
+          { "who": "Teacher", "text": "톰 씨, 오늘도 지각했어요. 왜 늦었어요?", "translation": "Tom, you're late again today. Why?" },
+          { "who": "Tom", "text": "죄송합니다. 버스 고장 때문에 늦었어요.", "translation": "I'm sorry. I'm late because the bus broke down." },
+          { "who": "Teacher", "text": "어제는 왜 늦었어요?", "translation": "Why were you late yesterday?" },
+          { "who": "Tom", "text": "어제는 교통사고 때문에 길이 막혔어요.", "translation": "Yesterday the road was jammed because of an accident." },
+          { "who": "Teacher", "text": "그럼 내일은 왜 늦을 거예요?", "translation": "Then why will you be late tomorrow?" },
+          { "who": "Tom", "text": "내일은 안 늦을 거예요. 토요일이기 때문에 수업이 없어요!", "translation": "I won't be late tomorrow. There's no class because it's Saturday!" }
+        ],
+        "check": { "q": "Why won't Tom be late tomorrow?", "options": ["Tom will take the subway", "There is no class", "The bus works again"], "answer": 1, "why": "토요일이기 때문에 수업이 없어요: it's Saturday, so there is no class." }
+      },
+      "test": [
+        {
+          "q": "What does 아이 때문에 집에 있어요 mean?",
+          "options": ["I'm at home because of my child", "I'm at home because I'm a child", "I'm at home together with my child"],
+          "answer": 0,
+          "why": "아이 때문에 makes the child the cause. \"Because I'm a child\" would be 아이이기 때문에."
+        },
+        { "q": "Which form of 춥다 goes before 때문에?", "options": ["추우기", "추워", "춥기", "추운"], "answer": 2, "why": "기 begins with a consonant, so the ㅂ of 춥다 stays: 춥기 때문에." }
+      ],
+      "culture": "Most typhoons that reach Korea come between July and September. When one gets close, every phone in the area rings with an official warning, and flights to Jeju are often cancelled for a day or two."
+    },
+    {
+      "slug": "i-think-it-seems",
+      "title": "I think it will rain: say what seems true",
+      "goal": "Say what you think or guess without sounding too sure.",
+      "description": "Learn 것 같아요, the Korean way to say \"I think\" and \"it seems\". See the forms for now, the past and a guess, then practise with weather, shoes and people.",
+      "intro": "Koreans often avoid stating an opinion as a plain fact. They add 것 같아요, \"it seems\", and the sentence gets softer. It is the most common way to say \"I think\", and you already know the forms in front of it from 먹는 것 and 먹을 것.",
+      "sentence": {
+        "text": "내일 비가 올 것 같아요.",
+        "translation": "I think it will rain tomorrow.",
+        "parts": [
+          { "t": "내일", "means": "tomorrow" },
+          { "t": "비", "means": "rain" },
+          { "t": "가", "means": "marks who or what does it" },
+          { "t": "올", "means": "that will come", "grammar": true, "note": "오다 with ㄹ: it hasn't happened yet, so this is a guess." },
+          { "t": "것", "means": "thing", "grammar": true, "note": "Together with 올: \"a thing that will come\"." },
+          { "t": "같아요", "means": "is like, seems", "grammar": true, "note": "From 같다, to be the same. Together: it's like it will rain." }
+        ]
+      },
+      "words": ["heurida", "eoullida", "matda-correct", "joyonghada", "ama", "gureum", "seonggyeok", "ttokttokada"],
+      "grammar": {
+        "title": "It seems: 것 같아요",
+        "body": [
+          "Put the verb in the form that goes before a noun, then add 것 같아요. For a guess or the future that is (으)ㄹ: 비가 올 것 같아요, I think it will rain.",
+          "For what seems true right now, verbs take 는 and describing words take (으)ㄴ: 비가 오는 것 같아요, 방이 작은 것 같아요. For something that has already happened, verbs take (으)ㄴ: 비가 온 것 같아요, it seems it has rained. After a noun it is 인 것 같아요.",
+          "With describing words the choice tells how much you know. 맛있을 것 같아요 is a guess before the first bite. 맛있는 것 같아요 is your opinion after it.",
+          "The word 아마, probably, often comes along: 아마 늦을 것 같아요. When people speak, you will also hear 거 같아요."
+        ],
+        "pattern": "(으)ㄹ / 는 / (으)ㄴ + 것 같아요",
+        "table": {
+          "head": ["Word", "It seems so now", "A guess"],
+          "rows": [
+            ["오다", "오는 것 같아요", "올 것 같아요"],
+            ["먹다", "먹는 것 같아요", "먹을 것 같아요"],
+            ["듣다", "듣는 것 같아요", "들을 것 같아요"],
+            ["맛있다", "맛있는 것 같아요", "맛있을 것 같아요"],
+            ["크다", "큰 것 같아요", "클 것 같아요"],
+            ["맵다", "매운 것 같아요", "매울 것 같아요"],
+            ["조용하다", "조용한 것 같아요", "조용할 것 같아요"],
+            ["학생이다", "학생인 것 같아요", "학생일 것 같아요"]
+          ]
+        },
+        "examples": [
+          { "text": "이 떡볶이는 매울 것 같아요.", "translation": "I think this tteokbokki will be spicy." },
+          { "text": "소라 씨는 정말 똑똑한 것 같아요.", "translation": "I think Sora is really smart." },
+          { "text": "지민 씨는 벌써 집에 간 것 같아요.", "translation": "It seems Jimin has already gone home." }
+        ],
+        "tip": "ㄹ looks ahead: 올 것 같아요. No ㄹ means you have a sign in front of you: 오는 것 같아요.",
+        "check": {
+          "q": "The street is wet, but the sun is shining. What do you say?",
+          "options": ["비가 올 것 같아요", "비가 온 것 같아요", "비가 오는 것 같아요"],
+          "answer": 1,
+          "why": "The rain is over, so the verb takes (으)ㄴ: 온 것 같아요, it seems it has rained."
+        }
+      },
+      "fill": [
+        {
+          "text": "구름이 많아요. 비가 __ 것 같아요.",
+          "translation": "There are a lot of clouds. I think it's going to rain.",
+          "options": ["오는", "온", "올"],
+          "answer": 2,
+          "why": "The rain is still to come. A guess about the future takes ㄹ: 올."
+        },
+        { "text": "유나 씨는 성격이 __ 것 같아요.", "translation": "I think Yuna has a nice personality.", "options": ["좋은", "좋는", "좋아"], "answer": 0, "why": "좋다 is a describing word, so it takes 은. 는 is for verbs." },
+        { "text": "그 두 사람은 잘 __ 것 같아요.", "translation": "I think those two go well together.", "options": ["어울려", "어울리는", "어울린"], "answer": 1, "why": "어울리다 is a verb and it's true now, so it takes 는: 어울리는 것 같아요." }
+      ],
+      "build": [
+        { "en": "I think tomorrow will be cloudy.", "tiles": ["내일은", "흐릴", "것", "같아요."] },
+        { "en": "The café next to the library seems quiet.", "tiles": ["도서관", "옆", "카페가", "조용한", "것", "같아요."] },
+        {
+          "en": "The exam will probably be difficult, I think.",
+          "tiles": ["아마", "시험이", "어려울", "것", "같아요."],
+          "also": [["시험이", "아마", "어려울", "것", "같아요."]]
+        }
+      ],
+      "grow": [
+        { "text": "비가 와요.", "translation": "It's raining.", "note": "A plain fact. You can see it." },
+        { "text": "비가 올 것 같아요.", "translation": "I think it will rain.", "note": "와요 becomes 올 것 같아요, and the fact turns into a guess." },
+        { "text": "내일 비가 올 것 같아요.", "translation": "I think it will rain tomorrow.", "note": "The time goes in front." },
+        { "text": "아마 내일 오후에 비가 올 것 같아요.", "translation": "I think it will probably rain tomorrow afternoon.", "note": "아마 opens the sentence and warns the listener that a guess is coming." }
+      ],
+      "mistakes": [
+        { "en": "I think it will rain.", "wrong": "비가 와요 것 같아요.", "right": "비가 올 것 같아요.", "why": "것 is a noun, so the verb before it needs the form that describes a noun. The 요 form can't stand there." },
+        { "en": "I think this film is fun.", "wrong": "이 영화가 재미있은 것 같아요.", "right": "이 영화가 재미있는 것 같아요.", "why": "Words with 있다 and 없다 take 는, as in 재미있는 영화." }
+      ],
+      "dialogue": {
+        "scene": "In a shoe shop. Hana has taken off their own shoes to try on a new pair.",
+        "lines": [
+          { "who": "Hana", "text": "마크 씨, 이 구두가 잘 어울릴 것 같아요.", "translation": "Mark, I think these shoes will look good on you." },
+          { "who": "Mark", "text": "예뻐요. 그런데 비쌀 것 같아요.", "translation": "They're nice. But I think they'll be expensive." },
+          { "who": "Hana", "text": "아니에요, 별로 안 비싸요. 한번 신어 보세요.", "translation": "No, they aren't that expensive. Try them on." },
+          { "who": "Mark", "text": "음… 작은 것 같아요. 발이 아파요.", "translation": "Hmm, I think they're small. My feet hurt." },
+          { "who": "Hana", "text": "마크 씨, 그건 제 구두예요!", "translation": "Mark, those are my shoes!" },
+          { "who": "Mark", "text": "아, 미안해요! 네, 이 구두는 잘 맞는 것 같아요.", "translation": "Oh, sorry! Yes, these ones seem to fit well." }
+        ],
+        "check": {
+          "q": "Why do Mark's feet hurt?",
+          "options": ["Mark put on Hana's shoes", "The new shoes are too small", "Mark has walked a lot"],
+          "answer": 0,
+          "why": "Hana says 그건 제 구두예요, those are my shoes. The new ones fit well."
+        }
+      },
+      "test": [
+        { "q": "Minsu's light is on. You think they are studying right now. What do you say?", "options": ["공부한 것 같아요", "공부할 것 같아요", "공부하는 것 같아요"], "answer": 2, "why": "It is happening now, so the verb takes 는." },
+        {
+          "q": "Someone looks at a cake and says 맛있을 것 같아요. What do you know?",
+          "options": ["They have eaten it and like it", "They haven't tasted it yet", "They don't want any", "They made it themselves"],
+          "answer": 1,
+          "why": "을 것 같아요 is a guess. After tasting it, they would say 맛있는 것 같아요."
+        }
+      ],
+      "culture": "Koreans use 것 같아요 even for their own feelings, as in 기분이 좋은 것 같아요, \"I think I feel good\". Some language teachers complain about it: you should know how you feel. People say it anyway, because it sounds modest."
+    },
+    {
+      "slug": "react-naturally",
+      "title": "Wow, that's cute! Isn't it?",
+      "goal": "React to what you see and hear, and ask people to agree with you.",
+      "description": "React like a Korean speaker: 네요 when you notice something new and 죠 for \"right?\" or \"isn't it?\". With examples about puppies, photos and the weather.",
+      "intro": "귀여워요 is correct, but when a puppy runs towards you, a Korean says 귀엽네요! The little ending shows that you have just noticed it. Its partner 죠 asks for a nod, like \"right?\" or \"isn't it?\" in English.",
+      "sentence": {
+        "text": "와, 강아지가 정말 귀엽네요!",
+        "translation": "Wow, the puppy is really cute!",
+        "parts": [
+          { "t": "와", "means": "wow" },
+          { "t": "강아지", "means": "puppy" },
+          { "t": "가", "means": "marks who or what is described" },
+          { "t": "정말", "means": "really" },
+          { "t": "귀엽", "means": "cute", "note": "귀엽다 without 다. It keeps its ㅂ, because 네요 starts with a consonant." },
+          { "t": "네요", "means": "oh, I see that …", "grammar": true, "note": "It shows that this is new to you. You say it the moment you notice." }
+        ]
+      },
+      "words": ["wa-wow", "gangaji", "gwiyeopda", "meositda", "jalsaenggida", "daedanhada", "inhyeong", "cham"],
+      "grammar": {
+        "title": "Surprise with 네요, agreement with 죠",
+        "body": [
+          "네요 goes straight onto the word without 다: 크다 gives 크네요, 귀엽다 gives 귀엽네요. Use it for something you find out right now: you see it, taste it or hear it for the first time.",
+          "죠 is the short form of 지요 and also goes straight onto the word: 춥죠? It says \"I think so, and you do too, right?\" Your voice goes up a little at the end.",
+          "Both can follow the past: 눈이 왔네요, 눈이 왔죠? After a noun you say 이네요 and 이죠, or 네요 and 죠 after a vowel: 인형이네요, 가수죠? There is only one change to remember: ㄹ drops before 네요. 멀다 becomes 머네요, but it stays in 멀죠.",
+          "잘생기다 is special. For someone who is good-looking now, Korean uses the past form: 잘생겼어요, 잘생겼네요."
+        ],
+        "pattern": "word without 다 + 네요 / 죠",
+        "table": {
+          "head": ["Word", "I just noticed", "Right?"],
+          "rows": [["귀엽다", "귀엽네요!", "귀엽죠?"], ["크다", "크네요!", "크죠?"], ["멋있다", "멋있네요!", "멋있죠?"], ["멀다", "머네요!", "멀죠?"], ["잘생겼다", "잘생겼네요!", "잘생겼죠?"], ["인형이다", "인형이네요!", "인형이죠?"], ["가수다", "가수네요!", "가수죠?"]]
+        },
+        "examples": [
+          { "text": "한국어를 참 잘하시네요!", "translation": "You speak Korean very well!" },
+          { "text": "오늘 정말 춥죠?", "translation": "It's really cold today, isn't it?" },
+          { "text": "어, 벌써 열 시네요.", "translation": "Oh, it's already ten o'clock." }
+        ],
+        "tip": "네요 is for news to you. 죠 is for something you both know.",
+        "check": { "q": "You open the curtains and see snow. What do you say?", "options": ["눈이 오네요!", "눈이 오죠?", "눈이 올까요?"], "answer": 0, "why": "You have just found out, so it is 네요. 오죠? would ask someone who can see it too." }
+      },
+      "fill": [
+        {
+          "text": "와, 방이 정말 깨끗__!",
+          "translation": "Wow, the room is really clean! (You see it for the first time.)",
+          "options": ["하죠", "하네요", "합시다"],
+          "answer": 1,
+          "why": "It's a discovery, so 네요 fits. 죠 would mean that you knew it already."
+        },
+        {
+          "text": "이 인형 귀엽__? 제 여동생이 만들었어요.",
+          "translation": "This doll is cute, isn't it? My little sister made it.",
+          "options": ["네요", "으니까", "죠"],
+          "answer": 2,
+          "why": "You already know the doll and want the other person to agree. That is 죠."
+        },
+        { "text": "지하철역이 조금 __.", "translation": "Oh, the subway station is a bit far.", "options": ["머네요", "멀네요", "멀으네요"], "answer": 0, "why": "멀다 loses its ㄹ before ㄴ: 머네요." }
+      ],
+      "build": [
+        {
+          "en": "Wow, your little sister is really amazing!",
+          "tiles": ["와,", "여동생이", "정말", "대단하네요!"],
+          "also": [["와,", "정말", "여동생이", "대단하네요!"]]
+        },
+        { "en": "That drama actor is good-looking, aren't they?", "tiles": ["그", "드라마", "배우가", "잘생겼죠?"] },
+        {
+          "en": "Oh, the puppy is sleeping on the bed!",
+          "tiles": ["강아지가", "침대에서", "자고", "있네요!"],
+          "also": [["침대에서", "강아지가", "자고", "있네요!"]]
+        }
+      ],
+      "grow": [
+        { "text": "귀엽네요!", "translation": "Oh, how cute!", "note": "One word is a full reaction." },
+        { "text": "강아지가 귀엽네요!", "translation": "Oh, the puppy is cute!", "note": "What you react to goes in front, with 이/가." },
+        { "text": "강아지가 정말 귀엽네요!", "translation": "The puppy is really cute!", "note": "정말 stands right before the word it makes stronger." },
+        { "text": "와, 소라 씨 강아지가 정말 귀엽네요!", "translation": "Wow, Sora, your puppy is really cute!", "note": "와 comes first of all. The owner stands before the puppy: 소라 씨 강아지." }
+      ],
+      "mistakes": [
+        { "en": "This puppy is so cute!", "wrong": "이 강아지가 귀여워네요!", "right": "이 강아지가 귀엽네요!", "why": "네요 goes onto the word without 다, not onto the 요 form. The ㅂ stays: 귀엽네요." },
+        { "en": "I'm a student. (You introduce yourself.)", "wrong": "저는 학생이네요.", "right": "저는 학생이에요.", "why": "네요 is for news to you. You already know that you are a student." }
+      ],
+      "dialogue": {
+        "scene": "Junho visits Yuna at home for the first time.",
+        "lines": [
+          { "who": "Junho", "text": "와, 집이 참 넓네요!", "translation": "Wow, your home is really spacious!" },
+          { "who": "Yuna", "text": "고마워요. 이 사진 보세요. 우리 오빠예요. 잘생겼죠?", "translation": "Thank you. Look at this photo. It's my brother. He's handsome, isn't he?" },
+          { "who": "Junho", "text": "네, 정말 멋있네요! 어, 강아지도 있네요!", "translation": "Yes, he looks really cool! Oh, you have a puppy too!" },
+          { "who": "Yuna", "text": "네. 귀엽죠?", "translation": "Yes. Cute, right?" },
+          { "who": "Junho", "text": "참 귀여워요. 그런데 강아지가 정말 조용하네요.", "translation": "Very cute. But the puppy is really quiet." },
+          { "who": "Yuna", "text": "준호 씨, 그건 인형이에요!", "translation": "Junho, that's a stuffed toy!" }
+        ],
+        "check": { "q": "Why is the puppy so quiet?", "options": ["It is asleep", "It is afraid of Junho", "It is a toy"], "answer": 2, "why": "Yuna says 그건 인형이에요. 인형 is a doll or a stuffed toy." }
+      },
+      "test": [
+        {
+          "q": "A friend tries your soup and says 맛있네요! What do they mean?",
+          "options": ["It's tasty, isn't it?", "Oh, this is tasty!", "I think it will be tasty", "It was tasty last time"],
+          "answer": 1,
+          "why": "네요 shows that they have just found out how good it is."
+        },
+        { "q": "How do you say \"It's hot, isn't it?\"", "options": ["더워죠?", "더우죠?", "덥죠?"], "answer": 2, "why": "죠 starts with a consonant, so 덥다 doesn't change: 덥죠?" }
+      ],
+      "culture": "A good listener in Korea makes noise: 네, 아, 그렇죠, 정말요? If you stay silent, people wonder whether you're still there. The word for these little reactions is 맞장구, and it comes from two people who play the 장구 drum facing each other."
+    },
+    {
+      "slug": "give-your-opinion",
+      "title": "Give your opinion",
+      "goal": "Say what you think about a topic and ask others for their view.",
+      "description": "Give your opinion in Korean with 다고 생각해요. Learn the forms for verbs, describing words and nouns, then read a short story about a day without internet.",
+      "intro": "것 같아요 is soft and works all day long. When you have really thought about something and want to stand behind it, say 다고 생각해요: \"I think that …\". You need it in discussions, in class and in job interviews.",
+      "sentence": {
+        "text": "저는 이 방법이 좋다고 생각해요.",
+        "translation": "I think this method is good.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "이", "means": "this" },
+          { "t": "방법", "means": "method, way" },
+          { "t": "이", "means": "marks what is good" },
+          { "t": "좋", "means": "good", "note": "좋다 without 다." },
+          { "t": "다고", "means": "that", "grammar": true, "note": "It packs the thought and hands it on, like \"that\" in \"I think that …\"." },
+          { "t": "생각해요", "means": "think", "note": "The thinking comes last. What you think stands before it." }
+        ]
+      },
+      "words": ["uigyeon", "bangbeop", "munje", "doum", "jikida", "hwangyeong", "munhwa", "inteonet"],
+      "grammar": {
+        "title": "I think that …: 다고 생각해요",
+        "body": [
+          "Say your thought, close it with 다고, and add 생각해요. For describing words it's easy, because the dictionary form is already there: 좋다 gives 좋다고, 중요하다 gives 중요하다고. 있다, 없다 and every past form do the same: 있다고, 했다고.",
+          "Verbs need a little more: ㄴ다고 after a vowel and 는다고 after a consonant. 가다 gives 간다고, 먹다 gives 먹는다고. A ㄹ drops: 만들다 gives 만든다고.",
+          "Nouns take 라고 after a vowel and 이라고 after a consonant: 문제라고, 방법이라고. \"Is not\" becomes 아니라고. And \"must\", 아/어야 되다, is a verb: 지켜야 된다고.",
+          "To ask for an opinion, Korean says \"how\", not \"what\": 어떻게 생각해요?"
+        ],
+        "pattern": "thought + 다고 / ㄴ다고 / 는다고 / (이)라고 + 생각해요",
+        "table": {
+          "head": ["Kind of word", "Example", "+ 생각해요"],
+          "rows": [
+            ["describing word", "중요하다", "중요하다고"],
+            ["있다, 없다", "있다", "있다고"],
+            ["verb after a vowel", "지키다", "지킨다고"],
+            ["verb after a consonant", "먹다", "먹는다고"],
+            ["verb with ㄹ", "만들다", "만든다고"],
+            ["past", "재미있었다", "재미있었다고"],
+            ["noun after a vowel", "문제", "문제라고"],
+            ["noun after a consonant", "도움", "도움이라고"]
+          ]
+        },
+        "examples": [
+          { "text": "저는 건강이 제일 중요하다고 생각해요.", "translation": "I think health is the most important thing." },
+          { "text": "준호 씨가 한국어를 잘 가르친다고 생각해요.", "translation": "I think Junho teaches Korean well." },
+          { "text": "환경은 우리 모두의 문제라고 생각해요.", "translation": "I think the environment is a problem for all of us." }
+        ],
+        "tip": "A word that says how something is keeps 다고. A word that says what someone does needs ㄴ or 는 first.",
+        "check": {
+          "q": "How do you say \"I think that person sings well\"?",
+          "options": ["그 사람이 노래를 잘하다고 생각해요", "그 사람이 노래를 잘해다고 생각해요", "그 사람이 노래를 잘한다고 생각해요"],
+          "answer": 2,
+          "why": "잘하다 is a verb that ends in a vowel without 다, so it takes ㄴ다고: 잘한다고."
+        }
+      },
+      "fill": [
+        {
+          "text": "인터넷이 정말 __ 생각해요.",
+          "translation": "I think the internet is really convenient.",
+          "options": ["편하다고", "편한다고", "편해다고"],
+          "answer": 0,
+          "why": "편하다 is a describing word. It keeps its dictionary form and only adds 고."
+        },
+        { "text": "그건 좋은 방법이__ 생각해요.", "translation": "I think that's a good way.", "options": ["다고", "라고", "는다고"], "answer": 1, "why": "방법 is a noun, and nouns take (이)라고." },
+        { "text": "톰 씨가 매일 열심히 __ 생각해요.", "translation": "I think Tom studies hard every day.", "options": ["공부하다고", "공부해라고", "공부한다고"], "answer": 2, "why": "공부하다 is a verb, so it takes ㄴ다고 after the vowel." }
+      ],
+      "build": [
+        { "en": "I think Korean culture is interesting.", "tiles": ["한국", "문화가", "재미있다고", "생각해요."] },
+        { "en": "I think promises must be kept.", "tiles": ["약속은", "지켜야", "된다고", "생각해요."] },
+        { "en": "I don't think it's a big problem.", "tiles": ["큰", "문제가", "아니라고", "생각해요."] }
+      ],
+      "grow": [
+        { "text": "좋아요.", "translation": "It's good.", "note": "A quick reaction, not yet an opinion." },
+        { "text": "이 방법이 좋아요.", "translation": "This method is good.", "note": "Say what you are talking about." },
+        { "text": "이 방법이 좋다고 생각해요.", "translation": "I think this method is good.", "note": "좋아요 goes back to 좋다, and 고 생각해요 follows." },
+        { "text": "저는 이 방법이 제일 좋다고 생각해요.", "translation": "I think this method is the best.", "note": "저는 makes clear that it's your view. 제일 goes right before 좋다고." }
+      ],
+      "mistakes": [
+        { "en": "I think Korean is fun.", "wrong": "한국어가 재미있어요고 생각해요.", "right": "한국어가 재미있다고 생각해요.", "why": "The polite 요 comes only once, at the very end. Inside the thought, use 다고." },
+        { "en": "I think Sora speaks English well.", "wrong": "소라 씨가 영어를 잘하다고 생각해요.", "right": "소라 씨가 영어를 잘한다고 생각해요.", "why": "잘하다 is a verb. It needs ㄴ다고, not the bare dictionary form." }
+      ],
+      "dialogue": {
+        "scene": "Minsu is learning English and asks Sora for advice.",
+        "lines": [
+          { "who": "Minsu", "text": "소라 씨, 영어를 배우는 제일 좋은 방법이 뭐예요?", "translation": "Sora, what's the best way to learn English?" },
+          { "who": "Sora", "text": "저는 매일 말하는 것이 제일 좋다고 생각해요.", "translation": "I think speaking every day is best." },
+          { "who": "Minsu", "text": "제 의견은 조금 달라요. 드라마도 도움이 된다고 생각해요. 어제도 세 시간 봤어요.", "translation": "My opinion is a little different. I think dramas help too. I watched for three hours again yesterday." },
+          { "who": "Sora", "text": "와, 대단하네요! 무슨 드라마를 봤어요?", "translation": "Wow, impressive! Which drama did you watch?" },
+          { "who": "Minsu", "text": "한국 드라마를 봤어요. 정말 재미있었어요!", "translation": "I watched a Korean drama. It was really good!" },
+          { "who": "Sora", "text": "민수 씨, 그건 도움이 안 된다고 생각해요.", "translation": "Minsu, I don't think that helps." }
+        ],
+        "check": { "q": "Why does Sora think the drama doesn't help?", "options": ["Three hours is too long", "It was in Korean", "Minsu didn't like it"], "answer": 1, "why": "Minsu wants to learn English but watched 한국 드라마." }
+      },
+      "story": {
+        "title": "A day without the internet",
+        "lines": [
+          { "text": "어제 우리 집에서 인터넷을 쓸 수 없었어요.", "translation": "Yesterday we couldn't use the internet at home." },
+          { "text": "여동생은 아주 큰 문제라고 생각했어요.", "translation": "My little sister thought it was a very big problem." },
+          { "text": "하지만 아버지는 좋은 일이라고 생각했어요.", "translation": "But my father thought it was a good thing." },
+          { "text": "우리는 같이 저녁을 만들고 이야기도 했어요.", "translation": "We made dinner together and talked too." },
+          { "text": "참 즐거운 시간이었어요.", "translation": "It was a really happy time." },
+          { "text": "저는 이런 날도 필요하다고 생각했어요.", "translation": "I thought that we need days like this too." },
+          { "text": "그런데 밤에 아버지가 인터넷 회사에 전화했어요.", "translation": "But at night my father called the internet company." },
+          { "text": "축구를 보고 싶었기 때문이에요.", "translation": "It was because he wanted to watch the soccer." }
+        ],
+        "check": {
+          "q": "Why did the father call the internet company?",
+          "options": ["He wanted to watch soccer", "He wanted to cancel the internet", "My sister asked him to"],
+          "answer": 0,
+          "why": "The last line gives the reason: 축구를 보고 싶었기 때문이에요."
+        }
+      },
+      "test": [
+        { "q": "How do you ask \"What do you think?\"", "options": ["왜 생각해요?", "어떻게 생각해요?", "누가 생각해요?"], "answer": 1, "why": "Korean asks how you think, not what: 어떻게 생각해요?" },
+        { "q": "Finish the sentence \"I think there is a way\": 방법이 … 생각해요.", "options": ["있는다고", "있어다고", "있라고", "있다고"], "answer": 3, "why": "있다 behaves like a describing word here and simply adds 고: 있다고." }
+      ],
+      "culture": "In a Korean debate or presentation you will hear 다고 생각합니다 after nearly every point. Among friends it can sound like a speech, so people say 것 같아요 instead. To disagree politely, many start with 제 생각에는, \"in my opinion\"."
+    }
+  ]
+}

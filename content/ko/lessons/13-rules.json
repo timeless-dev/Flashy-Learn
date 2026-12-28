@@ -1,0 +1,517 @@
+{
+  "slug": "rules",
+  "title": "Rules and permission",
+  "goal": "Say what you must do, may do and don't have to do.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "have-to",
+      "title": "I have to go: say what you must do",
+      "goal": "Say what you have to do and had to do, and understand what others need from you.",
+      "description": "Say \"I have to\" in Korean with 아/어야 돼요 and 해야 해요. Practise at the airport and on the subway, with a verb table, audio, a dialogue and a quick test.",
+      "intro": "Every trip is full of things you have to do: book a hotel, bring a passport, change trains, get off in time. One ending covers all of them, and you build it from the present you already know.",
+      "sentence": {
+        "text": "공항에 일찍 가야 돼요.",
+        "translation": "I have to go to the airport early.",
+        "parts": [
+          { "t": "공항", "means": "airport" },
+          { "t": "에", "means": "to" },
+          { "t": "일찍", "means": "early" },
+          { "t": "가야", "means": "only if I go", "grammar": true, "note": "가요 without 요, plus 야. For 가다 this gives 가야." },
+          { "t": "돼요", "means": "it works, it's all right", "grammar": true, "note": "From 되다. Only if I go is it all right, so I have to go." }
+        ]
+      },
+      "words": ["gonghang", "yeogwon", "yeyakada", "garatada", "naerida-get-off", "hotel", "jim-luggage", "oeuda"],
+      "grammar": {
+        "title": "I have to: 아/어야 돼요",
+        "body": [
+          "Take the present, drop 요 and add 야 돼요: 가요 → 가야 돼요, 먹어요 → 먹어야 돼요, 해요 → 해야 돼요. 야 means \"only if\", and 돼요 means \"it works out\". Only if I go does it work out: I have to go.",
+          "You will also see 해요 in the place of 돼요: 가야 해요. The meaning is the same. 돼요 is what you mostly hear in conversation, and 해요 is common in writing.",
+          "For the past and the future, only the end changes: 가야 됐어요, I had to go, and 가야 될 거예요, I will have to go. It also works with 있다: 여권이 있어야 돼요, you need to have a passport."
+        ],
+        "pattern": "verb with 아/어 + 야 돼요 (or 야 해요)",
+        "table": {
+          "head": ["Verb", "Present", "I have to …"],
+          "rows": [["내리다", "내려요", "내려야 돼요"], ["갈아타다", "갈아타요", "갈아타야 돼요"], ["예약하다", "예약해요", "예약해야 돼요"], ["외우다", "외워요", "외워야 돼요"], ["쓰다", "써요", "써야 돼요"], ["듣다", "들어요", "들어야 돼요"], ["부르다", "불러요", "불러야 돼요"]]
+        },
+        "examples": [
+          { "text": "여기에서 내려야 돼요.", "translation": "You have to get off here." },
+          { "text": "호텔을 예약해야 해요.", "translation": "I have to book a hotel." },
+          { "text": "외국에 갈 때 여권이 있어야 돼요.", "translation": "When you go abroad, you need to have a passport." }
+        ],
+        "tip": "Write 돼요, never 되요. It is short for 되어요, and the ㅐ shows that 어 is inside.",
+        "check": { "q": "How do you say \"I have to memorize it\"?", "options": ["외우야 돼요", "외워 돼요", "외워야 돼요"], "answer": 2, "why": "Start from 외워요, drop 요 and add 야 돼요." }
+      },
+      "fill": [
+        { "text": "서울역에서 지하철을 __ 돼요.", "translation": "You have to change trains at Seoul Station.", "options": ["갈아타야", "갈아타고", "갈아타서"], "answer": 0, "why": "\"Have to\" needs 야 before 돼요." },
+        { "text": "감기예요. 약을 __ 돼요.", "translation": "I have a cold. I have to take medicine.", "options": ["먹야", "먹어야", "먹고"], "answer": 1, "why": "먹어요 without 요 is 먹어. Then add 야." },
+        { "text": "어제 숙제를 많이 해야 __.", "translation": "I had to do a lot of homework yesterday.", "options": ["돼요", "있어요", "됐어요"], "answer": 2, "why": "어제 is in the past, and only the last word shows it: 돼요 → 됐어요." }
+      ],
+      "build": [
+        {
+          "en": "I have to be at the airport by two o'clock.",
+          "tiles": ["두", "시까지", "공항에", "가야", "돼요."],
+          "also": [["공항에", "두", "시까지", "가야", "돼요."]]
+        },
+        {
+          "en": "I have to book a hotel before I leave.",
+          "tiles": ["떠나기", "전에", "호텔을", "예약해야", "돼요."],
+          "also": [["호텔을", "떠나기", "전에", "예약해야", "돼요."]]
+        },
+        { "en": "If you go abroad, you need to have a passport.", "tiles": ["외국에", "가면", "여권이", "있어야", "돼요."] }
+      ],
+      "grow": [
+        { "text": "가야 돼요.", "translation": "I have to go.", "note": "가 plus 야 돼요. A whole sentence already." },
+        { "text": "공항에 가야 돼요.", "translation": "I have to go to the airport.", "note": "The place goes in front, with 에." },
+        { "text": "공항에 일찍 가야 돼요.", "translation": "I have to go to the airport early.", "note": "일찍 stands before the verb." },
+        { "text": "짐이 많아서 공항에 일찍 가야 돼요.", "translation": "I have a lot of luggage, so I have to go to the airport early.", "note": "The reason with 아서 opens the sentence." }
+      ],
+      "mistakes": [
+        { "en": "I have to go now.", "wrong": "지금 가 돼요.", "right": "지금 가야 돼요.", "why": "Without 야 the \"have to\" is gone, and the sentence falls apart." },
+        { "en": "I had to wait for an hour.", "wrong": "한 시간 기다렸어야 돼요.", "right": "한 시간 기다려야 됐어요.", "why": "The past goes at the very end. The part before 야 stays as it is." }
+      ],
+      "dialogue": {
+        "scene": "Tom is on the subway and asks another passenger for help.",
+        "lines": [
+          { "who": "Tom", "text": "실례합니다. 이 지하철이 공항에 가요?", "translation": "Excuse me. Does this train go to the airport?" },
+          { "who": "Passenger", "text": "아니요. 서울역에서 갈아타야 돼요.", "translation": "No. You have to change at Seoul Station." },
+          { "who": "Tom", "text": "서울역이 멀어요?", "translation": "Is Seoul Station far?" },
+          { "who": "Passenger", "text": "여기가 서울역이에요. 지금 내려야 돼요!", "translation": "This is Seoul Station. You have to get off now!" },
+          { "who": "Tom", "text": "아! 감사합니다!", "translation": "Oh! Thank you!" },
+          { "who": "Passenger", "text": "잠깐! 이 짐은 누구 짐이에요?", "translation": "Wait! Whose luggage is this?" },
+          { "who": "Tom", "text": "제 짐이에요! 정말 감사합니다!", "translation": "It's mine! Thank you so much!" }
+        ],
+        "check": { "q": "What does Tom almost leave on the train?", "options": ["A passport", "The luggage", "A ticket"], "answer": 1, "why": "The passenger asks 이 짐은 누구 짐이에요? and Tom says 제 짐이에요." }
+      },
+      "test": [
+        {
+          "q": "Someone says 지금 출발해야 돼요. What do they mean?",
+          "options": ["They want to leave now", "They have already left", "They were leaving just now", "They have to leave now"],
+          "answer": 3,
+          "why": "해야 돼요 is \"have to\". Wanting to would be 출발하고 싶어요."
+        },
+        { "q": "Which one means \"I had to go to the hospital\"?", "options": ["병원에 가야 돼요", "병원에 가야 됐어요", "병원에 가고 싶었어요", "병원에 가 봤어요"], "answer": 1, "why": "가야 is the \"have to\", and 됐어요 puts it in the past." }
+      ],
+      "culture": "On the subway in Seoul, listen for a short tune played on traditional Korean instruments. It tells you that the next stop is a transfer station. If you have to change trains, that is your sign to get ready."
+    },
+    {
+      "slug": "may-i",
+      "title": "May I sit here? Ask for permission",
+      "goal": "Ask politely if you may do something, and give permission yourself.",
+      "description": "Ask \"May I …?\" in Korean with 아/어도 돼요? and give permission too. Learn to tell it from \"have to\", with a verb table, audio, a dialogue and a quick test.",
+      "intro": "May I sit here? May I take this? A polite question opens almost any door. The good news: it is built just like \"have to\" from the last lesson. Only one small sound is different, so listen closely.",
+      "sentence": {
+        "text": "여기에 가방을 놓아도 돼요?",
+        "translation": "May I put my bag here?",
+        "parts": [
+          { "t": "여기", "means": "here" },
+          { "t": "에", "means": "in, at, to" },
+          { "t": "가방", "means": "bag" },
+          { "t": "을", "means": "marks what you put down" },
+          { "t": "놓아도", "means": "even if I put", "grammar": true, "note": "놓아요 without 요, plus 도. This 도 is the one that means \"also\" or \"even\"." },
+          { "t": "돼요", "means": "is it all right?", "grammar": true, "note": "The same 돼요 as in 가야 돼요. With a rising voice it asks for a yes." }
+        ]
+      },
+      "words": ["nota", "sseuda-use", "deureogada", "gajyeogada", "muryo", "gyosil", "samusil", "jjikda-stamp"],
+      "grammar": {
+        "title": "May I …? 아/어도 돼요?",
+        "body": [
+          "Take the present, drop 요 and add 도 돼요: 앉아요 → 앉아도 돼요, 써요 → 써도 돼요. 도 means \"even\" here, so you ask: even if I sit down, is it all right?",
+          "To give permission, say the same words with a falling voice: 네, 앉아도 돼요, yes, you may sit down. To a guest, 네, 앉으세요 is warmer. It says \"please do\".",
+          "English \"can I\" has two meanings, and Korean usually keeps them apart. 수영할 수 있어요? asks if somebody is able to swim. 수영해도 돼요? asks if it is allowed."
+        ],
+        "pattern": "verb with 아/어 + 도 돼요?",
+        "table": {
+          "head": ["Verb", "Present", "May I …?"],
+          "rows": [["앉다", "앉아요", "앉아도 돼요?"], ["놓다", "놓아요", "놓아도 돼요?"], ["들어가다", "들어가요", "들어가도 돼요?"], ["쓰다", "써요", "써도 돼요?"], ["빌리다", "빌려요", "빌려도 돼요?"], ["듣다", "들어요", "들어도 돼요?"], ["구경하다", "구경해요", "구경해도 돼요?"]]
+        },
+        "examples": [
+          { "text": "여기 앉아도 돼요?", "translation": "May I sit here?" },
+          { "text": "교실에 들어가도 돼요?", "translation": "May I go into the classroom?" },
+          { "text": "이거는 무료예요. 가져가도 돼요.", "translation": "This is free. You may take it." }
+        ],
+        "tip": "야 is a must, 도 is a may: 가야 돼요, I have to go. 가도 돼요, I may go.",
+        "check": { "q": "How do you ask \"May I use this pen?\"", "options": ["이 볼펜을 써야 돼요?", "이 볼펜을 써도 돼요?", "이 볼펜을 쓰고 돼요?"], "answer": 1, "why": "Permission needs 도. 써야 돼요? would ask if you have to use it." }
+      },
+      "fill": [
+        { "text": "사무실에 __ 돼요?", "translation": "May I go into the office?", "options": ["들어가야", "들어가고", "들어가도"], "answer": 2, "why": "\"May I\" is 도 돼요. With 야 you would ask \"Do I have to?\"" },
+        { "text": "네, 무료예요. 가져__ 돼요.", "translation": "Yes, it's free. You may take it.", "options": ["가도", "가야", "가서"], "answer": 0, "why": "You allow it, so you use 도, just like in the question." },
+        { "text": "창문을 열어도 __?", "translation": "May I open the window?", "options": ["있어요", "돼요", "봐요"], "answer": 1, "why": "도 is followed by 돼요: is it all right?" }
+      ],
+      "build": [
+        {
+          "en": "May I put my bag here?",
+          "tiles": ["여기에", "가방을", "놓아도", "돼요?"],
+          "also": [["가방을", "여기에", "놓아도", "돼요?"]]
+        },
+        {
+          "en": "May we have lunch in the classroom?",
+          "tiles": ["교실에서", "점심을", "먹어도", "돼요?"],
+          "also": [["점심을", "교실에서", "먹어도", "돼요?"]]
+        },
+        { "en": "This map is free. You may take it.", "tiles": ["이", "지도는", "무료예요.", "가져가도", "돼요."] }
+      ],
+      "grow": [
+        { "text": "써도 돼요?", "translation": "May I use it?", "note": "If you point at the thing, this is enough." },
+        { "text": "볼펜을 써도 돼요?", "translation": "May I use the pen?", "note": "What you want to use goes in front, with 을 or 를." },
+        { "text": "이 볼펜을 써도 돼요?", "translation": "May I use this pen?", "note": "이 makes clear which one." },
+        { "text": "이 볼펜을 잠깐 써도 돼요?", "translation": "May I use this pen for a moment?", "note": "잠깐 makes the favour small, and so the question gets more polite." }
+      ],
+      "mistakes": [
+        { "en": "May I go home?", "wrong": "집에 가야 돼요?", "right": "집에 가도 돼요?", "why": "가야 돼요? asks \"Do I have to go home?\" For permission you need 도." },
+        { "en": "May I come in?", "wrong": "들어가 돼요?", "right": "들어가도 돼요?", "why": "도 is easy to swallow when you speak, but without it the question has no meaning." }
+      ],
+      "dialogue": {
+        "scene": "Hana visits a small museum. A helper sits at the entrance.",
+        "lines": [
+          { "who": "Hana", "text": "안녕하세요. 이 지도를 가져가도 돼요?", "translation": "Hello. May I take this map?" },
+          { "who": "Helper", "text": "네, 무료예요. 가져가세요.", "translation": "Yes, it's free. Please take one." },
+          { "who": "Hana", "text": "가방을 여기에 놓아도 돼요?", "translation": "May I put my bag here?" },
+          { "who": "Helper", "text": "네, 괜찮아요. 책상 아래에 놓으세요.", "translation": "Yes, that's fine. Put it under the desk." },
+          { "who": "Hana", "text": "제 공책에 이 스탬프를 찍어도 돼요?", "translation": "May I stamp my notebook with this stamp?" },
+          { "who": "Helper", "text": "그럼요! 저도 매일 찍어요.", "translation": "Of course! I do it every day too." }
+        ],
+        "check": { "q": "What does Hana get for free?", "options": ["A map", "A bag", "A notebook"], "answer": 0, "why": "Hana asks about 이 지도, this map, and the helper says 무료예요." }
+      },
+      "test": [
+        {
+          "q": "A friend points at your cake and asks 이거 먹어도 돼요? What do they want to know?",
+          "options": ["If it tastes good", "If they have to eat it", "If they may eat it", "If you have eaten it"],
+          "answer": 2,
+          "why": "먹어도 돼요? asks for permission. \"Have to\" would be 먹어야 돼요?"
+        },
+        {
+          "q": "You are at a friend's place. How do you ask to use the bathroom?",
+          "options": ["화장실을 써야 돼요?", "화장실을 써 봤어요?", "화장실을 쓰고 있어요?", "화장실을 써도 돼요?"],
+          "answer": 3,
+          "why": "쓰다 → 써요 → 써도 돼요? The other sentences ask if you have to, if someone has tried, and if someone is using it."
+        }
+      ],
+      "culture": "In most Korean restaurants, water and side dishes such as kimchi are free, and so are second helpings of the side dishes. You don't have to be shy: a friendly 김치 더 주세요 is perfectly normal."
+    },
+    {
+      "slug": "not-allowed",
+      "title": "You can't do that here",
+      "goal": "Say what is not allowed, and understand signs and warnings.",
+      "description": "Say what isn't allowed in Korean with (으)면 안 돼요: no smoking, no parking, no noise. With a table of may and may not, audio, a dialogue and a quick test.",
+      "intro": "You can ask for permission. Now you learn what a no sounds like, and how to say what the rules are. You will hear it in libraries, museums and parking lots, and you already know all the pieces.",
+      "sentence": {
+        "text": "여기에서 담배를 피우면 안 돼요.",
+        "translation": "You can't smoke here.",
+        "parts": [
+          { "t": "여기", "means": "here" },
+          { "t": "에서", "means": "in, at" },
+          { "t": "담배", "means": "cigarette" },
+          { "t": "를", "means": "marks what you smoke" },
+          { "t": "피우면", "means": "if you smoke", "grammar": true, "note": "피우다 + 면, the \"if\" you know." },
+          { "t": "안", "means": "not", "grammar": true, "note": "It turns 돼요 around: not all right." },
+          { "t": "돼요", "means": "it's all right", "grammar": true, "note": "If you smoke here, it isn't all right: you can't smoke here." }
+        ]
+      },
+      "words": ["dambae", "piuda", "sseuregi", "beorida", "tteodeulda", "juchahada", "manjida", "sikkeureopda"],
+      "grammar": {
+        "title": "Not allowed: (으)면 안 돼요",
+        "body": [
+          "Say \"if you do it\" with (으)면 and then 안 돼요, \"it isn't all right\": 만지면 안 돼요, you can't touch it. The forms are those of \"if\": 면 after a vowel or ㄹ, 으면 after other consonants. 떠들다 → 떠들면, 먹다 → 먹으면, 듣다 → 들으면.",
+          "지 마세요 asks somebody not to do something: 만지지 마세요, please don't touch it. 면 안 돼요 tells the rule, and it is true for everybody, you included: 저는 술을 마시면 안 돼요, I'm not allowed to drink alcohol.",
+          "It is also the no to a question with 도 돼요: 만져도 돼요? 아니요, 만지면 안 돼요. And if you still hope for a yes, ask 만지면 안 돼요? Can't I touch it?"
+        ],
+        "pattern": "verb + (으)면 안 돼요",
+        "table": {
+          "head": ["Verb", "You may …", "You can't …"],
+          "rows": [
+            ["피우다", "피워도 돼요", "피우면 안 돼요"],
+            ["버리다", "버려도 돼요", "버리면 안 돼요"],
+            ["만지다", "만져도 돼요", "만지면 안 돼요"],
+            ["주차하다", "주차해도 돼요", "주차하면 안 돼요"],
+            ["먹다", "먹어도 돼요", "먹으면 안 돼요"],
+            ["떠들다", "떠들어도 돼요", "떠들면 안 돼요"],
+            ["듣다", "들어도 돼요", "들으면 안 돼요"]
+          ]
+        },
+        "examples": [
+          { "text": "여기에 쓰레기를 버리면 안 돼요.", "translation": "You can't throw your trash away here." },
+          { "text": "도서관에서 떠들면 안 돼요.", "translation": "You can't make noise in the library." },
+          { "text": "여기에 주차하면 안 돼요?", "translation": "Can't I park here?" }
+        ],
+        "tip": "도 돼요 opens the door. 면 안 돼요 closes it.",
+        "check": {
+          "q": "How do you say \"You can't eat here\"?",
+          "options": ["여기에서 먹으면 안 돼요", "여기에서 먹어도 돼요", "여기에서 먹어야 돼요"],
+          "answer": 0,
+          "why": "Not allowed is 으면 안 돼요. The others say that you may eat here and that you have to."
+        }
+      },
+      "fill": [
+        { "text": "박물관에서 그림을 __ 안 돼요.", "translation": "You can't touch the pictures in the museum.", "options": ["만져야", "만지면", "만지고"], "answer": 1, "why": "\"If you touch\" is 만지면. It is built from 만지다, not from 만져요." },
+        { "text": "수업 시간에 음악을 __ 안 돼요.", "translation": "You can't listen to music during class.", "options": ["듣으면", "듣면", "들으면"], "answer": 2, "why": "ㄷ turns into ㄹ before a vowel: 듣다 → 들으면." },
+        { "text": "여기에 주차하면 __ 돼요.", "translation": "You can't park here.", "options": ["안", "못", "지"], "answer": 0, "why": "The fixed pair is 안 돼요, \"it isn't all right\"." }
+      ],
+      "build": [
+        { "en": "You can't make noise in the library.", "tiles": ["도서관에서", "떠들면", "안", "돼요."] },
+        {
+          "en": "You can't throw trash away here.",
+          "tiles": ["여기에", "쓰레기를", "버리면", "안", "돼요."],
+          "also": [["쓰레기를", "여기에", "버리면", "안", "돼요."]]
+        },
+        {
+          "en": "You can't smoke in front of the school.",
+          "tiles": ["학교", "앞에서", "담배를", "피우면", "안", "돼요."],
+          "also": [["담배를", "학교", "앞에서", "피우면", "안", "돼요."]]
+        }
+      ],
+      "grow": [
+        { "text": "만지면 안 돼요.", "translation": "You can't touch it.", "note": "만지면 is \"if you touch it\", and 안 돼요 is the no." },
+        { "text": "그림을 만지면 안 돼요.", "translation": "You can't touch the pictures.", "note": "The thing goes in front, with 을 or 를." },
+        { "text": "여기에서는 그림을 만지면 안 돼요.", "translation": "You can't touch the pictures here.", "note": "The place opens the sentence. 는 adds \"in this place, at least\"." },
+        { "text": "여기에서는 그림을 만지면 안 되지만, 사진은 괜찮아요.", "translation": "You can't touch the pictures here, but photos are fine.", "note": "지만 joins what is allowed. 돼요 goes back to 되 before it." }
+      ],
+      "mistakes": [
+        { "en": "No, you can't go in.", "wrong": "아니요, 안 들어가도 돼요.", "right": "아니요, 들어가면 안 돼요.", "why": "안 들어가도 돼요 says that it is all right not to go in. For a ban, 안 stands before 돼요." },
+        { "en": "You can't throw trash away here.", "wrong": "여기에 쓰레기를 버려면 안 돼요.", "right": "여기에 쓰레기를 버리면 안 돼요.", "why": "면 joins the verb without 다: 버리다 → 버리면. The form from 버려요 belongs to 도 돼요." }
+      ],
+      "dialogue": {
+        "scene": "Junho stops the car on a quiet street. A neighbour comes out.",
+        "lines": [
+          { "who": "Neighbour", "text": "저기요, 여기에 주차하면 안 돼요.", "translation": "Excuse me, you can't park here." },
+          { "who": "Junho", "text": "아, 죄송합니다. 십 분도 안 돼요?", "translation": "Oh, I'm sorry. Not even for ten minutes?" },
+          { "who": "Neighbour", "text": "네, 안 돼요. 여기는 제 자리예요.", "translation": "No, you can't. This is my spot." },
+          { "who": "Junho", "text": "그럼 저기는 괜찮아요?", "translation": "Then is it all right over there?" },
+          { "who": "Neighbour", "text": "저기도 안 돼요. 저기는 쓰레기 자리예요.", "translation": "Not there either. That's the spot for the trash." },
+          { "who": "Junho", "text": "그럼 저는 어디에 주차해야 돼요?", "translation": "Then where do I have to park?" },
+          { "who": "Neighbour", "text": "그냥 지하철을 타세요!", "translation": "Just take the subway!" }
+        ],
+        "check": {
+          "q": "Why can't Junho park in the first spot?",
+          "options": ["The trash goes there", "It belongs to the neighbour", "It is in front of a school"],
+          "answer": 1,
+          "why": "The neighbour says 여기는 제 자리예요, \"this is my spot\"."
+        }
+      },
+      "test": [
+        {
+          "q": "A sign shows a cigarette with a line through it. What does it tell you?",
+          "options": ["담배를 피워도 돼요", "담배를 피워야 돼요", "담배를 피워 보세요", "담배를 피우면 안 돼요"],
+          "answer": 3,
+          "why": "A line through it means that it is not allowed: 면 안 돼요."
+        },
+        { "q": "A child asks 만져도 돼요? and it is not allowed. What do you answer?", "options": ["아니요, 만져야 돼요", "아니요, 만지면 안 돼요", "아니요, 만져 보세요", "아니요, 만져도 돼요"], "answer": 1, "why": "The no to 도 돼요? is 면 안 돼요." }
+      ],
+      "culture": "In Korea, household trash goes into special paid bags that you buy in a shop near your home. Each district has its own bags, and food waste and recycling are collected separately. Trash cans on the street are rare, so many people carry their trash home."
+    },
+    {
+      "slug": "long-negation",
+      "title": "I don't really like it: the long no",
+      "goal": "Say no in a softer, fuller way, from \"not very\" to \"not at all\".",
+      "description": "Learn the long negative in Korean: 지 않아요 and 지 못해요 next to 안 and 못, plus 별로 and 전혀 for \"not very\" and \"not at all\". With audio and a quick test.",
+      "intro": "You can already say no with 안 and 못. Korean has a second, longer way that sounds calmer and is everywhere in books and messages. Together with 별로 and 전혀, it lets you turn food down without hurting the cook.",
+      "sentence": {
+        "text": "저는 생선을 별로 좋아하지 않아요.",
+        "translation": "I don't like fish very much.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "생선", "means": "fish (as food)" },
+          { "t": "을", "means": "marks what you like or don't like" },
+          { "t": "별로", "means": "not very", "note": "It announces a \"not\" that comes later in the sentence." },
+          { "t": "좋아하지", "means": "liking", "grammar": true, "note": "좋아하다 without 다, plus 지." },
+          { "t": "않아요", "means": "do not", "grammar": true, "note": "It carries the \"not\" and also the tense: 않았어요 is \"did not\"." }
+        ]
+      },
+      "words": ["byeollo", "jeonhyeo", "saengseon", "sireohada", "dwaejigogi", "jjada-salty", "dalda-sweet", "gwansim"],
+      "grammar": {
+        "title": "The long no: 지 않아요 and 지 못해요",
+        "body": [
+          "안 가요 and 가지 않아요 mean the same: I don't go. For the long form, take the verb without 다, add 지, and let 않아요 say the \"not\". In the same way 못 가요 is 가지 못해요: I can't go.",
+          "Friends mostly use the short form when they chat. The long one sounds a little more careful, so you find it in writing and in polite talk. It is also the better choice with long describing words: 유명하지 않아요.",
+          "Only the last word changes: 가지 않았어요, I didn't go. 가지 않을 거예요, I won't go. 자지 못했어요, I couldn't sleep.",
+          "별로 and 전혀 say how strong the no is. 별로 달지 않아요: not very sweet. 전혀 달지 않아요: not sweet at all. Both also go with 안, 못 and 없어요: 전혀 관심이 없어요, I'm not interested at all."
+        ],
+        "pattern": "verb + 지 않아요 (don't) / 지 못해요 (can't)",
+        "table": {
+          "head": ["Word", "Short no", "Long no"],
+          "rows": [
+            ["먹다", "안 먹어요", "먹지 않아요"],
+            ["운동하다", "운동 안 해요", "운동하지 않아요"],
+            ["달다", "안 달아요", "달지 않아요"],
+            ["춥다", "안 추워요", "춥지 않아요"],
+            ["걷다 (can't)", "못 걸어요", "걷지 못해요"],
+            ["자다 (can't)", "못 자요", "자지 못해요"],
+            ["가다 (past)", "안 갔어요", "가지 않았어요"]
+          ]
+        },
+        "examples": [
+          { "text": "이 김치는 별로 짜지 않아요.", "translation": "This kimchi isn't very salty." },
+          { "text": "저는 돼지고기를 전혀 먹지 않아요.", "translation": "I don't eat pork at all." },
+          { "text": "어제 잘 자지 못했어요.", "translation": "I couldn't sleep well yesterday." }
+        ],
+        "tip": "지 never changes, whatever comes before it: no 으, no irregular verbs. All the work happens in 않아요.",
+        "check": { "q": "How do you say \"I didn't go\"?", "options": ["갔지 않아요", "가지 안았어요", "가지 않았어요"], "answer": 2, "why": "The past goes on 않아요, and 않 is written with ㄶ. 안 without ㅎ is only for the short form." }
+      },
+      "fill": [
+        { "text": "이 커피는 별로 __.", "translation": "This coffee isn't very sweet.", "options": ["달아요", "달지 않아요", "달지 못해요"], "answer": 1, "why": "별로 needs a \"not\". 못 is for what you can't do, and coffee doesn't try." },
+        { "text": "저는 축구에 __ 관심이 없어요.", "translation": "I'm not interested in soccer at all.", "options": ["전혀", "자주", "벌써"], "answer": 0, "why": "전혀 with a negative means \"not at all\"." },
+        { "text": "배가 아파서 밥을 먹지 __.", "translation": "My stomach hurts, so I can't eat.", "options": ["있어요", "없어요", "못해요"], "answer": 2, "why": "\"Can't\" in the long form is 지 못해요." }
+      ],
+      "build": [
+        {
+          "en": "I don't like pork very much.",
+          "tiles": ["저는", "돼지고기를", "별로", "좋아하지", "않아요."],
+          "also": [["저는", "별로", "돼지고기를", "좋아하지", "않아요."], ["돼지고기를", "저는", "별로", "좋아하지", "않아요."]]
+        },
+        { "en": "This fish isn't salty at all.", "tiles": ["이", "생선은", "전혀", "짜지", "않아요."] },
+        { "en": "I couldn't sleep well yesterday.", "tiles": ["어제", "잘", "자지", "못했어요."] }
+      ],
+      "grow": [
+        { "text": "좋아하지 않아요.", "translation": "I don't like it.", "note": "좋아하다 without 다, then 지 않아요." },
+        { "text": "생선을 좋아하지 않아요.", "translation": "I don't like fish.", "note": "What you don't like goes in front, with 을 or 를." },
+        { "text": "생선을 별로 좋아하지 않아요.", "translation": "I don't like fish very much.", "note": "별로 softens the no. It stands before the verb." },
+        { "text": "생선을 별로 좋아하지 않지만, 이 생선은 정말 맛있어요.", "translation": "I don't like fish very much, but this fish is really tasty.", "note": "지만 follows 않 directly. Now the cook is happy again." }
+      ],
+      "mistakes": [
+        { "en": "I don't like it very much.", "wrong": "별로 좋아해요.", "right": "별로 좋아하지 않아요.", "why": "별로 is only half of the no. The other half is 않아요 or 안." },
+        { "en": "It isn't expensive.", "wrong": "비싸지 못해요.", "right": "비싸지 않아요.", "why": "못해요 is for things somebody can't manage. A price is simply not high, so use 않아요." }
+      ],
+      "dialogue": {
+        "scene": "Yuna and Mark look at a menu together.",
+        "lines": [
+          { "who": "Yuna", "text": "생선을 시킬까요?", "translation": "Shall we order fish?" },
+          { "who": "Mark", "text": "음, 저는 생선을 별로 좋아하지 않아요.", "translation": "Um, I don't like fish very much." },
+          { "who": "Yuna", "text": "그럼 돼지고기는 어때요?", "translation": "Then how about pork?" },
+          { "who": "Mark", "text": "돼지고기는 전혀 먹지 않아요.", "translation": "I don't eat pork at all." },
+          { "who": "Yuna", "text": "떡볶이는요? 여기 떡볶이는 별로 맵지 않아요.", "translation": "And tteokbokki? The tteokbokki here isn't very spicy." },
+          { "who": "Mark", "text": "맛있지만 정말 달아요.", "translation": "It's tasty, but it's really sweet." },
+          { "who": "Yuna", "text": "마크 씨, 그럼 뭐 먹고 싶어요?", "translation": "Mark, then what do you want to eat?" },
+          { "who": "Mark", "text": "저는 벌써 먹었어요!", "translation": "I've already eaten!" }
+        ],
+        "check": {
+          "q": "What does Mark say about fish?",
+          "options": ["Mark never eats it", "It is too salty", "Mark isn't very fond of it"],
+          "answer": 2,
+          "why": "별로 좋아하지 않아요 is \"don't like it very much\". It is the pork that Mark never eats."
+        }
+      },
+      "test": [
+        { "q": "Which one means the same as 안 짜요?", "options": ["짜지 못해요", "짜면 안 돼요", "짜야 돼요", "짜지 않아요"], "answer": 3, "why": "안 before the word and 지 않아요 after it say the same thing: it isn't salty." },
+        { "q": "Which ending fits? 저는 영화에 전혀 …", "options": ["관심이 없어요", "관심이 있어요", "관심이 많아요"], "answer": 0, "why": "전혀 needs a negative, and 없어요 is one." }
+      ],
+      "culture": "싫어해요, \"I dislike it\", can sound harsh in Korean. People like to soften it to 별로 좋아하지 않아요, or simply to 별로예요. This last one means \"not great\". Here 별로 may stand without a \"not\", and you will hear it about films, food and the weather."
+    },
+    {
+      "slug": "dont-have-to",
+      "title": "You don't have to",
+      "goal": "Tell someone that something isn't necessary, and take the pressure off.",
+      "description": "Say \"you don't have to\" in Korean in three ways: 안 가도 돼요, 가지 않아도 돼요 and 갈 필요가 없어요. With a verb table, a short story, audio and a quick test.",
+      "intro": "You don't have to pay. You don't have to hurry. You don't have to worry. These are the kindest sentences in any language, and you can build them from what you know: \"may\" from this unit, plus a \"not\".",
+      "sentence": {
+        "text": "시간이 충분해서 서두르지 않아도 돼요.",
+        "translation": "There's enough time, so you don't have to hurry.",
+        "parts": [
+          { "t": "시간", "means": "time" },
+          { "t": "이", "means": "marks what there is enough of" },
+          { "t": "충분해서", "means": "is enough, so", "note": "충분하다 with 아/어서 for the reason." },
+          { "t": "서두르지", "means": "hurrying", "grammar": true, "note": "서두르다 without 다, plus 지." },
+          { "t": "않아도", "means": "even if you don't", "grammar": true, "note": "않아요 without 요, plus the 도 of permission." },
+          { "t": "돼요", "means": "it's all right", "grammar": true, "note": "Even if you don't hurry, it's all right." }
+        ]
+      },
+      "words": ["piryohada", "geokjeonghada", "seodureuda", "chungbunhada", "naeda", "sincheonghada", "bakkuda", "imi"],
+      "grammar": {
+        "title": "Three ways to say \"don't have to\"",
+        "body": [
+          "Put a \"not\" into 아/어도 돼요, and you get \"it's all right even if you don't\". Use the short no, 안 가도 돼요, or the long no, 가지 않아도 돼요. Both mean: you don't have to go.",
+          "필요 is \"need\". 갈 필요가 없어요 says that there is no need to go. The verb takes the (으)ㄹ that you know from 갈 때: 내다 → 낼, 듣다 → 들을. It is a little stronger: going would make no sense.",
+          "Watch the place of 안, because it changes everything. 안 가도 돼요: you don't have to go. 가면 안 돼요: you must not go. In the first, the not belongs to going. In the second, it belongs to \"all right\"."
+        ],
+        "pattern": "안 + 아/어도 돼요 · 지 않아도 돼요 · (으)ㄹ 필요가 없어요",
+        "table": {
+          "head": ["Verb", "Short", "Long", "No need to"],
+          "rows": [
+            ["가다", "안 가도 돼요", "가지 않아도 돼요", "갈 필요가 없어요"],
+            ["내다", "안 내도 돼요", "내지 않아도 돼요", "낼 필요가 없어요"],
+            ["바꾸다", "안 바꿔도 돼요", "바꾸지 않아도 돼요", "바꿀 필요가 없어요"],
+            ["신청하다", "신청 안 해도 돼요", "신청하지 않아도 돼요", "신청할 필요가 없어요"],
+            ["듣다", "안 들어도 돼요", "듣지 않아도 돼요", "들을 필요가 없어요"],
+            ["서두르다", "안 서둘러도 돼요", "서두르지 않아도 돼요", "서두를 필요가 없어요"]
+          ]
+        },
+        "examples": [
+          { "text": "오늘은 돈을 안 내도 돼요.", "translation": "You don't have to pay today." },
+          { "text": "걱정하지 않아도 돼요.", "translation": "You don't have to worry." },
+          { "text": "이미 신청해서 다시 신청할 필요가 없어요.", "translation": "You've already signed up, so there's no need to do it again." }
+        ],
+        "tip": "안 at the front sets you free: 안 가도 돼요. 안 right before 돼요 stops you: 가면 안 돼요.",
+        "check": { "q": "How do you say \"You don't have to wait\"?", "options": ["안 기다려도 돼요", "기다리면 안 돼요", "안 기다려야 돼요"], "answer": 0, "why": "It is all right even if you don't wait: 안 and 도 돼요. 기다리면 안 돼요 would forbid it." }
+      },
+      "fill": [
+        { "text": "오늘은 무료예요. 돈을 안 __ 돼요.", "translation": "It's free today. You don't have to pay.", "options": ["내야", "내서", "내도"], "answer": 2, "why": "안 … 도 돼요 means that it is fine not to do it." },
+        { "text": "걱정__ 않아도 돼요.", "translation": "You don't have to worry.", "options": ["하지", "해", "하고"], "answer": 0, "why": "The long no always starts with 지: 걱정하지 않아도." },
+        { "text": "시간이 충분해서 택시를 __ 필요가 없어요.", "translation": "There's enough time, so there's no need to take a taxi.", "options": ["타고", "탈", "타지"], "answer": 1, "why": "필요 follows the (으)ㄹ form: 타다 → 탈." }
+      ],
+      "build": [
+        { "en": "There's enough time, so you don't have to hurry.", "tiles": ["시간이", "충분해서", "서두르지", "않아도", "돼요."] },
+        { "en": "You don't have to sign up today.", "tiles": ["오늘", "신청하지", "않아도", "돼요."] },
+        { "en": "There is no need to change seats.", "tiles": ["자리를", "바꿀", "필요가", "없어요."] }
+      ],
+      "grow": [
+        { "text": "안 내도 돼요.", "translation": "You don't have to pay.", "note": "내다 → 내요 → 내도, with 안 in front." },
+        { "text": "돈을 안 내도 돼요.", "translation": "You don't have to pay any money.", "note": "돈을 says what. 안 stays right before the verb." },
+        { "text": "오늘은 돈을 안 내도 돼요.", "translation": "You don't have to pay today.", "note": "The day opens the sentence." },
+        { "text": "제가 이미 내서 오늘은 돈을 안 내도 돼요.", "translation": "I've already paid, so you don't have to pay today.", "note": "The reason comes first, with 아/어서. 이미 says that it is done." }
+      ],
+      "mistakes": [
+        { "en": "You don't have to come tomorrow.", "wrong": "내일 오면 안 돼요.", "right": "내일 안 와도 돼요.", "why": "오면 안 돼요 forbids it. Your friend would think that they aren't welcome." },
+        { "en": "There's no need to worry.", "wrong": "걱정하기 필요가 없어요.", "right": "걱정할 필요가 없어요.", "why": "필요 takes (으)ㄹ in front of it. 기 belongs to 전에." }
+      ],
+      "dialogue": {
+        "scene": "Tom wants to join a taekwondo class and asks at the office.",
+        "lines": [
+          { "who": "Tom", "text": "태권도 수업을 신청하고 싶어요. 오늘 돈을 내야 돼요?", "translation": "I'd like to sign up for the taekwondo class. Do I have to pay today?" },
+          { "who": "Staff", "text": "아니요, 무료예요. 안 내도 돼요.", "translation": "No, it's free. You don't have to pay." },
+          { "who": "Tom", "text": "옷을 사야 돼요?", "translation": "Do I have to buy the clothes?" },
+          { "who": "Staff", "text": "아니요, 살 필요가 없어요. 여기에서 빌릴 수 있어요.", "translation": "No, there's no need to buy any. You can borrow them here." },
+          { "who": "Tom", "text": "저는 운동을 잘 못해요. 괜찮아요?", "translation": "I'm not good at sports. Is that all right?" },
+          { "who": "Staff", "text": "네, 걱정하지 않아도 돼요. 하지만 일찍 일어나야 돼요.", "translation": "Yes, you don't have to worry. But you have to get up early." },
+          { "who": "Tom", "text": "왜요? 수업이 언제 시작해요?", "translation": "Why? When does the class start?" },
+          { "who": "Staff", "text": "아침 여섯 시예요!", "translation": "At six in the morning!" }
+        ],
+        "check": {
+          "q": "What does Tom have to do for the class?",
+          "options": ["Pay for it today", "Get up early", "Buy the clothes"],
+          "answer": 1,
+          "why": "Paying and buying aren't necessary, but the staff member says 일찍 일어나야 돼요."
+        }
+      },
+      "story": {
+        "title": "The rules of our house",
+        "lines": [
+          { "text": "우리 집에는 규칙이 있어요.", "translation": "Our house has rules." },
+          { "text": "밤 열 시부터는 떠들면 안 돼요.", "translation": "From ten at night, we can't be noisy." },
+          { "text": "집 안에서 담배를 피우면 안 돼요.", "translation": "We can't smoke inside the house." },
+          { "text": "토요일에는 모두 청소해야 돼요.", "translation": "On Saturdays, everybody has to clean." },
+          { "text": "하지만 고양이 모모는 규칙이 필요하지 않아요.", "translation": "But Momo the cat doesn't need any rules." },
+          { "text": "모모는 청소하지 않아도 돼요.", "translation": "Momo doesn't have to clean." },
+          { "text": "밤에 떠들어도 되고, 제 침대에서 자도 돼요.", "translation": "Momo may be noisy at night, and may sleep in my bed." },
+          { "text": "모모는 돈도 전혀 안 내요.", "translation": "Momo doesn't pay any money at all, either." },
+          { "text": "우리 집에서 모모가 제일 행복해요.", "translation": "Momo is the happiest one in our house." }
+        ],
+        "check": { "q": "What doesn't Momo have to do?", "options": ["Sleep in a bed", "Be quiet on Saturdays", "Help with the cleaning"], "answer": 2, "why": "모모는 청소하지 않아도 돼요: Momo doesn't have to clean." }
+      },
+      "test": [
+        {
+          "q": "Your boss says 내일은 안 와도 돼요. What does it mean?",
+          "options": ["You have to come tomorrow", "You must not come tomorrow", "You don't have to come tomorrow", "You should come early tomorrow"],
+          "answer": 2,
+          "why": "안 with 도 돼요 sets you free. You may stay at home, but nobody forbids you to come."
+        },
+        {
+          "q": "Three of these say that you don't have to go in. Which one forbids it?",
+          "options": ["들어가면 안 돼요", "안 들어가도 돼요", "들어갈 필요가 없어요", "들어가지 않아도 돼요"],
+          "answer": 0,
+          "why": "In 들어가면 안 돼요, 안 belongs to 돼요: going in is not all right."
+        }
+      ],
+      "culture": "You don't have to leave a tip in Korea. The price on the menu is what you pay, in restaurants as well as in taxis. If you leave money on the table, the staff may even run after you to give it back."
+    }
+  ]
+}

@@ -2,14 +2,14 @@
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { SCRIPT_GUIDES } from "../src/components/alphabet/guides.ts";
-import { lessonProblems } from "./lessons-lib.mjs";
+import { lessonProblems, readLessons, readUnits, unitProblems } from "./lessons-lib.mjs";
 import { missingReadings } from "./readings-lib.mjs";
 import { cardProblems } from "../src/lib/card-rules.ts";
 import { PAPER_FORMATS, PAPER_PREFIXES, parsePaperKey } from "../src/lib/mock-papers.ts";
 
 export const ROOT = resolve(import.meta.dirname, "..");
 export const CONTENT = join(ROOT, "content");
-const FILES = ["exams", "levels", "topics", "cards", "questions", "characters", "lessons"];
+const FILES = ["exams", "levels", "topics", "cards", "questions", "characters"];
 
 export function readJson(path, fallback = []) {
   if (!existsSync(path)) return fallback;
@@ -24,6 +24,8 @@ export function loadLanguage(lang) {
   const dir = join(CONTENT, lang);
   const out = { lang, dir };
   for (const f of FILES) out[f] = readJson(join(dir, `${f}.json`), []);
+  out.lessons = readLessons(dir);
+  out.units = readUnits(dir);
   return out;
 }
 
@@ -115,6 +117,7 @@ export function validate(bundle, languages) {
   const kinds = SCRIPT_GUIDES[lang]?.groups.map((g) => g.kind);
   if (kinds) for (const c of bundle.characters) if (!kinds.includes(c.kind)) e(`character ${c.char}: kind "${c.kind}" isn't one of ${kinds.join(", ")}`);
 
+  if (bundle.units) for (const p of unitProblems(bundle.units)) e(p);
   if (bundle.lessons?.length) for (const p of lessonProblems(lang, bundle.lessons, bundle.cards)) e(p);
 
   const unread = missingReadings(lang, (file) => bundle[file] ?? [], readJson(join(CONTENT, lang, "readings.json"), {}));

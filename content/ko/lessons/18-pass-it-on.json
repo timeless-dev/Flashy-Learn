@@ -1,0 +1,598 @@
+{
+  "slug": "pass-it-on",
+  "title": "Pass it on, and what you don't know",
+  "goal": "Report what people said and say what you aren't sure about.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "she-said-that",
+      "title": "She said that she's busy",
+      "goal": "Pass on what somebody told you, and share news you have heard.",
+      "description": "Learn to report what people say in Korean with 다고 해요 and 다고 했어요: verbs, describing words, nouns and the past, with audio, practice and a quick test.",
+      "intro": "Half of every conversation is news from other people: Sora is busy, the shop has a sale, somebody is getting married. In this lesson you put another person's words into your own sentence. You know the forms already from 다고 생각해요, so only the last word is new.",
+      "sentence": {
+        "text": "소라 씨가 오늘 바쁘다고 했어요.",
+        "translation": "Sora said she's busy today.",
+        "parts": [
+          { "t": "소라 씨", "means": "Sora" },
+          { "t": "가", "means": "marks who said it", "note": "It is 가 because 씨 ends in a vowel." },
+          { "t": "오늘", "means": "today" },
+          { "t": "바쁘", "means": "to be busy", "note": "바쁘다 without 다. Sora's own words were 바빠요." },
+          { "t": "다고", "means": "that …", "grammar": true, "note": "It closes the message, like a quotation mark you can hear." },
+          { "t": "했어요", "means": "said", "grammar": true, "note": "The past of 하다. Here it means to say." }
+        ]
+      },
+      "words": ["somun", "nampyeon", "mitda", "seil", "harin", "anae", "chincheok", "jeonhada"],
+      "grammar": {
+        "title": "They said that …: 다고 했어요",
+        "body": [
+          "English puts \"she said\" first. Korean gives the message first and says 다고 했어요 at the very end. The polite 요 of the message disappears, because you only pass on what it says.",
+          "Describing words and 있다, 없다 take 다고. Verbs take ㄴ다고 after a vowel and 는다고 after a consonant. After any past form it is 다고 again. Nouns take 라고 after a vowel and 이라고 after a consonant.",
+          "The message keeps the time it had when it was said. English often moves it back: \"she said she was busy\". Korean doesn't: her words were \"I'm busy\", so it stays 바쁘다고.",
+          "For news without a name, finish with 다고 해요, \"they say\", or 다고 들었어요, \"I heard that\"."
+        ],
+        "pattern": "message + 다고 / ㄴ다고 / 는다고 / (이)라고 + 했어요",
+        "table": {
+          "head": ["What was said", "What to add", "They said that …"],
+          "rows": [
+            ["바빠요", "다고", "바쁘다고 했어요"],
+            ["돈이 없어요", "다고", "돈이 없다고 했어요"],
+            ["집에 가요", "ㄴ다고 (vowel)", "집에 간다고 했어요"],
+            ["소문을 믿어요", "는다고 (consonant)", "소문을 믿는다고 했어요"],
+            ["여기 살아요", "ㄹ drops, ㄴ다고", "여기 산다고 했어요"],
+            ["어제 왔어요", "past + 다고", "어제 왔다고 했어요"],
+            ["내일 갈 거예요", "거라고", "내일 갈 거라고 했어요"],
+            ["의사예요", "라고 (vowel)", "의사라고 했어요"],
+            ["학생이에요", "이라고 (consonant)", "학생이라고 했어요"]
+          ]
+        },
+        "examples": [
+          { "text": "남편이 지금 집에 온다고 했어요.", "translation": "My husband said he's coming home now." },
+          { "text": "이 가게는 내일부터 세일을 한다고 해요.", "translation": "They say this shop has a sale from tomorrow." },
+          { "text": "아내는 그 소문을 안 믿는다고 했어요.", "translation": "My wife said she doesn't believe that rumor." }
+        ],
+        "tip": "고 is where the message ends. Say the plain message, close it with 고, then add 했어요.",
+        "check": { "q": "Tom says: 저는 학생이에요. How do you pass it on?", "options": ["학생다고 했어요", "학생이라고 했어요", "학생는다고 했어요"], "answer": 1, "why": "학생 is a noun and ends in a consonant, so it takes 이라고." }
+      },
+      "fill": [
+        {
+          "text": "준호 씨가 이번 주말에 등산을 __고 했어요.",
+          "translation": "Junho said he's going hiking this weekend.",
+          "options": ["하다", "하는다", "한다"],
+          "answer": 2,
+          "why": "하다 is a verb and its stem ends in a vowel, so it takes ㄴ다고: 한다고."
+        },
+        {
+          "text": "친척들이 어제 서울에 __고 했어요.",
+          "translation": "My relatives said they arrived in Seoul yesterday.",
+          "options": ["도착했다", "도착한다", "도착하다"],
+          "answer": 0,
+          "why": "They arrived yesterday, so the message itself is in the past: 도착했다 + 고."
+        },
+        { "text": "그 사람은 배우__고 했어요.", "translation": "That person said they are an actor.", "options": ["이라", "는다", "라"], "answer": 2, "why": "배우, actor, is a noun that ends in a vowel, so it takes 라고." }
+      ],
+      "build": [
+        {
+          "en": "My wife said she doesn't believe the rumor.",
+          "tiles": ["아내가", "그 소문을", "안", "믿는다고", "했어요."],
+          "also": [["그 소문을", "아내가", "안", "믿는다고", "했어요."]]
+        },
+        { "en": "My husband said he has no money.", "tiles": ["남편이", "돈이", "없다고", "했어요."] },
+        {
+          "en": "They say the department store has a sale.",
+          "tiles": ["백화점에서", "세일을", "한다고", "해요."],
+          "also": [["세일을", "백화점에서", "한다고", "해요."]]
+        }
+      ],
+      "grow": [
+        { "text": "세일을 해요.", "translation": "They have a sale.", "note": "The plain news, said as a fact." },
+        { "text": "세일을 한다고 해요.", "translation": "They say there is a sale.", "note": "한다고 해요 makes it something you have heard." },
+        { "text": "백화점에서 세일을 한다고 해요.", "translation": "They say there is a sale at the department store.", "note": "The place belongs to the message, so it stands inside it, before 세일을." },
+        { "text": "내일부터 백화점에서 세일을 한다고 해요.", "translation": "They say there is a sale at the department store from tomorrow.", "note": "The time goes in front of the place." },
+        {
+          "text": "소라 씨가 내일부터 백화점에서 세일을 한다고 했어요.",
+          "translation": "Sora said there is a sale at the department store from tomorrow.",
+          "note": "The person who told you comes first. Now it is 했어요, because she said it at one moment in the past."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "Sora said she was tired. (Her words: \"I'm tired.\")",
+          "wrong": "소라 씨가 피곤했다고 했어요.",
+          "right": "소라 씨가 피곤하다고 했어요.",
+          "why": "The message keeps its own time. 피곤했다고 would mean that she had been tired earlier."
+        },
+        { "en": "My husband said he's cooking.", "wrong": "남편이 요리하다고 했어요.", "right": "남편이 요리한다고 했어요.", "why": "Only describing words take a bare 다고. 요리하다 is a verb, so it becomes 요리한다고." }
+      ],
+      "dialogue": {
+        "scene": "Yuna has heard some news about Junho and can't keep it to herself.",
+        "lines": [
+          { "who": "Yuna", "text": "민수 씨, 소문 들었어요? 준호 씨가 결혼한다고 해요!", "translation": "Minsu, have you heard the rumor? They say Junho is getting married!" },
+          { "who": "Minsu", "text": "정말요? 누가 그렇게 말했어요?", "translation": "Really? Who said that?" },
+          { "who": "Yuna", "text": "소라 씨가요. 준호 씨가 냉장고하고 침대를 샀다고 했어요.", "translation": "Sora did. She said Junho bought a fridge and a bed." },
+          { "who": "Minsu", "text": "하하, 준호 씨는 다음 주에 이사해요. 백화점에서 할인을 한다고 해서 샀어요.", "translation": "Haha, Junho is moving house next week. He heard the department store had a discount, so he bought them." },
+          { "who": "Yuna", "text": "그럼 여자 친구는요?", "translation": "And what about his girlfriend?" },
+          { "who": "Minsu", "text": "준호 씨는 여자 친구가 없다고 했어요.", "translation": "Junho said he doesn't have a girlfriend." },
+          { "who": "Yuna", "text": "아이고, 벌써 열 명한테 소문을 전했어요!", "translation": "Oh dear, I've already passed the rumor on to ten people!" }
+        ],
+        "check": {
+          "q": "Why did Junho really buy a fridge and a bed?",
+          "options": ["He is getting married", "He is moving house", "They are a present for Sora"],
+          "answer": 1,
+          "why": "Minsu explains 준호 씨는 다음 주에 이사해요. The wedding is only a rumor."
+        }
+      },
+      "test": [
+        {
+          "q": "Your friend says: 어제 친척을 만났어요. How do you pass it on?",
+          "options": ["어제 친척을 만난다고 했어요", "어제 친척을 만나다고 했어요", "어제 친척을 만났라고 했어요", "어제 친척을 만났다고 했어요"],
+          "answer": 3,
+          "why": "The meeting was in the past when your friend told you, so you keep 만났 and add 다고."
+        },
+        {
+          "q": "What does 이 식당이 맛있다고 해요 mean?",
+          "options": ["I told them this restaurant is good", "People say this restaurant is good", "This restaurant says it is open"],
+          "answer": 1,
+          "why": "다고 해요 without a name passes on what people say in general."
+        }
+      ],
+      "culture": "When people talk fast, 다고 해요 shrinks to 대요 and 라고 해요 to 래요: 바쁘대요, 학생이래요. You will hear these short forms in almost every chat between friends."
+    },
+    {
+      "slug": "asked-and-told",
+      "title": "He asked me, she told me to",
+      "goal": "Report questions, suggestions and instructions.",
+      "description": "Report questions, suggestions and instructions in Korean: 냐고 물었어요, 자고 했어요 and 라고 했어요, with a clear table, audio, a dialogue and a quick test.",
+      "intro": "Last time you passed on facts. But people also ask you things, suggest things and tell you what to do. Korean has one short ending for each of these three. Once you hear 냐고, 자고 or 라고, you know at once what kind of message is coming.",
+      "sentence": {
+        "text": "간호사가 푹 자라고 했어요.",
+        "translation": "The nurse told me to get a good sleep.",
+        "parts": [
+          { "t": "간호사", "means": "nurse" },
+          { "t": "가", "means": "marks who said it" },
+          { "t": "푹", "means": "deeply, well", "note": "It goes with sleeping and resting." },
+          { "t": "자", "means": "to sleep", "note": "자다 without 다." },
+          { "t": "라고", "means": "to (do it)", "grammar": true, "note": "It turns an instruction into a message. After a consonant it is 으라고." },
+          { "t": "했어요", "means": "told (me)", "grammar": true }
+        ]
+      },
+      "words": ["mutda-ask", "jeanhada", "ganhosa", "puk", "chodaehada", "geojeolhada", "gwonhada"],
+      "grammar": {
+        "title": "Asked, suggested, told: 냐고, 자고, 라고",
+        "body": [
+          "A question becomes 냐고, and 물었어요, \"asked\", follows: 어디에 가냐고 물었어요. A question word stays where it was. After a noun it is 이냐고 or 냐고.",
+          "A suggestion, \"let's\", becomes 자고: 같이 먹자고 했어요. An instruction becomes 라고 after a vowel or ㄹ, and 으라고 after a consonant: 가라고, 앉으라고. When you were told not to do something, use 지 말라고: 가지 말라고.",
+          "주세요 is special. When someone wants a thing for themselves, it turns into 달라고: 물을 달라고 했어요, \"they asked for water\".",
+          "The person you ask or tell takes 한테, \"to\": 저한테 물었어요, \"they asked me\"."
+        ],
+        "pattern": "question + 냐고 물었어요 · let's + 자고 했어요 · do it + (으)라고 했어요",
+        "table": {
+          "head": ["What was said", "Kind", "Passing it on"],
+          "rows": [
+            ["바빠요?", "question", "바쁘냐고 물었어요"],
+            ["어디에 살아요?", "question, ㄹ drops", "어디에 사냐고 물었어요"],
+            ["밥을 먹었어요?", "question, past", "밥을 먹었냐고 물었어요"],
+            ["학생이에요?", "question, noun", "학생이냐고 물었어요"],
+            ["같이 갑시다", "let's", "같이 가자고 했어요"],
+            ["먹을까요?", "let's", "먹자고 했어요"],
+            ["앉으세요", "do it", "앉으라고 했어요"],
+            ["들으세요", "do it, ㄷ changes", "들으라고 했어요"],
+            ["가지 마세요", "don't do it", "가지 말라고 했어요"]
+          ]
+        },
+        "examples": [
+          { "text": "소라 씨가 언제 출발하냐고 물었어요.", "translation": "Sora asked when I'm leaving." },
+          { "text": "준호 씨가 파티에 같이 가자고 했어요.", "translation": "Junho suggested going to the party together." },
+          { "text": "의사가 이 약을 먹으라고 했어요.", "translation": "The doctor told me to take this medicine." }
+        ],
+        "tip": "One sound for each: 냐 asks, 자 invites, 라 orders.",
+        "check": { "q": "The teacher says 앉으세요. How do you report it?", "options": ["앉으라고 했어요", "앉자고 했어요", "앉냐고 했어요"], "answer": 0, "why": "앉으세요 is an instruction, so it takes (으)라고. 앉자고 would be \"let's sit down\"." }
+      },
+      "fill": [
+        { "text": "톰 씨가 저한테 몇 살이__고 물었어요.", "translation": "Tom asked me how old I am.", "options": ["자", "라", "냐"], "answer": 2, "why": "It was a question, so it is 냐고, and 물었어요 fits it." },
+        { "text": "하나 씨가 같이 점심을 먹__고 제안했어요.", "translation": "Hana suggested having lunch together.", "options": ["자", "으라", "냐"], "answer": 0, "why": "같이 and 제안하다, to suggest, show that it was a \"let's\": 먹자고." },
+        {
+          "text": "의사가 담배를 피우지 __고 했어요.",
+          "translation": "The doctor told me not to smoke.",
+          "options": ["말자", "말라", "않냐"],
+          "answer": 1,
+          "why": "\"Don't\" is 지 마세요, and it is passed on as 지 말라고. 말자고 would mean \"let's not\"."
+        }
+      ],
+      "build": [
+        { "en": "Sora asked where I live.", "tiles": ["소라 씨가", "어디에", "사냐고", "물었어요."] },
+        { "en": "The nurse told me to get a good sleep at home.", "tiles": ["간호사가", "집에서", "푹", "자라고", "했어요."] },
+        { "en": "Junho suggested cooking together.", "tiles": ["준호 씨가", "같이", "요리하자고", "했어요."] }
+      ],
+      "grow": [
+        { "text": "가자고 했어요.", "translation": "They suggested going.", "note": "자고 carries the \"let's\"." },
+        { "text": "콘서트에 가자고 했어요.", "translation": "They suggested going to a concert.", "note": "The place is part of the suggestion, so it stands in front of 가자고." },
+        { "text": "토요일에 콘서트에 가자고 했어요.", "translation": "They suggested going to a concert on Saturday.", "note": "Time before place, as always." },
+        { "text": "유나 씨가 토요일에 콘서트에 가자고 했어요.", "translation": "Yuna suggested going to a concert on Saturday.", "note": "The person with the idea opens the sentence." },
+        { "text": "유나 씨가 토요일에 콘서트에 가자고 했지만 거절했어요.", "translation": "Yuna suggested going to a concert on Saturday, but I turned it down.", "note": "했어요 becomes 했지만, and your answer follows." }
+      ],
+      "mistakes": [
+        { "en": "The teacher asked if I'm a student.", "wrong": "선생님이 학생이라고 물었어요.", "right": "선생님이 학생이냐고 물었어요.", "why": "이라고 passes on a fact: \"said that it is a student\". A question needs 냐고." },
+        { "en": "My friend told me not to go.", "wrong": "친구가 안 가라고 했어요.", "right": "친구가 가지 말라고 했어요.", "why": "안 can't be used in instructions. \"Don't\" is 지 마세요, and that becomes 지 말라고." }
+      ],
+      "dialogue": {
+        "scene": "Mark is back from the doctor. Hana calls to ask how he is.",
+        "lines": [
+          { "who": "Hana", "text": "마크 씨, 병원에 갔다고 들었어요. 의사 선생님이 뭐라고 하셨어요?", "translation": "Mark, I heard you went to the doctor. What did they say?" },
+          { "who": "Mark", "text": "감기라고 하셨어요. 그리고 집에서 푹 자라고 하셨어요.", "translation": "They said it's a cold. And they told me to get a good sleep at home." },
+          { "who": "Hana", "text": "그럼 오늘 모임에는 못 와요?", "translation": "So you can't come to the get-together today?" },
+          { "who": "Mark", "text": "네, 미안해요. 유나 씨도 같이 가자고 했지만 거절했어요.", "translation": "No, I'm sorry. Yuna suggested going together too, but I turned her down." },
+          { "who": "Hana", "text": "알겠어요. 그런데 지금 텔레비전 소리가 들려요. 축구 봐요?", "translation": "I see. But I can hear the TV. Are you watching soccer?" },
+          { "who": "Mark", "text": "간호사가 축구를 보라고 했어요!", "translation": "The nurse told me to watch soccer!" },
+          { "who": "Hana", "text": "정말요? 그 간호사 이름이 뭐냐고 물어보고 싶네요.", "translation": "Really? I'd love to ask what that nurse's name is." }
+        ],
+        "check": { "q": "What did the doctor tell Mark to do?", "options": ["Watch soccer", "Go out with Yuna", "Sleep well at home"], "answer": 2, "why": "Mark says 집에서 푹 자라고 하셨어요. The soccer was his own idea." }
+      },
+      "test": [
+        {
+          "q": "Your friend says: 같이 여행합시다. How do you pass it on?",
+          "options": ["같이 여행하라고 했어요", "같이 여행하자고 했어요", "같이 여행하냐고 했어요", "같이 여행한다고 했어요"],
+          "answer": 1,
+          "why": "여행합시다 means \"let's travel\", and \"let's\" becomes 자고."
+        },
+        {
+          "q": "What does 어머니가 일찍 오라고 하셨어요 mean?",
+          "options": ["My mother asked if I came early", "My mother said she came early", "My mother told me to come early"],
+          "answer": 2,
+          "why": "라고 after a verb passes on an instruction: 일찍 오세요, \"come early\"."
+        }
+      ],
+      "culture": "언제 밥 한번 먹어요, \"let's eat together some time\", is often just a friendly way to say goodbye in Korea. If someone really wants to invite you, they ask about a day: 토요일에 시간 있어요?"
+    },
+    {
+      "slug": "do-you-know-where",
+      "title": "Do you know where it is?",
+      "goal": "Put a question inside another sentence: I know, I wonder, I'm not sure.",
+      "description": "Say \"I don't know where it is\" in Korean. Learn 는지, (으)ㄴ지 and (으)ㄹ지 with 알아요, 몰라요 and 궁금해요, with a table, audio, a dialogue and practice.",
+      "intro": "어디에 있어요? is a direct question. It is softer to ask \"Do you know where it is?\", and often you have to answer \"I don't know when they're coming\". For this, Korean closes the small question with 지 and puts it in front of 알아요 or 몰라요.",
+      "sentence": {
+        "text": "정류장이 어디에 있는지 알아요?",
+        "translation": "Do you know where the bus stop is?",
+        "parts": [
+          { "t": "정류장", "means": "bus stop" },
+          { "t": "이", "means": "marks the subject" },
+          { "t": "어디", "means": "where" },
+          { "t": "에", "means": "at" },
+          { "t": "있", "means": "to be (somewhere)" },
+          { "t": "는지", "means": "(closes the small question)", "grammar": true, "note": "The question 어디에 있어요? is now one part of a bigger sentence." },
+          { "t": "알아요", "means": "do you know", "grammar": true, "note": "From 알다. The answer can be 몰라요, I don't know." }
+        ]
+      },
+      "words": ["wichi", "jeongnyujang", "gunggeumhada", "hwaginhada", "yeolsoe", "bimilbeonho", "juin-owner", "araboda"],
+      "grammar": {
+        "title": "A question inside a sentence: 는지",
+        "body": [
+          "Take the question, drop 요 and close it with 지. The order of the words stays the same, so there is nothing to turn around: 어디에 있어요? becomes 어디에 있는지.",
+          "In front of 지 the word has the shape it has before a noun. Verbs and 있다, 없다 take 는지. Describing words take (으)ㄴ지, and nouns take 인지. The past is 았/었는지. For something still to come, use (으)ㄹ지.",
+          "Then say what you think about that question: 알아요 (know), 몰라요 (don't know), 궁금해요 (wonder), 확인해 주세요 (please check).",
+          "Without a question word, 는지 means \"whether\": 문을 닫았는지 확인해 주세요, \"please check whether you closed the door\"."
+        ],
+        "pattern": "question + 는지 / (으)ㄴ지 / (으)ㄹ지 + 알아요 / 몰라요",
+        "table": {
+          "head": ["The question", "What to add", "Inside a sentence"],
+          "rows": [
+            ["언제 와요?", "verb + 는지", "언제 오는지"],
+            ["어디에 살아요?", "ㄹ drops + 는지", "어디에 사는지"],
+            ["뭐가 있어요?", "있다, 없다 + 는지", "뭐가 있는지"],
+            ["왜 바빠요?", "describing word + ㄴ지", "왜 바쁜지"],
+            ["뭐가 좋아요?", "describing word + 은지", "뭐가 좋은지"],
+            ["누가 왔어요?", "past + 는지", "누가 왔는지"],
+            ["언제 출발할 거예요?", "future: ㄹ지", "언제 출발할지"],
+            ["누구예요?", "noun + 인지", "누구인지"],
+            ["뭐예요?", "short for 무엇인지", "뭔지"]
+          ]
+        },
+        "examples": [
+          { "text": "비밀번호가 뭔지 알아요?", "translation": "Do you know what the password is?" },
+          { "text": "열쇠가 어디에 있는지 몰라요.", "translation": "I don't know where the key is." },
+          { "text": "준호 씨가 언제 올지 궁금해요.", "translation": "I wonder when Junho will come." }
+        ],
+        "tip": "Think of the form before a noun and swap the noun for 지: 있는 곳 → 있는지, 바쁜 사람 → 바쁜지, 갈 곳 → 갈지.",
+        "check": {
+          "q": "The question is 왜 바빠요? How do you say \"I don't know why they are busy\"?",
+          "options": ["왜 바쁜지 몰라요", "왜 바쁘는지 몰라요", "왜 바빠요 몰라요"],
+          "answer": 0,
+          "why": "바쁘다 is a describing word that ends in a vowel, so it takes ㄴ지: 바쁜지."
+        }
+      },
+      "fill": [
+        { "text": "이 가게 주인이 누구__ 알아요?", "translation": "Do you know who the owner of this shop is?", "options": ["는지", "은지", "인지"], "answer": 2, "why": "누구 is a noun, so \"is\" becomes 인지." },
+        { "text": "지하철역이 어디에 있__ 몰라요.", "translation": "I don't know where the subway station is.", "options": ["은지", "는지", "인지"], "answer": 1, "why": "있다 goes with 는지, just like the verbs." },
+        { "text": "문을 __ 확인해 주세요.", "translation": "Please check whether you closed the door.", "options": ["닫았는지", "닫았은지", "닫았인지"], "answer": 0, "why": "Every past form takes 는지, whatever the word is." }
+      ],
+      "build": [
+        {
+          "en": "Do you know where the bus stop is?",
+          "tiles": ["정류장이", "어디에", "있는지", "알아요?"],
+          "also": [["어디에", "정류장이", "있는지", "알아요?"]]
+        },
+        {
+          "en": "I don't know what the password is.",
+          "tiles": ["저는", "비밀번호가", "뭔지", "몰라요."],
+          "also": [["비밀번호가", "뭔지", "저는", "몰라요."]]
+        },
+        {
+          "en": "Please find out when the train leaves.",
+          "tiles": ["기차가", "언제", "출발하는지", "알아봐", "주세요."],
+          "also": [["언제", "기차가", "출발하는지", "알아봐", "주세요."]]
+        }
+      ],
+      "grow": [
+        { "text": "몰라요.", "translation": "I don't know.", "note": "Short and complete, but a bit bare." },
+        { "text": "어디에 있는지 몰라요.", "translation": "I don't know where it is.", "note": "The small question goes in front of 몰라요." },
+        { "text": "열쇠가 어디에 있는지 몰라요.", "translation": "I don't know where the key is.", "note": "열쇠가 belongs to the small question, so it starts it." },
+        { "text": "사무실 열쇠가 어디에 있는지 몰라요.", "translation": "I don't know where the office key is.", "note": "사무실 stands right before 열쇠 and says which key." },
+        { "text": "사무실 열쇠가 어디에 있는지 몰라서 직원한테 물었어요.", "translation": "I didn't know where the office key was, so I asked a staff member.", "note": "몰라요 becomes 몰라서, the reason for what you did." }
+      ],
+      "mistakes": [
+        { "en": "I don't know where the bus stop is.", "wrong": "정류장이 어디에 있어요 몰라요.", "right": "정류장이 어디에 있는지 몰라요.", "why": "Two finished sentences can't stand in a row like this. 는지 ties the question to 몰라요." },
+        { "en": "Do you know who that person is?", "wrong": "그 사람이 누구는지 알아요?", "right": "그 사람이 누구인지 알아요?", "why": "는지 follows verbs. After a noun you need the \"is\" from 이다: 인지." }
+      ],
+      "dialogue": {
+        "scene": "Tom is visiting Yuna for the first time and calls her from the street.",
+        "lines": [
+          { "who": "Tom", "text": "유나 씨, 저 정류장에 도착했어요. 그런데 유나 씨 집이 어디인지 몰라요.", "translation": "Yuna, I've arrived at the bus stop. But I don't know where your place is." },
+          { "who": "Yuna", "text": "편의점이 보여요? 그 옆 건물이에요.", "translation": "Can you see the convenience store? It's the building next to it." },
+          { "who": "Tom", "text": "네, 보여요. 그런데 옆 건물 문이 안 열려요. 비밀번호가 뭔지 가르쳐 주세요.", "translation": "Yes, I can. But the door of the building next to it won't open. Please tell me what the code is." },
+          { "who": "Yuna", "text": "일이삼사예요. 저는 조금 후에 도착해요.", "translation": "It's 1234. I'll be there in a little while." },
+          { "who": "Tom", "text": "일이삼사요? 너무 쉬워요. 위험하지 않아요?", "translation": "1234? That's too easy. Isn't that dangerous?" },
+          { "who": "Yuna", "text": "괜찮아요. 우리 집 개가 얼마나 무서운지 아직 몰라요?", "translation": "It's fine. Don't you know yet how scary our dog is?" },
+          { "who": "Tom", "text": "개요? 유나 씨, 빨리 오세요!", "translation": "Dog? Yuna, please come quickly!" }
+        ],
+        "check": {
+          "q": "What does Tom not know at the start?",
+          "options": ["Which bus to take", "Where Yuna lives", "What the dog is called"],
+          "answer": 1,
+          "why": "He says 유나 씨 집이 어디인지 몰라요, \"I don't know where your place is\"."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you say \"I wonder when it will end\"?",
+          "options": ["언제 끝날지 궁금해요", "언제 끝나요 궁금해요", "언제 끝난다고 궁금해요", "언제 끝나면 궁금해요"],
+          "answer": 0,
+          "why": "The end is still to come, so it is (으)ㄹ지, and 궁금해요 follows."
+        },
+        {
+          "q": "What does 톰 씨가 오는지 안 오는지 몰라요 mean?",
+          "options": ["I don't know where Tom is coming from", "Tom doesn't know whether I'm coming", "I don't know whether Tom is coming or not"],
+          "answer": 2,
+          "why": "There is no question word, so 는지 means \"whether\". 안 오는지 adds \"or not\"."
+        }
+      ],
+      "culture": "Most apartments in Korea have a door lock with a number code, so few people carry a house key. That is why 비밀번호 is a word for your front door as much as for your computer. Look away when somebody types theirs."
+    },
+    {
+      "slug": "know-how-to",
+      "title": "Know how to do it",
+      "goal": "Say which skills you have, and which you never learned.",
+      "description": "Say what you know how to do in Korean with (으)ㄹ 줄 알아요 and 몰라요, and learn how it differs from (으)ㄹ 수 있어요, with audio, a dialogue and a test.",
+      "intro": "Can you cook? Can you fix a bike? English uses \"can\" for skills and for everything else that is possible. Korean has a special phrase for skills, things you once had to learn. It tells people that you know the way it's done.",
+      "sentence": {
+        "text": "김치찌개를 끓일 줄 알아요.",
+        "translation": "I know how to make kimchi stew.",
+        "parts": [
+          { "t": "김치찌개", "means": "kimchi stew" },
+          { "t": "를", "means": "marks what you make" },
+          { "t": "끓일", "means": "to make (stew)", "grammar": true, "note": "끓이다 + ㄹ → 끓일. Koreans usually say that they \"boil\" soups and stews, but 만들다, to make, is fine too." },
+          { "t": "줄", "means": "the way to", "grammar": true, "note": "A small word that only lives in this phrase. It needs a space before it." },
+          { "t": "알아요", "means": "I know", "grammar": true }
+        ]
+      },
+      "words": ["kkeurida", "jeotgarak", "sayonghada", "gochida", "gimchijjigae", "sutgarak", "setakgi", "keompyuteo"],
+      "grammar": {
+        "title": "I know how to …: (으)ㄹ 줄 알아요",
+        "body": [
+          "Put the verb in its ㄹ form, add 줄, then 알아요 for \"I know how to\" or 몰라요 for \"I don't know how to\". After a consonant it is 을 줄, and a stem that already ends in ㄹ stays as it is.",
+          "Compare it with (으)ㄹ 수 있어요. 줄 알아요 is about a skill you learned. 수 있어요 is about whether something is possible, now or at all. So you may say 운전할 줄 알아요, \"I know how to drive\", and still 오늘은 운전할 수 없어요, \"today I can't drive\", because your car has broken down.",
+          "For a skill, both are fine: 수영할 줄 알아요 and 수영할 수 있어요. For everything that needs no learning, like coming tomorrow, only 수 있어요 works."
+        ],
+        "pattern": "verb + (으)ㄹ 줄 알아요 / 몰라요",
+        "table": {
+          "head": ["Verb", "I know how to", "I don't know how to"],
+          "rows": [["하다", "할 줄 알아요", "할 줄 몰라요"], ["고치다", "고칠 줄 알아요", "고칠 줄 몰라요"], ["사용하다", "사용할 줄 알아요", "사용할 줄 몰라요"], ["읽다", "읽을 줄 알아요", "읽을 줄 몰라요"], ["만들다", "만들 줄 알아요", "만들 줄 몰라요"], ["걷다", "걸을 줄 알아요", "걸을 줄 몰라요"]]
+        },
+        "examples": [
+          { "text": "저는 젓가락을 사용할 줄 알아요.", "translation": "I know how to use chopsticks." },
+          { "text": "톰 씨는 세탁기를 사용할 줄 몰라요.", "translation": "Tom doesn't know how to use a washing machine." },
+          { "text": "불고기를 만들 줄 알아요?", "translation": "Do you know how to make bulgogi?" }
+        ],
+        "tip": "줄 알아요 lives in your head, 수 있어요 depends on the day.",
+        "check": {
+          "q": "You learned to drive years ago, but your car is broken today. What is still true?",
+          "options": ["운전할 줄 알아요", "운전할 줄 몰라요", "오늘 제 차를 운전할 수 있어요"],
+          "answer": 0,
+          "why": "You still have the skill, so 줄 알아요 is true. Only the possibility is gone today."
+        }
+      },
+      "fill": [
+        {
+          "text": "할머니는 컴퓨터를 고칠 __ 아세요.",
+          "translation": "My grandmother knows how to fix computers.",
+          "options": ["수", "줄", "것"],
+          "answer": 1,
+          "why": "아세요 is the respectful form of 알아요. \"Knowing how\" is always 줄 알다."
+        },
+        { "text": "내일 여섯 시에 올 __ 있어요?", "translation": "Can you come at six tomorrow?", "options": ["줄", "것", "수"], "answer": 2, "why": "Coming at six is no skill, only a possibility: 올 수 있어요." },
+        { "text": "저는 떡볶이를 __ 줄 알아요.", "translation": "I know how to make tteokbokki.", "options": ["만들을", "만들", "만든"], "answer": 1, "why": "만들다 already ends in ㄹ, so nothing is added." }
+      ],
+      "build": [
+        { "en": "I know how to fix a bike.", "tiles": ["자전거를", "고칠", "줄", "알아요."] },
+        {
+          "en": "Tom doesn't know how to use chopsticks.",
+          "tiles": ["톰 씨는", "젓가락을", "사용할", "줄", "몰라요."],
+          "also": [["젓가락을", "톰 씨는", "사용할", "줄", "몰라요."]]
+        },
+        { "en": "Do you know how to make kimchi stew and bulgogi?", "tiles": ["김치찌개하고", "불고기를", "만들", "줄", "알아요?"] }
+      ],
+      "grow": [
+        { "text": "고칠 줄 아세요.", "translation": "He knows how to fix it.", "note": "고치다 in its ㄹ form, then 줄. 아세요 is respectful, because this is about your father." },
+        { "text": "컴퓨터를 고칠 줄 아세요.", "translation": "He knows how to fix computers.", "note": "What gets fixed goes in front, with 를." },
+        { "text": "아버지는 컴퓨터를 고칠 줄 아세요.", "translation": "My father knows how to fix computers.", "note": "The person opens the sentence." },
+        {
+          "text": "아버지는 컴퓨터를 고칠 줄 아시지만 세탁기는 사용할 줄 모르세요.",
+          "translation": "My father knows how to fix computers, but he doesn't know how to use the washing machine.",
+          "note": "지만 joins the two halves. 는 on 세탁기 sets it against the computer."
+        }
+      ],
+      "mistakes": [
+        { "en": "I can meet you tomorrow.", "wrong": "내일 만날 줄 알아요.", "right": "내일 만날 수 있어요.", "why": "Meeting somebody isn't a skill you learn. Use 수 있어요 for what is possible." },
+        { "en": "I know how to read Korean.", "wrong": "한국어를 읽는 줄 알아요.", "right": "한국어를 읽을 줄 알아요.", "why": "A skill always takes the ㄹ form: 읽을 줄. With 는 the phrase means \"to believe that somebody is reading\"." }
+      ],
+      "dialogue": {
+        "scene": "Sora visits Minsu, who lives on his own now.",
+        "lines": [
+          { "who": "Sora", "text": "민수 씨, 요리할 줄 알아요?", "translation": "Minsu, do you know how to cook?" },
+          { "who": "Minsu", "text": "네, 우리 집 김치찌개는 정말 맛있어요.", "translation": "Yes, the kimchi stew in this house is really good." },
+          { "who": "Sora", "text": "와, 어떻게 끓여요?", "translation": "Wow, how do you make it?" },
+          { "who": "Minsu", "text": "간단해요. 먼저 어머니한테 전화해요. 그럼 어머니가 오셔서 끓이세요.", "translation": "It's simple. First I call my mother. Then she comes and makes it." },
+          { "who": "Sora", "text": "하하, 그럼 민수 씨는 끓일 줄 모르네요!", "translation": "Haha, so you don't know how to make it!" },
+          { "who": "Minsu", "text": "네, 하지만 라면은 정말 잘 끓여요.", "translation": "No, but I make really good ramyeon." },
+          { "who": "Sora", "text": "좋아요, 라면 먹읍시다. 숟가락하고 젓가락은 어디에 있어요?", "translation": "Fine, let's have ramyeon. Where are the spoons and chopsticks?" }
+        ],
+        "check": { "q": "Who makes the kimchi stew?", "options": ["Minsu", "Sora", "Minsu's mother"], "answer": 2, "why": "어머니가 오셔서 끓이세요: his mother comes and makes it. Minsu only makes the phone call." }
+      },
+      "test": [
+        {
+          "q": "You never learned to swim. What do you say?",
+          "options": ["수영할 줄 없어요", "수영할 수 몰라요", "수영할 줄 알아요", "수영할 줄 몰라요"],
+          "answer": 3,
+          "why": "줄 goes with 알다 and 모르다, and 수 goes with 있다 and 없다. Don't mix the pairs."
+        },
+        {
+          "q": "Which sentence can NOT use 줄 알아요?",
+          "options": ["I can play the guitar", "I can use chopsticks", "I can come on Friday"],
+          "answer": 2,
+          "why": "Coming on Friday is a possibility, not a skill, so it needs 수 있어요."
+        }
+      ],
+      "culture": "Korean chopsticks are usually made of metal and quite flat, so they feel slippery at first. Rice and soup are eaten with a spoon, and the bowl stays on the table. Chopsticks are for the side dishes."
+    },
+    {
+      "slug": "it-might",
+      "title": "It might be true",
+      "goal": "Say that something might happen, and what you do just in case.",
+      "description": "Say that something might happen in Korean with (으)ㄹ지도 몰라요 and explain a worry with (으)ㄹ까 봐, with examples, audio, a dialogue and a short story.",
+      "intro": "Sometimes you just can't be sure: it might snow, we might win, that story might be a lie. You already know 올지 몰라요 from two lessons ago, and one small 도 gives you \"might\". You also learn to say what you were afraid of, which is a reason Koreans give all the time.",
+      "sentence": {
+        "text": "오늘은 우리가 이길지도 몰라요.",
+        "translation": "We might win today.",
+        "parts": [
+          { "t": "오늘", "means": "today" },
+          { "t": "은", "means": "sets today apart", "note": "Maybe not yesterday, but today." },
+          { "t": "우리", "means": "we" },
+          { "t": "가", "means": "marks who wins" },
+          { "t": "이길", "means": "will win", "grammar": true, "note": "이기다 + ㄹ → 이길." },
+          { "t": "지도", "means": "even whether", "grammar": true, "note": "지 closes the small question, and 도 adds \"even\"." },
+          { "t": "몰라요", "means": "I don't know", "grammar": true, "note": "Together: \"I don't even know whether we'll win\". That is Korean for \"we might win\"." }
+        ]
+      },
+      "words": ["igida", "jida-lose", "hapgyeokada", "silsuhada", "hoksi", "geojinmal", "bimil", "gyeolgwa"],
+      "grammar": {
+        "title": "It might: (으)ㄹ지도 몰라요, and (으)ㄹ까 봐",
+        "body": [
+          "Put the word in its ㄹ form and add 지도 몰라요. It says that something is possible, but you wouldn't bet on it. (으)ㄹ 것 같아요, \"I think it will\", is surer than this.",
+          "If it may have happened already, add 을지도 to the past form: 합격했을지도 몰라요, \"they might have passed\". After a noun it is 일지도.",
+          "(으)ㄹ까 봐 names something you are afraid of: 늦을까 봐, \"for fear of being late\". What you feel or did about it comes after: 늦을까 봐 택시를 탔어요.",
+          "The part after (으)ㄹ까 봐 tells what you do, did or feel. It can't be an instruction or a suggestion to somebody else."
+        ],
+        "pattern": "word + (으)ㄹ지도 몰라요 · worry + (으)ㄹ까 봐 + what you do",
+        "table": {
+          "head": ["Word", "It might …", "Afraid that …"],
+          "rows": [
+            ["오다", "올지도 몰라요", "올까 봐"],
+            ["지다", "질지도 몰라요", "질까 봐"],
+            ["늦다", "늦을지도 몰라요", "늦을까 봐"],
+            ["알다", "알지도 몰라요", "알까 봐"],
+            ["듣다", "들을지도 몰라요", "들을까 봐"],
+            ["춥다", "추울지도 몰라요", "추울까 봐"],
+            ["비밀이다", "비밀일지도 몰라요", "비밀일까 봐"],
+            ["갔다 (past)", "갔을지도 몰라요", "갔을까 봐"]
+          ]
+        },
+        "examples": [
+          { "text": "그 소문은 거짓말일지도 몰라요.", "translation": "That rumor might be a lie." },
+          { "text": "준호 씨가 시험에 합격했을지도 몰라요.", "translation": "Junho might have passed the exam." },
+          { "text": "실수할까 봐 열심히 연습했어요.", "translation": "I was afraid of making a mistake, so I practiced hard." }
+        ],
+        "tip": "지도 몰라요 is a shrug, 까 봐 is a worried look.",
+        "check": {
+          "q": "How do you say \"It might snow tomorrow\"?",
+          "options": ["내일 눈이 올까 봐요", "내일 눈이 올지도 몰라요", "내일 눈이 온다고 했어요"],
+          "answer": 1,
+          "why": "(으)ㄹ지도 몰라요 leaves it open. 올까 봐요 would mean that you are afraid of it, and 온다고 했어요 means that somebody said so."
+        }
+      },
+      "fill": [
+        { "text": "내일은 추울__ 몰라요.", "translation": "It might be cold tomorrow.", "options": ["지도", "까 봐", "수도"], "answer": 0, "why": "In front of 몰라요 the ending is (으)ㄹ지도. 수 needs 있어요 after it." },
+        {
+          "text": "늦을__ 택시를 탔어요.",
+          "translation": "I was afraid I'd be late, so I took a taxi.",
+          "options": ["지도", "까 봐", "까요"],
+          "answer": 1,
+          "why": "Being late is the fear and the taxi is what you did about it: 늦을까 봐."
+        },
+        { "text": "그 이야기는 비밀__ 몰라요.", "translation": "That story might be a secret.", "options": ["일지도", "을지도", "할지도"], "answer": 0, "why": "비밀 is a noun, so you need 이다: 비밀일지도." }
+      ],
+      "build": [
+        { "en": "The result might be good.", "tiles": ["결과가", "좋을지도", "몰라요."] },
+        { "en": "I was afraid of being late, so I left early.", "tiles": ["늦을까", "봐", "일찍", "출발했어요."] },
+        { "en": "That story might be a lie.", "tiles": ["그", "이야기는", "거짓말일지도", "몰라요."] }
+      ],
+      "grow": [
+        { "text": "이길지도 몰라요.", "translation": "We might win.", "note": "The whole \"might\" sits at the end, so two words are enough." },
+        { "text": "우리가 이길지도 몰라요.", "translation": "We might win.", "note": "우리가 makes clear who." },
+        { "text": "열심히 연습하면 우리가 이길지도 몰라요.", "translation": "If we practice hard, we might win.", "note": "The condition with 면 comes first." },
+        { "text": "걱정하지 마세요. 열심히 연습하면 우리가 이길지도 몰라요.", "translation": "Don't worry. If we practice hard, we might win.", "note": "A short sentence in front makes it sound like a real person." }
+      ],
+      "mistakes": [
+        { "en": "Take an umbrella, it might rain.", "wrong": "비가 올까 봐 우산을 가져가세요.", "right": "비가 올지도 몰라요. 우산을 가져가세요.", "why": "An instruction can't follow (으)ㄹ까 봐. Say what might happen first, then give the advice." },
+        { "en": "Junho might have left.", "wrong": "준호 씨가 출발할지도 몰랐어요.", "right": "준호 씨가 출발했을지도 몰라요.", "why": "The leaving is in the past, not your doubt. So 출발하다 takes the past form and 몰라요 stays." }
+      ],
+      "dialogue": {
+        "scene": "The exam results are out today. Jimin meets Junho in front of a computer.",
+        "lines": [
+          { "who": "Jimin", "text": "준호 씨, 혹시 시험 결과 확인했어요?", "translation": "Junho, have you checked the exam results by any chance?" },
+          { "who": "Junho", "text": "아니요. 합격하지 못했을까 봐 아직 못 봤어요.", "translation": "No. I'm afraid I didn't pass, so I haven't been able to look yet." },
+          { "who": "Jimin", "text": "열심히 공부했지요? 합격했을지도 몰라요.", "translation": "You studied hard, didn't you? You might have passed." },
+          { "who": "Junho", "text": "하지만 영어 시험에서 실수를 많이 했어요.", "translation": "But I made a lot of mistakes in the English exam." },
+          { "who": "Jimin", "text": "그럼 제가 확인해 줄까요? 비밀번호가 뭐예요?", "translation": "Then shall I check for you? What's your password?" },
+          { "who": "Junho", "text": "비밀번호는 비밀이에요!", "translation": "My password is a secret!" },
+          { "who": "Jimin", "text": "하하, 알겠어요. 그럼 같이 봅시다. 하나, 둘, 셋!", "translation": "Haha, okay. Then let's look together. One, two, three!" },
+          { "who": "Junho", "text": "와, 합격했어요!", "translation": "Wow, I passed!" }
+        ],
+        "check": { "q": "Why hasn't Junho looked at the results?", "options": ["He forgot his password", "They aren't out yet", "He is afraid of bad news"], "answer": 2, "why": "합격하지 못했을까 봐 gives his fear: that he didn't pass." }
+      },
+      "story": {
+        "title": "The rumor at work",
+        "lines": [
+          { "text": "지난주에 회사에서 소문을 하나 들었어요.", "translation": "Last week I heard a rumor at work." },
+          { "text": "사장님이 회사를 파실지도 모른다고 했어요.", "translation": "People said the boss might sell the company." },
+          { "text": "우리는 일이 없어질까 봐 걱정했어요.", "translation": "We were afraid that our work would disappear." },
+          { "text": "유나 씨가 저한테 그 소문이 맞냐고 물었어요.", "translation": "Yuna asked me if the rumor was right." },
+          { "text": "저는 잘 모른다고 대답했어요.", "translation": "I answered that I didn't really know." },
+          { "text": "그래서 우리는 사장님께 소문을 말씀드리기로 했어요.", "translation": "So we decided to tell the boss about the rumor." },
+          { "text": "사장님은 이야기를 듣고 웃으셨어요.", "translation": "The boss listened to the story and laughed." },
+          { "text": "회사는 안 팔고 그냥 자전거를 판다고 하셨어요.", "translation": "The boss said it wasn't the company that was for sale, just a bicycle." },
+          { "text": "그 자전거는 지금 우리 집에 있어요.", "translation": "That bicycle is at my place now." }
+        ],
+        "check": { "q": "What was the boss really selling?", "options": ["A bicycle", "The company", "A car"], "answer": 0, "why": "회사는 안 팔고 그냥 자전거를 판다고 하셨어요: not the company, just a bicycle." }
+      },
+      "test": [
+        { "q": "What goes in the gap? 비가 __ 우산을 가져갔어요. (I was afraid it would rain.)", "options": ["올지도", "올까 봐", "오냐고", "올 줄"], "answer": 1, "why": "You were afraid of rain and did something about it, so it is 올까 봐." },
+        {
+          "q": "What does 준호 씨가 비밀을 알지도 몰라요 mean?",
+          "options": ["Junho doesn't know the secret", "Junho is afraid of the secret", "I don't know Junho's secret", "Junho might know the secret"],
+          "answer": 3,
+          "why": "알지도 몰라요 is 알다 with \"might\". The 몰라요 is part of the phrase and doesn't mean that Junho doesn't know."
+        }
+      ],
+      "culture": "Before a big exam, Koreans give sticky sweets such as 엿 and 찹쌀떡, so that you \"stick\" to the school you want. Many people don't eat seaweed soup that day, because it is slippery and you might slip and fail."
+    }
+  ]
+}

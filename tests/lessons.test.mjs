@@ -2,21 +2,100 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { buildExercise, checkpointTest, isRightOrder, lessonTest, practiceRound, wordExercise, writtenExercise } from "../src/lib/lessons/exercises.ts";
-import { bestLesson, lessonFor } from "../src/lib/lessons/links.ts";
-import { lessonResults, passMark } from "../src/lib/lessons/results.ts";
+import { bestLesson, lessonFor, nextLesson } from "../src/lib/lessons/links.ts";
+import { checkpointPassed, lessonResults, passMark } from "../src/lib/lessons/results.ts";
 import { sameAnswer } from "../src/lib/utils.ts";
-import { lessonProblems } from "../scripts/lessons-lib.mjs";
+import { fileURLToPath } from "node:url";
+import { joinLetters } from "../src/lib/hangul.ts";
+import { fillExercise, mistakeExercise, soundRound } from "../src/lib/lessons/exercises.ts";
+import { added, wordGroups } from "../src/lib/lessons/parts.ts";
+import { lessonProblems, readLessons, readUnits, unitProblems } from "../scripts/lessons-lib.mjs";
 
 const read = (lang, file) => JSON.parse(readFileSync(new URL(`../content/${lang}/${file}.json`, import.meta.url), "utf8"));
 const LANGS = ["ko", "ja", "zh", "es", "de"];
 const data = Object.fromEntries(
   LANGS.map((lang) => {
     const cards = read(lang, "cards").map((c) => ({ ...c, id: c.key }));
-    return [lang, { cards, byKey: new Map(cards.map((c) => [c.key, c])), lessons: read(lang, "lessons") }];
+    return [lang, { cards, byKey: new Map(cards.map((c) => [c.key, c])), lessons: readLessons(fileURLToPath(new URL(`../content/${lang}`, import.meta.url))) }];
   }),
 );
 
-test("every language has ten complete lessons", () => {
+const UNITS = readUnits(fileURLToPath(new URL("../content/ko", import.meta.url)));
+
+test("Korean has 100 lessons in 20 units, in the order the site imports them", () => {
+  assert.deepEqual(unitProblems(UNITS), []);
+  assert.equal(UNITS.length, 20);
+  const code = readFileSync(new URL("../src/lib/lessons/korean.ts", import.meta.url), "utf8");
+  assert.deepEqual([...code.matchAll(/\/\d\d-([a-z0-9-]+)\.json/g)].map((m) => m[1]), UNITS.map((u) => u.slug));
+});
+
+test("the ten lessons Korean started with are still there, so nobody loses a result", () => {
+  const slugs = data.ko.lessons.map((l) => l.slug);
+  for (const s of ["say-hello", "introduce-yourself", "what-is-this", "order-food-and-drink", "numbers-and-prices", "family-and-people", "daily-verbs", "where-is-it", "days-and-time", "likes-and-wishes"]) assert.ok(slugs.includes(s), s);
+});
+
+test("a checkpoint passed in the first ten Korean lessons still shows as passed", () => {
+  const pass = (mode) => lessonResults([{ mode, total: 10, correct: 9 }]);
+  const passed = (results) => UNITS.filter((u) => checkpointPassed(results, { id: u.slug, oldCheckpoint: u.oldCheckpoint })).map((u) => u.slug);
+  assert.deepEqual(passed(pass("checkpoint:1")), ["first-words"]);
+  assert.deepEqual(passed(pass("checkpoint:2")), ["first-verbs"]);
+  assert.deepEqual(passed(pass("checkpoint:describe")), ["describe"]);
+  assert.deepEqual(passed(lessonResults([{ mode: "checkpoint:1", total: 10, correct: 5 }])), []);
+  // Short courses still count their checkpoints.
+  assert.ok(checkpointPassed(pass("checkpoint:2"), { id: 2 }));
+});
+
+test("the next lesson follows what was passed, and nobody is sent back to the first letters", () => {
+  const lessons = data.ko.lessons;
+  const next = (...slugs) => nextLesson(lessons, (l) => slugs.includes(l.slug))?.slug;
+  const old = ["say-hello", "introduce-yourself", "what-is-this", "order-food-and-drink", "numbers-and-prices", "family-and-people", "daily-verbs", "where-is-it", "days-and-time", "likes-and-wishes"];
+  assert.equal(next(), "hangul-first-letters");
+  assert.equal(next("hangul-first-letters"), "hangul-g-d-r-b");
+  assert.equal(next("say-hello"), "introduce-yourself");
+  assert.equal(next(...old), "this-that-over-there"); // the first lesson that is new to them
+  assert.equal(next(lessons.at(-1).slug), "hangul-first-letters"); // nothing after it: what is left
+  assert.equal(next(...lessons.map((l) => l.slug)), undefined);
+});
+
+test("letters join into blocks, and a consonant before a vowel starts the next one", () => {
+  assert.equal(joinLetters([..."ㄴㅏㅁㅜ"]), "나무");
+  assert.equal(joinLetters([..."ㅇㅏㄴㄴㅕㅇ"]), "안녕");
+  assert.equal(joinLetters([..."ㅅㅜㅂㅏㄱ"]), "수박");
+  assert.equal(joinLetters(["ㄴ", "ㅏ", "ㅁ"]), "남");
+  assert.equal(joinLetters(["ㅏ"]), "ㅏ");
+});
+
+test("the pieces of a sentence are grouped by its written words", () => {
+  const parts = ["저", "는", "학생", "이에요"].map((t) => ({ t, means: "" }));
+  assert.deepEqual(wordGroups("저는 학생이에요.", parts), [[0, 1], [2, 3]]);
+  assert.deepEqual(added("저는 학생이에요.", "학생이에요."), [{ word: "저는", fresh: true }, { word: "학생이에요.", fresh: false }]);
+  assert.ok(added("저는 학생이에요.", undefined).every((w) => !w.fresh));
+});
+
+test("every key sentence splits into its written words", () => {
+  for (const l of data.ko.lessons.filter((x) => x.sentence)) {
+    const { text, parts } = l.sentence;
+    // A piece can be two words that belong together: 마크 씨.
+    const inside = parts.reduce((n, p) => n + p.t.trim().split(/\s+/).length - 1, 0);
+    assert.equal(wordGroups(text, parts).length, text.split(/\s+/).length - inside, l.slug);
+  }
+});
+
+test("gaps, mistakes and sounds keep their right answer, and blocks that sound alike never meet", () => {
+  for (let i = 0; i < 30; i++) {
+    const f = fillExercise({ text: "저__ 학생이에요.", translation: "", options: ["은", "는", "가"], answer: 1, why: "" }, "x");
+    assert.equal(f.options[f.answer].text, "는");
+    const m = mistakeExercise({ en: "", wrong: "a", right: "b", why: "" }, "x");
+    assert.equal(m.options[m.answer].text, "b");
+    for (const s of soundRound(["애", "에", "개", "게", "왜", "웨", "외", "나"])) {
+      assert.equal(s.options[s.answer].text, s.text);
+      const shown = s.options.map((o) => o.text).join("");
+      assert.ok(!/애.*에|에.*애|개.*게|게.*개|[왜웨외].*[왜웨외]/.test(shown), shown);
+    }
+  }
+});
+
+test("every language has complete lessons", () => {
   for (const lang of LANGS) assert.deepEqual(lessonProblems(lang, data[lang].lessons, data[lang].cards), [], lang);
 });
 
@@ -52,7 +131,8 @@ test("every lesson gives a full test with one right answer per question", () => 
 
 test("a checkpoint has ten questions", () => {
   for (const lang of LANGS) {
-    for (const part of [data[lang].lessons.slice(0, 5), data[lang].lessons.slice(5)]) {
+    const all = data[lang].lessons;
+    for (const part of all.flatMap((_, i) => (i % 5 ? [] : [all.slice(i, i + 5)]))) {
       const cards = part.flatMap((l) => l.words).map((k) => data[lang].byKey.get(k));
       assert.equal(checkpointTest(part, cards).length, 10, lang);
     }

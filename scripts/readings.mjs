@@ -7,6 +7,7 @@ import path from "node:path";
 import { romanizeKorean } from "../src/lib/hangul.ts";
 import { isHan, splitPinyin, toneOf } from "../src/lib/chinese.ts";
 import { furigana, kanaSound, kanaToRomaji, plainReading } from "../src/lib/japanese.ts";
+import { readLessons } from "./lessons-lib.mjs";
 import { textsWithReadings } from "./readings-lib.mjs";
 import { scriptRuns } from "../src/lib/readings.ts";
 
@@ -19,7 +20,7 @@ const FIXES = {
 
 const require = createRequire(import.meta.url);
 const TEST = process.argv.includes("--test");
-const read = (lang, file) => (existsSync(`content/${lang}/${file}.json`) ? JSON.parse(readFileSync(`content/${lang}/${file}.json`, "utf8")) : []);
+const read = (lang, file) => file === "lessons" ? readLessons(`content/${lang}`) : (existsSync(`content/${lang}/${file}.json`) ? JSON.parse(readFileSync(`content/${lang}/${file}.json`, "utf8")) : []);
 const plain = (s) => s.toLowerCase().replace(/[^\p{L}\p{M}]/gu, "").normalize("NFC");
 const halves = (cards) => {
   const all = cards.filter((c) => c.example && c.example_romanization);

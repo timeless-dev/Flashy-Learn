@@ -1,0 +1,530 @@
+{
+  "slug": "getting-around",
+  "title": "Get around and get help",
+  "goal": "Find your way, ask for help and say what you can do.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "directions",
+      "title": "Left, right, straight on: find your way",
+      "goal": "Follow and give simple directions, and say how you travel.",
+      "description": "Ask for and give directions in Korean: left, right, straight on and which exit. Learn 로 and 으로 for the way you go and the bus you take, with audio.",
+      "intro": "You come out of a subway station and have no idea where to go. Three words get you surprisingly far: left, right and straight. The ending 로 or 으로 turns them into directions, and the same ending says that you go by bus or by train.",
+      "sentence": {
+        "text": "은행에서 오른쪽으로 가세요.",
+        "translation": "At the bank, go right.",
+        "parts": [
+          { "t": "은행", "means": "bank" },
+          { "t": "에서", "means": "at, from", "note": "You turn at the bank, or from the bank." },
+          { "t": "오른쪽", "means": "right (side)" },
+          { "t": "으로", "means": "to, towards", "grammar": true, "note": "It shows the direction you move in. 으로, because 오른쪽 ends in a consonant." },
+          { "t": "가세요", "means": "please go", "note": "You know it from 안녕히 가세요, \"go in peace\". It is also how you tell people the way." }
+        ]
+      },
+      "words": ["oenjjok", "oreunjjok", "jjuk", "tada-ride", "gil-road", "chulgu", "jihacheollyeok", "eunhaeng"],
+      "grammar": {
+        "title": "로 and 으로: which way, and by what",
+        "body": [
+          "로 or 으로 after a word shows which way you go: 왼쪽으로 가세요, go left. Use 로 after a vowel, and 으로 after a consonant. There is one exception: after ㄹ you also use 로, as in 지하철로.",
+          "The same ending says what you use. 버스로 가요 is \"I go by bus\", and 볼펜으로 is \"with a pen\".",
+          "You know another word for \"to\": 에. 에 names the place where you arrive, 으로 the way you head. 왼쪽 is a direction, so it takes 으로. 쭉, straight on, needs no ending at all: 쭉 가세요.",
+          "타다, to ride or take, works like other verbs with a thing: 버스를 타요, I take the bus."
+        ],
+        "pattern": "direction or tool + 로 (after a vowel or ㄹ) / 으로 (after other consonants)",
+        "table": {
+          "head": ["The word ends in …", "With 로 / 으로", "Meaning"],
+          "rows": [
+            ["a vowel: 버스", "버스로", "by bus"],
+            ["a vowel: 어디", "어디로", "which way"],
+            ["a vowel: 출구", "출구로", "to the exit"],
+            ["ㄹ: 지하철", "지하철로", "by subway"],
+            ["ㄹ: 길", "이 길로", "along this road"],
+            ["other: 왼쪽", "왼쪽으로", "to the left"],
+            ["other: 볼펜", "볼펜으로", "with a pen"]
+          ]
+        },
+        "examples": [
+          { "text": "왼쪽으로 가세요.", "translation": "Go left." },
+          { "text": "저는 회사에 버스로 가요.", "translation": "I go to the office by bus." },
+          { "text": "이 길로 쭉 가세요.", "translation": "Go straight along this road." }
+        ],
+        "tip": "ㄹ and 로 are friends: they share the same letter. So 지하철 slides straight into 로 and needs no 으.",
+        "check": { "q": "How do you say \"by train\"?", "options": ["기차으로", "기차로", "기차에"], "answer": 1, "why": "기차 ends in a vowel, so 로 follows directly." }
+      },
+      "fill": [
+        { "text": "은행 앞에서 왼쪽__ 가세요.", "translation": "Go left in front of the bank.", "options": ["로", "에서", "으로"], "answer": 2, "why": "왼쪽 ends in the consonant ㄱ, so the direction takes 으로." },
+        { "text": "저는 지하철__ 학교에 가요.", "translation": "I go to school by subway.", "options": ["로", "으로", "에"], "answer": 0, "why": "지하철 ends in ㄹ, and after ㄹ you use 로 without 으." },
+        { "text": "저는 매일 버스__ 타요.", "translation": "I take the bus every day.", "options": ["로", "를", "을"], "answer": 1, "why": "With 타다 the bus is the thing you take, so it gets 를. 로 goes with 가다: 버스로 가요." }
+      ],
+      "build": [
+        { "en": "Turn right at the bank.", "tiles": ["은행에서", "오른쪽으로", "가세요."] },
+        {
+          "en": "Go straight along this road.",
+          "tiles": ["이", "길로", "쭉", "가세요."],
+          "also": [["쭉", "이", "길로", "가세요."]]
+        },
+        {
+          "en": "Is there a bank next to the subway station?",
+          "tiles": ["지하철역", "옆에", "은행이", "있어요?"],
+          "also": [["은행이", "지하철역", "옆에", "있어요?"]]
+        }
+      ],
+      "grow": [
+        { "text": "가세요.", "translation": "Please go.", "note": "The verb is the heart of every direction." },
+        { "text": "왼쪽으로 가세요.", "translation": "Go left.", "note": "The direction goes in front of the verb, with 으로." },
+        { "text": "은행에서 왼쪽으로 가세요.", "translation": "Turn left at the bank.", "note": "The place where you turn comes first." },
+        { "text": "이 길로 쭉 가세요. 은행에서 왼쪽으로 가세요.", "translation": "Go straight along this road. Turn left at the bank.", "note": "Two short sentences in the order you walk. That is all good directions need." }
+      ],
+      "mistakes": [
+        { "en": "Go left.", "wrong": "왼쪽에 가세요.", "right": "왼쪽으로 가세요.", "why": "에 is for a place where you arrive. Left is a direction, so it takes 으로." },
+        { "en": "I go by subway.", "wrong": "지하철으로 가요.", "right": "지하철로 가요.", "why": "ㄹ is the one consonant that takes 로 without 으." }
+      ],
+      "dialogue": {
+        "scene": "Tom is looking for the café where Sora is waiting. They are on the phone.",
+        "lines": [
+          { "who": "Tom", "text": "소라 씨, 저는 지금 지하철역에 있어요. 어디로 가요?", "translation": "Sora, I'm at the subway station now. Which way do I go?" },
+          { "who": "Sora", "text": "삼 번 출구로 가세요. 앞에 은행이 있어요.", "translation": "Go to exit number three. There's a bank in front of it." },
+          { "who": "Tom", "text": "네, 은행이 있어요. 아주 커요.", "translation": "Yes, there's a bank. It's very big." },
+          { "who": "Sora", "text": "은행에서 왼쪽으로 가세요. 그 길로 쭉 가세요.", "translation": "Turn left at the bank. Go straight along that road." },
+          { "who": "Tom", "text": "오른쪽에 작은 카페가 있어요.", "translation": "There's a small café on the right." },
+          { "who": "Sora", "text": "네, 그 카페예요! 저는 카페 안에 있어요.", "translation": "Yes, that's the café! I'm inside." },
+          { "who": "Tom", "text": "저도 카페 안에 있어요. 소라 씨 뒤에 있어요!", "translation": "I'm inside the café too. I'm behind you!" }
+        ],
+        "check": { "q": "What does Tom do at the bank?", "options": ["Turn right", "Turn left", "Wait for Sora"], "answer": 1, "why": "Sora says 은행에서 왼쪽으로 가세요, turn left at the bank." }
+      },
+      "test": [
+        { "q": "What does 어디로 가요? ask?", "options": ["When you go", "Who you go with", "Which way to go"], "answer": 2, "why": "어디 is where, and 로 adds the direction." },
+        { "q": "Someone tells you 쭉 가세요. What do you do?", "options": ["Keep going straight", "Turn around", "Take the exit"], "answer": 0, "why": "쭉 is straight ahead, all the way." }
+      ],
+      "culture": "Subway exits in Korea have numbers, and big stations have more than ten. People use them for everything: friends meet at \"exit 10\", and shops print the exit number next to their address. Look for the yellow signs before you go up the stairs."
+    },
+    {
+      "slug": "polite-instructions",
+      "title": "Please sit, please don't: polite requests",
+      "goal": "Ask people politely to do something, or not to do it.",
+      "description": "Say please sit down, please come in and please don't in Korean. Learn 세요, 으세요 and 지 마세요 with a table of verbs, audio, a dialogue and a quick quiz.",
+      "intro": "You already know 가세요, 안녕히 계세요 and 맛있게 드세요. They all end in 세요, and that ending works with nearly every verb. With it you can welcome a guest, and with its partner 지 마세요 you can stop somebody in a friendly way.",
+      "sentence": {
+        "text": "여기에 앉으세요.",
+        "translation": "Please sit here.",
+        "parts": [
+          { "t": "여기", "means": "here" },
+          { "t": "에", "means": "at, on" },
+          { "t": "앉", "means": "sit", "note": "From 앉다, to sit." },
+          { "t": "으세요", "means": "please", "grammar": true, "note": "It asks someone politely to do it. After a vowel it is only 세요." }
+        ]
+      },
+      "words": ["anda-sit", "deureooda", "yeolda", "datda", "kyeoda", "kkeuda", "changmun", "cheoncheonhi"],
+      "grammar": {
+        "title": "Please do, please don't",
+        "body": [
+          "To ask someone politely to do something, take off 다 and add 세요 after a vowel or 으세요 after a consonant: 켜다 becomes 켜세요, 앉다 becomes 앉으세요. There is no extra word for \"please\". The ending is polite by itself.",
+          "The shape changers change here too. ㄹ drops out: 열다 becomes 여세요. The ㄷ of 걷다 and 듣다 turns into ㄹ: 걸으세요, 들으세요.",
+          "To ask someone not to do something, add 지 마세요: 앉지 마세요, please don't sit. This one is easy, because the verb never changes in front of 지.",
+          "For eating and drinking, use 드세요 as in 맛있게 드세요. 먹으세요 sounds rough to someone you should respect."
+        ],
+        "pattern": "verb + 세요 / 으세요 (please do), verb + 지 마세요 (please don't)",
+        "table": {
+          "head": ["Verb", "Please do", "Please don't"],
+          "rows": [
+            ["들어오다", "들어오세요", "들어오지 마세요"],
+            ["켜다", "켜세요", "켜지 마세요"],
+            ["끄다", "끄세요", "끄지 마세요"],
+            ["앉다", "앉으세요", "앉지 마세요"],
+            ["닫다", "닫으세요", "닫지 마세요"],
+            ["열다 (ㄹ drops)", "여세요", "열지 마세요"],
+            ["만들다 (ㄹ drops)", "만드세요", "만들지 마세요"],
+            ["걷다 (ㄷ → ㄹ)", "걸으세요", "걷지 마세요"]
+          ]
+        },
+        "examples": [
+          { "text": "창문을 닫으세요.", "translation": "Please close the window." },
+          { "text": "천천히 말하세요.", "translation": "Please speak slowly." },
+          { "text": "라디오를 켜지 마세요.", "translation": "Please don't turn on the radio." }
+        ],
+        "tip": "세요 opens the door, 지 마세요 closes it. The m in 마세요 is like a hand held up: mmm, no.",
+        "check": { "q": "How do you say \"Please close the door\"?", "options": ["문을 닫세요", "문을 닫으세요", "문을 달으세요"], "answer": 1, "why": "닫다 ends in a consonant, so it takes 으세요. Its ㄷ never changes, unlike the ㄷ of 걷다." }
+      },
+      "fill": [
+        { "text": "더워요. 창문을 __.", "translation": "It's hot. Please open the window.", "options": ["열으세요", "여세요", "열세요"], "answer": 1, "why": "The ㄹ of 열다 drops out, and 세요 follows the vowel: 여세요." },
+        { "text": "문을 열지 __.", "translation": "Please don't open the door.", "options": ["아니에요", "없어요", "마세요"], "answer": 2, "why": "지 마세요 is the pair that says \"please don't\"." },
+        {
+          "text": "안녕하세요, 유나 씨. __.",
+          "translation": "Hello, Yuna. Please come in.",
+          "options": ["들어오세요", "들어오으세요", "들어와세요"],
+          "answer": 0,
+          "why": "들어오다 ends in a vowel before 다, so 세요 is added and nothing else changes."
+        }
+      ],
+      "build": [
+        { "en": "Please sit on this chair.", "tiles": ["이", "의자에", "앉으세요."] },
+        {
+          "en": "Please don't open the window now.",
+          "tiles": ["지금", "창문을", "열지", "마세요."],
+          "also": [["창문을", "지금", "열지", "마세요."]]
+        },
+        {
+          "en": "It's cold. Please close the door.",
+          "tiles": ["추워요.", "문을", "닫으세요."],
+          "also": [["문을", "닫으세요.", "추워요."]]
+        }
+      ],
+      "grow": [
+        { "text": "앉으세요.", "translation": "Please sit down.", "note": "One verb with 으세요 is a full, polite sentence." },
+        { "text": "여기에 앉으세요.", "translation": "Please sit here.", "note": "The place goes in front of the verb." },
+        { "text": "들어오세요. 여기에 앉으세요.", "translation": "Please come in. Please sit here.", "note": "This is how you welcome a guest, one step after the other." },
+        { "text": "들어오세요. 여기에 앉으세요. 그 의자에는 앉지 마세요.", "translation": "Please come in. Please sit here. Please don't sit on that chair.", "note": "지 마세요 says what not to do. 에는 sets that chair apart from the others." }
+      ],
+      "mistakes": [
+        { "en": "Please open the door.", "wrong": "문을 열으세요.", "right": "문을 여세요.", "why": "ㄹ drops out here, so there is no consonant left and no need for 으. You will hear Koreans say 열으세요 too, but it isn't correct." },
+        { "en": "Please don't go.", "wrong": "안 가세요.", "right": "가지 마세요.", "why": "안 only says that someone doesn't do something. To ask them not to, you need 지 마세요." }
+      ],
+      "dialogue": {
+        "scene": "Mark visits Minsu at home for the first time. One chair is special.",
+        "lines": [
+          { "who": "Minsu", "text": "마크 씨, 들어오세요! 여기에 앉으세요.", "translation": "Mark, come in! Sit here, please." },
+          { "who": "Mark", "text": "감사합니다. 아, 이 의자가 더 편해요.", "translation": "Thank you. Oh, this chair is more comfortable." },
+          { "who": "Minsu", "text": "그 의자에는 앉지 마세요! 고양이 의자예요.", "translation": "Please don't sit on that chair! It's the cat's chair." },
+          { "who": "Mark", "text": "네, 알겠습니다. 방이 더워요. 창문을 열고 싶어요.", "translation": "Okay, I see. The room is hot. I'd like to open the window." },
+          { "who": "Minsu", "text": "창문은 열지 마세요. 고양이는 추워요.", "translation": "Please don't open the window. The cat is cold." },
+          { "who": "Mark", "text": "여기는 민수 씨 집이에요? 고양이 집이에요?", "translation": "Is this your home, Minsu? Or the cat's home?" },
+          { "who": "Minsu", "text": "음… 고양이 집이에요.", "translation": "Um… It's the cat's home." }
+        ],
+        "check": { "q": "Why should the window stay closed?", "options": ["It is raining", "Mark is cold", "The cat is cold"], "answer": 2, "why": "Minsu says 고양이는 추워요. Mark is the one who feels hot." }
+      },
+      "test": [
+        {
+          "q": "A sign on a door says 들어오지 마세요. What does it tell you?",
+          "options": ["Come in slowly", "Keep out", "Close the door", "Turn off the light"],
+          "answer": 1,
+          "why": "들어오다 is to come in, and 지 마세요 asks you not to do it."
+        },
+        { "q": "How do you say \"Please listen\"?", "options": ["들으세요", "듣으세요", "들세요"], "answer": 0, "why": "The ㄷ of 듣다 turns into ㄹ before 으세요: 들으세요." }
+      ],
+      "culture": "A guest who hears 들어오세요 in a Korean home takes off their shoes first. The small lower area behind the front door, 현관, is where they stay. The floor is heated from below in winter, and people sit and even sleep on it, so it has to be clean."
+    },
+    {
+      "slug": "ask-for-help",
+      "title": "Can you help me? Ask for a favour",
+      "goal": "Ask someone to do something for you, and offer to help.",
+      "description": "Ask for help in Korean: please help me, please say it again, please send it. Learn 아/어 주세요 for favours and 줄게요 for offers, with audio and practice.",
+      "intro": "You order a coffee with 커피 주세요. The same 주세요 can ask for much more than coffee: put a verb in front, and you ask someone to help, wait or say it again. Then you turn it around and offer to do something yourself.",
+      "sentence": {
+        "text": "주소를 문자로 보내 주세요.",
+        "translation": "Please send me the address by text message.",
+        "parts": [
+          { "t": "주소", "means": "address" },
+          { "t": "를", "means": "marks what is sent" },
+          { "t": "문자", "means": "text message" },
+          { "t": "로", "means": "by, with", "note": "The 로 from the directions lesson. Here it names the tool." },
+          { "t": "보내", "means": "send", "grammar": true, "note": "보내다 in its 아요/어요 form, 보내요, without 요." },
+          { "t": "주세요", "means": "please do it for me", "grammar": true, "note": "From 주다, to give. You ask someone to \"give\" you the action." }
+        ]
+      },
+      "words": ["dowajuda", "bonaeda", "jamkkan", "dasi", "billida", "gareuchida", "munja-text", "juso"],
+      "grammar": {
+        "title": "보내 주세요: do it for me, please",
+        "body": [
+          "Take the verb in its 아요/어요 form and drop 요. Then add 주세요: 읽어요 becomes 읽어 주세요, please read it for me. You ask the person to give you the action, just like a coffee.",
+          "How is that different from 읽으세요? 세요 tells someone politely what to do. 주세요 asks for a favour, so it is softer. When the action helps you, choose 주세요.",
+          "To offer something, use 줄게요: 읽어 줄게요, I'll read it for you. With other verbs you can use ㄹ게요 or 을게요 for a promise: 기다릴게요, I'll wait. It is only for what you yourself will do. For people you must show respect to, a later lesson has a politer form.",
+          "Two of these pairs have grown into one word: 도와주다, to help, and 빌려주다, to lend. So write 도와주세요 and 빌려주세요 without a space."
+        ],
+        "pattern": "아요/어요 form without 요 + 주세요 (please do it) / 줄게요 (I'll do it for you)",
+        "table": {
+          "head": ["Verb", "Please … for me", "I'll … for you"],
+          "rows": [
+            ["보내다", "보내 주세요", "보내 줄게요"],
+            ["읽다", "읽어 주세요", "읽어 줄게요"],
+            ["만들다", "만들어 주세요", "만들어 줄게요"],
+            ["가르치다", "가르쳐 주세요", "가르쳐 줄게요"],
+            ["요리하다", "요리해 주세요", "요리해 줄게요"],
+            ["부르다", "불러 주세요", "불러 줄게요"],
+            ["빌리다", "빌려주세요", "빌려줄게요"],
+            ["도와주다", "도와주세요", "도와줄게요"]
+          ]
+        },
+        "examples": [
+          { "text": "다시 말해 주세요.", "translation": "Please say it again." },
+          { "text": "잠깐 기다려 주세요.", "translation": "Please wait a moment." },
+          { "text": "제가 도와줄게요.", "translation": "I'll help you." }
+        ],
+        "tip": "주다 is to give. 주세요: give me your help. 줄게요: I give you mine.",
+        "check": { "q": "How do you say \"Please teach me Korean\"?", "options": ["한국어를 가르치 주세요", "한국어를 가르쳐요 주세요", "한국어를 가르쳐 주세요"], "answer": 2, "why": "가르치다 becomes 가르쳐요. Drop 요 and add 주세요." }
+      },
+      "fill": [
+        { "text": "사진을 __ 주세요.", "translation": "Please send me the photo.", "options": ["보내", "보내고", "보내요"], "answer": 0, "why": "Before 주세요 comes the 아요/어요 form without 요: 보내." },
+        {
+          "text": "제가 창문을 열어 __.",
+          "translation": "I'll open the window for you.",
+          "options": ["주세요", "줄게요", "줬어요"],
+          "answer": 1,
+          "why": "You offer to do it yourself, so it is 줄게요. 줬어요 would say that you already did it."
+        },
+        { "text": "__ 기다려 주세요.", "translation": "Please wait a moment.", "options": ["다시", "자주", "잠깐"], "answer": 2, "why": "잠깐 is a short moment. 다시 would ask the person to wait again." }
+      ],
+      "build": [
+        {
+          "en": "Please say it again slowly.",
+          "tiles": ["다시", "천천히", "말해", "주세요."],
+          "also": [["천천히", "다시", "말해", "주세요."]]
+        },
+        {
+          "en": "Please send me your phone number by text.",
+          "tiles": ["전화번호를", "문자로", "보내", "주세요."],
+          "also": [["문자로", "전화번호를", "보내", "주세요."]]
+        },
+        { "en": "Excuse me, please lend me a pen.", "tiles": ["저기요,", "볼펜", "하나", "빌려주세요."] }
+      ],
+      "grow": [
+        { "text": "보내 주세요.", "translation": "Please send it to me.", "note": "The verb and 주세요. \"To me\" is already inside 주세요." },
+        { "text": "주소를 보내 주세요.", "translation": "Please send me the address.", "note": "What you need goes in front, with 를." },
+        { "text": "주소를 문자로 보내 주세요.", "translation": "Please send me the address by text message.", "note": "문자로 says how. It goes right before the verb." },
+        {
+          "text": "미안합니다. 주소를 문자로 다시 보내 주세요.",
+          "translation": "I'm sorry. Please send me the address by text message again.",
+          "note": "다시 is about the sending, so it stands next to 보내. A small sorry makes the favour easier to ask."
+        }
+      ],
+      "mistakes": [
+        { "en": "Please send it to me.", "wrong": "보내요 주세요.", "right": "보내 주세요.", "why": "요 closes a sentence. Drop it, so that 주세요 can close the sentence instead." },
+        { "en": "Minsu will help.", "wrong": "민수 씨가 도와줄게요.", "right": "민수 씨가 도와줄 거예요.", "why": "ㄹ게요 is your own promise. For what other people will do, use ㄹ 거예요." }
+      ],
+      "dialogue": {
+        "scene": "Mark has a book open in the library. Jimin sits down at the same table.",
+        "lines": [
+          { "who": "Mark", "text": "지민 씨, 잠깐 도와주세요.", "translation": "Jimin, please help me for a moment." },
+          { "who": "Jimin", "text": "네, 도와줄게요. 뭐예요?", "translation": "Sure, I'll help you. What is it?" },
+          { "who": "Mark", "text": "한국어 책이에요. 여기를 읽어 주세요.", "translation": "It's a Korean book. Please read this part." },
+          { "who": "Jimin", "text": "“토끼가 의자에 앉아요.” 이 책은 쉬워요!", "translation": "\"The rabbit sits on the chair.\" This book is easy!" },
+          { "who": "Mark", "text": "저는 어려워요. 천천히 다시 읽어 주세요.", "translation": "It's hard for me. Please read it again slowly." },
+          { "who": "Jimin", "text": "토끼가… 의자에… 앉아요. 마크 씨, 이거는 아이들 책이에요!", "translation": "The rabbit… sits… on the chair. Mark, this is a children's book!" },
+          { "who": "Mark", "text": "네, 도서관에서 제일 쉬운 책을 골랐어요.", "translation": "Yes, I chose the easiest book in the library." }
+        ],
+        "check": { "q": "What does Mark want Jimin to do?", "options": ["Lend Mark a book", "Read to Mark", "Write to Mark"], "answer": 1, "why": "Mark says 읽어 주세요 twice, please read it for me." }
+      },
+      "test": [
+        { "q": "Your friend is carrying three big bags. What do you say?", "options": ["도와주세요", "도와줬어요", "도와줄게요"], "answer": 2, "why": "You offer your help, so it is 줄게요. 도와주세요 would ask your friend to help you." },
+        { "q": "Which one asks for a favour: \"Please open the door for me\"?", "options": ["문을 열어 주세요", "문을 열 주세요", "문을 여 주세요"], "answer": 0, "why": "열다 becomes 열어요. Drop 요 and add 주세요." }
+      ],
+      "culture": "Korean addresses go from big to small: city, district, street, building number, and the flat at the end. Street names are quite new in them. They became the only official system in 2014, so older people often still explain a place by the name of the neighbourhood and a well-known building."
+    },
+    {
+      "slug": "can-and-cannot",
+      "title": "Can you swim? Say what you can do",
+      "goal": "Say what you can and can't do, and ask others about it.",
+      "description": "Say I can and I can't in Korean with 수 있어요 and 수 없어요: ride a bicycle, drive, speak English and play the piano. With audio, examples and practice.",
+      "intro": "\"Can you drive?\" \"Can you come on Saturday?\" English uses one little word for skills and for plans, and so does Korean. The Korean way of saying \"I can\" is lovely when you take it apart: there is a way to do it.",
+      "sentence": {
+        "text": "저는 자전거를 탈 수 있어요.",
+        "translation": "I can ride a bicycle.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "자전거", "means": "bicycle" },
+          { "t": "를", "means": "marks what you ride" },
+          { "t": "탈", "means": "to ride", "grammar": true, "note": "타다 with ㄹ added: 타 + ㄹ → 탈." },
+          { "t": "수", "means": "a way", "grammar": true, "note": "It means a way or a chance to do something. It never stands without a verb in front." },
+          { "t": "있어요", "means": "there is", "grammar": true, "note": "So the whole phrase says: there is a way to ride. With 없어요 there is no way: I can't." }
+        ]
+      },
+      "words": ["unjeonhada", "jajeongeo", "chida-play", "geurida", "geurim", "yeongeo", "teniseu", "honja"],
+      "grammar": {
+        "title": "There is a way: ㄹ 수 있어요",
+        "body": [
+          "Add ㄹ to the verb after a vowel, or 을 after a consonant. Then say 수 있어요 for \"can\" and 수 없어요 for \"can't\": 갈 수 있어요, I can go. 읽을 수 없어요, I can't read it.",
+          "You know this first step from the future: 갈 거예요 and 갈 수 있어요 start in the same way. So the shape changers are old friends too: 만들 수 있어요, 들을 수 있어요.",
+          "It works for skills, \"I can drive\", and for chances, \"I can come tomorrow\". For the past, change only the end: 갈 수 없었어요, I couldn't go.",
+          "치다 means to hit. Koreans use it for things you play by hitting: the keys of a piano, the strings of a guitar, a tennis ball."
+        ],
+        "pattern": "verb + ㄹ / 을 수 있어요 (can) / 수 없어요 (can't)",
+        "table": {
+          "head": ["Verb", "Can", "Can't"],
+          "rows": [
+            ["타다", "탈 수 있어요", "탈 수 없어요"],
+            ["그리다", "그릴 수 있어요", "그릴 수 없어요"],
+            ["운전하다", "운전할 수 있어요", "운전할 수 없어요"],
+            ["읽다", "읽을 수 있어요", "읽을 수 없어요"],
+            ["앉다", "앉을 수 있어요", "앉을 수 없어요"],
+            ["만들다 (has ㄹ)", "만들 수 있어요", "만들 수 없어요"],
+            ["듣다 (ㄷ → ㄹ)", "들을 수 있어요", "들을 수 없어요"]
+          ]
+        },
+        "examples": [
+          { "text": "영어를 할 수 있어요?", "translation": "Can you speak English?" },
+          { "text": "내일은 갈 수 없어요.", "translation": "I can't go tomorrow." },
+          { "text": "혼자 할 수 있어요.", "translation": "I can do it by myself." }
+        ],
+        "tip": "Read it slowly as \"a way exists\" or \"no way exists\". When someone is nervous, Koreans cheer them on with 할 수 있어요: you can do it!",
+        "check": { "q": "How do you say \"I can read this book\"?", "options": ["이 책을 읽 수 있어요", "이 책을 읽고 수 있어요", "이 책을 읽을 수 있어요"], "answer": 2, "why": "읽다 ends in a consonant, so it takes 을 before 수." }
+      },
+      "fill": [
+        { "text": "저는 테니스를 __ 수 있어요.", "translation": "I can play tennis.", "options": ["칠", "치을", "쳐"], "answer": 0, "why": "치다 ends in a vowel, so ㄹ slips under it: 칠." },
+        {
+          "text": "오늘은 바빠요. 영화를 볼 수 __.",
+          "translation": "I'm busy today. I can't watch a film.",
+          "options": ["있어요", "없어요", "아니에요"],
+          "answer": 1,
+          "why": "\"There is no way\" is 수 없어요. 아니에요 only goes with things: it isn't a book."
+        },
+        { "text": "저는 혼자 김밥을 __ 수 있어요.", "translation": "I can make gimbap by myself.", "options": ["만들을", "만드는", "만들"], "answer": 2, "why": "만들다 already has a ㄹ at the end, so nothing is added." }
+      ],
+      "build": [
+        { "en": "I can drive.", "tiles": ["운전할", "수", "있어요."] },
+        { "en": "My younger brother can't ride a bicycle.", "tiles": ["남동생은", "자전거를", "탈", "수", "없어요."] },
+        {
+          "en": "Can you come alone tomorrow?",
+          "tiles": ["내일", "혼자", "올", "수", "있어요?"],
+          "also": [["혼자", "내일", "올", "수", "있어요?"]]
+        }
+      ],
+      "grow": [
+        { "text": "그릴 수 있어요.", "translation": "I can draw.", "note": "The verb with ㄹ, then 수 있어요. These three always stay together." },
+        { "text": "그림을 그릴 수 있어요.", "translation": "I can draw a picture.", "note": "What you draw goes in front, with 을." },
+        { "text": "고양이 그림을 그릴 수 있어요.", "translation": "I can draw a picture of a cat.", "note": "고양이 그림 is simply \"cat picture\". No word for \"of\"." },
+        { "text": "저는 고양이 그림을 그릴 수 있어요. 토끼는 그릴 수 없어요.", "translation": "I can draw a picture of a cat. I can't draw a rabbit.", "note": "는 sets the rabbit against the cat, and 없어요 turns can into can't." }
+      ],
+      "mistakes": [
+        { "en": "I can swim.", "wrong": "수영해 수 있어요.", "right": "수영할 수 있어요.", "why": "Before 수 you need ㄹ or 을, not the 아요/어요 form: 하 + ㄹ → 할." },
+        { "en": "I can play the piano.", "wrong": "피아노를 놀 수 있어요.", "right": "피아노를 칠 수 있어요.", "why": "English plays the piano, tennis and with friends. In Korean 놀다 is only for having fun. The piano takes 치다." }
+      ],
+      "dialogue": {
+        "scene": "Yuna is looking for somebody to play tennis with. Tom sounds perfect.",
+        "lines": [
+          { "who": "Yuna", "text": "톰 씨, 테니스를 칠 수 있어요?", "translation": "Tom, can you play tennis?" },
+          { "who": "Tom", "text": "네, 매일 쳐요!", "translation": "Yes, I play every day!" },
+          { "who": "Yuna", "text": "저는 칠 수 없어요. 가르쳐 주세요. 토요일에 공원에 올 수 있어요?", "translation": "I can't play. Please teach me. Can you come to the park on Saturday?" },
+          { "who": "Tom", "text": "공원에요? 왜요?", "translation": "To the park? Why?" },
+          { "who": "Yuna", "text": "네? 테니스요!", "translation": "Pardon? Tennis!" },
+          { "who": "Tom", "text": "아… 저는 휴대폰으로 쳐요.", "translation": "Oh… I play it on my phone." }
+        ],
+        "check": { "q": "Where does Tom play tennis?", "options": ["In the park", "On a phone", "At school"], "answer": 1, "why": "Tom says 휴대폰으로 쳐요. 으로 names the tool, so it is a game on the phone." }
+      },
+      "test": [
+        {
+          "q": "What does 저는 혼자 운전할 수 없어요 mean?",
+          "options": ["I can't drive on my own", "I don't want to drive alone", "I didn't drive by myself"],
+          "answer": 0,
+          "why": "운전할 수 없어요 is \"I can't drive\", and 혼자 is alone."
+        },
+        { "q": "Which verb goes with both 피아노 and 테니스?", "options": ["타다", "마시다", "그리다", "치다"], "answer": 3, "why": "You hit the keys and you hit the ball, so both take 치다." }
+      ],
+      "culture": "Seoul has a public bicycle service called 따릉이, named after the ring of a bicycle bell. You rent one of the white and green bikes with your phone and leave it at any station. The paths along the Han River are flat, so they are a good place to find out if you still 탈 수 있어요."
+    },
+    {
+      "slug": "well-and-badly",
+      "title": "Good at it, bad at it, couldn't do it",
+      "goal": "Say how well you do something, and that something stopped you.",
+      "description": "Say you are good or bad at something in Korean with 잘 and 못, and learn why 못 갔어요 and 안 갔어요 are not the same. With audio, a story and a quick quiz.",
+      "intro": "\"I didn't come\" and \"I couldn't come\" can be the difference between an angry friend and a kind one. Korean needs only one small word for \"couldn't\": 못. Together with 잘, well, it also tells people what you are good at and what you had better leave to others.",
+      "sentence": {
+        "text": "저는 춤을 잘 못 춰요.",
+        "translation": "I can't dance very well.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "춤", "means": "dance", "note": "The first half of 춤추다, to dance." },
+          { "t": "을", "means": "marks what you do" },
+          { "t": "잘", "means": "well", "grammar": true, "note": "It stands right before the verb, or before 못." },
+          { "t": "못", "means": "can't", "grammar": true, "note": "Something stops you: here, your feet. 잘 못 together is \"not very well\"." },
+          { "t": "춰요", "means": "dance", "note": "The second half of 춤추다: 추 + 어요 → 춰요." }
+        ]
+      },
+      "words": ["jal", "jalhada", "motada", "chumchuda", "yeonseupada", "yaksok", "yeolsimhi", "nonggu"],
+      "grammar": {
+        "title": "잘, 못 and 안 before the verb",
+        "body": [
+          "잘, well, and 못, can't, stand in the same place as 안: right before the verb. 잘 자요, I sleep well. 못 자요, I can't sleep. Put them together and you get 잘 못 자요, I don't sleep very well.",
+          "안 and 못 are not the same. 안 갔어요 says you didn't go, maybe because you didn't want to. 못 갔어요 says you wanted to, but something stopped you. When you turn down an invitation, 못 is kinder.",
+          "With a noun and 하다, the small word goes between them, as with 안: 연습을 못 했어요, I couldn't practise.",
+          "잘하다, to be good at, and 못하다, to be bad at, are words of their own, written together: 농구를 잘해요, 농구를 못해요. The thing you are good at takes 을 or 를. 못 가요 and 갈 수 없어요 mean nearly the same. 못 is shorter, so you hear it more in conversation."
+        ],
+        "pattern": "잘 / 못 / 잘 못 + verb",
+        "table": {
+          "head": ["Verb", "Well", "Can't", "Don't"],
+          "rows": [
+            ["치다", "잘 쳐요", "못 쳐요", "안 쳐요"],
+            ["부르다", "잘 불러요", "못 불러요", "안 불러요"],
+            ["그리다", "잘 그려요", "못 그려요", "안 그려요"],
+            ["자다", "잘 자요", "못 자요", "안 자요"],
+            ["춤추다", "춤을 잘 춰요", "춤을 못 춰요", "춤을 안 춰요"],
+            ["운전하다", "운전을 잘해요", "운전을 못해요", "운전을 안 해요"]
+          ]
+        },
+        "examples": [
+          { "text": "소라 씨는 농구를 잘해요.", "translation": "Sora is good at basketball." },
+          { "text": "어제 잘 못 잤어요.", "translation": "I didn't sleep well last night." },
+          { "text": "약속이 있었어요. 파티에 못 갔어요.", "translation": "I had plans. I couldn't go to the party." }
+        ],
+        "tip": "안 is \"I don't\". 못 is \"I can't\". Before you say 안 to a friend, ask yourself if you mean 못.",
+        "check": { "q": "You wanted to come, but you were ill. What do you say?", "options": ["안 갔어요", "잘 갔어요", "못 갔어요"], "answer": 2, "why": "Something stopped you, so it is 못. 안 갔어요 can sound as if you didn't feel like it." }
+      },
+      "fill": [
+        { "text": "언니는 노래를 __ 불러요.", "translation": "My older sister sings well.", "options": ["잘", "안", "못"], "answer": 0, "why": "잘 is \"well\" and stands right before the verb." },
+        { "text": "시험이 있었어요. 영화를 __ 봤어요.", "translation": "I had an exam. I couldn't watch the film.", "options": ["잘", "안", "못"], "answer": 2, "why": "The exam stopped you, so \"couldn't\" is 못." },
+        { "text": "준호 씨는 농구를 __.", "translation": "Junho is good at basketball.", "options": ["못해요", "잘해요", "안 해요"], "answer": 1, "why": "잘하다 is to be good at something. 못해요 is the opposite." }
+      ],
+      "build": [
+        { "en": "I can't draw very well.", "tiles": ["그림을", "잘", "못", "그려요."] },
+        {
+          "en": "I couldn't practise yesterday.",
+          "tiles": ["어제", "연습을", "못", "했어요."],
+          "also": [["연습을", "어제", "못", "했어요."]]
+        },
+        { "en": "Hana is very good at English.", "tiles": ["하나 씨는", "영어를", "아주", "잘해요."] }
+      ],
+      "grow": [
+        { "text": "피아노를 쳐요.", "translation": "I play the piano.", "note": "The plain fact, with 치다 from the last lesson." },
+        { "text": "피아노를 잘 쳐요.", "translation": "I play the piano well.", "note": "잘 goes right before the verb." },
+        { "text": "피아노를 잘 못 쳐요.", "translation": "I can't play the piano very well.", "note": "못 comes after 잘. This is also the modest way to talk about yourself." },
+        { "text": "피아노를 잘 못 쳐요. 매일 열심히 연습해요.", "translation": "I can't play the piano very well. I practise hard every day.", "note": "열심히 shows how you do it, so it stands close to the verb." }
+      ],
+      "mistakes": [
+        { "en": "I couldn't exercise yesterday.", "wrong": "어제 못 운동했어요.", "right": "어제 운동을 못 했어요.", "why": "With a noun and 하다, 못 goes between the two, just like 안." },
+        { "en": "I can't sing very well.", "wrong": "노래를 못 잘 불러요.", "right": "노래를 잘 못 불러요.", "why": "The order is fixed: 잘 first, then 못, then the verb." }
+      ],
+      "dialogue": {
+        "scene": "Sora gave a party yesterday. Minsu wasn't there.",
+        "lines": [
+          { "who": "Sora", "text": "민수 씨, 어제 왜 안 왔어요?", "translation": "Minsu, why didn't you come yesterday?" },
+          { "who": "Minsu", "text": "미안합니다. 가고 싶었어요. 못 갔어요.", "translation": "I'm sorry. I wanted to go. I couldn't." },
+          { "who": "Sora", "text": "다른 약속이 있었어요?", "translation": "Did you have other plans?" },
+          { "who": "Minsu", "text": "네, 농구 연습이 있었어요. 요즘 열심히 연습해요.", "translation": "Yes, I had basketball practice. I'm practising hard these days." },
+          { "who": "Sora", "text": "와, 농구를 잘해요?", "translation": "Wow, are you good at basketball?" },
+          { "who": "Minsu", "text": "아니요, 못해요. 제 농구 신발은 예뻐요!", "translation": "No, I'm bad at it. My basketball shoes are pretty!" }
+        ],
+        "check": { "q": "Why didn't Minsu come to the party?", "options": ["Minsu forgot about it", "Minsu had practice", "Minsu was ill"], "answer": 1, "why": "Minsu says 못 갔어요 and explains: 농구 연습이 있었어요." }
+      },
+      "story": {
+        "title": "Left, right, left",
+        "lines": [
+          { "text": "지난달에 학교에서 파티가 있었어요.", "translation": "Last month there was a party at school." },
+          { "text": "저는 춤을 추고 싶었어요. 저는 춤을 잘 못 춰요.", "translation": "I wanted to dance. I can't dance very well." },
+          { "text": "유나 씨는 춤을 아주 잘 춰요. “제가 가르쳐 줄게요.”", "translation": "Yuna dances very well. \"I'll teach you.\"" },
+          { "text": "우리는 매일 공원에서 열심히 연습했어요.", "translation": "We practised hard in the park every day." },
+          { "text": "“왼쪽으로 가세요! 오른쪽으로 가세요!” “천천히 해 주세요!”", "translation": "\"Go left! Go right!\" \"Slowly, please!\"" },
+          { "text": "파티에 유나 씨가 못 왔어요. 유나 씨는 아팠어요.", "translation": "Yuna couldn't come to the party. Yuna was ill." },
+          { "text": "저는 혼자 춤을 췄어요. 왼쪽으로, 오른쪽으로, 다시 왼쪽으로!", "translation": "I danced alone. Left, right, left again!" },
+          { "text": "친구가 저를 봤어요. “춤을 잘 춰요! 저도 가르쳐 주세요!”", "translation": "A friend saw me. \"You dance well! Please teach me too!\"" },
+          { "text": "지금은 제가 토요일에 춤을 가르쳐요.", "translation": "Now I teach dancing on Saturdays." }
+        ],
+        "check": { "q": "Why did the storyteller dance alone?", "options": ["Yuna was ill", "Yuna can't dance", "The party was over"], "answer": 0, "why": "유나 씨가 못 왔어요: Yuna couldn't come, because 유나 씨는 아팠어요." }
+      },
+      "test": [
+        {
+          "q": "What does 못 add to 오늘은 못 가요?",
+          "options": ["I don't feel like it", "Something stops me", "I go there often"],
+          "answer": 1,
+          "why": "못 says that you can't, even if you want to. 안 가요 would only say that you don't go."
+        },
+        {
+          "q": "How do you say \"Mark is bad at driving\"?",
+          "options": ["마크 씨는 운전을 안 해요", "마크 씨는 못 운전해요", "마크 씨는 잘 운전 못해요", "마크 씨는 운전을 못해요"],
+          "answer": 3,
+          "why": "못하다 is to be bad at something. It comes last, and 운전 takes 을."
+        }
+      ],
+      "culture": "Say two words of Korean and somebody will tell you 한국어를 잘해요! The classic modest reply is 아니에요, the \"not at all\" you already know. A smile and 감사합니다 are fine too, and more and more people answer that way."
+    }
+  ]
+}

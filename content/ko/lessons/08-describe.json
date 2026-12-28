@@ -1,0 +1,513 @@
+{
+  "slug": "describe",
+  "title": "Describe your world",
+  "goal": "Say what things and places are like, and compare them.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "describing-words",
+      "title": "Big, small, pretty: describe things",
+      "goal": "Say what things and people are like, now and in the past.",
+      "description": "Learn Korean describing words such as big, small, pretty and busy: how 크다 becomes 커요 and 예쁘다 becomes 예뻐요, with audio, practice and a short quiz.",
+      "intro": "The bag is big, the hat is pretty, I am busy. English needs \"is\" or \"am\" for this. Korean doesn't: its describing words already have \"to be\" inside them, and they take the same polite ending as 가요 and 먹어요. New today is what happens to words like 예쁘다, where one weak vowel steps aside.",
+      "sentence": {
+        "text": "이 모자는 예뻐요.",
+        "translation": "This hat is pretty.",
+        "parts": [
+          { "t": "이", "means": "this", "note": "It points at something near you." },
+          { "t": "모자", "means": "hat" },
+          { "t": "는", "means": "marks the topic", "note": "는, because 모자 ends in a vowel." },
+          { "t": "예뻐요", "means": "is pretty", "grammar": true, "note": "예쁘다 means \"to be pretty\". The ㅡ drops out before 어요: 예쁘 + 어요 → 예뻐요. There is no separate word for \"is\"." }
+        ]
+      },
+      "words": ["keuda", "jakda", "yeppeuda", "bappeuda", "manta", "ssada", "apeuda", "nappeuda"],
+      "grammar": {
+        "title": "Describing words work like verbs",
+        "body": [
+          "크다 doesn't mean \"big\". It means \"to be big\". So you never add 이에요 to it. Take off 다 and add 아요 or 어요, as you do with 먹다: 작다 becomes 작아요, it is small.",
+          "크다, 예쁘다, 바쁘다, 아프다 and 나쁘다 all have the vowel ㅡ before 다. ㅡ is a weak vowel. It drops out as soon as 아요 or 어요 arrives: 크 + 어요 → 커요.",
+          "To choose the ending, look at the vowel before the ㅡ. In 바쁘다 it is ㅏ, so you get 바빠요. In 예쁘다 it is not ㅏ or ㅗ, so you get 예뻐요. 크다 has nothing before it, so it takes 어요 too.",
+          "The thing you describe takes 은/는 or 이/가. All you know about verbs still works: 안 커요 is \"it isn't big\", and 컸어요 is \"it was big\"."
+        ],
+        "pattern": "thing + 은/는 or 이/가, describing word + 아요 / 어요",
+        "table": {
+          "head": ["Word", "Vowel to look at", "Now", "Past"],
+          "rows": [
+            ["작다", "ㅏ", "작아요", "작았어요"],
+            ["많다", "ㅏ", "많아요", "많았어요"],
+            ["싸다", "ㅏ", "싸요", "쌌어요"],
+            ["크다", "none", "커요", "컸어요"],
+            ["예쁘다", "ㅖ", "예뻐요", "예뻤어요"],
+            ["바쁘다", "ㅏ", "바빠요", "바빴어요"],
+            ["아프다", "ㅏ", "아파요", "아팠어요"],
+            ["나쁘다", "ㅏ", "나빠요", "나빴어요"]
+          ]
+        },
+        "examples": [
+          { "text": "제 방은 작아요.", "translation": "My room is small." },
+          { "text": "저는 오늘 바빠요.", "translation": "I am busy today." },
+          { "text": "이 가게는 사과가 싸요.", "translation": "Apples are cheap at this shop." }
+        ],
+        "tip": "ㅡ is only a flat line on the floor. When a standing vowel like ㅏ or ㅓ walks in, the line is gone.",
+        "check": { "q": "How does 아프다, to be sick, sound in polite speech?", "options": ["아프어요", "아퍼요", "아파요"], "answer": 2, "why": "The ㅡ drops out. The vowel before it is ㅏ, so 아요 follows: 아파요." }
+      },
+      "fill": [
+        { "text": "언니는 매일 __.", "translation": "My older sister is busy every day.", "options": ["바뻐요", "바빠요", "바쁘요"], "answer": 1, "why": "바쁘다 loses its ㅡ, and the vowel before it is ㅏ. So the ending is 아요: 바빠요." },
+        { "text": "이 모자는 안 작아요. __!", "translation": "This hat isn't small. It's big!", "options": ["커요", "크요", "카요"], "answer": 0, "why": "크다 loses its ㅡ and has no other vowel to look at, so it takes 어요: 커요." },
+        {
+          "text": "도서관에 사람이 __.",
+          "translation": "There are a lot of people in the library.",
+          "options": ["많이에요", "많어요", "많아요"],
+          "answer": 2,
+          "why": "많다 is \"to be many\", so it needs no 이에요. Its vowel is ㅏ, so it takes 아요."
+        }
+      ],
+      "build": [
+        { "en": "My room is small.", "tiles": ["제", "방은", "작아요."] },
+        { "en": "My younger sister's room isn't big.", "tiles": ["제", "여동생", "방은", "안", "커요."] },
+        {
+          "en": "My head hurt yesterday.",
+          "tiles": ["어제", "머리가", "아팠어요."],
+          "also": [["머리가", "어제", "아팠어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "예뻐요.", "translation": "It's pretty.", "note": "One describing word is already a whole sentence. \"It's\" is inside it." },
+        { "text": "모자가 예뻐요.", "translation": "The hats are pretty.", "note": "The thing you describe goes in front, with 이 or 가. One hat or many: the word stays the same." },
+        { "text": "이 가게는 모자가 예뻐요.", "translation": "The hats at this shop are pretty.", "note": "이 가게는 opens the sentence: as for this shop. After that you say what is pretty there." },
+        { "text": "이 가게는 모자가 예뻐요. 가방도 예뻐요.", "translation": "The hats at this shop are pretty. The bags are pretty too.", "note": "도, also, takes the place of 가." }
+      ],
+      "mistakes": [
+        { "en": "This bag is big.", "wrong": "이 가방은 크다이에요.", "right": "이 가방은 커요.", "why": "\"To be\" is already inside 크다. Give it the ending 어요 and leave 이에요 out." },
+        { "en": "I am busy.", "wrong": "저는 바쁘어요.", "right": "저는 바빠요.", "why": "ㅡ can't stay in front of 아요 or 어요. It drops out, and the ㅏ before it asks for 아요." }
+      ],
+      "dialogue": {
+        "scene": "Junho tries on a hat in a small shop. Yuna is an honest friend.",
+        "lines": [
+          { "who": "Junho", "text": "유나 씨, 이 모자 예뻐요?", "translation": "Yuna, is this hat pretty?" },
+          { "who": "Yuna", "text": "네, 예뻐요. 아, 모자가 작아요.", "translation": "Yes, it's pretty. Oh, the hat is small." },
+          { "who": "Junho", "text": "모자는 안 작아요. 제 머리가 커요.", "translation": "The hat isn't small. My head is big." },
+          { "who": "Yuna", "text": "저 모자는 커요. 색깔도 예뻐요.", "translation": "That hat over there is big. The colour is pretty too." },
+          { "who": "Junho", "text": "얼마예요?", "translation": "How much is it?" },
+          { "who": "Yuna", "text": "오천 원이에요. 싸요!", "translation": "It's 5,000 won. It's cheap!" },
+          { "who": "Junho", "text": "오천 원이에요? 두 개 사고 싶어요!", "translation": "5,000 won? I want to buy two!" }
+        ],
+        "check": { "q": "Why doesn't the first hat fit?", "options": ["It is a hat for children", "Junho has a big head", "Yuna picked the wrong one"], "answer": 1, "why": "Junho says 제 머리가 커요, my head is big." }
+      },
+      "test": [
+        {
+          "q": "How do you say \"My younger brother is sick\"?",
+          "options": ["남동생이 아프요", "남동생이 아파이에요", "남동생이 아퍼요", "남동생이 아파요"],
+          "answer": 3,
+          "why": "아프다 loses its ㅡ and takes 아요, because the vowel before is ㅏ. There is no 이에요."
+        },
+        { "q": "What does 크다 mean?", "options": ["to be big", "the big one", "a big thing"], "answer": 0, "why": "\"To be\" is part of the word. That is why 커요 alone is a full sentence." }
+      ],
+      "culture": "예쁘다 isn't only about looks. Adults say it to children who behave well, and people who choose kind words are said to speak \"prettily\". 아프다 is wide too: it covers both being ill and hurting, so 배가 아파요 is \"my stomach hurts\"."
+    },
+    {
+      "slug": "weather-and-taste",
+      "title": "Hot, cold, spicy: weather and taste",
+      "goal": "Talk about the weather, spicy food and how hard something is.",
+      "description": "Say it is hot, cold, spicy, easy or difficult in Korean. Learn how 덥다 becomes 더워요 and 맵다 becomes 매워요, with audio, examples and a quick quiz.",
+      "intro": "The weather, the food and the exam: three things people always talk about. The Korean words for them share one habit. They all end in ㅂ, and that ㅂ melts away when you speak. Learn it once and you can say hot, cold, spicy, easy and difficult.",
+      "sentence": {
+        "text": "제 방은 여름에 더워요.",
+        "translation": "My room is hot in summer.",
+        "parts": [
+          { "t": "제", "means": "my" },
+          { "t": "방", "means": "room" },
+          { "t": "은", "means": "marks the topic" },
+          { "t": "여름", "means": "summer" },
+          { "t": "에", "means": "in, at (a time)", "note": "The same 에 as in 토요일에, on Saturday." },
+          { "t": "더워요", "means": "is hot", "grammar": true, "note": "덥다 is \"to be hot\". Before a vowel its ㅂ turns into 우: 더우 + 어요 → 더워요." }
+        ]
+      },
+      "words": ["deopda", "chupda", "maepda", "swipda", "eoryeopda", "bom", "yeoreum", "gyeoul"],
+      "grammar": {
+        "title": "When ㅂ melts: 덥다 → 더워요",
+        "body": [
+          "Look at 덥다, 춥다, 맵다, 쉽다 and 어렵다. They all have ㅂ before 다. When a vowel follows, this ㅂ turns into 우. Then 우 + 어요 melts together into 워요: 더우 + 어요 → 더워요.",
+          "The same happens in the past and the future, because those endings start with a vowel too: 더웠어요, it was hot, and 더울 거예요, it will be hot.",
+          "A few words keep their ㅂ. The one you need most is 입다, to wear: 입어요. Many action words are like 입다, but nearly all describing words melt.",
+          "For the weather you don't need a word for \"it\". 더워요 can mean \"It's hot\" or \"I'm hot\". The situation tells you which."
+        ],
+        "pattern": "ㅂ → 우, then 우 + 어요 = 워요",
+        "table": {
+          "head": ["Word", "Now", "Past", "Future"],
+          "rows": [
+            ["덥다", "더워요", "더웠어요", "더울 거예요"],
+            ["춥다", "추워요", "추웠어요", "추울 거예요"],
+            ["맵다", "매워요", "매웠어요", "매울 거예요"],
+            ["쉽다", "쉬워요", "쉬웠어요", "쉬울 거예요"],
+            ["어렵다", "어려워요", "어려웠어요", "어려울 거예요"],
+            ["입다 (keeps ㅂ)", "입어요", "입었어요", "입을 거예요"]
+          ]
+        },
+        "examples": [
+          { "text": "봄에는 안 추워요.", "translation": "It isn't cold in spring." },
+          { "text": "이 김치는 안 매워요.", "translation": "This kimchi isn't spicy." },
+          { "text": "한국어 시험이 어려웠어요.", "translation": "The Korean exam was difficult." }
+        ],
+        "tip": "Think of \"whoa!\". Whoa, it's hot: 더워요. Whoa, it's cold: 추워요. Whoa, it's spicy: 매워요.",
+        "check": { "q": "How do you say \"The exam was easy\"?", "options": ["시험이 쉽었어요", "시험이 쉬었어요", "시험이 쉬웠어요"], "answer": 2, "why": "The ㅂ of 쉽다 turns into 우, and 우 + 었어요 gives 웠어요: 쉬웠어요." }
+      },
+      "fill": [
+        { "text": "겨울에는 아주 __.", "translation": "In winter it is very cold.", "options": ["추워요", "춥어요", "추어요"], "answer": 0, "why": "춥다 turns its ㅂ into 우, and 우 + 어요 becomes 워요: 추워요." },
+        { "text": "어제 라면이 __.", "translation": "The ramyeon was spicy yesterday.", "options": ["매워요", "매웠어요", "맵었어요"], "answer": 1, "why": "어제 needs the past. The ㅂ melts there as well: 매웠어요." },
+        { "text": "내일은 __.", "translation": "Tomorrow it will be hot.", "options": ["더웠어요", "덥을 거예요", "더울 거예요"], "answer": 2, "why": "The ㅂ turns into 우, and then ㄹ 거예요 follows: 더울 거예요." }
+      ],
+      "build": [
+        { "en": "This kimchi is spicy.", "tiles": ["이", "김치는", "매워요."] },
+        {
+          "en": "Sora, is it cold in your hometown in winter?",
+          "tiles": ["소라 씨", "고향은", "겨울에", "추워요?"],
+          "also": [["겨울에", "소라 씨", "고향은", "추워요?"]]
+        },
+        { "en": "The Korean exam wasn't difficult.", "tiles": ["한국어", "시험은", "안", "어려웠어요."] }
+      ],
+      "grow": [
+        { "text": "더워요.", "translation": "It's hot.", "note": "One word is enough. Nobody asks what \"it\" is." },
+        { "text": "여름에 더워요.", "translation": "It's hot in summer.", "note": "The time goes in front, with 에." },
+        { "text": "제 방은 여름에 더워요.", "translation": "My room is hot in summer.", "note": "The topic opens the sentence: as for my room." },
+        { "text": "제 방은 여름에 더워요. 겨울에는 추워요.", "translation": "My room is hot in summer. In winter it's cold.", "note": "에 + 는 sets winter against summer. You don't have to say 제 방은 again." }
+      ],
+      "mistakes": [
+        { "en": "This stew is spicy.", "wrong": "이 찌개는 맵어요.", "right": "이 찌개는 매워요.", "why": "맵다 can't keep its ㅂ before 어요. It becomes 우, and you say 매워요." },
+        {
+          "en": "The coffee is hot.",
+          "wrong": "커피가 더워요.",
+          "right": "커피가 뜨거워요.",
+          "why": "더워요 is for weather, places and people who feel hot. For things you touch or drink, Korean has 뜨겁다. It melts in the same way: 뜨거워요."
+        }
+      ],
+      "dialogue": {
+        "scene": "It is January. Hana has cooked for Tom.",
+        "lines": [
+          { "who": "Hana", "text": "톰 씨, 이 찌개는 안 매워요.", "translation": "Tom, this stew isn't spicy." },
+          { "who": "Tom", "text": "네… 물 주세요! 매워요!", "translation": "Okay… Water, please! It's spicy!" },
+          { "who": "Hana", "text": "매워요? 저는 안 매워요.", "translation": "Is it spicy? It isn't for me." },
+          { "who": "Tom", "text": "지금은 겨울이에요. 저는 더워요!", "translation": "It's winter now, and I'm hot!" },
+          { "who": "Hana", "text": "우유도 있어요. 주스도 있어요.", "translation": "I have milk too. And juice." },
+          { "who": "Tom", "text": "네, 우유 주세요. 김치도 매워요?", "translation": "Yes, milk please. Is the kimchi spicy too?" },
+          { "who": "Hana", "text": "네, 김치는 매워요.", "translation": "Yes, the kimchi is spicy." }
+        ],
+        "check": { "q": "What does Hana think of the stew?", "options": ["It is too cold", "It isn't spicy", "It is as spicy as the kimchi"], "answer": 1, "why": "Hana says 이 찌개는 안 매워요 and later 저는 안 매워요." }
+      },
+      "test": [
+        { "q": "Which one asks \"Is Korean difficult?\"", "options": ["한국어가 어려요?", "한국어가 어려워요?", "한국어가 어렵어요?"], "answer": 1, "why": "어렵다 turns ㅂ into 우, and with 어요 that gives 어려워요." },
+        { "q": "Which word keeps its ㅂ before 어요?", "options": ["맵다", "춥다", "쉽다", "입다"], "answer": 3, "why": "입다, to wear, stays as it is: 입어요. The other three turn ㅂ into 우." }
+      ],
+      "culture": "On the hottest days of summer many Koreans eat boiling hot chicken soup with ginseng, 삼계탕. The idea has a name, 이열치열: fight heat with heat. Restaurants that serve it have long queues on 복날, three special days in July and August."
+    },
+    {
+      "slug": "describe-a-noun",
+      "title": "A big house: put the description first",
+      "goal": "Say a big bag, a long skirt or a fun film, and talk about clothes and colours.",
+      "description": "Say a big house, a long skirt or a fun film in Korean. Learn how 크다 becomes 큰 and 맵다 becomes 매운, plus colours and clothes, with audio and practice.",
+      "intro": "You can say that a house is big: 집이 커요. But what if you want a big house, a long skirt or a spicy stew? The description moves to the front, like in English, and gets a new ending that ties it to the thing. This is how you say exactly what you are looking for.",
+      "sentence": {
+        "text": "긴 치마를 사고 싶어요.",
+        "translation": "I want to buy a long skirt.",
+        "parts": [
+          { "t": "긴", "means": "long", "grammar": true, "note": "From 길다, to be long. The ㄹ drops out and ㄴ takes its place: 길 + ㄴ → 긴." },
+          { "t": "치마", "means": "skirt" },
+          { "t": "를", "means": "marks what you buy" },
+          { "t": "사", "means": "buy", "note": "From 사다, to buy." },
+          { "t": "고 싶어요", "means": "want to" }
+        ]
+      },
+      "words": ["gilda", "jjalda", "gudu", "ppalgansaek", "paransaek", "saekkkal", "ipda", "sinda"],
+      "grammar": {
+        "title": "큰 집: a description before a thing",
+        "body": [
+          "After the thing, a describing word ends the sentence: 집이 커요, the house is big. Before the thing, it ends in ㄴ: 큰 집, a big house. Add ㄴ after a vowel and 은 after a consonant: 작다 becomes 작은.",
+          "Two groups change a little. Words with ㅂ turn it into 우, as in the last lesson: 맵다 becomes 매운. Words with ㄹ lose it: 길다 becomes 긴.",
+          "Words that end in 있다 or 없다 take 는: 재미있다 becomes 재미있는, as in 재미있는 영화, a fun film.",
+          "빨간색 and 파란색 are names of colours, so they need no ending. Put them right in front: 빨간색 구두, red dress shoes. And clothes have two verbs: 입다 for what you put on your body, 신다 for what goes on your feet."
+        ],
+        "pattern": "describing word + ㄴ / 은 + thing (있다, 없다 + 는)",
+        "table": {
+          "head": ["Word", "What happens", "Before a thing"],
+          "rows": [
+            ["크다", "+ ㄴ", "큰 집"],
+            ["예쁘다", "+ ㄴ", "예쁜 모자"],
+            ["작다", "+ 은", "작은 방"],
+            ["짧다", "+ 은", "짧은 바지"],
+            ["길다", "ㄹ drops, + ㄴ", "긴 치마"],
+            ["맵다", "ㅂ → 우, + ㄴ", "매운 라면"],
+            ["쉽다", "ㅂ → 우, + ㄴ", "쉬운 시험"],
+            ["재미있다", "+ 는", "재미있는 영화"]
+          ]
+        },
+        "examples": [
+          { "text": "큰 가방이 있어요?", "translation": "Do you have a big bag?" },
+          { "text": "저는 매운 라면을 좋아해요.", "translation": "I like spicy ramyeon." },
+          { "text": "어제 재미있는 영화를 봤어요.", "translation": "I watched a fun film yesterday." }
+        ],
+        "tip": "Think of ㄴ as glue. It sticks the description to the thing behind it: 큰 + 집.",
+        "check": { "q": "How do you say \"a small chair\"?", "options": ["작아요 의자", "작은 의자", "의자 작은"], "answer": 1, "why": "The description comes first, and 작다 ends in a consonant, so it takes 은: 작은 의자." }
+      },
+      "fill": [
+        { "text": "__ 영화를 보고 싶어요.", "translation": "I want to watch a short film.", "options": ["짧은", "짧아요", "짧는"], "answer": 0, "why": "짧다 has a consonant before 다, so it takes 은 in front of a thing." },
+        { "text": "어제 __ 찌개를 먹었어요.", "translation": "Yesterday I ate a spicy stew.", "options": ["맵은", "매워요", "매운"], "answer": 2, "why": "The ㅂ of 맵다 turns into 우. With ㄴ that makes 매운." },
+        { "text": "__ 책을 샀어요.", "translation": "I bought an interesting book.", "options": ["재미있은", "재미있는", "재미있어요"], "answer": 1, "why": "Words that end in 있다 take 는 before a thing, not 은." }
+      ],
+      "build": [
+        { "en": "I bought a big bag.", "tiles": ["큰", "가방을", "샀어요."] },
+        {
+          "en": "I want to buy pretty red dress shoes.",
+          "tiles": ["예쁜", "빨간색", "구두를", "사고", "싶어요."],
+          "also": [["빨간색", "예쁜", "구두를", "사고", "싶어요."]]
+        },
+        {
+          "en": "There is a small cat under the bed.",
+          "tiles": ["침대", "아래에", "작은", "고양이가", "있어요."],
+          "also": [["작은", "고양이가", "침대", "아래에", "있어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "구두를 샀어요.", "translation": "I bought dress shoes.", "note": "The thing and the verb: a small, complete sentence." },
+        { "text": "빨간색 구두를 샀어요.", "translation": "I bought red dress shoes.", "note": "The colour goes right before the shoes, with no ending." },
+        { "text": "예쁜 빨간색 구두를 샀어요.", "translation": "I bought pretty red dress shoes.", "note": "예쁘다 needs its ㄴ here: 예쁜. You can put two descriptions in a row." },
+        { "text": "작은 가게에서 예쁜 빨간색 구두를 샀어요.", "translation": "I bought pretty red dress shoes in a small shop.", "note": "The place gets a description too: 작은 가게. 에서 shows where you did it." }
+      ],
+      "mistakes": [
+        { "en": "It is a big house.", "wrong": "커요 집이에요.", "right": "큰 집이에요.", "why": "커요 closes a sentence, so nothing can follow it. In front of a thing the form is 큰." },
+        { "en": "It is a fun film.", "wrong": "재미있은 영화예요.", "right": "재미있는 영화예요.", "why": "Words with 있다 are the exception. They take 는 before a thing." }
+      ],
+      "dialogue": {
+        "scene": "Minsu runs back into the café where Yuna works.",
+        "lines": [
+          { "who": "Minsu", "text": "저기요, 제 가방이 없어요!", "translation": "Excuse me, my bag is gone!" },
+          { "who": "Yuna", "text": "무슨 색깔이에요?", "translation": "What colour is it?" },
+          { "who": "Minsu", "text": "파란색이에요. 큰 가방이에요.", "translation": "It's blue. It's a big bag." },
+          { "who": "Yuna", "text": "의자 아래에 파란색 가방이 있어요.", "translation": "There is a blue bag under the chair." },
+          { "who": "Minsu", "text": "그 가방은 작아요. 제 가방 안에는 긴 우산도 있어요.", "translation": "That bag is small. In my bag there's a long umbrella too." },
+          { "who": "Yuna", "text": "음, 뒤에 큰 가방이 있어요. 긴 우산도 있어요!", "translation": "Um, there's a big bag behind you. With a long umbrella!" },
+          { "who": "Minsu", "text": "아… 제 가방이에요. 죄송합니다!", "translation": "Oh… It's my bag. I'm sorry!" }
+        ],
+        "check": { "q": "Where was Minsu's bag?", "options": ["Under a chair", "At home", "Behind Minsu"], "answer": 2, "why": "Yuna says 뒤에 큰 가방이 있어요, and Minsu sees that it is 제 가방." }
+      },
+      "test": [
+        { "q": "Someone puts on shoes. Which verb do you need?", "options": ["입다", "신다", "사다"], "answer": 1, "why": "신다 is for shoes and socks. 입다 is for skirts, trousers and other clothes." },
+        { "q": "How do you say \"a difficult book\"?", "options": ["어려운 책", "어렵은 책", "어려워요 책", "어려은 책"], "answer": 0, "why": "ㅂ turns into 우 and ㄴ is added: 어렵다 becomes 어려운." }
+      ],
+      "culture": "Korean and English don't cut up the colours in the same place. The green light for pedestrians is often called 파란불, \"blue light\". Children learn to cross at the blue light, and nobody finds it strange."
+    },
+    {
+      "slug": "compare-things",
+      "title": "Bigger, better, best: compare things",
+      "goal": "Compare two things and say which one is the best.",
+      "description": "Compare things in Korean: say faster than, more comfortable than and the most with 보다, 더 and 제일. Clear examples, audio, a dialogue and a quick quiz.",
+      "intro": "Bus or subway? Summer or winter? English changes the word itself: fast, faster, fastest. Korean keeps the word as it is and puts a small helper in front. Two helpers and one ending are all you need today.",
+      "sentence": {
+        "text": "지하철이 택시보다 더 편해요.",
+        "translation": "The subway is more convenient than a taxi.",
+        "parts": [
+          { "t": "지하철", "means": "subway" },
+          { "t": "이", "means": "marks who or what" },
+          { "t": "택시", "means": "taxi" },
+          { "t": "보다", "means": "than", "grammar": true, "note": "It comes after the thing you compare with, and is joined to it." },
+          { "t": "더", "means": "more", "grammar": true, "note": "It stands right before the describing word." },
+          { "t": "편해요", "means": "is convenient", "note": "From 편하다. Words with 하다 become 해요." }
+        ]
+      },
+      "words": ["deo", "jeil", "jihacheol", "taeksi", "ppareuda", "neurida", "pyeonhada", "bihaenggi"],
+      "grammar": {
+        "title": "보다 더 and 제일: more and most",
+        "body": [
+          "To compare, add 보다 to the thing you compare with: 택시보다, than a taxi. English puts \"than\" before the word. Korean puts it after, with no space.",
+          "Then put 더, more, before the describing word: 더 커요 is \"bigger\". The word 커요 itself never changes. Because 보다 shows which one is which, you may swap the two: 택시보다 지하철이 더 편해요 means the same.",
+          "For \"the most\", use 제일: 제일 커요, it is the biggest. In books and on the news you will also see 가장. 더 and 제일 work with verbs as well: 제일 좋아해요, I like it the most.",
+          "One form to learn by heart today: 빠르다, to be fast, becomes 빨라요. The next lesson shows you why."
+        ],
+        "pattern": "A이/가 B보다 더 … (more than B), A이/가 제일 … (the most)",
+        "table": {
+          "head": ["Word", "More", "The most"],
+          "rows": [["크다", "더 커요", "제일 커요"], ["싸다", "더 싸요", "제일 싸요"], ["춥다", "더 추워요", "제일 추워요"], ["느리다", "더 느려요", "제일 느려요"], ["빠르다", "더 빨라요", "제일 빨라요"], ["편하다", "더 편해요", "제일 편해요"], ["좋아하다", "더 좋아해요", "제일 좋아해요"]]
+        },
+        "examples": [
+          { "text": "비행기가 기차보다 더 빨라요.", "translation": "A plane is faster than a train." },
+          { "text": "저는 커피보다 차를 더 좋아해요.", "translation": "I like tea more than coffee." },
+          { "text": "이 가방이 제일 커요.", "translation": "This bag is the biggest." }
+        ],
+        "tip": "보다 sticks to the loser. 택시보다: the taxi is out of the race.",
+        "check": { "q": "봄이 겨울보다 더 짧아요. Which one is shorter?", "options": ["winter", "spring", "They are the same"], "answer": 1, "why": "보다 is on 겨울, so winter is what you compare with. Spring is the one that is shorter." }
+      },
+      "fill": [
+        { "text": "버스가 택시__ 더 싸요.", "translation": "The bus is cheaper than a taxi.", "options": ["까지", "보다", "에서"], "answer": 1, "why": "The taxi is what you compare with, so it gets 보다." },
+        { "text": "저는 봄을 __ 좋아해요.", "translation": "I like spring the most.", "options": ["제일", "더", "보다"], "answer": 0, "why": "제일 is \"the most\". 더 would only say \"more\"." },
+        { "text": "오늘이 어제보다 더 __.", "translation": "Today is hotter than yesterday.", "options": ["더운", "덥어요", "더워요"], "answer": 2, "why": "After 더 the word keeps its normal ending. 덥다 becomes 더워요." }
+      ],
+      "build": [
+        {
+          "en": "A taxi is more comfortable than a bus.",
+          "tiles": ["택시가", "버스보다", "더", "편해요."],
+          "also": [["버스보다", "택시가", "더", "편해요."]]
+        },
+        {
+          "en": "In our house, my room is the smallest.",
+          "tiles": ["우리", "집에서", "제", "방이", "제일", "작아요."],
+          "also": [["제", "방이", "우리", "집에서", "제일", "작아요."]]
+        },
+        {
+          "en": "I like summer more than winter.",
+          "tiles": ["저는", "겨울보다", "여름을", "더", "좋아해요."],
+          "also": [["저는", "여름을", "겨울보다", "더", "좋아해요."], ["겨울보다", "저는", "여름을", "더", "좋아해요."]]
+        }
+      ],
+      "grow": [
+        { "text": "지하철이 빨라요.", "translation": "The subway is fast.", "note": "A plain description. Nothing is compared yet." },
+        { "text": "지하철이 더 빨라요.", "translation": "The subway is faster.", "note": "더 goes right before 빨라요. This is enough when everybody knows what you compare with." },
+        { "text": "지하철이 택시보다 더 빨라요.", "translation": "The subway is faster than a taxi.", "note": "택시보다 names the other one." },
+        { "text": "오후에는 지하철이 택시보다 더 빨라요.", "translation": "In the afternoon the subway is faster than a taxi.", "note": "The time comes first. 는 adds: in the afternoon, maybe not at other times." }
+      ],
+      "mistakes": [
+        { "en": "The train is faster than the bus.", "wrong": "기차가 보다 버스 더 빨라요.", "right": "기차가 버스보다 더 빨라요.", "why": "보다 follows the word it belongs to and is joined to it. English \"than\" stands in front." },
+        { "en": "This chair is the most comfortable.", "wrong": "이 의자가 제일 더 편해요.", "right": "이 의자가 제일 편해요.", "why": "Use one helper at a time. 제일 already says \"the most\", so 더 has to go." }
+      ],
+      "dialogue": {
+        "scene": "It is Saturday. Mark and Jimin are late for a film.",
+        "lines": [
+          { "who": "Jimin", "text": "영화가 세 시에 시작해요. 지금 두 시 사십 분이에요!", "translation": "The film starts at three. It's 2:40 now!" },
+          { "who": "Mark", "text": "택시가 제일 편해요.", "translation": "A taxi is the most comfortable." },
+          { "who": "Jimin", "text": "토요일에는 택시가 느려요. 지하철이 더 빨라요.", "translation": "Taxis are slow on Saturdays. The subway is faster." },
+          { "who": "Mark", "text": "지하철은 사람이 많아요. 버스는요?", "translation": "The subway is crowded. What about the bus?" },
+          { "who": "Jimin", "text": "버스가 지하철보다 더 느려요!", "translation": "The bus is slower than the subway!" },
+          { "who": "Mark", "text": "시간이 제일 빨라요. 지금 세 시예요.", "translation": "Time is the fastest. It's three o'clock now." }
+        ],
+        "check": { "q": "Why doesn't Jimin want a taxi?", "options": ["It is expensive", "It is slow on Saturdays", "Too many people want one"], "answer": 1, "why": "Jimin says 토요일에는 택시가 느려요, taxis are slow on Saturdays." }
+      },
+      "test": [
+        {
+          "q": "How do you say \"Coffee is cheaper than juice\"?",
+          "options": ["주스가 커피보다 더 싸요", "커피가 주스보다 제일 싸요", "커피가 주스보다 더 싸요", "커피보다 주스가 더 싸요"],
+          "answer": 2,
+          "why": "보다 goes on juice, the thing you compare with, and 더 stands before 싸요."
+        },
+        {
+          "q": "Someone says 저는 과일을 제일 좋아해요. What do you learn?",
+          "options": ["Fruit is their favourite", "They like fruit, but not much", "They like all food"],
+          "answer": 0,
+          "why": "제일 좋아해요 is \"I like it the most\", so it is their favourite."
+        }
+      ],
+      "culture": "From Seoul to Busan a plane is faster in the air, but many people take the KTX express train. It needs about two and a half hours from one city centre to the other, and you don't have to check in. So which one is 제일 빨라요? It depends on when you start the clock."
+    },
+    {
+      "slug": "irregular-verbs",
+      "title": "Verbs that change shape",
+      "goal": "Use walk, listen, not know, choose and sing in everyday sentences.",
+      "description": "Learn the Korean verbs that change shape: 걷다 becomes 걸어요, 듣다 becomes 들어요 and 모르다 becomes 몰라요. With a table, audio, practice and a story.",
+      "intro": "Some of the most useful Korean verbs change a letter when 아요 or 어요 arrives. There are only two patterns to learn today, and one of them explains 빨라요 from the last lesson. After this, you know most of the shape changers of everyday Korean.",
+      "sentence": {
+        "text": "저는 매일 공원에서 걸어요.",
+        "translation": "I walk in the park every day.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "매일", "means": "every day" },
+          { "t": "공원", "means": "park" },
+          { "t": "에서", "means": "in, at (where you do something)" },
+          { "t": "걸어요", "means": "walk", "grammar": true, "note": "From 걷다. Its ㄷ turns into ㄹ before a vowel: 걷 + 어요 → 걸어요." }
+        ]
+      },
+      "words": ["geotda", "moreuda", "bureuda-call", "goreuda", "dareuda", "gongwon", "sinbal", "iyagihada"],
+      "grammar": {
+        "title": "ㄷ → ㄹ, and 르 → ㄹㄹ",
+        "body": [
+          "The first pattern is small: 걷다, to walk, and 듣다, to listen. Before a vowel their ㄷ turns into ㄹ: 걸어요, 들어요. Before a consonant nothing happens: 걷고 싶어요, I want to walk. Not every ㄷ does this. 닫다, to close, stays the same: 닫아요.",
+          "The second pattern is for verbs with 르 before 다. The ㅡ drops out, and a second ㄹ moves under the block before it: 모르다 becomes 몰라요, 부르다 becomes 불러요.",
+          "The vowel before 르 picks the ending. ㅗ and ㅏ take 라요: 골라요, 달라요. All others take 러요: 불러요.",
+          "The second ㄹ only comes with 아요, 어요 and the past. Before 고 싶어요 and ㄹ 거예요 you keep 르: 고르고 싶어요, 고를 거예요."
+        ],
+        "pattern": "걷다 → 걸어요, 모르다 → 몰라요",
+        "table": {
+          "head": ["Word", "Now", "Past", "Future"],
+          "rows": [
+            ["걷다", "걸어요", "걸었어요", "걸을 거예요"],
+            ["듣다", "들어요", "들었어요", "들을 거예요"],
+            ["모르다", "몰라요", "몰랐어요", "모를 거예요"],
+            ["부르다", "불러요", "불렀어요", "부를 거예요"],
+            ["고르다", "골라요", "골랐어요", "고를 거예요"],
+            ["다르다", "달라요", "달랐어요", "다를 거예요"],
+            ["빠르다", "빨라요", "빨랐어요", "빠를 거예요"]
+          ]
+        },
+        "examples": [
+          { "text": "저는 자주 음악을 들어요.", "translation": "I often listen to music." },
+          { "text": "그 사람 이름을 몰라요.", "translation": "I don't know that person's name." },
+          { "text": "제 신발하고 언니 신발은 달라요.", "translation": "My shoes and my sister's shoes are different." }
+        ],
+        "tip": "Learn 몰라요, \"I don't know\", as your model. You will say it a lot, and 골라요, 달라요 and 빨라요 rhyme with it.",
+        "check": { "q": "How does 부르다, to call or sing, sound in polite speech?", "options": ["부르어요", "불러요", "불라요"], "answer": 1, "why": "The ㅡ drops, a second ㄹ comes in, and the vowel before is ㅜ. So the ending is 어요: 불러요." }
+      },
+      "fill": [
+        { "text": "아버지는 매일 공원에서 __.", "translation": "My father walks in the park every day.", "options": ["걷어요", "걸아요", "걸어요"], "answer": 2, "why": "The ㄷ of 걷다 turns into ㄹ before a vowel, and ㅓ takes 어요: 걸어요." },
+        { "text": "저는 그 노래를 __.", "translation": "I don't know that song.", "options": ["몰라요", "모르요", "모라요"], "answer": 0, "why": "모르다 loses its ㅡ and gets a second ㄹ: 몰라요." },
+        { "text": "우리는 편한 신발을 __.", "translation": "We chose comfortable shoes.", "options": ["고랐어요", "골랐어요", "골렀어요"], "answer": 1, "why": "고르다 doubles its ㄹ, and the vowel before is ㅗ, so it takes 았어요: 골랐어요." }
+      ],
+      "build": [
+        { "en": "I don't know Yuna's phone number.", "tiles": ["유나 씨", "전화번호를", "몰라요."] },
+        {
+          "en": "My older sister listens to Korean songs every day.",
+          "tiles": ["언니는", "매일", "한국", "노래를", "들어요."],
+          "also": [["언니는", "한국", "노래를", "매일", "들어요."], ["매일", "언니는", "한국", "노래를", "들어요."]]
+        },
+        {
+          "en": "I talked with a friend in the park.",
+          "tiles": ["공원에서", "친구하고", "이야기했어요."],
+          "also": [["친구하고", "공원에서", "이야기했어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "걸어요.", "translation": "I walk.", "note": "걷다 with its ㄹ. The verb will stay at the end in every step." },
+        { "text": "공원에서 걸어요.", "translation": "I walk in the park.", "note": "에서 shows where you do it." },
+        { "text": "친구하고 공원에서 걸어요.", "translation": "I walk in the park with a friend.", "note": "하고 means \"with\" here." },
+        { "text": "저는 주말에 친구하고 공원에서 걸어요.", "translation": "At the weekend I walk in the park with a friend.", "note": "Who and when come first. This is the most common order: who, when, with whom, where, do." }
+      ],
+      "mistakes": [
+        { "en": "I listened to music.", "wrong": "음악을 듣었어요.", "right": "음악을 들었어요.", "why": "The past ending starts with a vowel, so the ㄷ of 듣다 turns into ㄹ." },
+        { "en": "I don't know.", "wrong": "저는 안 알아요.", "right": "저는 몰라요.", "why": "There is a verb for \"to know\", but Koreans don't put 안 before it. Not knowing has its own verb: 모르다." }
+      ],
+      "dialogue": {
+        "scene": "Hana and Junho are walking in the park. Somebody behind the trees is singing.",
+        "lines": [
+          { "who": "Hana", "text": "저 사람은 노래를 자주 불러요. 무슨 노래예요?", "translation": "That person often sings. What song is it?" },
+          { "who": "Junho", "text": "저도 몰라요.", "translation": "I don't know either." },
+          { "who": "Hana", "text": "준호 씨는 매일 음악을 들어요. 저 노래를 몰라요?", "translation": "You listen to music every day. You don't know that song?" },
+          { "who": "Junho", "text": "네, 제 음악하고 달라요.", "translation": "That's right, it's different from my music." },
+          { "who": "Hana", "text": "어? 저 사람은 준호 씨 아버지예요!", "translation": "Oh? That's your father, Junho!" },
+          { "who": "Junho", "text": "아버지 노래를 오늘 처음 들었어요!", "translation": "Today is the first time I've heard my father sing!" }
+        ],
+        "check": { "q": "Who is singing?", "options": ["A friend of Hana", "A singer", "Junho's father"], "answer": 2, "why": "Hana sees it: 저 사람은 준호 씨 아버지예요." }
+      },
+      "story": {
+        "title": "The red shoes",
+        "lines": [
+          { "text": "누나는 매일 공원에서 걸어요.", "translation": "My older sister walks in the park every day." },
+          { "text": "신발이 작았어요. 발이 아팠어요.", "translation": "Her shoes were small. Her feet hurt." },
+          { "text": "토요일에 누나하고 큰 신발 가게에 갔어요.", "translation": "On Saturday I went to a big shoe shop with her." },
+          { "text": "저는 편한 파란색 신발을 골랐어요.", "translation": "I chose comfortable blue shoes." },
+          { "text": "누나는 빨간색 구두를 신었어요. “이 구두가 더 예뻐요!”", "translation": "My sister put on red dress shoes. \"These are prettier!\"" },
+          { "text": "어제 공원에서 누나를 봤어요. 누나는 아주 느렸어요.", "translation": "Yesterday I saw my sister in the park. She was very slow." },
+          { "text": "발이 또 아팠어요!", "translation": "Her feet hurt again!" },
+          { "text": "오늘 누나는 파란색 신발을 샀어요.", "translation": "Today my sister bought the blue shoes." },
+          { "text": "지금은 누나가 공원에서 제일 빨라요.", "translation": "Now she is the fastest in the park." }
+        ],
+        "check": {
+          "q": "Why was the sister slow in the park?",
+          "options": ["Her new shoes hurt", "She was singing", "She was talking to a friend"],
+          "answer": 0,
+          "why": "She wore the red dress shoes, and then 발이 또 아팠어요, her feet hurt again."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"I want to walk\"?", "options": ["걸고 싶어요", "걷고 싶어요", "걸어 싶어요"], "answer": 1, "why": "고 starts with a consonant, so the ㄷ of 걷다 stays: 걷고 싶어요." },
+        { "q": "이 색깔하고 저 색깔은 … Which form of 다르다 finishes the sentence?", "options": ["달러요", "다르요", "달라요", "다라요"], "answer": 2, "why": "르 loses its ㅡ and doubles the ㄹ. The vowel before is ㅏ, so it is 달라요." }
+      ],
+      "culture": "In the middle of Seoul you can walk along 청계천, a stream below street level. For decades it lay under a road and a raised motorway. The city took them away and opened the stream again in 2005, and in summer people cool their feet in the water."
+    }
+  ]
+}

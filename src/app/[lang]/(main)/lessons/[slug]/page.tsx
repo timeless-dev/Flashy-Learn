@@ -1,15 +1,18 @@
-import { ArrowLeft, ArrowRight, Play } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, Play, X } from "lucide-react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { AudioButton } from "@/components/audio-button";
 import { JsonLd } from "@/components/json-ld";
+import { GrammarTable } from "@/components/lessons/grammar-table";
+import { LetterList, SoundGrid } from "@/components/lessons/letters";
+import { SentenceParts } from "@/components/lessons/sentence-parts";
 import { DeckSkeleton } from "@/components/page-skeletons";
 import { buttonVariants } from "@/components/ui/button";
 import { getLanguage, getTopics } from "@/lib/content";
 import { getLesson, getLessons, getLessonWords } from "@/lib/lessons";
-import type { LessonExample } from "@/lib/lessons/types";
+import { type LessonExample, lessonMinutes } from "@/lib/lessons/types";
 import { breadcrumbs, ORGANIZATION, pageMeta } from "@/lib/seo";
 import { absolute } from "@/lib/site";
 import { spokenTerm } from "@/lib/study-text";
@@ -61,7 +64,8 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
   const [language, words, topics] = await Promise.all([getLanguage(lang), getLessonWords(lang, [slug]), getTopics(lang)]);
   if (!language || !found) notFound();
   const { lesson, n, previous, next } = found;
-  const { grammar, dialogue } = lesson;
+  const { grammar, dialogue, sentence, letters, sounds, grow, mistakes, story } = lesson;
+  const minutes = lessonMinutes(lesson);
   const path = `/${lang}/lessons/${slug}`;
   const start = (
     <Link href={`${path}/start`} className={buttonVariants({ size: "xl", variant: "dark" })}>
@@ -87,7 +91,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
             learningResourceType: "Lesson",
             educationalLevel: "Beginner",
             teaches: lesson.goal,
-            timeRequired: "PT8M",
+            timeRequired: `PT${minutes.split("–")[1]}M`,
             isAccessibleForFree: true,
             provider: ORGANIZATION,
             isPartOf: { "@type": "Course", name: `${language.name} for beginners`, description: `Short lessons for people who are new to ${language.name}.`, provider: ORGANIZATION, url: absolute(`/${lang}/lessons`) },
@@ -108,6 +112,27 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
       </header>
 
       <p className="font-kr text-lg leading-relaxed text-slate-700">{lesson.intro}</p>
+
+      {sentence && (
+        <section className="space-y-4">
+          <H2>Start with a sentence</H2>
+          <p className="text-base text-slate-700">Tap each piece to see what it does. The yellow ones are what this lesson is about.</p>
+          <SentenceParts sentence={sentence} />
+        </section>
+      )}
+
+      {letters && (
+        <section className="space-y-4">
+          <H2>New letters</H2>
+          <LetterList letters={letters} />
+          {sounds && (
+            <>
+              <p className="text-base text-slate-700">Read each block first, then tap it to hear if you were right.</p>
+              <SoundGrid sounds={sounds} />
+            </>
+          )}
+        </section>
+      )}
 
       <section className="space-y-4">
         <H2>Words in this lesson</H2>
@@ -140,6 +165,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
             <p key={p}>{p}</p>
           ))}
         </div>
+        {grammar.table && <GrammarTable table={grammar.table} />}
         <ul className="grid gap-2.5">
           {grammar.examples.map((e) => (
             <li key={e.text} className="rounded-3xl bg-card p-4">
@@ -152,17 +178,66 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
         </p>
       </section>
 
-      <section className="space-y-4">
-        <H2>Conversation</H2>
-        <p className="text-base text-slate-700">{dialogue.scene}</p>
-        <ul className="grid gap-4 rounded-3xl bg-card p-5">
-          {dialogue.lines.map((l, i) => (
-            <li key={i}>
-              <Sentence lang={lang} line={l} who={l.who} />
-            </li>
-          ))}
-        </ul>
-      </section>
+      {grow && (
+        <section className="space-y-4">
+          <H2>Make it longer</H2>
+          <ol className="grid gap-2.5">
+            {grow.map((g) => (
+              <li key={g.text} className="rounded-3xl bg-card p-4">
+                <Sentence lang={lang} line={g} />
+                <p className="font-kr mt-2 border-t border-slate-100 pt-2 text-sm leading-relaxed text-slate-700">{g.note}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {mistakes && (
+        <section className="space-y-4">
+          <H2>Easy to get wrong</H2>
+          <ul className="grid gap-2.5">
+            {mistakes.map((m) => (
+              <li key={m.en} className="rounded-3xl bg-card p-4 text-slate-700">
+                <p className="text-sm">{m.en}</p>
+                <p className="font-kr mt-1.5 flex items-start gap-2 text-lg leading-snug">
+                  <X className="mt-1 size-4 shrink-0 text-tomato" aria-label="Wrong" /> <s lang={lang}>{m.wrong}</s>
+                </p>
+                <p className="font-kr mt-1 flex items-start gap-2 text-lg font-bold leading-snug text-ink">
+                  <Check className="mt-1 size-4 shrink-0" strokeWidth={3} aria-label="Right" /> <span lang={lang}>{m.right}</span>
+                </p>
+                <p className="font-kr mt-1.5 text-sm leading-relaxed">{m.why}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {dialogue && (
+        <section className="space-y-4">
+          <H2>Conversation</H2>
+          <p className="font-kr text-base text-slate-700">{dialogue.scene}</p>
+          <ul className="grid gap-4 rounded-3xl bg-card p-5">
+            {dialogue.lines.map((l, i) => (
+              <li key={i}>
+                <Sentence lang={lang} line={l} who={l.who} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {story && (
+        <section className="space-y-4">
+          <H2>Read a story: {story.title}</H2>
+          <ul className="grid gap-4 rounded-3xl bg-card p-5">
+            {story.lines.map((l, i) => (
+              <li key={i}>
+                <Sentence lang={lang} line={l} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="space-y-3">
         <H2>Good to know</H2>
@@ -171,7 +246,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
 
       <section className="rounded-[2rem] bg-leaf p-6 text-ink sm:p-8">
         <h2 className="font-display text-3xl uppercase leading-none sm:text-4xl">Now try it yourself</h2>
-        <p className="mt-3 max-w-xl text-base font-medium leading-snug">Practise these words, build two sentences and take a short test. It takes 5 to 8 minutes and needs no account.</p>
+        <p className="mt-3 max-w-xl text-base font-medium leading-snug">Practise these words, build {letters ? "words from letters" : "your own sentences"} and take a short test. It takes {minutes} minutes and needs no account.</p>
         <div className="mt-5">{start}</div>
       </section>
 

@@ -1,0 +1,246 @@
+{
+  "slug": "read-anything",
+  "title": "Read Hangul: blocks of every shape",
+  "goal": "Read any Korean sign, menu or name.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "hangul-ae-e",
+      "title": "The vowels ㅐ and ㅔ",
+      "goal": "Read words with ㅐ and ㅔ, such as dog, song, shop and yesterday.",
+      "description": "The Korean vowels ㅐ and ㅔ sound the same today. Learn how to read both, plus ㅒ and ㅖ, with words like dog, shop and cake, audio and a quick test.",
+      "intro": "Here is a rare gift: two letters, one sound. ㅐ and ㅔ used to be different, but most Koreans today say them the same way, like the e in \"bed\". For reading that makes life easy. For spelling, you just remember the word.",
+      "letters": [
+        { "char": "ㅐ", "sound": "ae", "hint": "Like \"e\" in \"bed\". It looks like the letter H." },
+        { "char": "ㅔ", "sound": "e", "hint": "Like \"e\" in \"bed\" too. Older speakers make it a little tighter." },
+        { "char": "ㅒ", "sound": "yae", "hint": "ㅐ with a y in front. Rare: you meet it in 얘기, talk." },
+        { "char": "ㅖ", "sound": "ye", "hint": "ㅔ with a y in front, like \"ye\" in \"yes\". After a consonant, people often drop the y." }
+      ],
+      "sounds": ["애", "개", "내", "대", "배", "새", "해", "게", "네", "세", "예", "재", "태", "케"],
+      "words": ["gae-dog", "sae-bird", "bae-pear", "norae", "gage", "sigye", "eoje", "keikeu"],
+      "grammar": {
+        "title": "Same sound, two spellings",
+        "body": [
+          "ㅐ is ㅏ and ㅣ pushed together, and ㅔ is ㅓ and ㅣ. That is also how the letters are drawn. Both stand to the right of the consonant: 개, 게.",
+          "Because they sound alike, Koreans themselves sometimes ask \"is that ㅏㅣ or ㅓㅣ?\" when they spell a name. So don't worry when you can't hear a difference.",
+          "The y rule still works: an extra stroke makes ㅒ and ㅖ. In 시계, a clock or watch, most people simply say \"shi-ge\"."
+        ],
+        "pattern": "ㅏ + ㅣ = ㅐ · ㅓ + ㅣ = ㅔ",
+        "table": {
+          "head": ["Letter", "Sound", "Example"],
+          "rows": [["ㅐ", "e as in bed", "노래 song"], ["ㅔ", "e as in bed", "가게 shop"], ["ㅒ", "ye", "얘기 talk"], ["ㅖ", "ye, often just e", "시계 watch"]]
+        },
+        "examples": [
+          { "text": "노래", "translation": "song" },
+          { "text": "어제", "translation": "yesterday" },
+          { "text": "케이크", "translation": "cake" }
+        ],
+        "tip": "개, a dog, has ㅐ. 게, a crab, has ㅔ. They sound the same, so Koreans also need the sentence to know which animal it is.",
+        "check": { "q": "Which of these sounds the same as 개?", "options": ["거", "고", "게"], "answer": 2, "why": "ㅐ and ㅔ are said the same way today, so 개 and 게 sound alike." }
+      },
+      "build": [
+        { "en": "song (no-rae)", "tiles": ["ㄴ", "ㅗ", "ㄹ", "ㅐ"], "spell": true },
+        { "en": "shop (ga-ge)", "tiles": ["ㄱ", "ㅏ", "ㄱ", "ㅔ"], "spell": true },
+        { "en": "watch; clock (si-gye)", "tiles": ["ㅅ", "ㅣ", "ㄱ", "ㅖ"], "spell": true }
+      ],
+      "test": [
+        { "q": "Which two letters sound the same today?", "options": ["ㅏ and ㅓ", "ㅗ and ㅜ", "ㅐ and ㅔ"], "answer": 2, "why": "Most speakers no longer make a difference between ㅐ and ㅔ." },
+        { "q": "How do you read 어제?", "options": ["eo-je", "a-je", "eo-ji", "o-je"], "answer": 0, "why": "어 has the stroke on the left, so it is \"eo\". 제 is \"je\"." }
+      ],
+      "culture": "Many Korean names in English letters look odd for a reason. The family name 배 is often written Bae and 최 Choi. Romanization is only a rough guide, which is why reading Hangul pays off so quickly."
+    },
+    {
+      "slug": "hangul-double",
+      "title": "Tight double letters: ㄲ ㄸ ㅃ ㅆ ㅉ",
+      "goal": "Read and say the five tight letters in words like rabbit, dad and stew.",
+      "description": "Learn the Korean double consonants ㄲ, ㄸ, ㅃ, ㅆ and ㅉ: how to say them without air, how they differ from ㄱ and ㅋ, with audio and practice.",
+      "intro": "You know soft letters and breathy letters. Now come the tight ones, and they are easy to spot: a soft letter written twice. They have no air at all and sound short and firm, like the k in \"sky\".",
+      "letters": [
+        { "char": "ㄲ", "sound": "kk", "hint": "Like \"k\" in \"sky\": tight, with no air." },
+        { "char": "ㄸ", "sound": "tt", "hint": "Like \"t\" in \"stop\": tight, with no air." },
+        { "char": "ㅃ", "sound": "pp", "hint": "Like \"p\" in \"spy\": tight, with no air." },
+        { "char": "ㅆ", "sound": "ss", "hint": "A sharp, strong \"s\", as in \"sun\"." },
+        { "char": "ㅉ", "sound": "jj", "hint": "Like the \"tch\" in \"matches\", tight and with no air." }
+      ],
+      "sounds": ["가", "까", "카", "다", "따", "타", "바", "빠", "파", "사", "싸", "자", "짜", "차"],
+      "words": ["appa", "oppa", "eokkae", "tokki", "jjigae", "bissada", "ajeossi", "tto"],
+      "grammar": {
+        "title": "Soft, breathy, tight",
+        "body": [
+          "Korean has families of three. 가 is soft, 카 has a puff of air, and 까 is tight. For a tight sound, hold your breath for a moment and let the sound snap out, a little higher than usual.",
+          "English has these sounds too, but hides them behind an s. Say \"sky\" slowly, then leave out the s: what is left is close to 까이.",
+          "The difference matters. 싸다 means to be cheap and 사다 means to buy. 짜다 is to be salty and 자다 is to sleep. People understand you from the sentence, so just keep listening and copying."
+        ],
+        "pattern": "가 soft · 카 with air · 까 tight",
+        "table": {
+          "head": ["Soft", "Breathy", "Tight"],
+          "rows": [["ㄱ 가", "ㅋ 카", "ㄲ 까"], ["ㄷ 다", "ㅌ 타", "ㄸ 따"], ["ㅂ 바", "ㅍ 파", "ㅃ 빠"], ["ㅈ 자", "ㅊ 차", "ㅉ 짜"], ["ㅅ 사", "none", "ㅆ 싸"]]
+        },
+        "examples": [
+          { "text": "토끼", "translation": "rabbit" },
+          { "text": "오빠", "translation": "older brother of a woman" },
+          { "text": "찌개", "translation": "stew" }
+        ],
+        "tip": "Two letters, twice the pressure, zero air.",
+        "check": { "q": "Which one is tight?", "options": ["타", "다", "따"], "answer": 2, "why": "따 has the double ㄸ. 타 has air, and 다 is soft." }
+      },
+      "build": [
+        { "en": "rabbit (to-kki)", "tiles": ["ㅌ", "ㅗ", "ㄲ", "ㅣ"], "spell": true },
+        { "en": "dad (a-ppa)", "tiles": ["ㅇ", "ㅏ", "ㅃ", "ㅏ"], "spell": true },
+        { "en": "stew (jji-gae)", "tiles": ["ㅉ", "ㅣ", "ㄱ", "ㅐ"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "How do you say a tight letter like ㅃ?",
+          "options": ["With a strong puff of air", "With no air, short and firm", "Twice, one after the other"],
+          "answer": 1,
+          "why": "It is one sound. Hold back the air and let it snap, like the p in \"spy\"."
+        },
+        { "q": "How do you read 아저씨?", "options": ["a-jeo-ssi", "a-ja-ssi", "a-jeo-chi", "o-jeo-ssi"], "answer": 0, "why": "저 has the stroke on the left, \"jeo\", and ㅆ is the strong s." }
+      ],
+      "culture": "오빠 is what a woman calls her older brother, and also an older male friend or her boyfriend. Fans shout it at singers. A man never says it to his own older brother: for him the word is 형, which you will learn later."
+    },
+    {
+      "slug": "hangul-combined-vowels",
+      "title": "Combined vowels: ㅘ ㅝ ㅚ ㅟ ㅢ",
+      "goal": "Read vowels made of two parts, in words like chair, doctor and snack.",
+      "description": "Learn the last Korean vowels: ㅘ, ㅝ, ㅚ, ㅟ, ㅢ, ㅙ and ㅞ. See how two vowels melt into one sound, with audio, real words and a quick test.",
+      "intro": "These are the last vowels, and they look worse than they are. Each one is two vowels you know, said so fast that they melt together. Say \"o\" and \"a\" quickly and you get \"wa\". After this lesson, no Korean vowel can surprise you.",
+      "letters": [
+        { "char": "ㅘ", "sound": "wa", "hint": "ㅗ + ㅏ, like \"wa\" in \"want\"." },
+        { "char": "ㅝ", "sound": "wo", "hint": "ㅜ + ㅓ, like \"wo\" in \"won\"." },
+        { "char": "ㅟ", "sound": "wi", "hint": "ㅜ + ㅣ, like \"we\"." },
+        { "char": "ㅢ", "sound": "ui", "hint": "ㅡ + ㅣ, said quickly with flat lips." },
+        { "char": "ㅚ", "sound": "oe", "hint": "Looks like ㅗ + ㅣ, but is said like \"we\" in \"wet\"." },
+        { "char": "ㅙ", "sound": "wae", "hint": "ㅗ + ㅐ, like \"we\" in \"wet\"." },
+        { "char": "ㅞ", "sound": "we", "hint": "ㅜ + ㅔ, like \"we\" in \"wet\"." }
+      ],
+      "sounds": ["와", "워", "위", "의", "외", "과", "궈", "귀", "돼", "쥐", "화", "회", "봐", "줘"],
+      "words": ["uija", "uisa", "gwaja", "gwi", "gawi", "dwaeji", "gyohoe", "seuweteo"],
+      "grammar": {
+        "title": "Two vowels in one breath",
+        "body": [
+          "Start with the flat vowel under the consonant, then add the tall one on the right: 고 and ㅏ make 과. The block is still one beat, so 과자 has two beats, gwa-ja.",
+          "Three of them, ㅚ, ㅙ and ㅞ, sound the same today: like \"we\" in \"wet\". You only need to tell them apart when you write.",
+          "ㅢ has a clear sound only at the start of a word, as in 의자 and 의사. In the middle or at the end of a word, most people just say ㅣ: 회의 sounds like \"hwe-i\"."
+        ],
+        "pattern": "flat vowel + tall vowel = one quick sound",
+        "table": {
+          "head": ["Parts", "Together", "Example"],
+          "rows": [["ㅗ + ㅏ", "ㅘ wa", "과자 snack"], ["ㅜ + ㅓ", "ㅝ wo", "줘요 gives"], ["ㅜ + ㅣ", "ㅟ wi", "귀 ear"], ["ㅡ + ㅣ", "ㅢ ui", "의사 doctor"], ["ㅗ + ㅣ", "ㅚ we", "교회 church"]]
+        },
+        "examples": [
+          { "text": "의자", "translation": "chair" },
+          { "text": "돼지", "translation": "pig" },
+          { "text": "더워요", "translation": "It's hot." }
+        ],
+        "tip": "If you know ㅗ and ㅏ, you know ㅘ. Say them faster and faster.",
+        "check": { "q": "Which word is \"gwa-ja\", a snack?", "options": ["과자", "의자", "가위"], "answer": 0, "why": "ㄱ with ㅘ is \"gwa\", and 자 is \"ja\"." }
+      },
+      "build": [
+        { "en": "snack (gwa-ja)", "tiles": ["ㄱ", "ㅘ", "ㅈ", "ㅏ"], "spell": true },
+        { "en": "doctor (ui-sa)", "tiles": ["ㅇ", "ㅢ", "ㅅ", "ㅏ"], "spell": true },
+        { "en": "scissors (ga-wi)", "tiles": ["ㄱ", "ㅏ", "ㅇ", "ㅟ"], "spell": true }
+      ],
+      "test": [
+        { "q": "Which three vowels sound the same today?", "options": ["ㅘ, ㅝ and ㅢ", "ㅚ, ㅙ and ㅞ", "ㅟ, ㅢ and ㅣ"], "answer": 1, "why": "All three are said like \"we\" in \"wet\"." },
+        { "q": "How do you read 귀?", "options": ["gu", "gwa", "gwi", "gui-i"], "answer": 2, "why": "ㅜ and ㅣ melt into \"wi\", so ㄱ with ㅟ is \"gwi\"." }
+      ],
+      "culture": "In Korea scissors, 가위, are a kitchen tool. In a barbecue restaurant the staff will cut the meat on your grill with a big pair, and nobody uses a knife at the table."
+    },
+    {
+      "slug": "hangul-final-soft",
+      "title": "A letter at the bottom: ㄴ ㄹ ㅁ ㅇ",
+      "goal": "Read blocks that end in n, l, m or ng, like mountain, moon and room.",
+      "description": "Korean blocks can have a third letter at the bottom. Learn the final consonants ㄴ, ㄹ, ㅁ and ㅇ with audio, words like door and river, and a test.",
+      "intro": "So far your blocks had two parts. Many Korean blocks have a third one, sitting at the bottom: 문, 산, 밤. Koreans call it 받침, \"batchim\", which means support. In this lesson you meet the four that ring on, like a hum.",
+      "letters": [
+        { "char": "ㄴ", "sound": "n", "hint": "At the bottom: \"n\" as in \"sun\". 산, 문, 손." },
+        { "char": "ㄹ", "sound": "l", "hint": "At the bottom it is a clear \"l\". The tip of your tongue stays up: 발." },
+        { "char": "ㅁ", "sound": "m", "hint": "At the bottom: \"m\" as in \"mum\". Close your lips: 밤." },
+        { "char": "ㅇ", "sound": "ng", "hint": "At the bottom it does make a sound: \"ng\" as in \"song\". 방, 강." }
+      ],
+      "sounds": ["산", "삼", "상", "살", "문", "물", "뭉", "반", "발", "밤", "방", "강", "감", "간"],
+      "words": ["mun-door", "san", "bang-room", "gang-river", "son", "nun-eye", "bam-night", "bal"],
+      "grammar": {
+        "title": "The letter at the bottom",
+        "body": [
+          "Read a block from top to bottom and from left to right: 문 is ㅁ, ㅜ, ㄴ, \"mun\". It is still one beat, so don't add a vowel after it.",
+          "The circle ㅇ has two jobs. At the top it is silent. At the bottom it is \"ng\". In 강 you hear it, in 아 you don't.",
+          "ㄹ changes too. At the top it is a quick tap, at the bottom it becomes an l, and you hold it: 발, 물."
+        ],
+        "pattern": "consonant + vowel + bottom letter = one beat",
+        "table": {
+          "head": ["Bottom letter", "Sound", "Example"],
+          "rows": [["ㄴ", "n", "산 mountain"], ["ㄹ", "l", "발 foot"], ["ㅁ", "m", "밤 night"], ["ㅇ", "ng", "방 room"]]
+        },
+        "examples": [
+          { "text": "강", "translation": "river" },
+          { "text": "눈", "translation": "eye; snow" },
+          { "text": "안녕!", "translation": "Hi! (to a friend)" }
+        ],
+        "tip": "ㅇ on top: silent. ㅇ at the bottom: ng, like a bell that rings on.",
+        "check": { "q": "Which block is said \"bang\"?", "options": ["반", "방", "밤"], "answer": 1, "why": "ㅇ at the bottom is ng. 반 is \"ban\" and 밤 is \"bam\"." }
+      },
+      "build": [
+        { "en": "mountain (san)", "tiles": ["ㅅ", "ㅏ", "ㄴ"], "spell": true },
+        { "en": "river (gang)", "tiles": ["ㄱ", "ㅏ", "ㅇ"], "spell": true },
+        { "en": "hi (an-nyeong)", "tiles": ["ㅇ", "ㅏ", "ㄴ", "ㄴ", "ㅕ", "ㅇ"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "What does ㅇ do at the bottom of a block?",
+          "options": ["Nothing, it is silent", "It sounds like ng", "It makes the vowel longer"],
+          "answer": 1,
+          "why": "Only at the top is it silent. At the bottom it is ng, as in 강."
+        },
+        { "q": "How do you read 손?", "options": ["sol", "som", "son", "song"], "answer": 2, "why": "ㅅ, ㅗ and ㄴ at the bottom: \"son\", a hand." }
+      ],
+      "culture": "Mountains and rivers are all over Korean place names, and now you can spot them. 산 at the end is a mountain, as in 남산 in Seoul. 강 is a river, as in 한강, the wide river that cuts the city in two."
+    },
+    {
+      "slug": "hangul-final-stops",
+      "title": "Final stops, and how blocks link",
+      "goal": "Read any Korean block, and link it smoothly to the next one.",
+      "description": "Finish Hangul: learn the final stops ㄱ, ㄷ and ㅂ, why seven letters share one ending sound, and how Korean blocks link together, with audio.",
+      "intro": "This is the last step: after this lesson you can read any Korean word aloud. Some letters at the bottom of a block don't ring, they stop. And when the next block starts with a vowel, the bottom letter moves over. It sounds small, but it makes you sound Korean.",
+      "letters": [
+        { "char": "ㄱ", "sound": "k", "hint": "At the bottom: a k that stops before it is finished, as in \"book!\" said sharply. ㅋ and ㄲ sound the same here." },
+        { "char": "ㄷ", "sound": "t", "hint": "At the bottom: a t without release. ㅌ, ㅅ, ㅆ, ㅈ, ㅊ and ㅎ all end up as this sound too." },
+        { "char": "ㅂ", "sound": "p", "hint": "At the bottom: close your lips and stay there. ㅍ sounds the same here." }
+      ],
+      "sounds": ["악", "앋", "압", "박", "밭", "밥", "국", "굽", "목", "못", "몹", "입", "익", "잇"],
+      "words": ["ot", "kkot", "yak", "ip", "bueok", "subak", "mok", "ap"],
+      "grammar": {
+        "title": "Three stops, and a bridge",
+        "body": [
+          "At the bottom of a block, many letters fall together into three stops: k, t and p. Get your mouth ready for the sound and then don't let go. 옷 is written with ㅅ, but it ends in a t: \"ot\". 꽃 and 앞 do the same: \"kkot\", \"ap\".",
+          "Now the bridge. If the next block starts with the silent ㅇ, the bottom letter moves into the empty place and gets its own sound back. 옷이 is said \"o-shi\", 꽃이 is \"kko-chi\", 앞에 is \"a-pe\".",
+          "So why write 옷 with ㅅ if it sounds like t? Because the real letter comes back as soon as a vowel follows. The spelling keeps the word looking the same every time. A few words have two letters at the bottom. On its own you hear only one of them: 값 is \"gap\". Before a vowel you hear both: 없어요 is \"eop-seo-yo\"."
+        ],
+        "pattern": "bottom letter + ㅇ → the letter moves over: 옷이 = o-shi",
+        "table": {
+          "head": ["Written at the bottom", "You hear", "+ a vowel"],
+          "rows": [["ㄱ ㅋ ㄲ", "k: 부엌 bu-eok", "부엌에 bu-eo-ke"], ["ㅂ ㅍ", "p: 앞 ap", "앞에 a-pe"], ["ㄷ ㅌ ㅅ ㅆ ㅈ ㅊ", "t: 꽃 kkot", "꽃이 kko-chi"]]
+        },
+        "examples": [
+          { "text": "옷이 예뻐요.", "translation": "The clothes are pretty." },
+          { "text": "꽃이 예뻐요.", "translation": "The flower is pretty." },
+          { "text": "수박", "translation": "watermelon" }
+        ],
+        "tip": "At the end: stop. Before a vowel: move over.",
+        "check": { "q": "How is 옷 said on its own?", "options": ["os", "ot", "osh"], "answer": 1, "why": "At the bottom of a block ㅅ becomes the stop t. Before a vowel it comes back: 옷이, \"o-shi\"." }
+      },
+      "build": [
+        { "en": "watermelon (su-bak)", "tiles": ["ㅅ", "ㅜ", "ㅂ", "ㅏ", "ㄱ"], "spell": true },
+        { "en": "flower (kkot)", "tiles": ["ㄲ", "ㅗ", "ㅊ"], "spell": true },
+        { "en": "kitchen (bu-eok)", "tiles": ["ㅂ", "ㅜ", "ㅇ", "ㅓ", "ㅋ"], "spell": true }
+      ],
+      "test": [
+        { "q": "How do you read 앞에 aloud?", "options": ["ap-e with a pause", "a-pe", "a-be"], "answer": 1, "why": "The next block starts with the silent ㅇ, so ㅍ moves over: a-pe." },
+        { "q": "Which of these does not end in a t sound?", "options": ["옷", "꽃", "입", "못"], "answer": 2, "why": "입 ends in p. ㅅ and ㅊ at the bottom all turn into t." }
+      ],
+      "culture": "You can now read every sign in Seoul, even before you know what it says. Try it on café menus and subway maps: a lot of it turns out to be English in Korean clothes, like 아이스크림 or 샌드위치."
+    }
+  ]
+}

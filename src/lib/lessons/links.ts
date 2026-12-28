@@ -10,6 +10,28 @@ export interface LessonRef {
   n: number;
 }
 
+/** A part of the course in the list of lessons: the lessons from `from` to `to`. */
+export interface UnitRef {
+  /** The checkpoint's name in saved results. */
+  id: string;
+  title: string;
+  goal: string;
+  stage: string;
+  from: number;
+  to: number;
+  /** The checkpoint of the earlier short course whose pass counts here. */
+  oldCheckpoint?: number;
+}
+
+/**
+ * Where to go on: the first lesson not passed yet, counted from the earliest one that was. Who started further on, or before
+ * lessons were added in front, isn't sent back to the beginning. What was skipped there comes last.
+ */
+export function nextLesson<T>(lessons: T[], passed: (lesson: T) => boolean): T | undefined {
+  const open = (l: T) => !passed(l);
+  return lessons.slice(Math.max(0, lessons.findIndex(passed))).find(open) ?? lessons.find(open);
+}
+
 export interface LessonLinks {
   lessons: { slug: string; title: string }[];
   /** Card key → index in lessons. */

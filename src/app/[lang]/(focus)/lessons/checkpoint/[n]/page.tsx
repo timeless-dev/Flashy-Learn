@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { LessonPlayer } from "@/components/lessons/lesson-player";
 import { SessionSkeleton } from "@/components/session-ui";
-import { checkpointLessons, getLessonWords, getLessons } from "@/lib/lessons";
+import { checkpointLessons, getLessonWords, getLessons, unitRefs } from "@/lib/lessons";
 import { CHECKPOINT_EVERY } from "@/lib/lessons/links";
 import { NO_INDEX } from "@/lib/seo";
 
@@ -28,6 +28,6 @@ async function Player({ params }: Pick<Props, "params">) {
   const next = getLessons(lang)[n * CHECKPOINT_EVERY];
   const cards = await getLessonWords(lang, lessons.map((l) => l.slug));
   return (
-    <LessonPlayer key={n} cards={cards} checkpoint={{ n, from, to: from + lessons.length - 1, lessons, next: next ? { slug: next.slug, title: next.title } : null }} />
+    <LessonPlayer key={n} cards={cards} checkpoint={{ id: unitRefs(lang)[n - 1]?.id ?? n, n, from, to: from + lessons.length - 1, lessons, next: next ? { slug: next.slug, title: next.title } : null }} />
   );
 }

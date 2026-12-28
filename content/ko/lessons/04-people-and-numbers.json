@@ -1,0 +1,471 @@
+{
+  "slug": "people-and-numbers",
+  "title": "People, numbers and prices",
+  "goal": "Talk about your family, count, order and pay.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "family-and-people",
+      "title": "Family in Korean: who do you have?",
+      "goal": "Talk about your family and say who you have or don't have.",
+      "description": "Talk about your family in Korean. Learn words for mother, father, brother and sister, and say \"I have\" or \"I don't have\" with 있어요 and 없어요.",
+      "intro": "Family comes up quickly when you get to know people in Korea. Two words carry the whole talk: 있어요, \"there is\", and 없어요, \"there isn't\". They also do the job of \"have\" and \"don't have\".",
+      "sentence": {
+        "text": "저는 남동생이 있어요.",
+        "translation": "I have a younger brother.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic", "note": "\"As for me …\" It says who you are talking about." },
+          { "t": "남동생", "means": "younger brother" },
+          { "t": "이", "means": "marks who is there", "grammar": true, "note": "이 after a consonant, 가 after a vowel. You know this tag from 아니에요." },
+          { "t": "있어요", "means": "there is; have", "grammar": true, "note": "From 있다, to exist. The opposite is 없어요." }
+        ]
+      },
+      "words": ["itda-exist", "eopda", "chingu", "namdongsaeng", "eonni", "eomeoni", "abeoji", "gajok"],
+      "grammar": {
+        "title": "I have, I don't have: 이/가 있어요, 없어요",
+        "body": [
+          "Korean says \"a younger brother exists\" where English says \"I have a younger brother\": 남동생이 있어요. For the opposite, use 없어요: 남동생이 없어요. In the word list you see the dictionary forms, 있다 and 없다.",
+          "The person or thing you have takes the tag 이 after a consonant (남동생이) or 가 after a vowel (친구가). If you want to say whose it is, start with that person and 은 or 는: 저는 남동생이 있어요.",
+          "In English you do something to the brother: you \"have\" him. In Korean he simply exists, so he is the one who gets 이 or 가. It is the same small tag that you put before 아니에요."
+        ],
+        "pattern": "person or thing + 이/가 있어요 / 없어요",
+        "table": {
+          "head": ["The word ends in …", "I have …", "I don't have …"],
+          "rows": [["a consonant: 남동생", "남동생이 있어요", "남동생이 없어요"], ["a consonant: 가족", "가족이 있어요", "가족이 없어요"], ["a vowel: 친구", "친구가 있어요", "친구가 없어요"], ["a vowel: 언니", "언니가 있어요", "언니가 없어요"]]
+        },
+        "examples": [
+          { "text": "남동생이 있어요.", "roman": "namdongsaengi isseoyo", "translation": "I have a younger brother." },
+          { "text": "한국 친구가 있어요.", "roman": "hanguk chinguga isseoyo", "translation": "I have a Korean friend." },
+          { "text": "저는 남동생이 없어요.", "roman": "jeoneun namdongsaengi eopseoyo", "translation": "I don't have a younger brother." }
+        ],
+        "tip": "없어요 starts with ㅓ, a bit like the \"uh\" in \"uh-uh\". That is the one that means you don't have it.",
+        "check": { "q": "How do you say \"I have a friend\"?", "options": ["친구예요", "친구이 있어요", "친구가 있어요"], "answer": 2, "why": "친구 ends in a vowel, so it takes 가. 친구예요 only says \"it is a friend\"." }
+      },
+      "fill": [
+        { "text": "저는 언니__ 있어요.", "translation": "I have an older sister.", "options": ["이", "가", "예요"], "answer": 1, "why": "언니 ends in a vowel, so the tag is 가." },
+        {
+          "text": "아니요, 남동생이 __.",
+          "translation": "No, I don't have a younger brother.",
+          "options": ["없어요", "있어요", "아니에요"],
+          "answer": 0,
+          "why": "없어요 says that there is none. 남동생이 아니에요 would mean \"he is not my younger brother\"."
+        },
+        { "text": "지갑__ 없어요!", "translation": "I don't have my wallet!", "options": ["가", "이에요", "이"], "answer": 2, "why": "지갑 ends in the consonant ㅂ, so it takes 이. Things work just like people here." }
+      ],
+      "build": [
+        { "en": "I have a younger brother.", "tiles": ["저는", "남동생이", "있어요."], "roman": ["jeoneun", "namdongsaengi", "isseoyo"] },
+        { "en": "No, I don't have a Korean friend.", "tiles": ["아니요,", "한국", "친구가", "없어요."], "roman": ["aniyo", "hanguk", "chinguga", "eopseoyo"] },
+        { "en": "My friend has an older sister.", "tiles": ["제", "친구는", "언니가", "있어요."] }
+      ],
+      "grow": [
+        { "text": "있어요.", "translation": "I have one.", "note": "The verb alone is enough when everybody knows what you are talking about." },
+        { "text": "언니가 있어요.", "translation": "I have an older sister.", "note": "Who is there? 언니, with the tag 가, goes before the verb." },
+        { "text": "저는 언니가 있어요.", "translation": "I have an older sister.", "note": "저는 in front makes clear whose sister it is." },
+        { "text": "저는 언니가 있어요. 언니는 회사원이에요.", "translation": "I have an older sister. She is an office worker.", "note": "Now 언니 is what you talk about, so in the second sentence it takes 는." }
+      ],
+      "mistakes": [
+        { "en": "I have a friend.", "wrong": "저는 친구예요.", "right": "저는 친구가 있어요.", "why": "예요 says what you are, so the first sentence means \"I am a friend\". To have someone, use 있어요." },
+        { "en": "I don't have a younger brother.", "wrong": "저는 남동생이 아니에요.", "right": "저는 남동생이 없어요.", "why": "아니에요 is \"is not\", 없어요 is \"there is not\". The wrong sentence says that you are not a younger brother." }
+      ],
+      "dialogue": {
+        "scene": "Jimin sees a photo on Sora's desk.",
+        "lines": [
+          { "who": "Jimin", "text": "이거 가족 사진이에요?", "roman": "igeo gajok sajinieyo?", "translation": "Is this a family photo?" },
+          { "who": "Sora", "text": "네. 아버지, 어머니, 언니예요.", "roman": "ne. abeoji, eomeoni, eonniyeyo", "translation": "Yes. It's my father, my mother and my older sister." },
+          { "who": "Jimin", "text": "소라 씨는 남동생이 있어요?", "roman": "sora ssineun namdongsaengi isseoyo?", "translation": "Do you have a younger brother, Sora?" },
+          { "who": "Sora", "text": "아니요, 없어요. 지민 씨는요?", "roman": "aniyo, eopseoyo. jimin ssineunyo?", "translation": "No, I don't. How about you, Jimin?" },
+          { "who": "Jimin", "text": "저는 남동생이 있어요. 학생이에요.", "roman": "jeoneun namdongsaengi isseoyo. haksaengieyo", "translation": "I have a younger brother. He's a student." }
+        ],
+        "check": { "q": "Who has a younger brother?", "options": ["Only Sora", "Only Jimin", "Both of them"], "answer": 1, "why": "Sora answers 없어요. Jimin says 남동생이 있어요." }
+      },
+      "test": [
+        {
+          "q": "시간 means time. How do you say \"I don't have time\"?",
+          "options": ["시간이 없어요", "시간이 아니에요", "시간이 있어요", "시간가 없어요"],
+          "answer": 0,
+          "why": "시간이 없어요 says that there is no time. 시간이 아니에요 would mean \"it is not time\"."
+        },
+        {
+          "q": "A friend asks 남동생이 있어요? You have one. What is a good short answer?",
+          "options": ["네, 남동생이 아니에요", "아니요, 있어요", "네, 있어요", "네, 없어요"],
+          "answer": 2,
+          "why": "Both people know who you mean, so you can leave out 남동생이 and just say 네, 있어요."
+        }
+      ],
+      "culture": "The word for an older sibling depends on who is speaking. A woman says 언니 for her older sister and 오빠 for her older brother, a man says 누나 and 형. Many people also use these words for close friends who are a little older."
+    },
+    {
+      "slug": "whose-is-it",
+      "title": "Whose is it? My, your and our",
+      "goal": "Say who something belongs to and talk about your family the Korean way.",
+      "description": "Learn how to say my, our and Sora's in Korean: 제, 내 and 우리, and why the owner simply stands first. With family words, audio, practice and a short quiz.",
+      "intro": "A phone rings and nobody knows whose it is. In Korean you solve that with very little grammar: say the owner, then the thing. You also find out why Koreans say \"our mother\" when they mean their own.",
+      "sentence": {
+        "text": "이거는 우리 할머니 휴대폰이에요.",
+        "translation": "This is my grandmother's phone.",
+        "parts": [
+          { "t": "이거", "means": "this" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "우리", "means": "our; my", "grammar": true, "note": "For family and home, Koreans say \"our\" where English says \"my\"." },
+          { "t": "할머니", "means": "grandmother('s)", "grammar": true, "note": "The owner stands right before the thing. Nothing is added for the English 's." },
+          { "t": "휴대폰", "means": "mobile phone" },
+          { "t": "이에요", "means": "is", "note": "이에요, because 휴대폰 ends in a consonant." }
+        ]
+      },
+      "words": ["je-my", "uri", "bumonim", "halmeoni", "harabeoji", "yeodongsaeng", "hyudaepon", "jeonhwabeonho"],
+      "grammar": {
+        "title": "The owner comes first",
+        "body": [
+          "To say who something belongs to, put the owner in front of the thing: 소라 씨 휴대폰, Sora's phone. 할머니 가방 is grandmother's bag. There is nothing to add for the 's.",
+          "For \"my\", use 제: 제 휴대폰. It is the polite word that goes with 저. With close friends people use 내, which goes with 나, the casual \"I\". For \"your\", use the person's name: 유나 씨 가방.",
+          "우리 means \"we\" and \"our\". Koreans also use it for people and places they share with others, above all family and home. So 우리 어머니 is \"my mother\", even if you are an only child.",
+          "In books and songs you will see 의 after the owner: 소라 씨의 휴대폰. It means the same. When people talk, they usually leave it out."
+        ],
+        "pattern": "owner + thing (제 / 우리 / name 씨 + 휴대폰)",
+        "table": {
+          "head": ["Whose?", "Korean", "Good to know"],
+          "rows": [
+            ["my (polite)", "제 전화번호", "safe with everybody"],
+            ["my (casual)", "내 전화번호", "with close friends"],
+            ["our; my", "우리 할아버지", "family, home, groups"],
+            ["Sora's", "소라 씨 전화번호", "name + 씨"],
+            ["my younger sister's", "제 여동생 전화번호", "owners line up in a row"]
+          ]
+        },
+        "examples": [
+          { "text": "제 휴대폰이에요.", "translation": "It's my phone." },
+          { "text": "우리 부모님은 의사예요.", "translation": "My parents are doctors." },
+          { "text": "유나 씨 전화번호가 없어요.", "translation": "I don't have Yuna's phone number." }
+        ],
+        "tip": "저 plus one more stroke is 제, and 나 plus one more stroke is 내. So \"my\" is just \"I\" with ㅣ added.",
+        "check": { "q": "How do you say \"our family\"?", "options": ["가족 우리", "우리는 가족", "우리 가족"], "answer": 2, "why": "The owner comes first and takes no tag: 우리 가족. With 는 it would start a sentence: \"We are a family\"." }
+      },
+      "fill": [
+        { "text": "__ 전화번호예요.", "translation": "It's my phone number.", "options": ["저", "제", "저는"], "answer": 1, "why": "제 is \"my\". 저 before a thing means \"that … over there\"." },
+        { "text": "__ 어머니는 선생님이에요.", "translation": "My mother is a teacher.", "options": ["우리", "저", "저는"], "answer": 0, "why": "For family, say 우리: \"our mother\"." },
+        { "text": "이거는 __ 가방이에요.", "translation": "This is my grandfather's bag.", "options": ["할아버지는", "할아버지가", "할아버지"], "answer": 2, "why": "The owner stands right before the thing, with no tag." }
+      ],
+      "build": [
+        { "en": "This is my phone.", "tiles": ["이거는", "제", "휴대폰이에요."] },
+        { "en": "This is not Yuna's phone number.", "tiles": ["이거는", "유나 씨", "전화번호가", "아니에요."] },
+        { "en": "My grandfather is a doctor.", "tiles": ["우리", "할아버지는", "의사예요."] }
+      ],
+      "grow": [
+        { "text": "가방이에요.", "translation": "It's a bag.", "note": "Start with the thing." },
+        { "text": "여동생 가방이에요.", "translation": "It's a younger sister's bag.", "note": "The owner goes right in front of the thing." },
+        { "text": "제 여동생 가방이에요.", "translation": "It's my younger sister's bag.", "note": "Whose sister? 제 goes in front of her. The line of owners reads as it does in English." },
+        { "text": "이거는 제 여동생 가방이에요.", "translation": "This is my younger sister's bag.", "note": "이거는 says which bag you mean, so it opens the sentence." }
+      ],
+      "mistakes": [
+        { "en": "It's my phone.", "wrong": "저 휴대폰이에요.", "right": "제 휴대폰이에요.", "why": "저 means \"I\", but before a thing it means \"that … over there\". \"My\" is 제." },
+        { "en": "It's Sora's phone.", "wrong": "휴대폰 소라 씨예요.", "right": "소라 씨 휴대폰이에요.", "why": "First the owner, then the thing. Think of \"Sora's phone\", not \"the phone of Sora\"." }
+      ],
+      "dialogue": {
+        "scene": "Class is over. Mark finds a phone on a chair.",
+        "lines": [
+          { "who": "Mark", "text": "준호 씨, 이거 준호 씨 휴대폰이에요?", "translation": "Junho, is this your phone?" },
+          { "who": "Junho", "text": "아니요, 제 휴대폰이 아니에요. 제 휴대폰은 여기 있어요.", "translation": "No, it's not my phone. My phone is right here." },
+          { "who": "Mark", "text": "준호 씨, 그거는 지갑이에요.", "translation": "Junho, that's a wallet." },
+          { "who": "Junho", "text": "어? 그럼 제 휴대폰이 없어요!", "translation": "Huh? Then I don't have my phone!" },
+          { "who": "Mark", "text": "여기 할머니 사진이 있어요.", "translation": "There's a photo of a grandmother here." },
+          { "who": "Junho", "text": "아, 우리 할머니예요! 고맙습니다, 마크 씨.", "translation": "Oh, that's my grandmother! Thank you, Mark." }
+        ],
+        "check": {
+          "q": "Whose phone does Mark find?",
+          "options": ["The grandmother's", "Junho's", "Mark's own"],
+          "answer": 1,
+          "why": "Junho knows the photo: 우리 할머니예요. So it is Junho's phone, with a picture of Junho's grandmother."
+        }
+      },
+      "test": [
+        {
+          "q": "How do Koreans usually say \"my mother\"?",
+          "options": ["저 어머니", "어머니 우리", "우리 어머니"],
+          "answer": 2,
+          "why": "Family is something you share, so it is \"our mother\". 저 어머니 would mean \"that mother over there\"."
+        },
+        {
+          "q": "What does 제 친구 전화번호 mean?",
+          "options": ["my friend and my number", "my friend's phone number", "my phone number"],
+          "answer": 1,
+          "why": "Each owner stands before what belongs to it: my, friend, phone number."
+        }
+      ],
+      "culture": "우리 goes a long way in Korea. People say 우리 집 for their home, 우리 학교 for their school and even 우리 남편, \"our husband\", for the person only they are married to. It sounds warm, and nobody thinks of sharing."
+    },
+    {
+      "slug": "count-to-ten",
+      "title": "Count from one to ten in Korean",
+      "goal": "Say phone numbers, floors and any number up to 99.",
+      "description": "Count from one to ten in Korean with 일, 이, 삼, then build every number up to 99 like simple maths. With audio, floors, phone numbers and a quick quiz.",
+      "intro": "Ten short words take you all the way to 99, because Korean builds big numbers like simple maths. You need them for floors, phone numbers, minutes and bus lines. Korean has a second set of numbers for counting things, but that can wait two lessons.",
+      "sentence": {
+        "text": "제 방은 이십삼 층이에요.",
+        "translation": "My room is on the 23rd floor.",
+        "parts": [
+          { "t": "제", "means": "my" },
+          { "t": "방", "means": "room" },
+          { "t": "은", "means": "marks the topic" },
+          { "t": "이십", "means": "twenty", "grammar": true, "note": "Two, then ten: 이 + 십. Two tens are twenty." },
+          { "t": "삼", "means": "three", "grammar": true, "note": "Just add it at the end: 20 + 3." },
+          { "t": "층", "means": "floor", "note": "The number stands before it, as in \"23rd floor\"." },
+          { "t": "이에요", "means": "is" }
+        ]
+      },
+      "words": ["il-one", "i-two", "sam-three", "sa-four", "o-five", "yuk-six", "chil-seven", "pal-eight", "gu-nine", "sip-ten"],
+      "grammar": {
+        "title": "Ten words, 99 numbers",
+        "body": [
+          "From 11 on, you add: ten and one is 십일, ten and two is 십이. For the tens, you multiply: two tens are 이십, three tens are 삼십. Put both together and you get 이십삼, two tens and three. There are no special words like \"eleven\" or \"twenty\".",
+          "These are the numbers for labels and measures: 층 (floor), 번 (number, for example of a bus) and 분 (minute). The number comes first: 삼 층, 오 번, 십 분. For things you count, such as two apples, Korean has other numbers. You meet them soon.",
+          "Phone numbers are read one digit at a time. Zero is 공 there, so 010, the start of every mobile number, is 공일공.",
+          "One number surprises your ear: 십육, 16, is said like 심뉵. You write it the normal way."
+        ],
+        "pattern": "(2 to 9) + 십 + (1 to 9): 이 + 십 + 삼 = 23",
+        "table": {
+          "head": ["Number", "Korean", "The maths"],
+          "rows": [["10", "십", "10"], ["11", "십일", "10 + 1"], ["14", "십사", "10 + 4"], ["20", "이십", "2 × 10"], ["23", "이십삼", "2 × 10 + 3"], ["35", "삼십오", "3 × 10 + 5"], ["68", "육십팔", "6 × 10 + 8"], ["99", "구십구", "9 × 10 + 9"]]
+        },
+        "examples": [
+          { "text": "제 방은 팔 층이에요.", "translation": "My room is on the eighth floor." },
+          { "text": "제 번호는 삼십오 번이에요.", "translation": "My number is 35. (You are waiting in a bank.)" },
+          { "text": "이 영화는 구십 분이에요.", "translation": "This movie is 90 minutes long." }
+        ],
+        "tip": "What stands before 십 multiplies, what stands after it adds. 이십 is 2 × 10, 십이 is 10 + 2.",
+        "check": { "q": "How do you say 47?", "options": ["칠십사", "사십칠", "십사칠"], "answer": 1, "why": "Four tens and seven: 사 + 십 + 칠. 칠십사 is 74." }
+      },
+      "fill": [
+        { "text": "제 방은 십__ 층이에요.", "translation": "My room is on the 12th floor.", "options": ["일", "이", "삼"], "answer": 1, "why": "12 is ten and two: 십이." },
+        { "text": "저는 __ 번이에요.", "translation": "I am number 30.", "options": ["삼십", "십삼", "삼"], "answer": 0, "why": "Three tens are 삼십. The other way round, 십삼, is 13." },
+        { "text": "이 영화는 __ 분이에요.", "translation": "This movie is 60 minutes long.", "options": ["구십", "육", "육십"], "answer": 2, "why": "Six tens are 육십. 구십 is 90." }
+      ],
+      "build": [
+        { "en": "My room is on the 23rd floor.", "tiles": ["제", "방은", "이십삼", "층이에요."] },
+        { "en": "My number is 46.", "tiles": ["제", "번호는", "사십육", "번이에요."] },
+        { "en": "Our shop is on the fifth floor.", "tiles": ["우리", "가게는", "오", "층이에요."] }
+      ],
+      "grow": [
+        { "text": "십 층이에요.", "translation": "It's the tenth floor.", "note": "십 alone is ten. You don't say \"one ten\"." },
+        { "text": "이십 층이에요.", "translation": "It's the 20th floor.", "note": "이 before 십 multiplies: two tens." },
+        { "text": "이십칠 층이에요.", "translation": "It's the 27th floor.", "note": "칠 after 십 adds: twenty and seven." },
+        { "text": "제 방은 이십칠 층이에요.", "translation": "My room is on the 27th floor.", "note": "What you talk about opens the sentence, as always." }
+      ],
+      "mistakes": [
+        { "en": "I am number 20.", "wrong": "저는 십이 번이에요.", "right": "저는 이십 번이에요.", "why": "십이 is 10 + 2, so 12. For twenty, the two goes in front: 이십." },
+        { "en": "My room is on the 11th floor.", "wrong": "제 방은 일십일 층이에요.", "right": "제 방은 십일 층이에요.", "why": "Ten is just 십. You don't put 일 before it." }
+      ],
+      "dialogue": {
+        "scene": "Tom checks in at a small hotel.",
+        "lines": [
+          { "who": "Clerk", "text": "안녕하세요. 톰 씨 방은 이 층이에요.", "translation": "Hello. Your room is on the second floor, Tom." },
+          { "who": "Tom", "text": "이 층이에요? 여기예요?", "translation": "This floor? Is it here?" },
+          { "who": "Clerk", "text": "아니요, 여기는 일 층이에요. 톰 씨 방은 이 층이에요. 일, 이, 이 층!", "translation": "No, this is the first floor. Your room is on the second floor. One, two, second floor!" },
+          { "who": "Tom", "text": "아, 이 층! 알겠습니다.", "translation": "Oh, the second floor! Got it." },
+          { "who": "Clerk", "text": "와이파이 비밀번호는 일이삼사예요.", "translation": "The wifi password is 1234." },
+          { "who": "Tom", "text": "일이삼사? 감사합니다!", "translation": "1234? Thank you!" }
+        ],
+        "check": {
+          "q": "Why does Tom think the room is right here?",
+          "options": ["The clerk points at a door", "Tom hears 일, one", "이 can mean \"two\" and \"this\""],
+          "answer": 2,
+          "why": "이 층 is \"the second floor\", but also \"this floor\". Only the situation tells you which one it is."
+        }
+      },
+      "test": [
+        { "q": "In Korea you call 119 for an ambulance. How do you read the number aloud?", "options": ["일구일", "일일구", "십일구"], "answer": 1, "why": "Phone numbers are read digit by digit: 일, 일, 구." },
+        { "q": "Which number is 육십팔?", "options": ["86", "78", "68"], "answer": 2, "why": "육십 is six tens, and 팔 adds eight. 86 would be 팔십육." }
+      ],
+      "culture": "Some lifts in Korea show the letter F instead of a 4, because 사 is also the sound of the word for death. And the floor at street level is already 일 층, the first floor, so 이 층 is just one flight of stairs up."
+    },
+    {
+      "slug": "order-food-and-drink",
+      "title": "Order food and drink in Korean",
+      "goal": "Call the waiter, ask for the menu and order a meal politely.",
+      "description": "Order in a Korean restaurant or café with 주세요. Learn how to call the waiter, when to add 을 or 를, and what people say when the food arrives.",
+      "intro": "One word gets you fed in Korea: 주세요, \"please give me\". Say what you want, add 주세요, and you have a polite order. In this lesson you call the waiter, ask for the menu and order a full meal.",
+      "sentence": {
+        "text": "저기요, 비빔밥을 주세요.",
+        "translation": "Excuse me, bibimbap, please.",
+        "parts": [
+          { "t": "저기요", "means": "excuse me", "note": "You call it out to get the attention of the staff. It is not rude." },
+          { "t": "비빔밥", "means": "bibimbap" },
+          { "t": "을", "means": "marks what you want", "grammar": true, "note": "It tags the thing that is given. After a vowel it is 를." },
+          { "t": "주세요", "means": "please give me", "grammar": true, "note": "It comes last. The word for \"please\" is already in it." }
+        ]
+      },
+      "words": ["juseyo", "mul", "keopi", "bibimbap", "jeogiyo", "menyu", "gimchi", "masitge-deuseyo"],
+      "grammar": {
+        "title": "Please give me …: 을/를 주세요",
+        "body": [
+          "In Korean the thing you want comes first and 주세요 comes last: 물 주세요, \"water, please\". English speakers tend to start with \"please give me\", so remember to turn it around.",
+          "The full sentence has a small tag on the thing you want. It shows what the action is done to, here what is being given. Use 을 after a consonant (비빔밥을) and 를 after a vowel (커피를).",
+          "When people order, they often leave the tag out, so 커피 주세요 is just as polite as 커피를 주세요. Learn the tag anyway: you need it with many other verbs."
+        ],
+        "pattern": "thing + (을/를) 주세요",
+        "table": {
+          "head": ["The word ends in …", "The full order", "The short order"],
+          "rows": [["a consonant: 비빔밥", "비빔밥을 주세요", "비빔밥 주세요"], ["a consonant: 물", "물을 주세요", "물 주세요"], ["a vowel: 커피", "커피를 주세요", "커피 주세요"], ["a vowel: 메뉴", "메뉴를 주세요", "메뉴 주세요"], ["a vowel: 김치", "김치를 주세요", "김치 주세요"]]
+        },
+        "examples": [
+          { "text": "물 주세요.", "roman": "mul juseyo", "translation": "Water, please." },
+          { "text": "커피를 주세요.", "roman": "keopireul juseyo", "translation": "Coffee, please." },
+          { "text": "비빔밥을 주세요.", "roman": "bibimbabeul juseyo", "translation": "Bibimbap, please." }
+        ],
+        "tip": "를 starts with a consonant, so it follows a vowel. 을 starts with a vowel sound, so it follows a consonant. That keeps the words easy to say.",
+        "check": { "q": "You want tea (차). Which order is right?", "options": ["차을 주세요", "차를 주세요", "차가 주세요"], "answer": 1, "why": "차 ends in a vowel, so it takes 를. 차가 주세요 would make the tea the one who gives." }
+      },
+      "fill": [
+        { "text": "커피__ 주세요.", "translation": "Coffee, please.", "options": ["을", "를", "이"], "answer": 1, "why": "커피 ends in a vowel, so it takes 를." },
+        { "text": "김치를 __.", "translation": "Kimchi, please.", "options": ["주세요", "있어요", "예요"], "answer": 0, "why": "To ask for something, use 주세요, \"please give me\". 있어요 never goes with 를." },
+        { "text": "물__ 주세요.", "translation": "Water, please.", "options": ["를", "이", "을"], "answer": 2, "why": "물 ends in ㄹ. That is a consonant, so it takes 을." }
+      ],
+      "build": [
+        { "en": "Hello. Bibimbap, please.", "tiles": ["안녕하세요.", "비빔밥을", "주세요."], "roman": ["annyeonghaseyo", "bibimbabeul", "juseyo"] },
+        { "en": "Excuse me! Kimchi, please. Thank you.", "tiles": ["저기요!", "김치를", "주세요.", "감사합니다."], "roman": ["jeogiyo", "gimchireul", "juseyo", "gamsahamnida"] },
+        { "en": "This bag, please.", "tiles": ["이", "가방을", "주세요."] }
+      ],
+      "grow": [
+        { "text": "비빔밥 주세요.", "translation": "Bibimbap, please.", "note": "The short order. Everybody in the restaurant talks like this." },
+        { "text": "비빔밥을 주세요.", "translation": "Bibimbap, please.", "note": "을 tags what you want. Now the sentence is complete." },
+        { "text": "이 비빔밥을 주세요.", "translation": "This bibimbap, please.", "note": "이 goes in front of the dish. Handy when you point at a picture on the menu." },
+        { "text": "저기요, 이 비빔밥을 주세요.", "translation": "Excuse me, this bibimbap, please.", "note": "저기요 comes first of all, because someone has to hear you." }
+      ],
+      "mistakes": [
+        { "en": "Coffee, please.", "wrong": "주세요 커피.", "right": "커피 주세요.", "why": "In Korean the thing comes first and 주세요 closes the sentence." },
+        { "en": "Water, please.", "wrong": "물를 주세요.", "right": "물을 주세요.", "why": "물 ends in ㄹ, which is a consonant like any other. So it takes 을." }
+      ],
+      "dialogue": {
+        "scene": "Sora sits down in a small restaurant.",
+        "lines": [
+          { "who": "Sora", "text": "저기요! 메뉴 주세요.", "roman": "jeogiyo! menyu juseyo", "translation": "Excuse me! The menu, please." },
+          { "who": "Waiter", "text": "네, 여기 있어요.", "roman": "ne, yeogi isseoyo", "translation": "Sure, here it is." },
+          { "who": "Sora", "text": "비빔밥을 주세요. 그리고 물 주세요.", "roman": "bibimbabeul juseyo. geurigo mul juseyo", "translation": "Bibimbap, please. And water, please." },
+          { "who": "Waiter", "text": "네, 알겠습니다.", "roman": "ne, algetseumnida", "translation": "Yes, certainly." },
+          { "who": "Waiter", "text": "비빔밥이에요. 맛있게 드세요.", "roman": "bibimbabieyo. masitge deuseyo", "translation": "Here's your bibimbap. Enjoy your meal." },
+          { "who": "Sora", "text": "감사합니다.", "roman": "gamsahamnida", "translation": "Thank you." }
+        ],
+        "check": {
+          "q": "Sora says 비빔밥을 but only 물, with no tag. Why is that fine?",
+          "options": ["물 ends in a vowel", "Drinks never take a tag", "The tag is often left out when you order"],
+          "answer": 2,
+          "why": "물을 주세요 is correct too. In everyday orders people often drop 을 and 를."
+        }
+      },
+      "test": [
+        { "q": "빵 means bread. What goes in the gap? 빵__ 주세요", "options": ["를", "이", "을"], "answer": 2, "why": "빵 ends in a consonant, so it takes 을. 이 is not used for the thing you ask for." },
+        {
+          "q": "You see 녹차 (green tea) on the menu. What is the normal way to order it?",
+          "options": ["녹차 주세요", "주세요 녹차", "녹차예요", "녹차 뭐예요?"],
+          "answer": 0,
+          "why": "The thing comes first and 주세요 closes the sentence. 녹차예요 only says \"it is green tea\"."
+        }
+      ],
+      "culture": "In most Korean restaurants water and small side dishes such as kimchi are free, and you can ask for more. Many tables have a button to call the staff, so you may not even need 저기요."
+    },
+    {
+      "slug": "numbers-and-prices",
+      "title": "Korean numbers and prices",
+      "goal": "Ask what something costs, understand the price and say how many you want.",
+      "description": "Why does Korean have two sets of numbers? Learn which one counts things and which one is for won, then ask the price and buy apples at a market.",
+      "intro": "Korean has two sets of numbers and uses both every day. When you shop you meet them side by side: one set for how many you want, the other for the price. You know 일, 이, 삼 already. Now you learn one to five in the second set, and how to say big prices.",
+      "sentence": {
+        "text": "사과 두 개에 이천 원이에요.",
+        "translation": "Two apples are 2,000 won.",
+        "parts": [
+          { "t": "사과", "means": "apple", "note": "What you count comes first, before the number." },
+          { "t": "두", "means": "two (things)", "grammar": true, "note": "The native Korean two, for counting things." },
+          { "t": "개", "means": "piece", "note": "The counting word. Things are counted in \"pieces\"." },
+          { "t": "에", "means": "for", "note": "\"For two pieces\" you pay …" },
+          { "t": "이", "means": "two (money)", "grammar": true, "note": "The other two, the one you know from 일, 이, 삼." },
+          { "t": "천", "means": "thousand" },
+          { "t": "원", "means": "won" },
+          { "t": "이에요", "means": "is" }
+        ]
+      },
+      "words": ["du-two", "gae-counter", "cheon-thousand", "won", "baek-hundred", "man-ten-thousand", "eolmayeyo", "sagwa-apple"],
+      "grammar": {
+        "title": "Two sets of numbers: 개 or 원?",
+        "body": [
+          "To count things, use the native Korean numbers and the counting word 개, a bit like \"pieces\": 한 개, 두 개, 세 개, 네 개, 다섯 개 (one to five). When you count without 개, the first four are 하나, 둘, 셋, 넷. They get shorter before 개.",
+          "For money, use the numbers you already know, 일, 이, 삼. They came from Chinese and are called Sino-Korean. Put them before 백, hundred, and 천, thousand: 오백 원 is 500 won, 이천 원 is 2,000 won. For exactly 100 or 1,000, just say 백 원 or 천 원.",
+          "Large prices are the hard part for English speakers. Korean has its own word for 10,000: 만. So 10,000 won is 만 원, not \"ten thousand\", and 15,000 won is 만 오천 원."
+        ],
+        "pattern": "한, 두, 세 + 개 (things) / 일, 이, 삼 + 천 원 (money)",
+        "table": {
+          "head": ["Number", "Things", "Hundreds of won", "Thousands of won"],
+          "rows": [["1", "한 개", "백 원", "천 원"], ["2", "두 개", "이백 원", "이천 원"], ["3", "세 개", "삼백 원", "삼천 원"], ["4", "네 개", "사백 원", "사천 원"], ["5", "다섯 개", "오백 원", "오천 원"]]
+        },
+        "examples": [
+          { "text": "두 개 주세요.", "roman": "du gae juseyo", "translation": "Two, please." },
+          { "text": "천 원이에요.", "roman": "cheon wonieyo", "translation": "It's 1,000 won." },
+          { "text": "이천 원이에요.", "roman": "icheon wonieyo", "translation": "It's 2,000 won." }
+        ],
+        "tip": "Compare the two twos: 두 개 is two things, 이천 원 is two thousand won.",
+        "check": { "q": "You want two of something. What do you say?", "options": ["두 개 주세요", "이 개 주세요", "둘 개 주세요"], "answer": 0, "why": "Things are counted with native numbers, and 둘 becomes 두 before 개." }
+      },
+      "fill": [
+        { "text": "사과 __ 개 주세요.", "translation": "Three apples, please.", "options": ["삼", "셋", "세"], "answer": 2, "why": "Things take native numbers, and 셋 becomes 세 before 개." },
+        { "text": "이 우유는 __ 원이에요.", "translation": "This milk is 1,500 won.", "options": ["천오백", "오천백", "만 오백"], "answer": 0, "why": "A thousand and five hundred: 천 + 오백. You don't need 일 before 천." },
+        { "text": "이 모자는 __ 원이에요.", "translation": "This hat is 20,000 won.", "options": ["이십천", "이만", "두만"], "answer": 1, "why": "20,000 is two times 만: 이만. Money takes 이, not 두." }
+      ],
+      "build": [
+        { "en": "Two apples, please.", "tiles": ["사과", "두", "개", "주세요."], "roman": ["sagwa", "du", "gae", "juseyo"] },
+        { "en": "It's 15,000 won.", "tiles": ["만", "오천", "원이에요."], "roman": ["man", "ocheon", "wonieyo"] },
+        { "en": "Three apples are 3,000 won.", "tiles": ["사과", "세", "개에", "삼천", "원이에요."] }
+      ],
+      "grow": [
+        { "text": "사과 주세요.", "translation": "Apples, please.", "note": "The order you know from the restaurant." },
+        { "text": "사과 두 개 주세요.", "translation": "Two apples, please.", "note": "The number and 개 go after the thing: \"apple, two pieces\"." },
+        { "text": "저기요, 사과 두 개 주세요.", "translation": "Excuse me, two apples, please.", "note": "저기요 works in shops too." },
+        { "text": "저기요, 사과 두 개 주세요. 얼마예요?", "translation": "Excuse me, two apples, please. How much is it?", "note": "얼마예요? asks for the price. Now listen for 천 and 만." }
+      ],
+      "mistakes": [
+        { "en": "Two apples, please.", "wrong": "두 사과 주세요.", "right": "사과 두 개 주세요.", "why": "In English the number comes first. In Korean you name the thing, then the number with 개." },
+        { "en": "It's 2,000 won.", "wrong": "두천 원이에요.", "right": "이천 원이에요.", "why": "Money takes 일, 이, 삼. 두 is only for counting things." }
+      ],
+      "dialogue": {
+        "scene": "Mark buys fruit at a market.",
+        "lines": [
+          { "who": "Seller", "text": "어서 오세요!", "roman": "eoseo oseyo!", "translation": "Welcome!" },
+          { "who": "Mark", "text": "안녕하세요. 사과 얼마예요?", "roman": "annyeonghaseyo. sagwa eolmayeyo?", "translation": "Hello. How much are the apples?" },
+          { "who": "Seller", "text": "한 개에 천 원이에요.", "roman": "han gaee cheon wonieyo", "translation": "They're 1,000 won each." },
+          { "who": "Mark", "text": "사과 다섯 개 주세요.", "roman": "sagwa daseot gae juseyo", "translation": "Five apples, please." },
+          { "who": "Seller", "text": "네, 오천 원이에요.", "roman": "ne, ocheon wonieyo", "translation": "Sure, that's 5,000 won." },
+          { "who": "Mark", "text": "여기 있어요. 안녕히 계세요.", "roman": "yeogi isseoyo. annyeonghi gyeseyo", "translation": "Here you are. Goodbye." }
+        ],
+        "check": {
+          "q": "Mark says 다섯 but the seller says 오. Both mean five. Why are they different?",
+          "options": ["오 is more polite than 다섯", "Mark counts apples, the seller counts money", "다섯 is only used for fruit"],
+          "answer": 1,
+          "why": "Things take native numbers (다섯 개). Prices take Sino-Korean numbers (오천 원)."
+        }
+      },
+      "story": {
+        "title": "Ten thousand won",
+        "lines": [
+          { "text": "여기는 우리 할머니 가게예요.", "translation": "This is my grandmother's shop." },
+          { "text": "사과는 한 개에 천 원이에요. 수박은 만 원이에요.", "translation": "Apples are 1,000 won each. A watermelon is 10,000 won." },
+          { "text": "\"안녕하세요! 사과 다섯 개, 수박 한 개 주세요. 얼마예요?\"", "translation": "\"Hello! Five apples and one watermelon, please. How much is it?\"" },
+          { "text": "\"만 오천 원이에요.\"", "translation": "\"It's 15,000 won.\"" },
+          { "text": "\"어, 저는 만 원이 있어요. 오천 원이 없어요.\"", "translation": "\"Oh, I have 10,000 won. I don't have the other 5,000.\"" },
+          { "text": "\"학생이에요?\" \"네, 학생이에요.\"", "translation": "\"Are you a student?\" \"Yes, I am.\"" },
+          { "text": "\"그럼 괜찮아요. 만 원 주세요.\"", "translation": "\"Then it's okay. Give me 10,000 won.\"" },
+          { "text": "\"감사합니다, 할머니! 안녕히 계세요.\"", "translation": "\"Thank you, Grandma! Goodbye.\"" },
+          { "text": "\"네, 안녕히 가세요. 맛있게 드세요!\"", "translation": "\"Goodbye. Enjoy the fruit!\"" }
+        ],
+        "check": {
+          "q": "What does the student get for 10,000 won?",
+          "options": ["The watermelon and nothing else", "Five apples and a watermelon", "Ten apples"],
+          "answer": 1,
+          "why": "Everything together costs 만 오천 원, but the grandmother says 괜찮아요 and takes 만 원 for it all."
+        }
+      },
+      "test": [
+        { "q": "A drink costs 3,000 won. What does the seller say?", "options": ["세천 원이에요", "삼만 원이에요", "셋천 원이에요", "삼천 원이에요"], "answer": 3, "why": "Prices use 일, 이, 삼, so 3,000 is 삼천. 삼만 is 30,000." },
+        { "q": "How do you say 10,000 won?", "options": ["십천 원", "만 원", "천 원"], "answer": 1, "why": "Korean has its own word for 10,000, 만. Nobody says \"ten thousand\" as 십천." }
+      ],
+      "culture": "Korean banknotes come in 1,000, 5,000, 10,000 and 50,000 won. Cards work almost everywhere, but some cash is handy at traditional markets."
+    }
+  ]
+}

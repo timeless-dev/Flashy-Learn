@@ -1,0 +1,571 @@
+{
+  "slug": "change",
+  "title": "Change and results",
+  "goal": "Say how things become, happen and stay.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "become",
+      "title": "It's getting warmer: say what changes",
+      "goal": "Say that something is getting warmer, bigger, easier or better.",
+      "description": "Say \"to get\" and \"to become\" in Korean with 아/어지다: warmer, easier, more expensive. See every form in a table and practise with weather, faces and prices.",
+      "intro": "따뜻해요 says that it is warm. But in March you want to say that it is getting warm, bit by bit. One small piece, 지다, turns any describing word into a change.",
+      "sentence": {
+        "text": "날씨가 점점 따뜻해져요.",
+        "translation": "The weather is gradually getting warmer.",
+        "parts": [
+          { "t": "날씨", "means": "weather" },
+          { "t": "가", "means": "marks what is changing" },
+          { "t": "점점", "means": "gradually, more and more" },
+          { "t": "따뜻해", "means": "warm", "note": "따뜻하다 in the form you know from 따뜻해요, without 요." },
+          { "t": "져요", "means": "gets, becomes", "grammar": true, "note": "지다 with 어요. The two melt together: 지 + 어요 → 져요." }
+        ]
+      },
+      "words": ["ttatteutada", "jeomjeom", "siwonhada", "iksukada", "gyejeol", "eolgul", "jeomda", "mulga"],
+      "grammar": {
+        "title": "To get, to become: 아/어지다",
+        "body": [
+          "Take a describing word in its 요 form, drop 요 and add 지다: 좋아요 gives 좋아지다, 추워요 gives 추워지다. All the changes you have learned stay: 예뻐지다, 달라지다, 어려워지다.",
+          "져요 means it is changing now or changes every time. 졌어요 means the change is done: 날씨가 추워졌어요, it has got cold. With 질 거예요 you look ahead: 좋아질 거예요, it will get better.",
+          "What changes takes 이/가. The word 점점, gradually, loves this form.",
+          "Only describing words work like this. For verbs such as 알다 or 살다 Korean has another form, which comes in two lessons."
+        ],
+        "pattern": "describing word + 아/어지다 → 아/어져요, 아/어졌어요",
+        "table": {
+          "head": ["Word", "It is getting …", "It has got …"],
+          "rows": [["좋다", "좋아져요", "좋아졌어요"], ["젊다", "젊어져요", "젊어졌어요"], ["예쁘다", "예뻐져요", "예뻐졌어요"], ["춥다", "추워져요", "추워졌어요"], ["다르다", "달라져요", "달라졌어요"], ["비싸다", "비싸져요", "비싸졌어요"], ["따뜻하다", "따뜻해져요", "따뜻해졌어요"]]
+        },
+        "examples": [
+          { "text": "이 계절에는 밤이 점점 길어져요.", "translation": "In this season the nights get longer and longer." },
+          { "text": "요즘 물가가 비싸졌어요.", "translation": "Prices have gone up lately." },
+          { "text": "이제 한국 음식에 익숙해졌어요.", "translation": "I've got used to Korean food now." }
+        ],
+        "tip": "요 off, 져요 on: 좋아요 → 좋아져요.",
+        "check": { "q": "How do you say \"It has got cold\"?", "options": ["춥어졌어요", "추워졌어요", "추웠어요"], "answer": 1, "why": "춥다 becomes 추워, and 졌어요 follows. 추웠어요 only says that it was cold." }
+      },
+      "fill": [
+        {
+          "text": "저는 이 일에 점점 __.",
+          "translation": "I'm gradually getting used to this work.",
+          "options": ["익숙해요", "익숙하져요", "익숙해져요"],
+          "answer": 2,
+          "why": "점점 describes a change, so you need 져요. It joins the form 익숙해, not 익숙하."
+        },
+        { "text": "많이 연습하면 발음이 __ 거예요.", "translation": "If you practise a lot, your pronunciation will get better.", "options": ["좋아질", "좋아졌", "좋아져"], "answer": 0, "why": "The future is ㄹ 거예요. 좋아지다 plus ㄹ gives 좋아질." },
+        { "text": "할머니 얼굴이 더 __!", "translation": "Grandmother's face has become younger!", "options": ["젊아졌어요", "젊어졌어요", "젊해졌어요"], "answer": 1, "why": "The vowel in 젊다 is ㅓ, so it takes 어: 젊어졌어요." }
+      ],
+      "build": [
+        { "en": "It has got a little cooler.", "tiles": ["날씨가", "조금", "시원해졌어요."] },
+        { "en": "The room has got clean, so I feel good.", "tiles": ["방이", "깨끗해져서", "기분이", "좋아요."] },
+        {
+          "en": "Korean is getting easier and easier.",
+          "tiles": ["한국어가", "점점", "더", "쉬워져요."],
+          "also": [["점점", "한국어가", "더", "쉬워져요."]]
+        }
+      ],
+      "grow": [
+        { "text": "따뜻해져요.", "translation": "It's getting warm.", "note": "따뜻해요 with 져 in it, and the state becomes a change." },
+        { "text": "날씨가 따뜻해져요.", "translation": "The weather is getting warm.", "note": "What changes goes in front, with 가." },
+        { "text": "날씨가 점점 따뜻해져요.", "translation": "The weather is gradually getting warmer.", "note": "점점 stands right before the change. You don't need a word for \"-er\"." },
+        { "text": "봄이 오면 날씨가 점점 따뜻해져요.", "translation": "When spring comes, the weather gradually gets warmer.", "note": "The condition with 면 opens the sentence." }
+      ],
+      "mistakes": [
+        { "en": "Bread has got expensive.", "wrong": "빵이 비싸 됐어요.", "right": "빵이 비싸졌어요.", "why": "되다 on its own follows nouns, as in 의사가 됐어요. A describing word takes 아/어지다." },
+        { "en": "It's getting warmer.", "wrong": "날씨가 따뜻하고 있어요.", "right": "날씨가 따뜻해지고 있어요.", "why": "고 있어요 only goes with verbs. 따뜻하다 isn't one, but 따뜻해지다 is." }
+      ],
+      "dialogue": {
+        "scene": "Hana meets Tom again after a year.",
+        "lines": [
+          { "who": "Hana", "text": "톰 씨! 한국어 발음이 정말 좋아졌네요!", "translation": "Tom! Your Korean pronunciation has got really good!" },
+          { "who": "Tom", "text": "고마워요. 매일 밤에 드라마를 봐요. 그래서 눈이 나빠졌어요.", "translation": "Thank you. I watch dramas every night. That's why my eyes got worse." },
+          { "who": "Hana", "text": "아, 그런데 얼굴도 조금 달라졌어요.", "translation": "Oh, but your face has changed a little too." },
+          { "who": "Tom", "text": "정말요? 더 멋있어졌어요?", "translation": "Really? Have I got better-looking?" },
+          { "who": "Hana", "text": "음… 안경 때문에 달라진 것 같아요.", "translation": "Hmm, I think it's different because of the glasses." },
+          { "who": "Tom", "text": "네, 지난주에 샀어요. 어때요?", "translation": "Yes, I bought them last week. How are they?" },
+          { "who": "Hana", "text": "아주 똑똑해진 것 같아요!", "translation": "You seem to have become very smart!" }
+        ],
+        "check": {
+          "q": "Why does Tom's face look different?",
+          "options": ["Tom got a haircut", "Tom has new glasses", "Tom has got older"],
+          "answer": 1,
+          "why": "Hana says 안경 때문에, because of the glasses, and Tom bought them last week."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 방이 조용해졌어요 tell you?",
+          "options": ["The room was noisy before", "The room was quiet yesterday", "The room is never quiet"],
+          "answer": 0,
+          "why": "졌어요 is a finished change: the room has become quiet, so it wasn't quiet before."
+        },
+        { "q": "Which one comes from 다르다?", "options": ["다르져요", "달러져요", "다라져요", "달라져요"], "answer": 3, "why": "다르다 is 달라요 in the 요 form. Take off 요 and add 져요: 달라져요." }
+      ],
+      "culture": "Just when spring seems to be there, Korea often gets cold once more. People call it 꽃샘추위, \"the cold that envies the flowers\". It is why many keep a warm coat ready until April."
+    },
+    {
+      "slug": "how-you-do-it",
+      "title": "Do it nicely: say how",
+      "goal": "Say how something is done: loudly, briefly, late or in a fun way.",
+      "description": "Turn Korean describing words into \"how\" words with 게: 크게, 짧게, 맛있게. Learn which words have their own form, and follow a recipe that is a bit too short.",
+      "intro": "In English you add \"-ly\": bright, brightly. Korean adds 게, and you have said it since your first restaurant lesson: 맛있게 드세요, \"eat tastily\". Now you can do it with any describing word.",
+      "sentence": {
+        "text": "요리법을 간단하게 설명해 주세요.",
+        "translation": "Please explain the recipe briefly.",
+        "parts": [
+          { "t": "요리법", "means": "recipe" },
+          { "t": "을", "means": "marks the object" },
+          { "t": "간단하", "means": "simple, brief", "note": "간단하다 without 다." },
+          { "t": "게", "means": "-ly", "grammar": true, "note": "It turns the describing word into a \"how\" word." },
+          { "t": "설명해", "means": "explain" },
+          { "t": "주세요", "means": "please do it for me" }
+        ]
+      },
+      "words": ["gandanhada", "seolmyeonghada", "yoribeop", "jaeryo", "jasehi", "jeongnihada", "bakda", "jinaeda"],
+      "grammar": {
+        "title": "How? Add 게",
+        "body": [
+          "Drop 다 and add 게. Nothing else changes, whatever the word looks like: 크다 gives 크게, 맵다 gives 맵게, 길다 gives 길게, 재미있다 gives 재미있게.",
+          "The \"how\" word stands before the verb, usually right before it: 크게 말하세요, speak loudly. 밝게 웃었어요, they smiled brightly.",
+          "With 만들다 it says what something turns out like: 맵게 만들어 주세요, please make it spicy.",
+          "Some words have a form of their own, and you use that one: 많이, a lot, from 많다, and 잘, well, for \"good\". 빨리, 천천히, 열심히 and 자세히 are ready to use as well."
+        ],
+        "pattern": "word without 다 + 게 + verb",
+        "table": {
+          "head": ["Word", "How?", "Used like this"],
+          "rows": [
+            ["크다", "크게", "크게 말하다, speak loudly"],
+            ["짧다", "짧게", "짧게 자르다, cut short"],
+            ["늦다", "늦게", "늦게 자다, go to bed late"],
+            ["맵다", "맵게", "맵게 만들다, make spicy"],
+            ["재미있다", "재미있게", "재미있게 놀다, have fun"],
+            ["깨끗하다", "깨끗하게", "깨끗하게 씻다, wash clean"],
+            ["많다", "많이", "많이 먹다, eat a lot"],
+            ["좋다", "잘", "잘 자다, sleep well"]
+          ]
+        },
+        "examples": [
+          { "text": "조금 크게 말해 주세요.", "translation": "Please speak a little louder." },
+          { "text": "머리를 짧게 잘라 주세요.", "translation": "Please cut my hair short." },
+          { "text": "한국에서 재미있게 지내고 있어요.", "translation": "I'm having a good time in Korea." }
+        ],
+        "tip": "맛있게 드세요 has the whole rule in it: describing word, 게, verb.",
+        "check": {
+          "q": "How do you say \"The child smiled brightly\"?",
+          "options": ["아이가 밝게 웃었어요", "아이가 밝은 웃었어요", "아이가 밝아 웃었어요"],
+          "answer": 0,
+          "why": "\"Brightly\" says how the child smiled, so 밝다 takes 게. 밝은 can only stand before a noun."
+        }
+      },
+      "fill": [
+        { "text": "어제 __ 잤어요.", "translation": "I went to bed late yesterday.", "options": ["늦은", "늦게", "늦어"], "answer": 1, "why": "\"Late\" says how or when you did it, so 늦다 takes 게." },
+        { "text": "재료를 __ 잘라 주세요.", "translation": "Please cut the ingredients small.", "options": ["작은", "작아", "작게"], "answer": 2, "why": "작게 belongs to the verb 자르다. 작은 would need a noun behind it." },
+        { "text": "이 문제를 __ 설명해 주세요.", "translation": "Please explain this problem in detail.", "options": ["자세히", "자세한", "자세해"], "answer": 0, "why": "자세히 is a \"how\" word already, like 천천히 and 열심히." }
+      ],
+      "build": [
+        {
+          "en": "Please tidy the room neatly.",
+          "tiles": ["방을", "깨끗하게", "정리해", "주세요."],
+          "also": [["깨끗하게", "방을", "정리해", "주세요."]]
+        },
+        {
+          "en": "The teacher explained Korean culture in a fun way.",
+          "tiles": ["선생님이", "한국 문화를", "재미있게", "설명했어요."],
+          "also": [["선생님이", "재미있게", "한국 문화를", "설명했어요."]]
+        },
+        {
+          "en": "Please make the tteokbokki not spicy.",
+          "tiles": ["떡볶이를", "안", "맵게", "만들어", "주세요."],
+          "also": [["안", "맵게", "떡볶이를", "만들어", "주세요."]]
+        }
+      ],
+      "grow": [
+        { "text": "설명해 주세요.", "translation": "Please explain.", "note": "The request comes last in Korean, so you begin with the end." },
+        { "text": "요리법을 설명해 주세요.", "translation": "Please explain the recipe.", "note": "What should be explained goes in front, with 을." },
+        { "text": "요리법을 간단하게 설명해 주세요.", "translation": "Please explain the recipe briefly.", "note": "간단하게 says how, so it stands right before the verb." },
+        { "text": "이 찌개 요리법을 간단하게 설명해 주세요.", "translation": "Please explain the recipe for this stew briefly.", "note": "이 찌개 goes before 요리법, like \"this stew recipe\"." }
+      ],
+      "mistakes": [
+        { "en": "Please speak loudly.", "wrong": "큰 말해 주세요.", "right": "크게 말해 주세요.", "why": "큰 describes a thing, as in 큰 집. To describe how someone speaks, use 크게." },
+        { "en": "I slept well.", "wrong": "좋게 잤어요.", "right": "잘 잤어요.", "why": "\"Well\" has its own word in Korean: 잘." }
+      ],
+      "dialogue": {
+        "scene": "Mark is cooking a stew for the first time and has Yuna on the phone.",
+        "lines": [
+          { "who": "Mark", "text": "유나 씨, 이 요리법은 어려워요. 쉽게 설명해 주세요.", "translation": "Yuna, this recipe is difficult. Please explain it in an easy way." },
+          { "who": "Yuna", "text": "간단해요. 먼저 재료를 작게 자르세요.", "translation": "It's simple. First cut the ingredients small." },
+          { "who": "Mark", "text": "네, 작게 잘랐어요.", "translation": "OK, I've cut them small." },
+          { "who": "Yuna", "text": "그럼 물을 넣고 소금을 조금 넣으세요.", "translation": "Then put in water and add a little salt." },
+          { "who": "Mark", "text": "조금요? 자세히 말해 주세요. 얼마나 넣어요?", "translation": "A little? Please tell me exactly. How much do I put in?" },
+          { "who": "Yuna", "text": "그냥 맛있게 넣으세요!", "translation": "Just add it so that it tastes good!" }
+        ],
+        "check": { "q": "What does Mark still not know?", "options": ["How small to cut things", "Where the water goes", "How much salt to add"], "answer": 2, "why": "Mark asks 얼마나 넣어요? about the salt, and Yuna only says 맛있게." }
+      },
+      "test": [
+        {
+          "q": "What does 어제 늦게 퇴근했어요 mean?",
+          "options": ["I was late for work yesterday", "I left work late yesterday", "I left early because it was late"],
+          "answer": 1,
+          "why": "퇴근하다 is to leave work, and 늦게 says how: late."
+        },
+        { "q": "Which word is missing? \"I ate a lot\": … 먹었어요.", "options": ["많은", "많게", "많아", "많이"], "answer": 3, "why": "많다 has its own \"how\" word: 많이." }
+      ],
+      "culture": "Korean grandmothers rarely measure anything. Their recipes say 적당히, \"a suitable amount\", and that drives young cooks crazy. The secret ingredient is called 손맛, \"hand taste\": the taste that only that person's hands can give."
+    },
+    {
+      "slug": "end-up",
+      "title": "How I ended up here",
+      "goal": "Tell how things turned out, by chance or without your plan.",
+      "description": "Tell how things turned out with the Korean form 게 되다: how you came to live somewhere, met someone or started to like something. With table, dialogue and quiz.",
+      "intro": "Not everything in life is a decision. You meet someone by chance, your company sends you to another city, you try kimchi and suddenly you love it. For all of that Korean has 게 되다: things turned out that way.",
+      "sentence": {
+        "text": "우연히 한국에 오게 됐어요.",
+        "translation": "I ended up coming to Korea by chance.",
+        "parts": [
+          { "t": "우연히", "means": "by chance" },
+          { "t": "한국", "means": "Korea" },
+          { "t": "에", "means": "to" },
+          { "t": "오", "means": "come", "note": "오다 without 다." },
+          { "t": "게", "means": "so that", "grammar": true, "note": "It ties the verb to 되다." },
+          { "t": "됐어요", "means": "it turned out", "grammar": true, "note": "되다, to become, in the past: 되 + 었어요 → 됐어요." }
+        ]
+      },
+      "words": ["uyeonhi", "alda", "sagwida", "heeojida", "gapjagi", "yuhak", "oegugin", "jeogeunghada"],
+      "grammar": {
+        "title": "It turned out that way: 게 되다",
+        "body": [
+          "Drop 다 from a verb and add 게 되다: 오다 gives 오게 되다, 살다 gives 살게 되다. You will mostly need the past, 게 됐어요, because you look back at how it happened. The verb in front never changes.",
+          "It says that something outside you led there: chance, work, another person. 서울에서 살기로 했어요 is your own decision. 서울에서 살게 됐어요 means that life took you there.",
+          "It also shows slow changes in what you know or like: 알게 됐어요, I got to know or found out. 좋아하게 됐어요, I came to like it.",
+          "Remember the partner from the last lessons: describing words change with 아/어지다, as in 추워졌어요. Verbs change with 게 되다."
+        ],
+        "pattern": "verb without 다 + 게 됐어요",
+        "table": {
+          "head": ["Verb", "+ 게 됐어요", "Meaning"],
+          "rows": [
+            ["알다", "알게 됐어요", "I got to know, I found out"],
+            ["살다", "살게 됐어요", "I ended up living"],
+            ["듣다", "듣게 됐어요", "I happened to hear"],
+            ["좋아하다", "좋아하게 됐어요", "I came to like"],
+            ["사귀다", "사귀게 됐어요", "we started dating"],
+            ["헤어지다", "헤어지게 됐어요", "we ended up parting"],
+            ["못 가다", "못 가게 됐어요", "it turns out I can't go"]
+          ]
+        },
+        "examples": [
+          { "text": "한국에서 외국인 친구를 많이 사귀게 됐어요.", "translation": "In Korea I ended up making many foreign friends." },
+          { "text": "드라마를 보고 한국 문화를 좋아하게 됐어요.", "translation": "I watched dramas and came to like Korean culture." },
+          { "text": "갑자기 회의가 있어서 못 가게 됐어요.", "translation": "There's suddenly a meeting, so it turns out I can't go." }
+        ],
+        "tip": "기로 했어요: I decided. 게 됐어요: life decided.",
+        "check": {
+          "q": "What does 그 사람을 알게 됐어요 mean?",
+          "options": ["I want to know that person", "I have to know that person", "I got to know that person"],
+          "answer": 2,
+          "why": "알다 is to know, and 게 됐어요 says that it came about."
+        }
+      },
+      "fill": [
+        { "text": "두 사람은 파티에서 만나서 __ 됐어요.", "translation": "The two met at a party and started dating.", "options": ["사귀게", "사귀어", "사귀고"], "answer": 0, "why": "게 goes straight onto the verb without 다: 사귀게 됐어요." },
+        { "text": "회사 일 때문에 제주도에서 __ 됐어요.", "translation": "I ended up living in Jeju because of my work.", "options": ["살아", "살게", "살기"], "answer": 1, "why": "살다 keeps its ㄹ before 게: 살게." },
+        {
+          "text": "작년에 유학을 __ 했어요.",
+          "translation": "Last year I decided to go and study abroad.",
+          "options": ["가게", "가서", "가기로"],
+          "answer": 2,
+          "why": "The verb behind the gap is 했어요, and it was a decision: 가기로 했어요. 가게 했어요 would mean that you made somebody go."
+        }
+      ],
+      "build": [
+        {
+          "en": "I got to know Sora by chance.",
+          "tiles": ["우연히", "소라 씨를", "알게", "됐어요."],
+          "also": [["소라 씨를", "우연히", "알게", "됐어요."]]
+        },
+        { "en": "I came to like spicy food.", "tiles": ["매운", "음식을", "좋아하게", "됐어요."] },
+        {
+          "en": "The two ended up breaking up last year.",
+          "tiles": ["두 사람은", "작년에", "헤어지게", "됐어요."],
+          "also": [["작년에", "두 사람은", "헤어지게", "됐어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "알게 됐어요.", "translation": "I got to know them.", "note": "Two words tell the whole turn of events." },
+        { "text": "그 친구를 알게 됐어요.", "translation": "I got to know that friend.", "note": "The person goes in front, with 를." },
+        { "text": "우연히 그 친구를 알게 됐어요.", "translation": "I got to know that friend by chance.", "note": "우연히 opens the sentence and sets the tone." },
+        { "text": "유학 때 우연히 그 친구를 알게 됐어요.", "translation": "I got to know that friend by chance when I studied abroad.", "note": "The time comes first. After a noun, 때 is all you need." }
+      ],
+      "mistakes": [
+        { "en": "I ended up living in Seoul.", "wrong": "서울에서 살아 됐어요.", "right": "서울에서 살게 됐어요.", "why": "Before 되다 the verb takes 게, not the 아/어 form." },
+        { "en": "It has got cold.", "wrong": "날씨가 춥게 됐어요.", "right": "날씨가 추워졌어요.", "why": "춥다 is a describing word, and those change with 아/어지다." }
+      ],
+      "dialogue": {
+        "scene": "Jimin and Anna are waiting for their coffee.",
+        "lines": [
+          { "who": "Jimin", "text": "안나 씨는 어떻게 한국에 오게 됐어요?", "translation": "Anna, how did you end up coming to Korea?" },
+          { "who": "Anna", "text": "유학 때문에 왔어요. 처음에는 일 년만 있으려고 했어요.", "translation": "I came to study. At first I only meant to stay for a year." },
+          { "who": "Jimin", "text": "그런데 벌써 오 년이에요!", "translation": "But it's been five years already!" },
+          { "who": "Anna", "text": "네. 학교 앞 식당에서 우연히 좋은 사람을 만나게 됐어요.", "translation": "Yes. I happened to meet someone nice in a restaurant near the university." },
+          { "who": "Jimin", "text": "와! 그럼 지금도 그 사람하고 사귀어요?", "translation": "Wow! So are you still dating?" },
+          { "who": "Anna", "text": "아니요, 우리는 헤어졌어요. 그런데 그 식당 냉면을 정말 좋아하게 됐어요!", "translation": "No, we broke up. But I came to really love that restaurant's cold noodles!" }
+        ],
+        "check": {
+          "q": "What does Anna still love?",
+          "options": ["The noodles at a restaurant", "A person from the restaurant", "Studying at the university"],
+          "answer": 0,
+          "why": "Anna and that person broke up, 헤어졌어요, but 냉면을 좋아하게 됐어요."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone says 처음에는 힘들었지만 잘 적응하게 됐어요. How are they now?",
+          "options": ["They want to go home", "They have settled in well", "They find everything hard"],
+          "answer": 1,
+          "why": "적응하다 is to adapt, and 게 됐어요 says that it worked out."
+        },
+        {
+          "q": "Your company sends you to a new city. Which sentence fits best?",
+          "options": ["이사하고 싶어요", "이사하기로 했어요", "이사하게 됐어요"],
+          "answer": 2,
+          "why": "It wasn't your wish or your decision, so you say that it turned out that way: 이사하게 됐어요."
+        }
+      ],
+      "culture": "When Koreans announce their wedding, they often say 결혼하게 됐어요, \"it has come about that we are getting married\". They may have planned it for a year. It simply sounds more modest than 결혼해요."
+    },
+    {
+      "slug": "it-opened",
+      "title": "The door opened: it happens by itself",
+      "goal": "Say what opens, sells, changes, can be seen or can be heard.",
+      "description": "The door opened, but who opened it? Learn Korean pairs like 열다 and 열리다, say what you can see and hear with 보여요 and 들려요, and pick the right particle.",
+      "intro": "In English you open the door, and the door opens. One verb does both jobs. Korean uses two verbs that look like sisters: 열다 when somebody does it, and 열리다 when it just happens.",
+      "sentence": {
+        "text": "갑자기 문이 열렸어요.",
+        "translation": "Suddenly the door opened.",
+        "parts": [
+          { "t": "갑자기", "means": "suddenly" },
+          { "t": "문", "means": "door" },
+          { "t": "이", "means": "marks what it happens to", "grammar": true, "note": "Nobody is opening it in this sentence, so there is no 을." },
+          { "t": "열렸어요", "means": "opened", "grammar": true, "note": "열리다 in the past: 열리 + 었어요 → 열렸어요. Its sister 열다 needs a person who does it." }
+        ]
+      },
+      "words": ["yeollida", "dachida-be-closed", "boida", "deullida", "bakkwida", "pallida", "sosik", "kkeunkida"],
+      "grammar": {
+        "title": "Sister verbs: 열다 and 열리다",
+        "body": [
+          "Many verbs have a sister with an extra 이, 히, 리 or 기 inside: 보다 and 보이다, 닫다 and 닫히다, 열다 and 열리다. The short one is what you do. The long one is what happens. Which piece a verb takes can't be worked out, so learn them as pairs. The last pair in the table, 끊다 and 끊기다, is about cutting something off.",
+          "The particle changes too. You do it to something: 문을 열었어요. It happens to something: 문이 열렸어요.",
+          "보이다 and 들리다 are how Koreans say \"I can see\" and \"I can hear\". The thing reaches your eyes or ears by itself: 산이 보여요, 음악이 들려요.",
+          "The 이 at the end melts with 어요: 보이다 gives 보여요, 열리다 gives 열려요. Only 바뀌다 can't be squeezed: 바뀌어요."
+        ],
+        "pattern": "thing + 이/가 + 열리다, 닫히다, 보이다 …",
+        "table": {
+          "head": ["You do it", "It happens", "요 form", "Example"],
+          "rows": [
+            ["보다", "보이다", "보여요", "산이 보여요"],
+            ["듣다", "들리다", "들려요", "음악이 들려요"],
+            ["열다", "열리다", "열려요", "문이 열려요"],
+            ["닫다", "닫히다", "닫혀요", "창문이 닫혀요"],
+            ["팔다", "팔리다", "팔려요", "책이 잘 팔려요"],
+            ["바꾸다", "바뀌다", "바뀌어요", "색깔이 바뀌어요"],
+            ["끊다", "끊기다", "끊겨요", "소식이 끊겨요"]
+          ]
+        },
+        "examples": [
+          { "text": "제 방에서 바다가 보여요.", "translation": "I can see the sea from my room." },
+          { "text": "잘 안 들려요. 크게 말해 주세요.", "translation": "I can't hear you well. Please speak loudly." },
+          { "text": "이 청바지는 정말 잘 팔려요.", "translation": "These jeans sell really well." }
+        ],
+        "tip": "You have used such a verb already: 길이 막혀요. Nobody blocks the road on purpose, it just happens.",
+        "check": { "q": "How do you say \"The window closed\"?", "options": ["창문이 닫혔어요", "창문이 닫았어요", "창문을 닫혔어요"], "answer": 0, "why": "It happened to the window, so you need 이 and the long sister 닫히다." }
+      },
+      "fill": [
+        { "text": "창문에서 산__ 보여요.", "translation": "I can see the mountains from the window.", "options": ["을", "에", "이"], "answer": 2, "why": "With 보이다, the thing you see takes 이/가. It shows itself to you." },
+        { "text": "버스 시간이 __.", "translation": "The bus times have changed.", "options": ["바꿨어요", "바뀌었어요", "바꾸었어요"], "answer": 1, "why": "The times didn't change anything themselves. Something happened to them: 바뀌다." },
+        { "text": "밖에서 음악 소리가 __.", "translation": "I can hear music from outside.", "options": ["들려요", "들어요", "듣어요"], "answer": 0, "why": "소리가 has 가, so the verb is 들리다. 들어요 would need 소리를." }
+      ],
+      "build": [
+        {
+          "en": "The museum door opens at nine.",
+          "tiles": ["박물관", "문이", "아홉 시에", "열려요."],
+          "also": [["아홉 시에", "박물관", "문이", "열려요."]]
+        },
+        { "en": "I can't hear the sound well.", "tiles": ["소리가", "잘", "안", "들려요."] },
+        {
+          "en": "This book sells well these days.",
+          "tiles": ["요즘", "이", "책이", "잘", "팔려요."],
+          "also": [["이", "책이", "요즘", "잘", "팔려요."]]
+        }
+      ],
+      "grow": [
+        { "text": "보여요.", "translation": "I can see it.", "note": "No \"I\" and no \"can\". The verb says it all." },
+        { "text": "바다가 보여요.", "translation": "I can see the sea.", "note": "What you see takes 가, not 를." },
+        { "text": "제 방에서 바다가 보여요.", "translation": "I can see the sea from my room.", "note": "에서 marks the place you look from." },
+        { "text": "날씨가 좋으면 제 방에서 바다가 보여요.", "translation": "When the weather is good, I can see the sea from my room.", "note": "The condition with 면 comes first." }
+      ],
+      "mistakes": [
+        { "en": "I can see the mountain.", "wrong": "산을 보여요.", "right": "산이 보여요.", "why": "보이다 takes 이/가. In Korean the mountain is visible, and you don't do anything." },
+        { "en": "The door opened.", "wrong": "문이 열었어요.", "right": "문이 열렸어요.", "why": "열다 needs a person who opens something. A door that opens is 열리다." }
+      ],
+      "dialogue": {
+        "scene": "Junho calls Sora. The connection is bad.",
+        "lines": [
+          { "who": "Junho", "text": "소라 씨, 제 목소리 들려요?", "translation": "Sora, can you hear my voice?" },
+          { "who": "Sora", "text": "네, 들려요. 그런데 가끔 끊겨요.", "translation": "Yes, I can. But it cuts out sometimes." },
+          { "who": "Junho", "text": "소식 들었어요? 우리 동네 빵 가게가 팔렸어요!", "translation": "Have you heard the news? The bakery in our neighbourhood has been sold!" },
+          { "who": "Sora", "text": "네? 뭐가 팔렸어요? 크게 말해 주세요!", "translation": "What? What's been sold? Please speak up!" },
+          { "who": "Junho", "text": "빵 가게요! 이름도 바뀌었어요.", "translation": "The bakery! The name has changed too." },
+          { "who": "Sora", "text": "그럼 제가 좋아하는 치즈 빵은 없어요?", "translation": "Then is the cheese bread I like gone?" },
+          { "who": "Junho", "text": "아니요, 있어요. 그런데 인기가 많아서 빨리 팔려요.", "translation": "No, they have it. But it's so popular that it sells out fast." },
+          { "who": "Sora", "text": "지금 갈게요!", "translation": "I'm on my way!" }
+        ],
+        "check": {
+          "q": "What has happened to the bakery?",
+          "options": ["It has closed for good", "It has a new owner", "It has stopped selling bread"],
+          "answer": 1,
+          "why": "빵 가게가 팔렸어요: the bakery was sold. The name has changed, but the bread is still there."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 이 창문은 안 열려요 mean?",
+          "options": ["I never open this window", "This window isn't closed", "This window doesn't open"],
+          "answer": 2,
+          "why": "열리다 is about the window itself: it won't open, whatever you do."
+        },
+        {
+          "q": "그 친구하고 소식이 끊겼어요. What happened?",
+          "options": ["We lost touch", "We had good news", "We met by chance"],
+          "answer": 0,
+          "why": "소식 is news from someone, and 끊기다 is to be cut off. You don't hear from each other any more."
+        }
+      ],
+      "culture": "Take a lift in Korea and you get a free lesson. A voice says 문이 열립니다, \"the door is opening\", and then 문이 닫힙니다, \"the door is closing\". It is the formal style, with the two verbs you have just learned."
+    },
+    {
+      "slug": "it-is-open",
+      "title": "It is open: a state that lasts",
+      "goal": "Describe how things and people are: open, seated, lying down, in bloom.",
+      "description": "Is the door opening or is it open? Learn the Korean form 아/어 있다 for a state that lasts, compare it with 고 있다, and read a story about a new flower shop.",
+      "intro": "문이 열렸어요 tells you that the door opened. But what do you say when you arrive later and it still stands open? Then the action is over and its result is there: 문이 열려 있어요.",
+      "sentence": {
+        "text": "창문이 열려 있어요.",
+        "translation": "The window is open.",
+        "parts": [
+          { "t": "창문", "means": "window" },
+          { "t": "이", "means": "marks what is described" },
+          { "t": "열려", "means": "opened", "grammar": true, "note": "열리다 in the form you know from 열려요, without 요." },
+          { "t": "있어요", "means": "is, stays", "grammar": true, "note": "It opened, and it still is. 있어요 keeps the result in the picture." }
+        ]
+      },
+      "words": ["seoda", "nupda", "pida", "butda", "tteoreojida", "byeok", "geoul", "jangmi"],
+      "grammar": {
+        "title": "The result stays: 아/어 있다",
+        "body": [
+          "Take the 요 form, drop 요 and add 있어요: 앉아요 gives 앉아 있어요, 열려요 gives 열려 있어요. The action is finished, and you see the result: someone is seated, something is open.",
+          "Compare 고 있어요, where the action is still going on. 앉고 있어요 is the short moment while you sit down. 앉아 있어요 is everything after that. English says \"is sitting\" for both, so be careful here.",
+          "It works with verbs that have no 을/를: 앉다, 서다, 눕다, 피다, 붙다, 떨어지다, 열리다, 닫히다, and also 가다 and 오다. Note 서 있어요 and 누워 있어요. For someone you respect, say 앉아 계세요.",
+          "Clothes are different, because 입다 and 신다 take 을/를. There, 고 있어요 does the job: 청바지를 입고 있어요, they are wearing jeans."
+        ],
+        "pattern": "verb in 아/어 form + 있어요",
+        "table": {
+          "head": ["Verb", "It is happening", "The result stays"],
+          "rows": [
+            ["앉다", "앉고 있어요, is sitting down", "앉아 있어요, is seated"],
+            ["눕다", "눕고 있어요, is lying down", "누워 있어요, is lying there"],
+            ["피다", "피고 있어요, is opening up", "피어 있어요, is in bloom"],
+            ["떨어지다", "떨어지고 있어요, is falling", "떨어져 있어요, is on the ground"],
+            ["열리다", "열리고 있어요, is opening", "열려 있어요, is open"],
+            ["닫히다", "닫히고 있어요, is closing", "닫혀 있어요, is closed"]
+          ]
+        },
+        "examples": [
+          { "text": "벽에 가족 사진이 붙어 있어요.", "translation": "There's a family photo stuck to the wall." },
+          { "text": "할머니가 침대에 누워 계세요.", "translation": "Grandmother is lying in bed." },
+          { "text": "학교 앞에 꽃이 피어 있어요.", "translation": "Flowers are in bloom in front of the school." }
+        ],
+        "tip": "고 있어요 is a film. 아/어 있어요 is a photo.",
+        "check": {
+          "q": "Minsu sat down ten minutes ago and is still there. What do you say?",
+          "options": ["민수 씨가 앉고 있어요", "민수 씨가 앉아 있어요", "민수 씨가 앉은 있어요"],
+          "answer": 1,
+          "why": "Sitting down is over and the result stays: 앉아 있어요."
+        }
+      },
+      "fill": [
+        { "text": "아이가 거울 앞에 __ 있어요.", "translation": "The child is standing in front of the mirror.", "options": ["서고", "섰", "서"], "answer": 2, "why": "서다 is 서요 in the 요 form. Without 요 it is just 서: 서 있어요." },
+        {
+          "text": "길에 지갑이 __ 있어요.",
+          "translation": "There's a wallet lying on the street.",
+          "options": ["떨어져", "떨어지고", "떨어진"],
+          "answer": 0,
+          "why": "It fell before you came, and now it's there. 떨어지고 있어요 would show it in the air."
+        },
+        { "text": "준호 씨는 청바지를 __ 있어요.", "translation": "Junho is wearing jeans.", "options": ["입어", "입고", "입은"], "answer": 1, "why": "청바지를 has 를. Clothes that you are wearing take 고 있어요." }
+      ],
+      "build": [
+        {
+          "en": "Roses are in bloom in the park.",
+          "tiles": ["공원에", "장미가", "피어", "있어요."],
+          "also": [["장미가", "공원에", "피어", "있어요."]]
+        },
+        {
+          "en": "The shop door is still closed.",
+          "tiles": ["가게", "문이", "아직", "닫혀", "있어요."],
+          "also": [["아직", "가게", "문이", "닫혀", "있어요."]]
+        },
+        {
+          "en": "The cat is lying on the bed.",
+          "tiles": ["고양이가", "침대 위에", "누워", "있어요."],
+          "also": [["침대 위에", "고양이가", "누워", "있어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "앉아 있어요.", "translation": "They are sitting.", "note": "The state on its own. 앉아 comes from 앉아요." },
+        { "text": "친구가 앉아 있어요.", "translation": "My friend is sitting.", "note": "Who it is goes in front, with 가." },
+        { "text": "친구가 창문 옆에 앉아 있어요.", "translation": "My friend is sitting by the window.", "note": "The place takes 에, not 에서, because nothing is being done there." },
+        { "text": "키가 큰 친구가 창문 옆에 앉아 있어요.", "translation": "My tall friend is sitting by the window.", "note": "A description always goes before the person: 키가 큰 친구." }
+      ],
+      "mistakes": [
+        { "en": "Sora is sitting on the chair.", "wrong": "소라 씨가 의자에 앉고 있어요.", "right": "소라 씨가 의자에 앉아 있어요.", "why": "앉고 있어요 only fits the second in which Sora sits down. Once seated, it is 앉아 있어요." },
+        { "en": "Minsu is wearing shoes.", "wrong": "민수 씨가 구두를 신어 있어요.", "right": "민수 씨가 구두를 신고 있어요.", "why": "신다 takes 을/를, and such verbs don't go with 아/어 있어요. Use 고 있어요." }
+      ],
+      "dialogue": {
+        "scene": "Yuna and Mark want to meet at the subway station and are on the phone.",
+        "lines": [
+          { "who": "Yuna", "text": "마크 씨, 어디에 있어요? 저는 출구 앞에 서 있어요.", "translation": "Mark, where are you? I'm standing in front of the exit." },
+          { "who": "Mark", "text": "저도 출구 앞이에요. 나무 아래에 앉아 있어요.", "translation": "I'm in front of the exit too. I'm sitting under a tree." },
+          { "who": "Yuna", "text": "나무요? 여기에는 나무가 없어요. 벽에 큰 거울이 붙어 있어요.", "translation": "A tree? There's no tree here. There's a big mirror on the wall." },
+          { "who": "Mark", "text": "거울은 안 보여요. 장미가 많이 피어 있어요.", "translation": "I can't see a mirror. There are lots of roses in bloom." },
+          { "who": "Yuna", "text": "마크 씨, 거기 몇 번 출구예요?", "translation": "Mark, which exit number is that?" },
+          { "who": "Mark", "text": "사 번 출구예요.", "translation": "It's exit four." },
+          { "who": "Yuna", "text": "저는 삼 번 출구에 있어요!", "translation": "I'm at exit three!" }
+        ],
+        "check": { "q": "Why can't they find each other?", "options": ["Mark is still at home", "They are at different exits", "Yuna is late"], "answer": 1, "why": "Mark is at 사 번 출구, exit four, and Yuna at 삼 번 출구, exit three." }
+      },
+      "story": {
+        "title": "The shop next door",
+        "lines": [
+          { "text": "저는 작년에 이 동네에서 살게 됐어요.", "translation": "Last year I ended up living in this neighbourhood." },
+          { "text": "우리 집 옆에 작은 가게가 있어요.", "translation": "There is a small shop next to my home." },
+          { "text": "그런데 가게 문은 매일 닫혀 있었어요.", "translation": "But the shop door was closed every day." },
+          { "text": "어제는 그 문이 열려 있었어요!", "translation": "Yesterday that door was open!" },
+          { "text": "안에서 음악이 들리고 장미가 보였어요.", "translation": "I could hear music and see roses inside." },
+          { "text": "할머니 한 분이 의자에 앉아 계셨어요.", "translation": "An elderly lady was sitting on a chair." },
+          { "text": "할머니는 밝게 웃으시고 장미를 하나 주셨어요.", "translation": "She smiled brightly and gave me a rose." },
+          { "text": "지금 그 장미는 제 책상 위에 있어요.", "translation": "Now that rose is on my desk." },
+          { "text": "제 방이 정말 밝아졌어요.", "translation": "My room has become really bright." }
+        ],
+        "check": { "q": "What was new yesterday?", "options": ["The shop was open", "The shop was gone", "The shop was quiet"], "answer": 0, "why": "Before, 문은 닫혀 있었어요. Yesterday 문이 열려 있었어요." }
+      },
+      "test": [
+        { "q": "What does 문이 닫혀 있어요 mean?", "options": ["The door is just closing", "Someone closes the door", "The door is closed"], "answer": 2, "why": "닫혀 있어요 is the result: it closed before and is still closed." },
+        {
+          "q": "You find your phone on the floor. What do you say?",
+          "options": ["휴대폰이 떨어질 거예요", "휴대폰이 떨어지고 있어요", "휴대폰이 떨어지면 안 돼요", "휴대폰이 떨어져 있어요"],
+          "answer": 3,
+          "why": "It fell earlier and the result is still there: 떨어져 있어요."
+        }
+      ],
+      "culture": "Roses open in Korea in May. The small town of Gokseong in the south holds a big rose festival then, next to its old railway station. A steam train for visitors runs along the river there."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+# The lesson standard
+
+How a full course is built, so that every language teaches the same way. Korean is the first. `npm run content:check` enforces the
+numbers on this page (`scripts/lessons-lib.mjs`).
+
+## The idea
+
+A learner reads a little, then does something with it, then reads a little more. Every lesson starts from **one real sentence**,
+takes it apart, and shows the grammar on top of it. Rules come from the sentence, never the other way round.
+
+## The course
+
+- **100 lessons in 20 units of 5.** A checkpoint closes each unit, and the fifth lesson of a unit has a short story.
+- **Four stages of 25 lessons:** Start from zero, Everyday life, Real conversations, Speak freely.
+- **One new idea per lesson.** A lesson only uses grammar from earlier lessons and its own.
+- **The first units teach the script** when English speakers can't read it. Every word there uses only letters taught so far.
+- **Words are cards** (`content/<lang>/cards.json`), 7 to 10 per lesson, each taught once in the whole course. The first four come
+  before the grammar, so they are the ones the grammar needs.
+
+Units live in `content/<lang>/lessons/NN-<slug>.json`, in the order of their file names.
+A unit has `slug`, `title`, `goal`, `stage` and `lessons`. When a short course grows into a full one, `oldCheckpoint` (1 or 2) keeps a
+checkpoint passed in the short course.
+
+## A lesson, in the order the learner meets it
+
+| Field | What it is |
+| --- | --- |
+| `slug`, `title`, `goal`, `description` | Title: at most 45 characters. Goal: what the learner can do afterwards. Description: 100–160 characters, for search results, says the language's name. |
+| `intro` | 2–4 sentences: when you need this, and what is new. |
+| `sentence` | The key sentence with `text`, `translation` and `parts`. A part is `{ t, means, note?, grammar? }`: a word, or a particle or ending on its own. Together the parts spell the sentence. `grammar: true` marks what this lesson is about. A form that melted together stays one part, and its note says how: 가 + 아요 → 가요. |
+| `words` | Card keys. |
+| `grammar` | `title`; `body` (2–4 short paragraphs); `pattern`; `table` (`head`, `rows`: the forms side by side, 2–4 columns); 3 `examples`; `tip` (a memory hook); `check` (one question). |
+| `fill` | 3 sentences with a gap `__`: `text`, `translation`, `options` (3–4), `answer`, `why`. |
+| `build` | 3 sentences cut into 3–7 `tiles`: practice, test, practice. `also` lists other right orders. |
+| `grow` | One sentence that gets longer in 3–5 steps: `text`, `translation`, `note` (what was added and why it goes there). |
+| `mistakes` | 2 mistakes learners really make: `en`, `wrong`, `right`, `why`. |
+| `dialogue` | `scene`, 4–8 `lines` (`who`, `text`, `translation`) between 2 people, `check`. |
+| `story` | Fifth lesson of a unit: `title`, 5–10 `lines` (`text`, `translation`), `check`. |
+| `test` | 2 questions. The site adds 5 about the words and the second `build`. |
+| `culture` | 2–3 sentences worth knowing. True, specific, no clichés. |
+
+A lesson about letters has `letters` (`char`, `sound`, `hint`) and `sounds` (8–16 blocks to tap and tell apart) instead of `sentence`,
+`grow`, `fill`, `mistakes` and `dialogue`. Its `build` spells words from letters (`"spell": true`).
+
+## Rules for writing
+
+- **Plain English, short sentences.** Talk to the learner as "you". No grammar terms without saying what they do: "the topic marker 는
+  shows what you talk about". No dashes in the middle of sentences.
+- **Correct and natural first.** A native speaker has to be happy to say every sentence. Everyday polite style unless the lesson is about another.
+- **Compare with English** where it helps, and warn where it misleads.
+- **One right answer.** Another option must be wrong, not just less nice. If two orders of a sentence are right, list them in `also`,
+  or cut the tiles so that only one is.
+- **`why` teaches.** It says the rule, not "that is correct".
+- **Reuse words** from earlier lessons all the time. A new word that isn't in the lesson's list may only appear if the translation
+  makes it clear, and at most twice per lesson.
+- **Don't write pronunciations.** The site adds romanization to Korean sentences and to script words in English texts.
+- **Write everything yourself.** Other courses can show what to cover, never how to say it.

@@ -1,0 +1,593 @@
+{
+  "slug": "build-longer",
+  "title": "Longer descriptions",
+  "goal": "Turn whole sentences into descriptions and ideas.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "the-food-i-eat",
+      "title": "The food I eat: describe with a verb (now)",
+      "goal": "Say which person, place or thing you mean by what happens with it now.",
+      "description": "Learn how to say \"the food I eat\" or \"the place where I live\" in Korean: put 는 on a verb and set it before the noun. With examples and practice.",
+      "intro": "You can already say a big house or a pretty bag. But often you need more than one word: the café I go to, the person who lives next door. English adds this after the noun. Korean puts all of it in front, and one small ending, 는, does the work.",
+      "sentence": {
+        "text": "이것은 제가 좋아하는 음식이에요.",
+        "translation": "This is the food I like.",
+        "parts": [
+          { "t": "이것", "means": "this" },
+          { "t": "은", "means": "marks the topic" },
+          { "t": "제가", "means": "I", "note": "Inside a description, the person takes 이 or 가. 저 with 가 is 제가." },
+          { "t": "좋아하는", "means": "that … like", "grammar": true, "note": "좋아하 + 는. The ending 는 turns the verb into a description of the next word." },
+          { "t": "음식", "means": "food" },
+          { "t": "이에요", "means": "is" }
+        ]
+      },
+      "words": ["eumsik", "palda", "got-place", "dongne", "geonmul", "ingi", "baeu-actor", "deurama"],
+      "grammar": {
+        "title": "Verb + 는 before a noun",
+        "body": [
+          "Take 다 off the verb, add 는 and put the noun right after it: 먹는 음식, the food that someone eats. There is no Korean word for \"that\", \"which\", \"who\" or \"where\" here. The ending 는 does it all.",
+          "Everything that belongs to the description goes in front of the verb, in the usual order: 제가 매일 가는 카페, \"the café I go to every day\". Read it from the back: a café, one I go to every day.",
+          "는 is the same after vowels and consonants. Only a ㄹ at the end of the stem drops: 살다 → 사는, 팔다 → 파는. This 는 is not the topic marker. That one follows nouns, this one follows verbs.",
+          "Describing words such as 크다 keep the ending you know: 큰 건물. But 있다 and 없다 take 는: 인기 있는 배우, a popular actor."
+        ],
+        "pattern": "(who + 이/가) + verb + 는 + noun",
+        "table": {
+          "head": ["Verb", "+ 는", "With a noun", "Meaning"],
+          "rows": [
+            ["가다", "가는", "제가 가는 카페", "the café I go to"],
+            ["먹다", "먹는", "제가 먹는 음식", "the food I eat"],
+            ["듣다", "듣는", "매일 듣는 음악", "the music I listen to every day"],
+            ["모르다", "모르는", "모르는 사람", "a person I don't know"],
+            ["살다", "사는", "제가 사는 동네", "the neighbourhood I live in"],
+            ["팔다", "파는", "빵을 파는 곳", "a place that sells bread"],
+            ["있다", "있는", "인기 있는 드라마", "a popular drama"]
+          ]
+        },
+        "examples": [
+          { "text": "저기는 빵을 파는 곳이에요.", "translation": "That is a place that sells bread." },
+          { "text": "제가 사는 동네는 작아요.", "translation": "The neighbourhood I live in is small." },
+          { "text": "요즘 인기 있는 드라마가 뭐예요?", "translation": "Which drama is popular these days?" }
+        ],
+        "tip": "Say the noun last and you can't go wrong. First everything about it, then the thing itself: 제가 사는 … 동네.",
+        "check": {
+          "q": "How do you say \"the building where I work\"?",
+          "options": ["건물 제가 일하는", "제가 일해요 건물", "제가 일하는 건물"],
+          "answer": 2,
+          "why": "The description comes first and ends in 는. The noun it describes, 건물, comes right after it."
+        }
+      },
+      "fill": [
+        { "text": "옷을 __ 곳이 어디예요?", "translation": "Where is a place that sells clothes?", "options": ["팔는", "파는", "팔아요"], "answer": 1, "why": "The ㄹ of 팔다 drops before 는: 파는." },
+        { "text": "지금 __ 드라마가 뭐예요?", "translation": "What is the drama you are watching now?", "options": ["보는", "보은", "봐요"], "answer": 0, "why": "는 joins the verb to the noun after it. 봐요 would end the sentence." },
+        { "text": "이 사람은 제가 __ 배우예요.", "translation": "This is an actor I like.", "options": ["좋은", "좋아해요", "좋아하는"], "answer": 2, "why": "좋아하다, \"to like\", is a verb and takes 는. 좋은 comes from 좋다 and means \"good\"." }
+      ],
+      "build": [
+        { "en": "This is the neighbourhood I live in.", "tiles": ["여기가", "제가", "사는", "동네예요."] },
+        {
+          "en": "I like the bread my friend makes.",
+          "tiles": ["저는", "친구가", "만드는", "빵을", "좋아해요."],
+          "also": [["친구가", "만드는", "빵을", "저는", "좋아해요."]]
+        },
+        { "en": "Who is the person dancing over there?", "tiles": ["저기에서", "춤추는", "사람이", "누구예요?"] }
+      ],
+      "grow": [
+        { "text": "카페예요.", "translation": "It's a café.", "note": "A noun and \"is\". Now let's say which café." },
+        { "text": "제가 가는 카페예요.", "translation": "It's the café I go to.", "note": "The whole description stands before 카페. It ends in 는." },
+        { "text": "제가 매일 가는 카페예요.", "translation": "It's the café I go to every day.", "note": "매일 belongs to going, so it stands before 가는." },
+        { "text": "제가 매일 친구하고 가는 카페예요.", "translation": "It's the café I go to with a friend every day.", "note": "More details about going also fit in front of 가는." },
+        { "text": "여기는 제가 매일 친구하고 가는 카페예요.", "translation": "This is the café I go to with a friend every day.", "note": "여기는 names the topic. It is outside the description, so it opens the sentence." }
+      ],
+      "mistakes": [
+        { "en": "This is the drama I watch.", "wrong": "이것은 드라마 제가 보는이에요.", "right": "이것은 제가 보는 드라마예요.", "why": "English puts \"I watch\" after the drama. In Korean it all goes before, and the noun is followed by 예요." },
+        { "en": "This is the neighbourhood I live in.", "wrong": "여기는 저는 사는 동네예요.", "right": "여기는 제가 사는 동네예요.", "why": "Inside a description, the person takes 이/가 and not 은/는. The topic here is 여기." }
+      ],
+      "dialogue": {
+        "scene": "Tom visits Yuna's neighbourhood. There is a long line in front of a building.",
+        "lines": [
+          { "who": "Tom", "text": "유나 씨, 저 건물은 뭐예요? 사람이 정말 많아요.", "translation": "Yuna, what's that building? There are so many people." },
+          { "who": "Yuna", "text": "떡볶이를 파는 곳이에요. 요즘 인기가 많아요.", "translation": "It's a place that sells tteokbokki. It's very popular these days." },
+          { "who": "Tom", "text": "왜 인기가 많아요? 맛있어요?", "translation": "Why is it popular? Is it tasty?" },
+          { "who": "Yuna", "text": "제가 보는 드라마를 저기에서 찍었어요.", "translation": "They filmed a drama I'm watching there." },
+          { "who": "Tom", "text": "유나 씨가 좋아하는 배우도 왔어요?", "translation": "Did the actor you like come here too?" },
+          { "who": "Yuna", "text": "네! 그래서 저도 매일 여기에 와요.", "translation": "Yes! That's why I come here every day too." },
+          { "who": "Tom", "text": "그럼 그 배우를 만났어요?", "translation": "So did you meet the actor?" },
+          { "who": "Yuna", "text": "아니요. 하지만 떡볶이를 좋아하는 친구를 다섯 명 만났어요.", "translation": "No. But I've met five friends who love tteokbokki." }
+        ],
+        "check": {
+          "q": "Why is the restaurant so popular?",
+          "options": ["Its food is very cheap", "A drama was filmed there", "Actors work there"],
+          "answer": 1,
+          "why": "Yuna says 제가 보는 드라마를 저기에서 찍었어요. 찍다 is used for photos and for films."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 매일 듣는 음악 mean?",
+          "options": ["the music I listen to every day", "I listen to music every day", "Listen to music every day!"],
+          "answer": 0,
+          "why": "듣는 describes the noun 음악 that follows, so the whole thing is \"music\" of a certain kind, not a full sentence."
+        },
+        { "q": "How do you say \"a person who lives in Seoul\"?", "options": ["서울에 살는 사람", "서울에 살아요 사람", "서울에 사는 사람"], "answer": 2, "why": "살다 loses its ㄹ before 는, and the noun 사람 follows directly." }
+      ],
+      "culture": "Places from dramas become real travel goals in Korea. A plain stone breakwater near Jumunjin on the east coast was in the drama Goblin in 2016, and visitors have lined up there ever since to take the same photo."
+    },
+    {
+      "slug": "the-film-i-saw",
+      "title": "The film I saw: describe with a verb (past)",
+      "goal": "Describe a person, place or thing by what happened with it.",
+      "description": "Learn how to say \"the film I saw\" or \"the coffee I ordered\" in Korean with (으)ㄴ before a noun, side by side with 는. With a table and practice.",
+      "intro": "The film I saw yesterday, the jeans I bought, the town where I was born: a lot of what you describe is already over. The word order stays the same as in the last lesson. Only the ending on the verb changes, from 는 to ㄴ or 은.",
+      "sentence": {
+        "text": "어제 본 영화가 재미있었어요.",
+        "translation": "The film I saw yesterday was fun.",
+        "parts": [
+          { "t": "어제", "means": "yesterday" },
+          { "t": "본", "means": "that … saw", "grammar": true, "note": "보다 + ㄴ. The ㄴ slips under the block: 보 → 본." },
+          { "t": "영화", "means": "film" },
+          { "t": "가", "means": "marks what was fun" },
+          { "t": "재미있었어요", "means": "was fun" }
+        ]
+      },
+      "words": ["taeeonada", "jumunhada", "cheongbaji", "soseol", "pyeonuijeom", "eojetbam", "kkum", "ijeobeorida"],
+      "grammar": {
+        "title": "Verb + (으)ㄴ before a noun",
+        "body": [
+          "After a vowel, put ㄴ under the last block: 보다 → 본, 만나다 → 만난. After a consonant, add 은: 먹다 → 먹은, 읽다 → 읽은.",
+          "The verbs that change shape do it here as well: 듣다 → 들은, because 은 starts with a vowel. Stems in ㄹ lose it: 만들다 → 만든, 살다 → 산.",
+          "You know this ending from describing words: 큰 집. There it talks about how something is. On a verb it means the action is over: 먹는 빵 is the bread I eat, 먹은 빵 is the bread I ate. Leave out 았 and 었, because the ending already says that it is past.",
+          "Don't use it with 있다 and 없다. They have their own way to do this, which comes much later."
+        ],
+        "pattern": "vowel + ㄴ / consonant + 은 + noun",
+        "table": {
+          "head": ["Verb", "Now: 는", "Past: (으)ㄴ", "With a noun"],
+          "rows": [
+            ["보다", "보는", "본", "어제 본 영화"],
+            ["주문하다", "주문하는", "주문한", "제가 주문한 커피"],
+            ["읽다", "읽는", "읽은", "지난주에 읽은 소설"],
+            ["듣다", "듣는", "들은", "어제 들은 음악"],
+            ["만들다", "만드는", "만든", "친구가 만든 케이크"],
+            ["사다", "사는", "산", "어제 산 청바지"],
+            ["태어나다", "태어나는", "태어난", "제가 태어난 곳"]
+          ]
+        },
+        "examples": [
+          { "text": "이것은 어제 산 청바지예요.", "translation": "These are the jeans I bought yesterday." },
+          { "text": "제가 태어난 곳은 부산이에요.", "translation": "The place where I was born is Busan." },
+          { "text": "편의점에서 산 우유를 마셨어요.", "translation": "I drank the milk I bought at the convenience store." }
+        ],
+        "tip": "사는 can come from 살다, to live, or from 사다, to buy. The noun helps you: 사는 곳 is where I live, 산 옷 is what I bought.",
+        "check": {
+          "q": "How do you say \"the novel I read last week\"?",
+          "options": ["지난주에 읽었는 소설", "지난주에 읽은 소설", "지난주에 읽는 소설"],
+          "answer": 1,
+          "why": "읽 ends in a consonant, so the past takes 은. 읽는 is for now, and 읽었는 can't describe a noun."
+        }
+      },
+      "fill": [
+        { "text": "이것은 제가 __ 커피가 아니에요.", "translation": "This is not the coffee I ordered.", "options": ["주문한", "주문하는", "주문했은"], "answer": 0, "why": "You ordered it already, so ㄴ goes under 하: 주문한." },
+        { "text": "어젯밤에 __ 음악이 좋았어요.", "translation": "The music I heard last night was good.", "options": ["듣은", "듣는", "들은"], "answer": 2, "why": "Before a vowel, 듣다 becomes 들: 들어요, 들은." },
+        {
+          "text": "이것은 지민 씨가 __ 케이크예요.",
+          "translation": "This is the cake Jimin made.",
+          "options": ["만들은", "만든", "만드는"],
+          "answer": 1,
+          "why": "만들다 loses its ㄹ and takes ㄴ: 만든. 만드는 is a cake that Jimin is making or usually makes."
+        }
+      ],
+      "build": [
+        { "en": "The novel I read last week was fun.", "tiles": ["지난주에", "읽은", "소설이", "재미있었어요."] },
+        { "en": "I forgot the name of the person I met yesterday.", "tiles": ["어제", "만난", "사람", "이름을", "잊어버렸어요."] },
+        { "en": "Is this the coffee Tom ordered?", "tiles": ["이것이", "톰 씨가", "주문한", "커피예요?"] }
+      ],
+      "grow": [
+        { "text": "청바지예요.", "translation": "They're jeans.", "note": "The noun you want to describe. It will stay in its place at the end." },
+        { "text": "어제 산 청바지예요.", "translation": "They're the jeans I bought yesterday.", "note": "산 is 사다 with ㄴ. 어제 says when you bought them, so it stands before 산." },
+        { "text": "어제 백화점에서 산 청바지예요.", "translation": "They're the jeans I bought at the department store yesterday.", "note": "The place fits in too, with 에서, because buying happens there." },
+        { "text": "이것은 어제 백화점에서 산 청바지예요.", "translation": "These are the jeans I bought at the department store yesterday.", "note": "The topic 이것은 is not part of the description. It goes in front of everything." }
+      ],
+      "mistakes": [
+        { "en": "This is the film I saw yesterday.", "wrong": "이것은 어제 봤는 영화예요.", "right": "이것은 어제 본 영화예요.", "why": "Don't build it from 봤어요. Take the stem 보 and add ㄴ. That alone means the past." },
+        { "en": "This is the book I bought yesterday.", "wrong": "이것은 어제 사는 책이에요.", "right": "이것은 어제 산 책이에요.", "why": "는 is for now and for habits. With 어제 the buying is over, so you need 산." }
+      ],
+      "dialogue": {
+        "scene": "Sora meets Junho in front of the cinema.",
+        "lines": [
+          { "who": "Sora", "text": "준호 씨, 청바지가 예뻐요. 어디에서 샀어요?", "translation": "Junho, nice jeans. Where did you buy them?" },
+          { "who": "Junho", "text": "고마워요. 그런데 제가 산 청바지가 아니에요.", "translation": "Thanks. But I'm not the one who bought them." },
+          { "who": "Sora", "text": "그럼 누가 산 청바지예요?", "translation": "Then who bought them?" },
+          { "who": "Junho", "text": "우리 형이 어제 산 청바지예요.", "translation": "They're the jeans my older brother bought yesterday." },
+          { "who": "Sora", "text": "와! 형이 빌려줬어요?", "translation": "Oh! Did he lend them to you?" },
+          { "who": "Junho", "text": "아니요, 형은 아직 몰라요.", "translation": "No, he doesn't know yet." },
+          { "who": "Sora", "text": "그런데 저기 오는 사람이 준호 씨 형이에요?", "translation": "By the way, is that your brother coming over there?" },
+          { "who": "Junho", "text": "네? 소라 씨, 빨리 들어가요!", "translation": "What? Sora, let's go in, quick!" }
+        ],
+        "check": {
+          "q": "Whose jeans is Junho wearing?",
+          "options": ["Junho's own", "Sora's", "Junho's brother's"],
+          "answer": 2,
+          "why": "우리 형이 어제 산 청바지예요: the brother bought them yesterday, and he doesn't know that Junho has them."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 어제 간 곳 mean?",
+          "options": ["the place I go to every day", "I went to a place yesterday", "the place I went to yesterday"],
+          "answer": 2,
+          "why": "간 is 가다 with the past ending ㄴ, and it describes the noun 곳 after it."
+        },
+        {
+          "q": "How do you say \"the neighbourhood where I was born\"?",
+          "options": ["제가 태어난 동네", "제가 태어나는 동네", "제가 태어났는 동네"],
+          "answer": 0,
+          "why": "Being born is over, so 태어나다 takes ㄴ. The ending replaces 았/었, they never stand together."
+        }
+      ],
+      "culture": "Korea has more than 50,000 convenience stores. Many have hot water, a microwave and a small table, so people eat the noodles they just bought on the spot. By the Han River in Seoul, machines even cook them for you."
+    },
+    {
+      "slug": "things-to-do",
+      "title": "Things to do: describe with a verb (future)",
+      "goal": "Talk about things to do, something to eat and people you will meet.",
+      "description": "Learn how to say \"things to do\" and \"something to eat\" in Korean: put (으)ㄹ on a verb before a noun, as in 할 일 and 먹을 것. With practice.",
+      "intro": "Is there anything to eat? I have a lot to do. Where is the place we'll meet? All of these look ahead: the eating, the doing and the meeting haven't happened yet. For this Korean has a third ending, ㄹ or 을.",
+      "sentence": {
+        "text": "오늘 할 일이 많아요.",
+        "translation": "I have a lot to do today.",
+        "parts": [
+          { "t": "오늘", "means": "today" },
+          { "t": "할", "means": "to do", "grammar": true, "note": "하다 + ㄹ. The ㄹ slips under the block: 하 → 할." },
+          { "t": "일", "means": "thing to do, work", "note": "The same word as in 일하다, to work." },
+          { "t": "이", "means": "marks what there is a lot of" },
+          { "t": "많아요", "means": "is a lot" }
+        ]
+      },
+      "words": ["geot-thing", "il-work", "naengjanggo", "gansik", "hoeui", "moim", "jangso", "areubaiteu"],
+      "grammar": {
+        "title": "Verb + (으)ㄹ before a noun",
+        "body": [
+          "After a vowel, put ㄹ under the last block: 하다 → 할. After a consonant, add 을: 먹다 → 먹을. Then comes the noun: 할 일, work to do. 먹을 것, a thing to eat.",
+          "Now all three endings are complete. 마시는 물 is the water I drink, 마신 물 is the water I drank, and 마실 물 is the water I will drink or can drink.",
+          "것 means \"thing\". It never stands alone, it needs a word in front. When people talk, it is often 거: 먹을 거 있어요?",
+          "You have used this ending for a long time. 할 거예요 is 할 것이에요 said quickly: \"it is a thing I will do\". 할 때 and 할 수 있어요 have the same ㄹ."
+        ],
+        "pattern": "vowel + ㄹ / consonant + 을 + noun",
+        "table": {
+          "head": ["Verb", "+ (으)ㄹ", "With a noun", "Meaning"],
+          "rows": [
+            ["하다", "할", "할 일", "things to do"],
+            ["마시다", "마실", "마실 것", "something to drink"],
+            ["먹다", "먹을", "먹을 것", "something to eat"],
+            ["입다", "입을", "입을 옷", "clothes to wear"],
+            ["듣다", "들을", "들을 음악", "music to listen to"],
+            ["만나다", "만날", "만날 장소", "the place where we will meet"],
+            ["만들다", "만들", "만들 음식", "the food I will make"],
+            ["팔다", "팔", "팔 물건", "things to sell"]
+          ]
+        },
+        "examples": [
+          { "text": "냉장고에 먹을 것이 많아요.", "translation": "There is a lot to eat in the fridge." },
+          { "text": "내일 만날 장소가 어디예요?", "translation": "Where is the place we will meet tomorrow?" },
+          { "text": "주말에 입을 옷이 없어요.", "translation": "I have nothing to wear at the weekend." }
+        ],
+        "tip": "ㄴ looks back, ㄹ looks ahead. 먹은 것 is already in your stomach, 먹을 것 is still on the plate.",
+        "check": { "q": "How do you say \"a book to read\"?", "options": ["읽은 책", "읽다 책", "읽을 책"], "answer": 2, "why": "You haven't read it yet, so 읽 takes 을. 읽은 책 is a book you have already read." }
+      },
+      "fill": [
+        { "text": "냉장고에 __ 것이 없어요.", "translation": "There is nothing to eat in the fridge.", "options": ["먹을", "먹은", "먹었을"], "answer": 0, "why": "Nobody has eaten it yet, so the ending looks ahead: 먹을." },
+        {
+          "text": "버스에서 __ 음악을 골랐어요.",
+          "translation": "I picked some music to listen to on the bus.",
+          "options": ["듣을", "들을", "들은"],
+          "answer": 1,
+          "why": "을 starts with a vowel, so 듣 becomes 들. 들은 would be music you have already heard."
+        },
+        { "text": "내일 모임에 __ 사람이 몇 명이에요?", "translation": "How many people will come to the get-together tomorrow?", "options": ["온", "왔을", "올"], "answer": 2, "why": "Tomorrow is still ahead, so 오다 takes ㄹ: 올." }
+      ],
+      "build": [
+        {
+          "en": "I have a lot to do today.",
+          "tiles": ["저는", "오늘", "할", "일이", "많아요."],
+          "also": [["오늘", "저는", "할", "일이", "많아요."]]
+        },
+        {
+          "en": "There is nothing to drink in the fridge.",
+          "tiles": ["냉장고에", "마실", "것이", "없어요."],
+          "also": [["마실", "것이", "냉장고에", "없어요."]]
+        },
+        { "en": "Did you buy snacks to eat during the meeting?", "tiles": ["회의", "때", "먹을", "간식을", "샀어요?"] }
+      ],
+      "grow": [
+        { "text": "일이 있어요.", "translation": "I have something on.", "note": "일 is work, but also any matter you have to deal with." },
+        { "text": "할 일이 있어요.", "translation": "I have something to do.", "note": "할 stands right before 일 and describes it." },
+        { "text": "오늘 할 일이 있어요.", "translation": "I have something to do today.", "note": "The time goes to the front." },
+        { "text": "오늘 할 일이 있어서 모임에 못 가요.", "translation": "I have something to do today, so I can't go to the get-together.", "note": "있어서 turns the first part into a reason. This is a polite way to say no." }
+      ],
+      "mistakes": [
+        { "en": "Do you have something to drink?", "wrong": "마시다 것 있어요?", "right": "마실 것 있어요?", "why": "The dictionary form can't describe a noun. Take 다 off and add ㄹ." },
+        { "en": "These are clothes to sell.", "wrong": "이것은 팔을 옷이에요.", "right": "이것은 팔 옷이에요.", "why": "The stem 팔 already ends in ㄹ. You don't add anything." }
+      ],
+      "dialogue": {
+        "scene": "Hana calls Mark on Saturday afternoon.",
+        "lines": [
+          { "who": "Hana", "text": "마크 씨, 오늘 아르바이트 가요?", "translation": "Mark, are you going to your part-time job today?" },
+          { "who": "Mark", "text": "아니요, 오늘은 할 일이 없어요.", "translation": "No, I have nothing to do today." },
+          { "who": "Hana", "text": "그럼 저녁에 우리 모임에 오세요. 먹을 것이 정말 많아요.", "translation": "Then come to our get-together tonight. There's so much to eat." },
+          { "who": "Mark", "text": "좋아요! 마실 것은 제가 살까요?", "translation": "Great! Shall I buy something to drink?" },
+          { "who": "Hana", "text": "괜찮아요. 마실 것도 있어요.", "translation": "No need. We have drinks too." },
+          { "who": "Mark", "text": "그럼 제가 할 일은 뭐예요?", "translation": "Then what is there for me to do?" },
+          { "who": "Hana", "text": "모임 전에 청소하고, 모임 후에 또 청소하세요!", "translation": "Clean before the party, and clean again after the party!" },
+          { "who": "Mark", "text": "아, 미안해요. 오늘 아르바이트가 있어요!", "translation": "Oh, sorry. I do have work today!" }
+        ],
+        "check": {
+          "q": "Why does Mark suddenly have to work?",
+          "options": ["The get-together is too far away", "Mark doesn't want to clean", "The boss called Mark"],
+          "answer": 1,
+          "why": "First Mark says 할 일이 없어요. The job only appears after Hana says 청소하세요."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 내일 입을 옷 mean?",
+          "options": ["the clothes I will wear tomorrow", "the clothes I wore yesterday", "the clothes I'm wearing now"],
+          "answer": 0,
+          "why": "을 looks ahead, and so does 내일. Worn yesterday would be 어제 입은 옷."
+        },
+        {
+          "q": "You are at a friend's place and you're thirsty. What do you ask?",
+          "options": ["마신 것 있어요?", "마실 있어요?", "마실 것 있어요?"],
+          "answer": 2,
+          "why": "마실 needs a noun after it, so 것 can't be left out. 마신 것 is something you have already drunk."
+        }
+      ],
+      "culture": "Many Korean homes have two refrigerators. The second one is only for kimchi. It keeps the temperature close to freezing and very steady, so the kimchi turns sour more slowly. These fridges became popular in the 1990s."
+    },
+    {
+      "slug": "doing-as-a-thing",
+      "title": "I like swimming: turn a verb into a thing",
+      "goal": "Talk about hobbies and say what is fun, important or a good habit.",
+      "description": "Learn to say \"I like swimming\" and \"my hobby is cooking\" in Korean: 는 것 turns any verb into a thing. With the short forms 게, 걸 and 거예요.",
+      "intro": "In \"I like swimming\", swimming is a thing you like, just like coffee or music. English adds -ing for this. Korean uses two pieces you already have: 는 from verbs before a noun, and 것, thing. Now you can talk about your hobbies.",
+      "sentence": {
+        "text": "제 취미는 영화를 보는 것이에요.",
+        "translation": "My hobby is watching films.",
+        "parts": [
+          { "t": "제", "means": "my" },
+          { "t": "취미", "means": "hobby" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "영화", "means": "film" },
+          { "t": "를", "means": "marks what you watch" },
+          { "t": "보는", "means": "watching", "grammar": true, "note": "보 + 는, the same form as in 보는 영화." },
+          { "t": "것", "means": "thing", "grammar": true, "note": "Here it isn't a real object. It turns \"watch films\" into something you can talk about." },
+          { "t": "이에요", "means": "is" }
+        ]
+      },
+      "words": ["chwimi", "jeulgeopda", "jungyohada", "oegugeo", "geongang", "dokseo", "seupgwan", "seuteureseu"],
+      "grammar": {
+        "title": "Verb + 는 것: doing something",
+        "body": [
+          "Put 는 것 after the stem of a verb and you get a noun: 수영하다, to swim → 수영하는 것, swimming. Where you swim, how often and who with all stay in front: 바다에서 수영하는 것.",
+          "Because it is a noun now, it takes the same tags as any noun: 수영하는 것을 좋아해요, 수영하는 것이 즐거워요. When people talk, 것 and its tag get shorter. 것이 → 게, 것을 → 걸, 것은 → 건, 것이에요 → 거예요.",
+          "Compare two sentences that look alike. 영화를 보는 거예요 is \"it is watching films\". 영화를 볼 거예요 is \"I will watch a film\". Only the ending before 거 is different."
+        ],
+        "pattern": "verb + 는 것 + 을/를, 이/가, 은/는 or 이에요",
+        "table": {
+          "head": ["Job in the sentence", "Careful", "When you talk", "Meaning"],
+          "rows": [
+            ["걷다 + 을", "걷는 것을 좋아해요", "걷는 걸 좋아해요", "I like walking"],
+            ["배우다 + 이", "배우는 것이 즐거워요", "배우는 게 즐거워요", "Learning is fun"],
+            ["만들다 + 이", "만드는 것이 어려워요", "만드는 게 어려워요", "Making it is hard"],
+            ["먹다 + 은", "먹는 것은 중요해요", "먹는 건 중요해요", "Eating is important"],
+            ["읽다 + 이에요", "읽는 것이에요", "읽는 거예요", "It is reading"]
+          ]
+        },
+        "examples": [
+          { "text": "저는 공원에서 걷는 것을 좋아해요.", "translation": "I like walking in the park." },
+          { "text": "외국어를 배우는 게 즐거워요.", "translation": "Learning a foreign language is fun." },
+          { "text": "일찍 자는 것은 좋은 습관이에요.", "translation": "Going to bed early is a good habit." }
+        ],
+        "tip": "Some hobbies have a noun of their own, such as 독서, 운동 or 여행. Then you don't need 는 것: 제 취미는 독서예요.",
+        "check": {
+          "q": "How do you say \"My hobby is taking photos\"?",
+          "options": ["제 취미는 사진을 찍는 거예요", "제 취미는 사진을 찍을 거예요", "제 취미는 사진을 찍어요"],
+          "answer": 0,
+          "why": "는 거예요 makes \"taking photos\" a thing. 찍을 거예요 is a plan for the future."
+        }
+      },
+      "fill": [
+        { "text": "저는 혼자 __ 것을 좋아해요.", "translation": "I like travelling alone.", "options": ["여행해요", "여행하는", "여행하다"], "answer": 1, "why": "것 is a noun, so the verb before it needs the ending 는." },
+        {
+          "text": "잘 먹는 __ 건강에 중요해요.",
+          "translation": "Eating well is important for your health.",
+          "options": ["걸", "거예요", "게"],
+          "answer": 2,
+          "why": "Eating well is what is important, so you need 것이, or short: 게. 걸 is 것을."
+        },
+        {
+          "text": "제 취미는 음악을 듣는 __.",
+          "translation": "My hobby is listening to music.",
+          "options": ["거예요", "해요", "것을"],
+          "answer": 0,
+          "why": "The sentence says what the hobby is, so it ends in \"is\": 것이에요, or short 거예요."
+        }
+      ],
+      "build": [
+        {
+          "en": "I like reading books at home.",
+          "tiles": ["저는", "집에서", "책을", "읽는", "것을", "좋아해요."],
+          "also": [["저는", "책을", "집에서", "읽는", "것을", "좋아해요."], ["집에서", "책을", "읽는", "것을", "저는", "좋아해요."], ["집에서", "저는", "책을", "읽는", "것을", "좋아해요."]]
+        },
+        { "en": "Learning a foreign language is fun.", "tiles": ["외국어를", "배우는", "것이", "즐거워요."] },
+        { "en": "Exercising every day is a good habit.", "tiles": ["매일", "운동하는", "것은", "좋은", "습관이에요."] }
+      ],
+      "grow": [
+        { "text": "좋아해요.", "translation": "I like it.", "note": "Like what? In Korean the answer goes in front." },
+        { "text": "걷는 것을 좋아해요.", "translation": "I like walking.", "note": "걷다 becomes a noun with 는 것, and 을 marks it as the thing you like." },
+        { "text": "공원에서 걷는 것을 좋아해요.", "translation": "I like walking in the park.", "note": "The place belongs to walking, so it stands before 걷는." },
+        {
+          "text": "저는 스트레스가 많을 때 공원에서 걷는 것을 좋아해요.",
+          "translation": "When I have a lot of stress, I like walking in the park.",
+          "note": "저는 and the \"when\" part open the sentence. The verb you started with is still at the end."
+        }
+      ],
+      "mistakes": [
+        { "en": "I like swimming.", "wrong": "저는 수영해요 좋아해요.", "right": "저는 수영하는 것을 좋아해요.", "why": "A sentence can't have two finished verbs next to each other. Turn the first one into a thing with 는 것." },
+        { "en": "My hobby is cooking.", "wrong": "제 취미는 요리해요.", "right": "제 취미는 요리하는 거예요.", "why": "The wrong sentence says that your hobby cooks. You want \"is\", so end in 는 거예요." }
+      ],
+      "dialogue": {
+        "scene": "Yuna and Tom talk about their free time.",
+        "lines": [
+          { "who": "Yuna", "text": "톰 씨는 취미가 뭐예요?", "translation": "What's your hobby, Tom?" },
+          { "who": "Tom", "text": "제 취미는 운동하는 거예요. 건강이 중요해요.", "translation": "My hobby is exercising. Health is important." },
+          { "who": "Yuna", "text": "좋은 습관이에요. 어제도 운동했어요?", "translation": "That's a good habit. Did you exercise yesterday too?" },
+          { "who": "Tom", "text": "네, 어제는 텔레비전으로 축구를 봤어요.", "translation": "Yes, yesterday I watched soccer on TV." },
+          { "who": "Yuna", "text": "네? 그럼 오늘은 뭐 할 거예요?", "translation": "What? Then what will you do today?" },
+          { "who": "Tom", "text": "오늘은 농구를 볼 거예요.", "translation": "Today I'm going to watch basketball." },
+          { "who": "Yuna", "text": "톰 씨, 그건 운동하는 게 아니에요. 운동을 보는 거예요!", "translation": "Tom, that isn't exercising. That's watching sport!" },
+          { "who": "Tom", "text": "하지만 보는 것도 정말 힘들어요!", "translation": "But watching is really tiring too!" }
+        ],
+        "check": {
+          "q": "What does Tom really do for a hobby?",
+          "options": ["Tom plays basketball", "Tom watches sport on TV", "Tom runs in the park"],
+          "answer": 1,
+          "why": "Tom says 축구를 봤어요 and 농구를 볼 거예요. Both come from 보다, to watch."
+        }
+      },
+      "test": [
+        { "q": "In 수영하는 게 즐거워요, what is 게 short for?", "options": ["것을", "것은", "것이"], "answer": 2, "why": "Swimming is what is fun, so it takes 이. 것이 melts into 게, 것을 into 걸 and 것은 into 건." },
+        {
+          "q": "How do you say \"Sleeping well is important\"?",
+          "options": ["잘 자는 것이 중요해요", "잘 자요 중요해요", "잘 자다 중요해요"],
+          "answer": 0,
+          "why": "\"Sleeping well\" is the thing you talk about, so 자다 needs 는 것 before it can take 이."
+        }
+      ],
+      "culture": "Koreans don't lower their stress, they untie it. The phrase is 스트레스를 풀다, and 풀다 is also what you do with a knot. One popular way is a coin 노래방: a tiny singing booth where you pay per song and can go alone."
+    },
+    {
+      "slug": "easy-or-hard-to-do",
+      "title": "Easy to learn, hard to say",
+      "goal": "Say what is easy, hard or no fun to do, and what you have started.",
+      "description": "Learn how to say \"easy to learn\" and \"hard to understand\" in Korean with 기 쉬워요 and 기 어려워요, and how to say you started doing something.",
+      "intro": "Is Korean easy to learn or hard to pronounce? To talk about this, you put 기 on a verb. It is another way to make a noun, and the names of the parts of a Korean test come from it: 듣기, 읽기, 쓰기. You have even used it before, in 먹기 전에.",
+      "sentence": {
+        "text": "한국어는 배우기 쉬워요.",
+        "translation": "Korean is easy to learn.",
+        "parts": [
+          { "t": "한국어", "means": "Korean" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "배우", "means": "learn", "note": "The stem of 배우다." },
+          { "t": "기", "means": "turns the verb into a noun", "grammar": true, "note": "The same form after vowels and consonants." },
+          { "t": "쉬워요", "means": "is easy", "grammar": true, "note": "From 쉽다. It tells you how the learning is." }
+        ]
+      },
+      "words": ["ihaehada", "bareum", "bulpyeonhada", "pogihada", "deutgi", "malhagi", "ilgi", "sseugi"],
+      "grammar": {
+        "title": "Verb + 기 쉬워요, 어려워요, 시작했어요",
+        "body": [
+          "Take 다 off and add 기. Nothing else changes, not even in difficult verbs, because 기 starts with a consonant: 듣다 → 듣기, 만들다 → 만들기, 쓰다 → 쓰기.",
+          "Then say how it is to do it: 기 쉬워요, easy to. 기 어려워요, hard to. 기 편해요, comfortable to. 기 불편해요, uncomfortable to. 기 싫어요 means that you don't feel like it: 일어나기 싫어요.",
+          "기 시작하다 means to start doing something: 배우기 시작했어요, \"I started learning\". The past goes on 시작하다, and 배우기 stays as it is.",
+          "When do you need 는 것, and when 기? Say 는 것 for hobbies and things you like. Say 기 with easy, hard, comfortable and start. With easy and hard you will hear 는 것 as well: 만드는 것이 어려워요 is just as right, only a little longer."
+        ],
+        "pattern": "verb + 기 + 쉬워요 / 어려워요 / 싫어요 / 시작했어요",
+        "table": {
+          "head": ["Verb", "+ 기", "In a sentence", "Meaning"],
+          "rows": [
+            ["읽다", "읽기", "읽기 쉬워요", "It is easy to read"],
+            ["이해하다", "이해하기", "이해하기 어려워요", "It is hard to understand"],
+            ["만들다", "만들기", "만들기 쉬워요", "It is easy to make"],
+            ["듣다", "듣기", "듣기 좋아요", "It is nice to listen to"],
+            ["쓰다", "쓰기", "쓰기 편해요", "It is comfortable to use"],
+            ["걷다", "걷기", "걷기 불편해요", "It is uncomfortable to walk in"],
+            ["배우다", "배우기", "배우기 시작했어요", "I started learning"],
+            ["일어나다", "일어나기", "일어나기 싫어요", "I don't feel like getting up"]
+          ]
+        },
+        "examples": [
+          { "text": "이 소설은 이해하기 어려워요.", "translation": "This novel is hard to understand." },
+          { "text": "작년에 태권도를 배우기 시작했어요.", "translation": "I started learning taekwondo last year." },
+          { "text": "오늘은 요리하기 싫어요.", "translation": "I don't feel like cooking today." }
+        ],
+        "tip": "The four skills are just verbs with 기: 듣다 → 듣기, 말하다 → 말하기, 읽다 → 읽기, 쓰다 → 쓰기.",
+        "check": { "q": "How do you say \"This name is hard to pronounce\"? 이 이름은 __ 어려워요", "options": ["발음하는", "발음하기", "발음해요"], "answer": 1, "why": "Before 쉽다 and 어렵다, the verb takes 기." }
+      },
+      "fill": [
+        {
+          "text": "이 구두는 __ 불편해요.",
+          "translation": "These shoes are uncomfortable to walk in.",
+          "options": ["걸어기", "걸기", "걷기"],
+          "answer": 2,
+          "why": "걷다 changes to 걸 only before a vowel. 기 starts with a consonant, so 걷 stays."
+        },
+        { "text": "어젯밤에 비가 __ 시작했어요.", "translation": "It started to rain last night.", "options": ["오기", "오는", "왔기"], "answer": 0, "why": "The stem 오 takes 기. The past is only in 시작했어요." },
+        {
+          "text": "오늘은 일찍 일어나기 __.",
+          "translation": "I don't feel like getting up early today.",
+          "options": ["쉬워요", "싫어요", "편해요"],
+          "answer": 1,
+          "why": "기 싫어요 says that you don't want to do something. 쉬워요 is easy and 편해요 is comfortable."
+        }
+      ],
+      "build": [
+        { "en": "This novel is easy to read.", "tiles": ["이", "소설은", "읽기", "쉬워요."] },
+        {
+          "en": "I started learning Korean last year.",
+          "tiles": ["저는", "작년에", "한국어를", "배우기", "시작했어요."],
+          "also": [["작년에", "저는", "한국어를", "배우기", "시작했어요."], ["저는", "한국어를", "작년에", "배우기", "시작했어요."]]
+        },
+        { "en": "The pronunciation is hard, but don't give up!", "tiles": ["발음이", "어렵지만", "포기하지", "마세요!"] }
+      ],
+      "grow": [
+        { "text": "어려워요.", "translation": "It's hard.", "note": "Hard in what way? You add that in front." },
+        { "text": "이해하기 어려워요.", "translation": "It's hard to understand.", "note": "이해하다 with 기 says what is hard to do." },
+        { "text": "한국 뉴스는 이해하기 어려워요.", "translation": "The Korean news is hard to understand.", "note": "The thing you talk about opens the sentence, with 는." },
+        { "text": "한국 뉴스는 이해하기 어렵지만 재미있어요.", "translation": "The Korean news is hard to understand, but it's interesting.", "note": "지만 goes on the stem of 어렵다 and adds a \"but\"." }
+      ],
+      "mistakes": [
+        { "en": "Korean is easy to learn.", "wrong": "한국어는 배우는 쉬워요.", "right": "한국어는 배우기 쉬워요.", "why": "는 needs a noun after it. Before 쉬워요 the verb takes 기." },
+        { "en": "This music is nice to listen to.", "wrong": "이 음악은 들어기 좋아요.", "right": "이 음악은 듣기 좋아요.", "why": "Don't start from 들어요. Take the dictionary form, drop 다 and add 기." }
+      ],
+      "dialogue": {
+        "scene": "Mark comes out of a Korean exam. Sora is waiting outside.",
+        "lines": [
+          { "who": "Sora", "text": "마크 씨, 시험이 어려웠어요?", "translation": "Mark, was the exam hard?" },
+          { "who": "Mark", "text": "읽기는 쉬웠어요. 그런데 듣기는 정말 어려웠어요.", "translation": "The reading was easy. But the listening was really hard." },
+          { "who": "Sora", "text": "왜요? 발음이 어려웠어요?", "translation": "Why? Was the pronunciation difficult?" },
+          { "who": "Mark", "text": "아니요, 너무 빨라서 이해하기 힘들었어요.", "translation": "No, it was too fast, so it was hard to understand." },
+          { "who": "Sora", "text": "포기하지 마세요! 오늘부터 저하고 같이 연습할까요?", "translation": "Don't give up! Shall we practise together from today?" },
+          { "who": "Mark", "text": "좋아요. 그런데 천천히 말해 주세요.", "translation": "Good idea. But please speak slowly." },
+          { "who": "Sora", "text": "네. 마 … 크 … 씨 … 안 … 녕 … 하 … 세 … 요?", "translation": "Okay. Ma … ark … hel … lo?" },
+          { "who": "Mark", "text": "소라 씨, 그건 이해하기 더 어려워요!", "translation": "Sora, that's even harder to understand!" }
+        ],
+        "check": { "q": "Which part of the exam was easy for Mark?", "options": ["Listening", "Speaking", "Reading"], "answer": 2, "why": "Mark says 읽기는 쉬웠어요. 읽기 comes from 읽다, to read." }
+      },
+      "story": {
+        "title": "The café called Don't Give Up",
+        "lines": [
+          { "text": "제가 사는 동네에 작은 카페가 있어요.", "translation": "There is a small café in the neighbourhood I live in." },
+          { "text": "카페 이름은 \"포기하지 마세요\"예요. 이름이 재미있어요.", "translation": "The café is called \"Don't Give Up\". It's a funny name." },
+          { "text": "카페 사장님의 취미는 소설을 쓰시는 거예요.", "translation": "The owner's hobby is writing novels." },
+          { "text": "어제 저는 사장님이 쓰신 소설을 읽기 시작했어요.", "translation": "Yesterday I started reading a novel the owner wrote." },
+          { "text": "읽기 쉽고 정말 재미있었어요.", "translation": "It was easy to read and really good." },
+          { "text": "소설에는 매일 카페에 오는 학생이 있어요.", "translation": "In the novel there is a student who comes to the café every day." },
+          { "text": "그 학생은 할 일이 많지만 숙제하는 것을 싫어해요.", "translation": "The student has a lot to do, but hates doing homework." },
+          { "text": "그래서 커피를 주문하고 드라마를 봐요.", "translation": "So the student orders a coffee and watches dramas." },
+          { "text": "그 학생은 저예요!", "translation": "That student is me!" },
+          { "text": "오늘은 꼭 숙제를 할 거예요.", "translation": "Today I'm really going to do my homework." }
+        ],
+        "check": {
+          "q": "Who is the student in the novel?",
+          "options": ["The person who tells the story", "The owner's younger brother", "An actor from a drama"],
+          "answer": 0,
+          "why": "The story ends with 그 학생은 저예요! The owner wrote about the guest who never does any homework."
+        }
+      },
+      "test": [
+        { "q": "Your Korean exam has a part called 쓰기. What do you have to do?", "options": ["Write", "Listen", "Speak"], "answer": 0, "why": "쓰기 comes from 쓰다, to write. Listening is 듣기 and speaking is 말하기." },
+        { "q": "How do you say \"It is easy to make\"?", "options": ["만드기 쉬워요", "만든 쉬워요", "만들어 쉬워요", "만들기 쉬워요"], "answer": 3, "why": "Before 기 the stem stays complete, with its ㄹ: 만들기." }
+      ],
+      "culture": "TOPIK is the official Korean test for foreigners. The beginner level, TOPIK I, only has 듣기 and 읽기. 쓰기 joins in at TOPIK II, and since 2022 there is a separate test for 말하기."
+    }
+  ]
+}

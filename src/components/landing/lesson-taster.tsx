@@ -155,7 +155,7 @@ const STEPS = [
   { label: "A question", View: Question },
 ];
 
-/** The first lesson in short, one step at a time, as in the real one. */
+/** The first lesson with a conversation, in short, one step at a time, as in the real one. */
 export function LessonTaster() {
   const { current } = useTaster();
   const [step, setStep] = useState(0);
@@ -187,7 +187,7 @@ export function LessonTaster() {
 
       <div className="flex flex-col rounded-[2rem] bg-cream p-4 text-ink sm:p-6 lg:min-h-[36rem]">
         <p className="text-sm font-bold text-slate-700">
-          {current.name}, lesson 1
+          A {current.name} lesson
         </p>
         <h3 className="font-display mb-4 mt-1 text-balance text-3xl uppercase leading-[0.95] sm:text-4xl">{current.lesson.title}</h3>
         {/* a new language or step starts fresh, also a question that was answered */}

@@ -1,0 +1,257 @@
+{
+  "slug": "first-letters",
+  "title": "Read Hangul: the first letters",
+  "goal": "Read and say your first Korean words.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "hangul-first-letters",
+      "title": "First letters: read your first words",
+      "goal": "Read five vowels and three consonants, and put them together into words.",
+      "description": "Start reading Korean today: learn five Hangul vowels and three consonants, see how letters form blocks, and read real words with audio. For total beginners.",
+      "intro": "Korean looks like pictures, but it is an alphabet with letters you can learn in a few days. The letters just don't stand in a row: they are stacked into little blocks, one block for each beat of the word. Learn eight letters now and you can read eight real words before this lesson ends.",
+      "letters": [
+        { "char": "ㅏ", "sound": "a", "hint": "Like \"a\" in \"father\". The short stroke points right." },
+        { "char": "ㅓ", "sound": "eo", "hint": "Like \"u\" in \"cut\", with a rounder, more open mouth. The stroke points left. It is written \"eo\" but it is one sound." },
+        { "char": "ㅗ", "sound": "o", "hint": "Like \"o\" in \"go\", but without gliding into \"oo\". The stroke points up." },
+        { "char": "ㅜ", "sound": "u", "hint": "Like \"oo\" in \"moon\". The stroke points down." },
+        { "char": "ㅣ", "sound": "i", "hint": "Like \"ee\" in \"see\". Just a standing line." },
+        { "char": "ㅇ", "sound": "silent", "hint": "At the start of a block it makes no sound. It keeps the place of a consonant." },
+        { "char": "ㄴ", "sound": "n", "hint": "Like \"n\" in \"no\". It looks like a nose in profile." },
+        { "char": "ㅁ", "sound": "m", "hint": "Like \"m\" in \"mum\". It looks like a closed mouth." }
+      ],
+      "sounds": ["아", "어", "오", "우", "이", "나", "너", "노", "누", "마", "모", "무", "미", "니"],
+      "words": ["na-i", "ai", "namu", "nuna", "imo", "nai", "oi", "ima"],
+      "grammar": {
+        "title": "How a block works",
+        "body": [
+          "Every block starts with a consonant and then takes a vowel. ㄴ and ㅏ make 나, \"na\". Say one block as one beat: 나무 has two blocks and two beats, na-mu.",
+          "Tall vowels like ㅏ, ㅓ and ㅣ stand to the right of the consonant: 나, 너, 니. Flat vowels like ㅗ and ㅜ lie under it: 노, 누.",
+          "What if a beat starts with a vowel? The block still needs something in the first place, so it gets the silent ㅇ. 아 is simply \"a\", and 오이 is \"o-i\"."
+        ],
+        "pattern": "consonant + vowel = one block",
+        "table": {
+          "head": ["Vowel", "Where it goes", "Example"],
+          "rows": [["ㅏ ㅓ ㅣ", "to the right", "ㄴ + ㅏ = 나"], ["ㅗ ㅜ", "underneath", "ㄴ + ㅗ = 노"], ["no consonant", "silent ㅇ first", "ㅇ + ㅏ = 아"]]
+        },
+        "examples": [
+          { "text": "나무", "translation": "tree" },
+          { "text": "오이", "translation": "cucumber" },
+          { "text": "어머니", "translation": "mother" }
+        ],
+        "tip": "ㅇ at the start is an empty plate: it holds the place, but there is nothing on it.",
+        "check": { "q": "Which block is said \"mu\"?", "options": ["모", "무", "누"], "answer": 1, "why": "ㅁ is m and ㅜ, with the stroke pointing down, is u. 모 is \"mo\" and 누 is \"nu\"." }
+      },
+      "build": [
+        { "en": "tree (na-mu)", "tiles": ["ㄴ", "ㅏ", "ㅁ", "ㅜ"], "spell": true },
+        { "en": "child (a-i)", "tiles": ["ㅇ", "ㅏ", "ㅇ", "ㅣ"], "spell": true },
+        { "en": "older sister of a man (nu-na)", "tiles": ["ㄴ", "ㅜ", "ㄴ", "ㅏ"], "spell": true }
+      ],
+      "test": [
+        { "q": "How do you write the sound \"o\" on its own?", "options": ["ㅗ", "오", "어", "노"], "answer": 1, "why": "A vowel never stands alone. The silent ㅇ fills the first place: 오." },
+        {
+          "q": "Why is there a circle in 아이?",
+          "options": ["It is the letter o", "It holds the place of a consonant", "It makes the vowel long"],
+          "answer": 1,
+          "why": "Every block starts with a consonant. When there is none to say, ㅇ stands there in silence."
+        }
+      ],
+      "culture": "King Sejong had this alphabet made in the 1440s so that ordinary people could learn to read. Before that, Koreans wrote with Chinese characters, which took years to master. Hangul has its own holiday in South Korea: 9 October."
+    },
+    {
+      "slug": "hangul-g-d-r-b",
+      "title": "Four more letters: ㄱ ㄷ ㄹ ㅂ",
+      "goal": "Read words with ㄱ, ㄷ, ㄹ and ㅂ, such as banana, radio and sea.",
+      "description": "Learn to read the Korean consonants ㄱ, ㄷ, ㄹ and ㅂ, and why they sound between two English letters. With audio, real words and quick practice.",
+      "intro": "These four letters open up a lot of words, some of which you know already: 바나나 and 라디오 need no translation. They have one surprise. Each sits between two English sounds, so you may hear a g one time and a k the next. You are not imagining it.",
+      "letters": [
+        { "char": "ㄱ", "sound": "g / k", "hint": "Between \"g\" and \"k\". At the start of a word it is close to a soft k, between vowels it is g." },
+        { "char": "ㄷ", "sound": "d / t", "hint": "Between \"d\" and \"t\". Softer than an English t." },
+        { "char": "ㄹ", "sound": "r / l", "hint": "A quick tap of the tongue, like the \"tt\" in American \"water\"." },
+        { "char": "ㅂ", "sound": "b / p", "hint": "Between \"b\" and \"p\". Your lips close softly, with little air." }
+      ],
+      "sounds": ["가", "거", "고", "구", "기", "다", "도", "두", "라", "로", "리", "바", "보", "비"],
+      "words": ["bi-rain", "bada", "nara", "gogi", "meori", "dari-leg", "banana", "radio"],
+      "grammar": {
+        "title": "One letter, two shades of sound",
+        "body": [
+          "Koreans hear ㄱ as one sound. English ears split it in two: at the start of a word there is a little air, almost a k. Between two vowels the voice keeps going and it turns into g. In 고기 you can hear both: the first ㄱ is lighter than the second.",
+          "ㄷ and ㅂ work the same way: closer to t and p at the start, d and b in the middle. You don't have to choose. Say them softly and it comes out right.",
+          "ㄹ is neither the English r nor l. Let the tip of your tongue tap once behind your teeth: 나라, 머리."
+        ],
+        "pattern": "start of a word: softer k, t, p · between vowels: g, d, b",
+        "table": {
+          "head": ["Letter", "At the start", "Between vowels"],
+          "rows": [["ㄱ", "고기: close to k", "고기: g"], ["ㄷ", "다리: close to t", "바다: d"], ["ㅂ", "비: close to p", "나비 (butterfly): b"]]
+        },
+        "examples": [
+          { "text": "고기", "translation": "meat" },
+          { "text": "바다", "translation": "sea" },
+          { "text": "라디오", "translation": "radio" }
+        ],
+        "tip": "ㄱ looks like a gun, ㄷ like an open door, and ㅂ like a bucket.",
+        "check": { "q": "Which word is \"ba-da\"?", "options": ["바다", "다리", "나라"], "answer": 0, "why": "ㅂ and ㅏ make 바, ㄷ and ㅏ make 다." }
+      },
+      "build": [
+        { "en": "sea (ba-da)", "tiles": ["ㅂ", "ㅏ", "ㄷ", "ㅏ"], "spell": true },
+        { "en": "head; hair (meo-ri)", "tiles": ["ㅁ", "ㅓ", "ㄹ", "ㅣ"], "spell": true },
+        { "en": "radio (ra-di-o)", "tiles": ["ㄹ", "ㅏ", "ㄷ", "ㅣ", "ㅇ", "ㅗ"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "You hear a k at the start of 고기 and a g in the middle. Why?",
+          "options": ["They are two different letters", "ㄱ changes a little with its place in the word", "The speaker made a mistake"],
+          "answer": 1,
+          "why": "It is ㄱ both times. Between vowels the voice keeps going, so it sounds like g."
+        },
+        { "q": "How do you read 나라?", "options": ["na-ma", "na-da", "na-ra", "ba-ra"], "answer": 2, "why": "ㄴ is n, ㄹ is r, and both have the vowel ㅏ." }
+      ],
+      "culture": "The shapes of the letters are drawings of your mouth. ㄱ shows the back of the tongue blocking the throat, ㄴ shows the tip touching the teeth, and ㅁ is a closed mouth. The book that explains this, from 1446, still exists."
+    },
+    {
+      "slug": "hangul-s-j-h",
+      "title": "Letters ㅅ ㅈ ㅎ, and the vowel ㅡ",
+      "goal": "Read everyday words like bus, juice, hat and map.",
+      "description": "Learn the Korean letters ㅅ, ㅈ and ㅎ and the vowel ㅡ, and read words like bus and juice in Hangul. Free beginner lesson with audio and practice.",
+      "intro": "Three more consonants and one odd little vowel, and suddenly you can read words you already use: 버스 is a bus and 주스 is juice. You will also see why Korean versions of English words have more beats than the English ones.",
+      "letters": [
+        { "char": "ㅅ", "sound": "s", "hint": "Like \"s\" in \"see\", but softer. Before ㅣ it becomes \"sh\": 시 is said \"shi\"." },
+        { "char": "ㅈ", "sound": "j", "hint": "Like \"j\" in \"jam\", but softer. It is ㅅ with a line on top." },
+        { "char": "ㅎ", "sound": "h", "hint": "Like \"h\" in \"hat\"." },
+        { "char": "ㅡ", "sound": "eu", "hint": "No English word has it. Say \"oo\", then spread your lips into a flat smile without moving your tongue." }
+      ],
+      "sounds": ["사", "서", "소", "수", "시", "스", "자", "지", "주", "즈", "하", "호", "후", "흐"],
+      "words": ["hana", "moja", "beoseu", "baji", "jido-map", "gasu", "juseu", "haru"],
+      "grammar": {
+        "title": "Why a bus has two beats",
+        "body": [
+          "In Korean a consonant like s can't stand alone. It needs a vowel, and the weakest vowel is ㅡ. So English words get a small ㅡ wherever a consonant is left over: bus becomes 버스, juice becomes 주스.",
+          "Keep ㅡ very short and flat. If you say a full \"oo\" there, it turns into another letter, ㅜ.",
+          "And watch 시. The s turns into \"sh\" before ㅣ. It is still the letter ㅅ, and Koreans don't notice the change."
+        ],
+        "pattern": "leftover consonant + ㅡ: bus → 버스",
+        "table": {
+          "head": ["Looks like", "Is said", "Not"],
+          "rows": [["시", "shi", "si"], ["스", "seu, very short", "soo"], ["지", "ji", "zi"]]
+        },
+        "examples": [
+          { "text": "버스", "translation": "bus" },
+          { "text": "주스", "translation": "juice" },
+          { "text": "가수", "translation": "singer" }
+        ],
+        "tip": "ㅡ is a flat line, so make your lips a flat line too.",
+        "check": { "q": "Which word is \"juice\"?", "options": ["지도", "주스", "가수"], "answer": 1, "why": "주 is \"ju\" and 스 is the s with the short ㅡ that it needs." }
+      },
+      "build": [
+        { "en": "bus (beo-seu)", "tiles": ["ㅂ", "ㅓ", "ㅅ", "ㅡ"], "spell": true },
+        { "en": "one (ha-na)", "tiles": ["ㅎ", "ㅏ", "ㄴ", "ㅏ"], "spell": true },
+        { "en": "hat (mo-ja)", "tiles": ["ㅁ", "ㅗ", "ㅈ", "ㅏ"], "spell": true }
+      ],
+      "test": [
+        { "q": "How is 시 said?", "options": ["si", "shi", "ji", "hi"], "answer": 1, "why": "Before the vowel ㅣ, the letter ㅅ sounds like sh." },
+        {
+          "q": "Why does 버스 end in ㅡ?",
+          "options": ["It makes the word plural", "A consonant like s can't stand alone here", "It makes the word polite"],
+          "answer": 1,
+          "why": "The leftover s needs a vowel, and ㅡ is the shortest one there is."
+        }
+      ],
+      "culture": "Korean borrows a lot from English and reshapes it to fit its blocks. You will meet 커피, 카드 and 토마토 soon. Say them with Korean beats, not with an English accent: that is how people will understand you."
+    },
+    {
+      "slug": "hangul-y-vowels",
+      "title": "One extra stroke: ㅑ ㅕ ㅛ ㅠ",
+      "goal": "Read the four y-vowels and words like milk, here and baseball.",
+      "description": "One extra stroke turns a, eo, o and u into ya, yeo, yo and yu. Learn the Korean vowels ㅑ, ㅕ, ㅛ and ㅠ with audio, real words and a quick test.",
+      "intro": "Good news: these four vowels are ones you know, with one extra stroke. The extra stroke adds a y in front of the sound. ㅏ is \"a\", ㅑ is \"ya\". That's the whole trick, and it gives you words like 우유, milk, and 여기, here.",
+      "letters": [
+        { "char": "ㅑ", "sound": "ya", "hint": "Like \"ya\" in \"yard\". It is ㅏ with a second stroke." },
+        { "char": "ㅕ", "sound": "yeo", "hint": "Like \"yu\" in \"yummy\". It is ㅓ with a second stroke." },
+        { "char": "ㅛ", "sound": "yo", "hint": "Like \"yo\" in \"yoga\". It is ㅗ with a second stroke." },
+        { "char": "ㅠ", "sound": "yu", "hint": "Like \"you\". It is ㅜ with a second stroke." }
+      ],
+      "sounds": ["야", "여", "요", "유", "아", "어", "오", "우", "겨", "료", "규", "휴", "벼", "묘"],
+      "words": ["uyu", "yeogi", "yeoja", "yagu", "hyuji", "yorisa", "iyu", "yoga"],
+      "grammar": {
+        "title": "Count the strokes",
+        "body": [
+          "One short stroke is the plain vowel, two short strokes add a y. The strokes point the same way as before: ㅏ and ㅑ to the right, ㅓ and ㅕ to the left, ㅗ and ㅛ up, ㅜ and ㅠ down.",
+          "The rest of the block works as always. The tall ones, ㅑ and ㅕ, stand on the right: 야, 여. The flat ones, ㅛ and ㅠ, go underneath: 요, 유.",
+          "You will see 요 everywhere. It is the little ending that makes a Korean sentence polite, and it comes at the end of nearly everything you say in this course."
+        ],
+        "pattern": "one stroke: a, eo, o, u · two strokes: ya, yeo, yo, yu",
+        "table": {
+          "head": ["Plain", "+ stroke", "Example"],
+          "rows": [["ㅏ a", "ㅑ ya", "야구 baseball"], ["ㅓ eo", "ㅕ yeo", "여자 woman"], ["ㅗ o", "ㅛ yo", "요가 yoga"], ["ㅜ u", "ㅠ yu", "우유 milk"]]
+        },
+        "examples": [
+          { "text": "우유", "translation": "milk" },
+          { "text": "여기요!", "translation": "Excuse me! (to call a waiter, literally \"here!\")" },
+          { "text": "요리사", "translation": "cook" }
+        ],
+        "tip": "Two strokes, two sounds: a y and the vowel.",
+        "check": { "q": "Which word is \"u-yu\", milk?", "options": ["이유", "우유", "여우"], "answer": 1, "why": "우 is \"u\" with one stroke, 유 is \"yu\" with two." }
+      },
+      "build": [
+        { "en": "milk (u-yu)", "tiles": ["ㅇ", "ㅜ", "ㅇ", "ㅠ"], "spell": true },
+        { "en": "here (yeo-gi)", "tiles": ["ㅇ", "ㅕ", "ㄱ", "ㅣ"], "spell": true },
+        { "en": "cook (yo-ri-sa)", "tiles": ["ㅇ", "ㅛ", "ㄹ", "ㅣ", "ㅅ", "ㅏ"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "What does the second stroke on ㅑ do?",
+          "options": ["It makes the vowel longer", "It adds a y sound", "It makes the word polite"],
+          "answer": 1,
+          "why": "ㅏ is \"a\", ㅑ is \"ya\". Two strokes always mean a y in front."
+        },
+        { "q": "How do you read 휴지?", "options": ["hu-ji", "hyo-ji", "hyu-ji", "hyu-si"], "answer": 2, "why": "ㅎ with ㅠ, two strokes down, is \"hyu\". 지 is \"ji\"." }
+      ],
+      "culture": "In a Korean restaurant you call the staff, you don't wait to be noticed. 여기요!, \"here, please!\", is polite and normal. Many tables also have a bell to press."
+    },
+    {
+      "slug": "hangul-breathy",
+      "title": "With a puff of air: ㅋ ㅌ ㅍ ㅊ",
+      "goal": "Tell soft letters from breathy ones, and read pizza, tomato and card.",
+      "description": "Learn the breathy Korean letters ㅋ, ㅌ, ㅍ and ㅊ, how to hear the puff of air, and read pizza, tomato, card and train in Hangul with audio.",
+      "intro": "Hold your hand in front of your mouth and say \"key\". Feel the air? That puff is the whole difference between ㄱ and ㅋ. The letters show it too: each breathy letter is a soft one with an extra stroke, as if the stroke were the air.",
+      "letters": [
+        { "char": "ㅋ", "sound": "k", "hint": "Like \"k\" in \"key\", with a clear puff of air. It is ㄱ with a stroke." },
+        { "char": "ㅌ", "sound": "t", "hint": "Like \"t\" in \"top\", with air. It is ㄷ with a stroke." },
+        { "char": "ㅍ", "sound": "p", "hint": "Like \"p\" in \"pie\", with air. The partner of ㅂ." },
+        { "char": "ㅊ", "sound": "ch", "hint": "Like \"ch\" in \"cheese\", with air. It is ㅈ with a stroke." }
+      ],
+      "sounds": ["가", "카", "다", "타", "바", "파", "자", "차", "코", "토", "포", "초", "키", "치"],
+      "words": ["gicha", "chima", "kadeu", "tomato", "pija", "podo", "apateu", "ko"],
+      "grammar": {
+        "title": "Soft or breathy?",
+        "body": [
+          "ㄱ and ㅋ are two different letters, and mixing them up can change the word. 기 is soft, 키 is breathy. 자다 means to sleep, 차다 means to be cold.",
+          "English helps you here. The k in \"key\", the t in \"top\" and the p in \"pie\" have this puff of air. So English words with k, t and p are usually written with the breathy letters: 카드, 토마토, 피자.",
+          "There is no f in Korean. English words with an f get ㅍ: coffee is 커피. There is no v either, that becomes ㅂ."
+        ],
+        "pattern": "soft ㄱ ㄷ ㅂ ㅈ + air = ㅋ ㅌ ㅍ ㅊ",
+        "table": {
+          "head": ["Soft", "Breathy", "Listen for"],
+          "rows": [["ㄱ 가", "ㅋ 카", "air after k"], ["ㄷ 다", "ㅌ 타", "air after t"], ["ㅂ 바", "ㅍ 파", "air after p"], ["ㅈ 자", "ㅊ 차", "air after ch"]]
+        },
+        "examples": [
+          { "text": "커피", "translation": "coffee" },
+          { "text": "피자", "translation": "pizza" },
+          { "text": "아파트", "translation": "apartment" }
+        ],
+        "tip": "Hold a strip of paper in front of your mouth. It should move for 카 and stay almost still for 가.",
+        "check": { "q": "Which word is \"card\"?", "options": ["가두", "카드", "기차"], "answer": 1, "why": "The English c in \"card\" has a puff of air, so it is ㅋ: 카드." }
+      },
+      "build": [
+        { "en": "pizza (pi-ja)", "tiles": ["ㅍ", "ㅣ", "ㅈ", "ㅏ"], "spell": true },
+        { "en": "train (gi-cha)", "tiles": ["ㄱ", "ㅣ", "ㅊ", "ㅏ"], "spell": true },
+        { "en": "tomato (to-ma-to)", "tiles": ["ㅌ", "ㅗ", "ㅁ", "ㅏ", "ㅌ", "ㅗ"], "spell": true }
+      ],
+      "test": [
+        { "q": "What does the extra stroke in ㅋ stand for?", "options": ["A puff of air", "A longer sound", "A silent letter"], "answer": 0, "why": "ㅋ is ㄱ with air. The same goes for ㄷ and ㅌ, ㅈ and ㅊ." },
+        { "q": "How would Korean write the f in \"coffee\"?", "options": ["with ㅂ", "with ㅎ", "with ㅍ", "with ㅁ"], "answer": 2, "why": "Korean has no f, so it uses ㅍ: 커피." }
+      ],
+      "culture": "ㅋㅋㅋ is how Koreans laugh in text messages. It is just the letter k several times, like a giggle: kkk. The more letters, the funnier it was."
+    }
+  ]
+}

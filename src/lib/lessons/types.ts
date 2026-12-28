@@ -26,6 +26,58 @@ export interface SentenceBuild {
   roman?: string[];
   /** Other orders that are also right, as tile lists. */
   also?: string[][];
+  /** The tiles are letters that make one word, not words that make a sentence. */
+  spell?: boolean;
+}
+
+/** One piece of a sentence: a word, or a small part joined to it. */
+export interface SentencePart {
+  t: string;
+  /** What it means or does here: "I", "marks the topic". */
+  means: string;
+  note?: string;
+  /** Set on the pieces this lesson is about. */
+  grammar?: boolean;
+}
+
+/** The sentence a lesson is built around, taken apart. */
+export interface KeySentence extends LessonExample {
+  parts: SentencePart[];
+}
+
+/** The same sentence, a little longer each time. */
+export interface GrowStep extends LessonExample {
+  /** What was added and why it goes there. */
+  note: string;
+}
+
+/** A sentence with a gap, written as __. */
+export interface FillGap {
+  text: string;
+  roman?: string;
+  translation: string;
+  options: string[];
+  answer: number;
+  why: string;
+}
+
+export interface Mistake {
+  en: string;
+  wrong: string;
+  right: string;
+  why: string;
+}
+
+export interface Letter {
+  char: string;
+  sound: string;
+  hint: string;
+}
+
+export interface Story {
+  title: string;
+  lines: LessonExample[];
+  check: LessonQuestion;
 }
 
 export interface Lesson {
@@ -42,13 +94,42 @@ export interface Lesson {
     title: string;
     body: string[];
     pattern: string;
+    /** The forms side by side. */
+    table?: { head: string[]; rows: string[][] };
     examples: LessonExample[];
     tip: string;
     check: LessonQuestion;
   };
-  dialogue: { scene: string; lines: LessonLine[]; check: LessonQuestion };
-  /** The first is practice, the second is part of the test. */
+  /** Only a lesson about letters has none. */
+  dialogue?: { scene: string; lines: LessonLine[]; check: LessonQuestion };
+  /** The first is practice, the second is part of the test, a third is more practice. */
   build: SentenceBuild[];
   test: LessonQuestion[];
   culture: string;
+
+  // The rest makes a lesson a full one. docs/lesson-standard.md says which lesson needs what.
+  sentence?: KeySentence;
+  grow?: GrowStep[];
+  fill?: FillGap[];
+  mistakes?: Mistake[];
+  /** A short text that uses what the unit taught. */
+  story?: Story;
+  letters?: Letter[];
+  /** Blocks to tap, hear and tell apart. */
+  sounds?: string[];
+}
+
+/** How long a lesson takes, for people who start it. */
+export const lessonMinutes = (l: Lesson) => (l.letters ? "8–10" : l.sentence ? "12–15" : "5–8");
+
+/** Five lessons that belong together, with a checkpoint at the end. */
+export interface Unit {
+  slug: string;
+  title: string;
+  goal: string;
+  /** The part of the course it belongs to. */
+  stage: string;
+  /** The checkpoint of the earlier short course whose pass counts for this unit's. */
+  oldCheckpoint?: number;
+  lessons: Lesson[];
 }

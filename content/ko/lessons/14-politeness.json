@@ -1,0 +1,615 @@
+{
+  "slug": "politeness",
+  "title": "Formal, respectful, casual",
+  "goal": "Choose the right way to speak to anyone.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "formal-speech",
+      "title": "Speak formally: at work and on the news",
+      "goal": "Introduce yourself and ask questions in the formal style.",
+      "description": "Learn formal Korean with ㅂ니다 and 습니다: make statements and questions for work, interviews and speeches, and understand the news. With practice.",
+      "intro": "So far you end your sentences in 요. That is polite, and it is right almost everywhere. But in an interview, in a speech, in the army or on the news you hear another ending: ㅂ니다 or 습니다. You already use it, because 감사합니다 is formal speech.",
+      "sentence": {
+        "text": "저는 이 회사에서 일합니다.",
+        "translation": "I work at this company.",
+        "parts": [
+          { "t": "저", "means": "I" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "이", "means": "this" },
+          { "t": "회사", "means": "company" },
+          { "t": "에서", "means": "at (where something happens)" },
+          { "t": "일합니다", "means": "work", "grammar": true, "note": "The everyday form is 일해요. Here the stem 일하 takes ㅂ니다, and the ㅂ slips under the last block: 일하 + ㅂ니다 → 일합니다." }
+        ]
+      },
+      "words": ["jagisogae", "sogaehada", "jigwon", "sonnim", "sajangnim", "annaehada", "nyuseu", "daedapada"],
+      "grammar": {
+        "title": "The formal ending: ㅂ니다 or 습니다",
+        "body": [
+          "Take 다 off the dictionary form and look at the last letter. After a vowel, add ㅂ니다: 가다 → 갑니다. After a consonant, add 습니다: 먹다 → 먹습니다. For a question, 다 at the end becomes 까: 갑니까? 먹습니까?",
+          "There is good news about difficult verbs. 덥다, 듣다 and 모르다 only change their shape before a vowel such as 어. Here they stay as they are in the dictionary: 덥습니다, 듣습니다, 모릅니다. One group does change: a ㄹ at the end of the stem drops, so 만들다 becomes 만듭니다.",
+          "이에요 and 예요 both become 입니다, and the question is 입니까? For the past, put 습니다 after 았, 었 or 했: 갔습니다, 먹었습니다, 했습니다."
+        ],
+        "pattern": "vowel + ㅂ니다 / consonant + 습니다 (question: ㅂ니까? / 습니까?)",
+        "table": {
+          "head": ["Dictionary", "Everyday", "Formal", "Formal question"],
+          "rows": [
+            ["가다", "가요", "갑니다", "갑니까?"],
+            ["소개하다", "소개해요", "소개합니다", "소개합니까?"],
+            ["먹다", "먹어요", "먹습니다", "먹습니까?"],
+            ["있다", "있어요", "있습니다", "있습니까?"],
+            ["덥다", "더워요", "덥습니다", "덥습니까?"],
+            ["듣다", "들어요", "듣습니다", "듣습니까?"],
+            ["모르다", "몰라요", "모릅니다", "모릅니까?"],
+            ["만들다", "만들어요", "만듭니다", "만듭니까?"],
+            ["직원이다", "직원이에요", "직원입니다", "직원입니까?"],
+            ["가다, past", "갔어요", "갔습니다", "갔습니까?"]
+          ]
+        },
+        "examples": [
+          { "text": "저는 매일 저녁 뉴스를 봅니다.", "translation": "I watch the news every evening." },
+          { "text": "직원은 모두 열 명입니다.", "translation": "There are ten employees in all." },
+          { "text": "질문이 있습니까?", "translation": "Are there any questions?" }
+        ],
+        "tip": "Listen to the last sound. 다 tells you something, 까 asks you something. The formal hello is a question too: 안녕하십니까?",
+        "check": {
+          "q": "How do you say \"I read the newspaper\" in formal speech?",
+          "options": ["신문을 읽습니다", "신문을 읽읍니다", "신문을 읽입니다"],
+          "answer": 0,
+          "why": "읽 ends in a consonant, so it takes 습니다. 입니다 only follows a noun, as in 직원입니다."
+        }
+      },
+      "fill": [
+        { "text": "저는 한국어를 __.", "translation": "I am learning Korean.", "options": ["배우습니다", "배웁니다", "배우입니다"], "answer": 1, "why": "The stem 배우 ends in a vowel, so ㅂ goes under the last block: 배웁니다." },
+        { "text": "지금 어디에 __?", "translation": "Where are you going now?", "options": ["갑니다", "가습니까", "갑니까"], "answer": 2, "why": "A question ends in 까, and the stem 가 ends in a vowel, so it takes ㅂ니까." },
+        { "text": "오늘은 날씨가 __.", "translation": "The weather is cold today.", "options": ["춥습니다", "추웁니다", "추습니다"], "answer": 0, "why": "춥다 only changes before a vowel, as in 추워요. Before 습니다 the ㅂ stays." }
+      ],
+      "build": [
+        {
+          "en": "I introduce myself in Korean.",
+          "tiles": ["저는", "한국어로", "자기소개를", "합니다."],
+          "also": [["저는", "자기소개를", "한국어로", "합니다."], ["한국어로", "저는", "자기소개를", "합니다."]]
+        },
+        {
+          "en": "The news starts at nine o'clock.",
+          "tiles": ["뉴스가", "아홉", "시에", "시작합니다."],
+          "also": [["아홉", "시에", "뉴스가", "시작합니다."]]
+        },
+        { "en": "Do you work at this company?", "tiles": ["이", "회사에서", "일합니까?"] }
+      ],
+      "grow": [
+        { "text": "안내합니다.", "translation": "I show people around.", "note": "안내하다 ends in 하, a vowel, so it becomes 안내합니다." },
+        { "text": "손님을 안내합니다.", "translation": "I show guests around.", "note": "Who gets the tour? 손님, with 을 after the consonant." },
+        { "text": "호텔에서 손님을 안내합니다.", "translation": "I show guests around at a hotel.", "note": "The place goes before that, with 에서." },
+        { "text": "저는 호텔에서 외국 손님을 안내합니다.", "translation": "I show foreign guests around at a hotel.", "note": "저는 opens the sentence, and 외국 stands right before the guests it describes." },
+        { "text": "저는 주말에 호텔에서 외국 손님을 안내합니다.", "translation": "At weekends I show foreign guests around at a hotel.", "note": "When comes before where. The formal ending still waits at the very end." }
+      ],
+      "mistakes": [
+        { "en": "I eat lunch.", "wrong": "점심을 먹읍니다.", "right": "점심을 먹습니다.", "why": "After a consonant the ending is 습니다. There is no ending 읍니다 in today's spelling." },
+        { "en": "Are you an employee?", "wrong": "직원습니까?", "right": "직원입니까?", "why": "직원 is a noun. After a noun you need \"to be\", and its formal question is 입니까." }
+      ],
+      "dialogue": {
+        "scene": "Tom has a job interview.",
+        "lines": [
+          { "who": "Interviewer", "text": "안녕하십니까? 먼저 자기소개를 해 보세요.", "translation": "Good afternoon. Please introduce yourself first." },
+          { "who": "Tom", "text": "안녕하십니까? 제 이름은 톰입니다. 미국 사람입니다.", "translation": "Good afternoon. My name is Tom. I am American." },
+          { "who": "Interviewer", "text": "한국어를 어디에서 배웠습니까?", "translation": "Where did you learn Korean?" },
+          { "who": "Tom", "text": "학교에서 배웠습니다. 그리고 매일 한국 뉴스를 봅니다.", "translation": "I learned it at school. And I watch the Korean news every day." },
+          { "who": "Interviewer", "text": "뉴스가 어렵지 않습니까?", "translation": "Isn't the news difficult?" },
+          { "who": "Tom", "text": "네, 어렵습니다. 그래서 날씨만 봅니다.", "translation": "Yes, it is difficult. So I only watch the weather." },
+          { "who": "Interviewer", "text": "그럼 내일 날씨는 어떻습니까?", "translation": "Then what is the weather like tomorrow?" },
+          { "who": "Tom", "text": "춥습니다. 하지만 비는 안 옵니다!", "translation": "It is cold. But it won't rain!" }
+        ],
+        "check": { "q": "What does Tom watch on the news?", "options": ["All of it", "Only the sport", "Only the weather"], "answer": 2, "why": "Tom says 날씨만 봅니다. 만 after a noun means \"only\"." }
+      },
+      "test": [
+        { "q": "How do you say \"I don't know\" in formal speech?", "options": ["몰랍니다", "모릅니다", "모르습니다"], "answer": 1, "why": "The stem 모르 ends in a vowel, so it takes ㅂ니다. The double ㄹ of 몰라요 only appears before 아요." },
+        {
+          "q": "When does the formal style fit best?",
+          "options": ["You text a close friend", "You order a snack with your sister", "You present your company to customers"],
+          "answer": 2,
+          "why": "ㅂ니다 and 습니다 belong to public and official moments. With people close to you it sounds stiff."
+        }
+      ],
+      "culture": "Korean soldiers used to end every sentence in 다 or 까, and the style got its own name: 다나까. Since 2016 they may also use 요 in everyday situations. On old signs you may still see 읍니다, the spelling before 1989."
+    },
+    {
+      "slug": "show-respect",
+      "title": "Show respect with 시",
+      "goal": "Talk to and about older people with the respect they expect.",
+      "description": "Learn how to show respect in Korean with 시: 가세요, 가셨어요, 선생님이세요. Clear forms for every kind of verb, plus a short talk and practice.",
+      "intro": "In Korean you show respect inside the verb. A small piece, 시, says \"I look up to the person who does this\". You already know it from 앉으세요, please sit. Now you use it to talk about your grandparents, your teacher or a customer.",
+      "sentence": {
+        "text": "우리 할머니는 건강하세요.",
+        "translation": "My grandmother is healthy.",
+        "parts": [
+          { "t": "우리", "means": "our, my", "note": "Koreans say \"our grandmother\", even when they mean their own." },
+          { "t": "할머니", "means": "grandmother" },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "건강하세요", "means": "is healthy (with respect)", "grammar": true, "note": "건강하 + 시 + 어요. 시 and 어요 melt together into 세요." }
+        ]
+      },
+      "words": ["bun-people", "eoreun", "geonganghada", "chinjeolhada", "gyosu", "ajumeoni", "angyeong", "ki-height"],
+      "grammar": {
+        "title": "Respect inside the verb: (으)시",
+        "body": [
+          "Put 시 between the stem and the ending. After a consonant it is 으시. With 어요 it melts into 세요: 가다 → 가세요, 읽다 → 읽으세요. In the past it becomes 셨어요: 가셨어요, 읽으셨어요.",
+          "가세요 now has three jobs. 빨리 가세요 is a request. 어디 가세요? is a polite question. 할아버지는 매일 공원에 가세요 says what your grandfather does. The situation tells you which one it is.",
+          "시 looks at the person the sentence is about. Use it for parents, grandparents, teachers, bosses, customers and older strangers. Never use it for yourself. If someone asks 어디 가세요?, you answer 집에 가요.",
+          "What belongs to the person gets respect too. A tall professor is 키가 크세요, because it is the professor's height."
+        ],
+        "pattern": "stem + (으)세요 / (으)셨어요",
+        "table": {
+          "head": ["Dictionary", "Without 시", "With 시", "With 시, past"],
+          "rows": [
+            ["가다", "가요", "가세요", "가셨어요"],
+            ["앉다", "앉아요", "앉으세요", "앉으셨어요"],
+            ["읽다", "읽어요", "읽으세요", "읽으셨어요"],
+            ["듣다", "들어요", "들으세요", "들으셨어요"],
+            ["살다", "살아요", "사세요", "사셨어요"],
+            ["바쁘다", "바빠요", "바쁘세요", "바쁘셨어요"],
+            ["친절하다", "친절해요", "친절하세요", "친절하셨어요"],
+            ["의사이다", "의사예요", "의사세요", "의사셨어요"],
+            ["선생님이다", "선생님이에요", "선생님이세요", "선생님이셨어요"]
+          ]
+        },
+        "examples": [
+          { "text": "교수님은 키가 크세요.", "translation": "The professor is tall." },
+          { "text": "시장 아주머니가 정말 친절하셨어요.", "translation": "The lady at the market was really kind." },
+          { "text": "몇 분이세요?", "translation": "How many people are you?" }
+        ],
+        "tip": "In formal speech 시 takes ㅂ니다 and becomes 십니다: 가십니다. So 안녕하십니까? is simply 안녕하세요? in a suit.",
+        "check": {
+          "q": "How do you say \"Grandfather went to the market\" with respect?",
+          "options": ["할아버지는 시장에 가세요", "할아버지는 시장에 가셨어요", "할아버지는 시장에 갔으세요"],
+          "answer": 1,
+          "why": "시 comes right after the stem, and the past comes after it: 가 + 시 + 었어요 → 가셨어요."
+        }
+      },
+      "fill": [
+        { "text": "교수님은 매일 신문을 __.", "translation": "The professor reads the newspaper every day.", "options": ["읽세요", "읽어세요", "읽으세요"], "answer": 2, "why": "읽 ends in a consonant, so 으 goes in between: 읽으세요." },
+        { "text": "저는 토요일에도 __.", "translation": "I work on Saturdays too.", "options": ["일해요", "일하세요", "일하셨어요"], "answer": 0, "why": "You never raise yourself. After 저는 there is no 시." },
+        { "text": "우리 할머니는 의사__.", "translation": "My grandmother was a doctor.", "options": ["세요", "셨어요", "였으세요"], "answer": 1, "why": "After a vowel, \"is\" is 세요 and \"was\" is 셨어요. 시 always comes before the past." }
+      ],
+      "build": [
+        { "en": "The professor wears glasses.", "tiles": ["교수님은", "안경을", "쓰세요."] },
+        {
+          "en": "Three elders came by taxi.",
+          "tiles": ["어른", "세", "분이", "택시로", "오셨어요."],
+          "also": [["택시로", "어른", "세", "분이", "오셨어요."]]
+        },
+        { "en": "Where did your father go?", "tiles": ["아버지는", "어디에", "가셨어요?"] }
+      ],
+      "grow": [
+        { "text": "친절하세요.", "translation": "They are kind.", "note": "친절하 + 세요. The 시 inside tells us that you talk about someone you respect." },
+        { "text": "교수님은 친절하세요.", "translation": "The professor is kind.", "note": "Now we know who. The topic goes to the front." },
+        { "text": "우리 교수님은 친절하세요.", "translation": "Our professor is kind.", "note": "우리 stands before the noun it belongs to." },
+        { "text": "우리 교수님은 친절하시고 재미있으세요.", "translation": "Our professor is kind and fun.", "note": "고 joins the two. 시 goes into both words: 친절하시고, 재미있으세요." }
+      ],
+      "mistakes": [
+        { "en": "I am a student.", "wrong": "저는 학생이세요.", "right": "저는 학생이에요.", "why": "이세요 lifts a person up. You can do that for others, but not for yourself." },
+        { "en": "Three elders came.", "wrong": "어른 세 명이 오셨어요.", "right": "어른 세 분이 오셨어요.", "why": "명 counts people in general. For people you respect, count with 분. It fits the 시 in the verb." }
+      ],
+      "dialogue": {
+        "scene": "At a big subway station, Junho runs up to an employee.",
+        "lines": [
+          { "who": "Junho", "text": "저기요, 할아버지를 찾고 있어요!", "translation": "Excuse me, I'm looking for my grandfather!" },
+          { "who": "Employee", "text": "할아버지는 키가 크세요?", "translation": "Is your grandfather tall?" },
+          { "who": "Junho", "text": "아니요, 작으세요. 그리고 안경을 쓰셨어요.", "translation": "No, he's short. And he's wearing glasses." },
+          { "who": "Employee", "text": "빨간색 모자도 쓰셨어요?", "translation": "Is he wearing a red hat too?" },
+          { "who": "Junho", "text": "네, 맞아요! 보셨어요?", "translation": "Yes, that's right! Have you seen him?" },
+          { "who": "Employee", "text": "저기 저분이 할아버지세요?", "translation": "Is that gentleman over there your grandfather?" },
+          { "who": "Junho", "text": "네! 할아버지, 어디 가셨어요?", "translation": "Yes! Grandpa, where did you go?" },
+          { "who": "Employee", "text": "할아버지도 손님을 찾으셨어요!", "translation": "Your grandfather was looking for you too!" }
+        ],
+        "check": {
+          "q": "What is the grandfather wearing?",
+          "options": ["A blue hat and glasses", "Glasses and a red hat", "A red hat, but no glasses"],
+          "answer": 1,
+          "why": "Junho says 안경을 쓰셨어요, and the red hat, 빨간색 모자, is right too: 네, 맞아요!"
+        }
+      },
+      "test": [
+        {
+          "q": "Your teacher asks you 어디 가세요? What do you answer?",
+          "options": ["도서관에 가세요", "도서관에 가셨어요", "도서관에 가요"],
+          "answer": 2,
+          "why": "The teacher lifts you up with 시. You don't do that for yourself, so you answer with 가요."
+        },
+        { "q": "Which form is right for \"Mother listens to music\"? 어머니는 음악을 __", "options": ["들으세요", "듣으세요", "들세요"], "answer": 0, "why": "듣다 changes to 들 before a vowel, and 으 is a vowel: 들으세요." }
+      ],
+      "culture": "Restaurant staff ask 몇 분이세요? with the respectful 분. You answer with the plain counter, for example 세 명이에요, because you don't lift yourself up. Some shop staff put 시 on everything, even on the coffee they serve, and Korean language experts ask them to stop."
+    },
+    {
+      "slug": "respectful-words",
+      "title": "Special words for people you respect",
+      "goal": "Use the special words for eating, sleeping, names and ages of older people.",
+      "description": "Learn the special respectful words of Korean: 드시다, 계시다, 주무시다, 성함, 연세 and the particle 께서, with a table, a conversation and a quiz.",
+      "intro": "For most verbs, 시 is all the respect you need. A few very common words are different: Korean has a second word just for people you look up to. English does this a little too, when a waiter says \"dine\" and not \"eat\". You already know one of them from 맛있게 드세요.",
+      "sentence": {
+        "text": "할머니께서 방에서 주무세요.",
+        "translation": "Grandmother is sleeping in her room.",
+        "parts": [
+          { "t": "할머니", "means": "grandmother" },
+          { "t": "께서", "means": "marks who does it, with respect", "grammar": true, "note": "The respectful twin of 이 and 가. It has one form, after vowels and consonants." },
+          { "t": "방", "means": "room" },
+          { "t": "에서", "means": "in (where something happens)" },
+          { "t": "주무세요", "means": "is sleeping", "grammar": true, "note": "From 주무시다, the respectful word for 자다. 시 is already inside." }
+        ]
+      },
+      "words": ["deusida", "gyesida", "jumusida", "seongham", "yeonse", "malsseum", "daek", "saengsin"],
+      "grammar": {
+        "title": "A second word for respect",
+        "body": [
+          "These verbs replace the plain verb completely. 먹다 and 마시다 both become 드시다. 자다 becomes 주무시다. 있다 becomes 계시다 when you say where a person is. 시 is already part of them, so the endings are the ones you know: 드세요, 드셨어요.",
+          "Some nouns have a respectful twin as well: 이름 → 성함, 나이 → 연세, 집 → 댁, 생일 → 생신, 말 → 말씀. To ask an older person's name, say 성함이 어떻게 되세요? For their age, say 연세가 어떻게 되세요?",
+          "께서 takes the place of 이/가, and 께서는 takes the place of 은/는. In a relaxed talk many people keep 이/가 and 은/는, but the respectful verb is a must.",
+          "Be careful with 있다. Where a person is: 계세요. What a person has: 있으세요, as in 시간이 있으세요?"
+        ],
+        "pattern": "person + 께서 + respectful verb",
+        "table": {
+          "head": ["Plain", "With respect", "How you meet it"],
+          "rows": [
+            ["먹다, 마시다", "드시다", "드세요, 드셨어요"],
+            ["자다", "주무시다", "주무세요, 주무셨어요"],
+            ["있다 (be somewhere)", "계시다", "계세요, 안 계세요"],
+            ["말하다", "말씀하시다", "말씀하세요, 말씀하셨어요"],
+            ["이름", "성함", "성함이 어떻게 되세요?"],
+            ["나이", "연세", "연세가 많으세요."],
+            ["집", "댁", "댁에 계세요?"],
+            ["생일", "생신", "생신 축하합니다!"],
+            ["이/가", "께서", "아버지께서"],
+            ["은/는", "께서는", "아버지께서는"]
+          ]
+        },
+        "examples": [
+          { "text": "아버지께서 벌써 저녁을 드셨어요.", "translation": "Father has already had dinner." },
+          { "text": "교수님께서는 지금 댁에 계세요.", "translation": "The professor is at home now." },
+          { "text": "성함이 어떻게 되세요?", "translation": "What is your name?" }
+        ],
+        "tip": "안녕히 계세요, the goodbye from your very first lessons, is 계시다. You were wishing people a peaceful stay all along.",
+        "check": {
+          "q": "How do you say \"Grandfather is sleeping\" with respect?",
+          "options": ["할아버지께서 계세요", "할아버지께서 드세요", "할아버지께서 주무세요"],
+          "answer": 2,
+          "why": "주무시다 is the respectful word for 자다. 계세요 says that someone is there, and 드세요 that someone eats or drinks."
+        }
+      },
+      "fill": [
+        {
+          "text": "할머니, 안녕히 __?",
+          "translation": "Good morning, Grandma. (Did you sleep well?)",
+          "options": ["주무셨어요", "계셨어요", "드셨어요"],
+          "answer": 0,
+          "why": "The morning greeting for older people asks if they slept in peace: 안녕히 주무셨어요?"
+        },
+        {
+          "text": "사장님은 지금 사무실에 안 __.",
+          "translation": "The boss is not in the office now.",
+          "options": ["있으세요", "계세요", "없으세요"],
+          "answer": 1,
+          "why": "Where a respected person is or isn't takes 계시다. \"Is not there\" is 안 계세요."
+        },
+        {
+          "text": "교수님, 내일 시간이 __?",
+          "translation": "Professor, do you have time tomorrow?",
+          "options": ["계세요", "드세요", "있으세요"],
+          "answer": 2,
+          "why": "Time is something the professor has. For things people have, 있다 stays and only takes 시: 있으세요."
+        }
+      ],
+      "build": [
+        { "en": "Grandfather is drinking tea.", "tiles": ["할아버지께서", "차를", "드세요."] },
+        { "en": "How old is your grandmother?", "tiles": ["할머니", "연세가", "어떻게", "되세요?"] },
+        { "en": "The professor's birthday is next week.", "tiles": ["교수님", "생신은", "다음", "주예요."] }
+      ],
+      "grow": [
+        { "text": "주무세요.", "translation": "She is sleeping.", "note": "One word, and the respect is already in it." },
+        { "text": "할머니께서 주무세요.", "translation": "Grandmother is sleeping.", "note": "께서 marks who it is. It goes straight after the person." },
+        { "text": "할머니께서 방에서 주무세요.", "translation": "Grandmother is sleeping in her room.", "note": "The place comes before the verb, with 에서." },
+        { "text": "할머니께서 점심을 드시고 방에서 주무세요.", "translation": "Grandmother had lunch and is sleeping in her room.", "note": "드시고 is 드시다 with 고. Both verbs are about her, so both are respectful words." }
+      ],
+      "mistakes": [
+        { "en": "My name is Mark.", "wrong": "제 성함은 마크예요.", "right": "제 이름은 마크예요.", "why": "성함 is for other people's names. For your own name, always say 이름." },
+        { "en": "Do you have a question? (to a customer)", "wrong": "손님, 질문이 계세요?", "right": "손님, 질문이 있으세요?", "why": "계시다 is only for where people are. A question is a thing the customer has, so use 있으세요." }
+      ],
+      "dialogue": {
+        "scene": "Mark arrives at Hana's home with a cake.",
+        "lines": [
+          { "who": "Mark", "text": "하나 씨, 할머니 생신이 오늘이에요?", "translation": "Hana, is it your grandmother's birthday today?" },
+          { "who": "Hana", "text": "네, 오늘이에요! 그런데 할머니께서 지금 주무세요.", "translation": "Yes, it's today! But Grandma is sleeping now." },
+          { "who": "Mark", "text": "벌써요? 저녁은 드셨어요?", "translation": "Already? Has she had dinner?" },
+          { "who": "Hana", "text": "네, 오늘은 일찍 드셨어요.", "translation": "Yes, she ate early today." },
+          { "who": "Mark", "text": "그럼 이 케이크는 내일 먹을까요?", "translation": "Then shall we eat this cake tomorrow?" },
+          { "who": "Hana", "text": "잠깐만요. 할머니께서 일어나셨어요!", "translation": "Wait a moment. Grandma is up!" },
+          { "who": "Mark", "text": "할머니, 생신 축하합니다!", "translation": "Happy birthday, Grandma!" },
+          { "who": "Hana", "text": "우리 할머니께서는 케이크를 정말 좋아하세요.", "translation": "My grandma really loves cake." }
+        ],
+        "check": {
+          "q": "Why does Mark want to keep the cake for tomorrow?",
+          "options": ["Hana's grandmother is asleep", "Hana's grandmother is at the market", "The birthday is tomorrow"],
+          "answer": 0,
+          "why": "Hana says 할머니께서 지금 주무세요. The birthday itself is today: 오늘이에요!"
+        }
+      },
+      "test": [
+        {
+          "q": "You call your professor's home. How do you ask \"Is the professor at home?\"",
+          "options": ["교수님은 댁이 있으세요?", "교수님은 댁에 계세요?", "교수님은 댁에서 드세요?"],
+          "answer": 1,
+          "why": "댁 is the respectful word for 집, and 계시다 says where a respected person is."
+        },
+        {
+          "q": "You want to ask an elderly neighbour how old they are. Which word do you need?",
+          "options": ["성함", "생신", "댁", "연세"],
+          "answer": 3,
+          "why": "연세 is the respectful word for 나이. 성함 is the name, 생신 the birthday and 댁 the home."
+        }
+      ],
+      "culture": "The 60th birthday, 환갑, used to be a huge family party. In the old calendar the names of the years repeat after 60 years, so it closes one full circle. People live longer now, and many families save the big party for the 70th."
+    },
+    {
+      "slug": "humble-words",
+      "title": "Lower yourself politely",
+      "goal": "Offer help and give things to people you respect.",
+      "description": "Learn humble Korean: 드리다, 뵙다, 저희 and the particle 께, and offer help politely with 아/어 드릴게요. With examples, a hotel talk and practice.",
+      "intro": "시 lifts the other person up. There is a second way to be respectful: you lower yourself. When you give something to your grandmother or help a customer, the verb changes, because you are the one who acts. You will hear this in every Korean shop and hotel.",
+      "sentence": {
+        "text": "제가 할머니께 선물을 드렸어요.",
+        "translation": "I gave my grandmother a present.",
+        "parts": [
+          { "t": "제가", "means": "I (the one who does it)", "note": "저 with the tag 가 becomes 제가." },
+          { "t": "할머니", "means": "grandmother" },
+          { "t": "께", "means": "to (a respected person)", "grammar": true, "note": "The respectful twin of 한테 and 에게, which both mean \"to\" a person." },
+          { "t": "선물", "means": "present" },
+          { "t": "을", "means": "marks what you give" },
+          { "t": "드렸어요", "means": "gave", "grammar": true, "note": "From 드리다, the humble word for 주다: 드리 + 었어요 → 드렸어요." }
+        ]
+      },
+      "words": ["deurida", "malsseumdeurida", "boepda", "jeohui", "mosida", "insahada", "butakada"],
+      "grammar": {
+        "title": "Lower yourself: 드리다, 께 and 저희",
+        "body": [
+          "When you give to a friend, you say 친구한테 줬어요 or, more carefully, 친구에게 줬어요. When you give to someone you respect, both parts change: 할머니께 드렸어요. 께 means \"to\", and 드리다 means \"to give\".",
+          "You know 아/어 줄게요, \"I will do it for you\". For customers and older people, say 아/어 드릴게요: 도와드릴게요, 찍어 드릴게요. To ask first, say 아/어 드릴까요? \"Shall I … for you?\"",
+          "A few more words have a humble twin. 우리 → 저희, 만나다 → 뵙다, 말하다 → 말씀드리다. 모시다 is for older people you take somewhere: 할머니를 모시고 가요. 뵙다 changes before a vowel: 봬요, 뵀어요."
+        ],
+        "pattern": "person + 께 + thing + 을/를 드리다 · verb + 아/어 드릴게요",
+        "table": {
+          "head": ["Plain", "Humble", "In use"],
+          "rows": [
+            ["주다", "드리다", "드려요, 드렸어요"],
+            ["도와주다", "도와드리다", "도와드릴게요"],
+            ["찍어 주다", "찍어 드리다", "찍어 드릴까요?"],
+            ["말하다", "말씀드리다", "말씀드렸어요"],
+            ["만나다", "뵙다", "뵙고 싶어요, 봬요"],
+            ["같이 가다", "모시고 가다", "모시고 갔어요"],
+            ["우리", "저희", "저희 회사"],
+            ["한테, 에게", "께", "사장님께"]
+          ]
+        },
+        "examples": [
+          { "text": "저희가 도와드릴게요.", "translation": "We will help you." },
+          { "text": "사장님께 말씀드렸어요.", "translation": "I told the boss." },
+          { "text": "할아버지를 모시고 병원에 갔어요.", "translation": "I took my grandfather to the hospital." }
+        ],
+        "tip": "Ask who acts. If the respected person acts, use 시: 할머니께서 주셨어요. If you act for them, use 드리다: 할머니께 드렸어요.",
+        "check": {
+          "q": "A customer wants a photo. How do you say \"I'll take the photo for you\"?",
+          "options": ["사진을 찍어 주세요", "사진을 찍으세요", "사진을 찍어 드릴게요"],
+          "answer": 2,
+          "why": "You do something for a person you respect, so 줄게요 becomes 드릴게요. 찍어 주세요 asks them to do it for you."
+        }
+      },
+      "fill": [
+        {
+          "text": "교수님__ 문자를 보냈어요.",
+          "translation": "I sent the professor a text message.",
+          "options": ["께서", "께", "에"],
+          "answer": 1,
+          "why": "께 marks who gets something. 께서 marks who does something, and 에 goes with places and times."
+        },
+        {
+          "text": "부모님께 선물을 __.",
+          "translation": "I gave my parents a present.",
+          "options": ["드렸어요", "주셨어요", "드셨어요"],
+          "answer": 0,
+          "why": "You give to people you respect: 드리다 → 드렸어요. 드셨어요 looks similar, but it means \"ate\"."
+        },
+        {
+          "text": "손님, 제가 호텔을 예약해 __.",
+          "translation": "I will book the hotel for you. (to a customer)",
+          "options": ["주세요", "드세요", "드릴게요"],
+          "answer": 2,
+          "why": "제가 shows that you do it, so you need \"I will … for you\": 아/어 드릴게요."
+        }
+      ],
+      "build": [
+        {
+          "en": "I gave my grandfather a newspaper.",
+          "tiles": ["저는", "할아버지께", "신문을", "드렸어요."],
+          "also": [["저는", "신문을", "할아버지께", "드렸어요."], ["할아버지께", "저는", "신문을", "드렸어요."]]
+        },
+        {
+          "en": "I will tell the boss tomorrow.",
+          "tiles": ["제가", "내일", "사장님께", "말씀드릴게요."],
+          "also": [["내일", "제가", "사장님께", "말씀드릴게요."], ["제가", "사장님께", "내일", "말씀드릴게요."], ["사장님께", "제가", "내일", "말씀드릴게요."], ["사장님께", "내일", "제가", "말씀드릴게요."], ["내일", "사장님께", "제가", "말씀드릴게요."]]
+        },
+        {
+          "en": "I took my grandmother to the hospital.",
+          "tiles": ["할머니를", "모시고", "병원에", "갔어요."],
+          "also": [["병원에", "할머니를", "모시고", "갔어요."], ["할머니를", "병원에", "모시고", "갔어요."]]
+        }
+      ],
+      "grow": [
+        { "text": "드렸어요.", "translation": "I gave it to them.", "note": "The verb alone already says that the other person is someone you respect." },
+        { "text": "선물을 드렸어요.", "translation": "I gave them a present.", "note": "The thing you give takes 을 or 를." },
+        { "text": "할머니께 선물을 드렸어요.", "translation": "I gave my grandmother a present.", "note": "The person who gets it takes 께 and usually comes before the thing." },
+        { "text": "저는 어제 할머니께 선물을 드렸어요.", "translation": "Yesterday I gave my grandmother a present.", "note": "저는 and the time open the sentence." },
+        { "text": "저는 어제 할머니께 인사하고 선물을 드렸어요.", "translation": "Yesterday I greeted my grandmother and gave her a present.", "note": "인사하고 comes first, because it happened first. 할머니께 belongs to both verbs." }
+      ],
+      "mistakes": [
+        { "en": "Please help me.", "wrong": "저를 도와드리세요.", "right": "저를 도와주세요.", "why": "드리다 is for what you do for others. When others do something for you, keep 주세요." },
+        { "en": "I gave my friend a book.", "wrong": "친구께 책을 드렸어요.", "right": "친구한테 책을 줬어요.", "why": "께 and 드리다 are for people above you. With a friend they sound like a joke." }
+      ],
+      "dialogue": {
+        "scene": "Yuna arrives at a hotel on Jeju Island.",
+        "lines": [
+          { "who": "Employee", "text": "안녕하세요, 손님. 도와드릴까요?", "translation": "Hello. May I help you?" },
+          { "who": "Yuna", "text": "네, 방을 두 개 예약했어요. 부모님을 모시고 왔어요.", "translation": "Yes, I booked two rooms. I've brought my parents." },
+          { "who": "Employee", "text": "제가 방으로 안내해 드릴게요.", "translation": "I will show you to your room." },
+          { "who": "Yuna", "text": "감사합니다. 방에서 바다도 볼 수 있어요?", "translation": "Thank you. Can we see the sea from the room too?" },
+          { "who": "Employee", "text": "네, 창문을 열어 드릴게요.", "translation": "Yes, let me open the window for you." },
+          { "who": "Yuna", "text": "정말 예뻐요! 그런데 저희 부모님은 어디 가셨어요?", "translation": "It's so pretty! But where have my parents gone?" },
+          { "who": "Employee", "text": "두 분은 벌써 바다에 가셨어요!", "translation": "They have already gone to the sea!" }
+        ],
+        "check": {
+          "q": "Where are Yuna's parents at the end?",
+          "options": ["At the sea", "In their room", "At the airport"],
+          "answer": 0,
+          "why": "두 분 means the two parents, and 벌써 바다에 가셨어요 says that they have already gone to the sea."
+        }
+      },
+      "test": [
+        {
+          "q": "A business meeting ends. How do you say \"See you tomorrow\" to the client? 내일 __",
+          "options": ["모시겠습니다", "뵙겠습니다", "드리겠습니다"],
+          "answer": 1,
+          "why": "뵙다 is the humble word for meeting someone. 내일 뵙겠습니다 is the standard goodbye at work."
+        },
+        { "q": "You talk to a customer. What is the humble way to say \"our company\"?", "options": ["우리 회사", "저 회사", "저희 회사"], "answer": 2, "why": "저희 is the humble 우리. 저 회사 means \"that company over there\"." }
+      ],
+      "culture": "There is one place where 저희 is wrong. Koreans call Korea 우리나라, \"our country\", and never 저희 나라, because nobody should lower a whole country. Celebrities who say it by accident on television often get complaints."
+    },
+    {
+      "slug": "casual-speech",
+      "title": "Talk to friends: casual Korean",
+      "goal": "Chat with a close friend in casual Korean, and know when not to.",
+      "description": "Learn casual Korean, called 반말: drop 요, use 나 and 너, 응 and 아니, and know who you can say it to. With a chat between friends and a short story.",
+      "intro": "Friends don't say 요 to each other. Between close friends of the same age, and to younger brothers and sisters, you use 반말, casual speech. It is the easiest style to form, because you mostly take things away. Choosing the right person is the harder part.",
+      "sentence": {
+        "text": "나는 지금 집에 가.",
+        "translation": "I'm going home now.",
+        "parts": [
+          { "t": "나", "means": "I (casual)", "grammar": true, "note": "The casual word for 저." },
+          { "t": "는", "means": "marks the topic" },
+          { "t": "지금", "means": "now" },
+          { "t": "집", "means": "home" },
+          { "t": "에", "means": "to" },
+          { "t": "가", "means": "am going", "grammar": true, "note": "가요 without 요. That is the whole trick." }
+        ]
+      },
+      "words": ["neo", "eung", "annyeong", "geurae", "ya-hey", "dongsaeng", "hyeong"],
+      "grammar": {
+        "title": "Casual speech: take off 요",
+        "body": [
+          "Say the 요 form and stop before 요: 먹어요 → 먹어, 갔어요 → 갔어, 더워요 → 더워. A question is the same word with a rising voice: 먹어?",
+          "Two endings change a little. 이에요 becomes 이야 and 예요 becomes 야: 학생이야, 친구야. In the same way, 갈 거예요 becomes 갈 거야.",
+          "The small words change too. 저 → 나, 제 → 내, 네 → 응, 아니요 → 아니. For \"you\" there is 너. And because 시 is for respect, 앉으세요 is just 앉아.",
+          "Use it with close friends your age, younger siblings and children. With everyone else, keep 요 until you both agree to drop it. The older person usually offers."
+        ],
+        "pattern": "요 form − 요 · consonant + 이야 / vowel + 야",
+        "table": {
+          "head": ["What", "Polite", "Casual"],
+          "rows": [
+            ["go", "가요", "가"],
+            ["listen", "들어요", "들어"],
+            ["hot", "더워요", "더워"],
+            ["did", "했어요", "했어"],
+            ["will go", "갈 거예요", "갈 거야"],
+            ["is a student", "학생이에요", "학생이야"],
+            ["is a friend", "친구예요", "친구야"],
+            ["please sit", "앉으세요", "앉아"],
+            ["I, my", "저, 제", "나, 내"],
+            ["yes, no", "네, 아니요", "응, 아니"],
+            ["hello, goodbye", "안녕하세요, 안녕히 가세요", "안녕"],
+            ["thank you", "감사합니다", "고마워"]
+          ]
+        },
+        "examples": [
+          { "text": "너는 어디에 가?", "translation": "Where are you going?" },
+          { "text": "민수는 내 동생이야.", "translation": "Minsu is my younger brother." },
+          { "text": "응, 숙제는 벌써 했어.", "translation": "Yes, I've already done my homework." }
+        ],
+        "tip": "To call a friend, add 아 after a consonant and 야 after a vowel: 지민아! 민수야! 씨 is polite, so it goes away.",
+        "check": { "q": "How do you say 저는 학생이에요 to a close friend?", "options": ["저는 학생이야", "나는 학생이야", "나는 학생야"], "answer": 1, "why": "저 becomes 나, and after the consonant of 학생 you need 이야. 저 and 이야 don't go together." }
+      },
+      "fill": [
+        { "text": "너는 어디에 __?", "translation": "Where do you live?", "options": ["살아요", "사세요", "살아"], "answer": 2, "why": "너 is only for people you speak casually to, so the verb has to lose its 요 as well." },
+        { "text": "이 사람은 내 친구__.", "translation": "This is my friend.", "options": ["야", "이야", "이"], "answer": 0, "why": "친구 ends in a vowel, so it takes 야. 이야 comes after a consonant, as in 학생이야." },
+        { "text": "__, 나도 배불러.", "translation": "Yes, I'm full too.", "options": ["네", "응", "너"], "answer": 1, "why": "나 and 배불러 are casual, so \"yes\" is casual as well: 응." }
+      ],
+      "build": [
+        {
+          "en": "What are you doing now?",
+          "tiles": ["너는", "지금", "뭐", "해?"],
+          "also": [["지금", "너는", "뭐", "해?"]]
+        },
+        { "en": "My older brother lives in Seoul.", "tiles": ["우리", "형은", "서울에", "살아."] },
+        {
+          "en": "Hey, shall we watch a film tomorrow?",
+          "tiles": ["야,", "내일", "영화", "볼까?"],
+          "also": [["야,", "영화", "내일", "볼까?"]]
+        }
+      ],
+      "grow": [
+        { "text": "먹어.", "translation": "I'm eating.", "note": "먹어요 without 요." },
+        { "text": "밥 먹어.", "translation": "I'm eating a meal.", "note": "Friends often leave out 을 and 를 when the meaning is clear." },
+        { "text": "나 지금 밥 먹어.", "translation": "I'm eating now.", "note": "나 and the time go to the front. Even the 는 after 나 can go." },
+        { "text": "나 지금 형하고 밥 먹어.", "translation": "I'm eating with my older brother now.", "note": "하고 stays, because without it nobody knows what your brother has to do with it." }
+      ],
+      "mistakes": [
+        { "en": "I'm a student. (to a friend)", "wrong": "저는 학생이야.", "right": "나는 학생이야.", "why": "저 is humble and 이야 is casual. Choose one style and keep it for the whole sentence." },
+        { "en": "Thank you, teacher.", "wrong": "선생님, 고마워.", "right": "선생님, 고맙습니다.", "why": "Casual speech to a teacher sounds rude, even when you mean it kindly. Keep 습니다 or 요." }
+      ],
+      "dialogue": {
+        "scene": "Jimin and Sora are in the same class. They are having coffee.",
+        "lines": [
+          { "who": "Jimin", "text": "소라 씨는 몇 살이에요?", "translation": "How old are you, Sora?" },
+          { "who": "Sora", "text": "스무 살이에요. 지민 씨는요?", "translation": "I'm twenty. And you, Jimin?" },
+          { "who": "Jimin", "text": "저도 스무 살이에요! 그럼 우리 말을 놓을까요?", "translation": "I'm twenty too! Then shall we speak casually?" },
+          { "who": "Sora", "text": "네, 좋아요! 아니, 응, 좋아!", "translation": "Yes, sure! No wait: yeah, sure!" },
+          { "who": "Jimin", "text": "소라야, 너는 생일이 언제야?", "translation": "Sora, when is your birthday?" },
+          { "who": "Sora", "text": "내 생일은 십이월이야. 너는?", "translation": "My birthday is in December. And yours?" },
+          { "who": "Jimin", "text": "나는 일월이야. 그럼 내가 언니야!", "translation": "Mine is in January. So I'm the big sister!" },
+          { "who": "Sora", "text": "야, 우리는 친구야!", "translation": "Hey, we're friends!" }
+        ],
+        "check": {
+          "q": "Why does Jimin want to be the big sister?",
+          "options": ["Jimin is one year older", "Jimin is taller than Sora", "Jimin's birthday comes earlier in the year"],
+          "answer": 2,
+          "why": "Both are twenty, but Jimin's birthday is in January, 일월, and Sora's is in December, 십이월."
+        }
+      },
+      "story": {
+        "title": "A message to a friend",
+        "lines": [
+          { "text": "준호야, 안녕! 나 요즘 호텔에서 일해.", "translation": "Hi Junho! I'm working at a hotel these days." },
+          { "text": "매일 손님께 인사하고 방으로 안내해 드려.", "translation": "Every day I greet the guests and show them to their rooms." },
+          { "text": "어제는 우리 할머니께서 호텔에 오셨어.", "translation": "Yesterday my grandmother came to the hotel." },
+          { "text": "나는 할머니께 인사했어. \"안녕하십니까, 손님!\"", "translation": "I greeted her. \"Good afternoon, ma'am!\"" },
+          { "text": "할머니께서 웃으셨어. \"민수야, 나는 손님이 아니야!\"", "translation": "Grandma laughed. \"Minsu, I'm not a guest!\"" },
+          { "text": "그다음에 할머니를 모시고 식당에 갔어.", "translation": "After that I took her to the restaurant." },
+          { "text": "할머니께서 불고기를 드시고 말씀하셨어. \"맛있어. 그런데 정말 비싸!\"", "translation": "Grandma ate the bulgogi and said, \"It's tasty. But it's really expensive!\"" },
+          { "text": "너도 꼭 와. 내가 커피 사 줄게!", "translation": "You have to come too. I'll buy you a coffee!" }
+        ],
+        "check": {
+          "q": "Why did the grandmother laugh?",
+          "options": ["Minsu greeted her like a guest", "The food was very expensive", "Minsu brought her the wrong food"],
+          "answer": 0,
+          "why": "Minsu used the formal 안녕하십니까, 손님! with his own grandmother. She answers 나는 손님이 아니야!"
+        }
+      },
+      "test": [
+        {
+          "q": "Your close friend asks 밥 먹었어? You have already eaten. What do you say?",
+          "options": ["네, 드셨어요", "응, 먹었어", "아니, 안 먹었어"],
+          "answer": 1,
+          "why": "응 is the casual yes. 드셨어요 is about people you respect, never about yourself."
+        },
+        { "q": "Who can you greet with 안녕?", "options": ["Your professor", "A customer you have never met", "A classmate you know well"], "answer": 2, "why": "안녕 is casual. For a professor or a stranger, say 안녕하세요." }
+      ],
+      "culture": "Switching to casual speech is called 말을 놓다, \"to put your speech down\", and people really ask before they do it. The Korean word 친구 is also narrower than \"friend\": it usually means someone your own age. Someone two years older is an 언니, 오빠, 형 or 누나, even if you meet every day."
+    }
+  ]
+}

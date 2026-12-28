@@ -53,7 +53,7 @@ export function lessonTaster(language: Pick<Language, "code" | "name" | "tts_loc
       audio: c.audio_url,
     })),
     rule: { title, pattern, examples: examples.slice(0, EXAMPLES), tip },
-    dialogue: { scene: lesson.dialogue.scene, lines: lesson.dialogue.lines.slice(0, LINES) },
+    dialogue: { scene: lesson.dialogue?.scene ?? "", lines: lesson.dialogue?.lines.slice(0, LINES) ?? [] },
     question: check,
   };
 }

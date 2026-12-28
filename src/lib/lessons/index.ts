@@ -2,17 +2,20 @@ import "server-only";
 import de from "../../../content/de/lessons.json";
 import es from "../../../content/es/lessons.json";
 import ja from "../../../content/ja/lessons.json";
-import ko from "../../../content/ko/lessons.json";
 import zh from "../../../content/zh/lessons.json";
 import { getCardsByKeys } from "../content";
 import { readableLesson } from "../content/readings";
-import { CHECKPOINT_EVERY, type LessonLinks, type LessonRef } from "./links";
-import type { Lesson } from "./types";
+import { KOREAN } from "./korean";
+import { CHECKPOINT_EVERY, type LessonLinks, type LessonRef, type UnitRef } from "./links";
+import type { Lesson, Unit } from "./types";
 
 // Lessons are read from the repo, not from Supabase: only their words come from there.
 // The pronunciation is added to the words in their explanations here.
+/** Courses that are divided into units, by docs/lesson-standard.md. The other languages have one list of lessons. */
+const UNITS: Record<string, Unit[]> = { ko: KOREAN };
+
 const LESSONS: Record<string, Lesson[]> = Object.fromEntries(
-  Object.entries({ ko, ja, zh, es, de } as Record<string, Lesson[]>).map(([lang, lessons]) => [lang, lessons.map((l) => readableLesson(l, lang))]),
+  Object.entries({ ko: KOREAN.flatMap((u) => u.lessons), ja, zh, es, de } as Record<string, Lesson[]>).map(([lang, lessons]) => [lang, lessons.map((l) => readableLesson(l, lang))]),
 );
 
 export const getLessons = (lang: string): Lesson[] => LESSONS[lang] ?? [];
@@ -26,6 +29,15 @@ export function getLesson(lang: string, slug: string) {
 
 export const lessonRefs = (lang: string): LessonRef[] =>
   getLessons(lang).map((l, i) => ({ slug: l.slug, title: l.title, goal: l.goal, n: i + 1 }));
+
+/** The units of a course, or none. */
+export function unitRefs(lang: string): UnitRef[] {
+  let n = 0;
+  return (UNITS[lang] ?? []).map(({ slug, title, goal, stage, oldCheckpoint, lessons }) => ({ id: slug, title, goal, stage, oldCheckpoint, from: n + 1, to: (n += lessons.length) }));
+}
+
+/** The first lesson that isn't about letters: what the landing page shows. */
+export const tasterLesson = (lang: string): Lesson | undefined => getLessons(lang).find((l) => l.dialogue);
 
 /** Which lesson teaches a word, for the links after a mistake. */
 export function lessonLinks(lang: string): LessonLinks {
