@@ -1,0 +1,659 @@
+{
+  "slug": "future-and-advice",
+  "title": "The future and advice",
+  "goal": "Talk about the future, dream a little and give good advice.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "i-will",
+      "title": "I will: werden",
+      "goal": "Say what will happen, make a guess and make a promise.",
+      "description": "Talk about the future in German. Learn when the present tense is enough, when you need werden, and why ich will doesn't mean \"I will\". With audio.",
+      "intro": "For your plans you already have everything you need: Morgen fahre ich nach Köln. But when you guess what will happen, or promise something, German has a helper for the future: werden.",
+      "sentence": {
+        "text": "Die Technik wird wahrscheinlich bald noch besser sein.",
+        "translation": "Technology will probably be even better soon.",
+        "parts": [
+          { "t": "Die", "means": "the", "note": "German often says \"the technology\" when it means technology in general." },
+          { "t": "Technik", "means": "technology" },
+          { "t": "wird", "means": "will", "note": "From werden. It looks into the future.", "grammar": true },
+          { "t": "wahrscheinlich", "means": "probably" },
+          { "t": "bald", "means": "soon" },
+          { "t": "noch", "means": "even", "note": "Before a word like besser, noch means \"even\"." },
+          { "t": "besser", "means": "better" },
+          { "t": "sein.", "means": "be", "note": "The main verb stands at the end in its basic form.", "grammar": true }
+        ]
+      },
+      "words": ["werden", "versprechen", "hoffentlich", "das-klima", "aendern", "bald", "wahrscheinlich", "die-chance", "die-technik"],
+      "grammar": {
+        "title": "werden + verb at the end",
+        "body": [
+          "For a fixed plan, Germans mostly use the present and a time word: Morgen fahre ich nach Köln, \"I'm going to Cologne tomorrow\". The time word makes the future clear.",
+          "For a guess or a promise you can use werden, and the main verb goes to the end: Es wird regnen. Ich werde dich anrufen.",
+          "Don't mix it up with ich will. That means \"I want to\": Ich will kommen is a wish, Ich werde kommen is a promise.",
+          "Werden can do more. Alone, it means \"to become\" or \"to get\": Es wird kalt. With wohl, you guess about right now: Er wird wohl zu Hause sein, \"He's probably at home\"."
+        ],
+        "pattern": "werden + ... + verb at the end",
+        "table": {
+          "head": ["Who", "werden", "Example"],
+          "rows": [
+            ["ich", "werde", "Ich werde dir helfen."],
+            ["du", "wirst", "Du wirst gewinnen."],
+            ["er / sie / es", "wird", "Es wird regnen."],
+            ["wir", "werden", "Wir werden dich besuchen."],
+            ["ihr", "werdet", "Ihr werdet lachen."],
+            ["sie / Sie", "werden", "Sie werden lange warten."]
+          ]
+        },
+        "examples": [
+          { "text": "Morgen fahre ich nach Köln.", "translation": "I'm going to Cologne tomorrow." },
+          { "text": "Es wird bald regnen.", "translation": "It will rain soon." },
+          { "text": "Ich werde dich nie vergessen.", "translation": "I will never forget you." }
+        ],
+        "tip": "Ich will is what you want. Ich werde is what will happen.",
+        "check": {
+          "q": "How do you say \"I will help you\" to a friend?",
+          "options": ["Ich will dir helfen.", "Ich werde dir helfen.", "Ich wird dir helfen."],
+          "answer": 1,
+          "why": "The future is ich werde. Ich will dir helfen means \"I want to help you\"."
+        }
+      },
+      "fill": [
+        { "text": "Keine Angst, du __ bestimmt gewinnen!", "translation": "Don't worry, you're sure to win!", "options": ["wird", "werdest", "wirst"], "answer": 2, "why": "With du, werden is irregular: du wirst." },
+        {
+          "text": "Morgen wird es wahrscheinlich __.",
+          "translation": "It will probably rain tomorrow.",
+          "options": ["regnen", "regnet", "geregnet"],
+          "answer": 0,
+          "why": "After werden, the main verb stands at the end in its basic form."
+        },
+        { "text": "Ich __ dich morgen anrufen, das verspreche ich dir.", "translation": "I'll call you tomorrow, I promise.", "options": ["bin", "werde", "wird"], "answer": 1, "why": "A promise with ich: ich werde." }
+      ],
+      "build": [
+        { "en": "It will probably rain tomorrow.", "tiles": ["Morgen", "wird", "es", "wahrscheinlich", "regnen."] },
+        {
+          "en": "I'll never forget this day.",
+          "tiles": ["Ich", "werde", "diesen", "Tag", "nie", "vergessen."],
+          "also": [["Ich", "werde", "nie", "diesen", "Tag", "vergessen."]]
+        },
+        { "en": "We'll visit you soon, I promise! (to a friend)", "tiles": ["Wir", "werden", "dich", "bald", "besuchen,", "das", "verspreche ich!"] }
+      ],
+      "grow": [
+        { "text": "Das Klima ändert sich.", "translation": "The climate is changing.", "note": "The present: it is happening now." },
+        { "text": "Das Klima wird sich ändern.", "translation": "The climate will change.", "note": "Werden comes in, and ändern goes to the end." },
+        { "text": "Das Klima wird sich in den nächsten Jahren ändern.", "translation": "The climate will change in the next few years.", "note": "The time goes in the middle. Sich stays close to wird." },
+        {
+          "text": "Das Klima wird sich in den nächsten Jahren wahrscheinlich noch mehr ändern.",
+          "translation": "The climate will probably change even more in the next few years.",
+          "note": "Wahrscheinlich shows that it is a guess."
+        }
+      ],
+      "mistakes": [
+        { "en": "I will help you. (to a friend)", "wrong": "Ich will dir helfen.", "right": "Ich werde dir helfen.", "why": "Ich will dir helfen is correct German, but it means \"I want to help you\"." },
+        { "en": "It will rain tomorrow.", "wrong": "Es wird regnet morgen.", "right": "Es wird morgen regnen.", "why": "The main verb goes to the very end and takes its basic form." }
+      ],
+      "dialogue": {
+        "scene": "At a party in Berlin, Tim is reading Nele's hand.",
+        "lines": [
+          { "who": "Tim", "text": "Gib mir deine Hand! Ich sehe etwas.", "translation": "Give me your hand! I can see something." },
+          { "who": "Nele", "text": "Und? Werde ich viel Geld haben?", "translation": "And? Will I have a lot of money?" },
+          { "who": "Tim", "text": "Hm, nein. Aber du wirst bald nach Hamburg fahren.", "translation": "Hm, no. But you'll go to Hamburg soon." },
+          { "who": "Nele", "text": "Wirklich? Und was werde ich dort machen?", "translation": "Really? And what will I do there?" },
+          { "who": "Tim", "text": "Du wirst einem guten Freund helfen. Mit vielen schweren Kisten.", "translation": "You will help a good friend. With lots of heavy boxes." },
+          { "who": "Nele", "text": "Moment! Du ziehst doch am Samstag nach Hamburg um!", "translation": "Wait a minute! You're moving to Hamburg on Saturday!" },
+          { "who": "Tim", "text": "Habe ich eine Chance?", "translation": "Do I have a chance?" },
+          { "who": "Nele", "text": "Nein. Am Samstag werde ich wahrscheinlich krank sein.", "translation": "No. On Saturday I'll probably be ill." }
+        ],
+        "check": { "q": "What does Tim really want?", "options": ["Help with his move", "Nele's phone number", "A lift to Hamburg"], "answer": 0, "why": "He is moving to Hamburg on Saturday, and there are lots of heavy boxes." }
+      },
+      "test": [
+        {
+          "q": "What does \"Sie wird wohl zu Hause sein\" mean?",
+          "options": ["She's probably at home.", "She wants to be at home.", "She was at home."],
+          "answer": 0,
+          "why": "With wohl, werden is a guess about now. \"Wants\" would be will, and \"was\" would be war."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["Hoffentlich wird die Sonne morgen scheint.", "Hoffentlich werdet die Sonne morgen scheinen.", "Hoffentlich wird die Sonne morgen scheinen."],
+          "answer": 2,
+          "why": "Die Sonne is one thing, so it is wird, and scheinen stands at the end in its basic form."
+        }
+      ],
+      "culture": "When things look bad, Germans cheer each other up with Das wird schon!, \"It'll be all right\". There is only werden in it and no other verb. The opposite is Das wird nichts, \"This isn't going to work\"."
+    },
+    {
+      "slug": "i-would",
+      "title": "I would: würde, wäre, hätte",
+      "goal": "Dream a little and say what you would do.",
+      "description": "What would you do if you were rich? Learn the German forms würde, wäre and hätte, build if-sentences with wenn, and dream of an island. With audio.",
+      "intro": "You use könnte and hätte gern to be polite. The same forms are for dreams, for things that aren't real: if I were rich, if I had a boat. Two dots are enough to leave the real world.",
+      "sentence": {
+        "text": "Wenn ich reich wäre, würde ich auf einer Insel wohnen.",
+        "translation": "If I were rich, I would live on an island.",
+        "parts": [
+          { "t": "Wenn", "means": "if" },
+          { "t": "ich", "means": "I" },
+          { "t": "reich", "means": "rich" },
+          { "t": "wäre,", "means": "were", "note": "From sein. The dots say that it isn't real. In the wenn part it stands at the end.", "grammar": true },
+          { "t": "würde", "means": "would", "note": "The wenn part came first, so the verb follows right after the comma.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "auf", "means": "on" },
+          { "t": "einer", "means": "an", "note": "Where? So die becomes der, and eine becomes einer." },
+          { "t": "Insel", "means": "island" },
+          { "t": "wohnen.", "means": "live", "note": "The main verb at the end, after würde.", "grammar": true }
+        ]
+      },
+      "words": ["reich", "die-insel", "das-boot", "verdienen", "der-traum", "die-million", "das-haustier", "die-freiheit"],
+      "grammar": {
+        "title": "wäre, hätte, würde + verb",
+        "body": [
+          "To talk about something that isn't real, German changes the verb. Sein becomes wäre, haben becomes hätte, and können becomes könnte: Das wäre schön! \"That would be nice!\"",
+          "Nearly all other verbs use würde, \"would\", with the main verb at the end: Ich würde viel reisen.",
+          "Often there is an \"if\" with it. In the wenn part the verb goes to the end, then comes the comma, and the next verb follows directly. Two verbs meet: Wenn ich Zeit hätte, würde ich kommen.",
+          "Compare: Wenn ich Zeit habe, komme ich means that it is possible. Wenn ich Zeit hätte, würde ich kommen means that you don't have time."
+        ],
+        "pattern": "Wenn ... wäre / hätte, würde + person + ... + verb",
+        "table": {
+          "head": ["Who", "sein", "haben", "other verbs"],
+          "rows": [
+            ["ich", "wäre", "hätte", "würde reisen"],
+            ["du", "wärst", "hättest", "würdest reisen"],
+            ["er / sie / es", "wäre", "hätte", "würde reisen"],
+            ["wir", "wären", "hätten", "würden reisen"],
+            ["ihr", "wärt", "hättet", "würdet reisen"],
+            ["sie / Sie", "wären", "hätten", "würden reisen"]
+          ]
+        },
+        "examples": [
+          { "text": "Mein Traum wäre ein Haus am Meer.", "translation": "My dream would be a house by the sea." },
+          { "text": "Ich hätte gern ein Haustier.", "translation": "I'd like to have a pet." },
+          { "text": "Wenn ich Zeit hätte, würde ich kommen.", "translation": "If I had time, I would come." }
+        ],
+        "tip": "War and hatte really happened. Wäre and hätte are only in your head.",
+        "check": {
+          "q": "Ben says: \"Wenn ich Zeit hätte, würde ich mitkommen.\" Is he coming?",
+          "options": ["Yes, but later.", "No, he has no time.", "Yes, he has time now."],
+          "answer": 1,
+          "why": "Hätte shows that it isn't real: Ben has no time."
+        }
+      },
+      "fill": [
+        {
+          "text": "Wenn ich reich __, würde ich ein Boot kaufen.",
+          "translation": "If I were rich, I would buy a boat.",
+          "options": ["war", "bin", "wäre"],
+          "answer": 2,
+          "why": "You aren't rich, you are only dreaming. So it is wäre, with dots."
+        },
+        {
+          "text": "Wenn wir einen Garten __, hätten wir auch einen Hund.",
+          "translation": "If we had a garden, we would have a dog too.",
+          "options": ["hätten", "hatten", "würden"],
+          "answer": 0,
+          "why": "Haben becomes hätten. Without dots, hatten would be the real past."
+        },
+        {
+          "text": "Was __ du mit einer Million Euro machen?",
+          "translation": "What would you do with a million euros? (to a friend)",
+          "options": ["würde", "würdest", "wärst"],
+          "answer": 1,
+          "why": "Machen is the main verb, so you need würde, and du adds -st."
+        }
+      ],
+      "build": [
+        { "en": "If I had a boat, I would be happy.", "tiles": ["Wenn", "ich", "ein Boot", "hätte,", "wäre ich", "glücklich."] },
+        { "en": "If we had more time, we would travel more.", "tiles": ["Wenn wir", "mehr Zeit", "hätten,", "würden", "wir", "mehr", "reisen."] },
+        { "en": "What would you do with a million euros? (to a friend)", "tiles": ["Was", "würdest", "du", "mit einer", "Million", "Euro", "machen?"] }
+      ],
+      "grow": [
+        { "text": "Ich würde reisen.", "translation": "I would travel.", "note": "Würde and the main verb." },
+        { "text": "Ich würde um die Welt reisen.", "translation": "I would travel around the world.", "note": "The new words go between the two." },
+        {
+          "text": "Wenn ich mehr verdienen würde, würde ich um die Welt reisen.",
+          "translation": "If I earned more, I would travel around the world.",
+          "note": "Würde can stand in both halves. Here the two meet at the comma."
+        },
+        {
+          "text": "Wenn ich mehr verdienen würde, würde ich mit meinem eigenen Boot um die Welt reisen.",
+          "translation": "If I earned more, I would travel around the world in my own boat.",
+          "note": "It's a dream, so make it big."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "If I were rich, I would buy a boat.",
+          "wrong": "Wenn ich wäre reich, würde ich ein Boot kaufen.",
+          "right": "Wenn ich reich wäre, würde ich ein Boot kaufen.",
+          "why": "In the wenn part, the verb goes to the end, right before the comma: wenn ich reich wäre. Then the next verb follows: würde ich."
+        },
+        {
+          "en": "If I had time, I would come.",
+          "wrong": "Wenn ich Zeit hatte, würde ich kommen.",
+          "right": "Wenn ich Zeit hätte, würde ich kommen.",
+          "why": "Hatte is the past. For something that isn't real, you need the dots: hätte."
+        }
+      ],
+      "dialogue": {
+        "scene": "Mia and Lukas are walking along a lake and dreaming.",
+        "lines": [
+          { "who": "Mia", "text": "Was würdest du mit einer Million Euro machen?", "translation": "What would you do with a million euros?" },
+          { "who": "Lukas", "text": "Ich würde eine kleine Insel kaufen und dort wohnen.", "translation": "I would buy a small island and live there." },
+          { "who": "Mia", "text": "Allein? Das wäre doch langweilig!", "translation": "Alone? That would be boring!" },
+          { "who": "Lukas", "text": "Nein, das wäre Freiheit! Keine Termine und kein Handy.", "translation": "No, that would be freedom! No appointments and no phone." },
+          { "who": "Mia", "text": "Und wer würde dir das Essen bringen?", "translation": "And who would bring you your food?" },
+          { "who": "Lukas", "text": "Du natürlich! Du hättest ein schönes Boot.", "translation": "You, of course! You would have a lovely boat." },
+          { "who": "Mia", "text": "Und wie viel würde ich verdienen?", "translation": "And how much would I earn?" },
+          { "who": "Lukas", "text": "Nichts. Aber du wärst jeden Tag am Meer!", "translation": "Nothing. But you would be by the sea every day!" }
+        ],
+        "check": {
+          "q": "What would Mia have to do in Lukas's dream?",
+          "options": ["Buy the island with him", "Find him a new phone", "Bring him food by boat"],
+          "answer": 2,
+          "why": "Lukas says that she would have a boat and bring him his food."
+        }
+      },
+      "test": [
+        {
+          "q": "You don't have a pet, but you want one. What do you say?",
+          "options": ["Ich hätte gern ein Haustier.", "Ich hatte ein Haustier.", "Ich habe ein Haustier."],
+          "answer": 0,
+          "why": "Hätte gern is a wish. Hatte is the past, and habe is real."
+        },
+        {
+          "q": "How does it go on? \"Wenn ich mehr Geld hätte, ...\"",
+          "options": ["... würde ich arbeiten weniger.", "... würde ich weniger arbeiten.", "... ich weniger arbeiten würde."],
+          "answer": 1,
+          "why": "After the wenn part, würde comes first, then ich. The main verb arbeiten goes to the very end."
+        }
+      ],
+      "culture": "If you dream of an island, Germany has some. Rügen in the Baltic Sea is the biggest. Juist in the North Sea is long and narrow and has almost no cars: horses pull the carts, and people walk or cycle."
+    },
+    {
+      "slug": "give-advice",
+      "title": "Give advice: you should",
+      "goal": "Give friendly advice and make suggestions.",
+      "description": "Give advice in German without sounding bossy: du solltest, an deiner Stelle würde ich and wie wäre es mit. For friends and for strangers, with audio.",
+      "intro": "A friend is tired and stressed. You want to help, but not give orders. In German, sollen gets a softer form, solltest, and there are two or three set phrases that people really use for advice.",
+      "sentence": {
+        "text": "Du bist gestresst, du solltest dich mehr entspannen.",
+        "translation": "You're stressed, you should relax more.",
+        "parts": [
+          { "t": "Du", "means": "you" },
+          { "t": "bist", "means": "are" },
+          { "t": "gestresst,", "means": "stressed" },
+          { "t": "du", "means": "you" },
+          { "t": "solltest", "means": "should", "note": "The softer form of du sollst. It is your own friendly advice.", "grammar": true },
+          { "t": "dich", "means": "yourself", "note": "It belongs to the verb sich entspannen. English has no word for it here: just \"relax\"." },
+          { "t": "mehr", "means": "more" },
+          { "t": "entspannen.", "means": "relax", "note": "The main verb at the end.", "grammar": true }
+        ]
+      },
+      "words": ["der-rat", "aufhoeren", "sich-entspannen", "gestresst", "der-schlaf", "sich-bewegen", "vorschlagen", "der-stress", "die-krankheit"],
+      "grammar": {
+        "title": "Du solltest, an deiner Stelle, wie wäre es",
+        "body": [
+          "Du solltest means \"you should\". The main verb goes to the end: Du solltest mehr schlafen. The forms are ich sollte, du solltest, er sollte, wir sollten, ihr solltet, sie sollten, without any dots.",
+          "Compare du sollst: with it, you pass on what somebody else wants. Du sollst mehr schlafen can mean \"The doctor says you must sleep more\". With du solltest, the advice is yours.",
+          "An deiner Stelle würde ich ... means \"in your place, I would\". An deiner Stelle takes the first place, so würde comes before ich.",
+          "For an idea, say Du könntest ... or Wie wäre es mit ...? After mit you need dem, der or einem, einer: Wie wäre es mit einem Tee? To ask for ideas, use vorschlagen: Was schlägst du vor?"
+        ],
+        "pattern": "Du solltest + ... + verb / An deiner Stelle würde ich + ... + verb",
+        "table": {
+          "head": ["To a friend", "Polite", "English"],
+          "rows": [
+            ["Du solltest ...", "Sie sollten ...", "you should ..."],
+            ["An deiner Stelle würde ich ...", "An Ihrer Stelle würde ich ...", "if I were you, I would ..."],
+            ["Du könntest ...", "Sie könnten ...", "you could ..."],
+            ["Wie wäre es mit ...?", "Wie wäre es mit ...?", "how about ...?"]
+          ]
+        },
+        "examples": [
+          { "text": "Du solltest zum Arzt gehen.", "translation": "You should go to the doctor. (to a friend)" },
+          { "text": "An deiner Stelle würde ich mehr schlafen.", "translation": "If I were you, I would sleep more. (to a friend)" },
+          { "text": "Wie wäre es mit einer Pause?", "translation": "How about a break?" }
+        ],
+        "tip": "Sollst is an order from somebody else. The little -te- in solltest makes it soft.",
+        "check": {
+          "q": "Which one is your own friendly advice to a friend?",
+          "options": ["Du sollst früher aufhören.", "Du wolltest früher aufhören.", "Du solltest früher aufhören."],
+          "answer": 2,
+          "why": "Solltest is \"should\". Du sollst passes on what somebody else wants, and du wolltest means \"you wanted to\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "An deiner __ würde ich zu Hause bleiben.",
+          "translation": "If I were you, I would stay at home. (to a friend)",
+          "options": ["Platz", "Stelle", "Ort"],
+          "answer": 1,
+          "why": "The set phrase is an deiner Stelle, \"in your place\". Deiner shows that a die word must follow, and Platz and Ort are der words."
+        },
+        {
+          "text": "Sie sind krank. Sie __ heute nicht arbeiten.",
+          "translation": "You're ill. You shouldn't work today. (polite)",
+          "options": ["sollten", "solltest", "solltet"],
+          "answer": 0,
+          "why": "The polite Sie takes -en: Sie sollten."
+        },
+        { "text": "Wie __ es mit einem Kaffee?", "translation": "How about a coffee?", "options": ["würde", "hätte", "wäre"], "answer": 2, "why": "The set phrase is Wie wäre es mit, with wäre from sein." }
+      ],
+      "build": [
+        { "en": "You should get more exercise. (to a friend)", "tiles": ["Du", "solltest", "dich", "mehr", "bewegen."] },
+        { "en": "If I were you, I would finish earlier today. (to a friend)", "tiles": ["An deiner Stelle", "würde", "ich", "heute", "früher", "aufhören."] },
+        { "en": "How about a break in the park?", "tiles": ["Wie", "wäre", "es", "mit", "einer Pause", "im Park?"] }
+      ],
+      "grow": [
+        { "text": "Du solltest schlafen.", "translation": "You should sleep.", "note": "Soft advice to a friend." },
+        { "text": "Du solltest mehr schlafen.", "translation": "You should sleep more.", "note": "Mehr stands before the verb." },
+        { "text": "Du solltest mehr schlafen und weniger arbeiten.", "translation": "You should sleep more and work less.", "note": "Two verbs, but solltest only once." },
+        {
+          "text": "Du solltest mehr schlafen und weniger arbeiten, sonst wirst du krank.",
+          "translation": "You should sleep more and work less, otherwise you'll get ill.",
+          "note": "Sonst says what happens if you don't. Werden means \"to get\" here."
+        }
+      ],
+      "mistakes": [
+        { "en": "You should go to the doctor.", "wrong": "Du solltest gehen zum Arzt.", "right": "Du solltest zum Arzt gehen.", "why": "As with können and müssen, the main verb goes to the end." },
+        { "en": "If I were you, I would wait.", "wrong": "An deiner Stelle ich würde warten.", "right": "An deiner Stelle würde ich warten.", "why": "An deiner Stelle fills the first place, so the verb comes next." }
+      ],
+      "dialogue": {
+        "scene": "Herr Klein is at the doctor's.",
+        "lines": [
+          { "who": "Doctor", "text": "Guten Tag, Herr Klein! Wie geht es Ihnen?", "translation": "Good afternoon, Mr Klein! How are you?" },
+          { "who": "Herr Klein", "text": "Nicht gut. Ich bin immer müde. Ist das eine Krankheit?", "translation": "Not well. I'm always tired. Is that an illness?" },
+          { "who": "Doctor", "text": "Wahrscheinlich ist es Stress. Bis wann arbeiten Sie denn?", "translation": "It's probably stress. How late do you work?" },
+          { "who": "Herr Klein", "text": "Bis elf Uhr. Dann sehe ich noch ein bisschen fern.", "translation": "Until eleven. Then I watch a bit of TV." },
+          { "who": "Doctor", "text": "Sie sollten früher aufhören und sich mehr bewegen.", "translation": "You should finish earlier and get more exercise." },
+          { "who": "Herr Klein", "text": "Ich bewege mich viel! Ich gehe zehnmal am Tag zur Kaffeemaschine.", "translation": "I get a lot of exercise! I walk to the coffee machine ten times a day." },
+          { "who": "Doctor", "text": "An Ihrer Stelle würde ich da nur noch einmal hingehen.", "translation": "If I were you, I'd go there only once from now on." }
+        ],
+        "check": {
+          "q": "What advice does Herr Klein get?",
+          "options": ["To work less, move more and drink less coffee", "To take a tablet and stay in bed", "To watch more TV in the evening"],
+          "answer": 0,
+          "why": "The doctor says früher aufhören, sich mehr bewegen, and only one walk a day to the coffee machine."
+        }
+      },
+      "test": [
+        {
+          "q": "Your friend has a fever but wants to go to work. You wouldn't. What do you say?",
+          "options": ["An deiner Stelle würdest du zu Hause bleiben.", "An deiner Stelle würde ich zu Hause bleiben.", "An deiner Stelle ich würde zu Hause bleiben."],
+          "answer": 1,
+          "why": "You put yourself in their place, so it is about what you would do: würde ich. The verb comes right after an deiner Stelle."
+        },
+        {
+          "q": "Your brother says: \"Du sollst Oma anrufen.\" What does he mean?",
+          "options": ["Calling her would be a nice idea.", "He would like to call her himself.", "Grandma or somebody else wants you to call."],
+          "answer": 2,
+          "why": "Du sollst passes on what somebody else wants. His own soft advice would be du solltest."
+        }
+      ],
+      "culture": "The word Rat means \"advice\", but also \"council\". So the Rathaus, the town hall, is the house of the council. If you need advice there, you are in the right building twice over."
+    },
+    {
+      "slug": "its-easy-to",
+      "title": "It's easy to say: zu + verb",
+      "goal": "Say what is easy or hard to do, and what you try, start or forget.",
+      "description": "When does a German verb need zu? Learn sentences such as Es ist schwer, früh aufzustehen, and where zu goes in anzurufen. With audio and practice.",
+      "intro": "\"It's hard to get up early\", \"I'm trying to sleep\": English puts \"to\" in front of the second verb. German has zu for that. It stands next to the verb at the very end, and sometimes it hides inside the verb.",
+      "sentence": {
+        "text": "Ich versuche, jeden Tag ein bisschen Deutsch zu lernen.",
+        "translation": "I try to learn a little German every day.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "versuche,", "means": "try", "note": "After versuchen, the second verb needs zu." },
+          { "t": "jeden", "means": "every" },
+          { "t": "Tag", "means": "day" },
+          { "t": "ein bisschen", "means": "a little" },
+          { "t": "Deutsch", "means": "German" },
+          { "t": "zu", "means": "to", "note": "Right before the last verb.", "grammar": true },
+          { "t": "lernen.", "means": "learn", "note": "The basic form, at the end.", "grammar": true }
+        ]
+      },
+      "words": ["versuchen", "einfach", "anstrengend", "moeglich", "schwer", "leicht", "unmoeglich", "die-muehe"],
+      "grammar": {
+        "title": "zu + verb at the end",
+        "body": [
+          "After many verbs and phrases, the second verb goes to the end with zu in front: Es ist schwer, Deutsch zu lernen. When there are more words with it than zu and the verb, put a comma before that part.",
+          "You need zu after es ist + leicht, schwer, schön, möglich and so on, after verbs such as versuchen, anfangen, aufhören, vergessen, versprechen, and after Lust haben and Zeit haben.",
+          "In two-part verbs, zu goes between the parts, and it is all one word: aufstehen, aufzustehen; anrufen, anzurufen.",
+          "There is no zu after können, müssen, wollen, sollen, dürfen, möchte, werden and lassen, or after gehen, sehen and hören: Ich will schlafen. Ich gehe schwimmen."
+        ],
+        "pattern": "Es ist schwer / Ich versuche / Ich habe Lust, ... zu + verb",
+        "table": {
+          "head": ["With zu", "Without zu"],
+          "rows": [
+            ["Ich versuche, mehr zu schlafen.", "Ich möchte mehr schlafen."],
+            ["Es ist schön, hier zu wohnen.", "Ich will hier wohnen."],
+            ["Ich fange an, Deutsch zu lernen.", "Ich muss Deutsch lernen."],
+            ["Ich habe keine Lust, dich anzurufen.", "Ich werde dich anrufen."]
+          ]
+        },
+        "examples": [
+          { "text": "Es ist anstrengend, früh aufzustehen.", "translation": "It's hard work to get up early." },
+          { "text": "Hast du Lust, ins Kino zu gehen?", "translation": "Do you feel like going to the cinema?" },
+          { "text": "Ich habe vergessen, dich anzurufen.", "translation": "I forgot to call you." }
+        ],
+        "tip": "The helpers you know from unit 6, können, müssen, wollen and so on, don't like zu.",
+        "check": {
+          "q": "How does the sentence end? \"Ich habe vergessen, ...\"",
+          "options": ["... einkaufen.", "... zu einkaufen.", "... einzukaufen."],
+          "answer": 2,
+          "why": "After vergessen you need zu, and in a two-part verb it goes between the parts: einzukaufen."
+        }
+      },
+      "fill": [
+        { "text": "Es ist anstrengend, jeden Tag __.", "translation": "It's hard work to cook every day.", "options": ["kochen", "zu kochen", "kocht"], "answer": 1, "why": "After es ist anstrengend, the verb needs zu." },
+        {
+          "text": "Ich möchte morgen lange __.",
+          "translation": "I'd like to sleep late tomorrow.",
+          "options": ["schlafen", "zu schlafen", "schlafe"],
+          "answer": 0,
+          "why": "After möchte there is no zu, although English says \"to sleep\"."
+        },
+        {
+          "text": "Nele versucht, ihre Oma __.",
+          "translation": "Nele is trying to call her grandma.",
+          "options": ["zu anrufen", "anrufen", "anzurufen"],
+          "answer": 2,
+          "why": "In a two-part verb, zu goes in the middle: anzurufen."
+        }
+      ],
+      "build": [
+        { "en": "Do you feel like going swimming with us? (to a friend)", "tiles": ["Hast", "du", "Lust,", "mit uns", "schwimmen", "zu gehen?"] },
+        { "en": "It isn't easy to find a cheap flat.", "tiles": ["Es", "ist", "nicht einfach,", "eine", "günstige", "Wohnung", "zu finden."] },
+        { "en": "I forgot to call you. (to a friend)", "tiles": ["Ich", "habe", "vergessen,", "dich", "anzurufen."] }
+      ],
+      "grow": [
+        { "text": "Es ist schwer.", "translation": "It's hard.", "note": "Schwer can also mean \"heavy\"." },
+        { "text": "Es ist schwer, früh aufzustehen.", "translation": "It's hard to get up early.", "note": "A comma, and zu inside aufzustehen." },
+        { "text": "Es ist schwer, im Winter früh aufzustehen.", "translation": "It's hard to get up early in winter.", "note": "New words go in front of the verb." },
+        { "text": "Es ist schwer, im Winter früh aufzustehen und zur Arbeit zu gehen.", "translation": "It's hard to get up early in winter and go to work.", "note": "Each verb needs its own zu." }
+      ],
+      "mistakes": [
+        { "en": "I want to sleep.", "wrong": "Ich will zu schlafen.", "right": "Ich will schlafen.", "why": "English says \"want to\", but after wollen there is no zu." },
+        { "en": "I'm trying to learn every day.", "wrong": "Ich versuche, jeden Tag lernen.", "right": "Ich versuche, jeden Tag zu lernen.", "why": "After versuchen, zu can't be left out." }
+      ],
+      "dialogue": {
+        "scene": "Aylin asks Paul about his new hobby.",
+        "lines": [
+          { "who": "Aylin", "text": "Wie läuft es mit der Gitarre?", "translation": "How is it going with the guitar?" },
+          { "who": "Paul", "text": "Es ist unmöglich, so schnell zu spielen!", "translation": "It's impossible to play that fast!" },
+          { "who": "Aylin", "text": "Am Anfang ist das immer schwer. Gib dir Mühe!", "translation": "It's always hard at the beginning. Make an effort!" },
+          { "who": "Paul", "text": "Das mache ich doch! Ich spiele jeden Abend zwei Stunden.", "translation": "I do! I play for two hours every evening." },
+          { "who": "Aylin", "text": "Und was sagt deine Familie?", "translation": "And what does your family say?" },
+          { "who": "Paul", "text": "Sie hat angefangen, jeden Abend im Park spazieren zu gehen.", "translation": "They've started going for a walk in the park every evening." },
+          { "who": "Aylin", "text": "Interessant. Hast du Lust, auch einmal mitzugehen? Ohne Gitarre?", "translation": "Interesting. Would you like to go with them some time? Without the guitar?" }
+        ],
+        "check": {
+          "q": "Why does Paul's family go to the park every evening?",
+          "options": ["They want to get fit", "They don't want to hear him play", "They are looking for Paul"],
+          "answer": 1,
+          "why": "He plays for two hours every evening, and he is still learning."
+        }
+      },
+      "test": [
+        { "q": "Which sentence is wrong?", "options": ["Ich kann gut kochen.", "Ich kann gut zu kochen.", "Ich versuche, gut zu kochen."], "answer": 1, "why": "After können there is no zu. Versuchen needs it." },
+        {
+          "q": "Somebody picks up your suitcase and says: \"Der ist aber leicht!\" What do they mean?",
+          "options": ["It isn't heavy.", "It's easy to open.", "It was cheap."],
+          "answer": 0,
+          "why": "Leicht means \"easy\", but for a suitcase it is \"light\". Schwer has two meanings too: \"heavy\" and \"difficult\"."
+        }
+      ],
+      "culture": "A German saying goes Aller Anfang ist schwer, \"Every beginning is hard\". People say it to comfort somebody who is learning something new. You can use it for your German, too."
+    },
+    {
+      "slug": "in-order-to",
+      "title": "In order to: um ... zu and damit",
+      "goal": "Say what you do something for.",
+      "description": "Say what you do things for in German: um ... zu for your own aims, damit for somebody else, and ohne ... zu for \"without\". With audio and a short story.",
+      "intro": "Why do you go running? To stay fit. Why do you speak slowly? So that others understand you. Both are aims, but German looks at who does what: um ... zu when it is one person, damit when there are two.",
+      "sentence": {
+        "text": "Ich übe jeden Tag, um mein Ziel zu erreichen.",
+        "translation": "I practise every day to reach my goal.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "übe", "means": "practise" },
+          { "t": "jeden", "means": "every" },
+          { "t": "Tag,", "means": "day" },
+          { "t": "um", "means": "in order", "note": "Opens the part with the aim.", "grammar": true },
+          { "t": "mein", "means": "my" },
+          { "t": "Ziel", "means": "goal" },
+          { "t": "zu", "means": "to", "note": "Together with um: \"in order to\".", "grammar": true },
+          { "t": "erreichen.", "means": "reach", "note": "The verb at the end in its basic form.", "grammar": true }
+        ]
+      },
+      "words": ["damit", "ueben", "erreichen", "abnehmen", "die-gesundheit", "fit", "das-ziel", "vermeiden", "wozu"],
+      "grammar": {
+        "title": "um ... zu and damit",
+        "body": [
+          "Um ... zu means \"in order to\". Um opens the part after the comma, zu and the verb close it: Ich laufe, um fit zu bleiben. Use it when the same person does both things. English often says only \"to\".",
+          "Damit means \"so that\". Use it when somebody else comes in. It has its own person, and the verb goes to the end: Ich spreche langsam, damit du mich verstehst.",
+          "The question is Wozu?, \"What for?\" Wozu brauchst du das? You can answer with either of them.",
+          "Ohne ... zu works like um ... zu and means \"without\": Er geht, ohne etwas zu sagen, \"He leaves without saying anything\"."
+        ],
+        "pattern": "same person: ..., um ... zu + verb / another person: ..., damit + person + ... + verb",
+        "table": {
+          "head": ["Who?", "German", "English"],
+          "rows": [
+            ["the same person", "Ich lerne Deutsch, um in Wien zu arbeiten.", "I'm learning German to work in Vienna."],
+            ["another person", "Ich spreche laut, damit Oma mich hört.", "I speak loudly so that Grandma can hear me."],
+            ["without", "Er geht, ohne etwas zu sagen.", "He leaves without saying anything."],
+            ["the question", "Wozu lernst du Deutsch?", "What are you learning German for?"]
+          ]
+        },
+        "examples": [
+          { "text": "Ich laufe jeden Tag, um fit zu bleiben.", "translation": "I run every day to stay fit." },
+          { "text": "Ich spreche langsam, damit du mich verstehst.", "translation": "I speak slowly so that you understand me." },
+          { "text": "Wozu brauchst du das?", "translation": "What do you need that for?" }
+        ],
+        "tip": "Count the people. One: um ... zu. Two: damit.",
+        "check": {
+          "q": "When do you need damit and can't use um ... zu?",
+          "options": ["When the two halves are about different people", "When you talk about the past", "When you speak to a stranger"],
+          "answer": 0,
+          "why": "Um ... zu has no person of its own. If somebody else does the second thing, you need damit."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ich mache Sport, __ gesund zu bleiben.",
+          "translation": "I do sport to stay healthy.",
+          "options": ["damit", "um", "ohne"],
+          "answer": 1,
+          "why": "The same person, and zu before the verb: um ... zu. Ohne would mean \"without staying healthy\"."
+        },
+        {
+          "text": "Ich mache das Licht aus, __ du schlafen kannst.",
+          "translation": "I'm turning off the light so that you can sleep. (to a friend)",
+          "options": ["damit", "um", "ohne"],
+          "answer": 0,
+          "why": "I turn it off, but you sleep. Two people, so it is damit."
+        },
+        { "text": "Er ist gegangen, __ etwas zu sagen.", "translation": "He left without saying anything.", "options": ["um", "damit", "ohne"], "answer": 2, "why": "\"Without\" and a verb is ohne ... zu." }
+      ],
+      "build": [
+        { "en": "I'm learning German to work in Vienna.", "tiles": ["Ich", "lerne", "Deutsch,", "um", "in Wien", "zu arbeiten."] },
+        { "en": "She speaks slowly so that we understand her.", "tiles": ["Sie", "spricht", "langsam,", "damit", "wir", "sie", "verstehen."] },
+        { "en": "What do you need the bike for? (to a friend)", "tiles": ["Wozu", "brauchst", "du", "das", "Fahrrad?"] }
+      ],
+      "grow": [
+        { "text": "Ich übe.", "translation": "I'm practising.", "note": "Two words, one habit." },
+        { "text": "Ich übe, um besser zu werden.", "translation": "I'm practising to get better.", "note": "The aim, with um and zu." },
+        {
+          "text": "Ich übe jeden Morgen, um bis zum Konzert besser zu werden.",
+          "translation": "I practise every morning to get better by the concert.",
+          "note": "Bis zum Konzert belongs to the aim, so it stands between um and zu."
+        },
+        {
+          "text": "Ich übe jeden Morgen, um bis zum Konzert besser zu werden, und mein Bruder hilft mir, damit ich nicht aufhöre.",
+          "translation": "I practise every morning to get better by the concert, and my brother helps me so that I don't stop.",
+          "note": "He helps, I don't stop: two people, so damit."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm learning German to work in Berlin.",
+          "wrong": "Ich lerne Deutsch zu in Berlin arbeiten.",
+          "right": "Ich lerne Deutsch, um in Berlin zu arbeiten.",
+          "why": "For an aim you need both words, um at the start and zu right before the verb."
+        },
+        { "en": "I'm calling so that you don't wait.", "wrong": "Ich rufe an, um du nicht wartest.", "right": "Ich rufe an, damit du nicht wartest.", "why": "I call, you wait. With a second person it has to be damit." }
+      ],
+      "dialogue": {
+        "scene": "Sofia meets Jonas in town. He has bags from a sports shop and an ice cream.",
+        "lines": [
+          { "who": "Sofia", "text": "Drei neue Sporthosen? Wozu brauchst du die denn?", "translation": "Three new pairs of sports trousers? What do you need those for?" },
+          { "who": "Jonas", "text": "Um fit zu werden!", "translation": "To get fit!" },
+          { "who": "Sofia", "text": "Und was machst du, um dein Ziel zu erreichen?", "translation": "And what are you doing to reach your goal?" },
+          { "who": "Jonas", "text": "Ich laufe viel und versuche, Zucker zu vermeiden. Ich möchte auch abnehmen.", "translation": "I run a lot and try to avoid sugar. I'd like to lose weight, too." },
+          { "who": "Sofia", "text": "Aha. Und das große Eis da?", "translation": "I see. And that big ice cream there?" },
+          { "who": "Jonas", "text": "Das esse ich schnell, damit es nicht warm wird.", "translation": "I'm eating it quickly so that it doesn't get warm." },
+          { "who": "Sofia", "text": "Gib es mir! Ich esse es, damit du dein Ziel erreichst.", "translation": "Give it to me! I'll eat it so that you reach your goal." }
+        ],
+        "check": {
+          "q": "Why does Sofia say she'll eat the ice cream?",
+          "options": ["To make it easier for Jonas to lose weight", "Because it is already warm", "Because Jonas doesn't like it"],
+          "answer": 0,
+          "why": "She says damit du dein Ziel erreichst. She probably just likes ice cream."
+        }
+      },
+      "story": {
+        "title": "Six o'clock in the park",
+        "lines": [
+          { "text": "Frau Weber hat ein Ziel: Sie will bis zum Sommer fit werden.", "translation": "Ms Weber has a goal: she wants to be fit by summer." },
+          { "text": "Deshalb steht sie jeden Morgen um sechs auf, um im Park zu laufen.", "translation": "That's why she gets up at six every morning to run in the park." },
+          { "text": "Das ist anstrengend, aber sie versucht, nicht aufzuhören.", "translation": "It's hard work, but she tries not to stop." },
+          { "text": "\"Wozu machst du das?\", fragt ihr Mann aus dem Bett.", "translation": "\"What do you do that for?\" asks her husband from the bed." },
+          { "text": "\"Um gesund zu bleiben. Du solltest auch mitkommen!\"", "translation": "\"To stay healthy. You should come too!\"" },
+          { "text": "Am nächsten Morgen steht er wirklich auf und zieht seine Sportschuhe an.", "translation": "The next morning he really does get up and puts on his trainers." },
+          { "text": "Frau Weber freut sich sehr. Aber ihr Mann läuft nur bis zur Ecke.", "translation": "Ms Weber is very happy. But her husband only runs as far as the corner." },
+          { "text": "Dort kauft er frisches Brot, damit seine Frau nach dem Sport gut frühstücken kann.", "translation": "There he buys fresh bread so that his wife can have a good breakfast after her run." }
+        ],
+        "check": {
+          "q": "Why does Frau Weber's husband get up early?",
+          "options": ["To get fit with her", "To buy bread for her breakfast", "To go to work"],
+          "answer": 1,
+          "why": "He only runs to the corner and buys bread there, damit seine Frau gut frühstücken kann."
+        }
+      },
+      "test": [
+        {
+          "q": "Your friend has a strange machine in the kitchen. How do you ask what it is for?",
+          "options": ["Woher hast du das?", "Wohin stellst du das?", "Wozu brauchst du das?"],
+          "answer": 2,
+          "why": "Wozu asks about the aim. Woher is \"where from\", and wohin is \"where to\"."
+        },
+        {
+          "q": "Which word is missing? \"Tim gibt seiner Schwester Geld, ___ sie ein Fahrrad kaufen kann.\"",
+          "options": ["um", "damit", "ohne"],
+          "answer": 1,
+          "why": "Tim gives, his sister buys. Two people, so it is damit, with the verb at the end."
+        }
+      ],
+      "culture": "Gesundheit means \"health\", but you will hear it most often after a sneeze. It is the German \"Bless you!\" The usual answer is Danke."
+    }
+  ]
+}

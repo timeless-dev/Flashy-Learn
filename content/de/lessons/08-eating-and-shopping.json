@@ -1,0 +1,618 @@
+{
+  "slug": "eating-and-shopping",
+  "title": "Eating and shopping",
+  "goal": "Buy food and clothes, order a meal and talk about prices.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "how-much-food",
+      "title": "A kilo of apples: how much?",
+      "goal": "Buy the right amount of food and say what is left at home.",
+      "description": "Shop for food in German: ein Kilo Äpfel, eine Flasche Wasser, no word for \"of\". Learn viel and viele, wenig, genug, and how to say there's none left.",
+      "intro": "You stand in front of the potatoes and want two kilos. German makes this part easy, because it leaves out a word English needs. After that you learn to tell \"much\" from \"many\", which is just as useful at home in front of an empty fridge.",
+      "sentence": {
+        "text": "Ich brauche ein Kilo Kartoffeln und zwei Flaschen Milch.",
+        "translation": "I need a kilo of potatoes and two bottles of milk.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "brauche", "means": "need" },
+          { "t": "ein", "means": "a" },
+          { "t": "Kilo", "means": "kilo", "note": "The amount comes first.", "grammar": true },
+          { "t": "Kartoffeln", "means": "potatoes", "note": "Right after the amount. There is no word for \"of\".", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "zwei", "means": "two" },
+          { "t": "Flaschen", "means": "bottles", "note": "Two of them, so Flasche gets its plural -n.", "grammar": true },
+          { "t": "Milch.", "means": "milk", "note": "Again no \"of\".", "grammar": true }
+        ]
+      },
+      "words": ["das-kilo", "viel", "die-kartoffel", "das-stueck", "wenig", "genug", "die-flasche", "das-fleisch", "der-apfel"],
+      "grammar": {
+        "title": "ein Kilo Äpfel, viel Milch, viele Äpfel",
+        "body": [
+          "Say the amount, then the thing, and nothing in between: ein Kilo Äpfel, eine Flasche Wasser, ein Stück Pizza. English \"of\" has no partner here.",
+          "After a number, die words such as Flasche take their plural: zwei Flaschen Saft. Kilo stays as it is: zwei Kilo Äpfel.",
+          "Viel goes with things you can't count, viele with things you can: viel Milch, but viele Äpfel. In the same way it is wenig Fleisch, but wenige Äpfel. Genug, \"enough\", never changes.",
+          "\"Too much\" is zu viel. \"A few\" is ein paar. And if something is finished, put kein before it and mehr after it: Wir haben kein Brot mehr, \"We have no bread left\"."
+        ],
+        "pattern": "amount + thing; viel + one, viele + many",
+        "table": {
+          "head": ["English", "You can't count it", "You can count them"],
+          "rows": [
+            ["much, many", "viel Milch", "viele Äpfel"],
+            ["too much, too many", "zu viel Milch", "zu viele Äpfel"],
+            ["little, few", "wenig Milch", "wenige Äpfel"],
+            ["enough", "genug Milch", "genug Äpfel"],
+            ["no ... left", "keine Milch mehr", "keine Äpfel mehr"]
+          ]
+        },
+        "examples": [
+          { "text": "Zwei Kilo Äpfel, bitte.", "translation": "Two kilos of apples, please." },
+          { "text": "Haben wir genug Brot?", "translation": "Do we have enough bread?" },
+          { "text": "Ich esse nicht viel Fleisch.", "translation": "I don't eat much meat." }
+        ],
+        "tip": "Viele ends in -e, like many plurals: viele Freunde, viele Hunde, viele Schuhe.",
+        "check": {
+          "q": "How do you ask for \"a bottle of water\"?",
+          "options": ["eine Flasche von Wasser", "eine Flasche Wasser", "ein Flasche Wasser"],
+          "answer": 1,
+          "why": "No word for \"of\", and eine, because Flasche is a die word."
+        }
+      },
+      "fill": [
+        {
+          "text": "Oh nein, wir haben zu __ Äpfel!",
+          "translation": "Oh no, we have too many apples!",
+          "options": ["vielen", "viele", "genug"],
+          "answer": 1,
+          "why": "You can count apples, so it is viele, with the ending -e."
+        },
+        {
+          "text": "Möchtest du ein __ Pizza?",
+          "translation": "Would you like a piece of pizza? (to a friend)",
+          "options": ["Stück", "Flasche", "Glas"],
+          "answer": 0,
+          "why": "Das Stück is a piece, of pizza, cake, cheese or meat."
+        },
+        {
+          "text": "Ich trinke __ Kaffee. Ich schlafe so schlecht.",
+          "translation": "I drink little coffee. I sleep so badly.",
+          "options": ["wenige", "viel", "wenig"],
+          "answer": 2,
+          "why": "Coffee is something you can't count here, so it is wenig without an ending."
+        }
+      ],
+      "build": [
+        { "en": "I need a kilo of potatoes and a piece of cheese.", "tiles": ["Ich brauche", "ein Kilo", "Kartoffeln", "und", "ein Stück", "Käse."] },
+        { "en": "We don't have any bread left.", "tiles": ["Wir", "haben", "kein", "Brot", "mehr."] },
+        { "en": "Do we have enough potatoes? No, too few!", "tiles": ["Haben", "wir", "genug", "Kartoffeln?", "Nein,", "zu wenige!"] }
+      ],
+      "grow": [
+        { "text": "Ein Kilo Äpfel, bitte.", "translation": "A kilo of apples, please.", "note": "Amount, thing, please. That's enough at the market." },
+        { "text": "Ich möchte ein Kilo Äpfel, bitte.", "translation": "I'd like a kilo of apples, please.", "note": "The full sentence sounds friendlier." },
+        { "text": "Ich möchte ein Kilo Äpfel und eine Flasche Saft, bitte.", "translation": "I'd like a kilo of apples and a bottle of juice, please.", "note": "Another amount, and still no \"of\"." },
+        {
+          "text": "Ich möchte ein Kilo Äpfel, eine Flasche Saft und zwei Stück Fleisch, bitte.",
+          "translation": "I'd like a kilo of apples, a bottle of juice and two pieces of meat, please.",
+          "note": "As an amount, Stück stays the same after a number, like Kilo."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'd like a bottle of milk.", "wrong": "Ich möchte eine Flasche von Milch.", "right": "Ich möchte eine Flasche Milch.", "why": "The amount and the thing stand side by side. Von isn't used here." },
+        { "en": "I don't have much time.", "wrong": "Ich habe nicht viele Zeit.", "right": "Ich habe nicht viel Zeit.", "why": "You can't count time here, so viel gets no -e, not even with a die word like Zeit." }
+      ],
+      "dialogue": {
+        "scene": "Nele and Ben look into the kitchen cupboard.",
+        "lines": [
+          { "who": "Nele", "text": "Haben wir genug Kartoffeln?", "translation": "Do we have enough potatoes?" },
+          { "who": "Ben", "text": "Ja, wir haben zehn Kilo.", "translation": "Yes, we have ten kilos." },
+          { "who": "Nele", "text": "Zehn Kilo? Das ist zu viel! Und Fleisch?", "translation": "Ten kilos? That's too much! And meat?" },
+          { "who": "Ben", "text": "Wir haben kein Fleisch mehr. Aber ein Stück Käse ist noch da.", "translation": "We don't have any meat left. But there's still a piece of cheese." },
+          { "who": "Nele", "text": "Ben, der Käse ist grün!", "translation": "Ben, the cheese is green!" },
+          { "who": "Ben", "text": "Oh. Gut, heute essen wir Kartoffeln.", "translation": "Oh. Fine, we'll have potatoes today." },
+          { "who": "Nele", "text": "Und morgen auch!", "translation": "And tomorrow too!" }
+        ],
+        "check": {
+          "q": "Why will they eat potatoes tomorrow too?",
+          "options": ["They have ten kilos of them", "Ben doesn't like meat", "The cheese is too expensive"],
+          "answer": 0,
+          "why": "Ben says: wir haben zehn Kilo. There is nothing else to eat."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"a lot of meat\"?", "options": ["viele Fleisch", "ein paar Fleisch", "viel Fleisch"], "answer": 2, "why": "You can't count meat, so it is viel without -e." },
+        {
+          "q": "Ben says: \"Wir haben keine Milch mehr.\" What does he mean?",
+          "options": ["He doesn't like milk", "There's no milk left", "There's more milk in the kitchen"],
+          "answer": 1,
+          "why": "Keine ... mehr means that something was there and is finished."
+        }
+      ],
+      "culture": "When you buy a bottle of water in Germany, you usually pay a deposit as well, das Pfand. For most plastic bottles and cans it is 25 cents. You put the empty bottles into a machine at the supermarket and get the money back."
+    },
+    {
+      "slug": "in-a-restaurant",
+      "title": "In a restaurant",
+      "goal": "Order for yourself and others, with or without onions.",
+      "description": "Order in a German restaurant: Ich hätte gern …, für mich, ohne Zwiebeln. Learn the forms after für and ohne, and how to say yes with doch. With audio.",
+      "intro": "One of you wants the fish, one the soup, and nobody wants onions. For this you need two small words, für and ohne, and the forms you already know from mich and einen.",
+      "sentence": {
+        "text": "Für mich den Fisch und für meinen Bruder eine Suppe, bitte.",
+        "translation": "The fish for me and a soup for my brother, please.",
+        "parts": [
+          { "t": "Für", "means": "for", "note": "What follows has the forms of den, einen and mich.", "grammar": true },
+          { "t": "mich", "means": "me", "note": "After für, ich becomes mich.", "grammar": true },
+          { "t": "den", "means": "the", "note": "Der Fisch is what you want, so den." },
+          { "t": "Fisch", "means": "fish" },
+          { "t": "und", "means": "and" },
+          { "t": "für", "means": "for" },
+          { "t": "meinen", "means": "my", "note": "Bruder is a der word. After für it is meinen.", "grammar": true },
+          { "t": "Bruder", "means": "brother" },
+          { "t": "eine", "means": "a" },
+          { "t": "Suppe,", "means": "soup" },
+          { "t": "bitte.", "means": "please" }
+        ]
+      },
+      "words": ["fuer", "die-suppe", "bestellen", "ohne", "der-fisch", "die-zwiebel", "lecker", "guten-appetit", "die-speisekarte"],
+      "grammar": {
+        "title": "für and ohne, and the word doch",
+        "body": [
+          "After für, \"for\", and ohne, \"without\", the accusative follows. These are the forms you know from haben and möchten: für den Mann, für einen Freund, für mich, ohne ihn.",
+          "With food, ohne often stands without \"the\" or \"a\": ohne Zwiebeln, ohne Fleisch, ohne Eis.",
+          "To order, say Ich nehme den Fisch or Ich hätte gern den Fisch, \"I'd like the fish\". Learn ich hätte gern as a phrase. It is as polite as ich möchte.",
+          "If somebody asks with nicht or kein and you want to say yes, use doch: Haben Sie keine Suppe? Doch! It means \"Yes, we do\". A simple ja would leave people puzzled."
+        ],
+        "pattern": "für / ohne + den, einen, mich",
+        "table": {
+          "head": ["Who or what", "for", "without"],
+          "rows": [
+            ["ich", "für mich", "ohne mich"],
+            ["du", "für dich", "ohne dich"],
+            ["er", "für ihn", "ohne ihn"],
+            ["sie", "für sie", "ohne sie"],
+            ["wir", "für uns", "ohne uns"],
+            ["ihr", "für euch", "ohne euch"],
+            ["sie / Sie", "für sie / Sie", "ohne sie / Sie"],
+            ["der Fisch", "für den Fisch", "ohne den Fisch"],
+            ["mein Bruder", "für meinen Bruder", "ohne meinen Bruder"]
+          ]
+        },
+        "examples": [
+          { "text": "Die Pizza ist für uns.", "translation": "The pizza is for us." },
+          { "text": "Ich hätte gern einen Salat ohne Zwiebeln.", "translation": "I'd like a salad without onions." },
+          { "text": "Magst du keinen Fisch? Doch!", "translation": "Don't you like fish? Yes, I do!" }
+        ],
+        "tip": "Für and ohne are a pair with one rule. If you know für mich, you also know ohne mich.",
+        "check": {
+          "q": "The soup is for your brother. What do you tell the waiter?",
+          "options": ["Die Suppe ist für mein Bruder.", "Die Suppe ist für meinen Bruder.", "Die Suppe ist für meine Bruder."],
+          "answer": 1,
+          "why": "Für needs the accusative, and Bruder is a der word: meinen."
+        }
+      },
+      "fill": [
+        {
+          "text": "Isst du keinen Fisch? __, sehr gern!",
+          "translation": "Don't you eat fish? Yes, I do, I love it!",
+          "options": ["Ja", "Doch", "Nein"],
+          "answer": 1,
+          "why": "The question has kein in it, and you want to say yes. That is what doch is for."
+        },
+        { "text": "Das Eis ist für __.", "translation": "The ice cream is for him.", "options": ["er", "sie", "ihn"], "answer": 2, "why": "After für, er becomes ihn." },
+        { "text": "Ohne __ gehe ich nicht ins Kino.", "translation": "I'm not going to the cinema without you. (to a friend)", "options": ["dich", "du", "dein"], "answer": 0, "why": "After ohne, du becomes dich." }
+      ],
+      "build": [
+        {
+          "en": "I'd like the soup without onions, please.",
+          "tiles": ["Ich hätte", "gern", "die Suppe", "ohne", "Zwiebeln,", "bitte."],
+          "also": [["Ich hätte", "die Suppe", "gern", "ohne", "Zwiebeln,", "bitte."]]
+        },
+        { "en": "The fish is for me and the salad is for him.", "tiles": ["Der Fisch", "ist", "für mich", "und", "der Salat", "ist für", "ihn."] },
+        {
+          "en": "Can we have the menu, please?",
+          "tiles": ["Können", "wir", "bitte", "die Speisekarte", "haben?"],
+          "also": [["Können", "wir", "die Speisekarte", "bitte", "haben?"]]
+        }
+      ],
+      "grow": [
+        { "text": "Ich nehme den Fisch.", "translation": "I'll have the fish.", "note": "The dish is what you take, so der Fisch becomes den Fisch." },
+        { "text": "Ich nehme den Fisch ohne Zwiebeln.", "translation": "I'll have the fish without onions.", "note": "Ohne follows the dish. No \"the\" is needed." },
+        { "text": "Ich nehme den Fisch ohne Zwiebeln und einen Salat.", "translation": "I'll have the fish without onions and a salad.", "note": "A second dish, and einen for der Salat." },
+        {
+          "text": "Ich nehme den Fisch ohne Zwiebeln und einen Salat. Für meinen Freund bitte eine Suppe.",
+          "translation": "I'll have the fish without onions and a salad. A soup for my friend, please.",
+          "note": "Now you order for somebody else. A verb isn't needed any more."
+        }
+      ],
+      "mistakes": [
+        { "en": "The coffee is for me.", "wrong": "Der Kaffee ist für ich.", "right": "Der Kaffee ist für mich.", "why": "After für, ich becomes mich, as in English \"for me\"." },
+        { "en": "I'm going without my brother.", "wrong": "Ich gehe ohne mein Bruder.", "right": "Ich gehe ohne meinen Bruder.", "why": "Ohne needs the accusative too. For a der word, that means meinen." }
+      ],
+      "dialogue": {
+        "scene": "Frau Yilmaz sits down in a small restaurant.",
+        "lines": [
+          { "who": "Waiter", "text": "Guten Tag! Hier ist die Speisekarte.", "translation": "Hello! Here's the menu." },
+          { "who": "Frau Yilmaz", "text": "Danke. Ich hätte gern den Fisch, aber bitte ohne Zwiebeln.", "translation": "Thank you. I'd like the fish, but without onions, please." },
+          { "who": "Waiter", "text": "Wir haben heute leider keinen Fisch.", "translation": "I'm afraid we don't have any fish today." },
+          { "who": "Frau Yilmaz", "text": "Und die Suppe? Gibt es sie ohne Zwiebeln?", "translation": "And the soup? Can I have it without onions?" },
+          { "who": "Waiter", "text": "Nein, es ist eine Zwiebelsuppe. Sehr lecker!", "translation": "No, it's an onion soup. Very tasty!" },
+          { "who": "Frau Yilmaz", "text": "Haben Sie keinen Salat?", "translation": "Don't you have any salad?" },
+          { "who": "Waiter", "text": "Doch! Einen Zwiebelsalat.", "translation": "Yes, we do! An onion salad." },
+          { "who": "Frau Yilmaz", "text": "Gut, ich bestelle nur einen Kaffee.", "translation": "Fine, I'll just order a coffee." }
+        ],
+        "check": {
+          "q": "Why does Frau Yilmaz only order a coffee?",
+          "options": ["She isn't hungry", "There are onions in everything", "The restaurant is closing"],
+          "answer": 1,
+          "why": "No fish today, and both the soup and the salad are made of onions."
+        }
+      },
+      "test": [
+        {
+          "q": "The food is on the table. What do you say before you start?",
+          "options": ["Zahlen, bitte!", "Bis bald!", "Guten Appetit!"],
+          "answer": 2,
+          "why": "Guten Appetit is what people wish each other before eating."
+        },
+        { "q": "How do you say \"without my dog\"?", "options": ["ohne meinen Hund", "ohne mein Hund", "ohne meine Hund"], "answer": 0, "why": "Hund is a der word, and after ohne it is meinen." }
+      ],
+      "culture": "Tap water doesn't come to the table by itself in Germany. If you order Wasser, you usually get a bottle, often with bubbles, and you pay for it. For the tip, many people round up or add five to ten per cent and say the total: Zwanzig, bitte."
+    },
+    {
+      "slug": "this-one-which-one",
+      "title": "Which one? This one!",
+      "goal": "Point at things in a shop and ask for the right size and colour.",
+      "description": "Go clothes shopping in German: ask which one, say this one, try things on and find your size. Learn dieser and welcher with their endings, step by step.",
+      "intro": "Three jackets hang in front of you. Which one? This one! German has a pair of words for that, and they share their endings. The endings are old friends: you know them from der, die, das and den.",
+      "sentence": {
+        "text": "Diese Jacke ist schön, aber welche Größe ist das?",
+        "translation": "This jacket is nice, but what size is it?",
+        "parts": [
+          { "t": "Diese", "means": "this", "note": "The ending -e, as in die Jacke.", "grammar": true },
+          { "t": "Jacke", "means": "jacket" },
+          { "t": "ist", "means": "is" },
+          { "t": "schön,", "means": "nice, beautiful" },
+          { "t": "aber", "means": "but" },
+          { "t": "welche", "means": "which", "note": "The same ending -e, because it is die Größe.", "grammar": true },
+          { "t": "Größe", "means": "size" },
+          { "t": "ist", "means": "is" },
+          { "t": "das?", "means": "that" }
+        ]
+      },
+      "words": ["dieser-diese-dieses", "die-jacke", "anprobieren", "die-groesse", "welcher-welche-welches", "das-kleid", "die-hose", "die-farbe"],
+      "grammar": {
+        "title": "dieser and welcher",
+        "body": [
+          "Dieser means \"this\", and its ending shows the group: der gives dieser, die gives diese, das gives dieses. For several things it is diese: diese Schuhe, \"these shoes\".",
+          "Welcher means \"which\" and has exactly the same endings. So question and answer match: Welche Jacke? Diese Jacke!",
+          "If you take, buy or look for a der word, it gets -en, just as der becomes den: Ich nehme diesen Salat. Welchen Salat? Die and das words don't change.",
+          "You can leave out the noun: Welche? Diese! When people point, they often say der da, die da, das da, \"that one there\": Ich nehme die da."
+        ],
+        "pattern": "dies- / welch- + the ending of der, die, das, den",
+        "table": {
+          "head": ["the", "this", "which"],
+          "rows": [
+            ["der Schuh", "dieser Schuh", "welcher Schuh?"],
+            ["den Schuh", "diesen Schuh", "welchen Schuh?"],
+            ["die Jacke", "diese Jacke", "welche Jacke?"],
+            ["das Kleid", "dieses Kleid", "welches Kleid?"],
+            ["die Schuhe (plural)", "diese Schuhe", "welche Schuhe?"]
+          ]
+        },
+        "examples": [
+          { "text": "Dieses Kleid ist sehr schön.", "translation": "This dress is very beautiful." },
+          { "text": "Welchen Salat möchtest du?", "translation": "Which salad would you like?" },
+          { "text": "Kann ich diese Hose anprobieren?", "translation": "Can I try on these trousers?" }
+        ],
+        "tip": "The last letter is all you need: der, dieser. die, diese. das, dieses. den, diesen.",
+        "check": {
+          "q": "Which sentence means \"I'll have this salad\"?",
+          "options": ["Ich nehme dieser Salat.", "Ich nehme dieses Salat.", "Ich nehme diesen Salat."],
+          "answer": 2,
+          "why": "Der Salat is what you take, so it is den Salat and diesen Salat."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ Kleid möchten Sie anprobieren?",
+          "translation": "Which dress would you like to try on?",
+          "options": ["Welche", "Welches", "Welcher"],
+          "answer": 1,
+          "why": "Das Kleid ends in -s, and so does welches."
+        },
+        { "text": "__ Schuhe sind zu klein.", "translation": "These shoes are too small.", "options": ["Diese", "Dieser", "Dieses"], "answer": 0, "why": "For several things, it is die and diese." },
+        {
+          "text": "Welchen Stift suchst du? __ da?",
+          "translation": "Which pen are you looking for? That one there?",
+          "options": ["Der", "Das", "Den"],
+          "answer": 2,
+          "why": "Der Stift is what you are looking for. The question has welchen, so the answer has den."
+        }
+      ],
+      "build": [
+        { "en": "Which colour do you like? (to a friend)", "tiles": ["Welche", "Farbe", "magst", "du?"] },
+        { "en": "Can I try on these trousers?", "tiles": ["Kann", "ich", "diese", "Hose", "anprobieren?"] },
+        { "en": "This jacket is nice, but it's too big.", "tiles": ["Diese", "Jacke", "ist schön,", "aber", "sie ist", "zu groß."] }
+      ],
+      "grow": [
+        { "text": "Welche Hose?", "translation": "Which trousers?", "note": "One pair of trousers is one Hose in German. The word isn't a plural here." },
+        { "text": "Welche Hose nimmst du?", "translation": "Which trousers are you taking?", "note": "The verb comes after the whole question part." },
+        { "text": "Welche Hose nimmst du, diese oder die da?", "translation": "Which trousers are you taking, these or those there?", "note": "Diese and die da stand alone, because the noun is clear." },
+        { "text": "Welche Hose nimmst du, diese oder die da? Ich nehme keine!", "translation": "Which trousers are you taking, these or those there? I'm not taking any!", "note": "Keine can stand alone too." }
+      ],
+      "mistakes": [
+        {
+          "en": "What colour is the dress?",
+          "wrong": "Was Farbe hat das Kleid?",
+          "right": "Welche Farbe hat das Kleid?",
+          "why": "Before a noun, \"what\" is welcher, welche or welches. And in German, the dress has a colour."
+        },
+        { "en": "Which table are you buying? (to a friend)", "wrong": "Welcher Tisch kaufst du?", "right": "Welchen Tisch kaufst du?", "why": "The table is what you buy. A der word takes -en here." }
+      ],
+      "dialogue": {
+        "scene": "Herr Klein goes into a clothes shop.",
+        "lines": [
+          { "who": "Shop assistant", "text": "Guten Tag! Was suchen Sie?", "translation": "Hello! What are you looking for?" },
+          { "who": "Herr Klein", "text": "Guten Tag, Klein. Ich suche eine Hose.", "translation": "Hello, I'm Mr Klein. I'm looking for a pair of trousers." },
+          { "who": "Shop assistant", "text": "Klein? Gut, diese Hose hier ist klein. Möchten Sie sie anprobieren?", "translation": "Small? Good, these trousers here are small. Would you like to try them on?" },
+          { "who": "Herr Klein", "text": "Nein, ich heiße Klein! Ich bin groß.", "translation": "No, my name is Klein! I'm tall." },
+          { "who": "Shop assistant", "text": "Oh, Entschuldigung! Welche Farbe möchten Sie?", "translation": "Oh, sorry! What colour would you like?" },
+          { "who": "Herr Klein", "text": "Die Farbe da. Haben Sie diese Hose auch in Größe vierundfünfzig?", "translation": "That colour there. Do you have these trousers in size 54 as well?" },
+          { "who": "Shop assistant", "text": "Ja, gern, Herr Groß!", "translation": "Yes, of course, Mr Large!" }
+        ],
+        "check": {
+          "q": "What went wrong at first?",
+          "options": ["The assistant took the name for a size", "Herr Klein didn't like the colour", "The trousers were too expensive"],
+          "answer": 0,
+          "why": "Klein means \"small\", but here it is his name: ich heiße Klein."
+        }
+      },
+      "test": [
+        { "q": "Which pair goes with das Handy?", "options": ["dieser, welcher", "diese, welche", "dieses, welches"], "answer": 2, "why": "Das ends in -s, and so do dieses and welches." },
+        {
+          "q": "Somebody points and says: \"Ich nehme den da.\" What are they buying?",
+          "options": ["a table (der Tisch)", "a bag (die Tasche)", "a book (das Buch)"],
+          "answer": 0,
+          "why": "Den goes with a der word that somebody takes or buys."
+        }
+      ],
+      "culture": "Sizes in Germany are not the same as in Britain or America. A British women's shoe size 6 is about a 39, and a British dress size 10 is about a 38, but brands differ. So don't panic when somebody offers you a 40, and try it on first: die Umkleidekabine is the changing room."
+    },
+    {
+      "slug": "a-red-jacket",
+      "title": "A red jacket: colours and endings",
+      "goal": "Describe clothes and other things with colours.",
+      "description": "Learn German colours and the endings they need: ein roter Mantel, eine rote Jacke, ein rotes Hemd. A clear table, a memory trick and practice with audio.",
+      "intro": "Die Jacke ist rot. That was easy, because words like rot don't change after ist. But if you want to talk about a red jacket, the word stands before the noun, and there it needs an ending.",
+      "sentence": {
+        "text": "Ich suche einen blauen Mantel und eine rote Jacke.",
+        "translation": "I'm looking for a blue coat and a red jacket.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "suche", "means": "am looking for", "note": "One word in German, without \"for\"." },
+          { "t": "einen", "means": "a" },
+          { "t": "blauen", "means": "blue", "note": "Mantel is a der word and the thing you look for: einen and blauen.", "grammar": true },
+          { "t": "Mantel", "means": "coat" },
+          { "t": "und", "means": "and" },
+          { "t": "eine", "means": "a" },
+          { "t": "rote", "means": "red", "note": "The ending -e, because of die Jacke.", "grammar": true },
+          { "t": "Jacke.", "means": "jacket" }
+        ]
+      },
+      "words": ["rot", "das-hemd", "der-mantel", "huebsch", "blau", "schwarz", "weiss", "gelb", "der-pullover"],
+      "grammar": {
+        "title": "ein roter, eine rote, ein rotes",
+        "body": [
+          "After ist and sind, a colour never gets an ending: Der Mantel ist rot. Die Schuhe sind rot. Before a noun, it does.",
+          "Ein looks the same for der and das words, so the colour shows the group: ein roter Mantel, ein rotes Hemd. With a die word it is eine rote Jacke. Other describing words work the same way: ein kleines Kind, eine schöne Stadt.",
+          "When you have, want or buy it, only the der word changes: einen roten Mantel. Kein and mein work like ein: Ich habe keinen roten Mantel.",
+          "For several things without another word in front, use -e: rote Schuhe. After keine or meine, it is -en: meine roten Schuhe. What happens after der, die, das is for later."
+        ],
+        "pattern": "ein -er / eine -e / ein -es / einen -en + noun",
+        "table": {
+          "head": ["Group", "That's ...", "I'm buying ..."],
+          "rows": [
+            ["der Mantel", "ein roter Mantel", "einen roten Mantel"],
+            ["die Jacke", "eine rote Jacke", "eine rote Jacke"],
+            ["das Hemd", "ein rotes Hemd", "ein rotes Hemd"],
+            ["die Schuhe (plural)", "rote Schuhe", "rote Schuhe"]
+          ]
+        },
+        "examples": [
+          { "text": "Das ist ein hübsches Kleid.", "translation": "That's a pretty dress." },
+          { "text": "Sie hat einen gelben Pullover.", "translation": "She has a yellow jumper." },
+          { "text": "Ich kaufe weiße Blumen.", "translation": "I'm buying white flowers." }
+        ],
+        "tip": "Look for the letters of der, die, das, den at the end: der, roter. die, rote. das, rotes. den, roten.",
+        "check": {
+          "q": "How do you say \"a black cat\"? It is die Katze.",
+          "options": ["ein schwarzer Katze", "eine schwarze Katze", "eine schwarz Katze"],
+          "answer": 1,
+          "why": "A die word takes eine, and the colour ends in -e."
+        }
+      },
+      "fill": [
+        { "text": "Das ist ein __ Hemd.", "translation": "That's a white shirt.", "options": ["weiß", "weißer", "weißes"], "answer": 2, "why": "Hemd is a das word. The -s of das moves to the end of the colour." },
+        {
+          "text": "Ich suche einen __ Pullover.",
+          "translation": "I'm looking for a blue jumper.",
+          "options": ["blauer", "blauen", "blaue"],
+          "answer": 1,
+          "why": "The jumper is what you look for. Einen and blauen both end in -en."
+        },
+        { "text": "Die Schuhe sind __.", "translation": "The shoes are black.", "options": ["schwarz", "schwarze", "schwarzen"], "answer": 0, "why": "After sind, the colour has no ending." }
+      ],
+      "build": [
+        { "en": "She has a red coat and yellow shoes.", "tiles": ["Sie hat", "einen", "roten", "Mantel", "und", "gelbe", "Schuhe."] },
+        { "en": "That's a pretty dress, but it's too small.", "tiles": ["Das", "ist", "ein hübsches", "Kleid,", "aber", "es ist", "zu klein."] },
+        { "en": "Do you have this shirt in blue? (polite)", "tiles": ["Haben", "Sie", "dieses", "Hemd", "in", "Blau?"] }
+      ],
+      "grow": [
+        { "text": "Ich suche einen Mantel.", "translation": "I'm looking for a coat.", "note": "Der Mantel becomes einen Mantel." },
+        { "text": "Ich suche einen schwarzen Mantel.", "translation": "I'm looking for a black coat.", "note": "The colour stands before the noun and copies the -en." },
+        { "text": "Ich suche einen schwarzen Mantel und ein weißes Hemd.", "translation": "I'm looking for a black coat and a white shirt.", "note": "Hemd is a das word, so weißes." },
+        {
+          "text": "Ich suche einen schwarzen Mantel und ein weißes Hemd. Haben Sie auch rote Schuhe?",
+          "translation": "I'm looking for a black coat and a white shirt. Do you have red shoes too?",
+          "note": "A plural without another word in front: rote."
+        }
+      ],
+      "mistakes": [
+        { "en": "I have a red bag.", "wrong": "Ich habe eine rot Tasche.", "right": "Ich habe eine rote Tasche.", "why": "Before a noun, the colour needs an ending." },
+        { "en": "The flowers are red.", "wrong": "Die Blumen sind rote.", "right": "Die Blumen sind rot.", "why": "After sind, there is no ending, not even for several things." }
+      ],
+      "dialogue": {
+        "scene": "Paul shows Aylin his clothes for a party.",
+        "lines": [
+          { "who": "Paul", "text": "Aylin, ist dieser Pullover hübsch?", "translation": "Aylin, is this jumper pretty?" },
+          { "who": "Aylin", "text": "Er ist gelb. Sehr gelb!", "translation": "It's yellow. Very yellow!" },
+          { "who": "Paul", "text": "Magst du kein Gelb?", "translation": "Don't you like yellow?" },
+          { "who": "Aylin", "text": "Doch. Aber du hast auch eine gelbe Hose.", "translation": "Yes, I do. But you have yellow trousers too." },
+          { "who": "Paul", "text": "Ja, und gelbe Schuhe!", "translation": "Yes, and yellow shoes!" },
+          { "who": "Aylin", "text": "Paul, du bist eine große Banane.", "translation": "Paul, you're a big banana." },
+          { "who": "Paul", "text": "Gut, ich nehme einen blauen Pullover.", "translation": "All right, I'll take a blue jumper." },
+          { "who": "Aylin", "text": "Und eine schwarze Hose. Bitte!", "translation": "And black trousers. Please!" }
+        ],
+        "check": {
+          "q": "What is wrong with Paul's clothes?",
+          "options": ["They are all yellow", "They are too small", "They are all old"],
+          "answer": 0,
+          "why": "Jumper, trousers and shoes are all gelb, so he looks like a banana."
+        }
+      },
+      "test": [
+        { "q": "Das Auto: which one is right?", "options": ["ein blauer Auto", "ein blaue Auto", "ein blaues Auto"], "answer": 2, "why": "Das Auto gives ein blaues Auto, with the -s of das." },
+        {
+          "q": "Why does weiß have no ending in \"Mein Hemd ist weiß\"?",
+          "options": ["Hemd is a das word", "It comes after ist", "White never takes an ending"],
+          "answer": 1,
+          "why": "After ist and sind, describing words stay as they are."
+        }
+      ],
+      "culture": "Colours have a second life in German. Somebody who is blau isn't sad but drunk. And if you ride a bus without a ticket, you fahren schwarz, \"ride black\". You may see the word Schwarzfahren on signs, next to the fine."
+    },
+    {
+      "slug": "prices",
+      "title": "Prices and big numbers",
+      "goal": "Ask for prices, understand them and say when something costs too much.",
+      "description": "Ask for prices in German, understand the answer and say it's too expensive. Learn to read €2.50, big numbers and years aloud. With audio and a short story.",
+      "intro": "Prices come fast at the checkout. This lesson trains your ear for them. You also learn numbers up to the thousands, which you need for rents, bikes and years.",
+      "sentence": {
+        "text": "Der Mantel kostet zweihundertfünfzig Euro, das ist zu teuer.",
+        "translation": "The coat costs two hundred and fifty euros, that's too expensive.",
+        "parts": [
+          { "t": "Der", "means": "the" },
+          { "t": "Mantel", "means": "coat" },
+          { "t": "kostet", "means": "costs", "note": "One thing kostet, several things kosten.", "grammar": true },
+          { "t": "zweihundertfünfzig", "means": "two hundred and fifty", "note": "One long word, without \"and\".", "grammar": true },
+          { "t": "Euro,", "means": "euros", "note": "No -s after a number.", "grammar": true },
+          { "t": "das", "means": "that" },
+          { "t": "ist", "means": "is" },
+          { "t": "zu", "means": "too" },
+          { "t": "teuer.", "means": "expensive" }
+        ]
+      },
+      "words": ["das-geld", "teuer", "was-kostet-das", "die-kasse", "billig", "der-euro", "tausend", "guenstig", "das-angebot"],
+      "grammar": {
+        "title": "Was kostet das? Prices, thousands and years",
+        "body": [
+          "For one thing, ask Was kostet das? For several, the verb is kosten: Was kosten die Schuhe? If it is more than you want to pay, say Das ist zu teuer.",
+          "Germans write 2,50 € with a comma and say zwei Euro fünfzig. After a number, Euro stays Euro: zehn Euro.",
+          "Big numbers are one long word: zweihundertfünfzig, dreitausend. The dot and the comma swap jobs. 1.500 is fifteen hundred, not one and a half.",
+          "Years from 1100 to 1999 are counted in hundreds: 1990 is neunzehnhundertneunzig. From 2000 on, say zweitausend: 2026 is zweitausendsechsundzwanzig. Standard German has no \"in\" before a year. Say just the number, or im Jahr 2026."
+        ],
+        "pattern": "number + Euro + number: zwei Euro fünfzig",
+        "table": {
+          "head": ["You see", "You say"],
+          "rows": [
+            ["0,99 €", "neunundneunzig Cent"],
+            ["2,50 €", "zwei Euro fünfzig"],
+            ["19,90 €", "neunzehn Euro neunzig"],
+            ["250 €", "zweihundertfünfzig Euro"],
+            ["3.000 €", "dreitausend Euro"],
+            ["1990 (year)", "neunzehnhundertneunzig"],
+            ["2026 (year)", "zweitausendsechsundzwanzig"]
+          ]
+        },
+        "examples": [
+          { "text": "Was kostet ein Kilo Äpfel?", "translation": "How much is a kilo of apples?" },
+          { "text": "Das kostet drei Euro zwanzig.", "translation": "That's three euros twenty." },
+          { "text": "Dieses Angebot ist sehr günstig.", "translation": "This offer is very good value." }
+        ],
+        "tip": "Billig can sound like bad quality. If you are happy about a good price, say günstig.",
+        "check": { "q": "The price tag says 4,80 €. How do you say it?", "options": ["vier Euro achtzig", "vier achtzig Euro", "achtundvierzig Euro"], "answer": 0, "why": "First the euros, then the word Euro, then the cents." }
+      },
+      "fill": [
+        { "text": "Was __ die Schuhe?", "translation": "How much are the shoes?", "options": ["kostet", "kostest", "kosten"], "answer": 2, "why": "Shoes are several things, so the verb ends in -en." },
+        { "text": "Das kostet zwei Euro __.", "translation": "That's two euros fifty.", "options": ["fünfzehn", "fünfzig", "fünfhundert"], "answer": 1, "why": "Fünfzig is 50. Fünfzehn is 15." },
+        {
+          "text": "Zehn Euro für diesen Mantel? Das ist __!",
+          "translation": "Ten euros for this coat? That's good value!",
+          "options": ["günstig", "teuer", "müde"],
+          "answer": 0,
+          "why": "Günstig means that the price is good for what you get."
+        }
+      ],
+      "build": [
+        { "en": "How much is this jacket? Twenty euros fifty.", "tiles": ["Was", "kostet", "diese", "Jacke?", "Zwanzig", "Euro", "fünfzig."] },
+        { "en": "This shirt costs a thousand euros! That's too expensive.", "tiles": ["Dieses Hemd", "kostet", "tausend", "Euro!", "Das ist", "zu teuer."] },
+        { "en": "Where is the checkout? I'd like to pay.", "tiles": ["Wo", "ist", "die Kasse?", "Ich", "möchte", "bezahlen."] }
+      ],
+      "grow": [
+        { "text": "Was kostet das?", "translation": "How much is that?", "note": "Works for everything you can point at." },
+        { "text": "Was kostet diese Tasche?", "translation": "How much is this bag?", "note": "Now you name the thing." },
+        { "text": "Was kostet diese Tasche? Hundert Euro?", "translation": "How much is this bag? A hundred euros?", "note": "Hundert needs no ein in front of it." },
+        {
+          "text": "Was kostet diese Tasche? Hundert Euro? Das ist zu teuer, ich habe nur fünfzig.",
+          "translation": "How much is this bag? A hundred euros? That's too expensive, I only have fifty.",
+          "note": "Fünfzig can stand alone, because Euro is clear."
+        }
+      ],
+      "mistakes": [
+        { "en": "How much is that?", "wrong": "Wie viel ist das kostet?", "right": "Was kostet das?", "why": "Kosten is the only verb you need, and it comes second." },
+        { "en": "How much are the apples?", "wrong": "Was kostet die Äpfel?", "right": "Was kosten die Äpfel?", "why": "Several apples, so the verb takes -en." }
+      ],
+      "dialogue": {
+        "scene": "Mia is at a flea market in Leipzig.",
+        "lines": [
+          { "who": "Mia", "text": "Guten Tag! Was kostet dieses Bild?", "translation": "Hello! How much is this picture?" },
+          { "who": "Seller", "text": "Achtzig Euro.", "translation": "Eighty euros." },
+          { "who": "Mia", "text": "Achtzig? Das ist zu teuer!", "translation": "Eighty? That's too expensive!" },
+          { "who": "Seller", "text": "Gut, fünfzig. Das ist ein Angebot!", "translation": "All right, fifty. That's an offer!" },
+          { "who": "Mia", "text": "Ich habe nur zwanzig.", "translation": "I only have twenty." },
+          { "who": "Seller", "text": "Zwanzig? Dieses Bild ist sehr alt!", "translation": "Twenty? This picture is very old!" },
+          { "who": "Mia", "text": "Nein. Hier ist mein Name, und das Jahr ist zweitausendzwanzig.", "translation": "No. Here's my name, and the year is 2020." },
+          { "who": "Seller", "text": "Oh. Zwanzig Euro, bitte!", "translation": "Oh. Twenty euros, please!" }
+        ],
+        "check": {
+          "q": "How does Mia know that the picture isn't old?",
+          "options": ["The seller tells her", "She painted it herself", "It's too cheap"],
+          "answer": 1,
+          "why": "Mia finds her own name on it, next to the year 2020."
+        }
+      },
+      "story": {
+        "title": "The cheap coat",
+        "lines": [
+          { "text": "Lukas braucht einen neuen Mantel.", "translation": "Lukas needs a new coat." },
+          { "text": "Er hat nicht viel Geld, nur zweihundert Euro.", "translation": "He doesn't have much money, only two hundred euros." },
+          { "text": "Ein schwarzer Mantel kostet dreihundert Euro. Das ist zu teuer.", "translation": "A black coat costs three hundred euros. That's too expensive." },
+          { "text": "Ein blauer Mantel kostet nur fünfzig Euro. Das ist ein Angebot!", "translation": "A blue coat costs only fifty euros. That's an offer!" },
+          { "text": "Lukas probiert ihn an, sucht die Kasse und bezahlt.", "translation": "Lukas tries it on, looks for the checkout and pays." },
+          { "text": "Zu Hause ruft er: \"Nele, das ist mein neuer Mantel!\"", "translation": "At home he calls: \"Nele, this is my new coat!\"" },
+          { "text": "Nele sagt: \"Hübsch! Aber Lukas, das ist ein Mantel für Frauen.\"", "translation": "Nele says: \"Pretty! But Lukas, that's a women's coat.\"" }
+        ],
+        "check": { "q": "What didn't Lukas notice?", "options": ["The coat costs too much", "The coat is black", "The coat is made for women"], "answer": 2, "why": "Nele says: das ist ein Mantel für Frauen." }
+      },
+      "test": [
+        {
+          "q": "A sign says 1.200 €. How much is it?",
+          "options": ["one euro twenty", "one thousand two hundred euros", "twelve euros"],
+          "answer": 1,
+          "why": "The dot marks the thousands in German. One euro twenty would be 1,20 €."
+        },
+        { "q": "You are ready to pay. What do you ask?", "options": ["Was kostet die Kasse?", "Welche Kasse ist das?", "Wo ist die Kasse?"], "answer": 2, "why": "Die Kasse is the checkout, and wo asks for the place." }
+      ],
+      "culture": "Most shops in Germany are closed on Sundays, so do your big shopping by Saturday. Bakeries, petrol stations and shops at big stations are often open. Keep some cash with you as well, because small cafés and stalls may not take cards."
+    }
+  ]
+}

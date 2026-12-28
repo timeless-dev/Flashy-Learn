@@ -1,10 +1,10 @@
 import "server-only";
-import de from "../../../content/de/lessons.json";
 import { getCardsByKeys } from "../content";
 import { readableLesson } from "../content/readings";
 import { plainReading } from "../japanese";
 import type { Card } from "../types";
 import { CHINESE } from "./chinese";
+import { GERMAN } from "./german";
 import { JAPANESE } from "./japanese";
 import { KOREAN } from "./korean";
 import { SPANISH } from "./spanish";
@@ -13,11 +13,11 @@ import type { Lesson, Unit } from "./types";
 
 // Lessons are read from the repo, not from Supabase: only their words come from there.
 // The pronunciation is added to the words in their explanations here.
-/** Courses that are divided into units, by docs/lesson-standard.md. The other languages have one list of lessons. */
-const UNITS: Record<string, Unit[]> = { ko: KOREAN, ja: JAPANESE, zh: CHINESE, es: SPANISH };
+/** Every course is divided into units, by docs/lesson-standard.md. */
+const UNITS: Record<string, Unit[]> = { ko: KOREAN, ja: JAPANESE, zh: CHINESE, es: SPANISH, de: GERMAN };
 
 const LESSONS: Record<string, Lesson[]> = Object.fromEntries(
-  Object.entries({ ...Object.fromEntries(Object.entries(UNITS).map(([lang, units]) => [lang, units.flatMap((u) => u.lessons)])), de } as Record<string, Lesson[]>).map(([lang, lessons]) => [lang, lessons.map((l) => readableLesson(l, lang))]),
+  Object.entries(UNITS).map(([lang, units]) => [lang, units.flatMap((u) => u.lessons).map((l) => readableLesson(l, lang))]),
 );
 
 export const getLessons = (lang: string): Lesson[] => LESSONS[lang] ?? [];

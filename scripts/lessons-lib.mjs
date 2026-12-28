@@ -5,12 +5,13 @@ import { join } from "node:path";
 import { markPinyin, splitPinyin } from "../src/lib/chinese.ts";
 import { decompose, joinLetters } from "../src/lib/hangul.ts";
 import { isKanaText, kanaText, plainText } from "../src/lib/ruby.ts";
+import { heardGerman } from "../src/lib/german.ts";
 import { heardSpanish } from "../src/lib/spanish.ts";
 
 const ROMAN = new Set(["ko", "ja", "zh"]);
 const SCRIPT = { ko: /\p{Script=Hangul}/u, ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u, zh: /\p{Script=Han}/u };
 /** How many lessons a language has. Languages with units follow docs/lesson-standard.md. */
-export const LESSON_COUNT = { ko: 100, ja: 100, zh: 100, es: 100 };
+export const LESSON_COUNT = { ko: 100, ja: 100, zh: 100, es: 100, de: 100 };
 const SHORT_COURSE = 10;
 export const UNIT_SIZE = 5;
 
@@ -99,6 +100,17 @@ export function spanishProblems(text) {
   return out;
 }
 
+/** What is wrong with a sentence in German: no sign at its end, a small letter at its start, or a dash. */
+export function germanProblems(text) {
+  const out = [];
+  if (!/[.?!…]["”)]?$/.test(text.trim())) out.push("needs a full stop or another sign at the end");
+  if (/^[a-zäöü]/.test(text.trim())) out.push("starts with a small letter");
+  if (/[—–]/.test(text)) out.push("has a dash");
+  return out;
+}
+
+const SENTENCE_PROBLEMS = { es: spanishProblems, de: germanProblems };
+
 const HAN = /\p{Script=Han}/u;
 /** The fields of a lesson that hold Japanese with readings. All others are English texts, and the site adds the readings there. */
 const WITH_READINGS = new Set(["text", "t", "tiles", "also", "wrong", "right", "table"]);
@@ -160,7 +172,7 @@ export function lessonProblems(lang, lessons, cards) {
         if (SCRIPT[lang] && !SCRIPT[lang].test(s.text)) e(`${where}: text is not in the language's script`);
         if (lang !== "ko") read(s.text, where);
         // Examples can be single words.
-        if (lang === "es" && !where.startsWith("grammar example")) for (const p of spanishProblems(s.text)) e(`${where}: ${p}`);
+        if (SENTENCE_PROBLEMS[lang] && !where.startsWith("grammar example")) for (const p of SENTENCE_PROBLEMS[lang](s.text)) e(`${where}: ${p}`);
       } else if (ROMAN.has(lang)) {
         if (!s.roman?.trim()) e(`${where}: needs roman`);
         else if (SCRIPT[lang].test(s.roman)) e(`${where}: roman is not in Latin letters`);
@@ -247,6 +259,11 @@ export function lessonProblems(lang, lessons, cards) {
         if (l.sounds?.some((s) => !/^[a-záéíóúüñ]{2,7}$/.test(s))) e("sounds are single words of 2 to 7 letters");
         const heard = (l.sounds ?? []).map(heardSpanish);
         if (new Set(heard).size !== heard.length) e("two sounds can't be told apart, at least in Latin America");
+      }
+      if (lang === "de") {
+        if (l.sounds?.some((s) => !/^[A-ZÄÖÜa-zäöüß][a-zäöüß]{1,6}$/.test(s))) e("sounds are single words of 2 to 7 letters");
+        const heard = (l.sounds ?? []).map(heardGerman);
+        if (new Set(heard).size !== heard.length) e("two sounds can't be told apart");
       }
       if (new Set(l.sounds).size !== (l.sounds?.length ?? 0)) e("a sound is there twice");
       if (!l.build?.every((b) => b.spell)) e("a lesson about letters builds words from letters (spell)");

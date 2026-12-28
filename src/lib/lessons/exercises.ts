@@ -4,6 +4,7 @@ import type { Card } from "../types";
 import { hasHangul, joinLetters, romanizeKorean } from "../hangul.ts";
 import { kanaSound } from "../japanese.ts";
 import { isKanaText, isPinyinText, pinyinOf, plainText, romajiOf } from "../ruby.ts";
+import { germanSound, heardGerman } from "../german.ts";
 import { heardSpanish, spanishSound } from "../spanish.ts";
 import { sameAnswer, sample, shuffle } from "../utils.ts";
 import type { FillGap, Lesson, LessonQuestion, Letter, Mistake, SentenceBuild } from "./types";
@@ -83,24 +84,23 @@ export function mistakeExercise(m: Mistake, id: string): ChoiceExercise {
   return { kind: "choice", id, type: "mistake", q: m.en, options: options.map(termOption), answer: options.indexOf(m.right), why: m.why };
 }
 
-/** Of the languages in Latin letters, only Spanish has lessons with sounds. */
-const isSpanish = (block: string) => /^\p{Script=Latin}+$/u.test(block);
+const isLatin = (block: string) => /^\p{Script=Latin}+$/u.test(block);
 
-/** How a Hangul block, a piece of kana or a Spanish word sounds. */
-const soundOf = (block: string) => (hasHangul(block) ? romanizeKorean(block) : isPinyinText(block) ? pinyinOf(block) : isSpanish(block) ? spanishSound(block) : kanaSound(block));
+/** How a Hangul block, a piece of kana or a whole Spanish or German word sounds. */
+const soundOf = (block: string, lang?: string) => (hasHangul(block) ? romanizeKorean(block) : isPinyinText(block) ? pinyinOf(block) : isLatin(block) ? (lang === "de" ? germanSound : spanishSound)(block) : kanaSound(block));
 
 /** Blocks that sound the same today (애 and 에, 왜 and 웨) can't be told apart by ear. Neither can お and を. */
-const heard = (block: string) => (isSpanish(block) ? heardSpanish(block) : soundOf(block).replace(/wae|oe/g, "we").replace(/ae/g, "e"));
+const heard = (block: string, lang?: string) => (isLatin(block) ? (lang === "de" ? heardGerman : heardSpanish)(block) : soundOf(block).replace(/wae|oe/g, "we").replace(/ae/g, "e"));
 
 /** What the learner sees on a sound: pinyin for a Chinese one, the block itself for all others. */
 export const shownSound = (block: string) => (isPinyinText(block) ? pinyinOf(block) : block);
 
 /** "Which one did you hear?" A Chinese character says what it is in the list of letters. */
-export function soundRound(sounds: string[], count = 3, letters: Letter[] = []): ChoiceExercise[] {
-  const after = (block: string) => (isPinyinText(block) ? `${plainText(block)} ${pinyinOf(block)}` : (letters.find((l) => l.say && l.char === block)?.sound ?? soundOf(block)));
+export function soundRound(sounds: string[], count = 3, letters: Letter[] = [], lang?: string): ChoiceExercise[] {
+  const after = (block: string) => (isPinyinText(block) ? `${plainText(block)} ${pinyinOf(block)}` : (letters.find((l) => l.say && l.char === block)?.sound ?? soundOf(block, lang)));
   return sample(sounds, count).map((text, n) => {
     const wrong: string[] = [];
-    for (const s of shuffle(sounds)) if (wrong.length < 3 && ![text, ...wrong].some((x) => heard(x) === heard(s))) wrong.push(s);
+    for (const s of shuffle(sounds)) if (wrong.length < 3 && ![text, ...wrong].some((x) => heard(x, lang) === heard(s, lang))) wrong.push(s);
     const options = shuffle([text, ...wrong]);
     return { kind: "choice", id: `sound-${n}`, type: "sound", text, options: options.map((o) => ({ text: shownSound(o), after: after(o) })), answer: options.indexOf(text), why: isPinyinText(text) ? `You heard ${pinyinOf(text)}, as in ${plainText(text)}.` : `${text} is said “${after(text)}”.` };
   });

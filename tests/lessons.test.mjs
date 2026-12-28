@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import { joinLetters } from "../src/lib/hangul.ts";
 import { fillExercise, mistakeExercise, soundRound } from "../src/lib/lessons/exercises.ts";
 import { added, wordGroups } from "../src/lib/lessons/parts.ts";
-import { chineseProblems, chineseTexts, japaneseProblems, japaneseTexts, lessonProblems, readLessons, readUnits, spanishProblems, unitProblems } from "../scripts/lessons-lib.mjs";
+import { chineseProblems, chineseTexts, germanProblems, japaneseProblems, japaneseTexts, lessonProblems, readLessons, readUnits, spanishProblems, unitProblems } from "../scripts/lessons-lib.mjs";
 import { markPinyin, markTiles } from "../src/lib/chinese.ts";
 import { pinyinOf, plainText, romajiOf, rubyParts } from "../src/lib/ruby.ts";
 
@@ -25,7 +25,7 @@ const data = Object.fromEntries(
 const unitsOf = (lang) => readUnits(fileURLToPath(new URL(`../content/${lang}`, import.meta.url)));
 const UNITS = unitsOf("ko");
 const PINYIN = read("zh", "pinyin");
-const COURSES = { ko: "korean", ja: "japanese", zh: "chinese", es: "spanish" };
+const COURSES = { ko: "korean", ja: "japanese", zh: "chinese", es: "spanish", de: "german" };
 
 test("a full course has 100 lessons in 20 units, in the order the site imports them", () => {
   for (const [lang, file] of Object.entries(COURSES)) {
@@ -112,6 +112,25 @@ test("Spanish sentences have both signs, and words to tap say how they sound", (
   // A question mark or a capital letter doesn't make a word new.
   assert.deepEqual(added("Hoy quiero un té.", "Quiero un té.").filter((w) => w.fresh).map((w) => w.word), ["Hoy"]);
   assert.deepEqual(added("¿Quieres un té?", "Quieres un té.").filter((w) => w.fresh), []);
+});
+
+test("the ten lessons German started with are still there, and so are their checkpoints", () => {
+  const slugs = data.de.lessons.map((l) => l.slug);
+  for (const s of ["greetings-and-thanks", "introduce-yourself", "things-around-you", "yes-no-questions", "numbers-and-ordering", "family", "daily-activities", "where-are-you-from", "days-and-time", "likes-and-dislikes"]) assert.ok(slugs.includes(s), s);
+  const passed = (mode) => unitsOf("de").filter((u) => checkpointPassed(lessonResults([{ mode, total: 10, correct: 9 }]), { id: u.slug, oldCheckpoint: u.oldCheckpoint })).map((u) => u.slug);
+  assert.deepEqual(passed("checkpoint:1"), ["who-you-are"]);
+  assert.deepEqual(passed("checkpoint:2"), ["everyday-verbs"]);
+});
+
+test("German words to tap are said the German way, and sentences end with a sign", () => {
+  for (let i = 0; i < 20; i++) for (const s of soundRound(["Rad", "Rat", "Wein", "Wien", "Miete", "Mitte"], 3, [], "de")) {
+    const shown = s.options.map((o) => o.text);
+    assert.ok(!(shown.includes("Rad") && shown.includes("Rat")), "both end in a t");
+    if (s.text === "Wein") assert.equal(s.options[s.answer].after, "vighn");
+  }
+  assert.deepEqual(germanProblems("Hallo, Anna! Wie geht's?"), []);
+  assert.match(germanProblems("Mir geht es gut").join(), /full stop/);
+  assert.match(germanProblems("mir geht es gut.").join(), /small letter/);
 });
 
 test("a word spelled in pinyin and a sound to tap are said in characters", () => {

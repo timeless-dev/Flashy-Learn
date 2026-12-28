@@ -1,6 +1,6 @@
 # The lesson standard
 
-How a full course is built, so that every language teaches the same way. Korean, Japanese, Chinese and Spanish have one. `npm run content:check` enforces the
+How a full course is built, so that every language teaches the same way. Every language has one: Korean, Japanese, Chinese, Spanish and German. `npm run content:check` enforces the
 numbers on this page (`scripts/lessons-lib.mjs`).
 
 ## The idea
@@ -80,6 +80,16 @@ Spanish has the alphabet English speakers know, so it needs no readings. Lessons
 - A word that melted together (`del`, `dímelo`) stays one part of the sentence, and its note says how.
 - In a lesson about letters, `sounds` are whole words of 2 to 7 letters that sound different everywhere: not `casa` next to `caza`. `src/lib/spanish.ts` works out how a word sounds. `build` puts
   syllables or letters together.
+
+## German
+
+German has the alphabet English speakers know, too. Lessons 1.1 to 1.4 teach how the letters sound.
+
+- **Standard German from Germany**, like the cards. Say so where Austria or Switzerland differ in something a learner will meet.
+- A noun comes with `der`, `die` or `das` and a capital letter everywhere, and with its plural from 3.3 on.
+- A verb in two parts is two parts of the sentence (`rufe` … `an`), and the note of the first says that they belong together. `im` and `zum` are one part.
+- Before the first past tense in unit 11, dialogues stay in the present.
+- In a lesson about letters, `sounds` are whole words of 2 to 7 letters that are loud at the start and sound different: not `Rad` next to `Rat`. `src/lib/german.ts` works out how a word sounds.
 
 ## Rules for writing
 

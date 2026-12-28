@@ -1,0 +1,529 @@
+{
+  "slug": "places-and-time",
+  "title": "Places and time",
+  "goal": "Count, tell the time, name the day and find your way in town.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "numbers-and-age",
+      "title": "Numbers and how old you are",
+      "goal": "Count to a hundred, and ask and say how old somebody is.",
+      "description": "Count to 100 in German and find out why 21 is \"one and twenty\". Learn the numbers in one clear table, then ask Wie alt bist du? and give your own age.",
+      "intro": "You can count a little already, and the rest up to a hundred follows from a few building blocks. There is one surprise on the way: from 21 on, German says the small number first. Then you can say how old you are.",
+      "sentence": {
+        "text": "Mein Bruder ist einundzwanzig Jahre alt.",
+        "translation": "My brother is twenty-one years old.",
+        "parts": [
+          { "t": "Mein", "means": "my" },
+          { "t": "Bruder", "means": "brother" },
+          { "t": "ist", "means": "is" },
+          { "t": "einundzwanzig", "means": "twenty-one", "note": "Word for word \"one and twenty\". The small number comes first, and it is all one word.", "grammar": true },
+          { "t": "Jahre", "means": "years", "note": "One Jahr, two Jahre." },
+          { "t": "alt.", "means": "old" }
+        ]
+      },
+      "words": ["vier", "zehn", "das-jahr", "alt", "fuenf", "sechs", "sieben", "neun", "hundert", "wie-alt-bist-du"],
+      "grammar": {
+        "title": "Small number first: ein-und-zwanzig",
+        "body": [
+          "From one to twelve, every number has its own word. From 13 to 19, zehn stands at the end: vierzehn, neunzehn. Two of them get shorter: sechzehn and siebzehn, not \"sechszehn\" and \"siebenzehn\".",
+          "The tens end in -zig: vierzig, fünfzig. Only dreißig has an ß. Zwanzig, sechzig and siebzig also look a little different from what you would expect.",
+          "From 21 on, the small number comes first, then und, then the tens: vierunddreißig is \"four and thirty\", so 34. You write it as one word. In these numbers, eins loses its s: einundzwanzig.",
+          "For your age, use ich bin, the number and Jahre alt: Ich bin dreißig Jahre alt. Often the number is enough: Ich bin dreißig."
+        ],
+        "pattern": "small number + und + tens; ich bin + number + (Jahre alt)",
+        "table": {
+          "head": ["1 to 10", "11 to 20", "21 to 30", "10 to 100"],
+          "rows": [
+            ["eins", "elf", "einundzwanzig", "zehn"],
+            ["zwei", "zwölf", "zweiundzwanzig", "zwanzig"],
+            ["drei", "dreizehn", "dreiundzwanzig", "dreißig"],
+            ["vier", "vierzehn", "vierundzwanzig", "vierzig"],
+            ["fünf", "fünfzehn", "fünfundzwanzig", "fünfzig"],
+            ["sechs", "sechzehn", "sechsundzwanzig", "sechzig"],
+            ["sieben", "siebzehn", "siebenundzwanzig", "siebzig"],
+            ["acht", "achtzehn", "achtundzwanzig", "achtzig"],
+            ["neun", "neunzehn", "neunundzwanzig", "neunzig"],
+            ["zehn", "zwanzig", "dreißig", "hundert"]
+          ]
+        },
+        "examples": [
+          { "text": "Ich bin dreißig Jahre alt.", "translation": "I'm thirty years old." },
+          { "text": "Wie alt sind Sie?", "translation": "How old are you? (polite)" },
+          { "text": "Das Haus ist hundert Jahre alt.", "translation": "The house is a hundred years old." }
+        ],
+        "tip": "When you write down a number that you hear, wait for the end. In siebenundvierzig you hear the seven first, but it is 47.",
+        "check": { "q": "Which number is fünfunddreißig?", "options": ["53", "35", "15"], "answer": 1, "why": "Fünf comes first, but it is the small number: five and thirty, 35." }
+      },
+      "fill": [
+        { "text": "Wie alt __ du?", "translation": "How old are you? (to a friend)", "options": ["hast", "ist", "bist"], "answer": 2, "why": "German uses sein for age, like English: du bist." },
+        { "text": "Lena ist zwanzig __ alt.", "translation": "Lena is twenty years old.", "options": ["Jahre", "Jahr", "Jahren"], "answer": 0, "why": "Twenty is more than one, so you need the plural: Jahre." },
+        {
+          "text": "Meine Mutter ist __.",
+          "translation": "My mother is 54.",
+          "options": ["fünfundvierzig", "vierundfünfzig", "fünfzigvier"],
+          "answer": 1,
+          "why": "The small number first: vier und fünfzig. Fünfundvierzig is 45."
+        }
+      ],
+      "build": [
+        { "en": "My sister is twenty years old.", "tiles": ["Meine", "Schwester", "ist", "zwanzig", "Jahre", "alt."] },
+        { "en": "How old are you, and how old is your brother? (to a friend)", "tiles": ["Wie alt", "bist", "du", "und", "wie alt ist", "dein", "Bruder?"] },
+        { "en": "My dog is ten and my cat is seven.", "tiles": ["Mein Hund", "ist", "zehn", "und", "meine Katze", "ist sieben."] }
+      ],
+      "grow": [
+        { "text": "Ich bin vierzig.", "translation": "I'm forty.", "note": "The short way to give your age." },
+        { "text": "Ich bin vierzig Jahre alt.", "translation": "I'm forty years old.", "note": "The full way. Jahre is the plural of Jahr." },
+        { "text": "Ich bin vierundvierzig Jahre alt.", "translation": "I'm forty-four years old.", "note": "The small number and und go in front of the tens." },
+        { "text": "Ich bin vierundvierzig Jahre alt und meine Katze ist sechs.", "translation": "I'm forty-four years old and my cat is six.", "note": "For the cat, the number is enough." }
+      ],
+      "mistakes": [
+        { "en": "I'm twenty-five.", "wrong": "Ich bin zwanzigfünf.", "right": "Ich bin fünfundzwanzig.", "why": "The small number comes first, with und after it." },
+        { "en": "Mia is sixteen.", "wrong": "Mia ist sechszehn.", "right": "Mia ist sechzehn.", "why": "Sechs loses its s in 16 and in 60: sechzehn, sechzig." }
+      ],
+      "dialogue": {
+        "scene": "Lukas is at Nele's flat for the first time.",
+        "lines": [
+          { "who": "Lukas", "text": "Wie alt bist du, Nele?", "translation": "How old are you, Nele?" },
+          { "who": "Nele", "text": "Ich bin einunddreißig. Und du?", "translation": "I'm thirty-one. And you?" },
+          { "who": "Lukas", "text": "Ich bin neunundzwanzig. Und wie alt ist deine Katze?", "translation": "I'm twenty-nine. And how old is your cat?" },
+          { "who": "Nele", "text": "Sie ist vierzehn.", "translation": "She's fourteen." },
+          { "who": "Lukas", "text": "Vierzehn Jahre! Ist das alt?", "translation": "Fourteen years! Is that old?" },
+          { "who": "Nele", "text": "Ja, sehr. Aber sie spielt noch gern Fußball!", "translation": "Yes, very. But she still likes playing soccer!" }
+        ],
+        "check": { "q": "How old is Lukas?", "options": ["31", "92", "29"], "answer": 2, "why": "Neunundzwanzig is nine and twenty: 29. Nele is 31." }
+      },
+      "test": [
+        { "q": "Somebody tells you the number \"siebenundsechzig\". What do you write?", "options": ["76", "67", "60", "16"], "answer": 1, "why": "Sieben is the small number, sechzig is 60: 67." },
+        {
+          "q": "A friend asks: \"Wie alt bist du?\" What do you answer?",
+          "options": ["Ich bin zwanzig.", "Ich habe zwanzig.", "Ich bin zwanzig alt."],
+          "answer": 0,
+          "why": "Ich bin and the number is enough. If you add alt, you need Jahre as well: Ich bin zwanzig Jahre alt."
+        }
+      ],
+      "culture": "On the phone, zwei and drei are easy to mix up. That's why many people say zwo instead of zwei when they give a number. You don't have to say it yourself, but it helps to know it."
+    },
+    {
+      "slug": "tell-the-time",
+      "title": "Tell the time: halb drei is 2:30",
+      "goal": "Ask and say what time it is, and when something starts.",
+      "description": "Ask Wie spät ist es? and tell the time in German. Learn why halb drei means 2:30 and not 3:30, plus Viertel nach, Viertel vor and um, with audio.",
+      "intro": "If you get one thing right about German time, let it be halb. English speakers miss trains because of this word. The rest is easy: two small words for \"past\" and \"to\", and one for \"at\".",
+      "sentence": {
+        "text": "Es ist halb drei und der Zug kommt um Viertel vor vier.",
+        "translation": "It's half past two and the train is coming at a quarter to four.",
+        "parts": [
+          { "t": "Es", "means": "it" },
+          { "t": "ist", "means": "is" },
+          { "t": "halb", "means": "half", "note": "Half an hour before the number that follows.", "grammar": true },
+          { "t": "drei", "means": "three", "note": "Halb drei is 2:30." },
+          { "t": "und", "means": "and" },
+          { "t": "der", "means": "the" },
+          { "t": "Zug", "means": "train" },
+          { "t": "kommt", "means": "is coming" },
+          { "t": "um", "means": "at", "note": "For clock times.", "grammar": true },
+          { "t": "Viertel", "means": "a quarter", "note": "No word for \"a\"." },
+          { "t": "vor", "means": "to", "note": "Word for word \"before\".", "grammar": true },
+          { "t": "vier.", "means": "four" }
+        ]
+      },
+      "words": ["halb", "das-viertel", "wie-spaet-ist-es", "elf", "zwoelf", "die-minute", "spaet", "frueh"],
+      "grammar": {
+        "title": "halb, Viertel, nach and vor",
+        "body": [
+          "For full hours, say es ist, the number and Uhr: Es ist drei Uhr. One o'clock is ein Uhr. Without Uhr it is eins: Es ist eins.",
+          "Halb drei is 2:30, not 3:30. English looks back to the hour that is over, and German looks ahead to the next one. At halb drei, the third hour is half over.",
+          "Nach is \"past\" and vor is \"to\": zehn nach drei is 3:10, zehn vor drei is 2:50. With a quarter it is Viertel nach drei and Viertel vor drei. In the east and in parts of the south, many people say viertel drei for 2:15. Ask again if you aren't sure.",
+          "\"At\" is um: um drei Uhr, um halb drei. \"From\" and \"to\" are von and bis: von neun bis elf."
+        ],
+        "pattern": "Es ist + halb + next hour; minutes / Viertel + nach / vor + hour",
+        "table": {
+          "head": ["Clock", "You say", "How to think of it"],
+          "rows": [
+            ["3:00", "drei Uhr", "three o'clock"],
+            ["3:10", "zehn nach drei", "ten past three"],
+            ["3:15", "Viertel nach drei", "a quarter past three"],
+            ["3:25", "fünf vor halb vier", "five minutes to 3:30"],
+            ["3:30", "halb vier", "halfway to four"],
+            ["3:45", "Viertel vor vier", "a quarter to four"],
+            ["3:55", "fünf vor vier", "five to four"]
+          ]
+        },
+        "examples": [
+          { "text": "Es ist Viertel nach elf.", "translation": "It's a quarter past eleven." },
+          { "text": "Kommst du um halb zehn?", "translation": "Are you coming at half past nine? (to a friend)" },
+          { "text": "Ich schlafe von elf bis sieben.", "translation": "I sleep from eleven to seven." }
+        ],
+        "tip": "When you hear halb, take the number and go back thirty minutes.",
+        "check": { "q": "A friend says: \"Ich komme um halb zwölf.\" When is that?", "options": ["At 12:30", "At 11:30", "At 11:45"], "answer": 1, "why": "Halb looks ahead to the next hour: halfway to twelve is 11:30." }
+      },
+      "fill": [
+        { "text": "Es ist __ fünf.", "translation": "It's 4:30.", "options": ["nach", "vor", "halb"], "answer": 2, "why": "4:30 is halfway to five: halb fünf." },
+        { "text": "Der Zug kommt __ zehn Uhr.", "translation": "The train is coming at ten o'clock.", "options": ["um", "am", "im"], "answer": 0, "why": "Clock times go with um." },
+        { "text": "Es ist zwanzig __ drei.", "translation": "It's 2:40.", "options": ["nach", "vor", "um"], "answer": 1, "why": "There are twenty minutes left before three, so it is vor." }
+      ],
+      "build": [
+        { "en": "It's a quarter past eleven.", "tiles": ["Es", "ist", "Viertel", "nach", "elf."] },
+        { "en": "Are you coming at half past nine? (to a friend)", "tiles": ["Kommst", "du", "um", "halb", "zehn?"] },
+        { "en": "It's five to twelve and the children are still asleep.", "tiles": ["Es ist", "fünf", "vor", "zwölf", "und", "die Kinder", "schlafen noch."] }
+      ],
+      "grow": [
+        { "text": "Es ist drei Uhr.", "translation": "It's three o'clock.", "note": "A full hour." },
+        { "text": "Es ist halb drei.", "translation": "It's half past two.", "note": "Halb takes you half an hour back. There is no Uhr after it." },
+        { "text": "Es ist fünf nach halb drei.", "translation": "It's twenty-five to three.", "note": "Around the half hour, Germans count from halb: five minutes after 2:30." },
+        { "text": "Es ist fünf nach halb drei und der Zug kommt um drei.", "translation": "It's twenty-five to three and the train is coming at three.", "note": "Um tells you when something happens." }
+      ],
+      "mistakes": [
+        { "en": "It's half past two.", "wrong": "Es ist halb zwei.", "right": "Es ist halb drei.", "why": "Halb zwei is a real time, but it is 1:30. Name the hour that is coming." },
+        { "en": "What time is it?", "wrong": "Was Zeit ist es?", "right": "Wie spät ist es?", "why": "German asks how late it is. You can also say Wie viel Uhr ist es?" }
+      ],
+      "dialogue": {
+        "scene": "Jonas is at the station. Sofia, who is new in Germany, answers her phone.",
+        "lines": [
+          { "who": "Jonas", "text": "Hallo Sofia! Wo bist du?", "translation": "Hi Sofia! Where are you?" },
+          { "who": "Sofia", "text": "Ich trinke gerade Kaffee. Warum?", "translation": "I'm having a coffee. Why?" },
+          { "who": "Jonas", "text": "Der Zug kommt um halb zwölf!", "translation": "The train is coming at half past eleven!" },
+          { "who": "Sofia", "text": "Ja, und es ist zwanzig nach elf. Das ist noch früh.", "translation": "Yes, and it's twenty past eleven. That's still early." },
+          { "who": "Jonas", "text": "Nein, das ist spät! Du hast noch zehn Minuten!", "translation": "No, that's late! You have ten minutes left!" },
+          { "who": "Sofia", "text": "Oh nein, halb zwölf! Ich laufe!", "translation": "Oh no, halb zwölf! I'm running!" }
+        ],
+        "check": { "q": "What time did Sofia have in mind?", "options": ["12:30", "11:20", "11:30"], "answer": 0, "why": "She heard halb zwölf and thought of half past twelve. But halb zwölf is 11:30." }
+      },
+      "test": [
+        {
+          "q": "Which one is 5:45?",
+          "options": ["Viertel nach fünf", "Viertel vor fünf", "Viertel vor sechs", "halb sechs"],
+          "answer": 2,
+          "why": "There is a quarter of an hour left before six: Viertel vor sechs. Halb sechs is 5:30."
+        },
+        {
+          "q": "Somebody asks: \"Wie spät ist es?\" Which answer fits?",
+          "options": ["Von zehn bis elf.", "Es ist zehn Uhr.", "Ich bin zehn."],
+          "answer": 1,
+          "why": "The question is about the time now, so the answer starts with es ist."
+        }
+      ],
+      "culture": "At German universities, a lecture announced for ten o'clock often starts at a quarter past ten. This is called das akademische Viertel, \"the academic quarter\". The letters c.t. behind a time mean that you have it, and s.t. means that you don't."
+    },
+    {
+      "slug": "days-and-time",
+      "title": "Days and time: make plans in German",
+      "goal": "Say what you do today, tomorrow or on Monday, and agree on a time.",
+      "description": "Make plans in German with heute, morgen, am Montag and um acht Uhr. Learn why the verb always comes second, and arrange a trip to the cinema.",
+      "intro": "To make a plan you need a day and a time. Germans often put that information at the start of the sentence, and then something surprising happens to the word order. One simple rule explains it.",
+      "sentence": {
+        "text": "Heute arbeite ich, aber am Montag gehe ich ins Kino.",
+        "translation": "Today I'm working, but on Monday I'm going to the cinema.",
+        "parts": [
+          { "t": "Heute", "means": "today", "note": "The time takes the first place." },
+          { "t": "arbeite", "means": "am working", "note": "The verb stays second.", "grammar": true },
+          { "t": "ich,", "means": "I", "note": "The person moves behind the verb.", "grammar": true },
+          { "t": "aber", "means": "but", "note": "It only joins the two halves. It doesn't take a place." },
+          { "t": "am", "means": "on", "note": "An and dem, a form of \"the\", melted into one word. Use it for days." },
+          { "t": "Montag", "means": "Monday" },
+          { "t": "gehe", "means": "am going", "note": "Second again: am Montag counts as one place.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "ins", "means": "to the", "note": "In and das melted into one word." },
+          { "t": "Kino.", "means": "cinema" }
+        ]
+      },
+      "words": ["heute", "arbeiten", "der-montag", "gehen", "morgen", "um-wie-viel-uhr", "acht", "das-kino"],
+      "grammar": {
+        "title": "After a time word, the verb comes second",
+        "body": [
+          "In a German statement, the verb is in second place. You can start with the person: Ich arbeite heute. You can also start with the time: Heute arbeite ich. The verb stays second, so the person moves behind it.",
+          "English says \"Today I work\", and beginners copy that order: \"Heute ich arbeite\". To a German ear this is a clear mistake. Say the time, then the verb, then the person.",
+          "Days go with am: am Montag (on Monday). Am Montag counts as one place, even though it is two words. Und and aber take no place at all: Ja, aber morgen gehe ich ins Kino.",
+          "Another small thing: arbeiten adds an e to be easier to say, as in du arbeitest and Lena arbeitet."
+        ],
+        "pattern": "time + verb + person + rest",
+        "table": {
+          "head": ["First", "Second: the verb", "Third", "Rest"],
+          "rows": [["Ich", "gehe", "heute", "ins Kino."], ["Heute", "gehe", "ich", "ins Kino."], ["Am Montag", "arbeitet", "Lena", "nicht."], ["Um acht", "kommen", "wir", "auch."]]
+        },
+        "examples": [
+          { "text": "Heute arbeite ich.", "translation": "Today I'm working." },
+          { "text": "Morgen arbeitet Lena.", "translation": "Tomorrow Lena is working." },
+          { "text": "Am Montag arbeite ich nicht.", "translation": "On Monday I'm not working." }
+        ],
+        "tip": "The verb has a reserved seat: number two. Everyone else moves around it.",
+        "check": {
+          "q": "How do you say \"Tomorrow Lena is cooking\"?",
+          "options": ["Morgen Lena kocht.", "Morgen kocht Lena.", "Morgen Lena ist kochen."],
+          "answer": 1,
+          "why": "Morgen takes the first place, so the verb kocht comes next and Lena follows."
+        }
+      },
+      "fill": [
+        {
+          "text": "Morgen __ ins Kino.",
+          "translation": "Tomorrow we're going to the cinema.",
+          "options": ["wir gehen", "gehen wir", "gehen"],
+          "answer": 1,
+          "why": "Morgen takes the first place, so the verb comes next and wir follows."
+        },
+        {
+          "text": "Paul __ heute nicht.",
+          "translation": "Paul isn't working today.",
+          "options": ["arbeitet", "arbeite", "arbeiten"],
+          "answer": 0,
+          "why": "Paul is one other person. After the t of arbeit-, the ending -t needs an e: arbeitet."
+        },
+        { "text": "Kommst du __ Montag?", "translation": "Are you coming on Monday? (to a friend)", "options": ["um", "in", "am"], "answer": 2, "why": "Days go with am, clock times with um." }
+      ],
+      "build": [
+        { "en": "On Monday I'm working in Berlin.", "tiles": ["Am Montag", "arbeite", "ich", "in", "Berlin."] },
+        { "en": "Today I'm going to the cinema at eight.", "tiles": ["Heute", "gehe", "ich", "um acht", "ins Kino."] },
+        { "en": "Lena is working today, but tomorrow she's coming.", "tiles": ["Lena", "arbeitet", "heute,", "aber", "morgen", "kommt", "sie."] }
+      ],
+      "grow": [
+        { "text": "Ich arbeite.", "translation": "I'm working.", "note": "Person first, verb second." },
+        { "text": "Ich arbeite heute.", "translation": "I'm working today.", "note": "The time can stand after the verb." },
+        { "text": "Heute arbeite ich nicht.", "translation": "Today I'm not working.", "note": "Now the time is first, so ich moves behind the verb." },
+        {
+          "text": "Heute arbeite ich nicht, aber am Montag arbeite ich von neun bis fünf.",
+          "translation": "Today I'm not working, but on Monday I'm working from nine to five.",
+          "note": "After aber, the same thing happens again: time, verb, person."
+        }
+      ],
+      "mistakes": [
+        { "en": "Today I'm going to the cinema.", "wrong": "Heute ich gehe ins Kino.", "right": "Heute gehe ich ins Kino.", "why": "Heute is in first place, so the verb has to come right after it." },
+        { "en": "I'm coming on Monday.", "wrong": "Ich komme auf Montag.", "right": "Ich komme am Montag.", "why": "\"On\" is often auf in German, but with days it is am." }
+      ],
+      "dialogue": {
+        "scene": "Felix and Nora are friends and talk about their plans.",
+        "lines": [
+          { "who": "Felix", "text": "Arbeitest du heute, Nora?", "translation": "Are you working today, Nora?" },
+          { "who": "Nora", "text": "Ja, aber morgen gehe ich ins Kino.", "translation": "Yes, but tomorrow I'm going to the cinema." },
+          { "who": "Felix", "text": "Schön! Um wie viel Uhr?", "translation": "Nice! At what time?" },
+          { "who": "Nora", "text": "Um acht Uhr. Kommst du auch?", "translation": "At eight o'clock. Are you coming too?" },
+          { "who": "Felix", "text": "Ja, gern! Morgen arbeite ich nicht.", "translation": "Yes, I'd love to! I'm not working tomorrow." },
+          { "who": "Nora", "text": "Super! Bis morgen!", "translation": "Great! See you tomorrow!" }
+        ],
+        "check": { "q": "What is the plan?", "options": ["Cinema today at eight", "Work tomorrow at eight", "Cinema tomorrow at eight"], "answer": 2, "why": "Nora says morgen gehe ich ins Kino, and the time is um acht Uhr." }
+      },
+      "test": [
+        {
+          "q": "How do you say \"Today I'm playing soccer\"?",
+          "options": ["Heute spiele ich Fußball.", "Heute ich spiele Fußball.", "Heute ich Fußball spiele."],
+          "answer": 0,
+          "why": "Heute is in first place, so the verb spiele must be second and ich comes after it."
+        },
+        { "q": "Which words are missing? \"Ich komme ___ Montag ___ acht Uhr.\"", "options": ["um … am", "in … um", "am … in", "am … um"], "answer": 3, "why": "Days go with am and clock times go with um." }
+      ],
+      "culture": "Timetables, cinema programmes and TV guides use the 24-hour clock, so eight in the evening is 20 Uhr. You read it as zwanzig Uhr. Among friends, acht Uhr is enough when it is clear that you mean the evening."
+    },
+    {
+      "slug": "days-and-dates",
+      "title": "Days, months and dates",
+      "goal": "Say on which day or date something happens, and when your birthday is.",
+      "description": "Learn the German days and months, and say dates such as am dritten Mai. See when to use am, im and um, and tell people when your birthday is. With audio.",
+      "intro": "Now your plans get a date. German has three small words for time, one for the clock, one for days and one for months. And for a date you need numbers such as \"first\" and \"third\".",
+      "sentence": {
+        "text": "Ich habe am dritten Mai Geburtstag.",
+        "translation": "My birthday is on the third of May.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "habe", "means": "have", "note": "German says \"I have birthday\", without a word for \"a\"." },
+          { "t": "am", "means": "on", "note": "For a day or a date.", "grammar": true },
+          { "t": "dritten", "means": "third", "note": "Dritte is \"third\". After am it ends in -n.", "grammar": true },
+          { "t": "Mai", "means": "May", "note": "No word for \"of\"." },
+          { "t": "Geburtstag.", "means": "birthday" }
+        ]
+      },
+      "words": ["der-samstag", "der-mai", "erste", "der-geburtstag", "der-sonntag", "die-woche", "der-monat", "das-datum"],
+      "grammar": {
+        "title": "am Samstag, im Mai, am dritten Mai",
+        "body": [
+          "Die Woche has seven days: Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. The months are Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember. In Austria, January is Jänner.",
+          "Am goes with days (am Samstag), im goes with months and seasons (im Mai, im Sommer), and um goes with the clock (um acht).",
+          "In das Datum, the date, the number gets an ending. Up to 19 it is -te: vierte, zehnte. From 20 on it is -ste: zwanzigste. A few are special: erste, dritte, siebte, achte.",
+          "Say der when you name the date, and am when something happens on it. After am, the number ends in -n: Heute ist der dritte Mai. Ich komme am dritten Mai. In writing, a full stop replaces the ending: am 3. Mai."
+        ],
+        "pattern": "am + day, im + month, um + time; am + number + -(s)ten + month",
+        "table": {
+          "head": ["Number", "Today is ...", "I'm coming ..."],
+          "rows": [
+            ["1.", "der erste Mai", "am ersten Mai"],
+            ["2.", "der zweite Mai", "am zweiten Mai"],
+            ["3.", "der dritte Mai", "am dritten Mai"],
+            ["7.", "der siebte Mai", "am siebten Mai"],
+            ["10.", "der zehnte Mai", "am zehnten Mai"],
+            ["20.", "der zwanzigste Mai", "am zwanzigsten Mai"],
+            ["31.", "der einunddreißigste Mai", "am einunddreißigsten Mai"]
+          ]
+        },
+        "examples": [
+          { "text": "Heute ist der erste Mai.", "translation": "Today is the first of May." },
+          { "text": "Am Sonntag arbeite ich nicht.", "translation": "On Sunday I'm not working." },
+          { "text": "Im August sind wir in Wien.", "translation": "In August we're in Vienna." }
+        ],
+        "tip": "From big to small: im Mai, am Montag, um acht.",
+        "check": { "q": "How do you say \"on the tenth of May\"?", "options": ["am zehn Mai", "am zehnten Mai", "im zehnten Mai"], "answer": 1, "why": "A date is a day, so it goes with am, and the number ends in -ten." }
+      },
+      "fill": [
+        { "text": "Wir sind __ Mai in Berlin.", "translation": "We're in Berlin in May.", "options": ["im", "am", "um"], "answer": 0, "why": "Months go with im." },
+        { "text": "Heute ist der __ Mai.", "translation": "Today is the first of May.", "options": ["eins", "ersten", "erste"], "answer": 2, "why": "After der, the word is erste. After am, it would be ersten." },
+        { "text": "Lena hat __ Samstag Geburtstag.", "translation": "It's Lena's birthday on Saturday.", "options": ["im", "am", "um"], "answer": 1, "why": "Days go with am." }
+      ],
+      "build": [
+        { "en": "My birthday is in May.", "tiles": ["Ich", "habe", "im", "Mai", "Geburtstag."] },
+        { "en": "On the twentieth of June, Tim is coming.", "tiles": ["Am", "zwanzigsten", "Juni", "kommt", "Tim."] },
+        { "en": "The week has seven days and the year has twelve months.", "tiles": ["Die Woche", "hat", "sieben", "Tage", "und", "das Jahr hat", "zwölf Monate."] }
+      ],
+      "grow": [
+        { "text": "Ich habe Geburtstag.", "translation": "It's my birthday.", "note": "Haben, but no word for \"a\" or \"my\"." },
+        { "text": "Ich habe im Mai Geburtstag.", "translation": "My birthday is in May.", "note": "The month goes with im and stands before Geburtstag." },
+        { "text": "Ich habe am ersten Mai Geburtstag.", "translation": "My birthday is on the first of May.", "note": "A date goes with am, and the number ends in -n." },
+        {
+          "text": "Ich habe am ersten Mai Geburtstag und der erste Mai ist ein Sonntag.",
+          "translation": "My birthday is on the first of May, and the first of May is a Sunday.",
+          "note": "After der, there is no -n: der erste Mai."
+        }
+      ],
+      "mistakes": [
+        { "en": "My birthday is in July.", "wrong": "Mein Geburtstag ist in Juli.", "right": "Mein Geburtstag ist im Juli.", "why": "Before a month, \"in\" becomes im." },
+        { "en": "I'm coming on the third of May.", "wrong": "Ich komme am drei Mai.", "right": "Ich komme am dritten Mai.", "why": "A date needs the form for \"third\", and after am it ends in -n: dritten." }
+      ],
+      "dialogue": {
+        "scene": "Aylin and Lukas work in the same office.",
+        "lines": [
+          { "who": "Aylin", "text": "Lukas, wann hast du Geburtstag?", "translation": "Lukas, when is your birthday?" },
+          { "who": "Lukas", "text": "Am zwölften Juni. Das ist ein Samstag.", "translation": "On the twelfth of June. It's a Saturday." },
+          { "who": "Aylin", "text": "Und was machst du am Samstag?", "translation": "And what are you doing on Saturday?" },
+          { "who": "Lukas", "text": "Ich schlafe! Warum fragst du?", "translation": "I'm sleeping! Why do you ask?" },
+          { "who": "Aylin", "text": "Ich habe auch am zwölften Juni Geburtstag!", "translation": "My birthday is on the twelfth of June too!" },
+          { "who": "Lukas", "text": "Oh! Gut, dann schlafe ich am Sonntag!", "translation": "Oh! Fine, then I'll sleep on Sunday!" }
+        ],
+        "check": { "q": "When is Aylin's birthday?", "options": ["On 2 June", "On 13 June", "On 12 June"], "answer": 2, "why": "She says auch am zwölften Juni, so it is the same day as Lukas's birthday." }
+      },
+      "test": [
+        { "q": "You see \"7.6.\" on a German ticket. Which date is it?", "options": ["6 July", "7 June", "6 or 7 June"], "answer": 1, "why": "The day comes first and the month second: am siebten Juni." },
+        {
+          "q": "Which words are missing? \"___ Juli, ___ Sonntag, ___ neun Uhr\"",
+          "options": ["im, am, um", "am, im, um", "um, am, im", "im, um, am"],
+          "answer": 0,
+          "why": "Month, day, clock: im Juli, am Sonntag, um neun Uhr."
+        }
+      ],
+      "culture": "Never wish a German a happy birthday before the day itself. Many people believe that it brings bad luck, or at least find it strange. If you miss the day, you can still say Alles Gute nachträglich, \"belated best wishes\"."
+    },
+    {
+      "slug": "is-there-a-bank",
+      "title": "Is there a bank near here?",
+      "goal": "Ask what there is in a place and where to find it.",
+      "description": "Ask Gibt es hier eine Bank? and understand the answer. Learn es gibt for \"there is\" and \"there are\" in German, with places in town, links and rechts.",
+      "intro": "You arrive in a new town and need a supermarket. First you want to know if there is one at all, and then where it is. German has one short phrase for the first question, and it works for one thing and for many.",
+      "sentence": {
+        "text": "Gibt es hier in der Nähe einen Supermarkt?",
+        "translation": "Is there a supermarket near here?",
+        "parts": [
+          { "t": "Gibt", "means": "gives", "note": "From geben, \"to give\". Gibt and es together mean \"is there\".", "grammar": true },
+          { "t": "es", "means": "it", "note": "In a question it comes after the verb.", "grammar": true },
+          { "t": "hier", "means": "here" },
+          { "t": "in der Nähe", "means": "nearby", "note": "Learn it as one phrase." },
+          { "t": "einen", "means": "a", "note": "Supermarkt is a der word. After es gibt, ein gets -en.", "grammar": true },
+          { "t": "Supermarkt?", "means": "supermarket" }
+        ]
+      },
+      "words": ["es-gibt", "der-bahnhof", "die-bank", "links", "rechts", "in-der-naehe", "der-supermarkt", "der-park"],
+      "grammar": {
+        "title": "es gibt: there is, there are",
+        "body": [
+          "Es gibt means \"there is\" and also \"there are\". It stays the same for one thing and for many: Es gibt hier eine Bank. Es gibt hier zwei Banken.",
+          "After es gibt, der words change, just as after haben: Es gibt einen Park. \"There is no\" uses kein: Es gibt keinen Park, keine Bank, kein Kino.",
+          "For a question, the verb goes first, as you know: Gibt es hier ein Kino?",
+          "Use es gibt to say that something exists. When you know that it exists and want to find it, ask with wo: Wo ist der Bahnhof? In the answer, \"it\" is er, sie or es: Er ist links. Straight ahead is geradeaus."
+        ],
+        "pattern": "es gibt / gibt es + einen (der) / eine (die) / ein (das)",
+        "table": {
+          "head": ["The place", "Is there one?", "Where is it?"],
+          "rows": [
+            ["der Bahnhof", "Gibt es hier einen Bahnhof?", "Ja, er ist links."],
+            ["die Bank", "Gibt es hier eine Bank?", "Ja, sie ist rechts."],
+            ["das Kino", "Gibt es hier ein Kino?", "Ja, es ist da."],
+            ["die Parks", "Gibt es hier Parks?", "Ja, sie sind in der Nähe."]
+          ]
+        },
+        "examples": [
+          { "text": "Es gibt hier zwei Banken.", "translation": "There are two banks here." },
+          { "text": "Gibt es hier ein Kino?", "translation": "Is there a cinema here?" },
+          { "text": "Es gibt keinen Supermarkt in der Nähe.", "translation": "There's no supermarket nearby." }
+        ],
+        "tip": "Think of it as \"it gives a park\". The park is what you get, so it is einen Park.",
+        "check": {
+          "q": "Bahnhof is a der word. How do you say \"There's a station here\"?",
+          "options": ["Es gibt hier ein Bahnhof.", "Es gibt hier einen Bahnhof.", "Es ist hier einen Bahnhof."],
+          "answer": 1,
+          "why": "\"There is\" is es gibt, and after it a der word takes einen."
+        }
+      },
+      "fill": [
+        { "text": "Gibt es hier __ Park?", "translation": "Is there a park here?", "options": ["eine", "ein", "einen"], "answer": 2, "why": "Park is a der word, and after es gibt, ein becomes einen." },
+        { "text": "Wo ist die Bank? __ ist links.", "translation": "Where is the bank? It's on the left.", "options": ["Sie", "Er", "Es"], "answer": 0, "why": "Bank is a die word, so \"it\" is sie." },
+        { "text": "Es __ hier zwei Supermärkte.", "translation": "There are two supermarkets here.", "options": ["geben", "gibt", "gibst"], "answer": 1, "why": "Es gibt stays the same, also for two or more things." }
+      ],
+      "build": [
+        { "en": "Is there a bank near here?", "tiles": ["Gibt", "es", "hier in der Nähe", "eine", "Bank?"] },
+        { "en": "There's a cinema here, but there's no supermarket.", "tiles": ["Es gibt", "hier ein Kino,", "aber", "es gibt", "keinen", "Supermarkt."] },
+        { "en": "The station is on the left and the park is on the right.", "tiles": ["Der Bahnhof", "ist", "links", "und", "der Park", "ist rechts."] }
+      ],
+      "grow": [
+        { "text": "Gibt es eine Bank?", "translation": "Is there a bank?", "note": "Verb first, because it is a question." },
+        { "text": "Gibt es hier eine Bank?", "translation": "Is there a bank here?", "note": "Hier comes right after es." },
+        { "text": "Gibt es hier in der Nähe eine Bank?", "translation": "Is there a bank near here?", "note": "This is how people really ask in the street." },
+        { "text": "Gibt es hier in der Nähe eine Bank oder einen Supermarkt?", "translation": "Is there a bank or a supermarket near here?", "note": "A die word with eine, a der word with einen." }
+      ],
+      "mistakes": [
+        { "en": "There are two banks here.", "wrong": "Es geben hier zwei Banken.", "right": "Es gibt hier zwei Banken.", "why": "The verb belongs to es, so it doesn't change when there are more things." },
+        { "en": "Is there a supermarket here?", "wrong": "Gibt es hier ein Supermarkt?", "right": "Gibt es hier einen Supermarkt?", "why": "Der Supermarkt is what \"it gives\", so ein needs its -en." }
+      ],
+      "dialogue": {
+        "scene": "Frau Yilmaz is visiting a small town and asks Herr Klein in the street.",
+        "lines": [
+          { "who": "Frau Yilmaz", "text": "Entschuldigung, gibt es hier in der Nähe eine Bank?", "translation": "Excuse me, is there a bank near here?" },
+          { "who": "Herr Klein", "text": "Ja. Sehen Sie den Supermarkt da? Die Bank ist rechts.", "translation": "Yes. Do you see the supermarket there? The bank is on the right." },
+          { "who": "Frau Yilmaz", "text": "Danke! Und wo ist der Bahnhof?", "translation": "Thank you! And where is the station?" },
+          { "who": "Herr Klein", "text": "Er ist links. Aber es gibt keine Züge.", "translation": "It's on the left. But there are no trains." },
+          { "who": "Frau Yilmaz", "text": "Keine Züge? Warum?", "translation": "No trains? Why?" },
+          { "who": "Herr Klein", "text": "Der Bahnhof ist jetzt ein Kino!", "translation": "The station is a cinema now!" }
+        ],
+        "check": {
+          "q": "Why can't Frau Yilmaz take a train here?",
+          "options": ["The station is a cinema now", "The next train is late", "She has to go to the bank first"],
+          "answer": 0,
+          "why": "Herr Klein says that there are no trains, and then why: Der Bahnhof ist jetzt ein Kino!"
+        }
+      },
+      "story": {
+        "title": "Ten guests and no food",
+        "lines": [
+          { "text": "Heute ist Sonntag, der dritte Mai.", "translation": "Today is Sunday, the third of May." },
+          { "text": "Emre hat Geburtstag. Er ist jetzt dreißig Jahre alt.", "translation": "It's Emre's birthday. He's thirty years old now." },
+          { "text": "Um elf Uhr kommen zehn Freunde, aber es gibt kein Essen!", "translation": "At eleven o'clock ten friends are coming, but there's no food!" },
+          { "text": "Es gibt einen Supermarkt in der Nähe, aber am Sonntag arbeiten die Leute da nicht.", "translation": "There's a supermarket nearby, but the people there don't work on Sundays." },
+          { "text": "Es ist halb elf. Was macht Emre jetzt?", "translation": "It's half past ten. What does Emre do now?" },
+          { "text": "Er sieht den Bahnhof. Da gibt es auch am Sonntag Pizza!", "translation": "He sees the station. There's pizza there on Sundays too!" },
+          { "text": "Um elf essen elf Leute Pizza und Emre ist sehr glücklich.", "translation": "At eleven, eleven people are eating pizza, and Emre is very happy." }
+        ],
+        "check": { "q": "Why doesn't Emre buy food at the supermarket?", "options": ["He doesn't like it", "It's too far away", "It's Sunday"], "answer": 2, "why": "The supermarket is nearby, but am Sonntag nobody works there." }
+      },
+      "test": [
+        {
+          "q": "The answer is \"Er ist links.\" What was the question?",
+          "options": ["Wo ist die Bank?", "Wo ist der Bahnhof?", "Wo ist das Kino?", "Wo sind die Parks?"],
+          "answer": 1,
+          "why": "Er stands for a der word, and only Bahnhof is one."
+        },
+        {
+          "q": "You don't know if this village has a supermarket. What do you ask?",
+          "options": ["Wo ist der Supermarkt?", "Ist es hier ein Supermarkt?", "Gibt es hier einen Supermarkt?"],
+          "answer": 2,
+          "why": "Gibt es asks if there is one. Wo ist der Supermarkt? only makes sense when you know that there is one."
+        }
+      ],
+      "culture": "Die Bank has two meanings, and only the plural tells them apart. Two banks with money are zwei Banken, and two benches in the park are zwei Bänke. If somebody is sitting on die Bank, they are having a rest."
+    }
+  ]
+}

@@ -1,0 +1,696 @@
+{
+  "slug": "opinions",
+  "title": "Opinions",
+  "goal": "Say what you think, disagree politely and weigh things up.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "what-do-you-think",
+      "title": "What do you think of it?",
+      "goal": "Ask people for their opinion and give your own.",
+      "description": "Ask Was hältst du davon? and give your opinion in German with ich finde, halten von, halten für and meiner Meinung nach. With table, dialogue and audio.",
+      "intro": "\"I think it's good\" gets you through a lot of evenings. But sooner or later you want to say more: what speaks for it, what speaks against it, and what it depends on. German has a few set phrases for this, and each one has its own word order.",
+      "sentence": {
+        "text": "Meiner Meinung nach ist das sinnvoll, aber was hältst du davon?",
+        "translation": "In my opinion, that makes sense, but what do you think of it? (to a friend)",
+        "parts": [
+          { "t": "Meiner Meinung nach", "means": "in my opinion", "note": "Nach stands behind here. The whole phrase takes the first place.", "grammar": true },
+          { "t": "ist", "means": "is", "note": "So the verb comes next.", "grammar": true },
+          { "t": "das", "means": "that" },
+          { "t": "sinnvoll,", "means": "sensible" },
+          { "t": "aber", "means": "but" },
+          { "t": "was", "means": "what" },
+          { "t": "hältst", "means": "hold", "note": "From halten. With du and er, a becomes ä: du hältst, er hält.", "grammar": true },
+          { "t": "du", "means": "you" },
+          { "t": "davon?", "means": "of it", "note": "da + von. It stands for the thing you are talking about.", "grammar": true }
+        ]
+      },
+      "words": ["was-haeltst-du-davon", "sinnvoll", "das-kommt-darauf-an", "peinlich", "ich-bin-der-meinung-dass", "ehrlich-gesagt", "der-vorteil", "der-nachteil"],
+      "grammar": {
+        "title": "halten von, halten für, meiner Meinung nach",
+        "body": [
+          "To ask for an opinion, use halten von: Was hältst du davon? Word for word, it is \"What do you hold of it?\" The answer says how much: Ich halte viel davon, \"I think highly of it\". Ich halte nichts davon, \"I don't like the idea at all\".",
+          "Davon stands for a thing or an idea, like darauf in lesson 14.2. For a person, use von with ihm or ihr: Was hältst du von ihr?",
+          "Halten für gives something a label: Ich halte das für sinnvoll. With finden you don't need für: Ich finde das sinnvoll. Both mean \"I think that's sensible\".",
+          "Meiner Meinung nach often takes the first place, and then the verb follows at once: Meiner Meinung nach ist das zu teuer. After Ich bin der Meinung, dass the verb goes to the end."
+        ],
+        "pattern": "viel / nichts halten von + dem / der; etwas halten für + sinnvoll / eine gute Idee",
+        "table": {
+          "head": ["Phrase", "What follows", "Example"],
+          "rows": [
+            ["Ich finde das …", "sinnvoll, gut", "Ich finde das sinnvoll."],
+            ["Ich halte viel / nichts von …", "dem, der, den", "Ich halte nichts von der Idee."],
+            ["Ich halte das für …", "sinnvoll, eine gute Idee", "Ich halte das für eine gute Idee."],
+            ["Meiner Meinung nach …", "the verb", "Meiner Meinung nach hat das Vorteile."],
+            ["Ich bin der Meinung, dass …", "verb at the end", "Ich bin der Meinung, dass das peinlich ist."]
+          ]
+        },
+        "examples": [
+          { "text": "Was halten Sie vom neuen Chef?", "translation": "What do you think of the new boss? (polite)" },
+          { "text": "Ehrlich gesagt halte ich nicht viel davon.", "translation": "To be honest, I don't think much of it." },
+          { "text": "Ich halte das für peinlich.", "translation": "I think that's embarrassing." }
+        ],
+        "tip": "Von asks how much: viel, nicht viel, nichts. Für puts a label on it: sinnvoll, peinlich, eine gute Idee.",
+        "check": {
+          "q": "Your team has a new colleague, Frau Yilmaz. How do you ask a friend for their opinion of her?",
+          "options": ["Was hältst du davon?", "Was hältst du von ihr?", "Was hältst du für sie?"],
+          "answer": 1,
+          "why": "Davon is only for things and ideas. For a person you need von with ihm or ihr."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ich halte das __ eine gute Idee.",
+          "translation": "I think that's a good idea.",
+          "options": ["von", "als", "für"],
+          "answer": 2,
+          "why": "A label comes with für. Von goes with viel, nicht viel or nichts."
+        },
+        {
+          "text": "Meiner Meinung nach __ zu hoch.",
+          "translation": "In my opinion, the rent is too high.",
+          "options": ["ist die Miete", "die Miete ist", "dass die Miete ist"],
+          "answer": 0,
+          "why": "Meiner Meinung nach fills the first place, so the verb comes next."
+        },
+        {
+          "text": "Vier Tage arbeiten, drei Tage frei: Was hältst du __?",
+          "translation": "Four days of work, three days off: what do you think of it?",
+          "options": ["dafür", "davon", "darauf"],
+          "answer": 1,
+          "why": "Halten asks for an opinion with von. For an idea, von becomes davon."
+        }
+      ],
+      "build": [
+        { "en": "What do you think of the new law? (to a friend)", "tiles": ["Was", "hältst", "du", "von", "dem neuen", "Gesetz?"] },
+        { "en": "To be honest, I don't think much of it.", "tiles": ["Ehrlich gesagt", "halte", "ich", "nicht", "viel", "davon."] },
+        { "en": "It depends on how much it costs.", "tiles": ["Das", "kommt", "darauf an,", "wie viel", "es", "kostet."] }
+      ],
+      "grow": [
+        { "text": "Das ist sinnvoll.", "translation": "That's sensible.", "note": "A plain statement. It sounds like a fact." },
+        { "text": "Ich finde das sinnvoll.", "translation": "I think that's sensible.", "note": "Now it is your opinion. After finden there is no für and no \"to be\"." },
+        { "text": "Ehrlich gesagt finde ich das sinnvoll.", "translation": "To be honest, I think that's sensible.", "note": "Ehrlich gesagt takes the first place, so ich moves behind the verb." },
+        {
+          "text": "Ehrlich gesagt finde ich das sinnvoll, aber es hat auch einen Nachteil.",
+          "translation": "To be honest, I think that's sensible, but it also has a disadvantage.",
+          "note": "After aber, the order is normal again."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "In my opinion, that's too expensive.",
+          "wrong": "In meiner Meinung das ist zu teuer.",
+          "right": "Meiner Meinung nach ist das zu teuer.",
+          "why": "The phrase has no in, but a nach at its end. It fills the first place here, so the verb comes next."
+        },
+        {
+          "en": "I think that's a good idea.",
+          "wrong": "Ich halte das eine gute Idee.",
+          "right": "Ich halte das für eine gute Idee.",
+          "why": "Halten needs für before the label. Only finden works without it: Ich finde das eine gute Idee."
+        }
+      ],
+      "dialogue": {
+        "scene": "Ben and Nele are colleagues. The boss has a plan for Friday.",
+        "lines": [
+          { "who": "Ben", "text": "Der Chef will mit uns Karaoke singen. Was hältst du davon?", "translation": "The boss wants to sing karaoke with us. What do you think of it?" },
+          { "who": "Nele", "text": "Ehrlich gesagt nichts. Ich finde das peinlich.", "translation": "To be honest, I don't like the idea at all. I find it embarrassing." },
+          { "who": "Ben", "text": "Meiner Meinung nach hat es auch einen Vorteil. Wir lernen uns besser kennen.", "translation": "In my opinion, it has an advantage too. We'll get to know each other better." },
+          { "who": "Nele", "text": "Das kommt darauf an. Singt der Chef gut?", "translation": "It depends. Does the boss sing well?" },
+          { "who": "Ben", "text": "Nein, er singt wirklich schlecht.", "translation": "No, he sings really badly." },
+          { "who": "Nele", "text": "Dann bin ich der Meinung, dass wir alle mitkommen müssen!", "translation": "Then I'm of the opinion that we all have to come along!" }
+        ],
+        "check": {
+          "q": "Why does Nele change her mind?",
+          "options": ["Because she loves singing", "Because it's a chance to meet new people", "Because the boss sings badly"],
+          "answer": 2,
+          "why": "She only wants to come after Ben says er singt wirklich schlecht."
+        }
+      },
+      "test": [
+        {
+          "q": "Which answer shows that somebody likes the idea?",
+          "options": ["Ich halte nichts davon.", "Ich halte viel davon.", "Ich halte das für peinlich."],
+          "answer": 1,
+          "why": "Viel is \"a lot\": the person thinks highly of it. The other two are against it."
+        },
+        {
+          "q": "How do you say \"In my opinion, that has a disadvantage\"?",
+          "options": ["Meiner Meinung nach hat das einen Nachteil.", "Meiner Meinung nach das hat einen Nachteil.", "In meiner Meinung hat das einen Nachteil."],
+          "answer": 0,
+          "why": "Meiner Meinung nach, then the verb, then the rest."
+        }
+      ],
+      "culture": "Article 5 of the German constitution, the Grundgesetz of 1949, gives everyone the right to say their opinion freely. The German word for it is Meinungsfreiheit: Meinung plus Freiheit, \"freedom of opinion\"."
+    },
+    {
+      "slug": "agree-or-not",
+      "title": "Agree and disagree",
+      "goal": "Agree with somebody, or disagree without a quarrel.",
+      "description": "Say you're right, I'm for it, I'm against it and I see it differently in German: recht haben, dafür, dagegen, zustimmen. With phrases, dialogue and audio.",
+      "intro": "A good discussion needs more than ja and nein. You want to say \"you have a point\" and then disagree all the same. Here are the phrases that let you diskutieren (discuss) without having to streiten (quarrel).",
+      "sentence": {
+        "text": "Da hast du recht, aber ich bin trotzdem dagegen.",
+        "translation": "You're right there, but I'm still against it. (to a friend)",
+        "parts": [
+          { "t": "Da", "means": "there, on that point", "note": "It takes the first place, so the verb comes next." },
+          { "t": "hast", "means": "have", "note": "In German you have right, you aren't right.", "grammar": true },
+          { "t": "du", "means": "you" },
+          { "t": "recht,", "means": "right", "note": "You will also see Recht with a capital letter. Both are correct.", "grammar": true },
+          { "t": "aber", "means": "but" },
+          { "t": "ich", "means": "I" },
+          { "t": "bin", "means": "am" },
+          { "t": "trotzdem", "means": "still, all the same" },
+          { "t": "dagegen.", "means": "against it", "note": "da + gegen. The opposite is dafür.", "grammar": true }
+        ]
+      },
+      "words": ["recht-haben", "ich-bin-dagegen", "der-unsinn", "ueberzeugen", "das-sehe-ich-anders", "das-kann-schon-sein", "zustimmen", "diskutieren", "streiten"],
+      "grammar": {
+        "title": "recht haben, dafür and dagegen",
+        "body": [
+          "\"You're right\" is Du hast recht. You can also say Das stimmt, \"That's true\", or Ich stimme dir zu, \"I agree with you\". Zustimmen has two parts and goes with mir, dir, ihm, ihr.",
+          "Ich bin dafür means \"I'm for it\", ich bin dagegen \"I'm against it\". If you name the thing, use für and gegen: Ich bin für den Plan. To accept something, say Ich bin damit einverstanden.",
+          "To disagree politely, start with Das sehe ich anders, or give the other person a little first: Das kann schon sein, aber … Words like vielleicht and eher (\"rather\") make your sentence softer: Das ist vielleicht keine so gute Idee.",
+          "When somebody says no or not and you mean yes, the word is doch: Das stimmt nicht! Doch, das stimmt!"
+        ],
+        "pattern": "Du hast recht / Ich stimme dir zu / Ich bin dafür, dagegen",
+        "table": {
+          "head": ["What you say", "What it does"],
+          "rows": [
+            ["Da hast du recht.", "agrees"],
+            ["Ich bin dafür.", "supports the plan"],
+            ["Damit bin ich einverstanden.", "accepts the plan"],
+            ["Das kann schon sein, aber …", "agrees a little, then says no"],
+            ["Das sehe ich anders.", "disagrees politely"],
+            ["Ich bin dagegen.", "says a clear no"],
+            ["Das ist Unsinn!", "sounds hard, only for people you know well"]
+          ]
+        },
+        "examples": [
+          { "text": "Da haben Sie recht.", "translation": "You're right there. (polite)" },
+          { "text": "Ich stimme dir zu.", "translation": "I agree with you. (to a friend)" },
+          { "text": "Das kann schon sein, aber es ist zu teuer.", "translation": "That may be true, but it's too expensive." }
+        ],
+        "tip": "In German, recht is something you have, like a point in a game: ich habe recht, du hast recht.",
+        "check": {
+          "q": "How do you tell a friend \"You're right\"?",
+          "options": ["Du bist recht.", "Du hast recht.", "Du bist richtig."],
+          "answer": 1,
+          "why": "It is recht haben, with haben. Du bist hier richtig exists too, but it means \"You've come to the right place\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "Das funktioniert nicht! __, das funktioniert!",
+          "translation": "It doesn't work! Yes, it does!",
+          "options": ["Ja", "Auch", "Doch"],
+          "answer": 2,
+          "why": "After a sentence with nicht, a yes that says the opposite is doch."
+        },
+        { "text": "Ich stimme __ zu.", "translation": "I agree with you. (to a friend)", "options": ["dir", "dich", "mit dir"], "answer": 0, "why": "Zustimmen goes with mir, dir, ihm. There is no mit." },
+        {
+          "text": "Alle sind für den Plan, nur ich bin __.",
+          "translation": "Everybody is for the plan, only I am against it.",
+          "options": ["gegen", "dagegen", "davon"],
+          "answer": 1,
+          "why": "Gegen needs the thing after it: gegen den Plan. If you don't name the thing, say dagegen."
+        }
+      ],
+      "build": [
+        { "en": "You're right, that's nonsense. (to a friend)", "tiles": ["Du", "hast", "recht,", "das", "ist", "Unsinn."] },
+        { "en": "I see it differently, but we don't have to argue.", "tiles": ["Das", "sehe", "ich anders,", "aber", "wir", "müssen", "nicht streiten."] },
+        { "en": "I can't agree with you there. (to a friend)", "tiles": ["Da", "kann", "ich", "dir", "nicht", "zustimmen."] }
+      ],
+      "grow": [
+        { "text": "Das stimmt.", "translation": "That's true.", "note": "Two words, and you agree." },
+        { "text": "Das stimmt, da hast du recht.", "translation": "That's true, you're right there.", "note": "Da puts the verb before du." },
+        {
+          "text": "Das stimmt, da hast du recht, aber ich bin trotzdem dagegen.",
+          "translation": "That's true, you're right there, but I'm still against it.",
+          "note": "First the yes, then the no. That sounds much friendlier than the no alone."
+        },
+        {
+          "text": "Das stimmt, da hast du recht, aber ich bin trotzdem dagegen, denn es kostet zu viel.",
+          "translation": "That's true, you're right there, but I'm still against it, because it costs too much.",
+          "note": "Denn gives the reason and leaves the word order as it is."
+        }
+      ],
+      "mistakes": [
+        { "en": "You're right.", "wrong": "Du bist recht.", "right": "Du hast recht.", "why": "English uses \"to be\", German uses haben." },
+        {
+          "en": "I agree with you.",
+          "wrong": "Ich stimme mit dir.",
+          "right": "Ich stimme dir zu.",
+          "why": "The verb is zustimmen: the zu goes to the end, and the person stands there without mit. Stimmen alone means \"to be true\" or \"to vote\"."
+        }
+      ],
+      "dialogue": {
+        "scene": "Paul and Sofia are having breakfast. Paul has an idea.",
+        "lines": [
+          { "who": "Paul", "text": "Ich finde, wir brauchen kein Auto mehr.", "translation": "I think we don't need a car any more." },
+          { "who": "Sofia", "text": "Das sehe ich anders. Wie kommen wir dann zu deiner Mutter?", "translation": "I see it differently. How do we get to your mother's then?" },
+          { "who": "Paul", "text": "Mit dem Zug! Das ist besser für die Umwelt.", "translation": "By train! That's better for the environment." },
+          { "who": "Sofia", "text": "Das kann schon sein, aber der Zug braucht sechs Stunden.", "translation": "That may be true, but the train takes six hours." },
+          { "who": "Paul", "text": "Da hast du recht. Dann können wir sie nur einmal im Jahr besuchen.", "translation": "You're right there. Then we can only visit her once a year." },
+          { "who": "Sofia", "text": "Einmal im Jahr? Du hast mich überzeugt!", "translation": "Once a year? You've convinced me!" }
+        ],
+        "check": {
+          "q": "What convinces Sofia?",
+          "options": ["That they'd see Paul's mother less often", "That it's better for the environment", "That the train is faster than the car"],
+          "answer": 0,
+          "why": "She says Du hast mich überzeugt right after nur einmal im Jahr."
+        }
+      },
+      "test": [
+        {
+          "q": "Your boss has an idea, and you don't like it. What is polite?",
+          "options": ["Das ist Unsinn!", "Da haben Sie recht.", "Das sehe ich etwas anders."],
+          "answer": 2,
+          "why": "Das sehe ich anders disagrees politely, and etwas makes it even softer. Unsinn is much too hard here."
+        },
+        {
+          "q": "Somebody asks: \"Sind Sie für den neuen Park?\" You want the park. What do you say?",
+          "options": ["Ja, ich bin dagegen.", "Ja, ich bin dafür.", "Nein, ich bin dafür."],
+          "answer": 1,
+          "why": "Dafür is \"for it\", and it goes with ja here."
+        }
+      ],
+      "culture": "In Switzerland, people vote on single questions, not only in elections. Up to four times a year, they say Ja or Nein to new laws and ideas. Such a vote is called eine Volksabstimmung."
+    },
+    {
+      "slug": "although",
+      "title": "Although, and yet",
+      "goal": "Say that something is true, but something else is true all the same.",
+      "description": "Use obwohl, trotzdem, zwar ... aber, allerdings and trotz in German. See where the verb goes after each one, with a table, exercises and audio.",
+      "intro": "The job is well paid, and still somebody leaves it. Life is full of facts that don't go together. German has several words for this, and the only hard thing about them is the place of the verb.",
+      "sentence": {
+        "text": "Obwohl das Gehalt gut war, hat sie den Job aufgegeben.",
+        "translation": "Although the salary was good, she gave up the job.",
+        "parts": [
+          { "t": "Obwohl", "means": "although", "note": "It works like weil: the verb goes to the end.", "grammar": true },
+          { "t": "das", "means": "the" },
+          { "t": "Gehalt", "means": "salary" },
+          { "t": "gut", "means": "good" },
+          { "t": "war,", "means": "was", "note": "The verb is last, and a comma follows.", "grammar": true },
+          { "t": "hat", "means": "has", "note": "The obwohl part takes the first place, so the verb comes right after the comma.", "grammar": true },
+          { "t": "sie", "means": "she" },
+          { "t": "den", "means": "the" },
+          { "t": "Job", "means": "job" },
+          { "t": "aufgegeben.", "means": "given up", "note": "From aufgeben, a verb in two parts: auf + ge + geben." }
+        ]
+      },
+      "words": ["obwohl", "der-erfolg", "aufgeben", "faul", "zwar", "allerdings", "das-gehalt", "fleissig"],
+      "grammar": {
+        "title": "obwohl, trotzdem, zwar … aber, trotz",
+        "body": [
+          "Obwohl means \"although\". It sends the verb to the end, like weil: Ich gehe spazieren, obwohl es regnet. If the obwohl part comes first, the next part starts with its verb: Obwohl es regnet, gehe ich spazieren.",
+          "Trotzdem says the same thing from the other side. It starts a normal sentence, and the verb comes right after it: Es regnet. Trotzdem gehe ich spazieren.",
+          "Zwar … aber admits something first: Der Job ist zwar anstrengend, aber ich mag ihn. Zwar often stands right after the verb, and aber usually starts the second part. Allerdings is \"however\": Das Essen ist gut, allerdings ist es teuer.",
+          "Before a noun, you need trotz, as in lesson 16.4: trotz des Regens. So obwohl takes a sentence, trotz takes a noun."
+        ],
+        "pattern": "obwohl … verb / trotzdem + verb / zwar …, aber / trotz + noun",
+        "table": {
+          "head": ["Word", "What comes after it", "Example"],
+          "rows": [
+            ["obwohl", "a sentence, verb at the end", "obwohl es regnet"],
+            ["trotzdem", "the verb", "Trotzdem gehe ich spazieren."],
+            ["zwar …, aber", "normal order", "Es ist zwar kalt, aber schön."],
+            ["allerdings", "the verb", "Allerdings ist es teuer."],
+            ["trotz", "a noun with des or der", "trotz des Regens"]
+          ]
+        },
+        "examples": [
+          { "text": "Er hat keinen Erfolg, obwohl er sehr fleißig ist.", "translation": "He has no success, although he's very hard-working." },
+          { "text": "Mein Bruder ist zwar faul, aber sehr nett.", "translation": "My brother may be lazy, but he's very nice." },
+          { "text": "Trotz des Regens waren alle da.", "translation": "In spite of the rain, everybody was there." }
+        ],
+        "tip": "Obwohl begins with ob. Both send the verb to the end.",
+        "check": {
+          "q": "Which sentence is right?",
+          "options": ["Obwohl es kalt ist, wir baden im See.", "Obwohl ist es kalt, baden wir im See.", "Obwohl es kalt ist, baden wir im See."],
+          "answer": 2,
+          "why": "The verb goes to the end of the obwohl part, and the next part starts with its verb: ist, baden."
+        }
+      },
+      "fill": [
+        {
+          "text": "Sie ist sehr fleißig, __ hat sie noch keinen Erfolg.",
+          "translation": "She's very hard-working. All the same, she isn't successful yet.",
+          "options": ["trotzdem", "obwohl", "trotz"],
+          "answer": 0,
+          "why": "The verb hat comes right after the gap, so it must be trotzdem. Obwohl would send hat to the end."
+        },
+        {
+          "text": "Er arbeitet noch, __ er genug Geld hat.",
+          "translation": "He still works, although he has enough money.",
+          "options": ["zwar", "obwohl", "trotz"],
+          "answer": 1,
+          "why": "The verb hat is at the end, and obwohl puts it there. Trotz only stands before a noun."
+        },
+        {
+          "text": "Das Gehalt ist __ nicht hoch, aber die Arbeit macht Spaß.",
+          "translation": "It's true that the salary isn't high, but the work is fun.",
+          "options": ["obwohl", "trotz", "zwar"],
+          "answer": 2,
+          "why": "Aber in the second part is the partner of zwar."
+        }
+      ],
+      "build": [
+        { "en": "Although it's raining, we're going swimming.", "tiles": ["Obwohl", "es", "regnet,", "gehen", "wir", "schwimmen."] },
+        { "en": "It's true that my flat is small, but it's bright.", "tiles": ["Meine Wohnung", "ist", "zwar", "klein,", "aber", "sie ist", "hell."] },
+        { "en": "I didn't give up, although it was difficult.", "tiles": ["Ich habe", "nicht", "aufgegeben,", "obwohl", "es", "schwierig", "war."] }
+      ],
+      "grow": [
+        { "text": "Ich gebe nicht auf.", "translation": "I'm not giving up.", "note": "Aufgeben in two parts: gebe … auf." },
+        { "text": "Ich gebe nicht auf, obwohl es schwer ist.", "translation": "I'm not giving up, although it's hard.", "note": "Obwohl sends ist to the end." },
+        {
+          "text": "Obwohl es schwer ist und ich müde bin, gebe ich nicht auf.",
+          "translation": "Although it's hard and I'm tired, I'm not giving up.",
+          "note": "Now obwohl comes first. It works for both verbs, and gebe comes right after the comma."
+        },
+        {
+          "text": "Obwohl es schwer ist und ich müde bin, gebe ich nicht auf, denn ich will Erfolg haben.",
+          "translation": "Although it's hard and I'm tired, I'm not giving up, because I want to be successful.",
+          "note": "Denn doesn't change the word order. Erfolg haben is \"to be successful\"."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "Although he's ill, he's working.",
+          "wrong": "Obwohl er ist krank, er arbeitet.",
+          "right": "Obwohl er krank ist, arbeitet er.",
+          "why": "Two verbs stand in the wrong place. Ist goes to the end, and arbeitet comes right after the comma."
+        },
+        {
+          "en": "In spite of the snow, we went by car.",
+          "wrong": "Obwohl des Schnees sind wir mit dem Auto gefahren.",
+          "right": "Trotz des Schnees sind wir mit dem Auto gefahren.",
+          "why": "Obwohl needs a whole sentence with a verb. Before a noun, use trotz."
+        }
+      ],
+      "dialogue": {
+        "scene": "Clara meets Tim on a beach by the Baltic Sea.",
+        "lines": [
+          { "who": "Clara", "text": "Tim! Arbeitest du nicht mehr bei der Bank?", "translation": "Tim! Don't you work at the bank any more?" },
+          { "who": "Tim", "text": "Nein, den Job habe ich aufgegeben.", "translation": "No, I gave up that job." },
+          { "who": "Clara", "text": "Obwohl du so gut verdient hast?", "translation": "Although you earned so well?" },
+          { "who": "Tim", "text": "Das Gehalt war zwar gut, aber ich war nie draußen. Jetzt verkaufe ich Eis.", "translation": "The salary was good, it's true, but I was never outside. Now I sell ice cream." },
+          { "who": "Clara", "text": "Und hast du Erfolg?", "translation": "And are you successful?" },
+          { "who": "Tim", "text": "Die Leute lieben mein Eis. Es gibt allerdings ein Problem.", "translation": "People love my ice cream. There's one problem, though." },
+          { "who": "Clara", "text": "Welches?", "translation": "Which one?" },
+          { "who": "Tim", "text": "Ich liebe es auch.", "translation": "I love it too." }
+        ],
+        "check": {
+          "q": "What is the problem with Tim's new job?",
+          "options": ["He doesn't earn anything", "He eats his own ice cream", "He is outside too much"],
+          "answer": 1,
+          "why": "Ich liebe es auch: he can't leave his own ice cream alone."
+        }
+      },
+      "test": [
+        {
+          "q": "\"Trotz des Sturms war der Zug pünktlich.\" What happened?",
+          "options": ["The train was on time, and there was a storm.", "The train was late because of the storm.", "The train was on time because there was no storm."],
+          "answer": 0,
+          "why": "Trotz is \"in spite of\". There was a storm, but it didn't matter to the train."
+        },
+        {
+          "q": "Join the two: Er ist fleißig. Er verdient wenig.",
+          "options": ["Er verdient wenig, obwohl ist er fleißig.", "Er ist fleißig, trotzdem er verdient wenig.", "Er verdient wenig, obwohl er fleißig ist."],
+          "answer": 2,
+          "why": "After obwohl, the verb is last. After trotzdem, the verb would come next: trotzdem verdient er wenig."
+        }
+      ],
+      "culture": "When people in Germany talk about their Gehalt, they often add brutto (before tax) or netto (what arrives in your account). In Austria, most employees get 14 monthly salaries a year: one extra for the summer and one for Christmas."
+    },
+    {
+      "slug": "either-or",
+      "title": "Both, either, neither",
+      "goal": "Talk about two options and choose one, both or neither of them.",
+      "description": "Learn the German pairs sowohl ... als auch, entweder ... oder, weder ... noch and nicht nur ... sondern auch, and when \"but\" is sondern, not aber.",
+      "intro": "Tea or coffee? Both? Neither? English has little pairs for this, such as \"either … or\", and so does German. You will also meet a second word for \"but\", which only appears after a \"not\".",
+      "sentence": {
+        "text": "Ich trinke weder Kaffee noch Tee, sondern nur Wasser.",
+        "translation": "I drink neither coffee nor tea, only water.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "trinke", "means": "drink" },
+          { "t": "weder", "means": "neither", "note": "The \"not\" is already inside. You don't need nicht or kein.", "grammar": true },
+          { "t": "Kaffee", "means": "coffee" },
+          { "t": "noch", "means": "nor", "note": "The partner of weder. Here it doesn't mean \"still\".", "grammar": true },
+          { "t": "Tee,", "means": "tea" },
+          { "t": "sondern", "means": "but instead", "note": "It comes after a \"not\" and says what is true instead.", "grammar": true },
+          { "t": "nur", "means": "only" },
+          { "t": "Wasser.", "means": "water" }
+        ]
+      },
+      "words": ["sondern", "beide", "keiner", "entscheiden", "die-moeglichkeit", "die-entscheidung", "auswaehlen", "verzichten"],
+      "grammar": {
+        "title": "Four pairs, and sondern",
+        "body": [
+          "Learn each pair as one piece: sowohl … als auch (both … and), entweder … oder (either … or), weder … noch (neither … nor), nicht nur …, sondern auch (not only … but also). They join two things of the same kind: two nouns, two verbs, two times.",
+          "German has two words for \"but\". Sondern comes after a \"not\" (nicht, kein, weder … noch) and swaps the wrong thing for the right one: Das ist kein Tee, sondern Kaffee. Aber adds something, and both parts are true: Der Tee ist nicht billig, aber gut.",
+          "Beide means \"both\" for people and things: Beide Kinder schlafen. For two different things together, people say beides: Ich nehme beides. Keiner is \"none\" or \"nobody\": Keiner von uns hat Zeit.",
+          "Entscheiden is \"to decide\". When you choose between options, use it with mich, dich, sich and für: Ich entscheide mich für das Kleid. Auswählen is \"to pick\": Wähl eine Farbe aus!"
+        ],
+        "pattern": "sowohl A als auch B / entweder A oder B / weder A noch B / nicht A, sondern B",
+        "table": {
+          "head": ["Pair", "Example", "Meaning"],
+          "rows": [
+            ["sowohl … als auch", "sowohl heute als auch morgen", "both today and tomorrow"],
+            ["entweder … oder", "entweder heute oder morgen", "either today or tomorrow"],
+            ["weder … noch", "weder heute noch morgen", "neither today nor tomorrow"],
+            ["nicht nur …, sondern auch", "nicht nur heute, sondern auch morgen", "not only today but also tomorrow"],
+            ["nicht …, sondern", "nicht heute, sondern morgen", "not today but tomorrow"]
+          ]
+        },
+        "examples": [
+          { "text": "Wir können entweder kochen oder etwas bestellen.", "translation": "We can either cook or order something." },
+          { "text": "Sie spricht nicht nur Deutsch, sondern auch Türkisch.", "translation": "She speaks not only German but also Turkish." },
+          { "text": "Beide Möglichkeiten sind gut.", "translation": "Both options are good." }
+        ],
+        "tip": "Sondern swaps, aber adds.",
+        "check": {
+          "q": "Which word is missing? \"Das Tier da ist kein Hund, ___ ein Wolf.\"",
+          "options": ["aber", "sondern", "oder"],
+          "answer": 1,
+          "why": "The first part says what it isn't, the second part what it is instead. That is a swap: sondern."
+        }
+      },
+      "fill": [
+        {
+          "text": "Heute kommt __ Paul noch Lena.",
+          "translation": "Neither Paul nor Lena is coming today.",
+          "options": ["weder", "entweder", "sowohl"],
+          "answer": 0,
+          "why": "Noch is the partner of weder. Entweder goes with oder, sowohl with als auch."
+        },
+        {
+          "text": "Das Hotel war nicht billig, __ es hat uns gut gefallen.",
+          "translation": "The hotel wasn't cheap, but we liked it a lot.",
+          "options": ["sondern", "aber", "weder"],
+          "answer": 1,
+          "why": "Both parts are true, and nothing is swapped. So \"but\" is aber."
+        },
+        {
+          "text": "Du kannst __ mitkommen oder zu Hause bleiben.",
+          "translation": "You can either come along or stay at home.",
+          "options": ["weder", "sowohl", "entweder"],
+          "answer": 2,
+          "why": "Oder is the partner of entweder."
+        }
+      ],
+      "build": [
+        { "en": "We like both the sea and the mountains.", "tiles": ["Wir mögen", "sowohl", "das Meer", "als", "auch", "die Berge."] },
+        { "en": "I can neither sing nor dance.", "tiles": ["Ich", "kann", "weder", "singen", "noch", "tanzen."] },
+        { "en": "That wasn't my decision, but yours. (to a friend)", "tiles": ["Das", "war", "nicht", "meine", "Entscheidung,", "sondern", "deine."] }
+      ],
+      "grow": [
+        { "text": "Ich trinke Tee.", "translation": "I drink tea.", "note": "One thing." },
+        { "text": "Ich trinke sowohl Tee als auch Kaffee.", "translation": "I drink both tea and coffee.", "note": "Two things of the same kind, joined by the pair." },
+        { "text": "Morgens trinke ich sowohl Tee als auch Kaffee.", "translation": "In the morning, I drink both tea and coffee.", "note": "The time comes first, so ich moves behind the verb." },
+        {
+          "text": "Morgens trinke ich sowohl Tee als auch Kaffee, aber auf Zucker verzichte ich.",
+          "translation": "In the morning, I drink both tea and coffee, but I do without sugar.",
+          "note": "Verzichten goes with auf. The sugar comes first because it is the contrast."
+        }
+      ],
+      "mistakes": [
+        { "en": "I eat neither meat nor fish.", "wrong": "Ich esse weder Fleisch oder Fisch.", "right": "Ich esse weder Fleisch noch Fisch.", "why": "The partner of weder is noch. Oder belongs to entweder." },
+        {
+          "en": "That's not a cat but a dog.",
+          "wrong": "Das ist keine Katze, aber ein Hund.",
+          "right": "Das ist keine Katze, sondern ein Hund.",
+          "why": "After kein, when you put the right thing in place of the wrong one, \"but\" is sondern."
+        }
+      ],
+      "dialogue": {
+        "scene": "It's Friday evening. Lukas wants to do something with Aylin.",
+        "lines": [
+          { "who": "Lukas", "text": "Möchtest du ins Kino oder ins Theater?", "translation": "Would you like to go to the cinema or to the theatre?" },
+          { "who": "Aylin", "text": "Weder noch. Ich bin müde.", "translation": "Neither. I'm tired." },
+          { "who": "Lukas", "text": "Dann bleiben wir hier. Wir können entweder kochen oder Pizza bestellen.", "translation": "Then we'll stay here. We can either cook or order pizza." },
+          { "who": "Aylin", "text": "Pizza! Das ist eine leichte Entscheidung.", "translation": "Pizza! That's an easy decision." },
+          { "who": "Lukas", "text": "Mit Käse oder mit Fisch?", "translation": "With cheese or with fish?" },
+          { "who": "Aylin", "text": "Sowohl als auch. Für Pizza bin ich nie zu müde.", "translation": "Both. I'm never too tired for pizza." }
+        ],
+        "check": {
+          "q": "What do the two do in the end?",
+          "options": ["They go to the cinema", "They stay in and cook", "They stay in and order pizza"],
+          "answer": 2,
+          "why": "Aylin doesn't want to go out, and of kochen and bestellen she chooses the pizza."
+        }
+      },
+      "test": [
+        {
+          "q": "Somebody asks: \"Kaffee oder Tee?\" You don't want either of them. What do you say?",
+          "options": ["Sowohl als auch, bitte.", "Weder noch, danke.", "Beides, bitte."],
+          "answer": 1,
+          "why": "Weder noch works as a short answer: \"neither\". The other two both mean that you want tea and coffee."
+        },
+        {
+          "q": "\"Sie ist nicht nur Ärztin, sondern auch Künstlerin.\" What is she?",
+          "options": ["Both a doctor and an artist", "An artist, not a doctor", "A doctor, not an artist"],
+          "answer": 0,
+          "why": "Nicht nur … sondern auch says that both are true."
+        }
+      ],
+      "culture": "When the answer is a bit of yes and a bit of no, Germans say jein, a mix of ja and nein. It is a bit of a joke, but you can find it in the dictionary. After a jein, people expect you to explain."
+    },
+    {
+      "slug": "it-seems",
+      "title": "It seems so: guess and wonder",
+      "goal": "Say how sure you are, and make a good guess.",
+      "description": "Guess in German with scheinen ... zu, wohl, anscheinend and vermutlich, and use müsste, dürfte and könnte to say how sure you are. With story and audio.",
+      "intro": "The light is off, and nobody opens the door. You don't know anything for certain, but you can guess. In this lesson you learn to sound sure, fairly sure or not sure at all.",
+      "sentence": {
+        "text": "Die Nachbarn scheinen nicht zu Hause zu sein.",
+        "translation": "The neighbours don't seem to be at home.",
+        "parts": [
+          { "t": "Die", "means": "the" },
+          { "t": "Nachbarn", "means": "neighbours" },
+          { "t": "scheinen", "means": "seem", "note": "The same verb as in Die Sonne scheint.", "grammar": true },
+          { "t": "nicht", "means": "not" },
+          { "t": "zu Hause", "means": "at home", "note": "This zu belongs to Hause." },
+          { "t": "zu", "means": "to", "note": "This one belongs to the verb after it.", "grammar": true },
+          { "t": "sein.", "means": "be", "note": "The second verb stands at the end, with zu before it.", "grammar": true }
+        ]
+      },
+      "words": ["wohl", "der-eindruck", "auf-jeden-fall", "der-zweifel", "anscheinend", "vermuten", "moeglicherweise", "die-ursache"],
+      "grammar": {
+        "title": "scheinen … zu, wohl, müsste, dürfte, könnte",
+        "body": [
+          "Scheinen means \"to seem\". The other verb goes to the end with zu: Er scheint zu schlafen. The verb must fit the person: ich scheine, er scheint, sie scheinen.",
+          "Small words do the same job. Wohl, vermutlich and wahrscheinlich mean \"probably\", anscheinend \"apparently\", möglicherweise \"possibly\". Wohl stands inside the sentence: Er schläft wohl. The others can come first, too: Vermutlich schläft er.",
+          "The verbs müssen, dürfen and können can also show how sure you are. In a guess, muss is nearly certain, and müsste, dürfte and könnte are each a little less sure. Dürfte has nothing to do with being allowed here.",
+          "You can also say it in full: Ich vermute, dass … (\"I suppose that …\"), Ich habe den Eindruck, dass … (\"I have the impression that …\") or Ich habe meine Zweifel (\"I have my doubts\")."
+        ],
+        "pattern": "scheinen … zu + verb / verb + wohl / müsste, dürfte, könnte … sein",
+        "table": {
+          "head": ["Sentence", "Meaning", "How sure?"],
+          "rows": [
+            ["Das muss Lena sein.", "That must be Lena.", "nearly certain"],
+            ["Das müsste Lena sein.", "That should be Lena.", "I expect so"],
+            ["Das dürfte Lena sein.", "That's probably Lena.", "likely"],
+            ["Das könnte Lena sein.", "That could be Lena.", "possible"],
+            ["Das kann nicht Lena sein.", "That can't be Lena.", "impossible"]
+          ]
+        },
+        "examples": [
+          { "text": "Der Bus scheint Verspätung zu haben.", "translation": "The bus seems to be late." },
+          { "text": "Er hat wohl den Zug verpasst.", "translation": "He's probably missed the train." },
+          { "text": "Die Ursache dürfte der Sturm sein.", "translation": "The cause is probably the storm." }
+        ],
+        "tip": "Think of stairs: muss, müsste, dürfte, könnte. With each step down, you are a little less sure.",
+        "check": {
+          "q": "You find a key with Paul's name on it. What do you say?",
+          "options": ["Das kann nicht Pauls Schlüssel sein.", "Das muss Pauls Schlüssel sein.", "Das muss Pauls Schlüssel zu sein."],
+          "answer": 1,
+          "why": "His name is on it, so you are nearly certain: Das muss … sein. Only scheinen needs zu, müssen doesn't."
+        }
+      },
+      "fill": [
+        { "text": "Du scheinst müde __.", "translation": "You seem to be tired.", "options": ["zu sein", "sein", "bist"], "answer": 0, "why": "After scheinen, the second verb needs zu." },
+        {
+          "text": "Niemand macht auf. Sie sind __ nicht zu Hause.",
+          "translation": "Nobody is opening the door. They're probably not at home.",
+          "options": ["gern", "wohl", "je"],
+          "answer": 1,
+          "why": "Wohl turns a fact into a guess."
+        },
+        {
+          "text": "Ich habe den __, dass er uns nicht zuhört.",
+          "translation": "I have the impression that he isn't listening to us.",
+          "options": ["Vorteil", "Grund", "Eindruck"],
+          "answer": 2,
+          "why": "What you feel about somebody, without being certain, is an Eindruck."
+        }
+      ],
+      "build": [
+        { "en": "Mr Klein seems to be ill.", "tiles": ["Herr Klein", "scheint", "krank", "zu", "sein."] },
+        { "en": "The cause is probably the old heating.", "tiles": ["Die Ursache", "dürfte", "die alte", "Heizung", "sein."] },
+        {
+          "en": "They've probably forgotten the appointment.",
+          "tiles": ["Sie", "haben", "den Termin", "wohl", "vergessen."],
+          "also": [["Sie", "haben", "wohl", "den Termin", "vergessen."]]
+        }
+      ],
+      "grow": [
+        { "text": "Sie ist krank.", "translation": "She's ill.", "note": "You know it." },
+        { "text": "Sie ist wohl krank.", "translation": "She's probably ill.", "note": "With wohl, you only guess." },
+        { "text": "Sie scheint wieder krank zu sein.", "translation": "She seems to be ill again.", "note": "Now with scheinen: zu sein goes to the end." },
+        {
+          "text": "Sie scheint wieder krank zu sein, aber ich habe meine Zweifel.",
+          "translation": "She seems to be ill again, but I have my doubts.",
+          "note": "Zweifel is the same in the plural: der Zweifel, die Zweifel."
+        }
+      ],
+      "mistakes": [
+        { "en": "He seems to be sleeping.", "wrong": "Er scheint schlafen.", "right": "Er scheint zu schlafen.", "why": "Können and müssen go without zu, but scheinen needs it." },
+        { "en": "He's probably ill.", "wrong": "Wohl er ist krank.", "right": "Er ist wohl krank.", "why": "\"Probably\" can stand in many places. Wohl belongs after the verb." }
+      ],
+      "dialogue": {
+        "scene": "Clara comes into the kitchen, where Emre is sitting.",
+        "lines": [
+          { "who": "Clara", "text": "Der Schokoladenkuchen ist weg! Anscheinend war jemand hier.", "translation": "The chocolate cake is gone! Apparently somebody was here." },
+          { "who": "Emre", "text": "Das war vermutlich der Hund.", "translation": "That was probably the dog." },
+          { "who": "Clara", "text": "Der Hund schläft seit zwei Stunden.", "translation": "The dog has been asleep for two hours." },
+          { "who": "Emre", "text": "Dann war es wohl dein Bruder.", "translation": "Then it was probably your brother." },
+          { "who": "Clara", "text": "Das kann nicht sein. Er ist in Hamburg.", "translation": "That can't be. He's in Hamburg." },
+          { "who": "Emre", "text": "Seltsam. Dann finden wir die Ursache möglicherweise nie.", "translation": "Strange. Then we'll possibly never find the cause." },
+          { "who": "Clara", "text": "Emre, du hast Schokolade am Hemd.", "translation": "Emre, you've got chocolate on your shirt." }
+        ],
+        "check": { "q": "Who has probably eaten the cake?", "options": ["The dog", "Clara's brother", "Emre"], "answer": 2, "why": "The dog was asleep, the brother is in Hamburg, and Emre has chocolate on his shirt." }
+      },
+      "story": {
+        "title": "Somebody is in the kitchen",
+        "lines": [
+          { "text": "Es ist zwei Uhr nachts, und Nele kann nicht schlafen.", "translation": "It's two in the morning, and Nele can't sleep." },
+          { "text": "Plötzlich hört sie etwas in der Küche.", "translation": "Suddenly she hears something in the kitchen." },
+          { "text": "Mia kann das nicht sein. Sie scheint zu schlafen, denn ihre Tür ist zu.", "translation": "It can't be Mia. She seems to be asleep, because her door is closed." },
+          { "text": "\"Das könnte der Wind sein\", denkt Nele.", "translation": "\"That could be the wind,\" Nele thinks." },
+          { "text": "Aber dann lacht jemand. Das ist auf jeden Fall nicht der Wind!", "translation": "But then somebody laughs. That's definitely not the wind!" },
+          { "text": "Nele nimmt ihren Regenschirm und macht langsam die Tür auf.", "translation": "Nele takes her umbrella and slowly opens the door." },
+          { "text": "In der Küche sitzt Mia, isst Pizza und sieht einen Film auf dem Handy.", "translation": "Mia is sitting in the kitchen, eating pizza and watching a film on her phone." },
+          { "text": "\"Du hast wohl auch Hunger\", sagt sie. \"Aber warum hast du einen Regenschirm?\"", "translation": "\"You're probably hungry too,\" she says. \"But why do you have an umbrella?\"" }
+        ],
+        "check": { "q": "Who laughed in the kitchen?", "options": ["Mia", "A stranger", "Nele's neighbour"], "answer": 0, "why": "Nele thought that Mia was asleep, but Mia was in the kitchen with pizza and a film." }
+      },
+      "test": [
+        {
+          "q": "What does \"Er dürfte jetzt zu Hause sein\" mean?",
+          "options": ["He's allowed to be at home now.", "He's definitely at home now.", "He's probably at home now."],
+          "answer": 2,
+          "why": "Dürfte … sein is a guess that is likely to be right."
+        },
+        {
+          "q": "Which answer shows no doubt at all?",
+          "options": ["Vermutlich komme ich mit.", "Ich komme auf jeden Fall mit.", "Möglicherweise komme ich mit."],
+          "answer": 1,
+          "why": "Auf jeden Fall is \"definitely\". Vermutlich and möglicherweise leave a door open."
+        }
+      ],
+      "culture": "Anscheinend has a twin, scheinbar. In careful German, scheinbar means that something only looks that way and isn't true: Er schläft scheinbar means he is only pretending. In everyday speech, many people use it just like anscheinend."
+    }
+  ]
+}

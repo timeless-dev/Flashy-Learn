@@ -1,0 +1,713 @@
+{
+  "slug": "get-things-done",
+  "title": "Get things done",
+  "goal": "Deal with offices, repairs and flats, politely and in detail.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "so-and-still",
+      "title": "So and still: deshalb, trotzdem",
+      "goal": "Say what follows from something, and what happens anyway.",
+      "description": "Link your German sentences with deshalb (that's why), trotzdem (anyway) and also (so). Learn where the verb goes after them, with audio and practice.",
+      "intro": "With weil you can give a reason. Now you turn it around and start with the reason: it's raining, that's why we're staying at home. And sometimes you do it anyway. German has a short word for each, and the verb follows right behind.",
+      "sentence": {
+        "text": "Das Wetter ist schlecht, deshalb bleiben wir heute zu Hause.",
+        "translation": "The weather is bad, that's why we're staying at home today.",
+        "parts": [
+          { "t": "Das", "means": "the" },
+          { "t": "Wetter", "means": "weather" },
+          { "t": "ist", "means": "is" },
+          { "t": "schlecht,", "means": "bad" },
+          { "t": "deshalb", "means": "that's why", "note": "It brings the result.", "grammar": true },
+          { "t": "bleiben", "means": "stay", "note": "The verb comes right after deshalb.", "grammar": true },
+          { "t": "wir", "means": "we", "note": "Behind the verb, because deshalb has taken the first place." },
+          { "t": "heute", "means": "today" },
+          { "t": "zu Hause.", "means": "at home" }
+        ]
+      },
+      "words": ["deshalb", "trotzdem", "wichtig", "sparen", "also", "zufrieden", "egal", "das-obst", "dick"],
+      "grammar": {
+        "title": "deshalb and trotzdem, then the verb",
+        "body": [
+          "Weil gives the reason: Ich bleibe zu Hause, weil ich krank bin. Deshalb gives the result: Ich bin krank, deshalb bleibe ich zu Hause.",
+          "Deshalb takes the first place in its part of the sentence, just like heute. So the verb comes next, and the person comes after the verb. A little und in front doesn't change that: und deshalb bleibe ich zu Hause.",
+          "Trotzdem is for a surprise, like \"anyway\" or \"still\": Ich bin krank, trotzdem arbeite ich. Also means \"so\", and you know sonst, \"otherwise\". They all work the same way.",
+          "You can put these words after the verb too: Ich bleibe deshalb zu Hause. And also with a comma at the very start is just \"well\": Also, ich gehe jetzt."
+        ],
+        "pattern": "reason, + deshalb / trotzdem / also + verb + person",
+        "table": {
+          "head": ["First part", "Link", "Verb", "The rest"],
+          "rows": [
+            ["Ich bin krank,", "deshalb", "bleibe", "ich im Bett."],
+            ["Ich bin krank,", "trotzdem", "arbeite", "ich heute."],
+            ["Ich bin krank,", "also", "rufe", "ich den Arzt an."],
+            ["Ich bleibe im Bett,", "sonst", "bin", "ich morgen noch krank."]
+          ]
+        },
+        "examples": [
+          { "text": "Ich habe Hunger, deshalb koche ich jetzt.", "translation": "I'm hungry, that's why I'm cooking now." },
+          { "text": "Das Buch ist dick, trotzdem lese ich es gern.", "translation": "The book is thick, but I like reading it anyway." },
+          { "text": "Der Bus kommt nicht, also nehmen wir das Fahrrad.", "translation": "The bus isn't coming, so we're taking the bike." }
+        ],
+        "tip": "Treat deshalb and trotzdem like heute: first the word, then the verb.",
+        "check": {
+          "q": "How does the sentence go on? \"Der Mantel ist teuer, trotzdem ...\"",
+          "options": ["... ich kaufe ihn.", "... kaufe ich ihn.", "... ich ihn kaufe."],
+          "answer": 1,
+          "why": "Trotzdem has taken the first place, so the verb kaufe comes next."
+        }
+      },
+      "fill": [
+        {
+          "text": "Der Film war langweilig, __ sind wir früher gegangen.",
+          "translation": "The film was boring, that's why we left early.",
+          "options": ["weil", "trotzdem", "deshalb"],
+          "answer": 2,
+          "why": "Leaving is the result, so you need deshalb. After weil, the verb would go to the end."
+        },
+        {
+          "text": "Die Wohnung ist klein, __ bin ich zufrieden.",
+          "translation": "The flat is small, but I'm happy anyway.",
+          "options": ["trotzdem", "deshalb", "weil"],
+          "answer": 0,
+          "why": "You don't expect it, so it is trotzdem. Deshalb would mean that you like it because it is small."
+        },
+        {
+          "text": "Das Obst ist heute billig, also __ zwei Kilo Äpfel.",
+          "translation": "The fruit is cheap today, so I'm buying two kilos of apples.",
+          "options": ["ich kaufe", "kaufe ich", "ich kaufen"],
+          "answer": 1,
+          "why": "After also, the verb comes first and ich comes second."
+        }
+      ],
+      "build": [
+        {
+          "en": "It's late, that's why I'm taking the bus.",
+          "tiles": ["Es ist spät,", "deshalb", "nehme", "ich", "den Bus."],
+          "also": [["Es ist spät,", "ich", "nehme", "deshalb", "den Bus."]]
+        },
+        { "en": "The jacket is expensive, but I'm buying it anyway.", "tiles": ["Die Jacke", "ist teuer,", "trotzdem", "kaufe", "ich", "sie."] },
+        { "en": "I have an appointment tomorrow, so I'm not drinking wine today.", "tiles": ["Morgen", "habe ich", "einen Termin,", "also trinke", "ich heute", "keinen Wein."] }
+      ],
+      "grow": [
+        { "text": "Ich spare.", "translation": "I'm saving.", "note": "Sparen is for money or time." },
+        { "text": "Ich spare, deshalb koche ich.", "translation": "I'm saving, that's why I cook.", "note": "The result, with the verb right after deshalb." },
+        { "text": "Ich spare für eine Reise, deshalb koche ich zu Hause.", "translation": "I'm saving for a trip, that's why I cook at home.", "note": "Each half gets one more piece." },
+        {
+          "text": "Ich spare für eine Reise, deshalb koche ich zu Hause. Trotzdem ist das Geld immer weg!",
+          "translation": "I'm saving for a trip, that's why I cook at home. Still, the money is always gone!",
+          "note": "Trotzdem can start a new sentence. The verb ist follows."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm tired, that's why I'm staying at home.",
+          "wrong": "Ich bin müde, deshalb ich bleibe zu Hause.",
+          "right": "Ich bin müde, deshalb bleibe ich zu Hause.",
+          "why": "English keeps \"I\" in front of the verb. In German the verb comes right after deshalb."
+        },
+        {
+          "en": "I have a dog too.",
+          "wrong": "Ich habe also einen Hund.",
+          "right": "Ich habe auch einen Hund.",
+          "why": "Also looks like English \"also\", but the first sentence means \"So I have a dog\". \"Also\" and \"too\" are auch."
+        }
+      ],
+      "dialogue": {
+        "scene": "Lena and some friends are going out for dinner. She calls Jonas.",
+        "lines": [
+          { "who": "Lena", "text": "Wir gehen heute Pizza essen. Kommst du mit?", "translation": "We're going out for pizza today. Are you coming?" },
+          { "who": "Jonas", "text": "Leider nicht. Ich spare für den Urlaub, deshalb esse ich zu Hause.", "translation": "Sorry, no. I'm saving for my holiday, that's why I'm eating at home." },
+          { "who": "Lena", "text": "Und was gibt es bei dir?", "translation": "And what are you having?" },
+          { "who": "Jonas", "text": "Brot und Obst. Das ist gesund und billig.", "translation": "Bread and fruit. That's healthy and cheap." },
+          { "who": "Lena", "text": "Sehr gut! Hast du immer noch dein altes Handy?", "translation": "Very good! Do you still have your old phone?" },
+          { "who": "Jonas", "text": "Nein, ich habe ein neues. Es war teuer, trotzdem habe ich es gekauft.", "translation": "No, I have a new one. It was expensive, but I bought it anyway." },
+          { "who": "Lena", "text": "Jetzt fährst du also nicht ans Meer?", "translation": "So now you're not going to the sea?" },
+          { "who": "Jonas", "text": "Doch. Aber mit dem Fahrrad.", "translation": "I am. But by bike." }
+        ],
+        "check": { "q": "Why is Jonas eating at home?", "options": ["He doesn't like pizza", "He is saving money", "He is ill"], "answer": 1, "why": "He says: Ich spare für den Urlaub, deshalb esse ich zu Hause." }
+      },
+      "test": [
+        {
+          "q": "\"Es regnet. Trotzdem gehen wir schwimmen.\" What does that tell you?",
+          "options": ["The rain doesn't stop them.", "They go swimming because of the rain.", "They stay at home because of the rain."],
+          "answer": 0,
+          "why": "Trotzdem means \"anyway\": they go, and you wouldn't expect it."
+        },
+        {
+          "q": "Which sentence is correct?",
+          "options": ["Das ist mir wichtig, deshalb ich komme.", "Das ist mir wichtig, deshalb ich kommen.", "Das ist mir wichtig, deshalb komme ich."],
+          "answer": 2,
+          "why": "After deshalb the verb comes first, then the person: deshalb komme ich."
+        }
+      ],
+      "culture": "When Germans really don't mind, they say Das ist mir egal, or more casually Das ist mir wurst. That means \"It's sausage to me\". Use it with friends, not with your boss, because both can sound as if you don't care."
+    },
+    {
+      "slug": "wait-for-look-forward",
+      "title": "Wait for, look forward to",
+      "goal": "Use verbs with the right little word, and ask about them.",
+      "description": "Why do Germans wait \"on\" the bus? Learn verbs with a fixed little word, such as warten auf and denken an, and ask with worauf or auf wen. With audio.",
+      "intro": "In English you wait for a bus and look forward to a party. The little words for and to are fixed. German has such pairs too, but often with another little word than you expect.",
+      "sentence": {
+        "text": "Ich warte auf den Bus und denke an den Urlaub.",
+        "translation": "I'm waiting for the bus and thinking of my holiday.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "warte", "means": "wait" },
+          { "t": "auf", "means": "for", "note": "Warten always takes auf for what you wait for. Alone, auf means \"on\".", "grammar": true },
+          { "t": "den", "means": "the", "note": "Bus is a der word: den after warten auf." },
+          { "t": "Bus", "means": "bus" },
+          { "t": "und", "means": "and" },
+          { "t": "denke", "means": "think" },
+          { "t": "an", "means": "of", "note": "Denken takes an.", "grammar": true },
+          { "t": "den", "means": "the", "note": "German often says \"the holiday\" where English says \"my holiday\"." },
+          { "t": "Urlaub.", "means": "holiday" }
+        ]
+      },
+      "words": ["denken", "sich-freuen-auf", "sich-interessieren", "sich-aergern", "sich-erinnern", "die-pruefung", "der-besuch", "achten"],
+      "grammar": {
+        "title": "Verb and little word belong together",
+        "body": [
+          "Many verbs have a partner: warten auf, denken an, sich interessieren für. The partner rarely matches the English one, so learn the two as a pair.",
+          "In this lesson, auf, an, über and für go with den, die, das: Ich warte auf den Bus. Vor goes with dem and der: Ich habe Angst vor dem Hund.",
+          "For a thing, you ask with wo- and point back with da-: Worauf wartest du? \"What are you waiting for?\" Ich warte auch darauf. \"I'm waiting for it too.\" An r comes in before a vowel: worauf, daran. Without a vowel there is none: wofür, davor.",
+          "For a person, you keep the little word and add wen or ihn, sie, mich: Auf wen wartest du? Ich warte auf ihn."
+        ],
+        "pattern": "thing: worauf? darauf / person: auf wen? auf ihn",
+        "table": {
+          "head": ["Verb", "English", "Example"],
+          "rows": [
+            ["warten auf", "to wait for", "Ich warte auf den Bus."],
+            ["sich freuen auf", "to look forward to", "Wir freuen uns auf den Besuch."],
+            ["denken an", "to think of", "Denkst du an den Termin?"],
+            ["sich erinnern an", "to remember", "Ich erinnere mich an den Film."],
+            ["sich interessieren für", "to be interested in", "Er interessiert sich für Musik."],
+            ["sich ärgern über", "to be annoyed about", "Sie ärgert sich über das Wetter."],
+            ["achten auf", "to pay attention to", "Achte bitte auf die Ampel!"],
+            ["Angst haben vor", "to be afraid of", "Ich habe Angst vor der Prüfung."]
+          ]
+        },
+        "examples": [
+          { "text": "Ich freue mich auf das Wochenende.", "translation": "I'm looking forward to the weekend." },
+          { "text": "Worauf wartest du?", "translation": "What are you waiting for?" },
+          { "text": "Auf wen wartest du?", "translation": "Who are you waiting for?" }
+        ],
+        "tip": "Say the pair in one breath, as if it were one word: warten auf, denken an.",
+        "check": {
+          "q": "Your friend is waiting at the station, and you think they are waiting for a person. What do you ask?",
+          "options": ["Auf wen wartest du?", "Worauf wartest du?", "Für wen wartest du?"],
+          "answer": 0,
+          "why": "For a person, use the little word and wen. Worauf asks about a thing, and warten goes with auf, not für."
+        }
+      },
+      "fill": [
+        {
+          "text": "Interessierst du dich __ Musik?",
+          "translation": "Are you interested in music?",
+          "options": ["in", "auf", "für"],
+          "answer": 2,
+          "why": "The pair is sich interessieren für, although English says \"interested in\"."
+        },
+        {
+          "text": "Ich warte seit zehn Minuten auf __ Bus.",
+          "translation": "I've been waiting for the bus for ten minutes.",
+          "options": ["dem", "den", "der"],
+          "answer": 1,
+          "why": "Warten auf goes with den, die, das. Bus is a der word, so it is den."
+        },
+        {
+          "text": "Morgen hat Paul eine Prüfung. Er hat Angst __.",
+          "translation": "Paul has an exam tomorrow. He's afraid of it.",
+          "options": ["davor", "darauf", "dafür"],
+          "answer": 0,
+          "why": "The pair is Angst haben vor. For a thing, \"of it\" becomes davor."
+        }
+      ],
+      "build": [
+        { "en": "I'm looking forward to the weekend.", "tiles": ["Ich", "freue", "mich", "auf", "das", "Wochenende."] },
+        { "en": "She isn't interested in football.", "tiles": ["Sie", "interessiert", "sich", "nicht", "für", "Fußball."] },
+        { "en": "What are you thinking about? (to a friend)", "tiles": ["Woran", "denkst", "du", "gerade?"] }
+      ],
+      "grow": [
+        { "text": "Ich freue mich.", "translation": "I'm happy.", "note": "Alone, sich freuen means \"to be happy\"." },
+        { "text": "Ich freue mich auf den Besuch.", "translation": "I'm looking forward to the visit.", "note": "With auf, it looks ahead." },
+        { "text": "Ich freue mich auf den Besuch von meiner Oma.", "translation": "I'm looking forward to my grandma's visit.", "note": "Von and meiner say whose visit." },
+        {
+          "text": "Ich freue mich auf den Besuch von meiner Oma, denn ich habe sie lange nicht gesehen.",
+          "translation": "I'm looking forward to my grandma's visit, because I haven't seen her for a long time.",
+          "note": "Denn adds the reason."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm waiting for my sister.", "wrong": "Ich warte für meine Schwester.", "right": "Ich warte auf meine Schwester.", "why": "Für is the word-for-word \"for\". But warten goes with auf." },
+        {
+          "en": "The party is on Saturday. I'm looking forward to it.",
+          "wrong": "Die Party ist am Samstag. Ich freue mich auf es.",
+          "right": "Die Party ist am Samstag. Ich freue mich darauf.",
+          "why": "\"To it\" becomes one word: darauf. It works for all things, whether they are der, die or das words."
+        }
+      ],
+      "dialogue": {
+        "scene": "Sofia is telling Ben about her day, but he isn't really there.",
+        "lines": [
+          { "who": "Sofia", "text": "Ben? Woran denkst du gerade?", "translation": "Ben? What are you thinking about?" },
+          { "who": "Ben", "text": "Entschuldigung. Ich denke an die Prüfung morgen.", "translation": "Sorry. I'm thinking about the exam tomorrow." },
+          { "who": "Sofia", "text": "Hast du Angst davor?", "translation": "Are you afraid of it?" },
+          { "who": "Ben", "text": "Ja! Ich erinnere mich an nichts!", "translation": "Yes! I don't remember anything!" },
+          { "who": "Sofia", "text": "Dann denk doch an das Wochenende. Freust du dich nicht darauf?", "translation": "Then think of the weekend. Aren't you looking forward to it?" },
+          { "who": "Ben", "text": "Nein. Am Samstag haben wir Besuch von meiner Oma.", "translation": "No. On Saturday my grandma is visiting us." },
+          { "who": "Sofia", "text": "Aber das ist doch schön!", "translation": "But that's lovely!" },
+          { "who": "Ben", "text": "Sie war früher Lehrerin. Sie interessiert sich nur für meine Prüfungen.", "translation": "She used to be a teacher. All she's interested in is my exams." }
+        ],
+        "check": {
+          "q": "Why isn't Ben looking forward to the weekend?",
+          "options": ["He has to work on Saturday", "The exam is on Saturday", "His grandma will ask about the exam"],
+          "answer": 2,
+          "why": "She used to be a teacher and is only interested in his exams. The exam itself is tomorrow."
+        }
+      },
+      "test": [
+        {
+          "q": "Paul asks: \"Erinnerst du dich an Clara?\" You do. What do you answer?",
+          "options": ["Ja, ich erinnere mich daran.", "Ja, ich erinnere mich an sie.", "Ja, ich erinnere mich für sie."],
+          "answer": 1,
+          "why": "Clara is a person, so you say an sie. Daran is for things."
+        },
+        {
+          "q": "You can't wait for the holidays. What do you say?",
+          "options": ["Ich freue mich auf die Ferien.", "Ich freue mich an die Ferien.", "Ich freue mich für die Ferien."],
+          "answer": 0,
+          "why": "To look forward to something is sich freuen auf."
+        }
+      ],
+      "culture": "Besuch is the visit, but also the people who come: Wir haben Besuch means that you have visitors. And German has a word for the joy you feel before something nice happens: Vorfreude. A common saying calls it the best joy of all."
+    },
+    {
+      "slug": "find-a-flat",
+      "title": "Find a flat: more adjective endings",
+      "goal": "Describe a flat and the things in it in detail.",
+      "description": "German adjective endings after der, die and das are easier than they look: only -e or -en. Learn them while you look for a flat, with a table and audio.",
+      "intro": "You can already say ein kleiner Balkon. But what if you mean the small balcony, or a house with a small balcony? The good news: after der, die and das there are only two endings, -e and -en.",
+      "sentence": {
+        "text": "Die helle Wohnung mit dem kleinen Balkon gefällt mir.",
+        "translation": "I like the bright flat with the small balcony.",
+        "parts": [
+          { "t": "Die", "means": "the" },
+          { "t": "helle", "means": "bright", "note": "After die for one thing: -e.", "grammar": true },
+          { "t": "Wohnung", "means": "flat" },
+          { "t": "mit", "means": "with", "note": "Mit goes with dem and der." },
+          { "t": "dem", "means": "the", "note": "Balkon is a der word, so dem after mit." },
+          { "t": "kleinen", "means": "small", "note": "After dem: -en.", "grammar": true },
+          { "t": "Balkon", "means": "balcony" },
+          { "t": "gefällt", "means": "pleases" },
+          { "t": "mir.", "means": "me", "note": "\"The flat pleases me\" is how German says \"I like the flat\"." }
+        ]
+      },
+      "words": ["der-balkon", "hell", "dunkel", "die-miete", "der-garten", "das-gebaeude", "gemuetlich", "modern", "die-moebel"],
+      "grammar": {
+        "title": "After der, die, das: -e or -en",
+        "body": [
+          "In ein kleiner Balkon, the ending -er shows that Balkon is a der word, because ein doesn't show it. In der kleine Balkon, der does that job already. So the adjective has less to do and takes only -e or -en.",
+          "The ending is -e when you talk about one thing and the little word is der, die or das in its basic form: der kleine Balkon, die helle Küche, das alte Haus.",
+          "As soon as the little word changes, it is -en: den kleinen Balkon, mit dem kleinen Balkon, in der hellen Küche. All plurals take -en too: die hellen Zimmer. After einem and einer it is the same: in einem ruhigen Haus.",
+          "A few adjectives lose something when they get an ending: dunkel becomes die dunkle Küche, teuer becomes die teure Wohnung, and hoch becomes die hohe Miete."
+        ],
+        "pattern": "der / die / das + -e, den / dem / der (after mit, in) / plural + -en",
+        "table": {
+          "head": ["Role", "der word", "die word", "das word"],
+          "rows": [
+            ["who or what", "der kleine Garten", "die kleine Küche", "das kleine Zimmer"],
+            ["ich sehe ...", "den kleinen Garten", "die kleine Küche", "das kleine Zimmer"],
+            ["mit ...", "dem kleinen Garten", "der kleinen Küche", "dem kleinen Zimmer"],
+            ["mit ... (a)", "einem kleinen Garten", "einer kleinen Küche", "einem kleinen Zimmer"],
+            ["more than one", "die kleinen Gärten", "die kleinen Küchen", "die kleinen Zimmer"]
+          ]
+        },
+        "examples": [
+          { "text": "Der kleine Garten ist sehr schön.", "translation": "The small garden is very beautiful." },
+          { "text": "Ich nehme den dunklen Tisch.", "translation": "I'll take the dark table." },
+          { "text": "Wir wohnen in einem ruhigen Haus.", "translation": "We live in a quiet building." }
+        ],
+        "tip": "Three times -e in the basic form: der, die, das. If you see den, dem or a plural, say -en.",
+        "check": {
+          "q": "How does the sentence go on? \"Ich mag ...\"",
+          "options": ["... der kleine Garten.", "... den kleine Garten.", "... den kleinen Garten."],
+          "answer": 2,
+          "why": "The garden is what you like, so der becomes den. The little word has changed, so the ending is -en."
+        }
+      },
+      "fill": [
+        { "text": "Die __ Küche gefällt mir.", "translation": "I like the bright kitchen.", "options": ["helle", "hellen", "heller"], "answer": 0, "why": "One thing, with die in its basic form: -e." },
+        { "text": "Wir arbeiten in einem __ Gebäude.", "translation": "We work in a modern building.", "options": ["modernes", "modernen", "moderne"], "answer": 1, "why": "After einem the ending is -en." },
+        {
+          "text": "Die __ Möbel sind von meiner Oma.",
+          "translation": "The old furniture is from my grandma.",
+          "options": ["alte", "alter", "alten"],
+          "answer": 2,
+          "why": "Möbel is a plural, you can see it from sind. Plurals after die take -en."
+        }
+      ],
+      "build": [
+        { "en": "I like the old building with the big garden.", "tiles": ["Das alte Gebäude", "mit", "dem", "großen", "Garten", "gefällt mir."] },
+        { "en": "We live in a quiet house with a small garden.", "tiles": ["Wir wohnen", "in einem", "ruhigen", "Haus", "mit einem", "kleinen", "Garten."] },
+        { "en": "How much is the rent for the modern flat?", "tiles": ["Wie hoch", "ist", "die Miete", "für", "die", "moderne", "Wohnung?"] }
+      ],
+      "grow": [
+        { "text": "Ich suche eine Wohnung.", "translation": "I'm looking for a flat.", "note": "The start of every flat hunt." },
+        { "text": "Ich suche eine helle Wohnung.", "translation": "I'm looking for a bright flat.", "note": "After eine: helle." },
+        { "text": "Ich suche eine helle Wohnung mit einem kleinen Garten.", "translation": "I'm looking for a bright flat with a small garden.", "note": "After einem: -en." },
+        {
+          "text": "Ich suche eine helle Wohnung mit einem kleinen Garten in einer ruhigen Straße.",
+          "translation": "I'm looking for a bright flat with a small garden in a quiet street.",
+          "note": "After einer, for a place, it is -en too."
+        }
+      ],
+      "mistakes": [
+        { "en": "The big room is bright.", "wrong": "Das großes Zimmer ist hell.", "right": "Das große Zimmer ist hell.", "why": "The -s is for ein großes Zimmer. Das already shows it, so -e is enough." },
+        { "en": "We live in a small flat.", "wrong": "Wir wohnen in einer kleine Wohnung.", "right": "Wir wohnen in einer kleinen Wohnung.", "why": "After eine it is -e: eine kleine Wohnung. But after einer it is -en." }
+      ],
+      "dialogue": {
+        "scene": "Frau Yilmaz is showing Herr Klein a flat in her house in Leipzig.",
+        "lines": [
+          { "who": "Frau Yilmaz", "text": "Das ist die helle Wohnung aus dem Internet.", "translation": "This is the bright flat from the internet." },
+          { "who": "Herr Klein", "text": "Das große Zimmer ist sehr gemütlich. Und wo ist der Balkon?", "translation": "The big room is very cosy. And where is the balcony?" },
+          { "who": "Frau Yilmaz", "text": "Hinter der alten Tür. Aber seien Sie bitte vorsichtig!", "translation": "Behind the old door. But be careful, please!" },
+          { "who": "Herr Klein", "text": "Oh. Das ist kein Balkon, das ist ein Regal!", "translation": "Oh. That's not a balcony, that's a shelf!" },
+          { "who": "Frau Yilmaz", "text": "Dafür ist die Miete nicht hoch, und das Haus ist ruhig.", "translation": "But the rent isn't high, and the house is quiet." },
+          { "who": "Herr Klein", "text": "Sehr schön! Und wer wohnt in der dunklen Wohnung unten?", "translation": "Very nice! And who lives in the dark flat downstairs?" },
+          { "who": "Frau Yilmaz", "text": "Ich. Ich spiele Klavier, aber nur in der Nacht.", "translation": "I do. I play the piano, but only at night." }
+        ],
+        "check": {
+          "q": "What does Herr Klein find out at the end?",
+          "options": ["The rent is very high", "The house isn't quiet at night", "The dark flat is free too"],
+          "answer": 1,
+          "why": "Frau Yilmaz lives downstairs and plays the piano at night."
+        }
+      },
+      "test": [
+        {
+          "q": "Which sentence is correct?",
+          "options": ["Die helle Zimmer sind im alten Gebäude.", "Die hellen Zimmer sind im alten Gebäude.", "Die hellen Zimmer sind im alte Gebäude."],
+          "answer": 1,
+          "why": "Several rooms take -en after die. And im is in dem, so it is -en there too."
+        },
+        { "q": "Ein schöner Garten. What is it with der? \"Der ___ Garten\"", "options": ["schöne", "schöner", "schönen"], "answer": 0, "why": "Der shows the group already, so the adjective only takes -e." }
+      ],
+      "culture": "Read German flat adverts with care. The number of rooms leaves out the kitchen and the bathroom, so a two-room flat usually has one bedroom and a living room. Kaltmiete is the rent without heating and other costs. Warmmiete has them in it."
+    },
+    {
+      "slug": "at-the-office",
+      "title": "Could you help me? At the office",
+      "goal": "Ask for things politely at an office or a post office.",
+      "description": "Ask politely in German with könnten Sie, würden Sie and dürfte ich. Fill in a form, collect a parcel and learn why two dots make you sound friendlier.",
+      "intro": "Können Sie mir helfen? is fine. Könnten Sie mir helfen? is nicer. It is the same step as from \"can you\" to \"could you\", and in offices, shops and emails you hear it all the time.",
+      "sentence": {
+        "text": "Könnten Sie bitte das Formular ausfüllen und hier unterschreiben?",
+        "translation": "Could you please fill in the form and sign here?",
+        "parts": [
+          { "t": "Könnten", "means": "could", "note": "From können. With the two dots it is a polite question.", "grammar": true },
+          { "t": "Sie", "means": "you", "note": "The polite \"you\"." },
+          { "t": "bitte", "means": "please" },
+          { "t": "das", "means": "the" },
+          { "t": "Formular", "means": "form" },
+          { "t": "ausfüllen", "means": "fill in", "note": "At the end, as after können.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "hier", "means": "here" },
+          { "t": "unterschreiben?", "means": "sign", "note": "The second verb at the end." }
+        ]
+      },
+      "words": ["das-formular", "unterschreiben", "der-ausweis", "das-paket", "ausfuellen", "koennten-sie-mir-bitte-helfen", "die-post", "die-adresse"],
+      "grammar": {
+        "title": "könnten, würden, hätte, dürfte",
+        "body": [
+          "To be extra polite, German changes the verb: können becomes könnten, \"could\". The other verb stays at the end: Könnten Sie das Formular ausfüllen?",
+          "Würden Sie is \"would you\". It asks somebody to do something: Würden Sie bitte warten? And ich würde gern is \"I would like to\", with a verb at the end. For a thing you already know ich hätte gern: Ich hätte gern ein Formular.",
+          "Dürfte ich comes from dürfen and is the most careful question, like \"may I\": Dürfte ich Ihren Ausweis sehen?",
+          "This works with friends too: Könntest du mir helfen? The endings are the same for all these words."
+        ],
+        "pattern": "Könnten / Würden Sie + bitte + ... + verb?",
+        "table": {
+          "head": ["Who", "could", "would", "would have"],
+          "rows": [
+            ["ich", "könnte", "würde", "hätte"],
+            ["du", "könntest", "würdest", "hättest"],
+            ["er / sie / es", "könnte", "würde", "hätte"],
+            ["wir", "könnten", "würden", "hätten"],
+            ["ihr", "könntet", "würdet", "hättet"],
+            ["sie / Sie", "könnten", "würden", "hätten"]
+          ]
+        },
+        "examples": [
+          { "text": "Könnten Sie mir bitte helfen?", "translation": "Could you help me, please? (polite)" },
+          { "text": "Würdest du bitte kurz warten?", "translation": "Would you wait a moment, please? (to a friend)" },
+          { "text": "Dürfte ich Ihren Ausweis sehen?", "translation": "May I see your ID card? (polite)" }
+        ],
+        "tip": "The dots make it polite. Ich konnte is about the past, ich könnte is \"I could\".",
+        "check": {
+          "q": "What does \"Könnte ich das Formular haben?\" mean?",
+          "options": ["Could I have the form?", "Did I have the form?", "Do I have to have the form?"],
+          "answer": 0,
+          "why": "Könnte with dots asks politely. The past would be konnte."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ Sie mir bitte helfen?",
+          "translation": "Could you help me, please? (polite)",
+          "options": ["Konnten", "Könnte", "Könnten"],
+          "answer": 2,
+          "why": "You need the dots for a polite question, and -en for Sie."
+        },
+        {
+          "text": "__ du bitte kurz warten? Ich bin gleich fertig.",
+          "translation": "Would you wait a moment, please? I'll be ready in a minute. (to a friend)",
+          "options": ["Würden", "Würdest", "Würde"],
+          "answer": 1,
+          "why": "With du the ending is -est: würdest."
+        },
+        {
+          "text": "__ ich bitte Ihren Ausweis sehen?",
+          "translation": "May I see your ID card, please? (polite)",
+          "options": ["Dürfte", "Dürften", "Dürftest"],
+          "answer": 0,
+          "why": "Ich takes the form without -n or -st: dürfte."
+        }
+      ],
+      "build": [
+        {
+          "en": "Could you fill in this form, please? (polite)",
+          "tiles": ["Könnten", "Sie", "bitte", "dieses", "Formular", "ausfüllen?"],
+          "also": [["Könnten", "Sie", "dieses", "Formular", "bitte", "ausfüllen?"]]
+        },
+        {
+          "en": "Could I have your address, please? (polite)",
+          "tiles": ["Könnte", "ich", "bitte", "Ihre", "Adresse", "haben?"],
+          "also": [["Könnte", "ich", "Ihre", "Adresse", "bitte", "haben?"]]
+        },
+        {
+          "en": "I would like to send this parcel to Vienna.",
+          "tiles": ["Ich", "würde", "gern", "dieses Paket", "nach Wien", "schicken."],
+          "also": [["Ich", "würde", "dieses Paket", "gern", "nach Wien", "schicken."]]
+        }
+      ],
+      "grow": [
+        { "text": "Könnten Sie warten?", "translation": "Could you wait?", "note": "Polite already." },
+        { "text": "Könnten Sie bitte kurz warten?", "translation": "Could you wait a moment, please?", "note": "Bitte and kurz stand before the second verb." },
+        { "text": "Könnten Sie bitte kurz warten und das Formular ausfüllen?", "translation": "Could you wait a moment, please, and fill in the form?", "note": "A second request. Könnten Sie is said only once." },
+        {
+          "text": "Könnten Sie bitte kurz warten und das Formular mit Ihrer Adresse ausfüllen?",
+          "translation": "Could you wait a moment, please, and fill in the form with your address?",
+          "note": "The verb stays at the end, however long the sentence gets."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "Could you help me, please? (polite)",
+          "wrong": "Konnten Sie mir bitte helfen?",
+          "right": "Könnten Sie mir bitte helfen?",
+          "why": "Without the dots it is the past: \"Were you able to\". The dots make the polite question."
+        },
+        {
+          "en": "I would like a form, please.",
+          "wrong": "Ich würde gern ein Formular, bitte.",
+          "right": "Ich hätte gern ein Formular, bitte.",
+          "why": "Ich würde gern needs a verb at the end, such as haben or abholen. For a thing alone, say ich hätte gern."
+        }
+      ],
+      "dialogue": {
+        "scene": "Aylin wants to collect a parcel at the post office.",
+        "lines": [
+          { "who": "Clerk", "text": "Guten Morgen! Wie kann ich Ihnen helfen?", "translation": "Good morning! How can I help you?" },
+          { "who": "Aylin", "text": "Guten Morgen! Ich würde gern ein Paket abholen.", "translation": "Good morning! I'd like to collect a parcel." },
+          { "who": "Clerk", "text": "Gern. Dürfte ich bitte Ihren Ausweis sehen?", "translation": "Of course. May I see your ID card, please?" },
+          { "who": "Aylin", "text": "Natürlich. Oh nein, der ist zu Hause!", "translation": "Of course. Oh no, it's at home!" },
+          { "who": "Clerk", "text": "Haben Sie etwas anderes mit Ihrem Namen und Ihrer Adresse?", "translation": "Do you have anything else with your name and address on it?" },
+          { "who": "Aylin", "text": "Ja! Mein Paket. Könnten Sie es bitte holen?", "translation": "Yes! My parcel. Could you get it, please?" },
+          { "who": "Clerk", "text": "Gute Idee! Aber ich brauche leider trotzdem Ihren Ausweis.", "translation": "Good idea! But I'm afraid I still need your ID card." }
+        ],
+        "check": {
+          "q": "Why does Aylin have to come back?",
+          "options": ["The parcel hasn't arrived yet", "The address on the parcel is wrong", "Her ID card is at home"],
+          "answer": 2,
+          "why": "The clerk needs the Ausweis, and Aylin says it is zu Hause."
+        }
+      },
+      "test": [
+        {
+          "q": "You didn't understand the person at the office. How do you ask politely?",
+          "options": ["Sprechen Sie langsamer!", "Könnten Sie das bitte noch einmal sagen?", "Du könntest das noch einmal sagen."],
+          "answer": 1,
+          "why": "Könnten Sie with bitte is polite and fits a stranger. Du doesn't fit here."
+        },
+        {
+          "q": "What is the difference between ich konnte and ich könnte?",
+          "options": ["Konnte is the past, könnte means \"could\" or \"would be able to\"", "Konnte is polite, könnte isn't", "There is none, both are the past"],
+          "answer": 0,
+          "why": "The dots matter: ich konnte gestern kommen, but ich könnte morgen kommen."
+        }
+      ],
+      "culture": "When you move into a flat in Germany, you have to register your address at the town's office, normally within two weeks. This is called Anmeldung. You need it for many other things later, so many people book the appointment early."
+    },
+    {
+      "slug": "have-it-repaired",
+      "title": "It's broken: have it repaired",
+      "goal": "Say that something doesn't work and that somebody else will fix it.",
+      "description": "Something is broken? Learn German lassen: have your car repaired, your hair cut or your heating checked, and let people do things. With audio and a story.",
+      "intro": "The heating is cold and the car makes strange noises. You won't repair them yourself, you'll have them repaired. German has one short verb for that, lassen, and it can also mean \"to let\" and \"to leave\".",
+      "sentence": {
+        "text": "Meine Heizung ist kaputt, deshalb lasse ich sie reparieren.",
+        "translation": "My heating is broken, so I'm having it repaired.",
+        "parts": [
+          { "t": "Meine", "means": "my" },
+          { "t": "Heizung", "means": "heating" },
+          { "t": "ist", "means": "is" },
+          { "t": "kaputt,", "means": "broken" },
+          { "t": "deshalb", "means": "that's why" },
+          { "t": "lasse", "means": "have", "note": "Somebody else will do it for me.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "sie", "means": "it", "note": "Heizung is a die word, so \"it\" is sie." },
+          { "t": "reparieren.", "means": "repaired", "note": "The basic form, at the end.", "grammar": true }
+        ]
+      },
+      "words": ["lassen", "kaputt", "die-werkstatt", "der-friseur", "die-heizung", "funktionieren", "der-handwerker", "die-rechnung", "kaputtgehen"],
+      "grammar": {
+        "title": "lassen + verb: somebody else does it",
+        "body": [
+          "Ich repariere das Auto means that you do the work yourself. Ich lasse das Auto reparieren means that you have it done, for example at a garage. The second verb goes to the end in its basic form, as after können.",
+          "The a of lassen gets dots with du and er / sie / es: du lässt, er lässt. For your own hair or body, add mir, dir or sich: Ich lasse mir die Haare schneiden, \"I'm having my hair cut\".",
+          "In the spoken past, lassen stays as it is behind the other verb: Ich habe das Auto reparieren lassen.",
+          "Lassen has two more jobs. It means \"to let\": Lass mich schlafen! And without a second verb it means \"to leave\": Ich lasse den Schlüssel hier. In that case the past is gelassen."
+        ],
+        "pattern": "lassen + thing + verb at the end",
+        "table": {
+          "head": ["Who", "lassen", "What", "Verb"],
+          "rows": [
+            ["ich", "lasse", "das Auto", "reparieren"],
+            ["du", "lässt", "das Auto", "reparieren"],
+            ["er / sie / es", "lässt", "das Auto", "reparieren"],
+            ["wir", "lassen", "das Auto", "reparieren"],
+            ["ihr", "lasst", "das Auto", "reparieren"],
+            ["sie / Sie", "lassen", "das Auto", "reparieren"]
+          ]
+        },
+        "examples": [
+          { "text": "Ich lasse mein Fahrrad reparieren.", "translation": "I'm having my bike repaired." },
+          { "text": "Lässt du die Fenster putzen?", "translation": "Do you have the windows cleaned?" },
+          { "text": "Lass mich das machen!", "translation": "Let me do that!" }
+        ],
+        "tip": "Lassen is a verb for lazy people: you lean back, and somebody else does the work.",
+        "check": {
+          "q": "\"Tim lässt das Bad putzen.\" What does Tim do?",
+          "options": ["He cleans the bathroom himself.", "He leaves the bathroom dirty.", "He has the bathroom cleaned."],
+          "answer": 2,
+          "why": "With lassen and a second verb, somebody else does the work."
+        }
+      },
+      "fill": [
+        {
+          "text": "Frau Weber __ die Heizung reparieren.",
+          "translation": "Ms Weber is having the heating repaired.",
+          "options": ["lasst", "lässt", "lassen"],
+          "answer": 1,
+          "why": "With er and sie, lassen gets dots: lässt."
+        },
+        {
+          "text": "Ich habe mein Auto reparieren __.",
+          "translation": "I've had my car repaired.",
+          "options": ["lassen", "gelassen", "lasse"],
+          "answer": 0,
+          "why": "After a second verb, the past uses lassen, not gelassen."
+        },
+        {
+          "text": "Die Tür ist kaputt. Wir lassen einen Handwerker __.",
+          "translation": "The door is broken. We're getting a tradesperson to come.",
+          "options": ["kommt", "zu kommen", "kommen"],
+          "answer": 2,
+          "why": "The second verb stands at the end in its basic form, without zu."
+        }
+      ],
+      "build": [
+        { "en": "I have to have my car repaired.", "tiles": ["Ich", "muss", "mein", "Auto", "reparieren", "lassen."] },
+        { "en": "Where do you have your bike repaired? (to a friend)", "tiles": ["Wo", "lässt", "du", "dein", "Fahrrad", "reparieren?"] },
+        { "en": "Let me pay the bill! (to a friend)", "tiles": ["Lass", "mich", "die", "Rechnung", "bezahlen!"] }
+      ],
+      "grow": [
+        { "text": "Mein Auto ist kaputt.", "translation": "My car is broken.", "note": "The problem." },
+        { "text": "Mein Auto ist kaputt, ich lasse es reparieren.", "translation": "My car is broken, I'm having it repaired.", "note": "Auto is a das word, so \"it\" is es." },
+        {
+          "text": "Mein Auto ist kaputt, deshalb lasse ich es in der Werkstatt reparieren.",
+          "translation": "My car is broken, so I'm having it repaired at the garage.",
+          "note": "After deshalb the verb comes first. The place stands before the last verb."
+        },
+        {
+          "text": "Mein Auto ist kaputt, deshalb lasse ich es in der Werkstatt reparieren, und du bezahlst die Rechnung!",
+          "translation": "My car is broken, so I'm having it repaired at the garage, and you're paying the bill!",
+          "note": "Now you know who drove it last."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm having my computer repaired.",
+          "wrong": "Ich habe meinen Computer repariert.",
+          "right": "Ich lasse meinen Computer reparieren.",
+          "why": "The first sentence is correct German, but it means \"I repaired my computer\". You did it yourself."
+        },
+        { "en": "My phone stopped working yesterday.", "wrong": "Mein Handy hat gestern kaputtgegangen.", "right": "Mein Handy ist gestern kaputtgegangen.", "why": "Kaputtgehen is a change, so its past needs sein." }
+      ],
+      "dialogue": {
+        "scene": "Clara is visiting Emre. It is January.",
+        "lines": [
+          { "who": "Clara", "text": "Brr! Warum ist es bei dir so kalt?", "translation": "Brr! Why is it so cold in your flat?" },
+          { "who": "Emre", "text": "Die Heizung funktioniert seit gestern nicht mehr.", "translation": "The heating hasn't worked since yesterday." },
+          { "who": "Clara", "text": "Dann lass sie doch reparieren!", "translation": "Then have it repaired!" },
+          { "who": "Emre", "text": "Handwerker sind teuer. Ich kann das auch!", "translation": "Tradespeople are expensive. I can do that too!" },
+          { "who": "Clara", "text": "Das hast du bei deinem Auto auch gesagt.", "translation": "That's what you said about your car, too." },
+          { "who": "Emre", "text": "Na und? Das Auto fährt wieder.", "translation": "So what? The car is running again." },
+          { "who": "Clara", "text": "Ja, nach zwei Wochen in der Werkstatt. Erinnerst du dich an die Rechnung?", "translation": "Yes, after two weeks at the garage. Do you remember the bill?" },
+          { "who": "Emre", "text": "Okay, okay. Ich rufe jemanden an.", "translation": "Okay, okay. I'll call somebody." }
+        ],
+        "check": {
+          "q": "What will Emre do about the heating?",
+          "options": ["He'll have it repaired", "He'll repair it himself", "He'll wait until spring"],
+          "answer": 0,
+          "why": "Clara reminds him of the bill, and he says: Ich rufe jemanden an."
+        }
+      },
+      "story": {
+        "title": "An expensive week",
+        "lines": [
+          { "text": "Herr Klein repariert nie etwas. Er lässt immer alles reparieren.", "translation": "Mr Klein never repairs anything. He always has everything repaired." },
+          { "text": "Am Montag geht die Heizung kaputt, also ruft er eine Handwerkerin an.", "translation": "On Monday the heating breaks down, so he calls a tradeswoman." },
+          { "text": "Am Dienstag funktioniert die Heizung wieder, aber die Rechnung ist hoch.", "translation": "On Tuesday the heating works again, but the bill is high." },
+          { "text": "Am Mittwoch bringt er das alte Auto in die Werkstatt.", "translation": "On Wednesday he takes the old car to the garage." },
+          { "text": "Er muss lange warten, deshalb geht er zum Friseur und lässt sich die Haare schneiden.", "translation": "He has to wait a long time, so he goes to the hairdresser and has his hair cut." },
+          { "text": "Am Donnerstag hat Herr Klein warme Füße, schöne Haare und kein Geld mehr.", "translation": "On Thursday Mr Klein has warm feet, beautiful hair and no money left." },
+          { "text": "Da ruft Frau Weber an: \"Meine Lampe ist kaputt. Könnten Sie mir bitte helfen?\"", "translation": "Then Ms Weber calls: \"My lamp is broken. Could you help me, please?\"" },
+          { "text": "\"Natürlich!\", sagt er. \"Ich kenne eine sehr gute Handwerkerin.\"", "translation": "\"Of course!\" he says. \"I know a very good tradeswoman.\"" }
+        ],
+        "check": {
+          "q": "How does Herr Klein help Frau Weber?",
+          "options": ["He repairs her lamp", "He tells her who can repair it", "He pays her bill"],
+          "answer": 1,
+          "why": "He never repairs anything himself. He only knows somebody who can do it."
+        }
+      },
+      "test": [
+        {
+          "q": "Which sentence tells you that Mia does the work herself?",
+          "options": ["Mia lässt ihr Fahrrad reparieren.", "Mia hat ihr Fahrrad reparieren lassen.", "Mia repariert ihr Fahrrad."],
+          "answer": 2,
+          "why": "With lassen, somebody else does it. Without lassen, it is Mia."
+        },
+        {
+          "q": "Your friend wants to pay, but it's your turn. What do you say?",
+          "options": ["Lass mich bezahlen!", "Lass mich zu bezahlen!", "Lass ich bezahlen!"],
+          "answer": 0,
+          "why": "After lassen, the second verb has no zu, and \"me\" is mich."
+        }
+      ],
+      "culture": "Skilled trades are taught in a special way in Germany, Austria and Switzerland. Young people learn at a company and go to school at the same time, usually for about three years. This is called eine Ausbildung, or eine Lehre."
+    }
+  ]
+}

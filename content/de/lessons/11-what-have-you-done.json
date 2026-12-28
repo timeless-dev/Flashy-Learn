@@ -1,0 +1,653 @@
+{
+  "slug": "what-have-you-done",
+  "title": "What have you done?",
+  "goal": "Talk about what you have done, already and not yet.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "i-have-done",
+      "title": "I have done: gemacht, gekauft",
+      "goal": "Say what you did yesterday.",
+      "description": "Talk about yesterday in German: ich habe gemacht, du hast gekauft. Learn how ge- and -t build the spoken past, and where the second part goes. With audio.",
+      "intro": "Until now, everything happened today, tomorrow or every week. Now you can talk about yesterday. In conversation, Germans use one past form for most verbs, and you already know half of it: haben.",
+      "sentence": {
+        "text": "Wir haben gestern Musik gehört und viel gelacht.",
+        "translation": "We listened to music yesterday and laughed a lot.",
+        "parts": [
+          { "t": "Wir", "means": "we" },
+          { "t": "haben", "means": "have", "note": "The first half of the past. It stands in second place and changes with the person.", "grammar": true },
+          { "t": "gestern", "means": "yesterday" },
+          { "t": "Musik", "means": "music" },
+          { "t": "gehört", "means": "listened to, heard", "note": "From hören: ge- in front, -t at the end. It stands at the end of its part of the sentence.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "viel", "means": "a lot" },
+          { "t": "gelacht.", "means": "laughed", "note": "From lachen. Haben counts for this verb too, so you don't repeat it.", "grammar": true }
+        ]
+      },
+      "words": ["gestern", "lachen", "holen", "der-film", "weinen", "reden", "kosten", "die-party", "das-spiel"],
+      "grammar": {
+        "title": "haben and a ge-form",
+        "body": [
+          "The German past has two halves. The first is haben, and it changes with the person: ich habe, du hast. The second is the ge-form, and it stays the same for everybody: gemacht. Grammar books call the pair the perfect.",
+          "To make the ge-form of a regular verb, take off -en, put ge- in front and -t at the end: kaufen, gekauft. After a t or d you need -et, because you couldn't hear a -t alone: arbeiten, gearbeitet; reden, geredet; kosten, gekostet.",
+          "Haben goes where the verb usually stands. The ge-form goes to the end: Ich habe gestern Brot gekauft. In a yes or no question, haben comes first: Hast du Brot gekauft?",
+          "One German form does the work of two English ones. Ich habe gekocht is \"I cooked\" and \"I have cooked\". So it goes well with gestern, although you can't say \"I have cooked yesterday\" in English."
+        ],
+        "pattern": "haben + ... + ge- + verb + -t",
+        "table": {
+          "head": ["Who", "haben", "What somebody did"],
+          "rows": [
+            ["ich", "habe", "Brot geholt"],
+            ["du", "hast", "viel gelacht"],
+            ["er / sie / es", "hat", "Fußball gespielt"],
+            ["wir", "haben", "Musik gehört"],
+            ["ihr", "habt", "einen Film gesucht"],
+            ["sie / Sie", "haben", "gestern gearbeitet"]
+          ]
+        },
+        "examples": [
+          { "text": "Was hast du gestern gemacht?", "translation": "What did you do yesterday?" },
+          { "text": "Ich habe Brot und Milch geholt.", "translation": "I went and got bread and milk." },
+          { "text": "Die Jacke hat hundert Euro gekostet.", "translation": "The jacket cost a hundred euros." }
+        ],
+        "tip": "The two halves are like a pair of brackets around the rest: habe ... gemacht. So listen until the last word. That's where you hear what happened.",
+        "check": {
+          "q": "How do you say \"I worked yesterday\"?",
+          "options": ["Ich arbeite gestern.", "Ich habe gestern gearbeitet.", "Ich habe gestern arbeiten."],
+          "answer": 1,
+          "why": "You need both halves: habe in second place and the ge-form at the end. Arbeiten ends in -et here because of its t."
+        }
+      },
+      "fill": [
+        {
+          "text": "Was hast du gestern __?",
+          "translation": "What did you do yesterday? (to a friend)",
+          "options": ["machen", "machst", "gemacht"],
+          "answer": 2,
+          "why": "Hast is only the first half. The second half is the ge-form: gemacht."
+        },
+        {
+          "text": "Wir __ auf der Party viel gelacht.",
+          "translation": "We laughed a lot at the party.",
+          "options": ["haben", "habt", "hat"],
+          "answer": 0,
+          "why": "Only haben changes with the person. With wir it is haben."
+        },
+        {
+          "text": "Das Spiel hat zwanzig Euro __.",
+          "translation": "The game cost twenty euros.",
+          "options": ["gekosten", "gekostet", "kostet"],
+          "answer": 1,
+          "why": "Kosten is regular: ge- in front, and -et at the end because of the t."
+        }
+      ],
+      "build": [
+        { "en": "Yesterday we cooked and talked a lot.", "tiles": ["Gestern", "haben", "wir", "gekocht", "und", "viel geredet."] },
+        { "en": "Did the jacket cost a lot of money?", "tiles": ["Hat", "die Jacke", "viel", "Geld", "gekostet?"] },
+        { "en": "My brother went to get the bread and cleaned the kitchen.", "tiles": ["Mein Bruder", "hat", "das Brot", "geholt", "und", "die Küche", "geputzt."] }
+      ],
+      "grow": [
+        { "text": "Ich habe gekocht.", "translation": "I cooked.", "note": "The two halves stand side by side, because there is nothing in between yet." },
+        { "text": "Ich habe gestern gekocht.", "translation": "I cooked yesterday.", "note": "Gestern goes between the two halves." },
+        { "text": "Ich habe gestern Suppe gekocht.", "translation": "I made soup yesterday.", "note": "The thing you cook comes after the time." },
+        { "text": "Ich habe gestern Suppe gekocht und wir haben viel geredet.", "translation": "I made soup yesterday and we talked a lot.", "note": "A new person needs a haben of their own." }
+      ],
+      "mistakes": [
+        { "en": "I bought a phone.", "wrong": "Ich habe gekauft ein Handy.", "right": "Ich habe ein Handy gekauft.", "why": "In English the two halves stay together. In German the ge-form waits until the end." },
+        { "en": "I've learned a lot of German.", "wrong": "Ich habe viel Deutsch lernt.", "right": "Ich habe viel Deutsch gelernt.", "why": "The -t alone isn't enough. A regular verb such as lernen needs ge- as well." }
+      ],
+      "dialogue": {
+        "scene": "Monday morning at work. Ben tells Nele about his weekend.",
+        "lines": [
+          { "who": "Nele", "text": "Na, Ben, was hast du gestern gemacht?", "translation": "So, Ben, what did you do yesterday?" },
+          { "who": "Ben", "text": "Paul hat Geburtstag gefeiert, und ich habe für die Party gekocht.", "translation": "Paul celebrated his birthday, and I cooked for the party." },
+          { "who": "Nele", "text": "Du hast gekocht? Und? Hat es geschmeckt?", "translation": "You cooked? And? Did it taste good?" },
+          { "who": "Ben", "text": "Hm. Paul hat geweint und Mia hat gelacht.", "translation": "Hm. Paul cried and Mia laughed." },
+          { "who": "Nele", "text": "Oh nein! Und was habt ihr gemacht?", "translation": "Oh no! And what did you do?" },
+          { "who": "Ben", "text": "Wir haben Pizza geholt. Sie hat hundert Euro gekostet.", "translation": "We went to get pizza. It cost a hundred euros." },
+          { "who": "Nele", "text": "Hundert Euro? Kauf lieber ein Kochbuch!", "translation": "A hundred euros? You'd better buy a cookbook!" }
+        ],
+        "check": { "q": "What did people eat at the party in the end?", "options": ["Pizza", "Ben's food", "Paul's birthday cake"], "answer": 0, "why": "Ben's food made Paul cry, so they got pizza: Wir haben Pizza geholt." }
+      },
+      "test": [
+        {
+          "q": "What can Ich habe gekocht mean?",
+          "options": ["Only \"I have cooked\"", "Only \"I had to cook\"", "\"I cooked\" or \"I have cooked\""],
+          "answer": 2,
+          "why": "One spoken past form covers both English forms."
+        },
+        { "q": "What is the ge-form of reden, \"to talk\"?", "options": ["geredt", "geredet", "gereden"], "answer": 1, "why": "Reden is regular, and after a d the ending is -et." }
+      ],
+      "culture": "In southern Germany, Austria and Switzerland, people use this form for nearly everything in the past, even in long stories. In the north you hear a second, shorter past form more often. You meet it in the next unit."
+    },
+    {
+      "slug": "written-and-found",
+      "title": "Written, found, lost: ge- and -en",
+      "goal": "Say what you wrote, found, lost and won.",
+      "description": "Learn the German past forms that end in -en: geschrieben, gefunden, getrunken, gesehen. See which vowels change, and tell a friend what you lost. With audio.",
+      "intro": "English has \"cooked\" and \"laughed\", but also \"written\" and \"stolen\". German is just the same. Many of the most common verbs have a ge-form of their own, and it ends in -en.",
+      "sentence": {
+        "text": "Ich habe meinen Ring verloren, aber Mia hat ihn gefunden.",
+        "translation": "I lost my ring, but Mia found it.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "habe", "means": "have", "note": "The first half, as in the last lesson." },
+          { "t": "meinen", "means": "my", "note": "The ring is what I lost, so mein gets -en." },
+          { "t": "Ring", "means": "ring" },
+          { "t": "verloren,", "means": "lost", "note": "From verlieren. A verb with ver- takes no extra ge-.", "grammar": true },
+          { "t": "aber", "means": "but" },
+          { "t": "Mia", "means": "Mia" },
+          { "t": "hat", "means": "has" },
+          { "t": "ihn", "means": "it", "note": "Der Ring, so \"it\" is ihn here." },
+          { "t": "gefunden.", "means": "found", "note": "From finden: ge- in front, -en at the end, and i becomes u.", "grammar": true }
+        ]
+      },
+      "words": ["finden", "schreiben", "der-ring", "singen", "verlieren", "gewinnen", "stehlen", "das-lied", "die-nachricht"],
+      "grammar": {
+        "title": "Ge-forms with -en",
+        "body": [
+          "Some verbs end in -en in the past, not in -t, and the vowel often changes: schreiben, geschrieben; finden, gefunden. English does this too: write, written; steal, stolen.",
+          "You can't work these forms out, so learn them with the verb. A few patterns help. Verbs with -in- often change to -un-: finden, gefunden; singen, gesungen; trinken, getrunken. Others keep their vowel: lesen, gelesen; sehen, gesehen; schlafen, geschlafen.",
+          "Some verbs already start with a small front part such as ver- or ge-. They take no second ge-: verlieren, verloren; vergessen, vergessen; gewinnen, gewonnen.",
+          "Everything else stays as it was: haben in second place, the ge-form at the end."
+        ],
+        "pattern": "haben + ... + ge- + verb + -en",
+        "table": {
+          "head": ["What happens", "Verb", "Ge-form"],
+          "rows": [
+            ["same vowel", "lesen", "gelesen"],
+            ["same vowel", "sehen", "gesehen"],
+            ["same vowel", "schlafen", "geschlafen"],
+            ["ei to ie", "schreiben", "geschrieben"],
+            ["i to u", "finden", "gefunden"],
+            ["i to u", "singen", "gesungen"],
+            ["i to u", "trinken", "getrunken"],
+            ["e to o", "stehlen", "gestohlen"],
+            ["a bigger change", "essen", "gegessen"],
+            ["a bigger change", "nehmen", "genommen"],
+            ["no extra ge-", "verlieren", "verloren"],
+            ["no extra ge-", "gewinnen", "gewonnen"]
+          ]
+        },
+        "examples": [
+          { "text": "Habt ihr gut geschlafen?", "translation": "Did you sleep well? (to two friends)" },
+          { "text": "Ich habe dir eine Nachricht geschrieben.", "translation": "I wrote you a message." },
+          { "text": "Wir haben das Spiel gewonnen!", "translation": "We won the game!" }
+        ],
+        "tip": "Dictionaries list these verbs in threes: finden, fand, gefunden. Say all three as a little rhyme. Today you need the last one. The middle one comes in the next unit.",
+        "check": { "q": "What is the ge-form of trinken?", "options": ["getrinkt", "getrinken", "getrunken"], "answer": 2, "why": "It goes like finden and singen: i becomes u, and the ending is -en." }
+      },
+      "fill": [
+        {
+          "text": "Wer hat mein Fahrrad __?",
+          "translation": "Who stole my bike?",
+          "options": ["gestohlen", "gestehlt", "stehlen"],
+          "answer": 0,
+          "why": "Stehlen goes like English \"steal, stolen\": e becomes o, and the ending is -en."
+        },
+        {
+          "text": "Clara hat eine Nachricht __.",
+          "translation": "Clara wrote a message.",
+          "options": ["geschreibt", "geschrieben", "geschreiben"],
+          "answer": 1,
+          "why": "In schreiben, ei turns around and becomes ie: geschrieben."
+        },
+        {
+          "text": "Oh nein, ich habe meine Fahrkarte __!",
+          "translation": "Oh no, I've lost my ticket!",
+          "options": ["verliert", "geverloren", "verloren"],
+          "answer": 2,
+          "why": "Ver- stands where ge- would be, so there is no ge-. And ie becomes o."
+        }
+      ],
+      "build": [
+        { "en": "Have you found your key? (to a friend)", "tiles": ["Hast", "du", "deinen", "Schlüssel", "gefunden?"] },
+        { "en": "We sang a lot and slept little.", "tiles": ["Wir haben", "viel", "gesungen", "und", "wenig", "geschlafen."] },
+        { "en": "Mia lost the game, but she laughed.", "tiles": ["Mia", "hat", "das Spiel", "verloren,", "aber", "sie hat", "gelacht."] }
+      ],
+      "grow": [
+        { "text": "Ich habe eine Nachricht geschrieben.", "translation": "I wrote a message.", "note": "Schreiben, geschrieben." },
+        { "text": "Ich habe dir eine Nachricht geschrieben.", "translation": "I wrote you a message.", "note": "The person comes before the thing." },
+        { "text": "Ich habe dir gestern eine Nachricht geschrieben.", "translation": "I wrote you a message yesterday.", "note": "Short words such as dir come first, then the time." },
+        {
+          "text": "Ich habe dir gestern eine Nachricht geschrieben, aber du hast sie nicht gelesen.",
+          "translation": "I wrote you a message yesterday, but you didn't read it.",
+          "note": "Die Nachricht becomes sie. Nicht stands right before the ge-form."
+        }
+      ],
+      "mistakes": [
+        { "en": "I found the ring.", "wrong": "Ich habe den Ring gefindet.", "right": "Ich habe den Ring gefunden.", "why": "The -t is for regular verbs. Finden has its own form: gefunden." },
+        { "en": "We won!", "wrong": "Wir haben gewinnt!", "right": "Wir haben gewonnen!", "why": "Gewinnen changes its vowel and ends in -en. It needs no extra ge-, because it already starts with one." }
+      ],
+      "dialogue": {
+        "scene": "Clara is on the floor and looks under the sofa.",
+        "lines": [
+          { "who": "Lukas", "text": "Was suchst du, Clara?", "translation": "What are you looking for, Clara?" },
+          { "who": "Clara", "text": "Meinen Ring! Ich habe ihn verloren.", "translation": "My ring! I've lost it." },
+          { "who": "Lukas", "text": "Hast du in der Küche gesucht?", "translation": "Have you looked in the kitchen?" },
+          { "who": "Clara", "text": "Ja, und im Auto auch. Vielleicht hat ein Vogel den Ring gestohlen!", "translation": "Yes, and in the car too. Maybe a bird stole the ring!" },
+          { "who": "Lukas", "text": "Ein Vogel? Und was ist das da an deiner Hand?", "translation": "A bird? And what's that there on your hand?" },
+          { "who": "Clara", "text": "Oh! Du hast ihn gefunden!", "translation": "Oh! You've found it!" },
+          { "who": "Lukas", "text": "Ja! Und was habe ich gewonnen? Einen Kaffee?", "translation": "Yes! And what have I won? A coffee?" }
+        ],
+        "check": { "q": "Where is the ring?", "options": ["In the car", "On Clara's hand", "A bird has it"], "answer": 1, "why": "Lukas asks: Was ist das da an deiner Hand? Clara was wearing it all the time." }
+      },
+      "test": [
+        {
+          "q": "Which group has only right forms?",
+          "options": ["gelesen, getrunken, genommen", "gelest, getrunken, genommen", "gelesen, getrinkt, genommen"],
+          "answer": 0,
+          "why": "All three end in -en: lesen, gelesen; trinken, getrunken; nehmen, genommen."
+        },
+        {
+          "q": "Tim comes home and says: \"Wir haben verloren.\" How did the match go for his team?",
+          "options": ["They won.", "They lost.", "They didn't play."],
+          "answer": 1,
+          "why": "Verloren comes from verlieren, \"to lose\". \"We won\" is Wir haben gewonnen."
+        }
+      ],
+      "culture": "German and English are related, and you can see it in these verbs. Singen, sang, gesungen is \"sing, sang, sung\", and trinken, trank, getrunken is \"drink, drank, drunk\". New verbs are regular in both languages: googeln, gegoogelt."
+    },
+    {
+      "slug": "i-have-gone",
+      "title": "I have gone: ich bin gegangen",
+      "goal": "Say where you went and what happened.",
+      "description": "Some German verbs build the past with sein: ich bin gegangen, wir sind geflogen, es ist passiert. Learn which ones, and talk about your last trip. With audio.",
+      "intro": "You can say what you did. Now say where you went. For that, German swaps haben for sein: Ich bin gegangen. It sounds like \"I am gone\", but it simply means \"I went\".",
+      "sentence": {
+        "text": "Ich bin ans Meer gefahren und zwei Wochen geblieben.",
+        "translation": "I went to the sea and stayed for two weeks.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "bin", "means": "have", "note": "From sein. Verbs of going take sein here, not haben.", "grammar": true },
+          { "t": "ans", "means": "to the", "note": "an + das = ans." },
+          { "t": "Meer", "means": "sea" },
+          { "t": "gefahren", "means": "gone, travelled", "note": "From fahren. You use it for going by car, bus or train.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "zwei", "means": "two" },
+          { "t": "Wochen", "means": "weeks" },
+          { "t": "geblieben.", "means": "stayed", "note": "From bleiben. It takes sein too, although nobody moves.", "grammar": true }
+        ]
+      },
+      "words": ["passieren", "fliegen", "der-koffer", "das-meer", "ankommen", "abfahren", "wandern", "fallen", "die-reise"],
+      "grammar": {
+        "title": "sein and a ge-form",
+        "body": [
+          "Some verbs use sein in the past: ich bin gegangen, du bist gekommen. The rest works as before. The ge-form stands at the end and stays the same.",
+          "Two groups do this. In the first, somebody goes from A to B: gehen, kommen, fahren, fliegen, laufen, wandern, fallen. In the second, somebody or something changes: ich bin aufgewacht, \"I woke up\", is a change from asleep to awake.",
+          "Add three to learn by heart: bleiben (ich bin geblieben), passieren (es ist passiert) and sein itself (ich bin gewesen). For \"I was\", people mostly say something shorter. That comes in the next unit.",
+          "Most other verbs take haben: Ich habe geschlafen, ich habe gearbeitet. In verbs with two parts, ge- stands in the middle: angekommen, abgefahren. The next lesson has more on that."
+        ],
+        "pattern": "sein + ... + ge-form (from A to B, or a change)",
+        "table": {
+          "head": ["Who", "sein", "Where and what"],
+          "rows": [
+            ["ich", "bin", "nach Hause gegangen"],
+            ["du", "bist", "mit dem Bus gekommen"],
+            ["er / sie / es", "ist", "ins Wasser gefallen"],
+            ["wir", "sind", "nach Wien geflogen"],
+            ["ihr", "seid", "in Berlin geblieben"],
+            ["sie / Sie", "sind", "am Montag angekommen"]
+          ]
+        },
+        "examples": [
+          { "text": "Was ist passiert?", "translation": "What happened?" },
+          { "text": "Der Zug ist um acht abgefahren.", "translation": "The train left at eight." },
+          { "text": "Mein Koffer ist nicht angekommen.", "translation": "My suitcase didn't arrive." }
+        ],
+        "tip": "Draw an arrow from A to B. Verbs that fit on the arrow take sein: gehen, fahren, fliegen, fallen. Then add the ones that stand still: bleiben, passieren, sein.",
+        "check": {
+          "q": "Which of these verbs takes haben in the past?",
+          "options": ["fliegen", "ankommen", "schlafen"],
+          "answer": 2,
+          "why": "When you sleep, you don't go anywhere: Ich habe geschlafen. Flying and arriving take you from A to B."
+        }
+      },
+      "fill": [
+        {
+          "text": "Wir __ gestern nach Wien geflogen.",
+          "translation": "We flew to Vienna yesterday.",
+          "options": ["sind", "haben", "seid"],
+          "answer": 0,
+          "why": "Fliegen goes from A to B, so it takes sein. With wir that is sind."
+        },
+        { "text": "Der Koffer ist aus dem Auto __.", "translation": "The suitcase fell out of the car.", "options": ["gefallt", "gefallen", "fallen"], "answer": 1, "why": "Fallen has a ge-form with -en: gefallen." },
+        {
+          "text": "Mia __ gestern im Bett geblieben.",
+          "translation": "Mia stayed in bed yesterday.",
+          "options": ["hat", "sind", "ist"],
+          "answer": 2,
+          "why": "Bleiben takes sein, although nobody moves. With one person it is ist."
+        }
+      ],
+      "build": [
+        { "en": "When did the train leave?", "tiles": ["Wann", "ist", "der Zug", "abgefahren?"] },
+        { "en": "Mia went home, but Tim stayed.", "tiles": ["Mia", "ist", "nach Hause", "gegangen,", "aber", "Tim ist", "geblieben."] },
+        { "en": "Yesterday we hiked for five hours.", "tiles": ["Gestern", "sind", "wir", "fünf Stunden", "gewandert."] }
+      ],
+      "grow": [
+        { "text": "Ich bin geflogen.", "translation": "I flew.", "note": "Sein, because flying takes you from A to B." },
+        { "text": "Ich bin nach Rom geflogen.", "translation": "I flew to Rome.", "note": "The place stands right before the ge-form." },
+        { "text": "Ich bin gestern nach Rom geflogen.", "translation": "I flew to Rome yesterday.", "note": "Time comes before place here, as in ich fliege heute nach Rom." },
+        { "text": "Ich bin gestern mit Lena nach Rom geflogen.", "translation": "I flew to Rome with Lena yesterday.", "note": "Mit Lena goes in between: when, how, where." },
+        {
+          "text": "Ich bin gestern mit Lena nach Rom geflogen, aber mein Koffer ist in Berlin geblieben.",
+          "translation": "I flew to Rome with Lena yesterday, but my suitcase stayed in Berlin.",
+          "note": "Two verbs with sein: once bin, once ist."
+        }
+      ],
+      "mistakes": [
+        { "en": "I went home.", "wrong": "Ich habe nach Hause gegangen.", "right": "Ich bin nach Hause gegangen.", "why": "English says \"I have gone\". German needs sein with verbs of going." },
+        { "en": "What happened?", "wrong": "Was hat passiert?", "right": "Was ist passiert?", "why": "Passieren takes sein. Learn the question as one piece. You will need it." }
+      ],
+      "dialogue": {
+        "scene": "Emre has just landed in Hamburg for work. Sofia calls him.",
+        "lines": [
+          { "who": "Sofia", "text": "Hallo Emre! Bist du gut angekommen?", "translation": "Hi Emre! Did you get there all right?" },
+          { "who": "Emre", "text": "Ich bin angekommen, ja. Aber mein Koffer ist nicht da.", "translation": "I got here, yes. But my suitcase isn't here." },
+          { "who": "Sofia", "text": "Oh nein! Was ist passiert?", "translation": "Oh no! What happened?" },
+          { "who": "Emre", "text": "Ich bin nach Hamburg geflogen, und der Koffer ist nach Madrid geflogen.", "translation": "I flew to Hamburg, and the suitcase flew to Madrid." },
+          { "who": "Sofia", "text": "Nach Madrid? Ohne dich?", "translation": "To Madrid? Without you?" },
+          { "who": "Emre", "text": "Ja. In Madrid scheint die Sonne, und hier regnet es.", "translation": "Yes. In Madrid the sun is shining, and here it's raining." },
+          { "who": "Sofia", "text": "Dein Koffer macht eine schöne Reise, und du arbeitest!", "translation": "Your suitcase is having a lovely trip, and you're working!" }
+        ],
+        "check": { "q": "Where is the suitcase?", "options": ["In Hamburg", "In Madrid", "At Sofia's place"], "answer": 1, "why": "Emre says: Der Koffer ist nach Madrid geflogen." }
+      },
+      "test": [
+        {
+          "q": "Which sentence says that Ben is still there?",
+          "options": ["Ben ist gegangen.", "Ben ist abgefahren.", "Ben ist geblieben."],
+          "answer": 2,
+          "why": "Geblieben comes from bleiben, \"to stay\". The other two mean that he left."
+        },
+        {
+          "q": "\"I worked and then went home by car.\" Which two words are missing? Ich ... gearbeitet und ... nach Hause gefahren.",
+          "options": ["habe, bin", "bin, habe", "habe, habe"],
+          "answer": 0,
+          "why": "Working takes haben. Going home takes you from A to B, so it takes sein."
+        }
+      ],
+      "culture": "In southern Germany, Austria and Switzerland, people also use sein with sitting, standing and lying: ich bin gesessen, \"I sat\". In the rest of Germany it is ich habe gesessen. Each is right in its own region."
+    },
+    {
+      "slug": "no-ge",
+      "title": "Visited, repaired: where ge- goes",
+      "goal": "Use the past of long verbs such as anrufen and besuchen.",
+      "description": "Where does ge- go in German past forms? Compare eingekauft, besucht and repariert, learn one simple rule for all three, and practise with real sentences.",
+      "intro": "Kaufen becomes gekauft. But what about einkaufen and verkaufen? In one of them ge- slips into the middle, and in the other it disappears. You can hear which is which.",
+      "sentence": {
+        "text": "Ich habe meinen Computer verkauft und Oma angerufen.",
+        "translation": "I sold my computer and phoned Grandma.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "habe", "means": "have" },
+          { "t": "meinen", "means": "my" },
+          { "t": "Computer", "means": "computer" },
+          { "t": "verkauft", "means": "sold", "note": "From verkaufen. Verbs with ver- take no ge-.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "Oma", "means": "Grandma" },
+          { "t": "angerufen.", "means": "phoned, called", "note": "From anrufen, a verb in two parts. Ge- stands between them, and it is all one word.", "grammar": true }
+        ]
+      },
+      "words": ["reparieren", "bekommen", "erzaehlen", "die-wohnung", "verkaufen", "studieren", "telefonieren", "probieren", "der-computer"],
+      "grammar": {
+        "title": "ge- in the middle, or no ge- at all",
+        "body": [
+          "Verbs in two parts, such as anrufen, take ge- between the parts, and all of it is one word: einkaufen, eingekauft; anrufen, angerufen; aufstehen, aufgestanden.",
+          "Verbs that start with be-, ver-, er-, ent- or a quiet ge- (as in gewinnen) take no extra ge-: besuchen, besucht; verkaufen, verkauft; erzählen, erzählt. These front parts never come off. Some of the verbs end in -t and some in -en: verstehen, verstanden; bekommen, bekommen.",
+          "Verbs in -ieren take no ge- either, and they end in -t: studieren, studiert; reparieren, repariert.",
+          "Haben or sein works as before. Getting up is a change, so it is ich bin aufgestanden, but ich habe eingekauft."
+        ],
+        "pattern": "ein-ge-kauft, but be-sucht and studier-t",
+        "table": {
+          "head": ["Group", "Verb", "Past form"],
+          "rows": [
+            ["two parts", "einkaufen", "eingekauft"],
+            ["two parts", "anrufen", "angerufen"],
+            ["two parts", "aufstehen", "aufgestanden"],
+            ["be-", "besuchen", "besucht"],
+            ["be-", "bekommen", "bekommen"],
+            ["ver-", "verkaufen", "verkauft"],
+            ["ver-", "verstehen", "verstanden"],
+            ["er-", "erzählen", "erzählt"],
+            ["-ieren", "reparieren", "repariert"],
+            ["-ieren", "telefonieren", "telefoniert"]
+          ]
+        },
+        "examples": [
+          { "text": "Hast du mich angerufen?", "translation": "Did you call me?" },
+          { "text": "Das habe ich nicht verstanden.", "translation": "I didn't understand that." },
+          { "text": "Aylin hat mir alles erzählt.", "translation": "Aylin told me everything." }
+        ],
+        "tip": "Say the verb aloud. If it starts with a quiet syllable, as in verKAUfen, beSUchen or repaRIEren, there is no ge-. If it starts with a loud one, there usually is: gekauft, eingekauft.",
+        "check": { "q": "What is the past form of besuchen?", "options": ["gebesucht", "besucht", "begesucht"], "answer": 1, "why": "Besuchen starts with the quiet be-, so there is no ge- anywhere." }
+      },
+      "fill": [
+        { "text": "Wer hat das Fahrrad __?", "translation": "Who repaired the bike?", "options": ["repariert", "gerepariert", "reparieren"], "answer": 0, "why": "Verbs in -ieren take no ge-. They just end in -t." },
+        {
+          "text": "Wir haben am Samstag __.",
+          "translation": "We went shopping on Saturday.",
+          "options": ["geeinkauft", "einkauft", "eingekauft"],
+          "answer": 2,
+          "why": "Einkaufen has two parts, so ge- goes between them: ein-ge-kauft."
+        },
+        {
+          "text": "Ich habe zum Geburtstag ein Fahrrad __.",
+          "translation": "I got a bike for my birthday.",
+          "options": ["gebekommen", "bekommen", "bekommt"],
+          "answer": 1,
+          "why": "Be- leaves no room for ge-. The past form looks just like the verb: bekommen."
+        }
+      ],
+      "build": [
+        { "en": "When did you get up today? (to a friend)", "tiles": ["Wann", "bist", "du", "heute", "aufgestanden?"] },
+        { "en": "Tim sold the flat and bought a house.", "tiles": ["Tim", "hat", "die Wohnung", "verkauft", "und", "ein Haus", "gekauft."] },
+        { "en": "Did you try the soup? (polite)", "tiles": ["Haben", "Sie", "die Suppe", "probiert?"] }
+      ],
+      "grow": [
+        { "text": "Ich habe eingekauft.", "translation": "I went shopping.", "note": "Ein-ge-kauft: two parts, with ge- in the middle." },
+        { "text": "Ich habe eingekauft und aufgeräumt.", "translation": "I went shopping and tidied up.", "note": "One habe is enough for both verbs." },
+        { "text": "Ich habe eingekauft, aufgeräumt und Oma besucht.", "translation": "I went shopping, tidied up and visited Grandma.", "note": "Besucht has no ge-." },
+        {
+          "text": "Ich habe eingekauft, aufgeräumt, Oma besucht und den Computer repariert.",
+          "translation": "I went shopping, tidied up, visited Grandma and repaired the computer.",
+          "note": "Repariert has no ge- either. Now you have all three groups."
+        },
+        {
+          "text": "Ich habe eingekauft, aufgeräumt, Oma besucht und den Computer repariert. Und du hast telefoniert!",
+          "translation": "I went shopping, tidied up, visited Grandma and repaired the computer. And you were on the phone!",
+          "note": "A new person, so a new form of haben."
+        }
+      ],
+      "mistakes": [
+        { "en": "I visited my grandma.", "wrong": "Ich habe meine Oma gebesucht.", "right": "Ich habe meine Oma besucht.", "why": "Be- and ge- don't go together. Besucht is already the past form." },
+        { "en": "Jonas called me.", "wrong": "Jonas hat mich geanruft.", "right": "Jonas hat mich angerufen.", "why": "In a verb with two parts, ge- goes in the middle. And rufen has a form with -en: gerufen." }
+      ],
+      "dialogue": {
+        "scene": "Ben visits his grandma. There is a computer on the kitchen table.",
+        "lines": [
+          { "who": "Ben", "text": "Oma, ist das der Computer von Opa? Hast du ihn nicht verkauft?", "translation": "Grandma, is that Grandpa's computer? Didn't you sell it?" },
+          { "who": "Grandma", "text": "Nein, ich habe ihn repariert.", "translation": "No, I repaired it." },
+          { "who": "Ben", "text": "Du? Hast du das studiert?", "translation": "You? Did you study that?" },
+          { "who": "Grandma", "text": "Nein, ich habe ein Video gesehen und es probiert.", "translation": "No, I watched a video and tried it." },
+          { "who": "Ben", "text": "Super! Kannst du auch mein Handy reparieren?", "translation": "Great! Can you repair my phone too?" },
+          { "who": "Grandma", "text": "Dein Handy ist kaputt? Ach so!", "translation": "Your phone is broken? Oh, I see!" },
+          { "who": "Ben", "text": "Warum?", "translation": "Why?" },
+          { "who": "Grandma", "text": "Na, du hast mich einen Monat lang nicht angerufen!", "translation": "Well, you haven't called me for a month!" }
+        ],
+        "check": {
+          "q": "What does Grandma tell Ben at the end?",
+          "options": ["Her phone is broken.", "She has sold the computer.", "He hasn't called her for a month."],
+          "answer": 2,
+          "why": "Du hast mich einen Monat lang nicht angerufen: she has been waiting for his call."
+        }
+      },
+      "test": [
+        {
+          "q": "Which of these verbs has a ge- in its past form?",
+          "options": ["bezahlen", "telefonieren", "einkaufen"],
+          "answer": 2,
+          "why": "Einkaufen has two parts: eingekauft. The other two are bezahlt and telefoniert."
+        },
+        {
+          "q": "Somebody speaks too fast, and you missed it. What do you say?",
+          "options": ["Das habe ich nicht verstanden.", "Das habe ich nicht geverstanden.", "Das habe ich nicht verstehen."],
+          "answer": 0,
+          "why": "Verstehen starts with ver-, so there is no ge-: verstanden."
+        }
+      ],
+      "culture": "Bekommen looks like \"become\", but it means \"to get\". Germans fall into the same trap the other way round. There is an old joke about a German guest in London who asks the waiter: \"When do I become a steak?\""
+    },
+    {
+      "slug": "already-not-yet",
+      "title": "Already, not yet, never",
+      "goal": "Say what has happened, what hasn't, and what never will again.",
+      "description": "Learn schon, noch nicht, noch nie, nicht mehr, erst and endlich in German, plus etwas, nichts, jemand and niemand. With a short story about Grandpa abroad.",
+      "intro": "Have you eaten yet? Has anybody called? Small words like these turn a fact into a conversation. German has neat pairs for them, and once you know the pairs, the answers come by themselves.",
+      "sentence": {
+        "text": "Ich habe schon gegessen, aber Paul hat noch nichts gegessen.",
+        "translation": "I've already eaten, but Paul hasn't eaten anything yet.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "habe", "means": "have" },
+          { "t": "schon", "means": "already", "note": "It stands before the ge-form.", "grammar": true },
+          { "t": "gegessen,", "means": "eaten" },
+          { "t": "aber", "means": "but" },
+          { "t": "Paul", "means": "Paul" },
+          { "t": "hat", "means": "has" },
+          { "t": "noch", "means": "yet", "note": "On its own it means \"still\". Before a word for \"not\" or \"nothing\" it is \"yet\".", "grammar": true },
+          { "t": "nichts", "means": "nothing", "note": "So noch nichts is \"nothing yet\".", "grammar": true },
+          { "t": "gegessen.", "means": "eaten" }
+        ]
+      },
+      "words": ["schon", "jemand", "nichts", "das-ausland", "niemand", "etwas", "erst", "endlich", "erleben"],
+      "grammar": {
+        "title": "schon and noch nicht, noch and nicht mehr",
+        "body": [
+          "Schon is \"already\", and its opposite is noch nicht, \"not yet\". In a question, schon is often \"yet\": Hast du schon gegessen? Schon einmal is \"ever\", and the opposite is noch nie, \"never before\".",
+          "Noch means \"still\", and its opposite is nicht mehr, \"not any more\": Wohnst du noch in Wien? Nein, ich wohne nicht mehr in Wien.",
+          "Etwas is \"something\" and nichts is \"nothing\". Jemand is \"somebody\" and niemand is \"nobody\". One \"no\" per sentence is enough: Ich habe nichts gehört.",
+          "Erst says that something is less or later than you might think: Sie ist erst drei, \"She's only three\". Er ist erst um elf gekommen, \"He didn't come until eleven\". Endlich is \"at last\", after a long wait."
+        ],
+        "pattern": "schon / noch nicht, schon einmal / noch nie, noch / nicht mehr",
+        "table": {
+          "head": ["Question", "Yes", "No"],
+          "rows": [
+            ["Hast du schon gegessen?", "Ja, schon.", "Nein, noch nicht."],
+            ["Hast du schon etwas gekauft?", "Ja, eine Jacke.", "Nein, noch nichts."],
+            ["Bist du schon einmal geflogen?", "Ja, einmal.", "Nein, noch nie."],
+            ["Wohnst du noch in Wien?", "Ja, immer noch.", "Nein, nicht mehr."],
+            ["Hat jemand angerufen?", "Ja, Lena.", "Nein, niemand."]
+          ]
+        },
+        "examples": [
+          { "text": "Endlich hast du angerufen!", "translation": "You've called at last!" },
+          { "text": "Er ist erst um elf aufgestanden.", "translation": "He didn't get up until eleven." },
+          { "text": "Ich habe noch nie im Ausland gewohnt.", "translation": "I've never lived abroad." }
+        ],
+        "tip": "Noch nicht looks forward: it can still happen. Nicht mehr looks back: it happened before, and now it's over.",
+        "check": {
+          "q": "\"Hast du schon Kaffee getrunken?\" You haven't, but you will soon. What do you say?",
+          "options": ["Nein, nicht mehr.", "Nein, noch nicht.", "Nein, niemand."],
+          "answer": 1,
+          "why": "Noch nicht is \"not yet\". Nicht mehr would mean that you have stopped."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ist Tim da? Nein, er ist __ nicht gekommen.",
+          "translation": "Is Tim there? No, he hasn't come yet.",
+          "options": ["noch", "schon", "endlich"],
+          "answer": 0,
+          "why": "\"Not yet\" is noch nicht. Schon is only for things that have happened."
+        },
+        {
+          "text": "Hat jemand geholfen? Nein, __ hat geholfen.",
+          "translation": "Did anybody help? No, nobody helped.",
+          "options": ["nichts", "etwas", "niemand"],
+          "answer": 2,
+          "why": "Helping is done by people, so you need niemand, \"nobody\". Nichts is \"nothing\"."
+        },
+        {
+          "text": "Das Kind ist __ zwei, aber es spricht viel.",
+          "translation": "The child is only two, but talks a lot.",
+          "options": ["schon", "erst", "endlich"],
+          "answer": 1,
+          "why": "\"Only two so far\" is erst zwei. Schon zwei would be \"already two\"."
+        }
+      ],
+      "build": [
+        { "en": "Have you ever lived abroad? (to a friend)", "tiles": ["Hast", "du", "schon", "einmal", "im Ausland gewohnt?"] },
+        { "en": "I've already cooked, but nobody has eaten anything.", "tiles": ["Ich habe", "schon", "gekocht,", "aber", "niemand", "hat etwas", "gegessen."] },
+        { "en": "The bus has finally come!", "tiles": ["Der Bus", "ist", "endlich", "gekommen!"] }
+      ],
+      "grow": [
+        { "text": "Ich habe das Buch gelesen.", "translation": "I've read the book.", "note": "A plain fact." },
+        { "text": "Ich habe das Buch schon gelesen.", "translation": "I've already read the book.", "note": "Schon stands before the ge-form." },
+        { "text": "Ich habe das Buch noch nicht gelesen.", "translation": "I haven't read the book yet.", "note": "The opposite: noch nicht in the same place." },
+        { "text": "Ich habe das Buch noch nicht gelesen, aber ich habe den Film schon gesehen.", "translation": "I haven't read the book yet, but I've already seen the film.", "note": "Both words in one sentence." }
+      ],
+      "mistakes": [
+        { "en": "I haven't eaten yet.", "wrong": "Ich habe nicht noch gegessen.", "right": "Ich habe noch nicht gegessen.", "why": "In English \"yet\" comes later than \"not\". In German noch comes first: noch nicht." },
+        {
+          "en": "I don't live in Berlin any more.",
+          "wrong": "Ich wohne nicht in Berlin mehr.",
+          "right": "Ich wohne nicht mehr in Berlin.",
+          "why": "Nicht and mehr stay together. English \"any more\" waits until the end, but mehr doesn't."
+        }
+      ],
+      "dialogue": {
+        "scene": "Paul and Nele are going away for the weekend. Paul is on the sofa.",
+        "lines": [
+          { "who": "Nele", "text": "Paul, hast du deinen Koffer schon gepackt?", "translation": "Paul, have you packed your suitcase yet?" },
+          { "who": "Paul", "text": "Nein, noch nicht. Es ist erst zwei Uhr.", "translation": "No, not yet. It's only two o'clock." },
+          { "who": "Nele", "text": "Hast du schon etwas gegessen?", "translation": "Have you eaten anything yet?" },
+          { "who": "Paul", "text": "Nein, noch nichts. Ich habe gerade so gut geschlafen!", "translation": "No, nothing yet. I was just sleeping so well!" },
+          { "who": "Nele", "text": "Unser Zug fährt um halb drei! Hast du das vergessen?", "translation": "Our train leaves at half past two! Did you forget that?" },
+          { "who": "Paul", "text": "Halb drei? Ich habe halb vier gelesen!", "translation": "Half past two? I read half past three!" },
+          { "who": "Nele", "text": "Endlich stehst du auf! Komm, schnell!", "translation": "At last you're getting up! Come on, quick!" }
+        ],
+        "check": {
+          "q": "How long is it until the train leaves?",
+          "options": ["Half an hour", "An hour and a half", "Two hours"],
+          "answer": 0,
+          "why": "It is two o'clock, and halb drei is half past two. Paul thought they had an hour more."
+        }
+      },
+      "story": {
+        "title": "Grandpa goes abroad",
+        "lines": [
+          { "text": "Im April hat Opa gesagt: \"Ich habe noch nie das Meer gesehen.\"", "translation": "In April Grandpa said: \"I've never seen the sea.\"" },
+          { "text": "Im Mai hat er endlich einen Koffer gekauft.", "translation": "In May he finally bought a suitcase." },
+          { "text": "Er ist mit dem Zug ins Ausland gefahren, nach Italien.", "translation": "He went abroad by train, to Italy." },
+          { "text": "Dort hat niemand Deutsch gesprochen, und Opa hat nichts verstanden.", "translation": "Nobody spoke German there, and Grandpa didn't understand anything." },
+          { "text": "Aber er hat viel erlebt: Er hat getanzt, gesungen und jeden Tag Eis gegessen.", "translation": "But he experienced a lot: he danced, sang and ate ice cream every day." },
+          { "text": "Gestern hat er angerufen.", "translation": "Yesterday he called." },
+          { "text": "\"Opa, wann kommst du nach Hause?\", habe ich gefragt.", "translation": "\"Grandpa, when are you coming home?\" I asked." },
+          { "text": "\"Noch nicht\", hat er gesagt. \"Ich bin erst drei Monate hier!\"", "translation": "\"Not yet,\" he said. \"I've only been here for three months!\"" }
+        ],
+        "check": {
+          "q": "Why isn't Grandpa home yet?",
+          "options": ["He has lost his suitcase.", "He doesn't understand the trains.", "He likes it there and wants to stay longer."],
+          "answer": 2,
+          "why": "Three months feel short to him: Ich bin erst drei Monate hier!"
+        }
+      },
+      "test": [
+        {
+          "q": "Nele says: \"Ich arbeite nicht mehr in der Schule.\" What do you know?",
+          "options": ["She worked there before.", "She will start there soon.", "She has never worked there."],
+          "answer": 0,
+          "why": "Nicht mehr is \"not any more\". It was true before, and now it is over."
+        },
+        {
+          "q": "What does Er ist erst um elf gekommen tell you?",
+          "options": ["He was the first to come.", "He came late, at eleven.", "He left at eleven."],
+          "answer": 1,
+          "why": "With a time, erst means \"not until\": he came later than you might think."
+        }
+      ],
+      "culture": "Das Ausland is one word for all the countries that aren't your own, and it is only used in the singular. Its opposite is das Inland. You see the pair at the post office, where sending a parcel costs one price im Inland and another ins Ausland."
+    }
+  ]
+}

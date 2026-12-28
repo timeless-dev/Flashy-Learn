@@ -1,0 +1,539 @@
+{
+  "slug": "things-and-people",
+  "title": "Things and people",
+  "goal": "Name the things around you, order a drink and talk about your family.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "things-around-you",
+      "title": "Der, die, das: things around you",
+      "goal": "Name everyday things with the right word for \"the\" and describe them.",
+      "description": "Why does German have three words for \"the\"? Learn der, die and das with a table, a bag, a book and other everyday things, plus audio and practice.",
+      "intro": "Look around you: a table, a bag, a phone. In German each of these things comes with its own word for \"the\". That sounds like extra work, but one good habit makes it much easier, and you can start it today.",
+      "sentence": {
+        "text": "Der Schlüssel ist da, aber die Tasche ist nicht da.",
+        "translation": "The key is there, but the bag isn't there.",
+        "parts": [
+          { "t": "Der", "means": "the", "note": "Schlüssel is a der word.", "grammar": true },
+          { "t": "Schlüssel", "means": "key" },
+          { "t": "ist", "means": "is" },
+          { "t": "da,", "means": "there" },
+          { "t": "aber", "means": "but" },
+          { "t": "die", "means": "the", "note": "Tasche is a die word.", "grammar": true },
+          { "t": "Tasche", "means": "bag" },
+          { "t": "ist", "means": "is" },
+          { "t": "nicht", "means": "not" },
+          { "t": "da.", "means": "there" }
+        ]
+      },
+      "words": ["der-tisch", "die-tasche", "das-buch", "gross", "das-handy", "der-schluessel", "klein", "da"],
+      "grammar": {
+        "title": "Three words for \"the\": der, die, das",
+        "body": [
+          "Every German noun, the name of a thing or person, belongs to one of three groups. The groups are called masculine (der), feminine (die) and neuter (das). \"The table\" is der Tisch, \"the bag\" is die Tasche, \"the book\" is das Buch.",
+          "The group belongs to the word, not to the thing. Nothing about a table is male. You usually can't guess it, so learn the little word together with the noun, as if it were one word.",
+          "When you talk on about a thing, \"it\" follows the group: der Tisch becomes er, die Tasche becomes sie, das Buch becomes es. So Er ist groß can mean \"It is big\".",
+          "English speakers often choose one word, usually die or das, and use it for everything. People will still understand you, but later grammar builds on these groups."
+        ],
+        "pattern": "der Tisch / die Tasche / das Buch + ist + groß",
+        "table": {
+          "head": ["Group", "The", "It", "Example"],
+          "rows": [["masculine", "der", "er", "Der Tisch? Er ist neu."], ["feminine", "die", "sie", "Die Tasche? Sie ist neu."], ["neuter", "das", "es", "Das Buch? Es ist neu."]]
+        },
+        "examples": [
+          { "text": "Der Tisch ist groß.", "translation": "The table is big." },
+          { "text": "Die Tasche ist neu.", "translation": "The bag is new." },
+          { "text": "Das Buch ist auch neu.", "translation": "The book is new too." }
+        ],
+        "tip": "Give each group a colour in your notes, for example blue for der, red for die and green for das.",
+        "check": {
+          "q": "Which sentence is correct?",
+          "options": ["Das Tasche ist groß.", "Die Tasche ist groß.", "Der Tasche ist groß."],
+          "answer": 1,
+          "why": "Tasche is a die word. Many nouns that end in -e are, but not all of them."
+        }
+      },
+      "fill": [
+        { "text": "__ Handy ist neu.", "translation": "The phone is new.", "options": ["Der", "Das", "Die"], "answer": 1, "why": "It is das Handy. Learn the little word with the noun." },
+        { "text": "Wo ist die Tasche? __ ist da!", "translation": "Where is the bag? It's there!", "options": ["Er", "Es", "Sie"], "answer": 2, "why": "Tasche is a die word, so \"it\" is sie." },
+        { "text": "Der Schlüssel ist klein. __ ist da.", "translation": "The key is small. It's there.", "options": ["Er", "Es", "Sie"], "answer": 0, "why": "For a der word, \"it\" is er." }
+      ],
+      "build": [
+        { "en": "The bag is small.", "tiles": ["Die", "Tasche", "ist", "klein."] },
+        { "en": "The phone is small and new.", "tiles": ["Das", "Handy", "ist", "klein", "und", "neu."] },
+        { "en": "The table is big and the bag is small.", "tiles": ["Der Tisch", "ist", "groß", "und", "die Tasche", "ist klein."] }
+      ],
+      "grow": [
+        { "text": "Das Buch ist neu.", "translation": "The book is new.", "note": "Noun, ist, and what it is like." },
+        { "text": "Das Buch ist neu und groß.", "translation": "The book is new and big.", "note": "Neu and groß don't change after ist." },
+        { "text": "Das Buch ist groß, aber die Tasche ist klein.", "translation": "The book is big, but the bag is small.", "note": "A das word and a die word." },
+        { "text": "Das Buch ist groß, aber die Tasche ist klein. Wo ist der Schlüssel?", "translation": "The book is big, but the bag is small. Where is the key?", "note": "All three little words in one go." }
+      ],
+      "mistakes": [
+        { "en": "The table is new. It is big.", "wrong": "Der Tisch ist neu. Es ist groß.", "right": "Der Tisch ist neu. Er ist groß.", "why": "\"It\" follows the group of the noun. For der Tisch it is er." },
+        { "en": "The bag is there.", "wrong": "Das Tasche ist da.", "right": "Die Tasche ist da.", "why": "Things are not all das. Tasche is a die word." }
+      ],
+      "dialogue": {
+        "scene": "Mia visits Paul at home and looks at his things.",
+        "lines": [
+          { "who": "Mia", "text": "Der Tisch ist groß!", "translation": "The table is big!" },
+          { "who": "Paul", "text": "Ja, und er ist neu.", "translation": "Yes, and it's new." },
+          { "who": "Mia", "text": "Ist die Tasche auch neu?", "translation": "Is the bag new too?" },
+          { "who": "Paul", "text": "Nein, die Tasche ist alt.", "translation": "No, the bag is old." },
+          { "who": "Mia", "text": "Oh, wo ist mein Handy?", "translation": "Oh, where is my phone?" },
+          { "who": "Paul", "text": "Da ist es!", "translation": "There it is!" }
+        ],
+        "check": {
+          "q": "What is new in Paul's home?",
+          "options": ["The bag", "The phone", "The table"],
+          "answer": 2,
+          "why": "Mia talks about der Tisch, and Paul says er ist neu. The bag is alt, \"old\", and the phone is Mia's."
+        }
+      },
+      "test": [
+        { "q": "Which word is missing? \"___ Schlüssel ist da.\"", "options": ["Der", "Die", "Das"], "answer": 0, "why": "It is der Schlüssel. A key is a thing, but that doesn't make it a das word." },
+        {
+          "q": "You hear a new noun, Lampe. What should you find out and learn with it?",
+          "options": ["Whether the thing is big or small", "Whether it is der, die or das", "Whether it needs a capital letter"],
+          "answer": 1,
+          "why": "The group is the part you can't see: it is die Lampe. The capital letter is no question, because every noun has one."
+        }
+      ],
+      "culture": "The German word for a mobile phone is Handy, said almost like English \"handy\". It looks English, but English speakers don't use it that way."
+    },
+    {
+      "slug": "a-and-not-a",
+      "title": "A and not a: ein, eine, kein, keine",
+      "goal": "Ask what something is, and say what it is and isn't.",
+      "description": "Learn the German words for \"a\" and \"not a\": ein, eine, kein and keine. Ask Was ist das?, name things around you and correct a wrong guess. With audio.",
+      "intro": "\"What's that?\" is the most useful question a learner can ask. In German it is Was ist das? The answer needs a word for \"a\", and German has two. Put a k in front and you have \"not a\".",
+      "sentence": {
+        "text": "Das ist kein Stift, das ist eine Brille.",
+        "translation": "That's not a pen, that's a pair of glasses.",
+        "parts": [
+          { "t": "Das", "means": "that", "note": "Here das means \"that\" or \"this\". It works for every noun, also for der and die words." },
+          { "t": "ist", "means": "is" },
+          { "t": "kein", "means": "not a", "note": "Ein with a k in front.", "grammar": true },
+          { "t": "Stift,", "means": "pen", "note": "A der word." },
+          { "t": "das", "means": "that" },
+          { "t": "ist", "means": "is" },
+          { "t": "eine", "means": "a", "note": "With -e, because Brille is a die word.", "grammar": true },
+          { "t": "Brille.", "means": "glasses", "note": "One pair is one Brille in German." }
+        ]
+      },
+      "words": ["ein-eine", "kein-keine", "der-stift", "die-uhr", "was", "das-bild", "die-brille", "oder"],
+      "grammar": {
+        "title": "ein and eine, kein and keine",
+        "body": [
+          "\"A\" is ein for der and das words, and eine for die words: ein Stift, ein Bild, eine Uhr.",
+          "To say \"not a\", put a k in front: kein Stift, kein Bild, keine Uhr. Beginners often say \"nicht ein\". Germans say kein.",
+          "Kein is for nouns, nicht is for most other things: Das ist kein Buch, but Das ist nicht neu.",
+          "In Das ist, the word das means \"this\" or \"that\". It doesn't change, whatever comes after it: Das ist eine Uhr."
+        ],
+        "pattern": "Das ist (k)ein + der / das word, (k)eine + die word",
+        "table": {
+          "head": ["The", "A", "Not a"],
+          "rows": [["der Stift", "ein Stift", "kein Stift"], ["die Uhr", "eine Uhr", "keine Uhr"], ["das Bild", "ein Bild", "kein Bild"]]
+        },
+        "examples": [
+          { "text": "Was ist das?", "translation": "What's that?" },
+          { "text": "Das ist eine Uhr.", "translation": "That's a clock." },
+          { "text": "Das ist kein Bild.", "translation": "That's not a picture." }
+        ],
+        "tip": "The -e sticks with die: die, eine, keine.",
+        "check": {
+          "q": "Lampe is a die word. How do you say \"That's not a lamp\"?",
+          "options": ["Das ist kein Lampe.", "Das ist nicht Lampe.", "Das ist keine Lampe."],
+          "answer": 2,
+          "why": "Die words take the form with -e: eine Lampe, keine Lampe."
+        }
+      },
+      "fill": [
+        { "text": "Was ist das? Das ist __ Uhr.", "translation": "What's that? That's a clock.", "options": ["ein", "eine", "die"], "answer": 1, "why": "Uhr is a die word, so \"a\" is eine. Die would be \"the\"." },
+        {
+          "text": "Das ist __ Stift, das ist ein Schlüssel.",
+          "translation": "That's not a pen, that's a key.",
+          "options": ["kein", "nicht", "keine"],
+          "answer": 0,
+          "why": "Before a noun, \"not a\" is kein. Stift is a der word, so there is no -e."
+        },
+        { "text": "Das Bild ist __ neu.", "translation": "The picture isn't new.", "options": ["kein", "keine", "nicht"], "answer": 2, "why": "Neu isn't a noun. It describes the picture, so you need nicht." }
+      ],
+      "build": [
+        { "en": "Is that a pen or a key?", "tiles": ["Ist", "das", "ein Stift", "oder", "ein", "Schlüssel?"] },
+        { "en": "That's not a book, that's a picture.", "tiles": ["Das", "ist", "kein Buch,", "das ist", "ein", "Bild."] },
+        { "en": "That isn't a clock, that's my phone!", "tiles": ["Das", "ist", "keine", "Uhr,", "das ist", "mein Handy!"] }
+      ],
+      "grow": [
+        { "text": "Das ist eine Uhr.", "translation": "That's a clock.", "note": "The answer to Was ist das?" },
+        { "text": "Das ist keine Uhr.", "translation": "That's not a clock.", "note": "One letter more, and it means the opposite." },
+        { "text": "Das ist keine Uhr, das ist ein Bild.", "translation": "That's not a clock, that's a picture.", "note": "First what it isn't, then what it is." },
+        { "text": "Das ist keine Uhr, das ist ein Bild. Ist es schön oder nicht?", "translation": "That's not a clock, that's a picture. Is it beautiful or not?", "note": "Bild is a das word, so \"it\" is es." }
+      ],
+      "mistakes": [
+        { "en": "That's not a pen.", "wrong": "Das ist nicht ein Stift.", "right": "Das ist kein Stift.", "why": "Not and a melt into one word: kein." },
+        { "en": "That's a clock.", "wrong": "Die ist eine Uhr.", "right": "Das ist eine Uhr.", "why": "When you point at something and name it, start with das, whatever the noun is." }
+      ],
+      "dialogue": {
+        "scene": "Mia draws, and Paul has to guess.",
+        "lines": [
+          { "who": "Paul", "text": "Was ist das? Ist das ein Tisch?", "translation": "What's that? Is it a table?" },
+          { "who": "Mia", "text": "Nein, das ist kein Tisch.", "translation": "No, that's not a table." },
+          { "who": "Paul", "text": "Ist das eine Brille?", "translation": "Is it a pair of glasses?" },
+          { "who": "Mia", "text": "Nein! Das ist auch keine Brille.", "translation": "No! It isn't a pair of glasses either." },
+          { "who": "Paul", "text": "Oh. Ist das ein Hund oder eine Tasche?", "translation": "Oh. Is it a dog or a bag?" },
+          { "who": "Mia", "text": "Paul! Das bist du!", "translation": "Paul! That's you!" }
+        ],
+        "check": { "q": "What did Mia draw?", "options": ["A dog", "Paul", "A table"], "answer": 1, "why": "She says Das bist du!, \"That's you!\"" }
+      },
+      "test": [
+        {
+          "q": "Somebody holds up a key and asks: \"Ist das ein Stift?\" What do you say?",
+          "options": ["Nein, das ist ein Schlüssel.", "Nein, das ist keine Schlüssel.", "Ja, das ist ein Schlüssel."],
+          "answer": 0,
+          "why": "It isn't a pen, so you say nein, and then you name the thing: ein Schlüssel."
+        },
+        {
+          "q": "Which one is right for a das word such as Buch?",
+          "options": ["eine Buch, keine Buch", "ein Buch, keine Buch", "eine Buch, kein Buch", "ein Buch, kein Buch"],
+          "answer": 3,
+          "why": "Das words go with ein and kein, like der words."
+        }
+      ],
+      "culture": "Eine Brille is one pair of glasses, eine Hose is one pair of trousers and eine Schere is one pair of scissors. Where English counts two halves, German sees one thing."
+    },
+    {
+      "slug": "more-than-one",
+      "title": "More than one: plurals",
+      "goal": "Talk about several things and people.",
+      "description": "How do German nouns change when there are more than one? Learn the five common plural endings, why \"the\" becomes die for all of them, and use them at home.",
+      "intro": "In English you add -s and you're done. German has several ways to make a plural, and you can't always guess which one. The good news: with more than one, der, die and das all become die.",
+      "sentence": {
+        "text": "Die Kinder sind da, aber die Schuhe sind nicht da.",
+        "translation": "The children are there, but the shoes aren't there.",
+        "parts": [
+          { "t": "Die", "means": "the", "note": "With more than one, \"the\" is always die here, also for das Kind.", "grammar": true },
+          { "t": "Kinder", "means": "children", "note": "One Kind, two Kinder.", "grammar": true },
+          { "t": "sind", "means": "are" },
+          { "t": "da,", "means": "there" },
+          { "t": "aber", "means": "but" },
+          { "t": "die", "means": "the" },
+          { "t": "Schuhe", "means": "shoes", "note": "One Schuh, two Schuhe.", "grammar": true },
+          { "t": "sind", "means": "are" },
+          { "t": "nicht", "means": "not" },
+          { "t": "da.", "means": "there" }
+        ]
+      },
+      "words": ["das-kind", "der-schuh", "die-blume", "das-foto", "das-zimmer", "der-freund", "die-katze", "das-glas"],
+      "grammar": {
+        "title": "die for all, and an ending to learn",
+        "body": [
+          "With more than one, there is only one word for \"the\": die. So der Schuh becomes die Schuhe, and das Kind becomes die Kinder. \"They\" is sie, and \"are\" is sind: Sie sind neu.",
+          "The noun usually gets an ending: -e, -er, -n, -en or -s. Some nouns stay the same, and some get an umlaut as well. Learn the plural with the noun: das Glas, die Gläser.",
+          "Two helpful habits: nouns ending in -e nearly always take -n (die Blume, die Blumen), and words from English or French often take -s (das Foto, die Fotos).",
+          "There is no plural of ein: \"pictures\" is just Bilder. But kein has one: keine Bilder, \"no pictures\"."
+        ],
+        "pattern": "der / die / das + noun = die + plural",
+        "table": {
+          "head": ["Ending", "One", "More than one"],
+          "rows": [
+            ["-e", "der Schuh", "die Schuhe"],
+            ["-er", "das Kind", "die Kinder"],
+            ["-n, -en", "die Blume", "die Blumen"],
+            ["-s", "das Foto", "die Fotos"],
+            ["no ending", "das Zimmer", "die Zimmer"],
+            ["umlaut + ending", "das Glas", "die Gläser"]
+          ]
+        },
+        "examples": [
+          { "text": "Die Blumen sind schön.", "translation": "The flowers are beautiful." },
+          { "text": "Das sind Fotos.", "translation": "Those are photos." },
+          { "text": "Das sind keine Freunde.", "translation": "Those aren't friends." }
+        ],
+        "tip": "Write three things on every note: der Freund, die Freunde. Then you never have to look it up again.",
+        "check": {
+          "q": "Lampe ends in -e. What is most likely the plural?",
+          "options": ["die Lamper", "die Lampen", "das Lampen"],
+          "answer": 1,
+          "why": "Nouns ending in -e nearly always take -n, and \"the\" is die for more than one."
+        }
+      },
+      "fill": [
+        {
+          "text": "Die __ sind neu.",
+          "translation": "The shoes are new.",
+          "options": ["Schuhe", "Schuh", "Schuhs"],
+          "answer": 0,
+          "why": "One Schuh, two Schuhe. A German plural rarely takes -s, except in words like Fotos."
+        },
+        { "text": "__ Kinder sind müde.", "translation": "The children are tired.", "options": ["Das", "Der", "Die"], "answer": 2, "why": "With more than one, \"the\" is die, although it is das Kind." },
+        { "text": "Das __ Blumen.", "translation": "Those are flowers.", "options": ["ist", "sind", "bist"], "answer": 1, "why": "Blumen is more than one, so \"are\": sind." }
+      ],
+      "build": [
+        { "en": "The rooms are small, but they're beautiful.", "tiles": ["Die Zimmer", "sind", "klein,", "aber", "sie", "sind schön."] },
+        { "en": "Those aren't cats, those are dogs!", "tiles": ["Das sind", "keine", "Katzen,", "das sind", "Hunde!"] },
+        { "en": "Where are the glasses? (for drinking)", "tiles": ["Wo", "sind", "die", "Gläser?"] }
+      ],
+      "grow": [
+        { "text": "Das Foto ist schön.", "translation": "The photo is beautiful.", "note": "One photo." },
+        { "text": "Die Fotos sind schön.", "translation": "The photos are beautiful.", "note": "Several photos: die, -s and sind. Schön doesn't change." },
+        { "text": "Die Fotos sind schön, aber wo sind die Kinder?", "translation": "The photos are beautiful, but where are the children?", "note": "Two plurals with different endings." },
+        {
+          "text": "Die Fotos sind schön, aber wo sind die Kinder und die Katze?",
+          "translation": "The photos are beautiful, but where are the children and the cat?",
+          "note": "Die Katze is one cat. Only the ending tells you: Katze, Katzen."
+        }
+      ],
+      "mistakes": [
+        { "en": "The children are here.", "wrong": "Das Kinder sind hier.", "right": "Die Kinder sind hier.", "why": "Das belongs to one child. For more than one, it is die." },
+        { "en": "The flowers are beautiful.", "wrong": "Die Blumes sind schön.", "right": "Die Blumen sind schön.", "why": "The English -s doesn't work here. Blume ends in -e, so it takes -n." }
+      ],
+      "dialogue": {
+        "scene": "Tim shows Lena his new flat.",
+        "lines": [
+          { "who": "Tim", "text": "Das ist mein Zimmer!", "translation": "This is my room!" },
+          { "who": "Lena", "text": "Schön! Und die Fotos? Sind das Freunde?", "translation": "Lovely! And the photos? Are those friends?" },
+          { "who": "Tim", "text": "Ja, das sind Jonas und Mia. Sie sind auch neu hier.", "translation": "Yes, that's Jonas and Mia. They're new here too." },
+          { "who": "Lena", "text": "Und wo sind die Katzen?", "translation": "And where are the cats?" },
+          { "who": "Tim", "text": "Die Katzen? Hier sind keine Katzen.", "translation": "The cats? There are no cats here." },
+          { "who": "Lena", "text": "Doch! Die Schuhe da sind zwei Katzen!", "translation": "Yes, there are! Those shoes there are two cats!" }
+        ],
+        "check": { "q": "What does Lena see?", "options": ["Two cats that look like shoes", "Photos of two cats", "Shoes with cats on them"], "answer": 0, "why": "Tim thinks they are shoes, but Lena says they are two cats." }
+      },
+      "test": [
+        {
+          "q": "Which group is all plural?",
+          "options": ["das Glas, das Kind, das Foto", "die Gläser, die Kinder, die Fotos", "die Katze, die Blume, die Uhr"],
+          "answer": 1,
+          "why": "Gläser, Kinder and Fotos have plural endings. Katze, Blume and Uhr are one each: they are simply die words."
+        },
+        {
+          "q": "How do you say \"The friends are here\"?",
+          "options": ["Der Freunde ist hier.", "Die Freund sind hier.", "Die Freunde sind hier."],
+          "answer": 2,
+          "why": "Three things change: die, the ending -e, and sind."
+        }
+      ],
+      "culture": "English once made plurals the German way too. A few are left: child and children, foot and feet, mouse and mice. German has kept many more, such as Fuß and Füße, Maus and Mäuse."
+    },
+    {
+      "slug": "numbers-and-ordering",
+      "title": "Order food and count in German",
+      "goal": "Order food and drinks, say how many you want and ask for the bill.",
+      "description": "Order a coffee, a salad or a water in German, count your drinks and ask for the bill. Learn why ein turns into einen, with audio and a café scene.",
+      "intro": "One sentence starter, ich möchte, gets you food and drink anywhere. Add a number and you can order for the whole table: eins, zwei, drei, vier, fünf (one to five). There is one small change to watch, and it happens with der words only.",
+      "sentence": {
+        "text": "Ich möchte einen Kaffee und ein Wasser, bitte.",
+        "translation": "I'd like a coffee and a water, please.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "möchte", "means": "would like", "note": "The polite way to order." },
+          { "t": "einen", "means": "a", "note": "Kaffee is a der word, and it is what you want. So ein gets -en.", "grammar": true },
+          { "t": "Kaffee", "means": "coffee" },
+          { "t": "und", "means": "and" },
+          { "t": "ein", "means": "a", "note": "Wasser is a das word, so nothing changes.", "grammar": true },
+          { "t": "Wasser,", "means": "water" },
+          { "t": "bitte.", "means": "please" }
+        ]
+      },
+      "words": ["moechten", "der-kaffee", "zwei", "zahlen-bitte", "der-salat", "der-saft", "drei", "noch"],
+      "grammar": {
+        "title": "ein becomes einen",
+        "body": [
+          "You know \"a\": ein for der and das words, eine for die words.",
+          "When you want, have or buy something, that thing receives the action. In this role, der words change: ein becomes einen, kein becomes keinen and der becomes den. So it is der Kaffee, but Ich möchte einen Kaffee. Grammar books call this role the accusative.",
+          "Only der words change. Die and das words stay as they are. English \"a\" makes no such change, so beginners often forget the ending and say \"Ich möchte ein Kaffee\"."
+        ],
+        "pattern": "Ich möchte + einen (der) / eine (die) / ein (das)",
+        "table": {
+          "head": ["The thing", "Ich möchte ...", "Not a"],
+          "rows": [["der Kaffee", "einen Kaffee", "keinen Kaffee"], ["die Pizza", "eine Pizza", "keine Pizza"], ["das Wasser", "ein Wasser", "kein Wasser"]]
+        },
+        "examples": [
+          { "text": "Ich möchte einen Kaffee.", "translation": "I would like a coffee. (der Kaffee)" },
+          { "text": "Ich möchte ein Wasser.", "translation": "I would like a water. (das Wasser)" },
+          { "text": "Ich möchte eine Tasche.", "translation": "I would like a bag. (die Tasche)" }
+        ],
+        "tip": "Only der words get the extra -en: der Kaffee, einen Kaffee.",
+        "check": {
+          "q": "Tee (tea) is a der word. Which sentence is correct?",
+          "options": ["Ich möchte ein Tee.", "Ich möchte eine Tee.", "Ich möchte einen Tee."],
+          "answer": 2,
+          "why": "Tee is a der word and it is the thing you want, so ein becomes einen."
+        }
+      },
+      "fill": [
+        { "text": "Ich möchte __ Saft, bitte.", "translation": "I'd like a juice, please.", "options": ["ein", "eine", "einen"], "answer": 2, "why": "It is der Saft, and the juice is what you want: einen Saft." },
+        { "text": "Möchten Sie __ Pizza?", "translation": "Would you like a pizza?", "options": ["eine", "einen", "ein"], "answer": 0, "why": "Pizza is a die word. Die words don't change." },
+        {
+          "text": "Nein, ich möchte __ Kaffee. Ich bin nicht müde.",
+          "translation": "No, I don't want a coffee. I'm not tired.",
+          "options": ["kein", "keinen", "keine"],
+          "answer": 1,
+          "why": "Kein follows ein: einen Kaffee, keinen Kaffee."
+        }
+      ],
+      "build": [
+        { "en": "I would like a coffee, please.", "tiles": ["Ich", "möchte", "einen", "Kaffee,", "bitte."] },
+        { "en": "I would like a salad and a water.", "tiles": ["Ich möchte", "einen", "Salat", "und", "ein", "Wasser."] },
+        { "en": "Would you like another juice? (to a friend)", "tiles": ["Möchtest", "du", "noch", "einen", "Saft?"] }
+      ],
+      "grow": [
+        { "text": "Einen Kaffee, bitte.", "translation": "A coffee, please.", "note": "Even without a verb you say einen, because \"I'd like\" is understood." },
+        { "text": "Ich möchte einen Kaffee, bitte.", "translation": "I'd like a coffee, please.", "note": "The full sentence." },
+        { "text": "Ich möchte einen Kaffee und einen Salat, bitte.", "translation": "I'd like a coffee and a salad, please.", "note": "Two der words, twice einen." },
+        { "text": "Ich möchte noch einen Kaffee und zwei Wasser, bitte.", "translation": "I'd like another coffee and two waters, please.", "note": "Noch einen is \"another\". Drinks stay the same after a number." }
+      ],
+      "mistakes": [
+        { "en": "I'd like a salad.", "wrong": "Ich möchte ein Salat.", "right": "Ich möchte einen Salat.", "why": "It is der Salat, and you want it. So ein needs its -en." },
+        {
+          "en": "I'd like two waters, please.",
+          "wrong": "Ich möchte zwei Wassers, bitte.",
+          "right": "Ich möchte zwei Wasser, bitte.",
+          "why": "When you order drinks, the word stays as it is after a number: zwei Wasser, drei Kaffee."
+        }
+      ],
+      "dialogue": {
+        "scene": "Anna orders lunch for herself and a friend, and pays later.",
+        "lines": [
+          { "who": "Waiter", "text": "Hallo! Was möchten Sie?", "translation": "Hello! What would you like?" },
+          { "who": "Anna", "text": "Ich möchte einen Salat und eine Pizza, bitte.", "translation": "I'd like a salad and a pizza, please." },
+          { "who": "Waiter", "text": "Gern. Möchten Sie auch ein Wasser?", "translation": "Certainly. Would you like a water too?" },
+          { "who": "Anna", "text": "Ja, zwei Wasser und zwei Kaffee, bitte.", "translation": "Yes, two waters and two coffees, please." },
+          { "who": "Waiter", "text": "Kommt sofort!", "translation": "Coming right up!" },
+          { "who": "Anna", "text": "Entschuldigung! Zahlen, bitte!", "translation": "Excuse me! The bill, please!" }
+        ],
+        "check": {
+          "q": "Why does Anna say einen Salat but eine Pizza?",
+          "options": ["Salat is a der word, Pizza is a die word", "She wants more than one salad", "The salad is bigger than the pizza"],
+          "answer": 0,
+          "why": "Der Salat changes to einen Salat. Die Pizza keeps eine, because only der words change."
+        }
+      },
+      "test": [
+        {
+          "q": "Which sentence has a mistake?",
+          "options": ["Ich möchte ein Wasser.", "Ich möchte ein Salat.", "Ich möchte einen Kaffee.", "Ich möchte eine Tasche."],
+          "answer": 1,
+          "why": "It is der Salat, so it must be einen Salat. Wasser is a das word and keeps ein."
+        },
+        {
+          "q": "You and two friends each want a coffee. What do you say?",
+          "options": ["Zwei Kaffee, bitte.", "Drei Wasser, bitte.", "Einen Kaffee, bitte.", "Drei Kaffee, bitte."],
+          "answer": 3,
+          "why": "You plus two friends makes three. In an order, Kaffee stays the same after a number."
+        }
+      ],
+      "culture": "If you order just Wasser in a restaurant, you may well get sparkling water. Ask for stilles Wasser if you want it without bubbles. When you pay, you can say the total you want to give, with the tip already in it."
+    },
+    {
+      "slug": "family",
+      "title": "Talk about your family in German",
+      "goal": "Say who is in your family and ask others about theirs.",
+      "description": "Learn the German words for mother, father, brother, sister and child, and use haben to say who has what. With audio, a family photo chat and a test.",
+      "intro": "Family is a favourite topic when you get to know someone. With one verb, haben, you can say that you have a brother, a child or a dog. You also learn \"my\": mein for der and das words, meine for die words, as in mein Bruder and meine Schwester.",
+      "sentence": {
+        "text": "Mein Bruder hat einen Hund und zwei Kinder.",
+        "translation": "My brother has a dog and two children.",
+        "parts": [
+          { "t": "Mein", "means": "my", "note": "Mein works like ein. Bruder is a der word.", "grammar": true },
+          { "t": "Bruder", "means": "brother" },
+          { "t": "hat", "means": "has", "note": "From haben. The b is gone.", "grammar": true },
+          { "t": "einen", "means": "a", "note": "The dog is what he has, so ein becomes einen.", "grammar": true },
+          { "t": "Hund", "means": "dog" },
+          { "t": "und", "means": "and" },
+          { "t": "zwei", "means": "two" },
+          { "t": "Kinder.", "means": "children", "note": "One Kind, two Kinder." }
+        ]
+      },
+      "words": ["haben", "der-bruder", "die-schwester", "der-hund", "mein-meine", "die-mutter", "der-vater", "dein-deine"],
+      "grammar": {
+        "title": "haben: to have",
+        "body": [
+          "Haben means \"to have\". It changes with the person: ich habe, du hast, er hat (he has), sie hat (she has). With the polite Sie it is haben.",
+          "Look at du hast and er hat: the b disappears. Beginners often keep it and say \"du habst\". Think of English \"has\", which lost its v from \"have\" in the same way.",
+          "What you have is the thing that receives the action, so der words take einen, just like when you order: Ich habe einen Bruder."
+        ],
+        "pattern": "ich habe / du hast / er, sie hat / Sie haben",
+        "table": {
+          "head": ["Who", "haben", "What somebody has"],
+          "rows": [["ich", "habe", "einen Bruder"], ["du", "hast", "eine Schwester"], ["er / sie", "hat", "ein Kind"], ["Sie", "haben", "keinen Hund"]]
+        },
+        "examples": [
+          { "text": "Ich habe eine Schwester.", "translation": "I have a sister." },
+          { "text": "Hast du ein Kind?", "translation": "Do you have a child?" },
+          { "text": "Lena hat einen Bruder.", "translation": "Lena has a brother." }
+        ],
+        "tip": "Ich habe keeps the b. Hast and hat are short, like English \"has\".",
+        "check": {
+          "q": "You tell a friend: \"You have a sister.\" Which sentence is correct?",
+          "options": ["Du habst eine Schwester.", "Du hast eine Schwester.", "Du habe eine Schwester."],
+          "answer": 1,
+          "why": "With du, haben loses its b: du hast. Habe goes with ich."
+        }
+      },
+      "fill": [
+        { "text": "__ du einen Bruder?", "translation": "Do you have a brother?", "options": ["Hat", "Hast", "Habst"], "answer": 1, "why": "With du, haben loses its b: hast." },
+        { "text": "Das ist __ Mutter.", "translation": "That's my mother.", "options": ["meine", "mein", "meinen"], "answer": 0, "why": "Mutter is a die word, so mein gets -e, like eine." },
+        { "text": "Lena hat __ Bruder.", "translation": "Lena doesn't have a brother.", "options": ["kein", "keine", "keinen"], "answer": 2, "why": "Der Bruder is what she doesn't have, so kein gets -en, like einen." }
+      ],
+      "build": [
+        { "en": "My sister has a child.", "tiles": ["Meine", "Schwester", "hat", "ein", "Kind."] },
+        { "en": "Do you have a brother? (to a friend)", "tiles": ["Hast", "du", "einen", "Bruder?"] },
+        { "en": "My father has a sister and two brothers.", "tiles": ["Mein Vater", "hat", "eine", "Schwester", "und", "zwei Brüder."] }
+      ],
+      "grow": [
+        { "text": "Ich habe eine Schwester.", "translation": "I have a sister.", "note": "A die word: eine." },
+        { "text": "Ich habe eine Schwester und einen Bruder.", "translation": "I have a sister and a brother.", "note": "A der word: einen." },
+        { "text": "Ich habe eine Schwester und einen Bruder, aber keinen Hund.", "translation": "I have a sister and a brother, but no dog.", "note": "Kein gets the same ending as ein." },
+        {
+          "text": "Ich habe eine Schwester und einen Bruder, aber keinen Hund. Hast du Kinder?",
+          "translation": "I have a sister and a brother, but no dog. Do you have children?",
+          "note": "No word for \"any\": just Kinder."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "My sister is a student.",
+          "wrong": "Mein Schwester ist Studentin.",
+          "right": "Meine Schwester ist Studentin.",
+          "why": "Schwester is a die word, so it needs meine. What counts is the noun, not whether you are a man or a woman."
+        },
+        { "en": "I have a dog.", "wrong": "Ich habe ein Hund.", "right": "Ich habe einen Hund.", "why": "Der Hund is what you have, so ein becomes einen." }
+      ],
+      "dialogue": {
+        "scene": "Lukas looks at a photo on Nele's phone.",
+        "lines": [
+          { "who": "Lukas", "text": "Wer ist das?", "translation": "Who is that?" },
+          { "who": "Nele", "text": "Das ist mein Bruder Ben. Er hat ein Kind.", "translation": "That's my brother Ben. He has a child." },
+          { "who": "Lukas", "text": "Schön! Und ist das deine Schwester?", "translation": "Lovely! And is that your sister?" },
+          { "who": "Nele", "text": "Nein, das ist meine Mutter! Hast du eine Schwester?", "translation": "No, that's my mother! Do you have a sister?" },
+          { "who": "Lukas", "text": "Ja, ich habe eine Schwester und einen Bruder.", "translation": "Yes, I have a sister and a brother." }
+        ],
+        "check": { "q": "Who has a child?", "options": ["Lukas", "Nele", "Ben"], "answer": 2, "why": "Nele says about her brother Ben: Er hat ein Kind." }
+      },
+      "story": {
+        "title": "The family photo",
+        "lines": [
+          { "text": "Das ist meine Familie.", "translation": "This is my family." },
+          { "text": "Mein Vater ist Lehrer und meine Mutter ist Ärztin.", "translation": "My father is a teacher and my mother is a doctor." },
+          { "text": "Ich habe eine Schwester. Sie heißt Clara.", "translation": "I have a sister. Her name is Clara." },
+          { "text": "Clara hat zwei Kinder, aber sie hat keinen Mann.", "translation": "Clara has two children, but she has no husband." },
+          { "text": "Und das ist Max. Er ist klein, müde und nicht glücklich.", "translation": "And that's Max. He's small, tired and not happy." },
+          { "text": "Ist er mein Bruder? Nein! Er ist mein Hund.", "translation": "Is he my brother? No! He's my dog." }
+        ],
+        "check": { "q": "Who is Max?", "options": ["Clara's child", "The writer's brother", "The writer's dog"], "answer": 2, "why": "The last line says: Er ist mein Hund." }
+      },
+      "test": [
+        { "q": "Which word is missing? \"Mein Vater ___ einen Hund.\"", "options": ["hat", "habe", "hast", "haben"], "answer": 0, "why": "Mein Vater is one person you talk about, like \"he\", so the form is hat." },
+        {
+          "q": "A friend asks: \"Hast du einen Hund?\" You have one. What do you answer?",
+          "options": ["Ja, ich hast einen Hund.", "Ja, ich habe ein Hund.", "Ja, ich habe einen Hund.", "Ja, ich bin einen Hund."],
+          "answer": 2,
+          "why": "Ich goes with habe, and Hund is a der word, so ein becomes einen."
+        }
+      ],
+      "culture": "To ask about brothers and sisters together, Germans use one word: Hast du Geschwister? It covers both, like \"siblings\", but it is an everyday word."
+    }
+  ]
+}

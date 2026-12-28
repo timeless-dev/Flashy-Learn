@@ -1,0 +1,659 @@
+{
+  "slug": "because-and-if",
+  "title": "Because, that, if",
+  "goal": "Give reasons and say what you think and what depends on what.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "because",
+      "title": "Because: weil and denn",
+      "goal": "Give a reason and explain why you're late.",
+      "description": "Give reasons in German with weil and denn. Learn why weil sends the verb to the end of the sentence, practise good excuses for being late, and hear it all.",
+      "intro": "Why are you late? Why aren't you coming? People want reasons. German has two everyday words for \"because\". One of them does something new: it sends the verb to the very end.",
+      "sentence": {
+        "text": "Ich komme zu spät, weil ich den Bus verpasst habe.",
+        "translation": "I'll be late because I missed the bus.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "komme", "means": "come, am coming" },
+          { "t": "zu", "means": "too" },
+          { "t": "spät,", "means": "late", "note": "There is a comma before weil." },
+          { "t": "weil", "means": "because", "note": "It opens the reason and sends the verb to the end.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "den", "means": "the" },
+          { "t": "Bus", "means": "bus" },
+          { "t": "verpasst", "means": "missed", "note": "From verpassen. Ver- takes no ge-." },
+          { "t": "habe.", "means": "have", "note": "The verb that goes with ich. After weil, it stands last.", "grammar": true }
+        ]
+      },
+      "words": ["weil", "puenktlich", "der-grund", "verpassen", "denn", "verschlafen", "die-verspaetung", "absagen"],
+      "grammar": {
+        "title": "weil: the verb goes to the end",
+        "body": [
+          "Weil joins a reason to a sentence. There is a comma before it, and the verb goes to the end of its part: Ich bin krank becomes weil ich krank bin.",
+          "If there are two verbs, the one that changes with the person goes last: weil ich arbeiten muss, weil ich verschlafen habe. A verb in two parts comes together again: Der Zug fährt ab becomes weil der Zug abfährt.",
+          "Denn means \"because\" too, but it changes nothing: denn ich bin krank. You see it more in writing. Denn always needs a sentence before it, so you can't answer Warum? with it. Weil can do that: Warum? Weil ich krank bin.",
+          "In conversation you will also hear weil with the normal order, as in weil ich bin krank. That is spoken German. In writing and in exams, the verb goes to the end."
+        ],
+        "pattern": "..., weil + person + ... + verb",
+        "table": {
+          "head": ["The reason", "With weil", "With denn"],
+          "rows": [
+            ["Ich bin krank.", "weil ich krank bin", "denn ich bin krank"],
+            ["Ich muss arbeiten.", "weil ich arbeiten muss", "denn ich muss arbeiten"],
+            ["Ich habe verschlafen.", "weil ich verschlafen habe", "denn ich habe verschlafen"],
+            ["Er ist gegangen.", "weil er gegangen ist", "denn er ist gegangen"],
+            ["Der Zug fährt ab.", "weil der Zug abfährt", "denn der Zug fährt ab"]
+          ]
+        },
+        "examples": [
+          { "text": "Warum kommst du nicht? Weil ich keine Zeit habe.", "translation": "Why aren't you coming? Because I don't have time." },
+          { "text": "Lena sagt den Termin ab, weil sie krank ist.", "translation": "Lena is cancelling the appointment because she's ill." },
+          { "text": "Der Zug hat Verspätung, denn es schneit.", "translation": "The train is late, because it's snowing." }
+        ],
+        "tip": "Weil throws the verb to the end. Denn does nothing at all.",
+        "check": {
+          "q": "You write an email. How do you write \"because I'm tired\"?",
+          "options": ["weil ich bin müde", "weil müde ich bin", "weil ich müde bin"],
+          "answer": 2,
+          "why": "After weil the verb goes to the end. You may hear the first one in conversation, but it isn't right in writing."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ich gehe ins Bett, __ ich müde bin.",
+          "translation": "I'm going to bed because I'm tired.",
+          "options": ["denn", "weil", "aber"],
+          "answer": 1,
+          "why": "The verb bin stands at the end, so the word must be weil. Denn and aber need the normal order."
+        },
+        {
+          "text": "Nele kommt nicht, weil sie arbeiten __.",
+          "translation": "Nele isn't coming because she has to work.",
+          "options": ["muss", "musst", "müssen"],
+          "answer": 0,
+          "why": "Nele is one person, so it is muss. It stands last, after arbeiten."
+        },
+        {
+          "text": "Tim ist nicht pünktlich, weil er den Bus __.",
+          "translation": "Tim isn't on time because he missed the bus.",
+          "options": ["verpasst haben", "verpasst ist", "verpasst hat"],
+          "answer": 2,
+          "why": "The part that changes with the person goes last, and verpassen takes haben."
+        }
+      ],
+      "build": [
+        { "en": "I'm staying at home because I'm ill.", "tiles": ["Ich bleibe", "zu Hause,", "weil", "ich", "krank", "bin."] },
+        { "en": "Ben is late because he overslept.", "tiles": ["Ben", "kommt", "zu spät,", "weil", "er", "verschlafen", "hat."] },
+        { "en": "We cancelled the party, because Mia is ill. (with denn)", "tiles": ["Wir haben", "die Party", "abgesagt,", "denn", "Mia", "ist", "krank."] }
+      ],
+      "grow": [
+        { "text": "Ich bin müde.", "translation": "I'm tired.", "note": "A fact without a reason." },
+        { "text": "Ich bin müde, weil ich gearbeitet habe.", "translation": "I'm tired because I was working.", "note": "Habe goes to the end, after the ge-form." },
+        { "text": "Ich bin müde, weil ich gestern bis zwölf gearbeitet habe.", "translation": "I'm tired because I worked until twelve yesterday.", "note": "Everything else fits between ich and the verbs." },
+        {
+          "text": "Ich bin müde, weil ich gestern bis zwölf gearbeitet habe und heute um sechs aufgestanden bin.",
+          "translation": "I'm tired because I worked until twelve yesterday and got up at six today.",
+          "note": "One weil, two reasons. Both verbs go to the end of their part."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm staying at home, because I'm ill.",
+          "wrong": "Ich bleibe zu Hause, denn ich krank bin.",
+          "right": "Ich bleibe zu Hause, denn ich bin krank.",
+          "why": "Weil sends the verb to the end, but denn doesn't. After denn the order is normal."
+        },
+        {
+          "en": "Why aren't you coming? Because I have to work.",
+          "wrong": "Warum kommst du nicht? Denn ich muss arbeiten.",
+          "right": "Warum kommst du nicht? Weil ich arbeiten muss.",
+          "why": "Denn can't answer a question with warum. Use weil for that."
+        }
+      ],
+      "dialogue": {
+        "scene": "Herr Klein comes into the office. Frau Weber looks at the clock.",
+        "lines": [
+          { "who": "Frau Weber", "text": "Herr Klein, Sie sind heute nicht pünktlich!", "translation": "Mr Klein, you aren't on time today!" },
+          { "who": "Herr Klein", "text": "Entschuldigung, Frau Weber. Mein Zug hatte Verspätung.", "translation": "I'm sorry, Ms Weber. My train was late." },
+          { "who": "Frau Weber", "text": "Gestern hatten Sie auch einen Grund.", "translation": "You had a reason yesterday too." },
+          { "who": "Herr Klein", "text": "Ja, gestern habe ich den Bus verpasst.", "translation": "Yes, yesterday I missed the bus." },
+          { "who": "Frau Weber", "text": "Und warum?", "translation": "And why?" },
+          { "who": "Herr Klein", "text": "Weil ich verschlafen habe.", "translation": "Because I overslept." },
+          { "who": "Frau Weber", "text": "Waren Sie diese Woche einmal pünktlich?", "translation": "Have you been on time once this week?" },
+          { "who": "Herr Klein", "text": "Ja, am Sonntag! Aber niemand war da.", "translation": "Yes, on Sunday! But nobody was there." }
+        ],
+        "check": { "q": "Why did Herr Klein miss the bus yesterday?", "options": ["It came too early.", "He overslept.", "It was snowing."], "answer": 1, "why": "He says it himself: Weil ich verschlafen habe." }
+      },
+      "test": [
+        {
+          "q": "How do you write \"because we had to wait\"?",
+          "options": ["weil wir warten mussten", "weil warten wir mussten", "weil mussten wir warten"],
+          "answer": 0,
+          "why": "First the person, then the basic form, and the verb that changes comes last."
+        },
+        {
+          "q": "Frau Yilmaz sagt den Termin ab. What does she do?",
+          "options": ["She makes an appointment.", "She is late for the appointment.", "She cancels the appointment."],
+          "answer": 2,
+          "why": "Absagen is \"to cancel\". It has two parts: sie sagt ... ab."
+        }
+      ],
+      "culture": "The German railway, Deutsche Bahn, counts a train as on time if it is less than six minutes late. If you reach your station an hour late or more, you can usually ask for a quarter of the ticket price back."
+    },
+    {
+      "slug": "i-think-that",
+      "title": "I think that ...",
+      "goal": "Say what you think, believe and know.",
+      "description": "Say what you think in German with Ich glaube, dass and Ich finde, dass. Learn when you can leave out dass, how das and dass differ, and the verb wissen.",
+      "intro": "\"I think it's good\", \"I know he's at home\": a lot of what we say starts like this. The word that joins the two parts is dass. It works just like weil, so you already know where the verb goes.",
+      "sentence": {
+        "text": "Ich glaube, dass der Film wirklich gut ist.",
+        "translation": "I think that the film is really good.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "glaube,", "means": "think, believe", "note": "You think so, but you aren't quite sure." },
+          { "t": "dass", "means": "that", "note": "It joins the two parts. The comma stands before it.", "grammar": true },
+          { "t": "der", "means": "the" },
+          { "t": "Film", "means": "film" },
+          { "t": "wirklich", "means": "really" },
+          { "t": "gut", "means": "good" },
+          { "t": "ist.", "means": "is", "note": "At the end, as after weil.", "grammar": true }
+        ]
+      },
+      "words": ["dass", "glauben", "wissen", "klar", "wirklich", "sicher", "meinen", "die-meinung", "das-glaube-ich-nicht"],
+      "grammar": {
+        "title": "dass, or no dass at all",
+        "body": [
+          "After verbs such as glauben, finden, meinen and wissen, dass joins what you think or know. There is a comma before it, and the verb goes to the end: Ich weiß, dass er Arzt ist.",
+          "In English you can leave out \"that\". In German you can do it after glauben, finden, meinen and sagen. The comma stays, but the order is normal: Ich glaube, er kommt.",
+          "Das and dass sound the same. Dass with two s joins two parts. Das with one s is \"the\" or \"that\" for a thing: Ich weiß, dass das Buch gut ist.",
+          "Wissen is \"to know\" for facts, and it goes its own way: ich weiß, du weißt, er weiß. For people and places, \"to know\" is kennen: Ich kenne Lena."
+        ],
+        "pattern": "Ich glaube, dass + person + ... + verb",
+        "table": {
+          "head": ["Who", "wissen", "glauben"],
+          "rows": [["ich", "weiß", "glaube"], ["du", "weißt", "glaubst"], ["er / sie / es", "weiß", "glaubt"], ["wir", "wissen", "glauben"], ["ihr", "wisst", "glaubt"], ["sie / Sie", "wissen", "glauben"]]
+        },
+        "examples": [
+          { "text": "Ich weiß, dass er Arzt ist.", "translation": "I know that he's a doctor." },
+          { "text": "Ich finde, du hast zu viele Schuhe.", "translation": "I think you have too many shoes. (to a friend)" },
+          { "text": "Meinst du, dass es morgen regnet?", "translation": "Do you think it will rain tomorrow? (to a friend)" }
+        ],
+        "tip": "Can you say \"this\" or \"the\" instead? Then it is das with one s. If not, it is dass.",
+        "check": {
+          "q": "How do you say \"I think he's coming today\"?",
+          "options": ["Ich glaube, er heute kommt.", "Ich glaube, er kommt heute.", "Ich glaube, dass kommt er heute."],
+          "answer": 1,
+          "why": "Without dass, the order is normal: er kommt heute. With dass, it would be dass er heute kommt."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ich finde, __ Berlin wirklich schön ist.",
+          "translation": "I think that Berlin is really beautiful.",
+          "options": ["das", "dass", "weil"],
+          "answer": 1,
+          "why": "A whole part of a sentence follows, with the verb at the end. That is dass with two s."
+        },
+        {
+          "text": "Wir glauben, dass der Zug Verspätung __.",
+          "translation": "We think that the train is late.",
+          "options": ["hat", "haben", "ist"],
+          "answer": 0,
+          "why": "The train is one thing, and in German it has a delay: Verspätung haben."
+        },
+        {
+          "text": "Ich __, dass du müde bist.",
+          "translation": "I know that you're tired. (to a friend)",
+          "options": ["kenne", "weißt", "weiß"],
+          "answer": 2,
+          "why": "It is a fact, so you need wissen, not kennen. The ich form is weiß."
+        }
+      ],
+      "build": [
+        { "en": "I think that she's at home.", "tiles": ["Ich glaube,", "dass", "sie", "zu Hause", "ist."] },
+        { "en": "I think the jacket is too expensive.", "tiles": ["Ich finde,", "die Jacke", "ist", "zu", "teuer."] },
+        { "en": "Are you sure that he knows that? (to a friend)", "tiles": ["Bist du", "sicher,", "dass", "er", "das", "weiß?"] }
+      ],
+      "grow": [
+        { "text": "Ich glaube, er kommt.", "translation": "I think he's coming.", "note": "No dass, so the order is normal." },
+        { "text": "Ich glaube, dass er kommt.", "translation": "I think that he's coming.", "note": "With dass, the verb stands last. Here you can't see a difference yet." },
+        { "text": "Ich glaube, dass er heute kommt.", "translation": "I think that he's coming today.", "note": "Now you see it: heute comes before the verb." },
+        { "text": "Ich glaube nicht, dass er heute kommt.", "translation": "I don't think that he's coming today.", "note": "Nicht stands with glaube, as in English \"I don't think\"." },
+        { "text": "Ich glaube nicht, dass er heute kommt, denn er ist krank.", "translation": "I don't think that he's coming today, because he's ill.", "note": "Dass sends the verb to the end, denn doesn't." }
+      ],
+      "mistakes": [
+        {
+          "en": "I think that the film is good.",
+          "wrong": "Ich glaube, das der Film gut ist.",
+          "right": "Ich glaube, dass der Film gut ist.",
+          "why": "You can't hear the mistake, but you can see it. The word that joins two parts has two s."
+        },
+        { "en": "I know him.", "wrong": "Ich weiß ihn.", "right": "Ich kenne ihn.", "why": "Wissen is for facts. For people and places, use kennen." }
+      ],
+      "dialogue": {
+        "scene": "Clara has painted a picture. Ben has to look at it.",
+        "lines": [
+          { "who": "Clara", "text": "Ben, ich brauche deine Meinung. Was meinst du?", "translation": "Ben, I need your opinion. What do you think?" },
+          { "who": "Ben", "text": "Hm. Ich finde, dass die Farben wirklich schön sind.", "translation": "Hm. I think that the colours are really beautiful." },
+          { "who": "Clara", "text": "Danke! Und was siehst du?", "translation": "Thanks! And what do you see?" },
+          { "who": "Ben", "text": "Klar, das ist ein Hund!", "translation": "Sure, it's a dog!" },
+          { "who": "Clara", "text": "Ein Hund? Bist du sicher?", "translation": "A dog? Are you sure?" },
+          { "who": "Ben", "text": "Ja, ich glaube, er ist müde und ein bisschen böse.", "translation": "Yes, I think he's tired and a bit angry." },
+          { "who": "Clara", "text": "Ben, das ist meine Mutter.", "translation": "Ben, that's my mother." },
+          { "who": "Ben", "text": "Oh. Ich glaube, ich muss jetzt gehen.", "translation": "Oh. I think I have to go now." }
+        ],
+        "check": { "q": "Who or what did Clara paint?", "options": ["A dog", "Ben", "Her mother"], "answer": 2, "why": "Ben sees a dog, but Clara says: Das ist meine Mutter." }
+      },
+      "test": [
+        {
+          "q": "It is July and very warm. Tim says: \"Morgen schneit es!\" What do you say?",
+          "options": ["Das glaube ich nicht.", "Ja, das ist klar.", "Ich bin sicher, dass es schneit."],
+          "answer": 0,
+          "why": "Das glaube ich nicht is \"I don't think so\". The other two agree with Tim."
+        },
+        {
+          "q": "Which sentence is spelled correctly?",
+          "options": ["Ich weiß, das das Buch gut ist.", "Ich weiß, dass das Buch gut ist.", "Ich weiß, dass dass Buch gut ist."],
+          "answer": 1,
+          "why": "First dass, which joins the two parts, then das, \"the\", before Buch."
+        }
+      ],
+      "culture": "Until the spelling reform of 1996, dass was written daß, and you can still find it in older books. Many Germans mix up das and dass too. It is one of the most common spelling mistakes in the country."
+    },
+    {
+      "slug": "if-it-rains",
+      "title": "If it rains: wenn",
+      "goal": "Say what you'll do if or when something happens.",
+      "description": "Make plans in German with wenn: Wenn es regnet, bleiben wir drinnen. Learn why two verbs meet at the comma and what sonst means. With audio and practice.",
+      "intro": "What if it rains? What if you get hungry? Plans depend on things, and for that you need wenn. The verb goes to the end again, and then something funny happens: two verbs stand side by side.",
+      "sentence": {
+        "text": "Wenn es morgen regnet, bleiben wir drinnen.",
+        "translation": "If it rains tomorrow, we'll stay inside.",
+        "parts": [
+          { "t": "Wenn", "means": "if", "note": "It sends the verb to the end of its part.", "grammar": true },
+          { "t": "es", "means": "it" },
+          { "t": "morgen", "means": "tomorrow" },
+          { "t": "regnet,", "means": "rains", "note": "The first verb, just before the comma.", "grammar": true },
+          { "t": "bleiben", "means": "stay", "note": "The second verb, just after the comma.", "grammar": true },
+          { "t": "wir", "means": "we" },
+          { "t": "drinnen.", "means": "inside" }
+        ]
+      },
+      "words": ["wenn", "nass", "mitnehmen", "hungrig", "draussen", "sonst", "der-regenschirm", "drinnen", "baden"],
+      "grammar": {
+        "title": "Verb, comma, verb",
+        "body": [
+          "Wenn is \"if\". It works like weil and dass: a comma, and the verb at the end. Ich bleibe drinnen, wenn es regnet.",
+          "You can put the wenn part first. Then the whole part counts as place number one, so the next verb comes right after the comma: Wenn es regnet, bleibe ich drinnen. You can add dann, but you don't have to: Wenn es regnet, dann bleibe ich drinnen.",
+          "Wenn is also \"when\", if something happens again and again or later: Wenn ich nach Hause komme, koche ich. For a real question, \"when\" is wann.",
+          "Sonst is \"otherwise\". It takes first place, and the verb comes second as usual: Beeil dich, sonst verpassen wir den Bus!"
+        ],
+        "pattern": "Wenn + ... + verb, verb + person + ...",
+        "table": {
+          "head": ["If ...", "... then"],
+          "rows": [["Wenn es regnet,", "nehme ich den Bus."], ["Wenn du hungrig bist,", "koche ich etwas."], ["Wenn die Sonne scheint,", "können wir baden."], ["Wenn ich Zeit habe,", "rufe ich dich an."]]
+        },
+        "examples": [
+          { "text": "Ich helfe dir, wenn du willst.", "translation": "I'll help you if you like. (to a friend)" },
+          { "text": "Nimm einen Regenschirm mit, wenn du gehst.", "translation": "Take an umbrella with you when you go. (to a friend)" },
+          { "text": "Komm rein, sonst bist du gleich nass!", "translation": "Come in, otherwise you'll be wet in a moment! (to a friend)" }
+        ],
+        "tip": "The two verbs meet at the comma, as if they were shaking hands: regnet, bleibe.",
+        "check": {
+          "q": "How do you say \"If I have time, I'll come\"?",
+          "options": ["Wenn ich Zeit habe, ich komme.", "Wenn ich habe Zeit, komme ich.", "Wenn ich Zeit habe, komme ich."],
+          "answer": 2,
+          "why": "The first verb stands before the comma, the second one right after it."
+        }
+      },
+      "fill": [
+        {
+          "text": "Wenn es draußen kalt ist, __ drinnen.",
+          "translation": "If it's cold outside, we stay inside.",
+          "options": ["wir bleiben", "bleiben wir", "dann wir bleiben"],
+          "answer": 1,
+          "why": "The wenn part is number one, so the verb comes next and then the person. With dann it is the same: dann bleiben wir."
+        },
+        {
+          "text": "Wenn du hungrig __, mache ich Pizza.",
+          "translation": "If you're hungry, I'll make pizza. (to a friend)",
+          "options": ["bist", "bin", "hast"],
+          "answer": 0,
+          "why": "Hungrig says how you are, so it needs sein: du bist hungrig. With hast you would need Hunger."
+        },
+        {
+          "text": "Nimm den Regenschirm mit, __ ist deine Jacke gleich nass!",
+          "translation": "Take the umbrella, otherwise your jacket will be wet in a moment!",
+          "options": ["wenn", "weil", "sonst"],
+          "answer": 2,
+          "why": "The verb ist comes second here, so it can't be wenn or weil. Sonst is \"otherwise\"."
+        }
+      ],
+      "build": [
+        { "en": "If the sun shines, we can go swimming.", "tiles": ["Wenn", "die Sonne", "scheint,", "können", "wir", "baden."] },
+        { "en": "If you're hungry, we'll eat now. (to a friend)", "tiles": ["Wenn", "du", "hungrig", "bist,", "essen", "wir", "jetzt."] },
+        { "en": "Call me if you miss the train! (to a friend)", "tiles": ["Ruf", "mich", "an,", "wenn", "du", "den Zug", "verpasst!"] }
+      ],
+      "grow": [
+        { "text": "Ich bleibe drinnen.", "translation": "I'm staying inside.", "note": "A plan without any if." },
+        { "text": "Ich bleibe drinnen, wenn es regnet.", "translation": "I'll stay inside if it rains.", "note": "The wenn part comes second. Its verb stands at the end." },
+        { "text": "Wenn es regnet, bleibe ich drinnen und lese.", "translation": "If it rains, I'll stay inside and read.", "note": "Now the wenn part comes first, and bleibe jumps in front of ich." },
+        {
+          "text": "Wenn es regnet, bleibe ich drinnen und lese, aber wenn die Sonne scheint, gehe ich baden.",
+          "translation": "If it rains, I'll stay inside and read, but if the sun shines, I'll go for a swim.",
+          "note": "The verbs meet at the comma twice: regnet, bleibe and scheint, gehe."
+        }
+      ],
+      "mistakes": [
+        { "en": "If it rains, I'll take the bus.", "wrong": "Wenn es regnet, ich nehme den Bus.", "right": "Wenn es regnet, nehme ich den Bus.", "why": "After the comma, the verb comes first and then the person." },
+        { "en": "When are you coming?", "wrong": "Wenn kommst du?", "right": "Wann kommst du?", "why": "A real question about time needs wann. Wenn is \"if\" or \"whenever\"." }
+      ],
+      "dialogue": {
+        "scene": "Nele and Jonas are making plans for Saturday.",
+        "lines": [
+          { "who": "Nele", "text": "Was machen wir am Samstag?", "translation": "What shall we do on Saturday?" },
+          { "who": "Jonas", "text": "Wenn die Sonne scheint, können wir baden und draußen essen.", "translation": "If the sun shines, we can go swimming and eat outside." },
+          { "who": "Nele", "text": "Und wenn es regnet?", "translation": "And if it rains?" },
+          { "who": "Jonas", "text": "Dann kochen wir bei mir. Aber nimm einen Regenschirm mit!", "translation": "Then we'll cook at my place. But take an umbrella with you!" },
+          { "who": "Nele", "text": "Warum? Wenn wir kochen, sind wir drinnen.", "translation": "Why? If we cook, we'll be inside." },
+          { "who": "Jonas", "text": "Ja, aber wenn es draußen regnet, regnet es in meiner Küche auch.", "translation": "Yes, but when it rains outside, it rains in my kitchen too." }
+        ],
+        "check": {
+          "q": "Why does Nele need an umbrella at Jonas's place?",
+          "options": ["They want to eat outside.", "Rain comes into his kitchen.", "He has lost his umbrella."],
+          "answer": 1,
+          "why": "He says: Wenn es draußen regnet, regnet es in meiner Küche auch."
+        }
+      },
+      "test": [
+        { "q": "What does wenn mean in Wenn ich bei Oma bin, schlafe ich immer gut?", "options": ["why", "where", "when, whenever"], "answer": 2, "why": "It happens every time: whenever I'm at Grandma's." },
+        {
+          "q": "How do you say \"Hurry up, otherwise we'll miss the bus\"?",
+          "options": ["Beeil dich, sonst verpassen wir den Bus!", "Beeil dich, sonst wir verpassen den Bus!", "Beeil dich, sonst wir den Bus verpassen!"],
+          "answer": 0,
+          "why": "Sonst takes first place, so the verb comes next and the person after it."
+        }
+      ],
+      "culture": "When it rains on a day out, somebody in the group will often say: Es gibt kein schlechtes Wetter, nur falsche Kleidung. \"There is no bad weather, only the wrong clothes.\""
+    },
+    {
+      "slug": "do-you-know-where",
+      "title": "Do you know where ...?",
+      "goal": "Ask politely where something is and whether it's open.",
+      "description": "Ask polite questions in German: Wissen Sie, wo der Bahnhof ist? Learn how a question changes inside a sentence, when to use ob, and how it differs from wenn.",
+      "intro": "Wo ist die Toilette? is fine, but Wissen Sie, wo die Toilette ist? sounds friendlier. The question moves inside a sentence, and you already know what the verb does there.",
+      "sentence": {
+        "text": "Wissen Sie, ob das Museum heute geöffnet ist?",
+        "translation": "Do you know if the museum is open today?",
+        "parts": [
+          { "t": "Wissen", "means": "know", "note": "From wissen, for facts." },
+          { "t": "Sie,", "means": "you", "note": "Polite, for a stranger." },
+          { "t": "ob", "means": "if, whether", "note": "It makes a yes or no question part of the sentence.", "grammar": true },
+          { "t": "das", "means": "the" },
+          { "t": "Museum", "means": "museum" },
+          { "t": "heute", "means": "today" },
+          { "t": "geöffnet", "means": "open" },
+          { "t": "ist?", "means": "is", "note": "At the end, although the whole thing is a question.", "grammar": true }
+        ]
+      },
+      "words": ["ob", "die-toilette", "geoeffnet", "der-fahrplan", "geschlossen", "der-ausgang", "keine-ahnung", "darf-ich-sie-etwas-fragen"],
+      "grammar": {
+        "title": "A question inside a sentence",
+        "body": [
+          "When a question becomes part of a sentence, the question word stays in front, and the verb goes to the end: Wo ist der Ausgang? becomes Wissen Sie, wo der Ausgang ist?",
+          "A yes or no question has no question word. Put ob there: Kommt sie? becomes Ich weiß nicht, ob sie kommt.",
+          "English does something similar: \"where is it\" becomes \"where it is\". So trust your feeling, but send the German verb all the way to the end.",
+          "In English, \"if\" can be ob or wenn. If you can also say \"whether\", it is ob: \"I don't know if he's coming\". If one thing depends on another, it is wenn: \"I'll stay if he's coming\"."
+        ],
+        "pattern": "Wissen Sie, wo / wann / ob + person or thing + ... + verb?",
+        "table": {
+          "head": ["The question", "Inside a sentence"],
+          "rows": [
+            ["Wo ist der Ausgang?", "Wissen Sie, wo der Ausgang ist?"],
+            ["Was kostet das?", "Können Sie mir sagen, was das kostet?"],
+            ["Wann fährt der Bus ab?", "Ich weiß nicht, wann der Bus abfährt."],
+            ["Ist die Bank geöffnet?", "Weißt du, ob die Bank geöffnet ist?"],
+            ["Hat er angerufen?", "Ich weiß nicht, ob er angerufen hat."]
+          ]
+        },
+        "examples": [
+          { "text": "Können Sie mir sagen, wo die Toilette ist?", "translation": "Can you tell me where the toilet is? (polite)" },
+          { "text": "Weißt du, wie spät es ist?", "translation": "Do you know what time it is? (to a friend)" },
+          { "text": "Ich weiß nicht, ob das Café geschlossen ist.", "translation": "I don't know whether the café is closed." }
+        ],
+        "tip": "Try \"whether\". If it fits in the English sentence, you need ob.",
+        "check": {
+          "q": "Which question is right?",
+          "options": ["Wissen Sie, wo ist der Ausgang?", "Wissen Sie, wo der Ausgang ist?", "Wissen Sie, ist wo der Ausgang?"],
+          "answer": 1,
+          "why": "The question word stays in front, and the verb goes to the end."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ich weiß nicht, __ Tim heute kommt.",
+          "translation": "I don't know if Tim is coming today.",
+          "options": ["ob", "wenn", "denn"],
+          "answer": 0,
+          "why": "You could say \"whether\" here, so it is ob. Wenn is \"if\" for a condition, and after denn the verb wouldn't go to the end."
+        },
+        {
+          "text": "Können Sie mir sagen, wann der Zug __?",
+          "translation": "Can you tell me when the train leaves? (polite)",
+          "options": ["fährt ab", "abfahren", "abfährt"],
+          "answer": 2,
+          "why": "At the end of the sentence, the two parts come together: abfährt."
+        },
+        {
+          "text": "Weißt du, __ die Toilette ist?",
+          "translation": "Do you know where the toilet is? (to a friend)",
+          "options": ["wohin", "wo", "woher"],
+          "answer": 1,
+          "why": "The toilet doesn't go anywhere. For a place, the word is wo."
+        }
+      ],
+      "build": [
+        { "en": "Do you know where the exit is? (polite)", "tiles": ["Wissen", "Sie,", "wo", "der Ausgang", "ist?"] },
+        { "en": "I don't know whether the supermarket is still open.", "tiles": ["Ich weiß", "nicht,", "ob", "der Supermarkt", "noch", "geöffnet", "ist."] },
+        { "en": "Can you tell me what that costs? (polite)", "tiles": ["Können Sie", "mir", "sagen,", "was", "das", "kostet?"] }
+      ],
+      "grow": [
+        { "text": "Wo ist der Fahrplan?", "translation": "Where is the timetable?", "note": "The direct question. It is short, and a bit blunt to a stranger." },
+        { "text": "Wissen Sie, wo der Fahrplan ist?", "translation": "Do you know where the timetable is?", "note": "The verb ist moves to the end." },
+        { "text": "Entschuldigung, wissen Sie, wo der Fahrplan ist?", "translation": "Excuse me, do you know where the timetable is?", "note": "Now it is really polite." },
+        {
+          "text": "Entschuldigung, wissen Sie, wo der Fahrplan ist und ob der Bus heute fährt?",
+          "translation": "Excuse me, do you know where the timetable is and whether the bus is running today?",
+          "note": "A second question, this time without a question word. So it needs ob."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I don't know if he's at home.",
+          "wrong": "Ich weiß nicht, wenn er zu Hause ist.",
+          "right": "Ich weiß nicht, ob er zu Hause ist.",
+          "why": "You could say \"whether\", so it is ob. Wenn is for things that depend on each other."
+        },
+        { "en": "Do you know where she lives?", "wrong": "Weißt du, wo wohnt sie?", "right": "Weißt du, wo sie wohnt?", "why": "Inside a sentence, the question loses its question order. The verb goes to the end." }
+      ],
+      "dialogue": {
+        "scene": "Frau Weber stands in front of a museum and asks a man.",
+        "lines": [
+          { "who": "Frau Weber", "text": "Entschuldigung, darf ich Sie etwas fragen?", "translation": "Excuse me, may I ask you something?" },
+          { "who": "Man", "text": "Ja, bitte.", "translation": "Yes, please do." },
+          { "who": "Frau Weber", "text": "Wissen Sie, ob das Museum heute geöffnet ist?", "translation": "Do you know if the museum is open today?" },
+          { "who": "Man", "text": "Nein, montags ist es geschlossen.", "translation": "No, it's closed on Mondays." },
+          { "who": "Frau Weber", "text": "Ach so. Und wissen Sie, wann der Bus zum Bahnhof fährt?", "translation": "Oh, I see. And do you know when the bus to the station leaves?" },
+          { "who": "Man", "text": "Keine Ahnung. Ich glaube, dass der Fahrer noch Kaffee trinkt.", "translation": "No idea. I think the driver is still having his coffee." },
+          { "who": "Frau Weber", "text": "Und wissen Sie, wo er ist?", "translation": "And do you know where he is?" },
+          { "who": "Man", "text": "Klar. Hier. Ich bin der Fahrer.", "translation": "Sure. Here. I'm the driver." }
+        ],
+        "check": { "q": "Who is the man?", "options": ["He works at the museum.", "He is a tourist too.", "He is the bus driver."], "answer": 2, "why": "At the end he says: Ich bin der Fahrer. He is having his coffee break." }
+      },
+      "test": [
+        {
+          "q": "\"Kommt Mia?\" You aren't sure. How do you go on? Ich weiß nicht, ...",
+          "options": ["ob Mia kommt.", "kommt Mia.", "ob kommt Mia."],
+          "answer": 0,
+          "why": "There is no question word, so you need ob. The verb goes to the end."
+        },
+        {
+          "q": "The sign on the shop door says Geschlossen. What do you do?",
+          "options": ["Go in and look around.", "Come back another time.", "Look for the way out."],
+          "answer": 1,
+          "why": "Geschlossen is \"closed\". \"Open\" is geöffnet, and the way out is der Ausgang."
+        }
+      ],
+      "culture": "In Germany, most shops are closed on Sundays. If you need milk, try a petrol station or a shop in a large railway station. Many museums do it the other way round: they are open on Sundays and closed on Mondays."
+    },
+    {
+      "slug": "when-i-was-ten",
+      "title": "When I was ten: als or wenn",
+      "goal": "Talk about your childhood and choose the right word for \"when\".",
+      "description": "German has three words for \"when\": als, wenn and wann. Learn which one fits a single time in the past, and read a short story about a night on a farm.",
+      "intro": "English has one \"when\". German has three, and each has its own job. You know wann for questions and wenn for \"if\" and \"whenever\". Now comes the one for childhood stories: als.",
+      "sentence": {
+        "text": "Als ich zehn war, hatten meine Großeltern einen Bauernhof.",
+        "translation": "When I was ten, my grandparents had a farm.",
+        "parts": [
+          { "t": "Als", "means": "when", "note": "For one time in the past. You were ten only once.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "zehn", "means": "ten" },
+          { "t": "war,", "means": "was", "note": "The verb stands at the end of the als part.", "grammar": true },
+          { "t": "hatten", "means": "had", "note": "Right after the comma, as with wenn.", "grammar": true },
+          { "t": "meine", "means": "my" },
+          { "t": "Großeltern", "means": "grandparents" },
+          { "t": "einen", "means": "a" },
+          { "t": "Bauernhof.", "means": "farm" }
+        ]
+      },
+      "words": ["die-ferien", "erwachsen", "der-bauernhof", "traeumen", "die-grosseltern", "das-pferd", "die-kuh", "das-tier", "die-angst"],
+      "grammar": {
+        "title": "als, wenn and wann",
+        "body": [
+          "Als is \"when\" for one time in the past. That can be a moment, als der Zug kam, or a whole period, als ich klein war. The verb goes to the end, and if als comes first, the next verb follows the comma.",
+          "Wenn is \"when\" for things that happened again and again, and for now and the future: Wenn wir bei Oma waren, gab es Kuchen, \"Whenever we were at Grandma's, there was cake\". Germans often add immer: immer wenn.",
+          "Wann is for questions, also inside a sentence: Wann kommt er? Ich weiß nicht, wann er kommt.",
+          "You have met als before: größer als, \"bigger than\", and als Kind, \"as a child\". Als with a verb at the end is \"when\"."
+        ],
+        "pattern": "Als + ... + past verb, verb + person + ...",
+        "table": {
+          "head": ["Word", "For", "Example"],
+          "rows": [
+            ["als", "one time in the past", "Als ich klein war, hatte ich eine Katze."],
+            ["wenn", "every time", "Wenn wir bei Oma waren, gab es Kuchen."],
+            ["wenn", "now or later", "Wenn ich Zeit habe, rufe ich an."],
+            ["wann", "a question", "Wann fangen die Ferien an?"],
+            ["wann", "a question inside a sentence", "Ich weiß nicht, wann er kommt."]
+          ]
+        },
+        "examples": [
+          { "text": "Als Opa jung war, gab es keine Handys.", "translation": "When Grandpa was young, there were no mobile phones." },
+          { "text": "Immer wenn es geregnet hat, waren wir drinnen.", "translation": "Whenever it rained, we were inside." },
+          { "text": "Ich war aufgeregt, als der Zug kam.", "translation": "I was excited when the train came." }
+        ],
+        "tip": "Once in the past: als. Every time: wenn. A question: wann.",
+        "check": {
+          "q": "How does \"When I was five, ...\" start?",
+          "options": ["Wenn ich fünf war, ...", "Als ich fünf war, ...", "Wann ich fünf war, ..."],
+          "answer": 1,
+          "why": "You were five only once, and it is over. That is als."
+        }
+      },
+      "fill": [
+        { "text": "__ ich sechs war, hatte ich einen Hund.", "translation": "When I was six, I had a dog.", "options": ["Als", "Wenn", "Wann"], "answer": 0, "why": "One period in the past, and it won't come back: als." },
+        {
+          "text": "Immer __ wir bei Oma waren, haben wir viel gegessen.",
+          "translation": "Whenever we were at Grandma's, we ate a lot.",
+          "options": ["als", "wann", "wenn"],
+          "answer": 2,
+          "why": "It happened every time: immer wenn."
+        },
+        {
+          "text": "Weißt du, __ die Ferien anfangen?",
+          "translation": "Do you know when the holidays start? (to a friend)",
+          "options": ["als", "wann", "wenn"],
+          "answer": 1,
+          "why": "This is a question about time inside a sentence. That is wann."
+        }
+      ],
+      "build": [
+        { "en": "When I was ten, I had a horse.", "tiles": ["Als ich", "zehn", "war,", "hatte", "ich", "ein Pferd."] },
+        {
+          "en": "When Paul was little, he had a cat.",
+          "tiles": ["Als", "Paul", "klein", "war,", "hatte", "er", "eine Katze."],
+          "also": [["Als", "er", "klein", "war,", "hatte", "Paul", "eine Katze."]]
+        },
+        { "en": "I dreamed that I was grown up.", "tiles": ["Ich", "habe", "geträumt,", "dass", "ich", "erwachsen", "war."] }
+      ],
+      "grow": [
+        { "text": "Ich hatte eine Katze.", "translation": "I had a cat.", "note": "A fact from the past, but when?" },
+        { "text": "Als Kind hatte ich eine Katze.", "translation": "As a child I had a cat.", "note": "Als with a noun is \"as\"." },
+        { "text": "Als ich klein war, hatte ich eine Katze.", "translation": "When I was little, I had a cat.", "note": "Als with a verb at the end is \"when\". The two verbs meet at the comma." },
+        { "text": "Als ich klein war, hatte ich eine Katze, aber ich wollte ein Pferd.", "translation": "When I was little, I had a cat, but I wanted a horse.", "note": "Aber doesn't move the verb." },
+        {
+          "text": "Als ich klein war, hatte ich eine Katze, aber ich wollte ein Pferd, weil Pferde größer sind.",
+          "translation": "When I was little, I had a cat, but I wanted a horse, because horses are bigger.",
+          "note": "And a reason with weil, so the verb goes to the end."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "When I was ten, we had a dog.",
+          "wrong": "Wenn ich zehn war, hatten wir einen Hund.",
+          "right": "Als ich zehn war, hatten wir einen Hund.",
+          "why": "You were ten only once. Wenn would mean \"whenever I was ten\"."
+        },
+        {
+          "en": "When I was little, I was afraid.",
+          "wrong": "Als ich klein war, ich hatte Angst.",
+          "right": "Als ich klein war, hatte ich Angst.",
+          "why": "The als part takes first place, so the verb comes right after the comma."
+        }
+      ],
+      "dialogue": {
+        "scene": "Emre and Sofia talk about their childhood.",
+        "lines": [
+          { "who": "Emre", "text": "Wo warst du in den Ferien, als du klein warst?", "translation": "Where were you in the holidays when you were little?" },
+          { "who": "Sofia", "text": "Bei meinen Großeltern. Sie hatten einen Bauernhof.", "translation": "At my grandparents'. They had a farm." },
+          { "who": "Emre", "text": "Schön! Gab es viele Tiere?", "translation": "Lovely! Were there a lot of animals?" },
+          { "who": "Sofia", "text": "Ja, zwanzig Kühe und ein Pferd. Als ich sechs war, bin ich vom Pferd gefallen.", "translation": "Yes, twenty cows and a horse. When I was six, I fell off the horse." },
+          { "who": "Emre", "text": "Oh nein! Hattest du danach Angst?", "translation": "Oh no! Were you afraid after that?" },
+          { "who": "Sofia", "text": "Nein, aber das Pferd! Immer wenn ich gekommen bin, ist es weggelaufen.", "translation": "No, but the horse was! Whenever I came, it ran away." }
+        ],
+        "check": { "q": "Who was afraid after Sofia's fall?", "options": ["Sofia", "The cows", "The horse"], "answer": 2, "why": "Sofia says: Nein, aber das Pferd! It ran away every time." }
+      },
+      "story": {
+        "title": "A night on the farm",
+        "lines": [
+          { "text": "Als ich acht war, war ich in den Ferien bei meinen Großeltern.", "translation": "When I was eight, I was at my grandparents' in the holidays." },
+          { "text": "Sie hatten einen Bauernhof mit vielen Tieren.", "translation": "They had a farm with a lot of animals." },
+          { "text": "Ich mochte die Kuh Berta, weil sie so ruhig war.", "translation": "I liked Berta the cow, because she was so calm." },
+          { "text": "Einmal konnte ich nicht schlafen und bin nach draußen gegangen.", "translation": "One night I couldn't sleep and went outside." },
+          { "text": "Plötzlich habe ich hinter mir etwas gehört. Ich hatte Angst!", "translation": "Suddenly I heard something behind me. I was afraid!" },
+          { "text": "Ich bin schnell in die Küche gelaufen, aber das Tier war auch schnell.", "translation": "I quickly ran into the kitchen, but the animal was quick too." },
+          { "text": "Als Oma das Licht angemacht hat, haben wir Berta gesehen. Sie hat das Brot gegessen!", "translation": "When Grandma turned on the light, we saw Berta. She was eating the bread!" },
+          { "text": "Heute bin ich erwachsen, aber manchmal träume ich noch von Berta.", "translation": "Today I'm grown up, but sometimes I still dream of Berta." }
+        ],
+        "check": { "q": "What was behind the child in the dark?", "options": ["Grandpa", "A horse", "The cow"], "answer": 2, "why": "When the light went on, they saw Berta, and Berta is the cow." }
+      },
+      "test": [
+        {
+          "q": "Which sentence is about something that happened many times?",
+          "options": ["Als ich in Rom war, habe ich Eis gegessen.", "Wenn ich in Rom war, habe ich Eis gegessen.", "Ich habe Eis gegessen, als ich in Rom war."],
+          "answer": 1,
+          "why": "Wenn with the past is \"whenever\". Als tells you about one time."
+        },
+        {
+          "q": "What does als mean in Das Pferd ist größer als die Kuh?",
+          "options": ["than", "when", "if"],
+          "answer": 0,
+          "why": "After an -er form such as größer, als is \"than\". For \"when\" there would be a verb at the end."
+        }
+      ],
+      "culture": "The summer holidays don't start on the same day everywhere in Germany. The sixteen states agree on different dates, so that not everybody is on the road at the same time. Bavaria and Baden-Württemberg come last, at the end of July or even in August."
+    }
+  ]
+}

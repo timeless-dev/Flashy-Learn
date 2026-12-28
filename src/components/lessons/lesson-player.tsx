@@ -39,7 +39,7 @@ export type LessonPlayerProps = { cards: Card[] } & (
 
 const asTest = (exercises: Exercise[]): Step[] => exercises.map((exercise) => ({ kind: "exercise", exercise, test: true }));
 
-function lessonSteps(lesson: Lesson, cards: Card[], testOnly: boolean): Step[] {
+function lessonSteps(lesson: Lesson, cards: Card[], testOnly: boolean, lang: string): Step[] {
   const test = asTest(lessonTest(lesson, cards));
   if (testOnly) return test;
   const first = cards.slice(0, 4);
@@ -55,7 +55,7 @@ function lessonSteps(lesson: Lesson, cards: Card[], testOnly: boolean): Step[] {
       { kind: "letters" },
       { kind: "grammar" },
       practice(writtenExercise(lesson.grammar.check, "grammar")),
-      ...(sounds ? [{ kind: "sounds" as const }, ...soundRound(sounds, 3, letters).map(practice)] : []),
+      ...(sounds ? [{ kind: "sounds" as const }, ...soundRound(sounds, 3, letters, lang).map(practice)] : []),
       ...first.map(word),
       ...practiceRound(first).map(practice),
       practice(buildExercise(build[0], "build-practice")),
@@ -115,7 +115,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
 
   const start = useCallback(
     (testOnly: boolean) => {
-      setSteps(lesson ? lessonSteps(lesson, cards, testOnly) : asTest(checkpointTest(checkpoint.lessons, cards)));
+      setSteps(lesson ? lessonSteps(lesson, cards, testOnly, lang) : asTest(checkpointTest(checkpoint.lessons, cards)));
       setIndex(0);
       setView(0);
       setReady(false);
@@ -126,7 +126,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
       startedAt.current = Date.now();
       window.scrollTo(0, 0);
     },
-    [lesson, checkpoint, cards],
+    [lesson, checkpoint, cards, lang],
   );
 
   const countWord = useCallback(

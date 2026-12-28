@@ -1,0 +1,577 @@
+{
+  "slug": "everyday-verbs",
+  "title": "Everyday verbs",
+  "goal": "Use the verbs you need every day and say what you like.",
+  "stage": "Start from zero",
+  "oldCheckpoint": 2,
+  "lessons": [
+    {
+      "slug": "daily-activities",
+      "title": "German verbs for everyday activities",
+      "goal": "Say what you, a friend or someone else is doing right now.",
+      "description": "Cook, drink, play, listen: learn everyday German verbs and the three endings -e, -st and -t that work for most of them. Audio and practice included.",
+      "intro": "What are you doing right now? To answer, you need verbs, the words for actions. Most German verbs follow one pattern, so when you know three endings, you can use hundreds of them.",
+      "sentence": {
+        "text": "Ich koche gerade und Ben spielt Fußball.",
+        "translation": "I'm cooking right now and Ben is playing soccer.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "koche", "means": "am cooking", "note": "From kochen: take away -en, add -e. There is no extra word for \"am\".", "grammar": true },
+          { "t": "gerade", "means": "right now", "note": "It makes clear that you mean this moment." },
+          { "t": "und", "means": "and" },
+          { "t": "Ben", "means": "Ben" },
+          { "t": "spielt", "means": "is playing", "note": "From spielen. One other person takes -t.", "grammar": true },
+          { "t": "Fußball.", "means": "soccer", "note": "No word for \"the\", just as in English." }
+        ]
+      },
+      "words": ["kochen", "trinken", "machen", "spielen", "hoeren", "die-musik", "gerade", "der-fussball"],
+      "grammar": {
+        "title": "Three endings: -e, -st, -t",
+        "body": [
+          "You have met the endings already: ich komme, du kommst, er kommt. The good news is that they fit most German verbs. In a dictionary, most verbs end in -en: kochen, trinken, spielen. Take away the -en, and you have the part that stays the same: koch-, trink-, spiel-.",
+          "Then add an ending for the person. Ich takes -e: ich koche. Du takes -st: du kochst. One other person (he, she or a name) takes -t: Ben kocht.",
+          "German has no special form for \"I am cooking\". Ich koche means both \"I cook\" and \"I'm cooking\". English speakers often add a word for \"am\" and say \"Ich bin trinken Kaffee\". Leave it out: Ich trinke Kaffee. If you want to stress \"right now\", add gerade."
+        ],
+        "pattern": "ich koch-e / du koch-st / Ben koch-t",
+        "table": {
+          "head": ["Who", "kochen", "spielen", "hören"],
+          "rows": [["ich", "koche", "spiele", "höre"], ["du", "kochst", "spielst", "hörst"], ["er / sie", "kocht", "spielt", "hört"], ["Sie", "kochen", "spielen", "hören"]]
+        },
+        "examples": [
+          { "text": "Ich trinke Kaffee.", "translation": "I drink coffee. / I'm drinking coffee." },
+          { "text": "Du kochst gut.", "translation": "You cook well." },
+          { "text": "Mia macht Kaffee.", "translation": "Mia is making coffee." }
+        ],
+        "tip": "Say it like a rhythm: ich -e, du -st, er -t.",
+        "check": { "q": "How do you say \"I'm cooking\"?", "options": ["Ich koche.", "Ich bin koche.", "Ich kocht."], "answer": 0, "why": "Ich takes the ending -e, and there is no extra word for \"am\"." }
+      },
+      "fill": [
+        { "text": "Lena __ Kaffee.", "translation": "Lena is making coffee.", "options": ["mache", "macht", "machst"], "answer": 1, "why": "Lena is one other person, so the ending is -t." },
+        { "text": "Was __ du gerade?", "translation": "What are you doing right now? (to a friend)", "options": ["machst", "macht", "mache"], "answer": 0, "why": "Du takes -st: du machst." },
+        {
+          "text": "Ich __ gerade Musik.",
+          "translation": "I'm listening to music right now.",
+          "options": ["bin", "hört", "höre"],
+          "answer": 2,
+          "why": "Ich takes -e. The verb höre already means \"am listening\", so you don't need bin."
+        }
+      ],
+      "build": [
+        { "en": "I'm listening to music right now.", "tiles": ["Ich", "höre", "gerade", "Musik."] },
+        { "en": "Ben is cooking and you are drinking coffee. (to a friend)", "tiles": ["Ben", "kocht", "und", "du", "trinkst", "Kaffee."] },
+        { "en": "Is Ben playing soccer right now? No, he's making coffee.", "tiles": ["Spielt Ben", "gerade", "Fußball?", "Nein,", "er", "macht", "Kaffee."] }
+      ],
+      "grow": [
+        { "text": "Ich koche.", "translation": "I'm cooking.", "note": "Two words. It can also mean \"I cook\"." },
+        { "text": "Ich koche gerade.", "translation": "I'm cooking right now.", "note": "Gerade shows that it is happening at this moment." },
+        { "text": "Ich koche gerade und höre Musik.", "translation": "I'm cooking right now and listening to music.", "note": "A second verb with the same ending. Ich is said once." },
+        {
+          "text": "Ich koche gerade und höre Musik. Was machst du?",
+          "translation": "I'm cooking right now and listening to music. What are you doing?",
+          "note": "Now the question goes back to a friend, so the ending is -st."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm drinking coffee.", "wrong": "Ich bin trinken Kaffee.", "right": "Ich trinke Kaffee.", "why": "\"Am drinking\" is one word in German: trinke." },
+        { "en": "Ben is playing soccer.", "wrong": "Ben spielen Fußball.", "right": "Ben spielt Fußball.", "why": "Spielen is the form from the dictionary. For one other person, it needs -t." }
+      ],
+      "dialogue": {
+        "scene": "Jan calls his friend Mia on a Sunday.",
+        "lines": [
+          { "who": "Jan", "text": "Hallo Mia! Was machst du gerade?", "translation": "Hi Mia! What are you doing right now?" },
+          { "who": "Mia", "text": "Ich koche und höre Musik. Und du?", "translation": "I'm cooking and listening to music. And you?" },
+          { "who": "Jan", "text": "Ich trinke Kaffee. Kocht Ben auch?", "translation": "I'm drinking coffee. Is Ben cooking too?" },
+          { "who": "Mia", "text": "Nein, Ben spielt gerade Fußball.", "translation": "No, Ben is playing soccer right now." },
+          { "who": "Jan", "text": "Spielst du auch Fußball?", "translation": "Do you play soccer too?" },
+          { "who": "Mia", "text": "Ja, aber nicht gut!", "translation": "Yes, but not well!" }
+        ],
+        "check": {
+          "q": "What is Ben doing?",
+          "options": ["He is cooking", "He is playing soccer", "He is listening to music"],
+          "answer": 1,
+          "why": "Mia says Ben spielt gerade Fußball. She is the one who cooks and listens to music."
+        }
+      },
+      "test": [
+        { "q": "Which word is missing? \"Mia ___ Musik.\"", "options": ["höre", "hörst", "hört", "hören"], "answer": 2, "why": "Mia is one other person, so the ending is -t." },
+        {
+          "q": "Kaufen means \"to buy\". You ask a friend: \"What are you buying?\"",
+          "options": ["Was kaufst du?", "Was kauft du?", "Was bist du kaufen?", "Was kaufe du?"],
+          "answer": 0,
+          "why": "Take away -en and add -st for du: kaufst. The pattern works for new verbs too."
+        }
+      ],
+      "culture": "Most shops in Germany are closed on Sundays, so many people do their food shopping on Saturday. Sunday is also a day to keep noise down at home: drilling and mowing the lawn are generally not allowed."
+    },
+    {
+      "slug": "we-and-they",
+      "title": "We, you all and they",
+      "goal": "Talk about groups of people, and speak to several friends at once.",
+      "description": "Learn the German verb endings for we, you and they: wir kochen, ihr kocht, sie kochen. See all forms of sein and haben side by side, then join a busy kitchen.",
+      "intro": "Life happens with other people, and for that you need three more words: we, they, and a \"you\" for several friends. Two of them take the easiest ending of all, the one from the dictionary. After this lesson you know the ending for every person.",
+      "sentence": {
+        "text": "Wir kochen und ihr bezahlt das Essen.",
+        "translation": "We're cooking and you're paying for the food. (to two friends)",
+        "parts": [
+          { "t": "Wir", "means": "we" },
+          { "t": "kochen", "means": "are cooking", "note": "With wir, the verb looks just as in the dictionary.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "ihr", "means": "you", "note": "For two or more people you call du." },
+          { "t": "bezahlt", "means": "are paying for", "note": "With ihr, the ending is -t. The word \"for\" is already in bezahlen.", "grammar": true },
+          { "t": "das", "means": "the" },
+          { "t": "Essen.", "means": "food" }
+        ]
+      },
+      "words": ["wir", "ihr", "sie-555", "brauchen", "suchen", "bezahlen", "die-leute", "das-essen"],
+      "grammar": {
+        "title": "wir -en, ihr -t, sie -en",
+        "body": [
+          "Wir is \"we\". The verb ends in -en, as in the dictionary: wir kochen, wir suchen. Sie for \"they\" does the same: sie kochen.",
+          "Ihr is \"you\" for several people you call du: two friends, your parents, a group of children. It takes -t: ihr kocht. English has one \"you\" for everybody, so this word is easy to forget.",
+          "Now sie has two meanings, and the verb tells them apart: sie kocht is \"she\", sie kochen is \"they\". The polite \"you\" has a capital letter, Sie kochen. When you only hear it, the situation shows who is meant.",
+          "Sein goes its own way, as always: wir sind, ihr seid, sie sind. Haben is only special with du and er (du hast, er hat). The rest is regular: wir haben, ihr habt, sie haben."
+        ],
+        "pattern": "wir / sie / Sie + -en, ihr + -t",
+        "table": {
+          "head": ["Who", "kochen", "sein", "haben"],
+          "rows": [
+            ["ich", "koche", "bin", "habe"],
+            ["du", "kochst", "bist", "hast"],
+            ["er / sie / es", "kocht", "ist", "hat"],
+            ["wir", "kochen", "sind", "haben"],
+            ["ihr", "kocht", "seid", "habt"],
+            ["sie / Sie", "kochen", "sind", "haben"]
+          ]
+        },
+        "examples": [
+          { "text": "Wir suchen einen Tisch.", "translation": "We're looking for a table." },
+          { "text": "Braucht ihr ein Glas?", "translation": "Do you need a glass? (to two friends)" },
+          { "text": "Die Leute bezahlen gerade.", "translation": "The people are paying right now." }
+        ],
+        "tip": "Four endings are enough for everybody: -e, -st, -t, -en. Ihr shares -t with er, and wir shares -en with sie.",
+        "check": {
+          "q": "You ask two friends: \"Are you looking for the key?\"",
+          "options": ["Suchst du den Schlüssel?", "Sucht ihr den Schlüssel?", "Sucht er den Schlüssel?"],
+          "answer": 1,
+          "why": "Two friends are ihr, and ihr takes -t. Suchst du asks only one of them."
+        }
+      },
+      "fill": [
+        { "text": "Tim und Mia, __ ihr müde?", "translation": "Tim and Mia, are you tired?", "options": ["sind", "bist", "seid"], "answer": 2, "why": "Ihr has its own form of sein: ihr seid." },
+        {
+          "text": "Das sind Jonas und Lena. __ wohnen in Köln.",
+          "translation": "That's Jonas and Lena. They live in Cologne.",
+          "options": ["Er", "Sie", "Ihr"],
+          "answer": 1,
+          "why": "\"They\" is sie, with -en on the verb. The capital letter is only there because the sentence starts."
+        },
+        { "text": "Wir __ noch ein Glas.", "translation": "We need one more glass.", "options": ["brauchen", "braucht", "brauchst"], "answer": 0, "why": "With wir, the verb looks as in the dictionary: brauchen." }
+      ],
+      "build": [
+        { "en": "Do you have the key? (to two friends)", "tiles": ["Habt", "ihr", "den", "Schlüssel?"] },
+        { "en": "We're paying for the food, but where are you? (to two friends)", "tiles": ["Wir", "bezahlen", "das Essen,", "aber", "wo", "seid", "ihr?"] },
+        { "en": "Paul and Clara are looking for a room in Berlin.", "tiles": ["Paul", "und Clara", "suchen", "ein", "Zimmer", "in Berlin."] }
+      ],
+      "grow": [
+        { "text": "Wir kochen.", "translation": "We're cooking.", "note": "Wir with the form from the dictionary." },
+        { "text": "Wir kochen und ihr bezahlt.", "translation": "We're cooking and you're paying. (to two friends)", "note": "Ihr brings the ending -t." },
+        { "text": "Wir kochen und ihr bezahlt das Essen.", "translation": "We're cooking and you're paying for the food.", "note": "Bezahlen needs no word for \"for\"." },
+        {
+          "text": "Wir kochen und ihr bezahlt das Essen, aber wo sind die Leute?",
+          "translation": "We're cooking and you're paying for the food, but where are the people?",
+          "note": "Die Leute is always more than one, so it goes with sind."
+        }
+      ],
+      "mistakes": [
+        { "en": "Lena and Tim, are you tired?", "wrong": "Lena und Tim, bist du müde?", "right": "Lena und Tim, seid ihr müde?", "why": "Du is for one person. As soon as there are two, it is ihr." },
+        {
+          "en": "Tim and Mia live here. They have a dog.",
+          "wrong": "Tim und Mia wohnen hier. Sie hat einen Hund.",
+          "right": "Tim und Mia wohnen hier. Sie haben einen Hund.",
+          "why": "Sie hat means \"she has\". For \"they\", you need sie haben."
+        }
+      ],
+      "dialogue": {
+        "scene": "Mia comes home. Her flatmate Tim is there with friends.",
+        "lines": [
+          { "who": "Mia", "text": "Hallo Tim! Sind das deine Freunde?", "translation": "Hi Tim! Are those your friends?" },
+          { "who": "Tim", "text": "Ja, das sind Emre und Sofia. Sie kochen gerade.", "translation": "Yes, that's Emre and Sofia. They're cooking right now." },
+          { "who": "Mia", "text": "Schön! Und was macht ihr, du und Ben?", "translation": "Lovely! And what are you doing, you and Ben?" },
+          { "who": "Tim", "text": "Wir suchen die Gläser.", "translation": "We're looking for the glasses." },
+          { "who": "Mia", "text": "Und ich? Braucht ihr noch Kaffee?", "translation": "And me? Do you still need coffee?" },
+          { "who": "Tim", "text": "Nein, wir haben Kaffee. Du bezahlst das Essen!", "translation": "No, we have coffee. You're paying for the food!" }
+        ],
+        "check": {
+          "q": "What is Mia's job?",
+          "options": ["She cooks", "She looks for the glasses", "She pays for the food"],
+          "answer": 2,
+          "why": "Tim says: Du bezahlst das Essen! Emre and Sofia cook, and Tim and Ben look for the glasses."
+        }
+      },
+      "test": [
+        {
+          "q": "What does \"Sie kommt, aber sie bezahlen\" mean?",
+          "options": ["She's coming, but they're paying", "They're coming, but she's paying", "She's coming, but she isn't paying"],
+          "answer": 0,
+          "why": "Kommt with -t goes with \"she\", and bezahlen with -en goes with \"they\"."
+        },
+        {
+          "q": "You talk to your friends Ben and Nele. How do you say \"You have a dog\"?",
+          "options": ["Du hast einen Hund.", "Ihr habt einen Hund.", "Ihr haben einen Hund.", "Sie hat einen Hund."],
+          "answer": 1,
+          "why": "Two friends are ihr, and ihr goes with habt."
+        }
+      ],
+      "culture": "When you ask for the bill in a German restaurant, you may hear Zusammen oder getrennt?, \"Together or separately?\" Friends often pay for their own food, and nobody finds that rude."
+    },
+    {
+      "slug": "question-words",
+      "title": "Who, what, when, where, why, how",
+      "goal": "Ask for any piece of information with the right question word.",
+      "description": "Learn the German question words wer, was, wann, wo, woher, warum and wie. One word order fits them all, and wer and wo won't trick you any more. With audio.",
+      "intro": "With a handful of small words you can find out almost anything: who, when, why. You know some of them already, such as was, wo and woher. The order is the same for all of them, and it is simpler than in English.",
+      "sentence": {
+        "text": "Warum lernst du Deutsch und wer ist dein Lehrer?",
+        "translation": "Why are you learning German, and who is your teacher?",
+        "parts": [
+          { "t": "Warum", "means": "why", "note": "The question word goes first.", "grammar": true },
+          { "t": "lernst", "means": "are learning", "note": "The verb comes right after the question word.", "grammar": true },
+          { "t": "du", "means": "you" },
+          { "t": "Deutsch", "means": "German" },
+          { "t": "und", "means": "and" },
+          { "t": "wer", "means": "who", "note": "It looks like \"where\", but it means \"who\".", "grammar": true },
+          { "t": "ist", "means": "is" },
+          { "t": "dein", "means": "your" },
+          { "t": "Lehrer?", "means": "teacher" }
+        ]
+      },
+      "words": ["wer", "wann", "warum", "wie", "fragen", "die-frage", "die-antwort", "jetzt"],
+      "grammar": {
+        "title": "Question word first, verb second",
+        "body": [
+          "Start with the question word. The verb comes next, and then the person: Wann kommst du? Warum fragst du? This order is the same for every question word.",
+          "English often needs a helper: \"Why do you ask?\", \"When are you coming?\" German doesn't. After the question word you use the verb itself.",
+          "Two words are traps for English speakers. Wer means \"who\", and wo means \"where\". They look as if somebody had swapped them.",
+          "When you ask with wer who does something, the verb takes the form for er and sie: Wer hat eine Frage? Wer kommt?"
+        ],
+        "pattern": "question word + verb + person + rest?",
+        "table": {
+          "head": ["Word", "Meaning", "Question"],
+          "rows": [
+            ["wer", "who", "Wer ist das?"],
+            ["was", "what", "Was machst du?"],
+            ["wann", "when", "Wann kommst du?"],
+            ["wo", "where", "Wo wohnt ihr?"],
+            ["woher", "where from", "Woher kommen Sie?"],
+            ["warum", "why", "Warum fragst du?"],
+            ["wie", "how", "Wie ist der Kaffee?"]
+          ]
+        },
+        "examples": [
+          { "text": "Wann kommt ihr?", "translation": "When are you coming? (to two friends)" },
+          { "text": "Warum fragst du?", "translation": "Why do you ask?" },
+          { "text": "Wer hat eine Frage?", "translation": "Who has a question?" }
+        ],
+        "tip": "Wer is a person, wo is a place. Think of wo in \"Wo wohnst du?\": two words with wo, both about a place.",
+        "check": { "q": "Somebody asks: \"Wer ist da?\" What do they want to know?", "options": ["Where it is", "Who is there", "When it starts"], "answer": 1, "why": "Wer is \"who\". \"Where\" would be wo." }
+      },
+      "fill": [
+        {
+          "text": "__ kommt ihr nicht? Seid ihr müde?",
+          "translation": "Why aren't you coming? Are you tired? (to two friends)",
+          "options": ["Warum", "Wann", "Wo"],
+          "answer": 0,
+          "why": "You want a reason, so you ask warum."
+        },
+        { "text": "__ ist das? Das ist mein Bruder.", "translation": "Who is that? That's my brother.", "options": ["Was", "Wo", "Wer"], "answer": 2, "why": "The answer is a person, so the question word is wer." },
+        { "text": "Wann __?", "translation": "When is Lena coming?", "options": ["Lena kommt", "kommt Lena", "ist Lena kommen"], "answer": 1, "why": "After the question word comes the verb, and then the person." }
+      ],
+      "build": [
+        { "en": "Why are you asking that now? (to a friend)", "tiles": ["Warum", "fragst", "du", "das", "jetzt?"] },
+        { "en": "Who has the answer, and who has a question?", "tiles": ["Wer", "hat", "die Antwort", "und", "wer hat", "eine", "Frage?"] },
+        { "en": "When are you coming, and where are you now? (to two friends)", "tiles": ["Wann", "kommt", "ihr", "und", "wo seid", "ihr jetzt?"] }
+      ],
+      "grow": [
+        { "text": "Warum?", "translation": "Why?", "note": "One word is a whole question." },
+        { "text": "Warum fragst du?", "translation": "Why do you ask?", "note": "Question word, verb, person." },
+        { "text": "Warum fragst du das jetzt?", "translation": "Why are you asking that now?", "note": "The rest comes after the person." },
+        { "text": "Warum fragst du das jetzt? Ich habe keine Antwort.", "translation": "Why are you asking that now? I don't have an answer.", "note": "In a normal sentence, the person is in front of the verb again." }
+      ],
+      "mistakes": [
+        { "en": "Who is that?", "wrong": "Wo ist das?", "right": "Wer ist das?", "why": "Wo ist das? is a real question, but it means \"Where is that?\"" },
+        { "en": "When are you coming?", "wrong": "Wann du kommst?", "right": "Wann kommst du?", "why": "After the question word, the verb comes before the person." }
+      ],
+      "dialogue": {
+        "scene": "Mia is seven. Her father is sitting at the table with a book.",
+        "lines": [
+          { "who": "Mia", "text": "Papa, was machst du da?", "translation": "Dad, what are you doing there?" },
+          { "who": "Father", "text": "Ich lerne Englisch.", "translation": "I'm learning English." },
+          { "who": "Mia", "text": "Und warum lernst du Englisch?", "translation": "And why are you learning English?" },
+          { "who": "Father", "text": "Mia, warum fragst du so viel?", "translation": "Mia, why do you ask so much?" },
+          { "who": "Mia", "text": "Ich habe noch eine Frage. Wann kochst du?", "translation": "I have one more question. When are you going to cook?" },
+          { "who": "Father", "text": "Oh! Die Antwort ist: jetzt!", "translation": "Oh! The answer is: now!" }
+        ],
+        "check": {
+          "q": "What does Mia really want?",
+          "options": ["Something to eat", "An English lesson", "A new book"],
+          "answer": 0,
+          "why": "Her last question is Wann kochst du? Then her father stops learning and starts to cook."
+        }
+      },
+      "test": [
+        {
+          "q": "The answer is \"In Leipzig.\" What was the question?",
+          "options": ["Wer ist Lena?", "Woher kommt Lena?", "Wo ist Lena?", "Wann kommt Lena?"],
+          "answer": 2,
+          "why": "In Leipzig is the place where somebody is, so the question word is wo. Woher would need aus."
+        },
+        {
+          "q": "How do you ask: \"Why are they learning German?\"",
+          "options": ["Warum lernen sie Deutsch?", "Warum sie lernen Deutsch?", "Warum sind sie lernen Deutsch?"],
+          "answer": 0,
+          "why": "Question word, verb, person. There is no helper such as \"are\"."
+        }
+      ],
+      "culture": "The German theme song of Sesame Street is full of question words, and many adults still know it by heart. It has two more words for \"why\": wieso and weshalb. You will hear wieso a lot, and it means the same as warum."
+    },
+    {
+      "slug": "he-sees-she-sleeps",
+      "title": "He sees, she sleeps: vowel changes",
+      "goal": "Use common verbs that change their vowel, such as sehen and fahren.",
+      "description": "Why is it ich fahre but du fährst? Learn the German verbs that change their vowel, see which persons do it, and use them for sleeping, driving and meeting.",
+      "intro": "Some of the most useful German verbs have a little habit: their vowel changes. It sounds worse than it is, because it only happens with du and with he, she and it. You have seen it once already, in du sprichst.",
+      "sentence": {
+        "text": "Ich nehme einen Kaffee und Lena nimmt einen Saft.",
+        "translation": "I'll have a coffee and Lena will have a juice.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "nehme", "means": "take", "note": "With ich, the vowel is the same as in nehmen. When you order, it means \"I'll have\".", "grammar": true },
+          { "t": "einen", "means": "a" },
+          { "t": "Kaffee", "means": "coffee" },
+          { "t": "und", "means": "and" },
+          { "t": "Lena", "means": "Lena" },
+          { "t": "nimmt", "means": "takes", "note": "With one other person, e becomes i. In nehmen, the h goes too.", "grammar": true },
+          { "t": "einen", "means": "a" },
+          { "t": "Saft.", "means": "juice" }
+        ]
+      },
+      "words": ["sehen", "schlafen", "nehmen", "fahren", "vergessen", "treffen", "laufen", "waschen"],
+      "grammar": {
+        "title": "Two persons change the vowel",
+        "body": [
+          "With some verbs, the vowel changes in two places only: with du and with er, sie and es. All the other persons keep the vowel from the dictionary: ich sehe, ihr seht, wir sehen.",
+          "There are two kinds. An e becomes ie or i: du siehst, du triffst, du vergisst. An a gets an umlaut: du schläfst, du fährst, du wäschst. Au becomes äu: du läufst.",
+          "The endings stay the same, -st and -t. In vergessen there is an s before the ending already, so du adds only -t: du vergisst.",
+          "Not every verb with an a or e does this. Machen stays regular: du machst. So when you learn a verb, learn the form for er with it: fahren, er fährt."
+        ],
+        "pattern": "du / er, sie, es: e → i or ie, a → ä",
+        "table": {
+          "head": ["Who", "sehen", "nehmen", "schlafen"],
+          "rows": [
+            ["ich", "sehe", "nehme", "schlafe"],
+            ["du", "siehst", "nimmst", "schläfst"],
+            ["er / sie / es", "sieht", "nimmt", "schläft"],
+            ["wir", "sehen", "nehmen", "schlafen"],
+            ["ihr", "seht", "nehmt", "schlaft"],
+            ["sie / Sie", "sehen", "nehmen", "schlafen"]
+          ]
+        },
+        "examples": [
+          { "text": "Siehst du den Hund?", "translation": "Do you see the dog?" },
+          { "text": "Paul wäscht das Auto.", "translation": "Paul is washing the car." },
+          { "text": "Ich treffe Lena und du triffst Emre.", "translation": "I'm meeting Lena and you're meeting Emre. (to a friend)" }
+        ],
+        "tip": "Only du and er, sie, es make trouble. When you talk about yourself, these verbs keep the vowel from the dictionary.",
+        "check": {
+          "q": "In fahren, a becomes ä. How do you say \"She is driving\"?",
+          "options": ["Sie fahrt.", "Sie fahren.", "Sie fährt."],
+          "answer": 2,
+          "why": "She is one person, so the vowel changes and the ending is -t. Sie fahren is \"they are driving\"."
+        }
+      },
+      "fill": [
+        { "text": "__ du den Vogel da?", "translation": "Do you see the bird there? (to a friend)", "options": ["Sehst", "Siehst", "Sieht"], "answer": 1, "why": "With du, sehen changes e to ie and takes -st." },
+        {
+          "text": "Die Kinder __ noch.",
+          "translation": "The children are still asleep.",
+          "options": ["schlafen", "schläft", "schläfen"],
+          "answer": 0,
+          "why": "The children are \"they\". Only du and er, sie, es change the vowel."
+        },
+        {
+          "text": "Emre __ gerade einen Freund.",
+          "translation": "Emre is meeting a friend right now.",
+          "options": ["treffe", "trefft", "trifft"],
+          "answer": 2,
+          "why": "Emre is one other person: e becomes i, and the ending is -t."
+        }
+      ],
+      "build": [
+        { "en": "Are you taking the bag? (to a friend)", "tiles": ["Nimmst", "du", "die", "Tasche?"] },
+        { "en": "Mia is asleep and Tim is washing the car.", "tiles": ["Mia", "schläft", "und", "Tim", "wäscht", "das", "Auto."] },
+        { "en": "Are you driving, or is Clara driving? (to a friend)", "tiles": ["Fährst", "du", "oder", "fährt", "Clara?"] }
+      ],
+      "grow": [
+        { "text": "Ben läuft.", "translation": "Ben is running.", "note": "Au becomes äu, and the ending is -t." },
+        { "text": "Ben läuft, aber Lena schläft.", "translation": "Ben is running, but Lena is asleep.", "note": "A second verb with the same change." },
+        { "text": "Ben läuft, aber Lena schläft noch.", "translation": "Ben is running, but Lena is still asleep.", "note": "Noch is \"still\"." },
+        {
+          "text": "Ben läuft, aber Lena schläft noch und wir trinken Kaffee.",
+          "translation": "Ben is running, but Lena is still asleep and we're drinking coffee.",
+          "note": "Wir never changes the vowel. Trinken doesn't change it with anybody."
+        }
+      ],
+      "mistakes": [
+        { "en": "Paul is asleep.", "wrong": "Paul schlaft.", "right": "Paul schläft.", "why": "With er, sie and es, the a in schlafen gets its two dots." },
+        { "en": "I'll take the bag.", "wrong": "Ich nimme die Tasche.", "right": "Ich nehme die Tasche.", "why": "With ich, the vowel stays as in nehmen. The i belongs to du and er." }
+      ],
+      "dialogue": {
+        "scene": "Aylin and Paul are leaving for a weekend trip with their friend Ben.",
+        "lines": [
+          { "who": "Aylin", "text": "Paul, fährst du oder fahre ich?", "translation": "Paul, are you driving or am I?" },
+          { "who": "Paul", "text": "Ich fahre. Siehst du den Schlüssel?", "translation": "I'm driving. Can you see the key?" },
+          { "who": "Aylin", "text": "Ja, er ist da. Nimmst du die Taschen?", "translation": "Yes, it's there. Will you take the bags?" },
+          { "who": "Paul", "text": "Ja. Und wo ist Ben? Schläft er noch?", "translation": "Yes. And where's Ben? Is he still asleep?" },
+          { "who": "Aylin", "text": "Nein, er wäscht gerade den Hund.", "translation": "No, he's washing the dog right now." },
+          { "who": "Paul", "text": "Was? Kommt der Hund auch?", "translation": "What? Is the dog coming too?" }
+        ],
+        "check": { "q": "What is Ben doing?", "options": ["He's sleeping", "He's washing the dog", "He's looking for the key"], "answer": 1, "why": "Paul thinks Ben is still asleep, but Aylin says: Er wäscht gerade den Hund." }
+      },
+      "test": [
+        {
+          "q": "Which word is missing? \"Lena ___ den Zug.\" (Lena takes the train.)",
+          "options": ["nehmt", "nimmt", "nehmen", "nimmst"],
+          "answer": 1,
+          "why": "Lena is one other person: e becomes i, the h goes, and the ending is -t."
+        },
+        {
+          "q": "Which three forms are right?",
+          "options": ["ich fahre, du fährst, er fährt", "ich fähre, du fährst, er fährt", "ich fahre, du fahrst, er fahrt"],
+          "answer": 0,
+          "why": "Ich keeps the a from the dictionary. Du and er change it to ä."
+        }
+      ],
+      "culture": "Laufen can mean \"to run\" or \"to walk\". If a German friend says Wir laufen, you probably don't need sports shoes: it may just mean that nobody is taking the bus. For running as a sport, many people say joggen."
+    },
+    {
+      "slug": "likes-and-dislikes",
+      "title": "Say what you like to do in German",
+      "goal": "Say what you like and don't like doing, and ask a friend the same.",
+      "description": "Talk about hobbies and food in German with gern and mögen. Learn where gern goes, how to say you don't like something, and chat about free time.",
+      "intro": "Do you like reading, swimming or dancing? In English you need the verb \"like\". In German you say what you do and add one small word, gern. It is quick to learn, and Germans use it all the time.",
+      "sentence": {
+        "text": "Ich esse gern Pizza, aber ich koche nicht gern.",
+        "translation": "I like eating pizza, but I don't like cooking.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "esse", "means": "eat", "note": "First you say what you do.", "grammar": true },
+          { "t": "gern", "means": "gladly", "note": "It turns \"I eat\" into \"I like eating\".", "grammar": true },
+          { "t": "Pizza,", "means": "pizza", "note": "The thing comes after gern." },
+          { "t": "aber", "means": "but" },
+          { "t": "ich", "means": "I" },
+          { "t": "koche", "means": "cook" },
+          { "t": "nicht", "means": "not", "note": "It goes in front of gern." },
+          { "t": "gern.", "means": "gladly", "note": "Together, nicht gern means \"don't like doing\".", "grammar": true }
+        ]
+      },
+      "words": ["gern", "lesen", "essen", "tanzen", "moegen", "schwimmen", "die-pizza", "sehr"],
+      "grammar": {
+        "title": "Verb + gern, and mögen for things",
+        "body": [
+          "Gern means something like \"gladly\". Put it after the verb to say you like an activity: Ich lese means \"I read\", and Ich lese gern means \"I like reading\". If you name a thing, it usually comes after gern: Ich esse gern Pizza.",
+          "To say you don't like doing something, put nicht in front of gern: Ich tanze nicht gern. In a question the person comes between the verb and gern: Tanzt du gern? (Tanzen has a z before the ending, so du adds only -t: du tanzt.)",
+          "Gern is not a verb, so it can't do the work of \"like\" alone. Beginners say \"Ich gern Pizza\", but the action is missing. You eat the pizza: Ich esse gern Pizza.",
+          "For things and people there is also a verb, mögen: Ich mag Pizza. Magst du Hunde? With ich, du and er the vowel changes, and ich and er have no ending: ich mag, du magst, er mag."
+        ],
+        "pattern": "person + verb + (nicht) gern + thing; ich mag + thing",
+        "table": {
+          "head": ["Who", "mögen", "lesen", "essen"],
+          "rows": [
+            ["ich", "mag", "lese", "esse"],
+            ["du", "magst", "liest", "isst"],
+            ["er / sie / es", "mag", "liest", "isst"],
+            ["wir", "mögen", "lesen", "essen"],
+            ["ihr", "mögt", "lest", "esst"],
+            ["sie / Sie", "mögen", "lesen", "essen"]
+          ]
+        },
+        "examples": [
+          { "text": "Ich lese gern.", "translation": "I like reading." },
+          { "text": "Tanzt du gern?", "translation": "Do you like dancing?" },
+          { "text": "Ich tanze nicht gern.", "translation": "I don't like dancing." }
+        ],
+        "tip": "Gern goes with something you do, mögen with something you like: Ich lese gern. Ich mag Pizza.",
+        "check": {
+          "q": "How do you say \"I like drinking coffee\"?",
+          "options": ["Ich gern Kaffee.", "Ich bin gern Kaffee.", "Ich trinke gern Kaffee."],
+          "answer": 2,
+          "why": "You need the action, trinke, and gern comes after it."
+        }
+      },
+      "fill": [
+        { "text": "Ich __ Hunde.", "translation": "I like dogs.", "options": ["gern", "mag", "bin gern"], "answer": 1, "why": "Dogs are not something you do, so you need the verb mögen: ich mag." },
+        { "text": "Liest du __?", "translation": "Do you like reading? (to a friend)", "options": ["mögen", "magst", "gern"], "answer": 2, "why": "The verb liest is there already. Gern adds the \"like\"." },
+        { "text": "Ich tanze __.", "translation": "I don't like dancing.", "options": ["nicht gern", "gern nicht", "kein gern"], "answer": 0, "why": "Nicht goes in front of gern." }
+      ],
+      "build": [
+        { "en": "I like listening to music.", "tiles": ["Ich", "höre", "gern", "Musik."] },
+        { "en": "Do you like playing soccer? (to a friend)", "tiles": ["Spielst", "du", "gern", "Fußball?"] },
+        { "en": "Clara likes dogs, and she really likes swimming.", "tiles": ["Clara", "mag", "Hunde", "und", "sie schwimmt", "sehr", "gern."] }
+      ],
+      "grow": [
+        { "text": "Ich lese.", "translation": "I read.", "note": "First, what you do." },
+        { "text": "Ich lese gern.", "translation": "I like reading.", "note": "One small word adds the \"like\"." },
+        { "text": "Ich lese sehr gern und ich mag Musik.", "translation": "I really like reading, and I like music.", "note": "Sehr makes gern stronger. Music is a thing, so it goes with ich mag." },
+        {
+          "text": "Ich lese sehr gern und ich mag Musik, aber ich tanze nicht gern.",
+          "translation": "I really like reading, and I like music, but I don't like dancing.",
+          "note": "Nicht gern for something you do, but not gladly."
+        }
+      ],
+      "mistakes": [
+        { "en": "I like pizza.", "wrong": "Ich gern Pizza.", "right": "Ich mag Pizza.", "why": "Gern isn't a verb. Say Ich mag Pizza, or Ich esse gern Pizza." },
+        { "en": "I don't like cooking.", "wrong": "Ich koche gern nicht.", "right": "Ich koche nicht gern.", "why": "Nicht stands in front of the word it turns around: nicht gern." }
+      ],
+      "dialogue": {
+        "scene": "Max and Clara are new friends and talk about their free time.",
+        "lines": [
+          { "who": "Max", "text": "Clara, was machst du gern?", "translation": "Clara, what do you like doing?" },
+          { "who": "Clara", "text": "Ich lese gern und ich schwimme sehr gern.", "translation": "I like reading, and I really like swimming." },
+          { "who": "Max", "text": "Tanzt du auch gern?", "translation": "Do you like dancing too?" },
+          { "who": "Clara", "text": "Nein, ich tanze nicht gern. Und du?", "translation": "No, I don't like dancing. And you?" },
+          { "who": "Max", "text": "Ich auch nicht. Aber ich esse gern Pizza!", "translation": "Me neither. But I like eating pizza!" },
+          { "who": "Clara", "text": "Ich auch!", "translation": "Me too!" }
+        ],
+        "check": { "q": "What do Max and Clara both dislike?", "options": ["Dancing", "Reading", "Eating pizza"], "answer": 0, "why": "Clara says ich tanze nicht gern, and Max agrees with ich auch nicht, \"me neither\"." }
+      },
+      "story": {
+        "title": "Where is the salad?",
+        "lines": [
+          { "text": "Nele kocht sehr gern.", "translation": "Nele really likes cooking." },
+          { "text": "Paul wohnt auch hier. Er kocht nicht gern, aber er isst gern.", "translation": "Paul lives here too. He doesn't like cooking, but he likes eating." },
+          { "text": "Nele macht einen Salat. Paul mag keinen Salat, er mag Pizza.", "translation": "Nele makes a salad. Paul doesn't like salad, he likes pizza." },
+          { "text": "Nele fragt: \"Paul, schläfst du? Das Essen ist fertig!\"", "translation": "Nele asks: \"Paul, are you asleep? The food is ready!\"" },
+          { "text": "Paul kommt. Er sieht den Tisch, aber er sieht keinen Salat.", "translation": "Paul comes. He sees the table, but he doesn't see any salad." },
+          { "text": "Nele ist nicht glücklich. Wo ist das Essen?", "translation": "Nele isn't happy. Where is the food?" },
+          { "text": "Der Hund ist auch da. Er mag Salat sehr!", "translation": "The dog is here too. He likes salad very much!" }
+        ],
+        "check": { "q": "Who has the salad now?", "options": ["Paul", "Nele", "The dog"], "answer": 2, "why": "Paul doesn't like salad, and Nele is looking for it. The last line says about the dog: Er mag Salat sehr!" }
+      },
+      "test": [
+        {
+          "q": "How do you say \"I don't like cooking\"?",
+          "options": ["Ich nicht gern koche.", "Ich koche nicht gern.", "Ich bin nicht gern kochen."],
+          "answer": 1,
+          "why": "The verb koche stays in second place, and nicht stands in front of gern."
+        },
+        {
+          "q": "A friend asks: \"Schwimmst du gern?\" You love it. What do you answer?",
+          "options": ["Nein, nicht gern.", "Ja, ich bin gern.", "Ja, sehr gern!"],
+          "answer": 2,
+          "why": "Sehr makes gern stronger. In a short answer you can leave out the verb."
+        }
+      ],
+      "culture": "Gern is also a polite answer. If someone offers you a coffee, Ja, gern means \"Yes, I'd love one\". And when someone thanks you, you can say Gern geschehen, \"you're welcome\"."
+    }
+  ]
+}

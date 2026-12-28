@@ -1,0 +1,380 @@
+{
+  "slug": "sounds-and-hello",
+  "title": "The sounds of German",
+  "goal": "Read any German word aloud, and say hello.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "long-and-short-vowels",
+      "title": "Long and short: a, e, i, o, u",
+      "goal": "Hear and say the difference between long and short German vowels.",
+      "description": "Learn the five German vowels, long and short, with audio. The spelling tells you which one to use, so you can read real German words from the first lesson.",
+      "intro": "German looks hard to say, but the spelling is honest: once you know the rules, you can read almost any word aloud. We start with the vowels. Each one has a long and a short version, and it matters which one you say. Miete is \"rent\" and Mitte is \"middle\".",
+      "letters": [
+        { "char": "a", "sound": "ah, as in father", "hint": "Long in Tag (day). Short in Lampe (lamp), close to the u in \"cut\".", "say": "Tag" },
+        { "char": "e", "sound": "ay, as in day", "hint": "Long in Tee (tea), but keep your mouth still. Short in Bett (bed), as in English \"bed\".", "say": "Tee" },
+        { "char": "i", "sound": "ee, as in see", "hint": "Long in Miete (rent), often written ie. Short in Mitte (middle), as in \"sit\".", "say": "Miete" },
+        { "char": "o", "sound": "oh, as in go", "hint": "Long in Brot (bread), without the \"w\" at the end of \"go\". Short in Sonne (sun).", "say": "Brot" },
+        { "char": "u", "sound": "oo, as in moon", "hint": "Long in gut (good). Short in Hund (dog), as in \"put\".", "say": "gut" },
+        { "char": "-e", "sound": "uh, very weak", "hint": "An e at the end of a word is said, but softly: Name (name).", "say": "Name" },
+        { "char": "h", "sound": "silent after a vowel", "hint": "It only makes the vowel long: Uhr (clock). At the start of a word you hear it: Hund.", "say": "Uhr" }
+      ],
+      "words": ["der-tag", "das-bett", "das-brot", "die-sonne", "die-nase", "die-lampe", "der-name", "der-tee"],
+      "sounds": ["Miete", "Mitte", "Beet", "Bett", "Ofen", "offen", "Kahn", "kann", "Name", "Lampe", "Hut", "Tee"],
+      "grammar": {
+        "title": "Look at what comes after the vowel",
+        "body": [
+          "A vowel is usually long when only one consonant follows, as in Nase or Brot. A consonant is any letter that isn't a vowel. A doubled vowel (Tee) and a vowel with h (Uhr) are long too.",
+          "A vowel is usually short when two or more consonants follow: Bett, Sonne, Lampe. That is the whole job of a double tt or nn. It makes the vowel before it short.",
+          "A few common words don't follow the rule, such as das and was, which are short. You will learn those by ear.",
+          "You will notice two more things in the word list. Every German noun, the name of a thing or person, has a capital letter. And der, die and das all mean \"the\". Lesson 3.1 explains them."
+        ],
+        "pattern": "one consonant or h = long / two consonants = short",
+        "table": {
+          "head": ["Vowel", "Long", "Short"],
+          "rows": [["a", "der Name", "die Lampe"], ["e", "der Tee", "das Bett"], ["i", "die Miete", "die Mitte"], ["o", "das Brot", "die Sonne"], ["u", "gut", "der Hund"]]
+        },
+        "examples": [
+          { "text": "der Tag", "translation": "the day" },
+          { "text": "das Bett", "translation": "the bed" },
+          { "text": "die Sonne", "translation": "the sun" }
+        ],
+        "tip": "Hold a long vowel as long as you like: Teeeee. A short one is over at once, like the e in \"bed\".",
+        "check": { "q": "Kanne (jug) and Kahn (small boat): which one has the long a?", "options": ["Kanne", "Both", "Kahn"], "answer": 2, "why": "An h after a vowel makes it long. In Kanne, the double n makes the a short." }
+      },
+      "build": [
+        { "en": "bed", "tiles": ["B", "e", "tt"], "spell": true },
+        { "en": "lamp", "tiles": ["L", "a", "m", "pe"], "spell": true },
+        { "en": "sun", "tiles": ["S", "o", "nn", "e"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "Why is the o in Sonne short?",
+          "options": ["Because the word ends in e", "Because two consonants follow", "Because it is a noun"],
+          "answer": 1,
+          "why": "Two consonants after a vowel, here nn, make it short. In Brot only one follows, so the o is long."
+        },
+        {
+          "q": "How do you say the e at the end of Lampe?",
+          "options": ["As a weak \"uh\"", "Not at all", "As a long \"ay\""],
+          "answer": 0,
+          "why": "In German you say this e, but softly: LAM-puh. In English \"lamp\" there is nothing to say."
+        }
+      ],
+      "culture": "German is the first language of about 90 million people, more than any other language in the European Union. Nouns used to have a capital letter in other languages as well, English among them. German kept them."
+    },
+    {
+      "slug": "umlauts-and-eszett",
+      "title": "ä, ö, ü and ß",
+      "goal": "Say the letters that English doesn't have, and never mix up schon and schön.",
+      "description": "Learn to say the German umlauts ä, ö and ü and the letter ß. Clear instructions for your lips, audio for every sound and eight everyday German words.",
+      "intro": "Two dots over a vowel are called an umlaut. They aren't decoration: they change the sound, and often the word. Schon means \"already\", schön means \"beautiful\". You can learn ö and ü in a minute, because your tongue already knows them. Only your lips have to do something new.",
+      "letters": [
+        { "char": "ä", "sound": "eh, as in bed", "hint": "Long in Käse (cheese), short in Äpfel (apples).", "say": "Käse" },
+        { "char": "ö", "sound": "ay with round lips", "hint": "Say \"ay\", hold it, and round your lips as if to whistle: Öl (oil).", "say": "Öl" },
+        { "char": "ü", "sound": "ee with round lips", "hint": "Say \"ee\", hold it, and round your lips in the same way: Tür (door).", "say": "Tür" },
+        { "char": "ß", "sound": "s, as in bus", "hint": "This is a sharp s, not a B: Fuß (foot).", "say": "Fuß" },
+        { "char": "ss", "sound": "s, as in bus", "hint": "The same sound as ß, but the vowel before it is short: essen (to eat).", "say": "essen" }
+      ],
+      "words": ["der-kaese", "schoen", "die-tuer", "das-maedchen", "gruen", "die-strasse", "der-fuss", "die-kueche"],
+      "sounds": ["Ofen", "Öfen", "Hut", "Hüte", "Hütte", "Tür", "Fuß", "Füße", "Käse", "grün", "schon", "schön"],
+      "grammar": {
+        "title": "Dots change the sound, ß shows a long vowel",
+        "body": [
+          "For ö and ü, start with a sound you know and don't move your tongue. \"Ay\" with round lips is ö. \"Ee\" with round lips is ü. If you only hear \"oo\", your tongue has slipped back. Start again from \"ee\".",
+          "Like the other vowels, ä, ö and ü can be long or short, and the same rule tells you: long in Hüte (hats), short in Hütte (hut).",
+          "The dots often separate one thing from several: der Ofen is one oven, die Öfen are several. So listen for them.",
+          "The letter ß is always a sharp s. It stands after a long vowel (Straße, Fuß) or after two vowels such as ei. There is no ß after a short vowel. There you write ss, as in essen."
+        ],
+        "pattern": "ay + round lips = ö / ee + round lips = ü / ß = sharp s",
+        "table": {
+          "head": ["Without dots", "With dots"],
+          "rows": [["der Ofen (oven)", "die Öfen (ovens)"], ["der Hut (hat)", "die Hüte (hats)"], ["der Apfel (apple)", "die Äpfel (apples)"], ["schon (already)", "schön (beautiful)"]]
+        },
+        "examples": [
+          { "text": "die Küche", "translation": "the kitchen" },
+          { "text": "das Mädchen", "translation": "the girl" },
+          { "text": "die Straße", "translation": "the street" }
+        ],
+        "tip": "No umlauts on your keyboard? Write ae, oe, ue and ss: Kaese, schoen, Tuer, Strasse. Everybody understands that.",
+        "check": {
+          "q": "How do you make the sound ü?",
+          "options": ["Say \"oo\" with an open mouth", "Say \"ee\" and round your lips", "Say \"you\" quickly"],
+          "answer": 1,
+          "why": "The tongue stays where it is for \"ee\". Only the lips move."
+        }
+      },
+      "build": [
+        { "en": "cheese", "tiles": ["K", "ä", "s", "e"], "spell": true },
+        { "en": "green", "tiles": ["g", "r", "ü", "n"], "spell": true },
+        { "en": "foot", "tiles": ["F", "u", "ß"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "Why does Straße have ß and not ss?",
+          "options": ["The a before it is long", "The word is a noun", "It is only an older spelling"],
+          "answer": 0,
+          "why": "After a long vowel the sharp s can be ß, but never ss. With ss the a would be short."
+        },
+        {
+          "q": "A friend tells you that your flat is schon. Something is wrong. What did they want to write?",
+          "options": ["schun", "shon", "schön"],
+          "answer": 2,
+          "why": "Schon means \"already\". With two dots it is schön, \"beautiful\"."
+        }
+      ],
+      "culture": "In Switzerland and Liechtenstein people don't use ß at all. They write ss instead, so a street is a Strasse there. In Germany and Austria you need the ß."
+    },
+    {
+      "slug": "ei-ie-eu-au",
+      "title": "ei, ie, eu, äu and au",
+      "goal": "Read two vowels together, and never mix up ei and ie again.",
+      "description": "Read German vowel pairs without guessing: ei, ie, eu, äu and au, each with audio. One simple trick keeps ei and ie apart, and you learn eight useful words.",
+      "intro": "When two vowels stand together, they make one sound. There are only a few pairs, and each has the same sound in nearly every word. The famous trap for English speakers is ei and ie. After this lesson you won't fall into it.",
+      "letters": [
+        { "char": "ei", "sound": "eye, as in high", "hint": "Eis (ice cream) sounds like English \"ice\".", "say": "Eis" },
+        { "char": "ai", "sound": "eye, as in high", "hint": "The same sound as ei, but rare: Mai (May).", "say": "Mai" },
+        { "char": "ie", "sound": "ee, as in see", "hint": "Just a long i: Bier (beer).", "say": "Bier" },
+        { "char": "eu", "sound": "oy, as in boy", "hint": "Never \"you\": neu (new).", "say": "neu" },
+        { "char": "äu", "sound": "oy, as in boy", "hint": "The same sound as eu: Bäume (trees).", "say": "Bäume" },
+        { "char": "au", "sound": "ow, as in now", "hint": "Haus (house) sounds like its English twin.", "say": "Haus" }
+      ],
+      "words": ["das-ei", "der-brief", "das-haus", "das-bier", "das-eis", "das-auto", "der-baum", "das-flugzeug"],
+      "sounds": ["Leid", "Lied", "Beine", "Biene", "Eis", "Bier", "Baum", "Bäume", "Haus", "Häuser", "neu", "heute"],
+      "grammar": {
+        "title": "ei and ie: say the second letter in English",
+        "body": [
+          "For ei and ie, look at the second letter and say its English name. In ei the second letter is i, \"eye\". In ie the second letter is e, \"ee\". So Eis is \"ice\", and Brief is \"breef\".",
+          "It matters, because both often give a real word. Beine are legs, and a Biene is a bee. Ein Lied is a song, and Leid is sorrow.",
+          "Eu and äu sound the same, like \"oy\". Most words with äu come from a word with au: der Baum is one tree, die Bäume are several.",
+          "These pairs are nearly always long, so you don't have to count the consonants after them."
+        ],
+        "pattern": "ei = eye / ie = ee / eu, äu = oy / au = ow",
+        "table": {
+          "head": ["Letters", "Sound", "Word"],
+          "rows": [["ei", "eye", "das Ei"], ["ie", "ee", "der Brief"], ["eu", "oy", "das Flugzeug"], ["äu", "oy", "die Bäume"], ["au", "ow", "das Auto"]]
+        },
+        "examples": [
+          { "text": "das Eis", "translation": "the ice cream" },
+          { "text": "der Baum", "translation": "the tree" },
+          { "text": "das Flugzeug", "translation": "the plane" }
+        ],
+        "tip": "Two words are enough to remember it: ein Eis (an ice cream) and ein Bier (a beer).",
+        "check": {
+          "q": "How do you say Wien, the German name of Vienna?",
+          "options": ["With \"ee\", as in \"seen\"", "With \"eye\", as in \"wine\"", "With both vowels, \"vee-en\""],
+          "answer": 0,
+          "why": "The second letter is e, so ie is \"ee\". Wein, with ei, is wine."
+        }
+      },
+      "build": [
+        { "en": "beer", "tiles": ["B", "ie", "r"], "spell": true },
+        { "en": "house", "tiles": ["H", "au", "s"], "spell": true },
+        { "en": "plane", "tiles": ["F", "l", "u", "g", "z", "eu", "g"], "spell": true }
+      ],
+      "test": [
+        { "q": "Which word has the same vowel sound as neu?", "options": ["das Haus", "der Brief", "die Bäume"], "answer": 2, "why": "Eu and äu are both \"oy\". Au is \"ow\" and ie is \"ee\"." },
+        {
+          "q": "Beine or Biene: which one has the vowel of English \"fine\"?",
+          "options": ["Biene", "Beine", "Both"],
+          "answer": 1,
+          "why": "In Beine the second letter of the pair is i, so you say \"eye\". Biene has a long \"ee\"."
+        }
+      ],
+      "culture": "Many German and English words are cousins: Haus and house, Maus and mouse, Bier and beer. Say a new word aloud before you look it up. Quite often you will hear what it means."
+    },
+    {
+      "slug": "w-v-z-s-ch-sch",
+      "title": "w, v, z, s, ch and sch",
+      "goal": "Read the German consonants that sound different from English.",
+      "description": "Learn the German consonants that surprise English speakers: w, v, z, s, ch, sch, st and sp. With audio, eight new words and practice in telling them apart.",
+      "intro": "Most German consonants sound as you expect. A handful don't, and they are easy to list. W is said like v, v like f and z like ts. The one that needs the most practice here is ch.",
+      "letters": [
+        { "char": "w", "sound": "v, as in van", "hint": "Wasser (water).", "say": "Wasser" },
+        { "char": "v", "sound": "f, as in fan", "hint": "Vogel (bird). In foreign words it is often v: Vase.", "say": "Vogel" },
+        { "char": "z", "sound": "ts, as in cats", "hint": "Also at the start of a word: Zug (train).", "say": "Zug" },
+        { "char": "s", "sound": "z before a vowel", "hint": "Sonne starts like \"zoo\". At the end it is a normal s: Haus.", "say": "Sonne" },
+        { "char": "sch", "sound": "sh, as in shoe", "hint": "Schule (school).", "say": "Schule" },
+        { "char": "st-", "sound": "sht", "hint": "At the start of a word: Stuhl (chair).", "say": "Stuhl" },
+        { "char": "sp-", "sound": "shp", "hint": "At the start of a word: Sport.", "say": "Sport" },
+        { "char": "ach", "sound": "ch, far back", "hint": "After a, o, u and au: Nacht (night). Like the end of Scottish \"loch\".", "say": "Nacht" },
+        { "char": "ich", "sound": "ch, soft and in front", "hint": "After all other letters: Milch (milk). Whisper a long \"yes\": the hiss at the start is it.", "say": "Milch" },
+        { "char": "j", "sound": "y, as in yes", "hint": "Ja means yes.", "say": "ja" },
+        { "char": "r", "sound": "r, in the throat", "hint": "Made at the back, like a light gargle: rot (red). After a vowel you hardly hear it: Vater ends in a weak \"ah\".", "say": "rot" },
+        { "char": "-d", "sound": "t at the end", "hint": "At the end of a word b, d and g turn hard: p, t, k. Hund ends in t.", "say": "Hund" }
+      ],
+      "words": ["das-wasser", "der-vogel", "der-zug", "die-milch", "die-nacht", "die-schule", "der-stuhl", "der-wald"],
+      "sounds": ["Wein", "Wien", "Vogel", "Zug", "Zeit", "Schule", "Stuhl", "Sport", "Nacht", "Milch", "Wald", "Jahr"],
+      "grammar": {
+        "title": "Same letters, other sounds",
+        "body": [
+          "W, v and z are the ones to learn first, because they come up all the time. Say \"vasser\" for Wasser, \"fohgel\" for Vogel and \"tsook\" for Zug.",
+          "S has two sounds. Before a vowel it is soft, like English z: Sonne, Nase. At the end of a word it is sharp: Haus. At the start of a word, st and sp sound like \"sht\" and \"shp\".",
+          "The two ch sounds sort themselves out. After a, o, u and au your tongue is far back, so the ch is made in the throat: Nacht, Buch. After other letters it is made in front: Milch, ich. The vowel before ch can be long, as in Buch, or short, as in Nacht.",
+          "At the end of a word, b, d and g lose their voice. Wald ends in t, Zug in k, gelb (yellow) in p."
+        ],
+        "pattern": "w = v / v = f / z = ts / sch = sh / st- = sht",
+        "table": {
+          "head": ["Letter", "Sound", "Word"],
+          "rows": [["w", "v", "der Wald"], ["v", "f", "der Vogel"], ["z", "ts", "der Zug"], ["s + vowel", "z", "die Sonne"], ["st-, sp-", "sht, shp", "der Stuhl"], ["-b, -d, -g", "p, t, k", "der Wald"]]
+        },
+        "examples": [
+          { "text": "der Vogel", "translation": "the bird" },
+          { "text": "der Zug", "translation": "the train" },
+          { "text": "die Milch", "translation": "the milk" }
+        ],
+        "tip": "Volkswagen has it all: v is f, w is v. Say \"folks-vahgen\".",
+        "check": {
+          "q": "How does the word Zeit (time) start?",
+          "options": ["Like \"zoo\"", "Like the end of \"cats\"", "Like \"sat\""],
+          "answer": 1,
+          "why": "Z is always \"ts\" in German. The z of \"zoo\" is written s, as in Sonne."
+        }
+      },
+      "build": [
+        { "en": "bird", "tiles": ["V", "o", "g", "e", "l"], "spell": true },
+        { "en": "chair", "tiles": ["S", "t", "u", "h", "l"], "spell": true },
+        { "en": "night", "tiles": ["N", "a", "ch", "t"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "Wald and Sport have something in common. What is it?",
+          "options": ["Both start with \"sh\"", "Both end in the sound t", "Both have a long vowel"],
+          "answer": 1,
+          "why": "The d at the end of Wald is said as t. Only Sport starts with \"sh\", and both vowels are short."
+        },
+        {
+          "q": "Which word starts with the sound f?",
+          "options": ["der Vogel", "das Wasser", "die Vase"],
+          "answer": 0,
+          "why": "V is usually f in German words. Vase came from another language and keeps the v sound, and Wasser starts with v as well."
+        }
+      ],
+      "culture": "The ch in München is the soft one from ich. Not everybody says it the same way, though. In Switzerland ich often has the ch from the throat, and around Cologne it sounds close to \"ish\". You will be understood either way."
+    },
+    {
+      "slug": "greetings-and-thanks",
+      "title": "German greetings, please and thank you",
+      "goal": "Greet someone, say please and thank you, and choose the right word for \"you\".",
+      "description": "Learn how to say hello, please, thank you and goodbye in German, and when to say du or Sie. With audio, a short bakery conversation and a quick test.",
+      "intro": "A few short words take you through most small encounters in Germany: a greeting, bitte, danke and a goodbye. In this lesson you learn them and use them in a bakery. You also learn why German has more than one word for \"you\", and which one is safe with strangers.",
+      "sentence": {
+        "text": "Guten Morgen! Ein Wasser, bitte.",
+        "translation": "Good morning! A water, please.",
+        "parts": [
+          { "t": "Guten", "means": "good" },
+          { "t": "Morgen!", "means": "morning", "note": "Nouns have a capital letter." },
+          { "t": "Ein", "means": "a" },
+          { "t": "Wasser,", "means": "water" },
+          { "t": "bitte.", "means": "please", "note": "Bitte goes with a request. It is also the answer to danke.", "grammar": true }
+        ]
+      },
+      "words": ["guten-morgen", "danke", "bitte", "auf-wiedersehen", "hallo", "du", "sie", "die-entschuldigung"],
+      "grammar": {
+        "title": "Two words for \"you\": du and Sie",
+        "body": [
+          "Use du (say \"doo\") for one person you know well: a friend, someone in your family, or any child. Use Sie (say \"zee\") for adults you don't know, such as a shop assistant or an older neighbour. Sie works for one person or for several.",
+          "The verb, the action word, changes too. \"Come\" is kommst with du and kommen with Sie. For now, just notice it: du likes -st, Sie likes -en.",
+          "English has only one \"you\", so learners often say du to everyone. With a stranger that can sound too familiar. If you aren't sure, start with Sie. In writing, this Sie always has a capital S."
+        ],
+        "pattern": "du (friends, family, children) / Sie (adults you don't know)",
+        "table": {
+          "head": ["Who", "Word", "Example"],
+          "rows": [["a friend, family, a child", "du", "Kommst du?"], ["an adult you don't know", "Sie", "Kommen Sie?"], ["several adults you don't know", "Sie", "Kommen Sie?"]]
+        },
+        "examples": [
+          { "text": "Hallo Anna! Kommst du aus Berlin?", "translation": "Hi Anna! Are you from Berlin? (to a friend)" },
+          { "text": "Guten Morgen, Frau Weber! Kommen Sie aus Berlin?", "translation": "Good morning, Ms Weber! Are you from Berlin? (polite)" },
+          { "text": "Guten Morgen! Sind Sie Herr und Frau Klein?", "translation": "Good morning! Are you Mr and Mrs Klein? (polite, two people)" }
+        ],
+        "tip": "Last name, Sie. First name, usually du: Frau Weber is Sie, Anna is du.",
+        "check": {
+          "q": "You ask a stranger in the street for help. Which word for \"you\" do you use?",
+          "options": ["du", "Sie", "ich"],
+          "answer": 1,
+          "why": "An adult you don't know is Sie. Du is for friends, family and children."
+        }
+      },
+      "fill": [
+        {
+          "text": "Guten Morgen, Frau Klein! Kommen __ aus Berlin?",
+          "translation": "Good morning, Ms Klein! Are you from Berlin?",
+          "options": ["du", "ich", "Sie"],
+          "answer": 2,
+          "why": "Frau Klein is an adult you call by her last name, so you say Sie."
+        },
+        { "text": "Hallo Tim! __ du aus Berlin?", "translation": "Hi Tim! Are you from Berlin?", "options": ["Kommst", "Kommen", "Komme"], "answer": 0, "why": "Tim is a friend, and du goes with -st: kommst." },
+        {
+          "text": "__ schön!",
+          "translation": "Here you are! (You hand somebody their coffee.)",
+          "options": ["Danke", "Bitte", "Hallo"],
+          "answer": 1,
+          "why": "Bitte schön goes with something you give. Danke schön is what the other person says."
+        }
+      ],
+      "build": [
+        { "en": "Good morning! A water, please.", "tiles": ["Guten Morgen!", "Ein", "Wasser,", "bitte."] },
+        { "en": "Excuse me, are you from Berlin? (to a stranger)", "tiles": ["Entschuldigung,", "kommen", "Sie", "aus", "Berlin?"] },
+        { "en": "Good morning! A beer? No, a water, please.", "tiles": ["Guten Morgen!", "Ein", "Bier?", "Nein, ein", "Wasser,", "bitte."] }
+      ],
+      "grow": [
+        { "text": "Ein Wasser.", "translation": "A water.", "note": "This is understood, but it sounds short." },
+        { "text": "Ein Wasser, bitte.", "translation": "A water, please.", "note": "Bitte makes it polite." },
+        { "text": "Guten Morgen! Ein Wasser, bitte.", "translation": "Good morning! A water, please.", "note": "A greeting first: that is normal in a small shop." },
+        { "text": "Guten Morgen, Frau Weber! Ein Wasser und ein Bier, bitte.", "translation": "Good morning, Ms Weber! A water and a beer, please.", "note": "Und means \"and\". The name shows that you know each other." }
+      ],
+      "mistakes": [
+        { "en": "Good morning!", "wrong": "Gut Morgen!", "right": "Guten Morgen!", "why": "The greeting is short for \"I wish you a good morning\". Good is guten here, never gut." },
+        { "en": "Are you from Berlin? (to Ms Weber)", "wrong": "Kommst Sie aus Berlin?", "right": "Kommen Sie aus Berlin?", "why": "Kommst belongs to du. Sie always takes kommen." }
+      ],
+      "dialogue": {
+        "scene": "Jonas buys a bottle of water in a bakery in the morning.",
+        "lines": [
+          { "who": "Baker", "text": "Guten Morgen! Was möchten Sie?", "translation": "Good morning! What would you like?" },
+          { "who": "Jonas", "text": "Guten Morgen! Ein Wasser, bitte.", "translation": "Good morning! A water, please." },
+          { "who": "Baker", "text": "Bitte schön.", "translation": "Here you are." },
+          { "who": "Jonas", "text": "Danke! Auf Wiedersehen!", "translation": "Thank you! Goodbye!" },
+          { "who": "Baker", "text": "Auf Wiedersehen!", "translation": "Goodbye!" }
+        ],
+        "check": {
+          "q": "Why does the baker say Sie and not du?",
+          "options": ["Because it is morning", "Because Jonas is a child", "Because Jonas is a customer, not a friend"],
+          "answer": 2,
+          "why": "Shop staff normally say Sie to adult customers. The time of day makes no difference."
+        }
+      },
+      "story": {
+        "title": "One morning in Berlin",
+        "lines": [
+          { "text": "Guten Morgen, Berlin!", "translation": "Good morning, Berlin!" },
+          { "text": "Hallo Anna! Kommst du?", "translation": "Hi Anna! Are you coming?" },
+          { "text": "Guten Morgen, Frau Weber! Ein Wasser, bitte.", "translation": "Good morning, Ms Weber! A water, please." },
+          { "text": "Bitte schön!", "translation": "Here you are!" },
+          { "text": "Danke, Frau Weber! Auf Wiedersehen!", "translation": "Thank you, Ms Weber! Goodbye!" },
+          { "text": "Oh, Entschuldigung! Das Wasser!", "translation": "Oh, sorry! The water!" }
+        ],
+        "check": {
+          "q": "What happens at the end?",
+          "options": ["Frau Weber has no water", "The customer leaves without the water", "Anna drinks the water"],
+          "answer": 1,
+          "why": "After Auf Wiedersehen comes Oh, Entschuldigung! Das Wasser! The bottle is still in the shop."
+        }
+      },
+      "test": [
+        {
+          "q": "You talk to your friend's little son. How do you ask if he is from Berlin?",
+          "options": ["Kommst du aus Berlin?", "Kommen Sie aus Berlin?", "Kommen du aus Berlin?"],
+          "answer": 0,
+          "why": "Children are always du, and du goes with kommst. Kommen belongs to Sie."
+        },
+        {
+          "q": "You hold the door for someone, and they say \"Danke!\" What do you answer?",
+          "options": ["Entschuldigung!", "Guten Morgen!", "Hallo!", "Bitte!"],
+          "answer": 3,
+          "why": "Bitte has two jobs: it goes with a request, and it is also the normal answer to danke."
+        }
+      ],
+      "culture": "It is normal to greet the staff when you walk into a small shop and to say goodbye when you leave. Auf Wiedersehen is the polite goodbye. With friends, and in many shops too, you will hear the shorter Tschüss."
+    }
+  ]
+}

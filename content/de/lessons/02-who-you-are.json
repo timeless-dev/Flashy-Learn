@@ -1,0 +1,533 @@
+{
+  "slug": "who-you-are",
+  "title": "Say who you are",
+  "goal": "Introduce yourself, say where you're from and how you are.",
+  "stage": "Start from zero",
+  "oldCheckpoint": 1,
+  "lessons": [
+    {
+      "slug": "introduce-yourself",
+      "title": "Introduce yourself in German",
+      "goal": "Say who you are, ask someone's name and say you're pleased to meet them.",
+      "description": "Say your name in German, ask \"What's your name?\" and use ich bin, du bist, ich heiße and du heißt with confidence. Includes audio and a first chat.",
+      "intro": "Meeting someone new takes three steps: say your name, ask theirs, and say you're pleased. German gives you two easy ways to say your name, and both are short. You will use them at a sports club, where everybody says du.",
+      "sentence": {
+        "text": "Hallo, ich heiße Lena und ich bin neu hier.",
+        "translation": "Hi, my name is Lena and I'm new here.",
+        "parts": [
+          { "t": "Hallo,", "means": "hello" },
+          { "t": "ich", "means": "I", "note": "Small letter, unless it starts the sentence." },
+          { "t": "heiße", "means": "am called", "note": "Word for word: \"I am called Lena\". The ending -e goes with ich.", "grammar": true },
+          { "t": "Lena", "means": "Lena" },
+          { "t": "und", "means": "and" },
+          { "t": "ich", "means": "I" },
+          { "t": "bin", "means": "am", "note": "From sein, \"to be\". It changes as much as English \"am\" and \"are\".", "grammar": true },
+          { "t": "neu", "means": "new" },
+          { "t": "hier.", "means": "here" }
+        ]
+      },
+      "words": ["ich", "heissen", "sein", "neu", "wie-heisst-du", "freut-mich", "hier", "auch"],
+      "grammar": {
+        "title": "ich bin, du bist, ich heiße, du heißt",
+        "body": [
+          "Sein means \"to be\". Like English \"am\" and \"are\", it changes with the person: ich bin is \"I am\", du bist is \"you are\".",
+          "Heißen means \"to be called\", and it is the most common way to give your name: ich heiße Lena, du heißt Tim. The letter ß is a sharp s, so heiße sounds like \"HIGH-suh\".",
+          "Use one verb or the other, never both. Beginners often mix them and say \"Ich bin heiße Lena\". Say Ich bin Lena or Ich heiße Lena."
+        ],
+        "pattern": "ich bin / heiße + name, du bist / heißt + name",
+        "table": {
+          "head": ["Who", "sein (to be)", "heißen (to be called)"],
+          "rows": [["ich (I)", "bin", "heiße"], ["du (you)", "bist", "heißt"], ["Sie (you, polite)", "sind", "heißen"]]
+        },
+        "examples": [
+          { "text": "Ich heiße Lena.", "translation": "My name is Lena." },
+          { "text": "Ich bin Jonas. Wie heißt du?", "translation": "I'm Jonas. What's your name?" },
+          { "text": "Bist du Tim?", "translation": "Are you Tim?" }
+        ],
+        "tip": "Du loves -st: du bist, du kommst. In heißt, the ß already gives you the s, so only a t is added.",
+        "check": { "q": "Which sentence is correct?", "options": ["Ich heiße Paul.", "Ich bin heiße Paul.", "Ich heißt Paul."], "answer": 0, "why": "Ich goes with heiße. Heißt belongs to du, and bin can't stand next to heiße." }
+      },
+      "fill": [
+        { "text": "Hallo, ich __ Tim.", "translation": "Hi, I'm Tim.", "options": ["bist", "bin", "heißt"], "answer": 1, "why": "Ich goes with bin. Bist and heißt belong to du." },
+        { "text": "Wie heißt __?", "translation": "What's your name? (to somebody your age)", "options": ["du", "ich", "Sie"], "answer": 0, "why": "Heißt is the form for du. With Sie it would be Wie heißen Sie?" },
+        {
+          "text": "Guten Morgen! Wie __ Sie?",
+          "translation": "Good morning! What's your name? (to an adult you don't know)",
+          "options": ["heiße", "heißt", "heißen"],
+          "answer": 2,
+          "why": "Sie takes the form in -en: heißen."
+        }
+      ],
+      "build": [
+        { "en": "I am new here.", "tiles": ["Ich", "bin", "neu", "hier."] },
+        { "en": "Hello! My name is Lena.", "tiles": ["Hallo!", "Ich", "heiße", "Lena."] },
+        { "en": "Hi, I'm Mia. What's your name?", "tiles": ["Hallo,", "ich bin", "Mia.", "Wie", "heißt", "du?"] }
+      ],
+      "grow": [
+        { "text": "Ich bin Tom.", "translation": "I'm Tom.", "note": "Three words, and you have introduced yourself." },
+        { "text": "Hallo, ich bin Tom.", "translation": "Hi, I'm Tom.", "note": "The greeting goes in front." },
+        { "text": "Hallo, ich bin Tom und ich bin neu hier.", "translation": "Hi, I'm Tom and I'm new here.", "note": "Und joins two facts about you." },
+        { "text": "Hallo, ich bin Tom und ich bin neu hier. Und wie heißt du?", "translation": "Hi, I'm Tom and I'm new here. And what's your name?", "note": "Word for word: \"And how are you called?\"" }
+      ],
+      "mistakes": [
+        { "en": "My name is Tom.", "wrong": "Ich bin heiße Tom.", "right": "Ich heiße Tom.", "why": "Heiße already means \"am called\". A second verb has no place here." },
+        { "en": "What's your name?", "wrong": "Was heißt du?", "right": "Wie heißt du?", "why": "German asks \"how\", not \"what\", are you called. Wie is \"how\"." }
+      ],
+      "dialogue": {
+        "scene": "Jonas and Lena meet at a sports club.",
+        "lines": [
+          { "who": "Jonas", "text": "Hallo! Ich bin Jonas. Wie heißt du?", "translation": "Hi! I'm Jonas. What's your name?" },
+          { "who": "Lena", "text": "Hallo Jonas! Ich heiße Lena.", "translation": "Hi Jonas! My name is Lena." },
+          { "who": "Jonas", "text": "Freut mich, Lena! Bist du neu hier?", "translation": "Nice to meet you, Lena! Are you new here?" },
+          { "who": "Lena", "text": "Ja, ich bin neu. Und du?", "translation": "Yes, I'm new. And you?" },
+          { "who": "Jonas", "text": "Ich bin auch neu hier.", "translation": "I'm new here too." }
+        ],
+        "check": { "q": "Who is new at the club?", "options": ["Only Lena", "Only Jonas", "Lena and Jonas"], "answer": 2, "why": "Lena says ich bin neu, and Jonas answers with auch, \"too\". So both are new." }
+      },
+      "test": [
+        { "q": "Which word is missing? \"Du ___ neu hier.\"", "options": ["bin", "bist", "heiße", "sein"], "answer": 1, "why": "Du goes with bist. Bin is only for ich, and sein is the form you find in a dictionary." },
+        {
+          "q": "Someone tells you: \"Hallo, ich heiße Mia.\" What is a good reply?",
+          "options": ["Freut mich! Du bist Paul.", "Auf Wiedersehen! Ich bin Paul.", "Freut mich! Ich bin Paul."],
+          "answer": 2,
+          "why": "Freut mich is a friendly reply to a name. Then you give your own name with ich bin."
+        }
+      ],
+      "culture": "Adults often shake hands when they meet for the first time. In formal situations many people give only their last name, and the question becomes Wie heißen Sie?"
+    },
+    {
+      "slug": "where-are-you-from",
+      "title": "Say where you're from in German",
+      "goal": "Ask where someone comes from and lives, and answer the same questions.",
+      "description": "Answer Woher kommst du? and Wo wohnst du? in German. Learn when to use aus and when to use in, then listen to two travellers talking on a train.",
+      "intro": "\"Where are you from?\" and \"Where do you live?\" come up in almost every first conversation. English uses \"where\" for both. German has two question words, and each one has a partner for the answer.",
+      "sentence": {
+        "text": "Ich komme aus England und wohne in Berlin.",
+        "translation": "I'm from England and I live in Berlin.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "komme", "means": "come", "note": "German says \"I come from\". The -e goes with ich.", "grammar": true },
+          { "t": "aus", "means": "from", "note": "The place you come from.", "grammar": true },
+          { "t": "England", "means": "England" },
+          { "t": "und", "means": "and" },
+          { "t": "wohne", "means": "live", "note": "Ich isn't repeated, because it is still about you.", "grammar": true },
+          { "t": "in", "means": "in", "note": "The place where you are now.", "grammar": true },
+          { "t": "Berlin.", "means": "Berlin" }
+        ]
+      },
+      "words": ["kommen", "wohnen", "die-stadt", "aus", "in", "woher", "wo", "deutschland"],
+      "grammar": {
+        "title": "woher and aus, wo and in",
+        "body": [
+          "Woher asks where someone is from. The answer uses aus, \"from\": Woher kommst du? Ich komme aus England. German normally says \"I come from\".",
+          "Wo asks where someone or something is. The answer for a city or country uses in: Wo wohnst du? Ich wohne in Berlin.",
+          "In English, \"from\" can stand at the end: \"Where are you from?\" Beginners copy this and say \"Wo bist du aus?\" That doesn't work in German. The \"from\" is already inside woher."
+        ],
+        "pattern": "woher? aus + place / wo? in + place",
+        "table": {
+          "head": ["Who", "kommen (to come)", "wohnen (to live)"],
+          "rows": [["ich", "komme", "wohne"], ["du", "kommst", "wohnst"], ["Sie", "kommen", "wohnen"]]
+        },
+        "examples": [
+          { "text": "Woher kommst du?", "translation": "Where are you from?" },
+          { "text": "Ich komme aus England.", "translation": "I'm from England." },
+          { "text": "Wo wohnst du? In Berlin?", "translation": "Where do you live? In Berlin?" }
+        ],
+        "tip": "Woher is longer because it has a journey in it: from there to here. Wo stays in one place.",
+        "check": {
+          "q": "You want to know which country a new friend is from. What do you ask?",
+          "options": ["Wo bist du aus?", "Wo wohnst du?", "Woher kommst du?"],
+          "answer": 2,
+          "why": "Woher already means \"from where\". Wo wohnst du? asks where your friend lives now."
+        }
+      },
+      "fill": [
+        { "text": "Ich komme __ Italien.", "translation": "I'm from Italy.", "options": ["in", "aus", "wo"], "answer": 1, "why": "Where you come from is aus. In would be the place where you live." },
+        { "text": "__ wohnst du?", "translation": "Where do you live?", "options": ["Woher", "Wie", "Wo"], "answer": 2, "why": "Wohnen is about one place, so you ask wo. Woher asks where somebody comes from." },
+        {
+          "text": "Nein, Tim, ich __ aus Bonn.",
+          "translation": "No, Tim, I'm from Bonn. (Ms Weber speaks)",
+          "options": ["komme", "kommst", "kommen"],
+          "answer": 0,
+          "why": "Frau Weber answers about herself, so the form ends in -e: ich komme."
+        }
+      ],
+      "build": [
+        { "en": "I'm from Germany.", "tiles": ["Ich", "komme", "aus", "Deutschland."] },
+        { "en": "Where do you live in Germany? (to a friend)", "tiles": ["Wo", "wohnst", "du", "in", "Deutschland?"] },
+        { "en": "I'm from Leipzig and I live in Berlin. And you?", "tiles": ["Ich komme", "aus Leipzig", "und", "wohne", "in Berlin.", "Und du?"] }
+      ],
+      "grow": [
+        { "text": "Aus England.", "translation": "From England.", "note": "A short answer to Woher kommst du?" },
+        { "text": "Ich komme aus England.", "translation": "I'm from England.", "note": "The full sentence." },
+        { "text": "Ich komme aus England und wohne in Köln.", "translation": "I'm from England and I live in Cologne.", "note": "Two facts, one ich." },
+        {
+          "text": "Ich komme aus England und wohne in Köln. Und woher kommst du?",
+          "translation": "I'm from England and I live in Cologne. And where are you from?",
+          "note": "Give your answer, then ask back. That keeps a conversation going."
+        }
+      ],
+      "mistakes": [
+        { "en": "Where are you from?", "wrong": "Wo kommst du aus?", "right": "Woher kommst du?", "why": "The \"from\" is already in woher. You don't need aus in the question." },
+        { "en": "I live in Hamburg.", "wrong": "Ich wohne aus Hamburg.", "right": "Ich wohne in Hamburg.", "why": "Aus is only for where you come from. The place where you live takes in." }
+      ],
+      "dialogue": {
+        "scene": "Sofia and Paul start talking on a train.",
+        "lines": [
+          { "who": "Paul", "text": "Woher kommst du, Sofia?", "translation": "Where are you from, Sofia?" },
+          { "who": "Sofia", "text": "Ich komme aus Italien. Und du?", "translation": "I'm from Italy. And you?" },
+          { "who": "Paul", "text": "Ich komme aus Deutschland, aus Köln.", "translation": "I'm from Germany, from Cologne." },
+          { "who": "Sofia", "text": "Wohnst du in Köln?", "translation": "Do you live in Cologne?" },
+          { "who": "Paul", "text": "Nein, ich wohne in Leipzig. Die Stadt ist schön!", "translation": "No, I live in Leipzig. The city is beautiful!" },
+          { "who": "Sofia", "text": "Ja! Ich wohne auch in Leipzig!", "translation": "Yes! I live in Leipzig too!" }
+        ],
+        "check": {
+          "q": "What do we learn about Paul?",
+          "options": ["He comes from Leipzig and lives in Cologne", "He comes from Cologne and lives in Leipzig", "He comes from Italy and lives in Leipzig"],
+          "answer": 1,
+          "why": "Aus Köln tells you where he is from, in Leipzig tells you where he lives."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks: \"Wo wohnst du?\" Which answer fits?",
+          "options": ["Ich wohne in Hamburg.", "Ich komme aus Hamburg.", "Ich wohne aus Hamburg."],
+          "answer": 0,
+          "why": "Wo asks about the place where you live, so the answer uses wohne and in."
+        },
+        {
+          "q": "The answer is \"Aus Italien.\" What was the question?",
+          "options": ["Wo wohnst du?", "Wie heißt du?", "Bist du neu hier?", "Woher kommst du?"],
+          "answer": 3,
+          "why": "Aus is the partner of woher. After wo you would expect in."
+        }
+      ],
+      "culture": "German is an official language in Germany, Austria, Switzerland and a few other countries. A few country names need a word for \"the\", so people say aus der Schweiz (from Switzerland) and aus den USA (from the USA)."
+    },
+    {
+      "slug": "yes-no-questions",
+      "title": "Ask yes or no questions in German",
+      "goal": "Ask simple questions, answer yes or no and say which languages you speak.",
+      "description": "Turn any German sentence into a yes or no question by moving one word. Practise with Sprechen Sie Deutsch?, short answers and a chat in the street.",
+      "intro": "\"Do you speak English?\" may be the first question you need on a trip. German questions like this are simpler than English ones, because there is no extra word like \"do\". You only move the verb, the action word.",
+      "sentence": {
+        "text": "Sprechen Sie Englisch?",
+        "translation": "Do you speak English?",
+        "parts": [
+          { "t": "Sprechen", "means": "speak", "note": "The verb goes first. That alone makes it a question.", "grammar": true },
+          { "t": "Sie", "means": "you", "note": "The person comes right after the verb.", "grammar": true },
+          { "t": "Englisch?", "means": "English", "note": "Your voice goes up at the end." }
+        ]
+      },
+      "words": ["sprechen", "lernen", "ja", "englisch", "deutsch", "nein", "ein-bisschen", "verstehen"],
+      "grammar": {
+        "title": "Yes or no questions: the verb goes first",
+        "body": [
+          "In a normal sentence the person comes first and the verb second: Sie sprechen Deutsch, \"You speak German\". For a yes or no question, swap them: Sprechen Sie Deutsch? The rest stays the same.",
+          "English needs a helper: \"Do you speak?\", \"Are you learning?\" German has no helper here. Don't look for a word for \"do\" or \"are\". Just start with the verb.",
+          "Two small notes. Languages used as names have a capital letter: Deutsch, Englisch. And sprechen changes its vowel with du: ask a friend Sprichst du Deutsch?"
+        ],
+        "pattern": "verb + person + rest?",
+        "table": {
+          "head": ["Sentence", "Question"],
+          "rows": [["Sie sprechen Deutsch.", "Sprechen Sie Deutsch?"], ["Du sprichst Deutsch.", "Sprichst du Deutsch?"], ["Du lernst Englisch.", "Lernst du Englisch?"], ["Du bist neu hier.", "Bist du neu hier?"]]
+        },
+        "examples": [
+          { "text": "Sprechen Sie Deutsch?", "translation": "Do you speak German? (polite)" },
+          { "text": "Lernst du Deutsch?", "translation": "Are you learning German? (to a friend)" },
+          { "text": "Ja, ich lerne Deutsch.", "translation": "Yes, I'm learning German. (an answer: the person comes first again)" }
+        ],
+        "tip": "Verb first, voice up at the end: that makes it a question.",
+        "check": {
+          "q": "How do you ask politely: \"Are you learning German?\"",
+          "options": ["Sind Sie lernen Deutsch?", "Tun Sie lernen Deutsch?", "Lernen Sie Deutsch?"],
+          "answer": 2,
+          "why": "Start with lernen itself. German uses no extra word for \"are\" or \"do\" here."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ du Englisch?",
+          "translation": "Do you speak English? (to a friend)",
+          "options": ["Sprechen", "Spreche", "Sprichst"],
+          "answer": 2,
+          "why": "With du, sprechen changes its vowel and takes -st: sprichst."
+        },
+        {
+          "text": "__ Sie Deutsch?",
+          "translation": "Are you learning German? (polite)",
+          "options": ["Sind", "Lernen", "Tun"],
+          "answer": 1,
+          "why": "German has no helper such as \"are\" or \"do\" here. The verb itself goes first."
+        },
+        {
+          "text": "Ja, ich __ ein bisschen.",
+          "translation": "Yes, I understand a little. (You answer: Verstehst du Deutsch?)",
+          "options": ["verstehe", "verstehst", "verstehen"],
+          "answer": 0,
+          "why": "In the answer you talk about yourself: ich verstehe."
+        }
+      ],
+      "build": [
+        {
+          "en": "Are you learning German too? (polite)",
+          "tiles": ["Lernen", "Sie", "auch", "Deutsch?"],
+          "also": [["Lernen", "auch", "Sie", "Deutsch?"]]
+        },
+        { "en": "Do you speak a little English? (polite)", "tiles": ["Sprechen", "Sie", "ein bisschen", "Englisch?"] },
+        { "en": "Are you from Germany? No, I'm from Italy. (to a friend)", "tiles": ["Kommst", "du", "aus Deutschland?", "Nein,", "ich komme", "aus Italien."] }
+      ],
+      "grow": [
+        { "text": "Deutsch?", "translation": "German?", "note": "One word can be a question, but it sounds rough." },
+        { "text": "Sprechen Sie Deutsch?", "translation": "Do you speak German?", "note": "Verb, person, rest." },
+        { "text": "Entschuldigung, sprechen Sie Deutsch?", "translation": "Excuse me, do you speak German?", "note": "This is how you speak to somebody you don't know." },
+        { "text": "Entschuldigung, sprechen Sie Deutsch oder Englisch?", "translation": "Excuse me, do you speak German or English?", "note": "Oder is \"or\"." }
+      ],
+      "mistakes": [
+        { "en": "Do you speak German?", "wrong": "Tun Sie sprechen Deutsch?", "right": "Sprechen Sie Deutsch?", "why": "There is no word for \"do\" in German questions." },
+        { "en": "Yes, I'm learning German.", "wrong": "Ja, ich bin lernen Deutsch.", "right": "Ja, ich lerne Deutsch.", "why": "\"I learn\" and \"I am learning\" are both ich lerne." }
+      ],
+      "dialogue": {
+        "scene": "Emma is a visitor and talks to Herr Becker in the street.",
+        "lines": [
+          { "who": "Emma", "text": "Entschuldigung, sprechen Sie Englisch?", "translation": "Excuse me, do you speak English?" },
+          { "who": "Herr Becker", "text": "Nein, leider nicht. Sprechen Sie Deutsch?", "translation": "No, unfortunately not. Do you speak German?" },
+          { "who": "Emma", "text": "Ja, ein bisschen. Ich lerne Deutsch.", "translation": "Yes, a little. I'm learning German." },
+          { "who": "Herr Becker", "text": "Sehr gut! Wohnen Sie hier?", "translation": "Very good! Do you live here?" },
+          { "who": "Emma", "text": "Nein, ich wohne in London.", "translation": "No, I live in London." }
+        ],
+        "check": {
+          "q": "Why do Emma and Herr Becker go on in German?",
+          "options": ["He doesn't speak English", "She doesn't speak English", "He is learning German"],
+          "answer": 0,
+          "why": "He answers Nein, leider nicht to Sprechen Sie Englisch? Emma is the one who is learning German."
+        }
+      },
+      "test": [
+        {
+          "q": "Turn this into a question: \"Du bist neu hier.\"",
+          "options": ["Tust du neu hier?", "Bist du neu hier?", "Neu du bist hier?"],
+          "answer": 1,
+          "why": "The verb bist moves to the front, and du follows it. Nothing else changes."
+        },
+        {
+          "q": "Someone asks: \"Verstehen Sie Deutsch?\" You do. What do you answer?",
+          "options": ["Ja, verstehen Sie Deutsch.", "Nein, ich verstehe Deutsch.", "Ja, bin ich Deutsch.", "Ja, ich verstehe Deutsch."],
+          "answer": 3,
+          "why": "In the answer the person comes first and the verb second: ich verstehe."
+        }
+      ],
+      "culture": "German has a third answer, doch. It means \"yes, I do\" when the question has a \"not\" in it. If someone asks \"Don't you speak German?\" and you do, say Doch!"
+    },
+    {
+      "slug": "how-are-you",
+      "title": "How are you?",
+      "goal": "Ask how somebody is, answer honestly, and say what you are not.",
+      "description": "Learn to ask and answer \"How are you?\" in German, politely and among friends. Say that you're tired, happy or ill, and turn any answer around with nicht.",
+      "intro": "In German, you don't ask how somebody is. You ask how it goes: Wie geht's? The answer can be short, but it is more honest than in English. If a German friend is tired, you may well hear about it.",
+      "sentence": {
+        "text": "Danke, gut, aber ich bin müde.",
+        "translation": "Fine, thanks, but I'm tired.",
+        "parts": [
+          { "t": "Danke,", "means": "thanks", "note": "The thank you comes first." },
+          { "t": "gut,", "means": "good, fine" },
+          { "t": "aber", "means": "but" },
+          { "t": "ich", "means": "I" },
+          { "t": "bin", "means": "am", "note": "How you feel often goes with sein.", "grammar": true },
+          { "t": "müde.", "means": "tired", "note": "Words like müde don't change after bin.", "grammar": true }
+        ]
+      },
+      "words": ["gut", "muede", "krank", "nicht", "wie-gehts", "danke-gut-und-dir", "schlecht", "gluecklich"],
+      "grammar": {
+        "title": "Wie geht's? and the little word nicht",
+        "body": [
+          "Wie geht's? is short for Wie geht es?, \"How does it go?\" To a friend you can also say Wie geht es dir? To somebody you call Sie, it is Wie geht es Ihnen? Learn these as whole phrases for now.",
+          "The answer that goes with it is Mir geht es gut, or just Gut, danke. Don't say \"Ich bin gut\" here. That means you are good at something.",
+          "For tired, ill or happy you use ich bin, as in English: Ich bin müde.",
+          "To say that something is not so, put nicht before the word: Ich bin nicht müde. Nicht comes after bin, just like \"not\" comes after \"am\"."
+        ],
+        "pattern": "Mir geht es gut / Ich bin (nicht) + müde",
+        "table": {
+          "head": ["To", "Question", "And you?"],
+          "rows": [["a friend", "Wie geht es dir?", "Und dir?"], ["an adult you don't know well", "Wie geht es Ihnen?", "Und Ihnen?"], ["anybody you say du to", "Wie geht's?", "Und dir?"]]
+        },
+        "examples": [
+          { "text": "Mir geht es gut, danke.", "translation": "I'm fine, thank you." },
+          { "text": "Ich bin nicht krank.", "translation": "I'm not ill." },
+          { "text": "Bist du müde?", "translation": "Are you tired?" }
+        ],
+        "tip": "Dir goes with du, and Ihnen goes with Sie. If you started with one, ask back with the same one.",
+        "check": {
+          "q": "You want to say \"I'm not tired\". Which sentence is right?",
+          "options": ["Ich nicht bin müde.", "Ich bin nicht müde.", "Nicht ich bin müde."],
+          "answer": 1,
+          "why": "Nicht stands between bin and müde, as in English \"I am not tired\"."
+        }
+      },
+      "fill": [
+        { "text": "Guten Morgen, Herr Klein! Wie geht es __?", "translation": "Good morning, Mr Klein! How are you?", "options": ["Ihnen", "dir", "du"], "answer": 0, "why": "Herr Klein is Sie, and Ihnen goes with Sie." },
+        { "text": "Mir __ es gut, danke.", "translation": "I'm fine, thanks.", "options": ["bin", "ist", "geht"], "answer": 2, "why": "The phrase is about how it goes: Mir geht es gut." },
+        { "text": "Ich bin __ krank, ich bin müde.", "translation": "I'm not ill, I'm tired.", "options": ["nein", "nicht", "und"], "answer": 1, "why": "Nicht is \"not\". Nein is the word \"no\" as an answer." }
+      ],
+      "build": [
+        { "en": "I'm fine. And you? (to a friend)", "tiles": ["Mir", "geht", "es", "gut.", "Und dir?"] },
+        { "en": "I'm not happy here.", "tiles": ["Ich", "bin", "hier", "nicht", "glücklich."] },
+        { "en": "Are you ill? No, I'm tired. (to a friend)", "tiles": ["Bist", "du", "krank?", "Nein, ich", "bin", "müde."] }
+      ],
+      "grow": [
+        { "text": "Gut!", "translation": "Fine!", "note": "The shortest answer." },
+        { "text": "Danke, gut.", "translation": "Fine, thanks.", "note": "More polite." },
+        { "text": "Danke, mir geht es gut.", "translation": "Thanks, I'm fine.", "note": "The full sentence. After danke and the comma, a new sentence starts." },
+        { "text": "Danke, mir geht es gut, aber ich bin ein bisschen müde.", "translation": "Thanks, I'm fine, but I'm a little tired.", "note": "Aber adds the \"but\". Now your friend has something to ask about." }
+      ],
+      "mistakes": [
+        { "en": "How are you?", "wrong": "Wie bist du?", "right": "Wie geht es dir?", "why": "Wie bist du? asks what kind of person you are. For how you feel, use geht." },
+        { "en": "I'm not ill.", "wrong": "Ich bin kein krank.", "right": "Ich bin nicht krank.", "why": "Before a word that describes you, \"not\" is nicht." }
+      ],
+      "dialogue": {
+        "scene": "Lena calls her friend Jonas.",
+        "lines": [
+          { "who": "Lena", "text": "Hallo Jonas! Wie geht's?", "translation": "Hi Jonas! How are you?" },
+          { "who": "Jonas", "text": "Schlecht.", "translation": "Bad." },
+          { "who": "Lena", "text": "Oh! Bist du krank?", "translation": "Oh! Are you ill?" },
+          { "who": "Jonas", "text": "Nein, ich bin nicht krank. Ich bin müde. Und wie geht es dir?", "translation": "No, I'm not ill. I'm tired. And how are you?" },
+          { "who": "Lena", "text": "Danke, gut. Ich bin in Berlin!", "translation": "Fine, thanks. I'm in Berlin!" },
+          { "who": "Jonas", "text": "Berlin? Ich bin nicht müde! Wo bist du?", "translation": "Berlin? I'm not tired! Where are you?" }
+        ],
+        "check": { "q": "What is wrong with Jonas at first?", "options": ["He is ill", "He is in Berlin", "He is tired"], "answer": 2, "why": "Jonas says: Ich bin nicht krank. Ich bin müde." }
+      },
+      "test": [
+        {
+          "q": "Frau Weber asks: \"Wie geht es Ihnen?\" What do you answer?",
+          "options": ["Danke, gut. Und dir?", "Danke, gut. Und Ihnen?", "Ich bin Frau Weber."],
+          "answer": 1,
+          "why": "She calls you Sie, so you do the same: Und Ihnen?"
+        },
+        { "q": "What does \"Ich bin nicht glücklich\" mean?", "options": ["I'm not happy", "I'm not lucky with names", "I'm very happy"], "answer": 0, "why": "Glücklich is \"happy\", and nicht turns it around." }
+      ],
+      "culture": "Wie geht's? is a real question in German, not just another hello. People ask it when they have a moment to listen, usually people they know. Cashiers and waiters normally don't ask it."
+    },
+    {
+      "slug": "he-she-and-jobs",
+      "title": "He, she and jobs",
+      "goal": "Say who other people are, where they live and what they do.",
+      "description": "Talk about other people in German with er and sie. Learn the -t ending, why jobs have no word for \"a\", and how -in turns Lehrer into Lehrerin. With audio.",
+      "intro": "So far you talked about yourself and to others. Now it's about the people who aren't in the room. You need two short words, er and sie, and one new ending. At the end you can introduce a friend.",
+      "sentence": {
+        "text": "Sie ist Ärztin und er ist Lehrer.",
+        "translation": "She is a doctor and he is a teacher.",
+        "parts": [
+          { "t": "Sie", "means": "she", "note": "It has a capital S only because it starts the sentence." },
+          { "t": "ist", "means": "is", "note": "The same for he and she.", "grammar": true },
+          { "t": "Ärztin", "means": "doctor", "note": "No word for \"a\" before a job. The ending -in shows a woman.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "er", "means": "he" },
+          { "t": "ist", "means": "is" },
+          { "t": "Lehrer.", "means": "teacher", "note": "A man, so no -in.", "grammar": true }
+        ]
+      },
+      "words": ["er", "sie-554", "der-lehrer", "und", "der-arzt", "der-student", "aber", "der-mann", "die-frau"],
+      "grammar": {
+        "title": "er, sie and the ending -t; jobs without \"a\"",
+        "body": [
+          "Er is \"he\" and sie is \"she\". The verb gets -t: er kommt, sie wohnt. A name works in the same way: Lena wohnt in Köln. Sein is different, as always: er ist, sie ist.",
+          "There are now two words that sound the same. With a small s and -t, sie is \"she\": sie wohnt. With a capital S and -en, Sie is the polite \"you\": Sie wohnen.",
+          "When you say what somebody does, German has no word for \"a\": Er ist Lehrer, \"He is a teacher\".",
+          "For a woman, the job usually gets the ending -in: Lehrer, Lehrerin. Sometimes an umlaut comes too: Arzt, Ärztin."
+        ],
+        "pattern": "er / sie + verb + -t; er / sie ist + job",
+        "table": {
+          "head": ["Who", "kommen", "wohnen", "sein"],
+          "rows": [["ich", "komme", "wohne", "bin"], ["du", "kommst", "wohnst", "bist"], ["er / sie", "kommt", "wohnt", "ist"], ["Sie", "kommen", "wohnen", "sind"]]
+        },
+        "examples": [
+          { "text": "Er kommt aus Wien.", "translation": "He's from Vienna." },
+          { "text": "Lena ist Studentin.", "translation": "Lena is a student." },
+          { "text": "Sie wohnt in Köln, aber sie kommt aus Italien.", "translation": "She lives in Cologne, but she's from Italy." }
+        ],
+        "tip": "The endings so far spell a little tune: ich -e, du -st, er and sie -t.",
+        "check": {
+          "q": "How do you say \"She is a teacher\"?",
+          "options": ["Sie ist Lehrerin.", "Sie ist eine Lehrer.", "Sie sind Lehrerin."],
+          "answer": 0,
+          "why": "No word for \"a\", the ending -in for a woman, and ist for \"she\"."
+        }
+      },
+      "fill": [
+        { "text": "Tim __ in Hamburg.", "translation": "Tim lives in Hamburg.", "options": ["wohne", "wohnst", "wohnt"], "answer": 2, "why": "Tim is \"he\", so the ending is -t." },
+        {
+          "text": "Das ist Frau Klein. __ ist Ärztin.",
+          "translation": "That's Ms Klein. She's a doctor.",
+          "options": ["Er", "Sie", "Ich"],
+          "answer": 1,
+          "why": "Frau Klein is a woman: sie. The capital letter is only there because the sentence starts."
+        },
+        { "text": "Er __ Student.", "translation": "He's a student.", "options": ["ist", "bin", "bist"], "answer": 0, "why": "With er and sie, sein becomes ist." }
+      ],
+      "build": [
+        { "en": "He's from Vienna, but he lives in Berlin.", "tiles": ["Er", "kommt", "aus Wien,", "aber", "er wohnt", "in Berlin."] },
+        { "en": "Mia is a doctor and Tim is a student.", "tiles": ["Mia", "ist", "Ärztin", "und", "Tim ist", "Student."] },
+        { "en": "Is she a teacher? No, she's a student. (at university)", "tiles": ["Ist", "sie", "Lehrerin?", "Nein, sie", "ist", "Studentin."] }
+      ],
+      "grow": [
+        { "text": "Er ist Arzt.", "translation": "He's a doctor.", "note": "No word for \"a\"." },
+        { "text": "Er ist Arzt und wohnt in Bonn.", "translation": "He's a doctor and lives in Bonn.", "note": "A second fact about the same person. Er is said once." },
+        { "text": "Er ist Arzt und wohnt in Bonn, aber er kommt aus Wien.", "translation": "He's a doctor and lives in Bonn, but he's from Vienna.", "note": "Aber brings a surprise. There is a comma before it." },
+        {
+          "text": "Er ist Arzt und wohnt in Bonn, aber er kommt aus Wien. Lena ist auch Ärztin.",
+          "translation": "He's a doctor and lives in Bonn, but he's from Vienna. Lena is a doctor too.",
+          "note": "Arzt for a man, Ärztin for a woman."
+        }
+      ],
+      "mistakes": [
+        { "en": "Lena lives in Berlin.", "wrong": "Lena wohnen in Berlin.", "right": "Lena wohnt in Berlin.", "why": "One person you talk about takes -t. Wohnen goes with the polite Sie." },
+        { "en": "Anna is a teacher.", "wrong": "Anna ist eine Lehrer.", "right": "Anna ist Lehrerin.", "why": "There is no word for \"a\" before a job, and for a woman the job gets -in." }
+      ],
+      "dialogue": {
+        "scene": "Lena shows Tim a photo of her sports club.",
+        "lines": [
+          { "who": "Tim", "text": "Ist der Mann hier neu?", "translation": "Is the man here new?" },
+          { "who": "Lena", "text": "Ja, das ist Jonas. Er ist Student.", "translation": "Yes, that's Jonas. He's a student." },
+          { "who": "Tim", "text": "Und die Frau? Ist sie auch Studentin?", "translation": "And the woman? Is she a student too?" },
+          { "who": "Lena", "text": "Nein, das ist Mia. Sie ist Ärztin.", "translation": "No, that's Mia. She's a doctor." },
+          { "who": "Tim", "text": "Kommt sie aus Berlin?", "translation": "Is she from Berlin?" },
+          { "who": "Lena", "text": "Sie wohnt in Berlin, aber sie kommt aus Wien.", "translation": "She lives in Berlin, but she's from Vienna." }
+        ],
+        "check": { "q": "What do we learn about Mia?", "options": ["She's a student from Berlin", "She's a doctor from Vienna", "She's new at the club"], "answer": 1, "why": "Lena says: Sie ist Ärztin and sie kommt aus Wien." }
+      },
+      "story": {
+        "title": "Who is Jonas?",
+        "lines": [
+          { "text": "Das ist Jonas.", "translation": "This is Jonas." },
+          { "text": "Er kommt aus Köln und wohnt in Berlin.", "translation": "He's from Cologne and lives in Berlin." },
+          { "text": "Er ist Student und lernt Englisch.", "translation": "He's a student and is learning English." },
+          { "text": "Frau Klein ist die Lehrerin. Sie kommt aus London.", "translation": "Ms Klein is the teacher. She's from London." },
+          { "text": "Sie fragt: \"Jonas, sprichst du Englisch?\"", "translation": "She asks: \"Jonas, do you speak English?\"" },
+          { "text": "Jonas ist müde. Er sagt: \"Ja, ein bisschen, Frau Klein.\"", "translation": "Jonas is tired. He says: \"Yes, a little, Ms Klein.\"" },
+          { "text": "Aber er sagt das auf Deutsch.", "translation": "But he says it in German." }
+        ],
+        "check": {
+          "q": "What is funny about Jonas's answer?",
+          "options": ["He gives it in German", "He gives it to the wrong teacher", "He doesn't understand the question"],
+          "answer": 0,
+          "why": "The question is about English, and the last line says auf Deutsch, \"in German\"."
+        }
+      },
+      "test": [
+        {
+          "q": "Which sentence is about a woman you talk about, and not about \"you\"?",
+          "options": ["Sie kommen aus Wien.", "Kommen Sie aus Wien?", "Sie kommt aus Wien."],
+          "answer": 2,
+          "why": "The -t shows that sie is \"she\" here. With -en, Sie means \"you\"."
+        },
+        {
+          "q": "Lukas has a job at a school. How do you say it?",
+          "options": ["Lukas ist ein Lehrerin.", "Lukas ist Lehrer.", "Lukas bist Lehrer."],
+          "answer": 1,
+          "why": "No word for \"a\", no -in for a man, and ist after a name."
+        }
+      ],
+      "culture": "Frau is the polite word for Ms and Mrs, for all adult women, married or not. The old word Fräulein, \"Miss\", has gone out of use and can sound rude. For men it is Herr: Herr Klein."
+    }
+  ]
+}

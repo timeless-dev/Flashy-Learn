@@ -1,0 +1,665 @@
+{
+  "slug": "how-its-made",
+  "title": "How things are made",
+  "goal": "Explain how things are made, built and done.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "made-in",
+      "title": "It is made: wird gemacht",
+      "goal": "Say how and where something is made, without saying who does it.",
+      "description": "How is bread baked, where are cars built? Learn to say what is done in German with werden and the ge- form, plus the handy word man. With audio.",
+      "intro": "\"This bread is baked here every day.\" Who bakes it? Nobody cares, the bread is what matters. Labels, signs and factory tours are full of sentences like this. In German they are built with a verb you already know: werden.",
+      "sentence": {
+        "text": "Das Brot wird jeden Morgen frisch gebacken.",
+        "translation": "The bread is baked fresh every morning.",
+        "parts": [
+          { "t": "Das", "means": "the" },
+          { "t": "Brot", "means": "bread" },
+          { "t": "wird", "means": "is", "note": "From werden, not from sein.", "grammar": true },
+          { "t": "jeden", "means": "every" },
+          { "t": "Morgen", "means": "morning" },
+          { "t": "frisch", "means": "fresh" },
+          { "t": "gebacken.", "means": "baked", "note": "The form you know from Ich habe gebacken. It stands at the end.", "grammar": true }
+        ]
+      },
+      "words": ["backen", "bauen", "das-holz", "liefern", "herstellen", "die-fabrik", "die-maschine", "der-arbeiter", "das-mehl"],
+      "grammar": {
+        "title": "werden + gemacht: it is done",
+        "body": [
+          "Sometimes the thing matters more than the person who does the work. Then the thing comes first, werden follows, and the ge- form goes to the end: Das Haus wird gebaut. This is called the passive.",
+          "English uses \"is\", but German ist doesn't work here. Das Haus ist gebaut means that the work is over. Das Haus wird gebaut means that somebody is building it, or that this is how it is done.",
+          "If you want to say who does it, use von with dem or der: Das Brot wird von einer Maschine gebacken. Mostly you leave it out.",
+          "In everyday talk there is an easy way around it: man, \"people\" or \"you\". Its verb is the same as with er: Hier spricht man Deutsch. That says the same as Hier wird Deutsch gesprochen."
+        ],
+        "pattern": "thing + wird / werden + (von ...) + ge- form",
+        "table": {
+          "head": ["Who or what", "werden", "ge- form", "English"],
+          "rows": [
+            ["ich", "werde", "abgeholt", "I'm picked up"],
+            ["du", "wirst", "abgeholt", "you're picked up"],
+            ["er / sie / es", "wird", "abgeholt", "he, she, it is picked up"],
+            ["wir", "werden", "abgeholt", "we're picked up"],
+            ["ihr", "werdet", "abgeholt", "you're picked up"],
+            ["sie / Sie", "werden", "abgeholt", "they're, you're picked up"]
+          ]
+        },
+        "examples": [
+          { "text": "Dieses Auto wird in Leipzig gebaut.", "translation": "This car is built in Leipzig." },
+          { "text": "Hier werden Möbel aus Holz hergestellt.", "translation": "Wooden furniture is made here." },
+          { "text": "Hier wird Deutsch gesprochen.", "translation": "German is spoken here." }
+        ],
+        "tip": "Werden shows something in motion: it is happening. Ist shows the finished picture.",
+        "check": {
+          "q": "How do you say \"The bread is baked by a machine\"?",
+          "options": ["Das Brot ist von einer Maschine backen.", "Das Brot wird von einer Maschine gebacken.", "Das Brot wird von einer Maschine backen."],
+          "answer": 1,
+          "why": "You need wird, von for the one who does it, and gebacken at the end."
+        }
+      },
+      "fill": [
+        {
+          "text": "Diese Stühle __ in einer kleinen Fabrik hergestellt.",
+          "translation": "These chairs are made in a small factory.",
+          "options": ["wird", "haben", "werden"],
+          "answer": 2,
+          "why": "Several chairs: werden. Haben would need somebody who does the work."
+        },
+        {
+          "text": "Das Mehl wird jeden Montag __.",
+          "translation": "The flour is delivered every Monday.",
+          "options": ["geliefert", "zu liefern", "liefern"],
+          "answer": 0,
+          "why": "After wird, the passive needs the ge- form: geliefert."
+        },
+        {
+          "text": "Das Brot wird __ meiner Oma gebacken.",
+          "translation": "The bread is baked by my grandma.",
+          "options": ["für", "von", "durch"],
+          "answer": 1,
+          "why": "The person who does it comes with von, and von takes meiner. Für and durch would need meine."
+        }
+      ],
+      "build": [
+        { "en": "Cheese is made from milk.", "tiles": ["Käse", "wird", "aus", "Milch", "gemacht."] },
+        { "en": "Our bread is baked by a machine.", "tiles": ["Unser Brot", "wird", "von", "einer", "Maschine", "gebacken."] },
+        { "en": "The parcels are delivered on Monday.", "tiles": ["Die", "Pakete", "werden", "am Montag", "geliefert."] }
+      ],
+      "grow": [
+        { "text": "Das Brot wird gebacken.", "translation": "The bread is baked.", "note": "The thing, wird and the ge- form." },
+        { "text": "Das Brot wird hier gebacken.", "translation": "The bread is baked here.", "note": "The place goes in the middle." },
+        { "text": "Das Brot wird jeden Morgen hier gebacken.", "translation": "The bread is baked here every morning.", "note": "Time before place, as usual." },
+        {
+          "text": "Das Brot wird jeden Morgen hier gebacken und mit dem Fahrrad geliefert.",
+          "translation": "The bread is baked here every morning and delivered by bike.",
+          "note": "A second ge- form. Wird is said only once."
+        }
+      ],
+      "mistakes": [
+        { "en": "The house is being built.", "wrong": "Das Haus ist gebaut.", "right": "Das Haus wird gebaut.", "why": "The first sentence says that the house is finished. While the work is going on, you need wird." },
+        {
+          "en": "The bread is baked by my father.",
+          "wrong": "Das Brot wird bei meinem Vater gebacken.",
+          "right": "Das Brot wird von meinem Vater gebacken.",
+          "why": "Bei looks like \"by\", but it means \"at\": at my father's place. The person who does it comes with von."
+        }
+      ],
+      "dialogue": {
+        "scene": "Paul is on a factory tour. Frau Weber shows him around.",
+        "lines": [
+          { "who": "Paul", "text": "Was wird hier hergestellt?", "translation": "What is made here?" },
+          { "who": "Frau Weber", "text": "Brot. Bei uns werden jeden Tag zehntausend Brote gebacken.", "translation": "Bread. Ten thousand loaves are baked here every day." },
+          { "who": "Paul", "text": "Toll! Und woher kommt das Mehl?", "translation": "Great! And where does the flour come from?" },
+          { "who": "Frau Weber", "text": "Es wird jeden Morgen aus der Gegend geliefert.", "translation": "It's delivered from the area every morning." },
+          { "who": "Paul", "text": "Und was machen die Arbeiter?", "translation": "And what do the workers do?" },
+          { "who": "Frau Weber", "text": "Das meiste wird von Maschinen gemacht. Die Arbeiter achten auf die Maschinen.", "translation": "Most of it is done by machines. The workers watch the machines." },
+          { "who": "Paul", "text": "Und welches Brot essen Sie am liebsten?", "translation": "And which bread do you like best?" },
+          { "who": "Frau Weber", "text": "Das Brot von meiner Mutter. Es wird ohne Maschinen gebacken!", "translation": "My mother's bread. It's baked without machines!" }
+        ],
+        "check": {
+          "q": "Which bread does Frau Weber like best?",
+          "options": ["Her mother's", "The bread from the factory", "The bread the workers make"],
+          "answer": 0,
+          "why": "She works in a bread factory, but her favourite is das Brot von meiner Mutter."
+        }
+      },
+      "test": [
+        {
+          "q": "You see a sign: \"Hier wird gebaut.\" What does it tell you?",
+          "options": ["The building is already finished.", "Building isn't allowed here.", "Somebody is building here."],
+          "answer": 2,
+          "why": "Wird with gebaut: somebody is building right now. Such a sentence doesn't even need a thing that is built."
+        },
+        {
+          "q": "Which sentence says the same as \"Hier backt man gutes Brot\"?",
+          "options": ["Hier wird gutes Brot gebacken.", "Hier hat gutes Brot gebacken.", "Hier wird gutes Brot backen."],
+          "answer": 0,
+          "why": "Man and the passive both leave out who does it. The passive needs wird and gebacken."
+        }
+      ],
+      "culture": "Bread is a serious matter in Germany. The German Bread Institute has listed more than 3,000 kinds, and since 2014 German bread culture has been on the country's list of cultural traditions that should be kept alive."
+    },
+    {
+      "slug": "it-was-built",
+      "title": "It was built: wurde gebaut",
+      "goal": "Talk about when things were built, invented or destroyed.",
+      "description": "When was the church built, who founded the school? Learn wurde and the ge- form for German history and sightseeing, and how to say a year. With audio.",
+      "intro": "In front of an old church or in a museum you read what happened to things long ago: built, destroyed, discovered. For this you take the sentences from the last lesson and change one word: wird becomes wurde.",
+      "sentence": {
+        "text": "Der Turm wurde 1880 gebaut und im Krieg zerstört.",
+        "translation": "The tower was built in 1880 and destroyed in the war.",
+        "parts": [
+          { "t": "Der", "means": "the" },
+          { "t": "Turm", "means": "tower" },
+          { "t": "wurde", "means": "was", "note": "The past of wird. No dots!", "grammar": true },
+          { "t": "1880", "means": "in 1880", "note": "No word for \"in\" in front of a year. You say achtzehnhundertachtzig." },
+          { "t": "gebaut", "means": "built", "note": "From bauen.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "im", "means": "in the", "note": "In + dem = im." },
+          { "t": "Krieg", "means": "war" },
+          { "t": "zerstört.", "means": "destroyed", "note": "From zerstören. Verbs with zer- take no ge-.", "grammar": true }
+        ]
+      },
+      "words": ["zerstoeren", "erfinden", "der-krieg", "die-kirche", "entdecken", "das-jahrhundert", "der-turm", "gruenden"],
+      "grammar": {
+        "title": "wurde + gebaut: it was done",
+        "body": [
+          "The past of wird gebaut is wurde gebaut, \"was built\". More than one thing takes wurden: Die Kirchen wurden zerstört. You read this in museums, books and the news.",
+          "A year stands alone, or with im Jahr: 1880 or im Jahr 1880. You may see \"in 1880\", copied from English, but careful writers avoid it. A century is im zwanzigsten Jahrhundert, \"in the twentieth century\".",
+          "In conversation you also hear the spoken past, with sein and worden at the end: Mein Auto ist gestohlen worden. Worden has no ge- here.",
+          "Mind the dots: wurde is \"was\", würde is \"would\". Without a ge- form, wurde means \"became\": Er wurde Arzt."
+        ],
+        "pattern": "thing + wurde / wurden + ... + ge- form",
+        "table": {
+          "head": ["Who or what", "wurde", "ge- form", "English"],
+          "rows": [
+            ["ich", "wurde", "eingeladen", "I was invited"],
+            ["du", "wurdest", "eingeladen", "you were invited"],
+            ["er / sie / es", "wurde", "eingeladen", "he, she, it was invited"],
+            ["wir", "wurden", "eingeladen", "we were invited"],
+            ["ihr", "wurdet", "eingeladen", "you were invited"],
+            ["sie / Sie", "wurden", "eingeladen", "they, you were invited"]
+          ]
+        },
+        "examples": [
+          { "text": "Die Insel wurde 1650 entdeckt.", "translation": "The island was discovered in 1650." },
+          { "text": "Das Telefon wurde im neunzehnten Jahrhundert erfunden.", "translation": "The telephone was invented in the nineteenth century." },
+          { "text": "Mein Auto ist gestohlen worden.", "translation": "My car has been stolen." }
+        ],
+        "tip": "Wurde for what was, würde for what would be. The dots take you to dreamland.",
+        "check": {
+          "q": "How do you say \"The tower was built in 1880\"?",
+          "options": ["Der Turm hat 1880 gebaut.", "Der Turm wurde 1880 gebaut.", "Der Turm würde 1880 gebaut."],
+          "answer": 1,
+          "why": "Wurde without dots, and the year without \"in\". With hat, the tower itself would do the building."
+        }
+      },
+      "fill": [
+        {
+          "text": "Viele Kirchen __ im Krieg zerstört.",
+          "translation": "Many churches were destroyed in the war.",
+          "options": ["wurde", "würden", "wurden"],
+          "answer": 2,
+          "why": "Many churches: wurden, and no dots, because it really happened."
+        },
+        { "text": "Unsere Schule wurde 1950 __.", "translation": "Our school was founded in 1950.", "options": ["gegründet", "gründen", "gründet"], "answer": 0, "why": "After wurde you need the ge- form: gegründet." },
+        {
+          "text": "Mein Fahrrad ist gestern gestohlen __.",
+          "translation": "My bike was stolen yesterday.",
+          "options": ["geworden", "worden", "wurde"],
+          "answer": 1,
+          "why": "After a ge- form it is worden. Geworden means \"become\"."
+        }
+      ],
+      "build": [
+        { "en": "The church was built in 1880.", "tiles": ["Die Kirche", "wurde", "im", "Jahr 1880", "gebaut."] },
+        { "en": "The old tower was destroyed in the war.", "tiles": ["Der", "alte", "Turm", "wurde", "im Krieg", "zerstört."] },
+        { "en": "When was this school founded?", "tiles": ["Wann", "wurde", "diese", "Schule", "gegründet?"] }
+      ],
+      "grow": [
+        { "text": "Der Turm wurde gebaut.", "translation": "The tower was built.", "note": "Wurde and gebaut hold the sentence together." },
+        { "text": "Der Turm wurde 1880 gebaut.", "translation": "The tower was built in 1880.", "note": "The year alone, without \"in\"." },
+        { "text": "Der Turm wurde 1880 von einem König gebaut.", "translation": "The tower was built by a king in 1880.", "note": "Von tells you who." },
+        { "text": "Der Turm wurde 1880 von einem König gebaut und im Krieg zerstört.", "translation": "The tower was built by a king in 1880 and destroyed in the war.", "note": "One wurde for both verbs." }
+      ],
+      "mistakes": [
+        {
+          "en": "The church was destroyed in 1944.",
+          "wrong": "Die Kirche hat 1944 zerstört.",
+          "right": "Die Kirche wurde 1944 zerstört.",
+          "why": "With hat, the church would be the one who destroys something. It is the other way round, so you need wurde."
+        },
+        {
+          "en": "My bike has been stolen.",
+          "wrong": "Mein Fahrrad ist gestohlen geworden.",
+          "right": "Mein Fahrrad ist gestohlen worden.",
+          "why": "There is already a ge- form in the sentence, so werden drops its own ge-: worden."
+        }
+      ],
+      "dialogue": {
+        "scene": "Lukas and Mia are standing in front of Cologne Cathedral.",
+        "lines": [
+          { "who": "Lukas", "text": "Weißt du, wann diese Kirche gebaut wurde?", "translation": "Do you know when this church was built?" },
+          { "who": "Mia", "text": "Man hat 1248 angefangen, und 1880 war sie fertig.", "translation": "They started in 1248, and it was finished in 1880." },
+          { "who": "Lukas", "text": "Was? Warum hat das so lange gedauert?", "translation": "What? Why did it take so long?" },
+          { "who": "Mia", "text": "Es gab kein Geld mehr. Dreihundert Jahre lang wurde fast nichts gebaut.", "translation": "There was no more money. For three hundred years almost nothing was built." },
+          { "who": "Lukas", "text": "Und im Krieg? Wurde sie zerstört?", "translation": "And in the war? Was it destroyed?" },
+          { "who": "Mia", "text": "Nein. Die Stadt wurde zerstört, aber die Kirche ist stehen geblieben.", "translation": "No. The city was destroyed, but the church remained standing." },
+          { "who": "Lukas", "text": "Dann ärgere ich mich nicht mehr über unser Bad.", "translation": "Then I won't be annoyed about our bathroom any more." },
+          { "who": "Mia", "text": "Das wird ja auch erst seit acht Monaten repariert.", "translation": "Well, that has only been under repair for eight months." }
+        ],
+        "check": { "q": "Why did it take so long to build the church?", "options": ["It was destroyed in the war", "The towers were too high", "There wasn't enough money"], "answer": 2, "why": "Mia says: Es gab kein Geld mehr." }
+      },
+      "test": [
+        {
+          "q": "Which sentence is about something that really happened?",
+          "options": ["Die Stadt wurde gegründet.", "Die Stadt würde größer werden.", "Die Stadt wird gegründet."],
+          "answer": 0,
+          "why": "Wurde is the past. Würde is only imagined, and wird is now."
+        },
+        {
+          "q": "\"Das Museum wurde 1990 von einer Künstlerin gegründet.\" Who started the museum?",
+          "options": ["The town", "A woman who is an artist", "The sentence doesn't say"],
+          "answer": 1,
+          "why": "Von tells you who did it: von einer Künstlerin."
+        }
+      ],
+      "culture": "In 1886 Carl Benz got a patent for his car with a petrol engine. Two years later his wife Bertha drove one of his cars from Mannheim to Pforzheim, about 100 kilometres. On the way she bought fuel at a pharmacy."
+    },
+    {
+      "slug": "it-must-be-done",
+      "title": "It must be done",
+      "goal": "Say what has to be done, can be done or must not be done.",
+      "description": "Say what has to be done in German: der Müll muss getrennt werden. Read signs and to-do lists, and learn the easy way around it with man. With audio.",
+      "intro": "The bills have to be paid, the heating has to be checked, and the window must not be opened. Signs, letters and to-do lists talk like this all the time. You know all the pieces. Now you put them together.",
+      "sentence": {
+        "text": "Die Heizung muss dringend überprüft werden.",
+        "translation": "The heating urgently needs to be checked.",
+        "parts": [
+          { "t": "Die", "means": "the" },
+          { "t": "Heizung", "means": "heating" },
+          { "t": "muss", "means": "has to", "note": "In second place, as usual.", "grammar": true },
+          { "t": "dringend", "means": "urgently" },
+          { "t": "überprüft", "means": "checked", "note": "From überprüfen. No ge-, because of über-.", "grammar": true },
+          { "t": "werden.", "means": "be", "note": "The basic form, at the very end.", "grammar": true }
+        ]
+      },
+      "words": ["erledigen", "reinigen", "drucken", "der-muell", "ueberpruefen", "dringend", "der-antrag", "trennen", "die-bestellung"],
+      "grammar": {
+        "title": "muss + gemacht + werden",
+        "body": [
+          "Take Der Müll wird getrennt and add müssen. Müssen takes the second place, and werden moves to the very end in its basic form: Der Müll muss getrennt werden.",
+          "The ge- form stands right before werden. English has it the other way round: \"be separated\", but getrennt werden.",
+          "It works with all the helpers: kann gemacht werden, \"can be done\"; soll gemacht werden, \"is supposed to be done\". Take care with \"not\": darf nicht geöffnet werden is \"must not be opened\", muss nicht geöffnet werden is only \"doesn't have to be opened\".",
+          "In letters and lists you also see sein with zu: Das ist noch zu erledigen, \"That still has to be done\". And when you speak, man is often easiest: Man muss den Müll trennen."
+        ],
+        "pattern": "thing + muss / kann / darf + ... + ge- form + werden",
+        "table": {
+          "head": ["Thing", "Helper", "ge- form", "werden"],
+          "rows": [["Der Müll", "muss", "getrennt", "werden."], ["Das Formular", "kann", "gedruckt", "werden."], ["Das Fenster", "darf nicht", "geöffnet", "werden."], ["Die Rechnungen", "sollen", "überprüft", "werden."]]
+        },
+        "examples": [
+          { "text": "Der Müll muss getrennt werden.", "translation": "The rubbish has to be separated." },
+          { "text": "Diese Tür darf nicht geöffnet werden.", "translation": "This door must not be opened." },
+          { "text": "Der Antrag ist noch zu unterschreiben.", "translation": "The application still has to be signed." }
+        ],
+        "tip": "The end of the sentence is English in a mirror: \"be done\" is gemacht werden.",
+        "check": {
+          "q": "How does the sentence end? \"Die Bestellung muss heute ...\"",
+          "options": ["... werden geliefert.", "... geliefert werden.", "... liefern werden."],
+          "answer": 1,
+          "why": "First the ge- form, then werden: geliefert werden."
+        }
+      },
+      "fill": [
+        {
+          "text": "Dieser Mantel darf nicht gewaschen __.",
+          "translation": "This coat must not be washed.",
+          "options": ["werden", "wird", "haben"],
+          "answer": 0,
+          "why": "After darf, the last verb stands in its basic form: werden."
+        },
+        { "text": "Die Rechnungen __ heute überprüft werden.", "translation": "The bills have to be checked today.", "options": ["muss", "müsst", "müssen"], "answer": 2, "why": "Several bills, so it is müssen." },
+        {
+          "text": "Der Antrag muss dringend __ werden.",
+          "translation": "The application urgently needs to be dealt with.",
+          "options": ["erledigen", "erledigt", "zu erledigen"],
+          "answer": 1,
+          "why": "Before werden you need the form from the past. Erledigen has no ge-: erledigt."
+        }
+      ],
+      "build": [
+        { "en": "The rubbish has to be separated.", "tiles": ["Der", "Müll", "muss", "getrennt", "werden."] },
+        { "en": "The forms can be printed here.", "tiles": ["Die Formulare", "können", "hier", "gedruckt", "werden."] },
+        { "en": "The order has to be delivered today.", "tiles": ["Die", "Bestellung", "muss", "heute", "geliefert", "werden."] }
+      ],
+      "grow": [
+        { "text": "Der Müll muss getrennt werden.", "translation": "The rubbish has to be separated.", "note": "Three verbs: one in second place, two at the end." },
+        { "text": "Der Müll muss in diesem Haus getrennt werden.", "translation": "In this building the rubbish has to be separated.", "note": "The place goes in the middle." },
+        {
+          "text": "Der Müll muss in diesem Haus getrennt und am Montag auf die Straße gestellt werden.",
+          "translation": "In this building the rubbish has to be separated and put out on the street on Monday.",
+          "note": "Two ge- forms share one muss and one werden."
+        }
+      ],
+      "mistakes": [
+        { "en": "The car has to be repaired.", "wrong": "Das Auto muss werden repariert.", "right": "Das Auto muss repariert werden.", "why": "English says \"be repaired\". In German, werden comes last." },
+        {
+          "en": "The bill has to be paid.",
+          "wrong": "Die Rechnung muss bezahlen werden.",
+          "right": "Die Rechnung muss bezahlt werden.",
+          "why": "Before werden you need the form from the past, bezahlt, not the basic form."
+        }
+      ],
+      "dialogue": {
+        "scene": "Emre and Ben share a flat. Their landlady is coming tomorrow.",
+        "lines": [
+          { "who": "Emre", "text": "Morgen kommt Frau Yilmaz und überprüft die Heizung!", "translation": "Tomorrow Ms Yilmaz is coming to check the heating!" },
+          { "who": "Ben", "text": "Oh nein! Was muss noch erledigt werden?", "translation": "Oh no! What still has to be done?" },
+          { "who": "Emre", "text": "Alles! Der Müll muss getrennt werden, und das Bad muss geputzt werden.", "translation": "Everything! The rubbish has to be separated, and the bathroom has to be cleaned." },
+          { "who": "Ben", "text": "Und der Teppich muss dringend gereinigt werden. Da ist Kaffee drauf.", "translation": "And the carpet urgently needs to be cleaned. There's coffee on it." },
+          { "who": "Emre", "text": "Kann das bis morgen gemacht werden?", "translation": "Can that be done by tomorrow?" },
+          { "who": "Ben", "text": "Nein. Aber das Sofa kann auf den Kaffee gestellt werden.", "translation": "No. But the sofa can be put on top of the coffee." },
+          { "who": "Emre", "text": "Perfekt. Dann ist der Teppich erledigt!", "translation": "Perfect. Then the carpet is done!" }
+        ],
+        "check": {
+          "q": "What are they going to do about the carpet?",
+          "options": ["Have it cleaned", "Hide the coffee under the sofa", "Buy a new one"],
+          "answer": 1,
+          "why": "Ben wants to put the sofa on top of the coffee, and Emre thinks that is perfect."
+        }
+      },
+      "test": [
+        {
+          "q": "A sign says: \"Dieses Fenster darf nicht geöffnet werden.\" What does it tell you?",
+          "options": ["You must not open the window.", "You don't have to open the window.", "The window should be opened often."],
+          "answer": 0,
+          "why": "Darf nicht is \"must not\". \"Don't have to\" would be muss nicht."
+        },
+        {
+          "q": "Which sentence says the same as \"Der Müll muss getrennt werden\"?",
+          "options": ["Man muss der Müll trennen.", "Man müssen den Müll trennen.", "Man muss den Müll trennen."],
+          "answer": 2,
+          "why": "With man, the rubbish is what you separate: den Müll. And man takes the same form as er: muss."
+        }
+      ],
+      "culture": "Rubbish is sorted carefully in Germany. There are usually different bins for paper, packaging, food waste and the rest. Bottles and jars without a deposit go into big containers in the street, sorted by colour, but not on Sundays, because the noise would disturb people."
+    },
+    {
+      "slug": "the-more-the-better",
+      "title": "The more, the better: je, desto",
+      "goal": "Say how one thing changes with another.",
+      "description": "The more you practise, the better it gets: learn je and desto in German, say that something is getting bigger and bigger with immer, with audio.",
+      "intro": "\"The more I practise, the better I get.\" Two things move together. German has a pair of words for it, je and desto, and you need two things you already know: the form with -er, and a verb that waits at the end.",
+      "sentence": {
+        "text": "Je mehr ich übe, desto besser wird mein Deutsch.",
+        "translation": "The more I practise, the better my German gets.",
+        "parts": [
+          { "t": "Je", "means": "the", "note": "Opens the first half. A form such as mehr or länger always follows.", "grammar": true },
+          { "t": "mehr", "means": "more" },
+          { "t": "ich", "means": "I" },
+          { "t": "übe,", "means": "practise", "note": "The verb goes to the end of the first half." },
+          { "t": "desto", "means": "the", "note": "Opens the second half, again with a form like besser.", "grammar": true },
+          { "t": "besser", "means": "better" },
+          { "t": "wird", "means": "gets", "note": "The verb comes right after besser.", "grammar": true },
+          { "t": "mein", "means": "my" },
+          { "t": "Deutsch.", "means": "German" }
+        ]
+      },
+      "words": ["steigen", "sinken", "die-luft", "der-verkehr", "staendig", "die-temperatur", "die-umwelt", "der-strom", "kaum"],
+      "grammar": {
+        "title": "je + -er, desto + -er",
+        "body": [
+          "Je opens the first half, followed by a form with -er such as länger or besser, or by mehr. The verb goes to the end, as after wenn: Je länger ich warte, ...",
+          "Desto opens the second half, again with an -er form. Then comes the verb, and only then the person: ... desto müder werde ich. Some people say umso instead of desto. It means the same.",
+          "When everything is clear, you can drop the verbs: Je früher, desto besser.",
+          "For \"bigger and bigger\", use immer with the -er form: immer größer, immer mehr. It goes well with steigen, \"to rise\", and sinken, \"to fall\". Their past takes sein: Die Temperatur ist gestiegen."
+        ],
+        "pattern": "Je + -er + ... + verb, desto + -er + verb + person",
+        "table": {
+          "head": ["Je ...", "verb", "desto ...", "verb + rest"],
+          "rows": [
+            ["Je mehr ich", "übe,", "desto besser", "wird es."],
+            ["Je länger ich", "warte,", "desto müder", "werde ich."],
+            ["Je wärmer es", "ist,", "desto mehr Eis", "essen wir."],
+            ["Je mehr Autos", "fahren,", "desto schlechter", "ist die Luft."]
+          ]
+        },
+        "examples": [
+          { "text": "Je früher, desto besser.", "translation": "The earlier, the better." },
+          { "text": "Je länger ich warte, desto müder werde ich.", "translation": "The longer I wait, the more tired I get." },
+          { "text": "Der Verkehr wird immer schlimmer.", "translation": "The traffic is getting worse and worse." }
+        ],
+        "tip": "Je sends the verb away to the end. Desto calls it back to the front.",
+        "check": {
+          "q": "How does the sentence go on? \"Je länger der Film dauert, desto ...\"",
+          "options": ["... ich werde müder.", "... müder werde ich.", "... müde werde ich."],
+          "answer": 1,
+          "why": "After desto comes the -er form, then the verb, then the person."
+        }
+      },
+      "fill": [
+        {
+          "text": "Je __ es wird, desto mehr Strom brauchen wir.",
+          "translation": "The colder it gets, the more electricity we need.",
+          "options": ["kalt", "am kältesten", "kälter"],
+          "answer": 2,
+          "why": "After je you need the form with -er: kälter."
+        },
+        { "text": "Je weniger ich schlafe, __ müder bin ich.", "translation": "The less I sleep, the more tired I am.", "options": ["desto", "als", "wie"], "answer": 0, "why": "The partner of je is desto." },
+        {
+          "text": "Die Handys werden immer __.",
+          "translation": "Phones are getting bigger and bigger.",
+          "options": ["groß", "größer", "am größten"],
+          "answer": 1,
+          "why": "Immer with the -er form means \"more and more\": immer größer."
+        }
+      ],
+      "build": [
+        { "en": "The more I practise, the better I get.", "tiles": ["Je mehr", "ich", "übe,", "desto besser", "werde", "ich."] },
+        { "en": "The warmer it gets, the more people come.", "tiles": ["Je", "wärmer", "es wird,", "desto", "mehr Leute", "kommen."] },
+        {
+          "en": "The air in the city is getting better and better.",
+          "tiles": ["Die Luft", "in der Stadt", "wird", "immer", "besser."],
+          "also": [["Die Luft", "wird", "in der Stadt", "immer", "besser."]]
+        }
+      ],
+      "grow": [
+        { "text": "Je früher, desto besser.", "translation": "The earlier, the better.", "note": "The short form, without verbs." },
+        { "text": "Je früher wir fahren, desto besser.", "translation": "The earlier we leave, the better.", "note": "The first half gets a person and a verb." },
+        { "text": "Je früher wir fahren, desto weniger Verkehr gibt es.", "translation": "The earlier we leave, the less traffic there is.", "note": "After desto weniger Verkehr comes the verb." },
+        {
+          "text": "Je früher wir am Morgen fahren, desto weniger Verkehr gibt es auf den Straßen.",
+          "translation": "The earlier we leave in the morning, the less traffic there is on the roads.",
+          "note": "Fahren still waits at the end of its half."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "The more I learn, the better I speak.",
+          "wrong": "Je mehr ich lerne, desto besser ich spreche.",
+          "right": "Je mehr ich lerne, desto besser spreche ich.",
+          "why": "In the second half, the verb comes right after desto besser."
+        },
+        { "en": "It's getting warmer and warmer.", "wrong": "Es wird immer mehr warm.", "right": "Es wird immer wärmer.", "why": "German doesn't build this with mehr. Take the -er form: wärmer." }
+      ],
+      "dialogue": {
+        "scene": "Lena and Jonas are in the car near Hamburg. Nothing is moving.",
+        "lines": [
+          { "who": "Lena", "text": "Eine Stunde, und wir sind kaum weitergekommen!", "translation": "One hour, and we have hardly moved!" },
+          { "who": "Jonas", "text": "Der Verkehr wird ständig schlimmer.", "translation": "The traffic is getting worse all the time." },
+          { "who": "Lena", "text": "Je mehr Straßen gebaut werden, desto mehr Autos fahren.", "translation": "The more roads are built, the more cars there are." },
+          { "who": "Jonas", "text": "Und desto schlechter wird die Luft.", "translation": "And the worse the air gets." },
+          { "who": "Lena", "text": "Der Zug wäre besser für die Umwelt. Und schneller!", "translation": "The train would be better for the environment. And faster!" },
+          { "who": "Jonas", "text": "Aber mit dem Auto ist man so frei.", "translation": "But with a car you're so free." },
+          { "who": "Lena", "text": "Frei? Siehst du die alte Dame auf dem Fahrrad? Sie ist schon in Hamburg!", "translation": "Free? Do you see the old lady on the bike? She's already in Hamburg!" }
+        ],
+        "check": {
+          "q": "What does Lena say about the old lady?",
+          "options": ["She is faster than they are", "She should take the train", "She is in their way"],
+          "answer": 0,
+          "why": "They are stuck in the traffic, and the bike is already in Hamburg."
+        }
+      },
+      "test": [
+        {
+          "q": "\"Die Temperatur sinkt.\" What is happening?",
+          "options": ["It's getting warmer.", "It's staying the same.", "It's getting colder."],
+          "answer": 2,
+          "why": "Sinken is \"to fall\". If it got warmer, you would say steigt."
+        },
+        {
+          "q": "How does the sentence go on? \"Je älter mein Hund wird, ...\"",
+          "options": ["... desto er schläft mehr.", "... desto mehr schläft er.", "... desto mehr er schläft."],
+          "answer": 1,
+          "why": "Desto mehr, then the verb, then er."
+        }
+      ],
+      "culture": "Der Strom is what comes out of the socket, but also a big river, such as the Rhine or the Danube. In recent years, more than half of the electricity used in Germany has come from renewable sources, above all wind and sun."
+    },
+    {
+      "slug": "in-the-news",
+      "title": "In the news",
+      "goal": "Understand a short news report and pass it on.",
+      "description": "Read German news without fear: find the verb, understand laut and wegen, and use the endings -ung, -heit and -keit. With audio and a funny news story.",
+      "intro": "News sentences look long and difficult. But you already know everything in them: wurde, wegen, von. In this lesson you learn where to look first, and how to read the long nouns that newspapers love.",
+      "sentence": {
+        "text": "Laut einem Bericht wird das neue Gesetz bald geändert.",
+        "translation": "According to a report, the new law will be changed soon.",
+        "parts": [
+          { "t": "Laut", "means": "according to", "note": "At the start of news sentences. As an adjective, laut means \"loud\".", "grammar": true },
+          { "t": "einem", "means": "a", "note": "Laut goes with dem, der and einem.", "grammar": true },
+          { "t": "Bericht", "means": "report" },
+          { "t": "wird", "means": "will be", "note": "The laut part fills the first place, so the verb comes next.", "grammar": true },
+          { "t": "das", "means": "the" },
+          { "t": "neue", "means": "new" },
+          { "t": "Gesetz", "means": "law" },
+          { "t": "bald", "means": "soon" },
+          { "t": "geändert.", "means": "changed", "note": "The other half of the verb, at the end.", "grammar": true }
+        ]
+      },
+      "words": ["das-gesetz", "die-wahl", "der-bericht", "die-regierung", "der-buerger", "die-politik", "die-gesellschaft", "melden"],
+      "grammar": {
+        "title": "How to read a news sentence",
+        "body": [
+          "Look for the verb in second place, then jump to the last word. The two together tell you what happened: Das Gesetz wurde ... geändert. Everything between them is detail: when, where, why, by whom.",
+          "Laut tells you who says so: laut einem Bericht, laut der Regierung. Short reports often leave out the little word: laut Polizei. Wegen gives the reason.",
+          "News is written with wurde and with the written past that you know from stories: war, kam, stand, fand.",
+          "Many news words end in -ung, -heit, -keit or -schaft, like die Gesellschaft. Nouns with these endings are die words. Take them apart, and you often find a word you know."
+        ],
+        "pattern": "laut + dem / der / einem + ..., verb + ... + ge- form",
+        "table": {
+          "head": ["Ending", "From", "Noun", "English"],
+          "rows": [
+            ["-ung", "melden", "die Meldung", "report, news item"],
+            ["-ung", "regieren", "die Regierung", "government"],
+            ["-heit", "frei", "die Freiheit", "freedom"],
+            ["-heit", "krank", "die Krankheit", "illness"],
+            ["-keit", "schwierig", "die Schwierigkeit", "difficulty"],
+            ["-schaft", "Freund", "die Freundschaft", "friendship"]
+          ]
+        },
+        "examples": [
+          { "text": "Laut der Regierung sinken die Preise.", "translation": "According to the government, prices are falling." },
+          { "text": "Viele Flüge wurden wegen des Sturms abgesagt.", "translation": "Many flights were cancelled because of the storm." },
+          { "text": "Die Bürger warten auf die Wahl.", "translation": "The citizens are waiting for the election." }
+        ],
+        "tip": "Read news in three steps: the verb in second place, the last word, then the rest.",
+        "check": {
+          "q": "You read a new word: Sicherheit. Which word for \"the\" goes with it?",
+          "options": ["der", "die", "das"],
+          "answer": 1,
+          "why": "Words with -heit are die words. It comes from sicher, \"safe\", so it means \"safety\"."
+        }
+      },
+      "fill": [
+        { "text": "Laut __ Bericht wird es morgen schneien.", "translation": "According to a report, it will snow tomorrow.", "options": ["ein", "einen", "einem"], "answer": 2, "why": "Laut goes with einem, like mit." },
+        {
+          "text": "Das Gesetz __ gestern geändert.",
+          "translation": "The law was changed yesterday.",
+          "options": ["wurde", "wird", "hat"],
+          "answer": 0,
+          "why": "It happened yesterday, so it is wurde. With hat, the law would change something itself."
+        },
+        {
+          "text": "Viele Züge kommen heute __ des Wetters später an.",
+          "translation": "Many trains are arriving later today because of the weather.",
+          "options": ["laut", "wegen", "seit"],
+          "answer": 1,
+          "why": "The weather is the reason, so you need wegen."
+        }
+      ],
+      "build": [
+        { "en": "According to a report, prices are rising.", "tiles": ["Laut", "einem", "Bericht", "steigen", "die", "Preise."] },
+        { "en": "The law was changed because of the election.", "tiles": ["Das Gesetz", "wurde", "wegen", "der Wahl", "geändert."] },
+        { "en": "Many citizens are interested in politics.", "tiles": ["Viele", "Bürger", "interessieren", "sich", "für", "Politik."] }
+      ],
+      "grow": [
+        { "text": "Das Gesetz wurde geändert.", "translation": "The law was changed.", "note": "The frame: wurde and geändert." },
+        { "text": "Das Gesetz wurde gestern geändert.", "translation": "The law was changed yesterday.", "note": "When?" },
+        { "text": "Das Gesetz wurde gestern von der Regierung geändert.", "translation": "The law was changed by the government yesterday.", "note": "By whom?" },
+        {
+          "text": "Laut einem Bericht wurde das Gesetz gestern von der Regierung geändert.",
+          "translation": "According to a report, the law was changed by the government yesterday.",
+          "note": "Who says so? Laut takes the first place, and wurde stays in second."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "According to a report, it's getting colder.",
+          "wrong": "Laut ein Bericht wird es kälter.",
+          "right": "Laut einem Bericht wird es kälter.",
+          "why": "Laut goes with the same forms as mit: einem Bericht, der Regierung."
+        },
+        { "en": "The government has a plan.", "wrong": "Das Regierung hat einen Plan.", "right": "Die Regierung hat einen Plan.", "why": "Regierung ends in -ung, so it is a die word." }
+      ],
+      "dialogue": {
+        "scene": "Clara and Paul are having breakfast. Paul is reading the news.",
+        "lines": [
+          { "who": "Clara", "text": "Gibt es etwas Neues in der Politik?", "translation": "Is there anything new in politics?" },
+          { "who": "Paul", "text": "Laut diesem Bericht wurde gestern ein neues Gesetz gemacht.", "translation": "According to this report, a new law was made yesterday." },
+          { "who": "Clara", "text": "Was für ein Gesetz?", "translation": "What kind of law?" },
+          { "who": "Paul", "text": "Es geht um den Müll. Die Bürger sollen ihn noch besser trennen.", "translation": "It's about rubbish. Citizens are supposed to separate it even better." },
+          { "who": "Clara", "text": "Noch besser? Wir haben doch schon fünf Eimer!", "translation": "Even better? We already have five bins!" },
+          { "who": "Paul", "text": "Hier ist etwas Schönes: Laut Wetterbericht wird es am Wochenende warm.", "translation": "Here's something nice: according to the weather report, it will be warm at the weekend." },
+          { "who": "Clara", "text": "Endlich eine gute Meldung!", "translation": "Finally some good news!" }
+        ],
+        "check": { "q": "What is the new law about?", "options": ["The election", "The weather", "Rubbish"], "answer": 2, "why": "Paul says: Es geht um den Müll." }
+      },
+      "story": {
+        "title": "A customer with four legs",
+        "lines": [
+          { "text": "Am Montag wurde aus einem Dorf in Bayern etwas Seltsames gemeldet.", "translation": "On Monday something strange was reported from a village in Bavaria." },
+          { "text": "Laut Polizei stand am Morgen eine Kuh im Supermarkt.", "translation": "According to the police, there was a cow in the supermarket in the morning." },
+          { "text": "Das Tier wurde von einer Verkäuferin beim Obst gefunden.", "translation": "The animal was found by a shop assistant next to the fruit." },
+          { "text": "Zwölf Kilo Äpfel waren schon weg.", "translation": "Twelve kilos of apples were already gone." },
+          { "text": "Wegen der Kuh blieb der Supermarkt bis zwölf Uhr geschlossen.", "translation": "Because of the cow, the supermarket stayed closed until twelve o'clock." },
+          { "text": "Der Mann, dem das Tier gehört, wurde sofort angerufen. Er muss die Äpfel jetzt bezahlen.", "translation": "The man the animal belongs to was called right away. He has to pay for the apples now." },
+          { "text": "Laut einer Bürgerin war die Kuh nicht zum ersten Mal da.", "translation": "According to one citizen, it wasn't the first time the cow had been there." },
+          { "text": "\"Je billiger das Obst ist, desto öfter kommt sie\", sagte die Frau.", "translation": "\"The cheaper the fruit is, the more often she comes,\" the woman said." }
+        ],
+        "check": {
+          "q": "Why was the supermarket closed in the morning?",
+          "options": ["There was a cow in it", "There was no fruit left", "The police were on strike"],
+          "answer": 0,
+          "why": "The report says wegen der Kuh, \"because of the cow\"."
+        }
+      },
+      "test": [
+        {
+          "q": "\"Laut der Regierung sinken die Preise.\" Who says that prices are falling?",
+          "options": ["The people in the street", "The government", "The person who wrote the report"],
+          "answer": 1,
+          "why": "Laut tells you where the news comes from: from the Regierung."
+        },
+        {
+          "q": "In which group are all three die words?",
+          "options": ["Meldung, Freiheit, Gesellschaft", "Bericht, Gesetz, Wahl", "Bürger, Politik, Regierung"],
+          "answer": 0,
+          "why": "The endings -ung, -heit and -schaft make die words. Bericht and Bürger are der words, Gesetz is a das word."
+        }
+      ],
+      "culture": "Elections to the German parliament are held on a Sunday or a public holiday, so that most people have time to vote. The polling stations close at six in the evening, and the first forecast is on television right away."
+    }
+  ]
+}

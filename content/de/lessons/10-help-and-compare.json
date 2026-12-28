@@ -1,0 +1,609 @@
+{
+  "slug": "help-and-compare",
+  "title": "Help, give, compare",
+  "goal": "Say what hurts, give presents, tell people what to do and compare things.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "it-hurts",
+      "title": "It hurts: my head, my back",
+      "goal": "Say what hurts, understand simple advice and wish somebody well.",
+      "description": "Say what hurts in German: Mir tut der Kopf weh. Learn wehtun, Kopfschmerzen, Fieber and Gute Besserung, and why it's \"the head\" and not \"my head\".",
+      "intro": "You wake up and everything hurts. Now you need words for the doctor, for your boss and for the friend who asks how you are. The person in pain is mir, the short word from the last lesson.",
+      "sentence": {
+        "text": "Mir tut der Kopf weh und ich habe Fieber.",
+        "translation": "My head hurts and I have a fever.",
+        "parts": [
+          { "t": "Mir", "means": "to me", "note": "It shows whose head it is.", "grammar": true },
+          { "t": "tut", "means": "does", "note": "The first half of wehtun, \"to hurt\". The other half is weh.", "grammar": true },
+          { "t": "der", "means": "the", "note": "German says \"the head\", because mir already tells you whose." },
+          { "t": "Kopf", "means": "head" },
+          { "t": "weh", "means": "sore, painful", "note": "The second half of wehtun.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "ich", "means": "I" },
+          { "t": "habe", "means": "have" },
+          { "t": "Fieber.", "means": "fever", "note": "No word for \"a\"." }
+        ]
+      },
+      "words": ["wehtun", "der-kopf", "die-tablette", "gesund", "der-bauch", "das-fieber", "der-hals", "der-ruecken", "gute-besserung"],
+      "grammar": {
+        "title": "Mir tut der Kopf weh",
+        "body": [
+          "The part of the body does the hurting, and you are the one it happens to: Mir tut der Kopf weh. For another person, change mir: Ihm tut der Rücken weh. Der Kopf tut mir weh is also right.",
+          "One part tut weh, several parts tun weh: Mir tun die Füße weh. You can also say Mein Kopf tut weh. With mir, though, use \"the\", not \"my\".",
+          "There's a second way, with haben and a long noun: Ich habe Kopfschmerzen, \"I have head pains\". Schmerzen is a plural, so it has no ein. Fieber stands without ein too.",
+          "To say how long, use seit gestern, \"since yesterday\", with the present: Ich habe seit gestern Fieber. And if a doctor gave you advice, others can remind you with sollen: Du sollst im Bett bleiben."
+        ],
+        "pattern": "mir / dir / ihm + tut + der Kopf + weh",
+        "table": {
+          "head": ["What", "... hurts", "I have ..."],
+          "rows": [
+            ["head", "Mir tut der Kopf weh.", "Ich habe Kopfschmerzen."],
+            ["stomach", "Mir tut der Bauch weh.", "Ich habe Bauchschmerzen."],
+            ["throat", "Mir tut der Hals weh.", "Ich habe Halsschmerzen."],
+            ["back", "Mir tut der Rücken weh.", "Ich habe Rückenschmerzen."],
+            ["feet", "Mir tun die Füße weh.", "Ich habe Schmerzen in den Füßen."]
+          ]
+        },
+        "examples": [
+          { "text": "Tut dir der Rücken weh?", "translation": "Does your back hurt?" },
+          { "text": "Ich habe seit gestern Halsschmerzen.", "translation": "I've had a sore throat since yesterday." },
+          { "text": "Du sollst im Bett bleiben.", "translation": "You're supposed to stay in bed." }
+        ],
+        "tip": "Tut weh sounds like something a child says, and children do say it: Aua, das tut weh! Doctors use the same words.",
+        "check": {
+          "q": "How do you say \"My feet hurt\"?",
+          "options": ["Mir tut die Füße weh.", "Mir tun die Füße weh.", "Ich tue die Füße weh."],
+          "answer": 1,
+          "why": "Feet are several things, so it is tun. And the person is mir."
+        }
+      },
+      "fill": [
+        { "text": "Paul ist krank. __ tut der Bauch weh.", "translation": "Paul is ill. His stomach hurts.", "options": ["Er", "Ihn", "Ihm"], "answer": 2, "why": "The pain happens to Paul: er becomes ihm." },
+        {
+          "text": "Ich bleibe im Bett. Ich habe __.",
+          "translation": "I'm staying in bed. I have a fever.",
+          "options": ["Fieber", "gesund", "weh"],
+          "answer": 0,
+          "why": "Fieber is a noun and stands with haben, without ein."
+        },
+        { "text": "Tut Ihnen der Rücken __?", "translation": "Does your back hurt? (polite)", "options": ["krank", "weh", "schlecht"], "answer": 1, "why": "Weh belongs to tut. Together they are wehtun." }
+      ],
+      "build": [
+        { "en": "I have a headache and I'm taking a tablet.", "tiles": ["Ich habe", "Kopfschmerzen", "und", "nehme", "eine", "Tablette."] },
+        {
+          "en": "Does your throat hurt? (to a friend)",
+          "tiles": ["Tut", "dir", "der Hals", "weh?"],
+          "also": [["Tut", "der Hals", "dir", "weh?"]]
+        },
+        { "en": "You're supposed to stay in bed and drink tea. (to a friend)", "tiles": ["Du", "sollst", "im Bett", "bleiben", "und", "Tee", "trinken."] }
+      ],
+      "grow": [
+        { "text": "Mir tut der Hals weh.", "translation": "My throat hurts.", "note": "The person, the verb, the part, and weh at the end." },
+        { "text": "Mir tut seit gestern der Hals weh.", "translation": "My throat has been hurting since yesterday.", "note": "It still hurts, so German uses the present." },
+        { "text": "Mir tut seit gestern der Hals weh und ich habe Fieber.", "translation": "My throat has been hurting since yesterday and I have a fever.", "note": "Another problem, with haben." },
+        {
+          "text": "Mir tut seit gestern der Hals weh und ich habe Fieber. Ich muss heute im Bett bleiben.",
+          "translation": "My throat has been hurting since yesterday and I have a fever. I have to stay in bed today.",
+          "note": "Your boss will understand."
+        }
+      ],
+      "mistakes": [
+        { "en": "My back hurts.", "wrong": "Ich tue mein Rücken weh.", "right": "Mir tut der Rücken weh.", "why": "The back does the hurting, not you. You are mir." },
+        { "en": "I have a headache.", "wrong": "Ich habe ein Kopfschmerzen.", "right": "Ich habe Kopfschmerzen.", "why": "Kopfschmerzen is a plural, so there is no ein." }
+      ],
+      "dialogue": {
+        "scene": "It's Monday morning. Nele looks into Ben's room.",
+        "lines": [
+          { "who": "Nele", "text": "Ben, es ist acht Uhr! Musst du nicht arbeiten?", "translation": "Ben, it's eight o'clock! Don't you have to work?" },
+          { "who": "Ben", "text": "Ich kann nicht. Mir tut der Kopf weh.", "translation": "I can't. My head hurts." },
+          { "who": "Nele", "text": "Oh! Hast du Fieber?", "translation": "Oh! Do you have a fever?" },
+          { "who": "Ben", "text": "Ja, und mir tun auch der Hals und der Bauch weh.", "translation": "Yes, and my throat and my stomach hurt too." },
+          { "who": "Nele", "text": "Gute Besserung! Ich gehe heute mit Jonas ins Konzert.", "translation": "Get well soon! I'm going to a concert with Jonas today." },
+          { "who": "Ben", "text": "Ins Konzert? Moment, ich komme mit! Ich bin gesund!", "translation": "To a concert? Hold on, I'm coming too! I'm healthy!" },
+          { "who": "Nele", "text": "Sehr gut. Dein Bus zur Arbeit fährt um neun.", "translation": "Very good. Your bus to work leaves at nine." }
+        ],
+        "check": { "q": "What makes Ben healthy again?", "options": ["Nele tells him about a concert", "He takes a tablet", "He stays in bed all day"], "answer": 0, "why": "He says ich bin gesund as soon as he hears Konzert." }
+      },
+      "test": [
+        {
+          "q": "A colleague is ill. What do you wish them?",
+          "options": ["Guten Appetit!", "Freut mich!", "Gute Besserung!"],
+          "answer": 2,
+          "why": "Gute Besserung is what you say to somebody who is ill: \"Get well soon!\""
+        },
+        { "q": "What does \"Ihr tut der Rücken weh\" mean?", "options": ["His back hurts", "Her back hurts", "My back hurts"], "answer": 1, "why": "Ihr is \"to her\". His would be ihm." }
+      ],
+      "culture": "In Germany, you get simple painkillers such as ibuprofen only in an Apotheke, not in the supermarket. You find one by its sign, a big red A. In an emergency, call 112. The number works in all countries of the European Union."
+    },
+    {
+      "slug": "give-and-show",
+      "title": "Give somebody something",
+      "goal": "Give presents, show and explain things to people.",
+      "description": "Learn who gets what in German: Ich schenke meiner Oma ein Buch. Use geben, schenken, zeigen and erklären, and put the person and the thing in the right order.",
+      "intro": "A present needs two things: something to give and somebody who gets it. English often uses \"to\" for the person. German doesn't need it, because the form of the word already says who gets the present.",
+      "sentence": {
+        "text": "Ich schenke meiner Oma ein Buch.",
+        "translation": "I'm giving my grandma a book.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "schenke", "means": "give", "note": "Schenken is for presents only." },
+          { "t": "meiner", "means": "my", "note": "Dative: Oma gets something. There is no word for \"to\".", "grammar": true },
+          { "t": "Oma", "means": "grandma" },
+          { "t": "ein", "means": "a", "note": "Accusative: this is what you give.", "grammar": true },
+          { "t": "Buch.", "means": "book" }
+        ]
+      },
+      "words": ["geben", "zeigen", "die-oma", "erklaeren", "schenken", "das-geschenk", "schicken", "bringen", "der-opa"],
+      "grammar": {
+        "title": "First who gets it, then what",
+        "body": [
+          "With geben, schenken, zeigen, bringen, schicken and erklären there are often a person and a thing. The person who gets it is in the dative: dem, der, einem, meiner, mir. The thing is in the accusative: den, die, das, einen.",
+          "With two nouns, the person usually comes first: Ich zeige dem Mann den Bahnhof. Don't add zu for \"to\".",
+          "If the thing is only es, ihn or sie, it goes first: Ich gebe es dir. Ich schenke ihn meinem Opa.",
+          "Geben changes its vowel: ich gebe, du gibst, er gibt, wir geben, ihr gebt, sie geben. And remember the -n for several people: den Kindern, meinen Freunden."
+        ],
+        "pattern": "who gives + verb + who gets it (dative) + what (accusative)",
+        "table": {
+          "head": ["Who gets it", "the", "my"],
+          "rows": [["der Opa", "dem Opa", "meinem Opa"], ["die Oma", "der Oma", "meiner Oma"], ["das Kind", "dem Kind", "meinem Kind"], ["die Kinder (plural)", "den Kindern", "meinen Kindern"]]
+        },
+        "examples": [
+          { "text": "Ich zeige dir ein Foto.", "translation": "I'll show you a photo." },
+          { "text": "Sie erklärt den Kindern die Regel.", "translation": "She explains the rule to the children." },
+          { "text": "Das ist mein Geschenk. Ich gebe es dir.", "translation": "This is my present. I'm giving it to you." }
+        ],
+        "tip": "A person needs a hand to take something. Give them the dative, and they can take the thing in the accusative.",
+        "check": {
+          "q": "How do you say \"I'm giving my father a book as a present\"?",
+          "options": ["Ich schenke mein Vater ein Buch.", "Ich schenke meinem Vater ein Buch.", "Ich schenke meinen Vater ein Buch."],
+          "answer": 1,
+          "why": "Your father gets something, so he is in the dative: meinem Vater. With meinen, it would sound as if you were giving your father away."
+        }
+      },
+      "fill": [
+        { "text": "Er bringt __ Frau einen Kaffee.", "translation": "He brings the woman a coffee.", "options": ["die", "dem", "der"], "answer": 2, "why": "The woman gets the coffee. In the dative, die becomes der." },
+        {
+          "text": "Der Stift ist für dich. Ich gebe __.",
+          "translation": "The pen is for you. I'm giving it to you. (to a friend)",
+          "options": ["ihn dir", "dir ihn", "dich ihn"],
+          "answer": 0,
+          "why": "The short word for the thing goes first: ihn, then dir."
+        },
+        { "text": "Können Sie __ die Regel erklären?", "translation": "Can you explain the rule to me?", "options": ["mich", "mir", "ich"], "answer": 1, "why": "You are the one who gets the explanation: mir." }
+      ],
+      "build": [
+        { "en": "I'm sending my grandpa a photo.", "tiles": ["Ich", "schicke", "meinem", "Opa", "ein", "Foto."] },
+        { "en": "The present? I'll show it to you tomorrow. (to a friend)", "tiles": ["Das Geschenk?", "Ich", "zeige", "es", "dir", "morgen."] },
+        { "en": "What are you giving your sister? (a present, to a friend)", "tiles": ["Was", "schenkst", "du", "deiner", "Schwester?"] }
+      ],
+      "grow": [
+        { "text": "Ich schenke Blumen.", "translation": "I'm giving flowers.", "note": "Only the thing." },
+        { "text": "Ich schenke meiner Oma Blumen.", "translation": "I'm giving my grandma flowers.", "note": "The person who gets them comes before the thing." },
+        { "text": "Ich schenke meiner Oma heute Blumen.", "translation": "I'm giving my grandma flowers today.", "note": "The time fits in between." },
+        { "text": "Ich schenke meiner Oma heute Blumen und zeige ihr ein Foto.", "translation": "I'm giving my grandma flowers today and showing her a photo.", "note": "Oma becomes ihr, \"to her\"." }
+      ],
+      "mistakes": [
+        { "en": "I'm giving you the book. (to a friend)", "wrong": "Ich gebe das Buch zu dir.", "right": "Ich gebe dir das Buch.", "why": "Dir already means \"to you\". Zu is for going somewhere." },
+        {
+          "en": "I'm buying my mother flowers.",
+          "wrong": "Ich kaufe meine Mutter Blumen.",
+          "right": "Ich kaufe meiner Mutter Blumen.",
+          "why": "Your mother gets the flowers, so she is in the dative. Otherwise it sounds as if you were buying your mother."
+        }
+      ],
+      "dialogue": {
+        "scene": "Mia and Paul are talking about a birthday.",
+        "lines": [
+          { "who": "Mia", "text": "Paul, was schenkst du deinem Opa zum Geburtstag?", "translation": "Paul, what are you giving your grandpa for his birthday?" },
+          { "who": "Paul", "text": "Ich schenke ihm ein Handy.", "translation": "I'm giving him a mobile phone." },
+          { "who": "Mia", "text": "Schön! Und wer erklärt es ihm?", "translation": "Lovely! And who's going to explain it to him?" },
+          { "who": "Paul", "text": "Meine Oma. Sie hat auch ein Handy.", "translation": "My grandma. She has a mobile too." },
+          { "who": "Mia", "text": "Und wer hilft deiner Oma?", "translation": "And who helps your grandma?" },
+          { "who": "Paul", "text": "Sie braucht das nicht. Sie erklärt mir mein Handy!", "translation": "She doesn't need that. She explains my phone to me!" }
+        ],
+        "check": { "q": "Who knows most about mobile phones?", "options": ["Paul", "Paul's grandma", "Paul's grandpa"], "answer": 1, "why": "Paul says: Sie erklärt mir mein Handy. Sie is his grandma." }
+      },
+      "test": [
+        { "q": "What does \"Ich gebe es ihr\" mean?", "options": ["I'm giving it to her", "I'm giving her to it", "She's giving it to me"], "answer": 0, "why": "Es is the thing, and ihr is the person who gets it." },
+        {
+          "q": "Which sentence is right?",
+          "options": ["Ich gebe die Kinder Äpfel.", "Ich gebe den Kinder Äpfel.", "Ich gebe den Kindern Äpfel."],
+          "answer": 2,
+          "why": "Several people in the dative: den, and an -n on the noun."
+        }
+      ],
+      "culture": "Be careful with the word Gift: in German, das Gift is poison. A present is das Geschenk. Also, don't wish anybody a happy birthday before the day. Many Germans think it brings bad luck."
+    },
+    {
+      "slug": "come-here",
+      "title": "Come here! Tell people what to do",
+      "goal": "Ask friends, children and strangers to do something, kindly.",
+      "description": "Tell people what to do in German: Komm! Kommt! Kommen Sie! Learn the short forms for du, ihr and Sie, and how bitte and mal make them sound friendly.",
+      "intro": "\"Wait!\" \"Close the door!\" \"Be careful!\" You already know how to say this to a stranger. For friends and children the form is even shorter, and one little word makes the difference between an order and a friendly request.",
+      "sentence": {
+        "text": "Mach bitte das Fenster zu, mir ist kalt.",
+        "translation": "Please close the window, I'm cold.",
+        "parts": [
+          { "t": "Mach", "means": "close, make", "note": "The du form without du and without -st. It belongs to zu.", "grammar": true },
+          { "t": "bitte", "means": "please", "note": "It makes the sentence friendly." },
+          { "t": "das", "means": "the" },
+          { "t": "Fenster", "means": "window" },
+          { "t": "zu,", "means": "closed", "note": "The second half of zumachen, \"to close\".", "grammar": true },
+          { "t": "mir", "means": "to me" },
+          { "t": "ist", "means": "is" },
+          { "t": "kalt.", "means": "cold" }
+        ]
+      },
+      "words": ["aufmachen", "warten", "das-fenster", "vorsichtig", "zumachen", "aufpassen", "zuhoeren", "ruhig", "das-licht"],
+      "grammar": {
+        "title": "Komm! Kommt! Kommen Sie!",
+        "body": [
+          "To one friend, take the du form and drop du and -st: du kommst, Komm! After t or d there is an -e: Warte! Verbs with e and i keep the i: du nimmst, Nimm! But verbs with ä lose the dots: du fährst, Fahr!",
+          "To several friends or children, use the ihr form without ihr: Kommt! Wartet! To people you call Sie, you know the form already: Kommen Sie!",
+          "In two-part verbs, the front part goes to the end: aufmachen gives Mach die Tür auf!, and zuhören gives Hör zu! \"To be\" is special, as always: Sei ruhig! Seid ruhig! Seien Sie ruhig!",
+          "Bitte makes it polite. Mal, word for word \"once\", makes it casual and light: Warte mal! Komm mal! Without either, it can sound like an order."
+        ],
+        "pattern": "Mach ... zu! Macht ... zu! Machen Sie ... zu!",
+        "table": {
+          "head": ["Verb", "To a friend", "To several friends", "To Sie"],
+          "rows": [
+            ["kommen", "Komm!", "Kommt!", "Kommen Sie!"],
+            ["warten", "Warte!", "Wartet!", "Warten Sie!"],
+            ["nehmen", "Nimm!", "Nehmt!", "Nehmen Sie!"],
+            ["fahren", "Fahr!", "Fahrt!", "Fahren Sie!"],
+            ["aufpassen", "Pass auf!", "Passt auf!", "Passen Sie auf!"],
+            ["sein", "Sei ...!", "Seid ...!", "Seien Sie ...!"]
+          ]
+        },
+        "examples": [
+          { "text": "Warte mal, ich komme mit!", "translation": "Wait a moment, I'm coming too!" },
+          { "text": "Hört bitte zu!", "translation": "Please listen! (to several friends)" },
+          { "text": "Seien Sie vorsichtig!", "translation": "Be careful! (polite)" }
+        ],
+        "tip": "Say the du sentence in your head and cut off both ends: (du) komm(st).",
+        "check": {
+          "q": "You offer a friend an apple. How do you say \"Take an apple!\"?",
+          "options": ["Nimmst einen Apfel!", "Nimm einen Apfel!", "Nehmt einen Apfel!"],
+          "answer": 1,
+          "why": "Du nimmst loses du and -st. Nehmt is for several friends."
+        }
+      },
+      "fill": [
+        { "text": "Kinder, __ bitte ruhig!", "translation": "Children, please be quiet!", "options": ["sei", "seid", "seien"], "answer": 1, "why": "Children are several people you call ihr: seid." },
+        {
+          "text": "Pass __, Lukas! Da kommt ein Auto.",
+          "translation": "Watch out, Lukas! There's a car coming.",
+          "options": ["zu", "mit", "auf"],
+          "answer": 2,
+          "why": "Aufpassen is a verb in two parts, and auf goes behind."
+        },
+        {
+          "text": "__ langsam, Emre! Die Straße ist nass.",
+          "translation": "Drive slowly, Emre! The road is wet.",
+          "options": ["Fahr", "Fähr", "Fahrt"],
+          "answer": 0,
+          "why": "Emre is one friend. Du fährst loses the dots here: Fahr!"
+        }
+      ],
+      "build": [
+        {
+          "en": "Wait here, please, and be careful! (to a friend)",
+          "tiles": ["Warte", "bitte", "hier", "und", "sei", "vorsichtig!"],
+          "also": [["Warte", "hier", "bitte", "und", "sei", "vorsichtig!"], ["Warte", "hier", "und", "sei", "bitte", "vorsichtig!"]]
+        },
+        {
+          "en": "Please close the door, Mr Klein.",
+          "tiles": ["Machen", "Sie", "bitte", "die Tür", "zu,", "Herr Klein."],
+          "also": [["Machen", "Sie", "die Tür", "bitte", "zu,", "Herr Klein."]]
+        },
+        {
+          "en": "Children, please listen and be quiet!",
+          "tiles": ["Kinder,", "hört", "bitte", "zu", "und", "seid", "ruhig!"],
+          "also": [["Kinder,", "hört", "zu", "und", "seid", "bitte", "ruhig!"]]
+        }
+      ],
+      "grow": [
+        { "text": "Warte!", "translation": "Wait!", "note": "One word. To a friend this is fine if you are in a hurry." },
+        { "text": "Warte mal!", "translation": "Wait a moment!", "note": "Mal makes it lighter." },
+        { "text": "Warte mal, ich komme mit!", "translation": "Wait a moment, I'm coming too!", "note": "Now your friend knows why." },
+        {
+          "text": "Warte mal, ich komme mit! Mach bitte das Licht aus.",
+          "translation": "Wait a moment, I'm coming too! Please switch the light off.",
+          "note": "Ausmachen is \"to switch off\". Anmachen is \"to switch on\"."
+        }
+      ],
+      "mistakes": [
+        { "en": "Be quiet! (to a friend)", "wrong": "Bist ruhig!", "right": "Sei ruhig!", "why": "The verb sein has a form of its own here: sei." },
+        { "en": "Close the door! (to a friend)", "wrong": "Zumach die Tür!", "right": "Mach die Tür zu!", "why": "The verb comes first, and its front part goes to the end." }
+      ],
+      "dialogue": {
+        "scene": "Nele is driving. Ben sits next to her and has a lot of advice.",
+        "lines": [
+          { "who": "Ben", "text": "Fahr langsam! Da ist eine Ampel.", "translation": "Drive slowly! There's a traffic light." },
+          { "who": "Nele", "text": "Ich fahre langsam. Sei bitte ruhig!", "translation": "I am driving slowly. Please be quiet!" },
+          { "who": "Ben", "text": "Pass auf! Die Ampel ist rot!", "translation": "Watch out! The light is red!" },
+          { "who": "Nele", "text": "Ja, ja. Ich warte.", "translation": "Yes, yes. I'm waiting." },
+          { "who": "Ben", "text": "Jetzt ist sie grün. Fahr! Und sei vorsichtig!", "translation": "Now it's green. Go! And be careful!" },
+          { "who": "Nele", "text": "Ben, mach mal die Tür auf.", "translation": "Ben, open the door, will you?" },
+          { "who": "Ben", "text": "Warum?", "translation": "Why?" },
+          { "who": "Nele", "text": "Steig bitte aus und nimm den Bus!", "translation": "Please get out and take the bus!" }
+        ],
+        "check": {
+          "q": "What does Nele want in the end?",
+          "options": ["Ben should drive", "Ben should leave the car", "Ben should close the door"],
+          "answer": 1,
+          "why": "Steig bitte aus means \"please get out\". His advice is too much for her."
+        }
+      },
+      "test": [
+        { "q": "How do you ask your doctor to wait a moment?", "options": ["Warten Sie bitte!", "Warte bitte!", "Wartet bitte!"], "answer": 0, "why": "Your doctor is Sie, so the form ends in -en and Sie stays." },
+        {
+          "q": "Somebody calls: \"Hört zu!\" Who are they talking to?",
+          "options": ["One friend", "A stranger", "Several friends or children"],
+          "answer": 2,
+          "why": "The -t is the ending of ihr. To one friend it would be Hör zu!"
+        }
+      ],
+      "culture": "On signs, German uses the plain verb instead: Bitte nicht rauchen, \"Please don't smoke\". And on doors, you will see two words all the time. Drücken means push, and Ziehen means pull. Mix them up, and the door won't move."
+    },
+    {
+      "slug": "more-and-less",
+      "title": "Bigger, better, more",
+      "goal": "Compare people and things, and say what you prefer.",
+      "description": "Compare things in German: größer als, besser als, genauso alt wie. Learn the -er ending, the dots in älter and jünger, and lieber for what you prefer.",
+      "intro": "Is the train faster than the bus? Is your brother older than you? You can compare everything now, and German uses an ending you know from English. The word for \"than\" is als.",
+      "sentence": {
+        "text": "Meine Schwester ist jünger als ich, aber sie ist größer.",
+        "translation": "My sister is younger than me, but she's taller.",
+        "parts": [
+          { "t": "Meine", "means": "my" },
+          { "t": "Schwester", "means": "sister" },
+          { "t": "ist", "means": "is" },
+          { "t": "jünger", "means": "younger", "note": "Jung with -er, and the u gets dots.", "grammar": true },
+          { "t": "als", "means": "than", "note": "The word for \"than\".", "grammar": true },
+          { "t": "ich,", "means": "I", "note": "German says \"than I\", not \"than me\"." },
+          { "t": "aber", "means": "but" },
+          { "t": "sie", "means": "she" },
+          { "t": "ist", "means": "is" },
+          { "t": "größer.", "means": "taller, bigger", "note": "Groß with -er and dots.", "grammar": true }
+        ]
+      },
+      "words": ["als", "besser", "jung", "hoch", "mehr", "lieber", "stark", "genauso", "interessant"],
+      "grammar": {
+        "title": "-er and als, genauso ... wie",
+        "body": [
+          "Add -er, as in English \"faster\": schnell, schneller. German does this with long words too: interessant, interessanter. There's no \"more interesting\" with mehr. \"Than\" is als: Der Zug ist schneller als der Bus.",
+          "Many short words with a, o or u get dots: alt, älter; groß, größer; jung, jünger; warm, wärmer; stark, stärker.",
+          "A few don't follow the rule: gut, besser; viel, mehr; gern, lieber; hoch, höher. Lieber is how you say what you prefer: Ich trinke lieber Tee als Kaffee.",
+          "If two things are the same, say genauso ... wie, \"just as ... as\": Tim ist genauso alt wie Ben. You may hear größer wie in parts of Germany. In writing, it is größer als."
+        ],
+        "pattern": "-er + als; genauso ... wie",
+        "table": {
+          "head": ["Word", "-er", "What happens"],
+          "rows": [
+            ["schnell", "schneller", "just -er"],
+            ["interessant", "interessanter", "just -er, also with long words"],
+            ["alt", "älter", "-er and dots"],
+            ["groß", "größer", "-er and dots"],
+            ["hoch", "höher", "-er and dots, and no c"],
+            ["gut", "besser", "a new word"],
+            ["viel", "mehr", "a new word"],
+            ["gern", "lieber", "a new word"]
+          ]
+        },
+        "examples": [
+          { "text": "Der Zug ist schneller als der Bus.", "translation": "The train is faster than the bus." },
+          { "text": "Dieses Buch ist interessanter.", "translation": "This book is more interesting." },
+          { "text": "Lukas ist genauso stark wie Emre.", "translation": "Lukas is just as strong as Emre." }
+        ],
+        "tip": "Gut, besser is good, better, and mehr is more. The words are cousins, so let English help you.",
+        "check": {
+          "q": "How do you say \"This film is more interesting\"?",
+          "options": ["Dieser Film ist mehr interessant.", "Dieser Film ist interessanter.", "Dieser Film ist interessant mehr."],
+          "answer": 1,
+          "why": "Every describing word takes -er, however long it is."
+        }
+      },
+      "fill": [
+        { "text": "Berlin ist größer __ Hamburg.", "translation": "Berlin is bigger than Hamburg.", "options": ["als", "dann", "von"], "answer": 0, "why": "\"Than\" is als. Dann looks similar, but it means \"then\"." },
+        { "text": "Mein Bruder ist __ als ich.", "translation": "My brother is younger than me.", "options": ["jung", "jünger", "junger"], "answer": 1, "why": "Jung gets -er and dots on the u." },
+        { "text": "Ich bin genauso müde __ du.", "translation": "I'm just as tired as you.", "options": ["so", "dann", "wie"], "answer": 2, "why": "Genauso goes with wie: \"just as ... as\"." }
+      ],
+      "build": [
+        { "en": "Today it's warmer than yesterday.", "tiles": ["Heute", "ist", "es", "wärmer", "als", "gestern."] },
+        { "en": "The train is faster, but the bus is cheaper.", "tiles": ["Der Zug", "ist schneller,", "aber", "der Bus", "ist", "billiger."] },
+        {
+          "en": "I prefer drinking tea to coffee.",
+          "tiles": ["Ich", "trinke", "lieber", "Tee", "als", "Kaffee."],
+          "also": [["Ich", "trinke", "Tee", "lieber", "als", "Kaffee."]]
+        }
+      ],
+      "grow": [
+        { "text": "Ich bin größer.", "translation": "I'm taller.", "note": "Groß with dots and -er." },
+        { "text": "Ich bin größer als du.", "translation": "I'm taller than you.", "note": "Als brings in the other person." },
+        { "text": "Ich bin größer als du, aber du bist stärker.", "translation": "I'm taller than you, but you're stronger.", "note": "Stark gets dots too." },
+        { "text": "Ich bin größer als du, aber du bist stärker und schneller als ich.", "translation": "I'm taller than you, but you're stronger and faster than me.", "note": "One als is enough for both words." }
+      ],
+      "mistakes": [
+        {
+          "en": "My sister is older than me.",
+          "wrong": "Meine Schwester ist mehr alt als ich.",
+          "right": "Meine Schwester ist älter als ich.",
+          "why": "Mehr is \"more\" of something, such as mehr Geld. To compare, use the ending -er."
+        },
+        { "en": "I'm taller than him.", "wrong": "Ich bin größer als ihn.", "right": "Ich bin größer als er.", "why": "You compare ich with er: \"I am taller than he is\". Both have the same form." }
+      ],
+      "dialogue": {
+        "scene": "Two boys, Tim and Paul, are talking in the playground.",
+        "lines": [
+          { "who": "Tim", "text": "Mein Bruder ist stärker als dein Bruder.", "translation": "My brother is stronger than your brother." },
+          { "who": "Paul", "text": "Aber mein Bruder ist älter. Er ist zwanzig!", "translation": "But my brother is older. He's twenty!" },
+          { "who": "Tim", "text": "Mein Vater hat ein Auto. Es ist schneller als der Zug!", "translation": "My dad has a car. It's faster than the train!" },
+          { "who": "Paul", "text": "Mein Vater hat ein Fahrrad. Das ist besser.", "translation": "My dad has a bike. That's better." },
+          { "who": "Tim", "text": "Warum ist das besser?", "translation": "Why is that better?" },
+          { "who": "Paul", "text": "Es ist billiger und gesünder.", "translation": "It's cheaper and healthier." },
+          { "who": "Tim", "text": "Und mein Hund ist interessanter als du!", "translation": "And my dog is more interesting than you!" },
+          { "who": "Paul", "text": "Ja, und er ist auch leiser als du!", "translation": "Yes, and he's quieter than you too!" }
+        ],
+        "check": { "q": "Why does Paul like the bike better?", "options": ["It's faster than the train", "It's newer than the car", "It's cheaper and healthier"], "answer": 2, "why": "He says: billiger und gesünder." }
+      },
+      "test": [
+        {
+          "q": "Paul is ten and Tim is ten. Which sentence is true?",
+          "options": ["Paul ist älter als Tim.", "Paul ist genauso alt wie Tim.", "Paul ist jünger als Tim."],
+          "answer": 1,
+          "why": "They are the same age: genauso alt wie."
+        },
+        {
+          "q": "What does \"Ich bleibe lieber zu Hause\" mean?",
+          "options": ["I'd rather stay at home", "I have to stay at home", "I love my home"],
+          "answer": 0,
+          "why": "Lieber says what you prefer. It comes from gern."
+        }
+      ],
+      "culture": "If you come too late with an answer or a birthday card, Germans may comfort you with a saying: Besser spät als nie, \"Better late than never\". Word for word, it is the same as in English."
+    },
+    {
+      "slug": "the-most",
+      "title": "The best and the biggest",
+      "goal": "Say who or what is the best, the highest or your favourite.",
+      "description": "Say the best, the highest and the most in German: am besten, der höchste Berg, die meisten Leute. Learn both forms in one table and read a story about pizza.",
+      "intro": "After bigger comes biggest. German has two shapes for it: one after the verb, and one in front of a noun. With them you can win quiz nights and argue about the best pizza in town.",
+      "sentence": {
+        "text": "Die Zugspitze ist der höchste Berg in Deutschland.",
+        "translation": "The Zugspitze is the highest mountain in Germany.",
+        "parts": [
+          { "t": "Die", "means": "the", "note": "Many mountains have \"the\" in their names." },
+          { "t": "Zugspitze", "means": "Zugspitze" },
+          { "t": "ist", "means": "is" },
+          { "t": "der", "means": "the", "note": "Berg is a der word.", "grammar": true },
+          { "t": "höchste", "means": "highest", "note": "Hoch with -ste and dots, like English \"-est\".", "grammar": true },
+          { "t": "Berg", "means": "mountain" },
+          { "t": "in", "means": "in" },
+          { "t": "Deutschland.", "means": "Germany" }
+        ]
+      },
+      "words": ["beste", "der-berg", "am-liebsten", "beruehmt", "meiste", "die-welt", "der-fluss", "langweilig", "schwierig"],
+      "grammar": {
+        "title": "am schnellsten, der schnellste Zug",
+        "body": [
+          "Without a noun, use am and the ending -sten: Der Zug ist am schnellsten. Lena singt am besten. This shape doesn't change.",
+          "Before a noun, use der, die or das and the ending -ste: der schnellste Zug, die schönste Stadt, das größte Haus. If you have, want or see a der word, both get -n: Ich nehme den schnellsten Zug.",
+          "The words that get dots before -er get them here too. After t, d, s and similar sounds there is often an extra -e-, which makes it easier to say: am ältesten, am kältesten.",
+          "Learn these: am besten (gut), am meisten (viel), am höchsten (hoch), am liebsten (gern). Am liebsten is what you like doing most of all. And \"most people\" is die meisten Leute, with die."
+        ],
+        "pattern": "am ...-sten; der / die / das ...-ste + noun",
+        "table": {
+          "head": ["Word", "-er", "No noun", "Before a noun"],
+          "rows": [
+            ["schnell", "schneller", "am schnellsten", "der schnellste Zug"],
+            ["schön", "schöner", "am schönsten", "die schönste Stadt"],
+            ["alt", "älter", "am ältesten", "das älteste Haus"],
+            ["hoch", "höher", "am höchsten", "der höchste Berg"],
+            ["gut", "besser", "am besten", "die beste Pizza"],
+            ["viel", "mehr", "am meisten", "die meisten Leute"]
+          ]
+        },
+        "examples": [
+          { "text": "Am liebsten trinke ich Tee.", "translation": "Most of all I like drinking tea." },
+          { "text": "Das ist der berühmteste Fluss in Deutschland.", "translation": "That's the most famous river in Germany." },
+          { "text": "Die meisten Kinder mögen Eis.", "translation": "Most children like ice cream." }
+        ],
+        "tip": "Three steps: gut, besser, am besten. Good, better, best. Say them in a row and they stick.",
+        "check": {
+          "q": "Lena, Mia and Tim run a race. Lena wins. What do you say?",
+          "options": ["Lena läuft schnellste.", "Lena läuft am schnellsten.", "Lena läuft die schnellsten."],
+          "answer": 1,
+          "why": "There is no noun after it, so it is am and -sten."
+        }
+      },
+      "fill": [
+        {
+          "text": "Das ist die __ Stadt in Deutschland.",
+          "translation": "That's the most beautiful city in Germany.",
+          "options": ["schönste", "schönsten", "schön"],
+          "answer": 0,
+          "why": "After die, for one thing or person, the ending is -ste."
+        },
+        {
+          "text": "__ Leute hier sprechen Englisch.",
+          "translation": "Most people here speak English.",
+          "options": ["Meiste", "Die meiste", "Die meisten"],
+          "answer": 2,
+          "why": "German says \"the most people\": die, and the ending -en for the plural."
+        },
+        {
+          "text": "Ich esse gern Suppe, aber am __ esse ich Pizza.",
+          "translation": "I like soup, but most of all I like eating pizza.",
+          "options": ["lieber", "liebsten", "liebste"],
+          "answer": 1,
+          "why": "Gern, lieber, am liebsten. After am, the ending is -sten."
+        }
+      ],
+      "build": [
+        { "en": "What do you like eating most of all? (to a friend)", "tiles": ["Was", "isst", "du", "am", "liebsten?"] },
+        { "en": "That's the oldest bridge in the city.", "tiles": ["Das", "ist", "die", "älteste", "Brücke", "in der", "Stadt."] },
+        { "en": "German isn't the most difficult language in the world!", "tiles": ["Deutsch", "ist", "nicht", "die", "schwierigste", "Sprache", "auf der Welt!"] }
+      ],
+      "grow": [
+        { "text": "Der Berg ist hoch.", "translation": "The mountain is high.", "note": "No comparison yet." },
+        { "text": "Dieser Berg ist höher.", "translation": "This mountain is higher.", "note": "Two mountains, and the c of hoch is gone." },
+        { "text": "Dieser Berg ist am höchsten.", "translation": "This mountain is the highest.", "note": "Now it beats them all. No noun follows, so am." },
+        { "text": "Das ist der höchste Berg in Deutschland.", "translation": "That's the highest mountain in Germany.", "note": "With a noun after it: der höchste." }
+      ],
+      "mistakes": [
+        { "en": "That's the most beautiful city.", "wrong": "Das ist die meiste schöne Stadt.", "right": "Das ist die schönste Stadt.", "why": "\"Most\" is an ending in German, also for long words." },
+        { "en": "Most people like music.", "wrong": "Meiste Leute mögen Musik.", "right": "Die meisten Leute mögen Musik.", "why": "Meiste needs die in front of it, and -n for the plural." }
+      ],
+      "dialogue": {
+        "scene": "Lena and Jonas are playing a quiz at home.",
+        "lines": [
+          { "who": "Lena", "text": "Was ist der höchste Berg in Deutschland?", "translation": "What's the highest mountain in Germany?" },
+          { "who": "Jonas", "text": "Die Zugspitze! Das ist langweilig, Lena.", "translation": "The Zugspitze! This is boring, Lena." },
+          { "who": "Lena", "text": "Gut. Welcher Fluss ist in Deutschland am längsten?", "translation": "OK. Which river is the longest in Germany?" },
+          { "who": "Jonas", "text": "Der Rhein. Hast du keine schwierige Frage?", "translation": "The Rhine. Don't you have a difficult question?" },
+          { "who": "Lena", "text": "Doch! Wer putzt hier am meisten?", "translation": "Yes, I do! Who does the most cleaning here?" },
+          { "who": "Jonas", "text": "Oh. Das ist die schwierigste Frage!", "translation": "Oh. That's the most difficult question!" },
+          { "who": "Lena", "text": "Nein! Ich putze am meisten, und du schläfst am meisten.", "translation": "No, it isn't! I clean the most, and you sleep the most." }
+        ],
+        "check": { "q": "Who cleans the most?", "options": ["Lena", "Jonas", "Nobody"], "answer": 0, "why": "Lena says: Ich putze am meisten. Jonas is best at sleeping." }
+      },
+      "story": {
+        "title": "The best pizza in Berlin",
+        "lines": [
+          { "text": "Emre und Sofia suchen die beste Pizza in Berlin.", "translation": "Emre and Sofia are looking for the best pizza in Berlin." },
+          { "text": "Am Montag essen sie eine Pizza am Bahnhof. Sie ist teuer und langweilig.", "translation": "On Monday they eat a pizza at the station. It's expensive and boring." },
+          { "text": "Am Dienstag fahren sie mit der U-Bahn in die Stadt.", "translation": "On Tuesday they take the underground into town." },
+          { "text": "Die Pizza da ist berühmt und schmeckt besser. Aber die meisten Leute sind sehr laut.", "translation": "The pizza there is famous and tastes better. But most of the people are very loud." },
+          { "text": "Am Mittwoch regnet es, und Emre kocht.", "translation": "On Wednesday it rains, and Emre cooks." },
+          { "text": "Er macht eine Pizza mit Kartoffeln und Äpfeln.", "translation": "He makes a pizza with potatoes and apples." },
+          { "text": "Sofia sagt: \"Das ist die interessanteste Pizza in Berlin!\"", "translation": "Sofia says: \"That's the most interesting pizza in Berlin!\"" },
+          { "text": "\"Und die beste?\", fragt Emre.", "translation": "\"And the best?\" asks Emre." },
+          { "text": "\"Nein\", sagt Sofia, \"die beste ist am Bahnhof.\"", "translation": "\"No\", says Sofia, \"the best one is at the station.\"" }
+        ],
+        "check": {
+          "q": "What does Sofia think of Emre's pizza?",
+          "options": ["It's the best in Berlin", "It's too expensive", "It's special, but not good"],
+          "answer": 2,
+          "why": "She calls it interesting, and then she would even prefer the boring one from the station."
+        }
+      },
+      "test": [
+        {
+          "q": "Tim is 1.80 m, Ben 1.85 m and Paul 1.90 m. Which sentence is true?",
+          "options": ["Paul ist am größten.", "Ben ist am größten.", "Tim ist größer als Ben."],
+          "answer": 0,
+          "why": "1.90 m is the most, so Paul is am größten."
+        },
+        {
+          "q": "What does \"Am liebsten bleibe ich zu Hause\" mean?",
+          "options": ["I always stay at home", "I have to stay at home", "I like staying at home best"],
+          "answer": 2,
+          "why": "Am liebsten is the top step of gern: what you like most of all."
+        }
+      ],
+      "culture": "The Zugspitze is 2,962 metres high, and you can go up by train or cable car. The neighbouring countries go higher: the Großglockner in Austria has 3,798 metres, and the Dufourspitze in Switzerland 4,634 metres."
+    }
+  ]
+}

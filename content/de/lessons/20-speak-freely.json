@@ -1,0 +1,701 @@
+{
+  "slug": "speak-freely",
+  "title": "Speak freely",
+  "goal": "Sound natural, play with words and tell your own story.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "little-words",
+      "title": "Little words: doch, mal, ja, eben",
+      "goal": "Use the small words that make German sound friendly and natural.",
+      "description": "Sound natural in German with doch, mal, ja, denn, eben, halt, eigentlich and nämlich. See what each little word adds and where it stands. With audio.",
+      "intro": "Listen to two Germans talking, and you'll hear mal, doch, ja and halt all the time. A dictionary doesn't help much, because these words don't add facts. They add a tone: friendly, surprised, curious or \"that's life\".",
+      "sentence": {
+        "text": "Komm doch mal vorbei, wir haben ja Zeit.",
+        "translation": "Why don't you come round some time? We've got time, after all. (to a friend)",
+        "parts": [
+          { "t": "Komm", "means": "come", "note": "From vorbeikommen, \"to come round\". The other half is further on." },
+          { "t": "doch", "means": "why don't you", "note": "It makes the invitation warm.", "grammar": true },
+          { "t": "mal", "means": "some time, just", "note": "It makes the request light. With both words, the order is doch mal.", "grammar": true },
+          { "t": "vorbei,", "means": "round", "note": "The second half of vorbeikommen." },
+          { "t": "wir", "means": "we" },
+          { "t": "haben", "means": "have" },
+          { "t": "ja", "means": "after all, as you know", "note": "Not \"yes\" here. It says: you know this, too.", "grammar": true },
+          { "t": "Zeit.", "means": "time" }
+        ]
+      },
+      "words": ["doch", "mal", "eigentlich", "uebrigens", "eben", "halt", "naemlich", "tja"],
+      "grammar": {
+        "title": "What each little word adds",
+        "body": [
+          "Most of these words stand in the middle of the sentence, after the verb and after short words such as ich, es, mir or dich: Ich habe es dir doch gesagt! Your voice doesn't stress them. Without them, the sentence is still correct, but it often sounds colder.",
+          "Mal makes a request light: Warte mal! Doch makes an invitation warm: Setz dich doch! In a statement, doch reminds somebody of what they should know: Das weißt du doch!",
+          "Ja points to something you both know: Du kennst ihn ja. It can also show surprise: Das ist ja toll! Denn makes a question friendly and curious: Was machst du denn da? This denn only stands in questions.",
+          "Eben and halt say \"that's how it is, we can't change it\": Dann gehen wir halt zu Fuß. Eben can also be \"just now\": Sie war eben noch hier. Nämlich gives the reason: Ich muss nämlich arbeiten. Übrigens (\"by the way\") and tja (\"oh well\") often open a sentence."
+        ],
+        "pattern": "verb + ich, es, dir … + doch / mal / ja / denn / halt + the rest",
+        "table": {
+          "head": ["Word", "What it adds", "Example"],
+          "rows": [
+            ["mal", "just quickly, a light request", "Schau mal!"],
+            ["doch", "a warm invitation", "Komm doch mit!"],
+            ["doch", "you know that!", "Das weißt du doch!"],
+            ["ja", "we both know", "Es ist ja schon spät."],
+            ["ja", "surprise", "Das ist ja teuer!"],
+            ["denn", "I'm curious (questions)", "Wo bist du denn?"],
+            ["eben, halt", "that's how it is", "Das ist halt so."],
+            ["eigentlich", "actually, in fact", "Eigentlich bin ich müde."],
+            ["nämlich", "the reason is", "Ich habe nämlich Hunger."]
+          ]
+        },
+        "examples": [
+          { "text": "Kannst du mir mal helfen?", "translation": "Can you just help me? (to a friend)" },
+          { "text": "Was machst du denn da?", "translation": "What are you doing there? (to a friend, curious)" },
+          { "text": "Übrigens, wie heißt du eigentlich?", "translation": "By the way, what's your name, actually? (informal)" }
+        ],
+        "tip": "Start with mal in requests and denn in questions. You can hardly go wrong with these two, and you'll sound friendlier at once.",
+        "check": {
+          "q": "You want to ask a friend to wait, in a light and friendly way. What do you say?",
+          "options": ["Mal warte!", "Warte mal!", "Warte denn!"],
+          "answer": 1,
+          "why": "Mal comes after the verb. Denn makes questions friendly, not requests."
+        }
+      },
+      "fill": [
+        {
+          "text": "Hallo Emre! Was machst du __ hier?",
+          "translation": "Hi Emre! What are you doing here? (curious)",
+          "options": ["tja", "nämlich", "denn"],
+          "answer": 2,
+          "why": "The little word for friendly, curious questions is denn. Nämlich gives a reason, so it stands in an answer."
+        },
+        {
+          "text": "Ich kann heute nicht kommen. Ich muss __ arbeiten.",
+          "translation": "I can't come today. I have to work, you see.",
+          "options": ["nämlich", "tja", "denn"],
+          "answer": 0,
+          "why": "The second sentence is the reason for the first one. That is what nämlich says."
+        },
+        {
+          "text": "Schau __! Da oben ist ein Vogel!",
+          "translation": "Just look! There's a bird up there! (to a friend)",
+          "options": ["denn", "mal", "nämlich"],
+          "answer": 1,
+          "why": "A short, light request takes mal: Schau mal!"
+        }
+      ],
+      "build": [
+        { "en": "What's your name, actually? (informal)", "tiles": ["Wie", "heißt", "du", "eigentlich?"] },
+        { "en": "I can't come. I have to work, you see.", "tiles": ["Ich kann nicht", "kommen.", "Ich", "muss", "nämlich", "arbeiten."] },
+        { "en": "Come on, show me the photo! (to a friend)", "tiles": ["Zeig", "mir", "doch", "mal", "das Foto!"] }
+      ],
+      "grow": [
+        { "text": "Warte!", "translation": "Wait!", "note": "Correct, but it sounds like an order." },
+        { "text": "Warte mal!", "translation": "Hang on!", "note": "Mal takes the hardness away." },
+        { "text": "Warte doch mal kurz!", "translation": "Do wait a moment!", "note": "Doch and mal together, in this order. Kurz is \"for a short time\"." },
+        { "text": "Warte doch mal kurz, ich bin ja gleich fertig!", "translation": "Do wait a moment, I'm nearly ready!", "note": "Ja says: you can see it for yourself. Gleich is \"in a moment\"." }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm tired. I slept badly, you see.",
+          "wrong": "Ich bin müde. Nämlich habe ich schlecht geschlafen.",
+          "right": "Ich bin müde. Ich habe nämlich schlecht geschlafen.",
+          "why": "When nämlich gives a reason, it can't stand in first place. It comes after the verb."
+        },
+        { "en": "Come here a moment!", "wrong": "Komm mal doch her!", "right": "Komm doch mal her!", "why": "When the two stand together, doch comes before mal." }
+      ],
+      "dialogue": {
+        "scene": "Ben is looking for something in the garden. Aylin is watching him.",
+        "lines": [
+          { "who": "Ben", "text": "Sag mal, wo ist eigentlich mein Fahrrad?", "translation": "Tell me, where's my bike, actually?" },
+          { "who": "Aylin", "text": "Das habe ich verkauft. Das war ja schon so alt.", "translation": "I've sold it. It was so old, after all." },
+          { "who": "Ben", "text": "Verkauft? Das war doch mein Fahrrad!", "translation": "Sold it? But that was my bike!" },
+          { "who": "Aylin", "text": "Tja. Dann musst du halt mal in den Keller gehen.", "translation": "Oh well. Then you'll just have to go down to the cellar." },
+          { "who": "Ben", "text": "In den Keller? Was ist denn da?", "translation": "To the cellar? What's there?" },
+          { "who": "Aylin", "text": "Dein neues Fahrrad. Du hast nämlich heute Geburtstag!", "translation": "Your new bike. It's your birthday today, you see!" }
+        ],
+        "check": {
+          "q": "Why did Aylin sell the old bike?",
+          "options": ["Because Ben has a new one now", "Because she needed the money", "Because Ben never used it"],
+          "answer": 0,
+          "why": "There is a new bike in the cellar, for Ben's birthday."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend says: \"Das ist halt so.\" What do they mean?",
+          "options": ["That's a big surprise.", "Please stop doing that.", "That's how it is, and you can't change it."],
+          "answer": 2,
+          "why": "Halt and eben accept something that can't be changed."
+        },
+        {
+          "q": "You're at a friend's place. Which sentence is a warm invitation?",
+          "options": ["Setz dich doch!", "Du sollst dich setzen!", "Du musst dich setzen!"],
+          "answer": 0,
+          "why": "Doch makes an invitation warm. With sollst and musst, it sounds like an order."
+        }
+      ],
+      "culture": "Halt used to be the word of the south, and eben the word of the north. Today you hear halt all over Germany. If you go to Hamburg or Bremen, you'll also meet Moin, a hello that works at any time of the day."
+    },
+    {
+      "slug": "everyday-replies",
+      "title": "What to say when …",
+      "goal": "React in the right way to good news, bad news, thanks and apologies.",
+      "description": "Learn German replies for every day: So ein Pech!, Das macht nichts!, Gern geschehen!, Viel Erfolg! and more. See which one fits which situation. With audio.",
+      "intro": "Somebody says thank you, somebody has missed the train, somebody has an exam tomorrow. You have two seconds to answer. Nobody builds a new sentence then. People take a ready one, and here are eight of the best.",
+      "sentence": {
+        "text": "So ein Pech, aber mach dir nichts draus!",
+        "translation": "What bad luck, but don't let it bother you! (to a friend)",
+        "parts": [
+          { "t": "So ein", "means": "what, such a", "note": "So ein + noun reacts to news. With die words it is so eine.", "grammar": true },
+          { "t": "Pech,", "means": "bad luck" },
+          { "t": "aber", "means": "but" },
+          { "t": "mach", "means": "make", "note": "The form for du. With Sie it is machen Sie.", "grammar": true },
+          { "t": "dir", "means": "yourself", "note": "With Sie it is sich.", "grammar": true },
+          { "t": "nichts", "means": "nothing" },
+          { "t": "draus!", "means": "of it", "note": "Short for daraus." }
+        ]
+      },
+      "words": ["so-ein-pech", "gern-geschehen", "viel-erfolg", "alles-klar", "das-gibts-doch-nicht", "mach-dir-nichts-draus", "das-macht-nichts", "kein-problem"],
+      "grammar": {
+        "title": "Which reply fits what",
+        "body": [
+          "When somebody thanks you, say Gern geschehen! or simply Bitte! When somebody says sorry, say Das macht nichts! Kein Problem! works for both.",
+          "For bad news, So ein Pech! shows that you feel with the other person. Mach dir nichts draus! cheers them up when something small went wrong. For something really sad, both are too light. Then say Das tut mir sehr leid. When you can hardly believe it, say Das gibt's doch nicht!, for good news and bad.",
+          "Wishes are short: viel + noun, without a verb. Viel Erfolg! is for exams and work, Viel Glück! for anything that needs some luck, Viel Spaß! for something nice. Viel has no ending in these wishes. Other words before the noun do: with der words it is -en, because you wish somebody something: Schönen Abend!",
+          "Most replies stay the same for du and Sie. But Mach dir nichts draus! becomes Machen Sie sich nichts draus!"
+        ],
+        "pattern": "So ein + noun! / Viel + noun! / Mach dir, Machen Sie sich nichts draus!",
+        "table": {
+          "head": ["Somebody says", "You say"],
+          "rows": [
+            ["Vielen Dank für die Hilfe!", "Gern geschehen!"],
+            ["Entschuldigung, ich bin zu spät.", "Das macht nichts!"],
+            ["Ich habe den Zug verpasst.", "So ein Pech!"],
+            ["Wir haben leider verloren.", "Mach dir nichts draus!"],
+            ["Morgen habe ich eine Prüfung.", "Viel Erfolg!"],
+            ["Wir treffen uns um acht.", "Alles klar!"],
+            ["Ich habe eine Million gewonnen!", "Das gibt's doch nicht!"]
+          ]
+        },
+        "examples": [
+          { "text": "Machen Sie sich nichts draus!", "translation": "Don't let it bother you! (polite)" },
+          { "text": "Viel Erfolg bei der Prüfung!", "translation": "Good luck in the exam!" },
+          { "text": "Du bist auch hier? Das gibt's doch nicht!", "translation": "You're here too? I can't believe it! (to a friend)" }
+        ],
+        "tip": "Listen for the key word. After danke, think gern. After Entschuldigung, think nichts.",
+        "check": {
+          "q": "A colleague says: \"Entschuldigung, ich habe deinen Stift genommen.\" What fits?",
+          "options": ["Gern geschehen!", "Viel Erfolg!", "Das macht nichts!"],
+          "answer": 2,
+          "why": "Your colleague is apologising, so you say that it doesn't matter. Gern geschehen! answers a thank you."
+        }
+      },
+      "fill": [
+        {
+          "text": "Morgen ist deine Prüfung? Viel __!",
+          "translation": "Your exam is tomorrow? Good luck!",
+          "options": ["Pech", "Erfolg", "Problem"],
+          "answer": 1,
+          "why": "For an exam, you wish somebody Erfolg, \"success\"."
+        },
+        {
+          "text": "Machen Sie __ nichts draus, Frau Klein!",
+          "translation": "Don't let it bother you, Ms Klein!",
+          "options": ["dir", "Ihnen", "sich"],
+          "answer": 2,
+          "why": "The partner of Sie is sich here: Machen Sie sich nichts draus!"
+        },
+        {
+          "text": "Vielen Dank für Ihre Hilfe! __ geschehen!",
+          "translation": "Thank you very much for your help! You're welcome!",
+          "options": ["Gern", "Viel", "Gut"],
+          "answer": 0,
+          "why": "The fixed reply is Gern geschehen: you did it gladly."
+        }
+      ],
+      "build": [
+        {
+          "en": "What bad luck! The concert is cancelled.",
+          "tiles": ["So", "ein Pech!", "Das Konzert", "fällt", "aus."],
+          "also": [["Das Konzert", "fällt", "aus.", "So", "ein Pech!"]]
+        },
+        { "en": "Don't let it bother you, it was only a game. (to a friend)", "tiles": ["Mach", "dir", "nichts", "draus,", "das war", "nur", "ein Spiel."] },
+        { "en": "I can't believe it, you've won! (to a friend)", "tiles": ["Das", "gibt's", "doch nicht,", "du", "hast", "gewonnen!"] }
+      ],
+      "grow": [
+        { "text": "Viel Erfolg!", "translation": "Good luck!", "note": "Two words are enough." },
+        { "text": "Viel Erfolg bei der Prüfung!", "translation": "Good luck in the exam!", "note": "Bei says what the wish is for." },
+        { "text": "Viel Erfolg bei der Prüfung, und ruf mich danach an!", "translation": "Good luck in the exam, and call me afterwards!", "note": "Now it's personal. Anrufen comes in two parts." },
+        {
+          "text": "Viel Erfolg bei der Prüfung, und ruf mich danach an, dann feiern wir zusammen!",
+          "translation": "Good luck in the exam, and call me afterwards, then we'll celebrate together!",
+          "note": "Dann puts the verb before wir."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "Thank you! You're welcome!",
+          "wrong": "Danke! Du bist willkommen!",
+          "right": "Danke! Gern geschehen!",
+          "why": "Du bist willkommen tells a guest that you're happy to have them. It isn't an answer to thank you."
+        },
+        { "en": "Good luck!", "wrong": "Gutes Glück!", "right": "Viel Glück!", "why": "German wishes \"much luck\", not good luck. In the same way: Viel Erfolg! Viel Spaß!" }
+      ],
+      "dialogue": {
+        "scene": "Jonas calls Lena from a taxi.",
+        "lines": [
+          { "who": "Jonas", "text": "Lena, ich habe verschlafen, und der Bus ist weg!", "translation": "Lena, I've overslept, and the bus is gone!" },
+          { "who": "Lena", "text": "So ein Pech! Und heute ist deine Prüfung!", "translation": "What bad luck! And today is your exam!" },
+          { "who": "Jonas", "text": "Ich sitze schon im Taxi. Das kostet sicher vierzig Euro.", "translation": "I'm already in a taxi. It'll surely cost forty euros." },
+          { "who": "Lena", "text": "Mach dir nichts draus. Die Prüfung ist wichtiger.", "translation": "Don't let it bother you. The exam is more important." },
+          { "who": "Jonas", "text": "Moment, eine Nachricht. \"Viel Erfolg morgen!\" Morgen?", "translation": "Hold on, a message. \"Good luck tomorrow!\" Tomorrow?" },
+          { "who": "Lena", "text": "Das gibt's doch nicht! Dann komm zum Frühstück!", "translation": "I can't believe it! Then come for breakfast!" },
+          { "who": "Jonas", "text": "Alles klar. In zehn Minuten bin ich da.", "translation": "All right. I'll be there in ten minutes." }
+        ],
+        "check": { "q": "What does Jonas find out?", "options": ["The exam is cancelled", "The exam is tomorrow", "Lena has an exam too"], "answer": 1, "why": "The message says Viel Erfolg morgen!, so he is a day early." }
+      },
+      "test": [
+        {
+          "q": "Which reply fits both a thank you and an apology?",
+          "options": ["Kein Problem!", "Gern geschehen!", "So ein Pech!"],
+          "answer": 0,
+          "why": "Kein Problem! works for both. Gern geschehen! only answers a thank you."
+        },
+        {
+          "q": "A friend tells you: \"Es regnet, und mein Regenschirm ist kaputt.\" How do you react?",
+          "options": ["Viel Erfolg!", "Gern geschehen!", "So ein Pech!", "Viel Spaß!"],
+          "answer": 2,
+          "why": "It's a small piece of bad news, so So ein Pech! is right."
+        }
+      ],
+      "culture": "Don't wish a German a happy birthday before the day has come. Many people believe that it brings bad luck. That's why friends like to celebrate into the birthday together and wait until midnight to say Alles Gute zum Geburtstag!"
+    },
+    {
+      "slug": "long-words",
+      "title": "Long words are short words in a row",
+      "goal": "Take long German words apart and find out what they mean.",
+      "description": "German long words are easy once you know the trick: read them from the end. Learn how Krankenhaus and Kühlschrank are built, with a table, a dialogue and audio.",
+      "intro": "German is famous for its long words. They look frightening, but they are only short words standing close together, and you know many of the pieces already. The trick is to start at the end.",
+      "sentence": {
+        "text": "Meine Krankenversicherung bezahlt das Krankenhaus.",
+        "translation": "My health insurance pays for the hospital.",
+        "parts": [
+          { "t": "Meine", "means": "my", "note": "With -e, because Versicherung is a die word.", "grammar": true },
+          { "t": "Krankenversicherung", "means": "health insurance", "note": "Kranke (ill people) + n + Versicherung (insurance). The last part decides: die.", "grammar": true },
+          { "t": "bezahlt", "means": "pays for" },
+          { "t": "das", "means": "the", "note": "It is das Haus, so it is das Krankenhaus.", "grammar": true },
+          { "t": "Krankenhaus.", "means": "hospital", "note": "Kranke + n + Haus: a house for ill people.", "grammar": true }
+        ]
+      },
+      "words": ["der-kuehlschrank", "der-handschuh", "das-krankenhaus", "der-fuehrerschein", "die-krankenversicherung", "der-feierabend", "das-lieblingsessen", "der-geburtsort"],
+      "grammar": {
+        "title": "Read long words from the end",
+        "body": [
+          "The last part says what the thing is. It also decides between der, die and das and makes the plural. The parts before it only describe it: ein Kühlschrank is a Schrank that keeps things cool (kühl). So it is der Schrank, der Kühlschrank, die Kühlschränke.",
+          "Between the parts, there is often a small -s- or -n-: Geburtsort, Krankenhaus. It has no meaning, it just joins the parts. You learn it with the word. After -ung, -heit and -keit, it is an -s-: die Wohnungstür.",
+          "Say the first part louder than the rest: KÜHLschrank, HANDschuh.",
+          "Small endings help you, too. Words in -ung, -heit and -keit are die words: die Wohnung, die Krankheit. Words in -chen are das words, and the thing is usually small: das Kätzchen. And un- at the start means \"not\": unmöglich."
+        ],
+        "pattern": "describing part (+ s / n) + main part = one word",
+        "table": {
+          "head": ["Word", "Its parts", "Word for word"],
+          "rows": [
+            ["der Handschuh", "Hand + Schuh", "hand shoe"],
+            ["der Kühlschrank", "kühl + Schrank", "cool cupboard"],
+            ["der Führerschein", "Führer + Schein", "driver's paper"],
+            ["der Feierabend", "Feier + Abend", "celebration evening"],
+            ["der Geburtsort", "Geburt + s + Ort", "birth place"],
+            ["das Lieblingsessen", "Liebling + s + Essen", "darling food"],
+            ["das Krankenhaus", "Kranke + n + Haus", "house for the ill"],
+            ["die Krankenversicherung", "Kranke + n + Versicherung", "insurance for the ill"]
+          ]
+        },
+        "examples": [
+          { "text": "Wann hast du heute Feierabend?", "translation": "When do you finish work today? (to a friend)" },
+          { "text": "Mein Lieblingsessen ist Kartoffelsuppe.", "translation": "My favourite food is potato soup." },
+          { "text": "Ihr Geburtsort steht im Ausweis.", "translation": "Your place of birth is on your ID card. (polite)" }
+        ],
+        "tip": "The engine of a long German word is at the back. It pulls der, die or das.",
+        "check": {
+          "q": "It is die Stadt and der Plan. What is a city map?",
+          "options": ["die Stadtplan", "der Stadtplan", "der Planstadt"],
+          "answer": 1,
+          "why": "The main part comes last. It is a Plan, so the word is der Stadtplan."
+        }
+      },
+      "fill": [
+        { "text": "Wo ist __ Autoschlüssel?", "translation": "Where is the car key?", "options": ["das", "die", "der"], "answer": 2, "why": "It is das Auto, but the last part decides: der Schlüssel." },
+        {
+          "text": "Mein __ ist Pizza.",
+          "translation": "My favourite food is pizza.",
+          "options": ["Lieblingsessen", "Essenliebling", "Lieblingsesse"],
+          "answer": 0,
+          "why": "The main part, Essen, comes last. Favourite things are built with Lieblings- in front."
+        },
+        {
+          "text": "Hast du meine __ gesehen? Mir ist kalt.",
+          "translation": "Have you seen my gloves? I'm cold.",
+          "options": ["Handschuh", "Handschuhe", "Händeschuh"],
+          "answer": 1,
+          "why": "Only the last part changes in the plural: der Schuh, die Schuhe."
+        }
+      ],
+      "build": [
+        {
+          "en": "I found my gloves in the fridge.",
+          "tiles": ["Ich", "habe", "meine Handschuhe", "im Kühlschrank", "gefunden."],
+          "also": [["Ich", "habe", "im Kühlschrank", "meine Handschuhe", "gefunden."]]
+        },
+        { "en": "After work, we're going swimming.", "tiles": ["Nach", "Feierabend", "gehen", "wir", "schwimmen."] },
+        { "en": "You're not allowed to drive without a driving licence. (to a friend)", "tiles": ["Ohne", "Führerschein", "darfst", "du", "nicht", "fahren."] }
+      ],
+      "grow": [
+        { "text": "Das ist ein Schuh.", "translation": "That's a shoe.", "note": "The main part." },
+        { "text": "Das ist ein Handschuh.", "translation": "That's a glove.", "note": "With Hand in front, the shoe is for your hand. It is still a der word." },
+        { "text": "Das ist ein Kinderhandschuh.", "translation": "That's a child's glove.", "note": "One more part goes in front. The word gets longer, but the rule stays the same." },
+        { "text": "Das ist kein Kinderhandschuh, das ist mein Lieblingshandschuh!", "translation": "That's not a child's glove, that's my favourite glove!", "note": "You can put Lieblings- in front of nearly any noun." }
+      ],
+      "mistakes": [
+        { "en": "Where is the hospital?", "wrong": "Wo ist das kranke Haus?", "right": "Wo ist das Krankenhaus?", "why": "Das kranke Haus would be a house that feels ill. The hospital is one word." },
+        { "en": "My car key is gone.", "wrong": "Mein Auto Schlüssel ist weg.", "right": "Mein Autoschlüssel ist weg.", "why": "English leaves a gap, German writes one word." }
+      ],
+      "dialogue": {
+        "scene": "Sofia is learning German. Paul is helping her.",
+        "lines": [
+          { "who": "Sofia", "text": "Ein Handschuh ist also ein Schuh für die Hand?", "translation": "So a Handschuh is a shoe for your hand?" },
+          { "who": "Paul", "text": "Genau! Und was ist ein Regenmantel?", "translation": "Exactly! And what is a Regenmantel?" },
+          { "who": "Sofia", "text": "Ein Mantel gegen Regen. Das ist ja leicht!", "translation": "A coat against rain. That's easy!" },
+          { "who": "Paul", "text": "Gut. Und was bedeutet Feierabend?", "translation": "Good. And what does Feierabend mean?" },
+          { "who": "Sofia", "text": "Das ist ein Abend, an dem man feiert.", "translation": "That's an evening when people celebrate." },
+          { "who": "Paul", "text": "Nicht ganz. Das ist die Zeit nach der Arbeit. Meistens liegt man auf dem Sofa.", "translation": "Not quite. It's the time after work. Mostly you lie on the sofa." },
+          { "who": "Sofia", "text": "Das ist mein neues Lieblingswort!", "translation": "That's my new favourite word!" }
+        ],
+        "check": {
+          "q": "What is Feierabend, according to Paul?",
+          "options": ["The time after work", "A big party in the evening", "A day without work"],
+          "answer": 0,
+          "why": "Paul explains: die Zeit nach der Arbeit. No party is needed."
+        }
+      },
+      "test": [
+        {
+          "q": "Milch + Kaffee = Milchkaffee. What is it?",
+          "options": ["Milk that tastes of coffee", "A cup for milk", "Coffee with milk"],
+          "answer": 2,
+          "why": "The last part says what it is: Kaffee. Milch only describes it."
+        },
+        {
+          "q": "Which three words are all die words?",
+          "options": ["Mädchen, Brötchen, Kätzchen", "Wohnung, Krankheit, Möglichkeit", "Krankenhaus, Rathaus, Kaufhaus"],
+          "answer": 1,
+          "why": "Words in -ung, -heit and -keit are die words. Words in -chen and words with Haus at the end are das words."
+        }
+      ],
+      "culture": "A law about beef labels was once known as Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz. It has 63 letters. The state of Mecklenburg-Vorpommern dropped the law in 2013. The last part is Gesetz, so you know at once: das, and it's a law."
+    },
+    {
+      "slug": "say-it-with-a-picture",
+      "title": "Sayings with a picture",
+      "goal": "Understand and use eight German sayings.",
+      "description": "Learn eight German sayings with their pictures: die Daumen drücken, nur Bahnhof verstehen, Schwein haben and more, and what to do with them. With audio.",
+      "intro": "In German, you don't cross your fingers, you press your thumbs. If you don't understand a thing, you understand only \"train station\". Such pictures are fun, and people will smile when you use them.",
+      "sentence": {
+        "text": "Ich drücke dir für morgen die Daumen.",
+        "translation": "I'll keep my fingers crossed for you for tomorrow. (to a friend)",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "drücke", "means": "press", "note": "From drücken. The verb is the only part of the picture that changes.", "grammar": true },
+          { "t": "dir", "means": "for you", "note": "The person stands in the dative: dir, Ihnen, euch.", "grammar": true },
+          { "t": "für", "means": "for" },
+          { "t": "morgen", "means": "tomorrow" },
+          { "t": "die", "means": "the", "note": "Die, not meine. The picture is fixed.", "grammar": true },
+          { "t": "Daumen.", "means": "thumbs", "note": "Der Daumen is the same in the plural: die Daumen.", "grammar": true }
+        ]
+      },
+      "words": ["schwein-haben", "die-nase-voll-haben", "ins-wasser-fallen", "die-daumen-druecken", "nur-bahnhof-verstehen", "tomaten-auf-den-augen-haben", "abwarten-und-tee-trinken", "ende-gut-alles-gut"],
+      "grammar": {
+        "title": "The picture stays, the verb changes",
+        "body": [
+          "In a saying, the picture is fixed. You can't swap die Daumen for die Finger. Only the verb follows the person and the time: Ich verstehe nur Bahnhof. Wir haben nur Bahnhof verstanden.",
+          "Some sayings have an open place. Somebody: Ich drücke dir die Daumen. Something: Ich habe die Nase voll von dem Lärm.",
+          "Two sayings never change at all: Abwarten und Tee trinken! and Ende gut, alles gut.",
+          "Don't translate English sayings word by word. If you say \"Es regnet Katzen und Hunde\", people will look up at the sky. And keep the sayings of this lesson for friends and colleagues. In a formal letter, choose plain words."
+        ],
+        "pattern": "verb in the right form + fixed picture",
+        "table": {
+          "head": ["Saying", "Word for word", "What it means"],
+          "rows": [
+            ["die Daumen drücken", "press the thumbs", "keep your fingers crossed"],
+            ["nur Bahnhof verstehen", "understand only train station", "not understand a thing"],
+            ["Tomaten auf den Augen haben", "have tomatoes on your eyes", "not see what is obvious"],
+            ["Schwein haben", "have pig", "be very lucky"],
+            ["ins Wasser fallen", "fall into the water", "not take place"],
+            ["die Nase voll haben", "have your nose full", "be fed up"],
+            ["Abwarten und Tee trinken!", "Wait and drink tea!", "Let's wait and see!"],
+            ["Ende gut, alles gut.", "End good, all good.", "All's well that ends well."]
+          ]
+        },
+        "examples": [
+          { "text": "Da hast du aber Schwein gehabt!", "translation": "You really were lucky there! (to a friend)" },
+          { "text": "Das Straßenfest ist leider ins Wasser gefallen.", "translation": "Unfortunately, the street party didn't take place." },
+          { "text": "Ich habe die Nase voll von diesem Wetter.", "translation": "I'm fed up with this weather." }
+        ],
+        "tip": "Draw the picture in your head: two tomatoes where the eyes should be. Pictures stay longer than words.",
+        "check": {
+          "q": "Which sentence says that you didn't understand anything?",
+          "options": ["Ich habe die Nase voll.", "Ich habe Schwein gehabt.", "Ich habe nur Bahnhof verstanden."],
+          "answer": 2,
+          "why": "Nur Bahnhof verstehen is \"not understand a thing\". Die Nase voll haben is being fed up, and Schwein haben is being lucky."
+        }
+      },
+      "fill": [
+        {
+          "text": "Morgen ist meine Prüfung. Drück mir bitte die __!",
+          "translation": "My exam is tomorrow. Please keep your fingers crossed for me!",
+          "options": ["Daumen", "Finger", "Hände"],
+          "answer": 0,
+          "why": "The picture is fixed: Germans press the thumbs, die Daumen."
+        },
+        {
+          "text": "Der Sänger ist krank. Das Konzert fällt ins __.",
+          "translation": "The singer is ill. The concert is off.",
+          "options": ["Meer", "Wasser", "Glas"],
+          "answer": 1,
+          "why": "The saying uses Wasser, although nobody gets wet."
+        },
+        {
+          "text": "Das Handy liegt vor dir! Hast du __ auf den Augen?",
+          "translation": "The phone is right in front of you! Can't you see it?",
+          "options": ["Kartoffeln", "Zwiebeln", "Tomaten"],
+          "answer": 2,
+          "why": "In German, it is tomatoes that stop you from seeing."
+        }
+      ],
+      "build": [
+        { "en": "I'm fed up with this noise. (with a nose)", "tiles": ["Ich", "habe", "die Nase", "voll", "von", "diesem Lärm."] },
+        { "en": "We were lucky, the train was late. (with a pig)", "tiles": ["Wir haben", "Schwein", "gehabt,", "der Zug", "hatte", "Verspätung."] },
+        { "en": "He didn't understand a thing. (with a train station)", "tiles": ["Er", "hat", "nur", "Bahnhof", "verstanden."] }
+      ],
+      "grow": [
+        { "text": "Unsere Party fiel ins Wasser.", "translation": "Our party didn't take place.", "note": "The saying in the written past: fallen, fiel." },
+        { "text": "Unsere Party fiel gestern ins Wasser.", "translation": "Our party didn't take place yesterday.", "note": "The time stands between the verb and the picture." },
+        { "text": "Unsere Party fiel gestern ins Wasser, weil alle krank waren.", "translation": "Our party didn't take place yesterday because everybody was ill.", "note": "The reason comes with weil." },
+        {
+          "text": "Unsere Party fiel gestern ins Wasser, weil alle krank waren, und ich habe die Nase voll.",
+          "translation": "Our party didn't take place yesterday because everybody was ill, and I'm fed up.",
+          "note": "A second picture says how you feel about it."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I'll keep my fingers crossed for you.",
+          "wrong": "Ich kreuze die Finger für dich.",
+          "right": "Ich drücke dir die Daumen.",
+          "why": "The English picture doesn't work in German. German uses the thumbs, and the person is dir."
+        },
+        { "en": "I was lucky!", "wrong": "Ich habe ein Schwein gehabt!", "right": "Ich habe Schwein gehabt!", "why": "Without ein, it is the saying. With ein, you're telling people that you once owned a pig." }
+      ],
+      "dialogue": {
+        "scene": "Lukas calls Nele. He is in a bad mood.",
+        "lines": [
+          { "who": "Lukas", "text": "Nele, ich habe die Nase voll! Mein Handy ist weg.", "translation": "Nele, I'm fed up! My phone is gone." },
+          { "who": "Nele", "text": "Dein Handy? Sag mal, hast du Tomaten auf den Augen?", "translation": "Your phone? Tell me, can't you see what's in front of you?" },
+          { "who": "Lukas", "text": "Warum? Ich verstehe nur Bahnhof.", "translation": "Why? I don't understand a thing." },
+          { "who": "Nele", "text": "Womit telefonierst du denn gerade?", "translation": "Well, what are you calling me with?" },
+          { "who": "Lukas", "text": "Mit … Oh.", "translation": "With … Oh." },
+          { "who": "Nele", "text": "Da hast du ja noch mal Schwein gehabt.", "translation": "You got lucky once again, then." },
+          { "who": "Lukas", "text": "Ende gut, alles gut!", "translation": "All's well that ends well!" }
+        ],
+        "check": { "q": "Where is Lukas's phone?", "options": ["At the station", "In his hand", "At Nele's place"], "answer": 1, "why": "He is using it to talk to Nele. Bahnhof is only part of the saying." }
+      },
+      "test": [
+        {
+          "q": "A friend is nervous because there is no answer to their letter yet. What do you say?",
+          "options": ["Ende gut, alles gut!", "Schwein gehabt!", "Abwarten und Tee trinken!"],
+          "answer": 2,
+          "why": "It means \"Let's wait and see\". The other two only fit when everything has turned out well."
+        },
+        {
+          "q": "\"Unsere Reise ist ins Wasser gefallen.\" What happened?",
+          "options": ["They didn't travel.", "They travelled by boat.", "They had bad weather on their trip."],
+          "answer": 0,
+          "why": "Ins Wasser fallen says that a plan came to nothing."
+        }
+      ],
+      "culture": "In Germany, a pig brings luck. Around New Year, people give each other little pigs made of marzipan or chocolate. The bakeries and supermarkets are full of them, next to other lucky things such as four-leaf clovers and chimney sweeps."
+    },
+    {
+      "slug": "tell-your-story",
+      "title": "Tell your own story",
+      "goal": "Tell a story from your life, with everything you have learned.",
+      "description": "Put all the German tenses into one story: how it was, what happened, what had happened before and what comes next. The last lesson, with a story and audio.",
+      "intro": "This is lesson 100. There is no new grammar today. You take everything you have and tell a story: where you were, what happened, how it felt and what you want to do next. You have all the pieces already.",
+      "sentence": {
+        "text": "Bevor ich nach Berlin kam, hatte ich noch nie allein gewohnt.",
+        "translation": "Before I came to Berlin, I had never lived alone.",
+        "parts": [
+          { "t": "Bevor", "means": "before", "note": "It sends the verb to the end." },
+          { "t": "ich", "means": "I" },
+          { "t": "nach", "means": "to" },
+          { "t": "Berlin", "means": "Berlin" },
+          { "t": "kam,", "means": "came", "note": "Written past: this is the moment you are telling about.", "grammar": true },
+          { "t": "hatte", "means": "had", "note": "With gewohnt, it goes one step further back.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "noch nie", "means": "never yet", "note": "One idea in two words." },
+          { "t": "allein", "means": "alone" },
+          { "t": "gewohnt.", "means": "lived", "note": "The ge-form of wohnen.", "grammar": true }
+        ]
+      },
+      "words": ["das-leben", "stolz", "der-abschied", "die-erfahrung", "das-abenteuer", "der-moment", "dankbar", "die-erinnerung", "mutig"],
+      "grammar": {
+        "title": "All the times in one story",
+        "body": [
+          "Paint the picture first: how was it? Use war, hatte, konnte, wollte. Ich war zwanzig, ich hatte wenig Geld, und ich wollte die Welt sehen.",
+          "Then say what happened, step by step. When you talk, use habe or bin + ge-form: Dann habe ich Mia getroffen. When you write, you can use the written past: Dann traf ich Mia. War, hatte and konnte fit both.",
+          "If something was earlier, go one step back with hatte or war + ge-form: Sie hatte dort schon ein Jahr gewohnt.",
+          "At the end, come back to today and look ahead: Heute sind wir Freunde. Im Sommer werden wir zusammen reisen. Hold it all together with zuerst, dann, plötzlich, deshalb, obwohl, am Ende."
+        ],
+        "pattern": "how it was + what happened + what was before + today and tomorrow",
+        "table": {
+          "head": ["Part of the story", "Form", "Example"],
+          "rows": [
+            ["How it was", "war, hatte, konnte", "Ich war jung und hatte keine Angst."],
+            ["What happened (you talk)", "habe / bin + ge-form", "Dann habe ich Tim getroffen."],
+            ["What happened (you write)", "written past", "Dann traf ich Tim."],
+            ["What was before", "hatte / war + ge-form", "Er war gerade angekommen."],
+            ["Today", "present", "Heute sind wir Freunde."],
+            ["What comes next", "werden, or the present", "Wir werden zusammen reisen."]
+          ]
+        },
+        "examples": [
+          { "text": "Das war der schönste Moment in meinem Leben.", "translation": "That was the best moment of my life." },
+          { "text": "Der Abschied war schwer, aber ich habe viele schöne Erinnerungen.", "translation": "The goodbye was hard, but I have many lovely memories." },
+          { "text": "Ich bin stolz auf dich.", "translation": "I'm proud of you. (to a friend)" }
+        ],
+        "tip": "First the picture, then the action. Ask yourself: How was it? What happened then?",
+        "check": {
+          "q": "You're telling a friend a story. Which sentence says what happened next?",
+          "options": ["Es war ein warmer Abend.", "Dann hat plötzlich jemand gerufen.", "Ich hatte vorher viel gearbeitet."],
+          "answer": 1,
+          "why": "Dann + hat gerufen takes the story one step on. The first sentence paints the picture, and the last one goes back in time."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ich war müde, weil ich schlecht geschlafen __.",
+          "translation": "I was tired because I had slept badly.",
+          "options": ["war", "hatte", "wurde"],
+          "answer": 1,
+          "why": "The bad night was before the tired day, so you go one step back. Schlafen takes haben: hatte."
+        },
+        {
+          "text": "Früher hatte ich viel Angst. Heute __ ich mutiger.",
+          "translation": "I used to be very afraid. Today I'm braver.",
+          "options": ["bin", "habe", "hatte"],
+          "answer": 0,
+          "why": "Heute brings the story back to the present, and mutig goes with sein: bin."
+        },
+        {
+          "text": "Meine Eltern sind sehr stolz __ meine Schwester.",
+          "translation": "My parents are very proud of my sister.",
+          "options": ["von", "für", "auf"],
+          "answer": 2,
+          "why": "Stolz goes with auf. English says \"proud of\"."
+        }
+      ],
+      "build": [
+        {
+          "en": "I'll never forget this moment.",
+          "tiles": ["Ich", "werde", "diesen Moment", "nie", "vergessen."],
+          "also": [["Ich", "werde", "nie", "diesen Moment", "vergessen."]]
+        },
+        { "en": "I'm grateful for this experience.", "tiles": ["Ich", "bin", "dankbar", "für", "diese", "Erfahrung."] },
+        { "en": "When we said goodbye, everybody cried.", "tiles": ["Als wir", "uns", "verabschiedeten,", "weinten", "alle."] }
+      ],
+      "grow": [
+        { "text": "Ich war allein.", "translation": "I was alone.", "note": "How it was." },
+        { "text": "Ich war allein und hatte ein bisschen Angst.", "translation": "I was alone and a little afraid.", "note": "The picture gets clearer." },
+        {
+          "text": "Ich war allein und hatte ein bisschen Angst, aber dann habe ich Mia getroffen.",
+          "translation": "I was alone and a little afraid, but then I met Mia.",
+          "note": "Now something happens: dann + habe getroffen."
+        },
+        {
+          "text": "Ich war allein und hatte ein bisschen Angst, aber dann habe ich Mia getroffen, und heute ist sie meine beste Freundin.",
+          "translation": "I was alone and a little afraid, but then I met Mia, and today she's my best friend.",
+          "note": "Heute ends the story in the present."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm proud of you.", "wrong": "Ich bin stolz von dir.", "right": "Ich bin stolz auf dich.", "why": "The partner of stolz is auf, and then you need dich, not dir." },
+        {
+          "en": "Then I met Tim.",
+          "wrong": "Dann ich habe Tim getroffen.",
+          "right": "Dann habe ich Tim getroffen.",
+          "why": "Dann takes the first place, so the verb comes next. In a story, you need this in nearly every sentence."
+        }
+      ],
+      "dialogue": {
+        "scene": "Mia is looking at old photos with her grandmother.",
+        "lines": [
+          { "who": "Mia", "text": "Oma, was war das größte Abenteuer in deinem Leben?", "translation": "Grandma, what was the biggest adventure of your life?" },
+          { "who": "Grandma", "text": "Mit zwanzig bin ich allein nach Wien gegangen.", "translation": "When I was twenty, I went to Vienna on my own." },
+          { "who": "Mia", "text": "Das war mutig! Warst du vorher schon einmal dort gewesen?", "translation": "That was brave! Had you ever been there before?" },
+          {
+            "who": "Grandma",
+            "text": "Nein, noch nie. Am zweiten Tag habe ich mich verlaufen und einen jungen Mann nach dem Weg gefragt.",
+            "translation": "No, never. On the second day, I got lost and asked a young man the way."
+          },
+          { "who": "Mia", "text": "Und er hat dir geholfen?", "translation": "And he helped you?" },
+          { "who": "Grandma", "text": "Nein, er hatte sich auch verlaufen. Es war dein Opa.", "translation": "No, he was lost too. It was your grandpa." }
+        ],
+        "check": {
+          "q": "How did Grandma meet Grandpa?",
+          "options": ["They both got lost in Vienna", "He showed her the way", "They were on the same train"],
+          "answer": 0,
+          "why": "She asked him the way, but er hatte sich auch verlaufen."
+        }
+      },
+      "story": {
+        "title": "Lesson 100",
+        "lines": [
+          { "text": "Vor einem Jahr kannte ich nur drei deutsche Wörter: hallo, danke und Kindergarten.", "translation": "A year ago, I only knew three German words: hello, thanks and kindergarten." },
+          { "text": "Dann bin ich nach Leipzig gekommen, weil ich dort einen Job gefunden hatte.", "translation": "Then I came to Leipzig, because I had found a job there." },
+          { "text": "Am Anfang habe ich nur Bahnhof verstanden.", "translation": "At first, I didn't understand a thing." },
+          { "text": "Einmal wollte ich im Café einen Kuchen bestellen und habe gesagt: \"Eine Küche, bitte!\"", "translation": "Once I wanted to order a cake in a café and said: \"A kitchen, please!\"" },
+          { "text": "Alle haben gelacht, und ich habe auch gelacht.", "translation": "Everybody laughed, and I laughed too." },
+          { "text": "Obwohl ich viele Fehler gemacht habe, habe ich nicht aufgegeben.", "translation": "Although I made a lot of mistakes, I didn't give up." },
+          {
+            "text": "Gestern hat mich eine Frau auf der Straße nach dem Weg gefragt, und ich habe ihr alles erklärt.",
+            "translation": "Yesterday, a woman in the street asked me the way, and I explained everything to her."
+          },
+          { "text": "Zum Schluss hat sie gefragt: \"Sind Sie von hier?\"", "translation": "At the end, she asked: \"Are you from here?\"" },
+          { "text": "Das war nur ein kleiner Moment, aber ich war so stolz.", "translation": "It was only a small moment, but I was so proud." },
+          { "text": "Und wie geht mein Abenteuer weiter? Das werde ich euch auf Deutsch erzählen!", "translation": "And how does my adventure go on? I'll tell you all about it in German!" }
+        ],
+        "check": {
+          "q": "Why was the writer proud?",
+          "options": ["They ordered a cake without a mistake", "They found a job in Leipzig", "A woman thought they were from there"],
+          "answer": 2,
+          "why": "After hearing their German, the woman asked: Sind Sie von hier?"
+        }
+      },
+      "test": [
+        {
+          "q": "\"Ich war stolz, weil ich den Führerschein gemacht hatte.\" What came first?",
+          "options": ["The feeling of being proud", "The driving licence", "Both at the same time"],
+          "answer": 1,
+          "why": "Hatte gemacht goes one step further back than war."
+        },
+        {
+          "q": "Which sentence looks into the future?",
+          "options": ["Ich wurde oft gefragt.", "Ich hatte viel gelernt.", "Ich werde weiter Deutsch lernen."],
+          "answer": 2,
+          "why": "Werde + verb at the end looks ahead. Wurde gefragt is \"was asked\", in the past."
+        }
+      ],
+      "culture": "There are many ways to say goodbye in German. Tschüss is for almost everybody, Mach's gut is for friends, and Servus belongs to Bavaria and Austria, where it is also a hello. After a hundred lessons, one of them fits best: Bis bald!"
+    }
+  ]
+}

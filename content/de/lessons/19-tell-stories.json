@@ -1,0 +1,694 @@
+{
+  "slug": "tell-stories",
+  "title": "Tell it like it was",
+  "goal": "Tell longer stories: what came before, what others said, what might have been.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "after-i-had-eaten",
+      "title": "After I had eaten",
+      "goal": "Say what had already happened before something else happened.",
+      "description": "Say I had eaten and they had gone in German with hatte and war, and join two events with nachdem and bevor. With a full table, a dialogue and audio.",
+      "intro": "In a good story, not everything happens in a row. Sometimes you have to go one step further back: the train had already left, somebody had taken the bag. German builds this step out of pieces you know.",
+      "sentence": {
+        "text": "Nachdem ich gegessen hatte, bin ich ins Bett gegangen.",
+        "translation": "After I had eaten, I went to bed.",
+        "parts": [
+          { "t": "Nachdem", "means": "after", "note": "It starts a sentence with the verb at the end.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "gegessen", "means": "eaten" },
+          { "t": "hatte,", "means": "had", "note": "From haben. It is the verb of this part, so it stands last.", "grammar": true },
+          { "t": "bin", "means": "am (here: part of \"went\")", "note": "The first half of bin … gegangen, \"went\". It comes right after the comma." },
+          { "t": "ich", "means": "I" },
+          { "t": "ins", "means": "to the", "note": "in + das = ins" },
+          { "t": "Bett", "means": "bed" },
+          { "t": "gegangen.", "means": "gone, went", "note": "It belongs to bin." }
+        ]
+      },
+      "words": ["nachdem", "verschwinden", "merken", "bevor", "inzwischen", "sich-verabschieden", "der-schluss", "zuletzt", "die-tuete"],
+      "grammar": {
+        "title": "hatte gegessen, war gegangen",
+        "body": [
+          "You are telling a story in the past, and one thing happened even earlier. For that earlier thing, use hatte or war + the ge-form: ich hatte gegessen, \"I had eaten\". Verbs that take sein take war: ich war gegangen, \"I had gone\".",
+          "Nachdem means \"after\" and sends the verb to the end. In a story, it goes with hatte or war, because that part came first: Nachdem ich gegessen hatte, …",
+          "Bevor means \"before\": Bevor ich gehe, rufe ich dich an. English often says \"before going\". German names the person again: bevor ich gehe.",
+          "Three little families: nach dem Essen (with a noun), nachdem ich gegessen hatte (with a sentence), danach (alone). In the same way: vor dem Essen, bevor ich esse, vorher."
+        ],
+        "pattern": "nachdem … + ge-form + hatte / war; bevor … + verb",
+        "table": {
+          "head": ["Who", "had eaten", "had gone"],
+          "rows": [
+            ["ich", "hatte gegessen", "war gegangen"],
+            ["du", "hattest gegessen", "warst gegangen"],
+            ["er / sie / es", "hatte gegessen", "war gegangen"],
+            ["wir", "hatten gegessen", "waren gegangen"],
+            ["ihr", "hattet gegessen", "wart gegangen"],
+            ["sie / Sie", "hatten gegessen", "waren gegangen"]
+          ]
+        },
+        "examples": [
+          { "text": "Als ich kam, war sie schon gegangen.", "translation": "When I came, she had already gone." },
+          { "text": "Bevor du gehst, nimm bitte die Tüte mit.", "translation": "Before you go, please take the bag with you. (to a friend)" },
+          { "text": "Zum Schluss haben wir uns verabschiedet.", "translation": "At the end, we said goodbye." }
+        ],
+        "tip": "Take ich habe gegessen and put only haben into the past: ich hatte gegessen. In the same way, ich bin gegangen becomes ich war gegangen.",
+        "check": {
+          "q": "How do you say \"When I came, Lena had already gone\"?",
+          "options": ["Als ich kam, hatte Lena schon gegangen.", "Als ich kam, war Lena schon gegangen.", "Als ich kam, ging Lena schon."],
+          "answer": 1,
+          "why": "Lena left before you came, so you need the step further back. Gehen takes sein, so \"had\" is war."
+        }
+      },
+      "fill": [
+        {
+          "text": "Nachdem sie sich verabschiedet __, ging sie nach Hause.",
+          "translation": "After she had said goodbye, she went home.",
+          "options": ["hatte", "war", "wurde"],
+          "answer": 0,
+          "why": "Sich verabschieden takes haben, like nearly all verbs with sich. So \"had\" is hatte."
+        },
+        {
+          "text": "Ich merkte, dass der Zug schon abgefahren __.",
+          "translation": "I noticed that the train had already left.",
+          "options": ["hatte", "haben", "war"],
+          "answer": 2,
+          "why": "Abfahren takes sein, so \"had\" is war."
+        },
+        {
+          "text": "__ ich schlafen gehe, lese ich immer ein bisschen.",
+          "translation": "Before I go to sleep, I always read a little.",
+          "options": ["Vorher", "Bevor", "Vor"],
+          "answer": 1,
+          "why": "A whole sentence follows, with the verb at the end. That is bevor. Vorher stands alone, vor needs a noun."
+        }
+      ],
+      "build": [
+        { "en": "Before we leave, we have to say goodbye.", "tiles": ["Bevor wir", "gehen,", "müssen", "wir", "uns", "verabschieden."] },
+        { "en": "When I came back, my bag had disappeared.", "tiles": ["Als ich", "zurückkam,", "war", "meine Tasche", "verschwunden."] },
+        { "en": "I noticed that I had forgotten my key.", "tiles": ["Ich merkte,", "dass", "ich", "meinen Schlüssel", "vergessen", "hatte."] }
+      ],
+      "grow": [
+        { "text": "Der Bus war weg.", "translation": "The bus was gone.", "note": "How things were." },
+        { "text": "Der Bus war schon abgefahren.", "translation": "The bus had already left.", "note": "War + ge-form: this happened earlier." },
+        { "text": "Als ich ankam, war der Bus schon abgefahren.", "translation": "When I arrived, the bus had already left.", "note": "Now both moments are there. The als part comes first, so war follows the comma." },
+        {
+          "text": "Als ich ankam, war der Bus schon abgefahren, und inzwischen regnete es.",
+          "translation": "When I arrived, the bus had already left, and by now it was raining.",
+          "note": "Inzwischen tells you what has changed in the meantime."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "After I had eaten, I went to bed.",
+          "wrong": "Nach ich gegessen hatte, ging ich ins Bett.",
+          "right": "Nachdem ich gegessen hatte, ging ich ins Bett.",
+          "why": "Nach only stands before a noun: nach dem Essen. Before a sentence, \"after\" is nachdem."
+        },
+        { "en": "She had already gone.", "wrong": "Sie hatte schon gegangen.", "right": "Sie war schon gegangen.", "why": "English has one \"had\" for all verbs. German uses war for the verbs that take sein." }
+      ],
+      "dialogue": {
+        "scene": "Tim asks Lena about yesterday evening.",
+        "lines": [
+          { "who": "Tim", "text": "Wie war die Party bei Ben?", "translation": "How was the party at Ben's?" },
+          {
+            "who": "Lena",
+            "text": "Kurz. Als ich ankam, waren fast alle schon gegangen. Zuletzt waren nur noch Ben und ich da.",
+            "translation": "Short. When I arrived, almost everybody had already gone. At the end, only Ben and I were left."
+          },
+          { "who": "Tim", "text": "Warum bist du so spät gekommen?", "translation": "Why did you come so late?" },
+          { "who": "Lena", "text": "Ich hatte noch einen Kuchen gebacken, bevor ich losgefahren bin.", "translation": "I had baked a cake before I set off." },
+          { "who": "Tim", "text": "Und wie war der Kuchen?", "translation": "And how was the cake?" },
+          { "who": "Lena", "text": "Keine Ahnung. Im Bus habe ich gemerkt, dass ich die Tüte zu Hause vergessen hatte.", "translation": "No idea. On the bus I noticed that I had left the bag at home." },
+          { "who": "Tim", "text": "Dann ist der ganze Kuchen noch da? Ich bin in zehn Minuten bei dir!", "translation": "So the whole cake is still there? I'll be at your place in ten minutes!" }
+        ],
+        "check": { "q": "Where was the cake during the party?", "options": ["On the bus", "At Ben's flat", "At Lena's home"], "answer": 2, "why": "Lena says dass ich die Tüte zu Hause vergessen hatte. The cake was in that bag." }
+      },
+      "test": [
+        {
+          "q": "\"Nachdem er telefoniert hatte, kochte er.\" What did he do first?",
+          "options": ["He cooked.", "He made a phone call.", "He did both at the same time."],
+          "answer": 1,
+          "why": "Hatte telefoniert is the step further back, so the call came first."
+        },
+        {
+          "q": "How do you say \"Before I go to bed, I read\"?",
+          "options": ["Bevor ich ins Bett gehe, lese ich.", "Vor ich ins Bett gehe, lese ich.", "Bevor ich gehe ins Bett, ich lese."],
+          "answer": 0,
+          "why": "Bevor starts a sentence with the verb at the end, and lese comes right after the comma."
+        }
+      ],
+      "culture": "In southern Germany, Austria and Switzerland, you may hear Ich habe schon gegessen gehabt instead of Ich hatte schon gegessen. Many dialects there don't have the form hatte. It belongs to spoken language, so don't write it."
+    },
+    {
+      "slug": "while-and-until",
+      "title": "While, until, as soon as",
+      "goal": "Say how two events fit together in time.",
+      "description": "Join two events in German with während, bis, sobald, solange and seitdem. Learn where the verb goes and why seitdem often needs the present. With audio.",
+      "intro": "Your neighbour has music on while you are working. You wait until it stops. As soon as it's quiet, you start again. Words like these turn small sentences into real stories, and they all work in the same way.",
+      "sentence": {
+        "text": "Sobald der Lärm aufhört, kann ich mich konzentrieren.",
+        "translation": "As soon as the noise stops, I can concentrate.",
+        "parts": [
+          { "t": "Sobald", "means": "as soon as", "note": "One word in German. It sends the verb to the end.", "grammar": true },
+          { "t": "der", "means": "the" },
+          { "t": "Lärm", "means": "noise" },
+          { "t": "aufhört,", "means": "stops", "note": "From aufhören. At the end of such a part, the two halves stay together.", "grammar": true },
+          { "t": "kann", "means": "can", "note": "It comes right after the comma." },
+          { "t": "ich", "means": "I" },
+          { "t": "mich", "means": "myself", "note": "It belongs to konzentrieren. English does without it." },
+          { "t": "konzentrieren.", "means": "concentrate" }
+        ]
+      },
+      "words": ["waehrend-2497", "sobald", "seitdem", "stoeren", "solange", "gleichzeitig", "sich-konzentrieren", "der-laerm"],
+      "grammar": {
+        "title": "während, bis, sobald, solange, seitdem",
+        "body": [
+          "These five words join two sentences, and they send the verb to the end, like wenn and als. If their part comes first, the other verb follows right after the comma: Sobald ich zu Hause bin, rufe ich dich an.",
+          "Während has two jobs. Before a sentence it is \"while\": während ich arbeite. Before a noun it is \"during\", as in lesson 16.4: während der Arbeit. It can also mean \"whereas\": Ich koche, während er nur isst.",
+          "Seitdem means \"since\". If something is still going on, German uses the present: Seitdem ich hier wohne, schlafe ich gut. English says \"since I've lived here\". You will also hear seit for this: seit ich hier wohne. Alone, seitdem is \"since then\": Seitdem schlafe ich gut.",
+          "For the future, the present is enough, as in English: Ich warte, bis du kommst, \"I'll wait until you come\"."
+        ],
+        "pattern": "während / bis / sobald / solange / seitdem … + verb, verb …",
+        "table": {
+          "head": ["Word", "Meaning", "Example"],
+          "rows": [
+            ["während", "while", "während ich koche"],
+            ["während + noun", "during", "während der Arbeit"],
+            ["bis", "until", "bis du fertig bist"],
+            ["sobald", "as soon as", "sobald ich zu Hause bin"],
+            ["solange", "as long as", "solange es regnet"],
+            ["seitdem", "since", "seitdem ich hier wohne"]
+          ]
+        },
+        "examples": [
+          { "text": "Bitte stör mich nicht, während ich telefoniere.", "translation": "Please don't disturb me while I'm on the phone. (to a friend)" },
+          { "text": "Warte, bis ich fertig bin!", "translation": "Wait until I'm ready! (to a friend)" },
+          { "text": "Solange es regnet, bleiben wir hier.", "translation": "As long as it's raining, we'll stay here." }
+        ],
+        "tip": "Draw a line for the time. Seitdem is where it starts, bis is where it ends, and während is in the middle.",
+        "check": {
+          "q": "How do you say \"I'll call you as soon as I'm at home\"?",
+          "options": ["Ich rufe dich an, sobald ich bin zu Hause.", "Ich rufe dich an, sobald bin ich zu Hause.", "Ich rufe dich an, sobald ich zu Hause bin."],
+          "answer": 2,
+          "why": "Sobald sends the verb to the end: bin is last."
+        }
+      },
+      "fill": [
+        {
+          "text": "Wir warten hier, __ der Regen aufhört.",
+          "translation": "We'll wait here until the rain stops.",
+          "options": ["seitdem", "bis", "während"],
+          "answer": 1,
+          "why": "The end of the waiting is \"until\": bis."
+        },
+        {
+          "text": "__ ich umgezogen bin, habe ich einen Garten.",
+          "translation": "Since I moved, I've had a garden.",
+          "options": ["Seitdem", "Bis", "Solange"],
+          "answer": 0,
+          "why": "The move is where it all started: seitdem. The move itself is over, so umgezogen bin is right here."
+        },
+        {
+          "text": "__ der Reise hat Paul nur geschlafen.",
+          "translation": "During the journey, Paul did nothing but sleep.",
+          "options": ["Solange", "Sobald", "Während"],
+          "answer": 2,
+          "why": "There is only a noun after the gap, no sentence. Of these three, only während can stand before a noun."
+        }
+      ],
+      "build": [
+        { "en": "As soon as I know something, I'll call you. (to a friend)", "tiles": ["Sobald", "ich", "etwas", "weiß,", "rufe", "ich dich", "an."] },
+        { "en": "While I was working, the children slept.", "tiles": ["Während", "ich", "gearbeitet habe,", "haben", "die Kinder", "geschlafen."] },
+        { "en": "I can't concentrate as long as you're so loud. (to two friends)", "tiles": ["Ich kann", "mich", "nicht", "konzentrieren,", "solange", "ihr", "so laut seid."] }
+      ],
+      "grow": [
+        { "text": "Ich warte.", "translation": "I'm waiting.", "note": "Two words." },
+        { "text": "Ich warte hier.", "translation": "I'm waiting here.", "note": "The place comes after the verb." },
+        { "text": "Ich warte hier, bis du kommst.", "translation": "I'll wait here until you come.", "note": "Bis gives the waiting an end." },
+        {
+          "text": "Ich warte hier, bis du kommst, und sobald du da bist, gehen wir los.",
+          "translation": "I'll wait here until you come, and as soon as you're here, we'll set off.",
+          "note": "The verb has three places here: warte is second, kommst and bist are at the end, gehen comes after the comma."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "Since I've lived here, I've slept well.",
+          "wrong": "Seitdem ich hier gewohnt habe, schlafe ich gut.",
+          "right": "Seitdem ich hier wohne, schlafe ich gut.",
+          "why": "You still live here, so German uses the present: seitdem ich hier wohne."
+        },
+        {
+          "en": "As soon as I'm at home, I'll eat something.",
+          "wrong": "Sobald ich bin zu Hause, ich esse etwas.",
+          "right": "Sobald ich zu Hause bin, esse ich etwas.",
+          "why": "Bin goes to the end of its part, and esse comes right after the comma."
+        }
+      ],
+      "dialogue": {
+        "scene": "Frau Yilmaz rings the bell at Herr Klein's door.",
+        "lines": [
+          { "who": "Frau Yilmaz", "text": "Herr Klein, was ist das für ein Lärm?", "translation": "Mr Klein, what's all that noise?" },
+          { "who": "Herr Klein", "text": "Meine Tochter lernt seit gestern Trompete.", "translation": "My daughter has been learning the trumpet since yesterday." },
+          { "who": "Frau Yilmaz", "text": "Ich kann mich nicht konzentrieren, während sie spielt.", "translation": "I can't concentrate while she's playing." },
+          { "who": "Herr Klein", "text": "Das verstehe ich gut. Sie hört auf, sobald sie müde ist.", "translation": "I understand that very well. She'll stop as soon as she's tired." },
+          { "who": "Frau Yilmaz", "text": "Und was machen Sie, bis sie müde ist?", "translation": "And what do you do until she's tired?" },
+          { "who": "Herr Klein", "text": "Solange sie spielt, sitze ich im Auto und lese.", "translation": "As long as she's playing, I sit in the car and read." },
+          { "who": "Frau Yilmaz", "text": "Haben Sie da noch einen Platz frei?", "translation": "Do you have a free seat in there?" }
+        ],
+        "check": { "q": "Where does Herr Klein go when his daughter plays?", "options": ["To his car", "To the neighbour's flat", "To the kitchen"], "answer": 0, "why": "He says Solange sie spielt, sitze ich im Auto." }
+      },
+      "test": [
+        {
+          "q": "\"Seitdem ich einen Hund habe, gehe ich jeden Tag spazieren.\" What is true?",
+          "options": ["I once had a dog.", "I have a dog now.", "I'd like to have a dog."],
+          "answer": 1,
+          "why": "Seitdem + present: it started in the past and is still so today."
+        },
+        {
+          "q": "In which sentence do two things happen at the same time?",
+          "options": ["Ich esse, bevor ich lese.", "Ich esse, sobald ich fertig bin.", "Ich esse und lese gleichzeitig."],
+          "answer": 2,
+          "why": "Gleichzeitig is \"at the same time\". In the other sentences, one thing comes after the other."
+        }
+      ],
+      "culture": "Many apartment buildings in Germany have a Hausordnung, a list of house rules. It often asks for quiet from ten in the evening until six in the morning. Sundays are quiet days, too: drilling holes and mowing the lawn are usually not allowed then."
+    },
+    {
+      "slug": "he-said-that",
+      "title": "He said he was ill",
+      "goal": "Pass on what somebody said, asked or claimed.",
+      "description": "Report what somebody said in German: Er hat gesagt, dass er krank ist. Learn why the tense stays, and understand er sei and er habe in the news. With audio.",
+      "intro": "\"What did they say?\" You need this for messages, gossip and the evening news. English moves the tense back when it reports: \"I am\" becomes \"he said he was\". German makes it easier for you.",
+      "sentence": {
+        "text": "Paul hat gesagt, dass er krank ist.",
+        "translation": "Paul said that he was ill.",
+        "parts": [
+          { "t": "Paul", "means": "Paul" },
+          { "t": "hat", "means": "has", "note": "The first half of hat … gesagt, \"said\"." },
+          { "t": "gesagt,", "means": "said" },
+          { "t": "dass", "means": "that", "note": "You know it from lesson 13.2. The verb goes to the end.", "grammar": true },
+          { "t": "er", "means": "he", "note": "Paul said ich. In your mouth it becomes er.", "grammar": true },
+          { "t": "krank", "means": "ill" },
+          { "t": "ist.", "means": "is", "note": "Present! Paul said \"Ich bin krank\", and the tense stays.", "grammar": true }
+        ]
+      },
+      "words": ["behaupten", "luegen", "der-zeuge", "die-wahrheit", "berichten", "zugeben", "die-aussage", "der-journalist"],
+      "grammar": {
+        "title": "Er hat gesagt, dass er krank ist",
+        "body": [
+          "In everyday German, the tense stays as it was in the original words. Paul: \"Ich bin krank.\" You: Paul hat gesagt, dass er krank ist. You can leave out dass. Then the order is normal: Paul hat gesagt, er ist krank.",
+          "What changes is the person: ich becomes er or sie, mein becomes sein or ihr. If you report much later, the time changes, too: morgen becomes am nächsten Tag.",
+          "For questions, use ob or the question word: Sie hat gefragt, ob ich Zeit habe. Sie hat gefragt, wo ich wohne.",
+          "In the news, you will meet special forms: er sei for er ist, er habe for er hat, er könne for er kann. They tell you that these are somebody else's words, and that the journalist doesn't say whether they are true. You only need to understand them."
+        ],
+        "pattern": "Er hat gesagt, dass er … ist / in the news: Er sagte, er sei …",
+        "table": {
+          "head": ["The original words", "Everyday German", "In the news"],
+          "rows": [
+            ["\"Ich bin krank.\"", "Er hat gesagt, dass er krank ist.", "Er sagte, er sei krank."],
+            ["\"Ich habe keine Zeit.\"", "Er hat gesagt, dass er keine Zeit hat.", "Er sagte, er habe keine Zeit."],
+            ["\"Ich kann nichts sagen.\"", "Er hat gesagt, dass er nichts sagen kann.", "Er sagte, er könne nichts sagen."],
+            ["\"Ich habe nichts gesehen.\"", "Er hat gesagt, dass er nichts gesehen hat.", "Er sagte, er habe nichts gesehen."]
+          ]
+        },
+        "examples": [
+          { "text": "Er hat mich gefragt, ob ich lüge.", "translation": "He asked me whether I was lying." },
+          { "text": "Der Zeuge behauptet, dass seine Aussage stimmt.", "translation": "The witness claims that his statement is true." },
+          { "text": "Die Zeugin berichtet, sie habe alles gesehen.", "translation": "The witness reports that she saw everything. (in the news, about a woman)" }
+        ],
+        "tip": "Keep the tense you heard. Change only who is speaking.",
+        "check": {
+          "q": "Lena told you: \"Ich habe Hunger.\" How do you pass it on?",
+          "options": ["Lena hat gesagt, dass ich Hunger habe.", "Lena hat gesagt, dass sie Hunger hat.", "Lena hat gesagt, dass sie hat Hunger."],
+          "answer": 1,
+          "why": "Lena's ich becomes sie, the tense stays, and the verb goes to the end."
+        }
+      },
+      "fill": [
+        {
+          "text": "Tim hat gesagt, dass __ Hund weg ist.",
+          "translation": "Tim said that his dog was gone.",
+          "options": ["sein", "mein", "seinen"],
+          "answer": 0,
+          "why": "Tim said mein Hund. When you report it, mein becomes sein. The dog isn't the object here, so there is no -en."
+        },
+        {
+          "text": "Der Minister sagte, er __ sehr zufrieden.",
+          "translation": "The minister said that he was very satisfied. (news style)",
+          "options": ["habe", "könne", "sei"],
+          "answer": 2,
+          "why": "Zufrieden goes with sein, and the news form of er ist is er sei."
+        },
+        {
+          "text": "Sie hat gefragt, __ wir morgen Zeit haben.",
+          "translation": "She asked whether we had time tomorrow.",
+          "options": ["wenn", "ob", "dass"],
+          "answer": 1,
+          "why": "She asked a yes or no question. To report it, use ob."
+        }
+      ],
+      "build": [
+        { "en": "He admitted that he had lied.", "tiles": ["Er", "hat", "zugegeben,", "dass", "er", "gelogen", "hat."] },
+        { "en": "The journalist asked me what I had seen. (a woman)", "tiles": ["Die Journalistin", "hat", "mich", "gefragt,", "was ich", "gesehen", "habe."] },
+        { "en": "She claims that that's the truth.", "tiles": ["Sie", "behauptet,", "dass", "das", "die Wahrheit", "ist."] }
+      ],
+      "grow": [
+        { "text": "Er lügt.", "translation": "He's lying.", "note": "You say it yourself." },
+        { "text": "Sie sagt, dass er lügt.", "translation": "She says that he's lying.", "note": "Now they are her words. The verb goes to the end." },
+        { "text": "Die Zeugin behauptet, dass er lügt.", "translation": "The witness claims that he's lying.", "note": "Behaupten is stronger than sagen: nobody knows yet if it's true." },
+        {
+          "text": "Die Zeugin behauptet, dass er lügt und die Wahrheit nicht zugeben will.",
+          "translation": "The witness claims that he's lying and doesn't want to admit the truth.",
+          "note": "Dass works for both parts, so will is at the end as well."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "They told me they had no time.",
+          "wrong": "Sie haben mich gesagt, dass sie keine Zeit haben.",
+          "right": "Sie haben mir gesagt, dass sie keine Zeit haben.",
+          "why": "The person you say something to stands in the dative: mir, dir, ihm."
+        },
+        {
+          "en": "He asked if I had time.",
+          "wrong": "Er hat gefragt, wenn ich Zeit habe.",
+          "right": "Er hat gefragt, ob ich Zeit habe.",
+          "why": "When \"if\" means \"whether\", it is ob. Wenn is the \"if\" of conditions: wenn es regnet."
+        }
+      ],
+      "dialogue": {
+        "scene": "A journalist talks to a man who works in a small shop.",
+        "lines": [
+          { "who": "Journalist", "text": "Und der Mann stand plötzlich hier im Laden?", "translation": "And the man was suddenly standing here in the shop?" },
+          { "who": "Witness", "text": "Ja. Er hat gesagt, dass er seine Katze sucht.", "translation": "Yes. He said that he was looking for his cat." },
+          { "who": "Journalist", "text": "Haben Sie ihm geglaubt?", "translation": "Did you believe him?" },
+          { "who": "Witness", "text": "Zuerst ja. Aber dann hat er gefragt, ob ich die Kasse aufmachen kann.", "translation": "At first I did. But then he asked if I could open the till." },
+          { "who": "Journalist", "text": "Und was haben Sie gesagt?", "translation": "And what did you say?" },
+          { "who": "Witness", "text": "Die Wahrheit: dass nur drei Euro in der Kasse sind.", "translation": "The truth: that there were only three euros in the till." },
+          { "who": "Journalist", "text": "Und dann ist er verschwunden?", "translation": "And then he disappeared?" },
+          { "who": "Witness", "text": "Nein. Dann hat er mir fünf Euro geschenkt.", "translation": "No. Then he gave me five euros." }
+        ],
+        "check": {
+          "q": "What did the man say first?",
+          "options": ["That he was looking for his cat", "That he needed five euros", "That the till was open"],
+          "answer": 0,
+          "why": "The witness reports: Er hat gesagt, dass er seine Katze sucht."
+        }
+      },
+      "test": [
+        {
+          "q": "You read: \"Die Firma sagte, sie habe nichts gewusst.\" What does habe tell you?",
+          "options": ["The journalist knows that it's a lie.", "The company will find out soon.", "These are the company's words, not the journalist's."],
+          "answer": 2,
+          "why": "Habe instead of hat shows that the journalist only passes on what somebody said."
+        },
+        {
+          "q": "Mia said last month: \"Ich komme morgen.\" How do you report it today?",
+          "options": ["Mia hat gesagt, dass ich morgen komme.", "Mia hat gesagt, dass sie am nächsten Tag kommt.", "Mia hat gesagt, dass sie morgen kommt."],
+          "answer": 1,
+          "why": "Ich becomes sie. Mia's morgen was a month ago, so it becomes am nächsten Tag. With morgen, she would come tomorrow."
+        }
+      ],
+      "culture": "Lügen haben kurze Beine, \"Lies have short legs\", is a German saying: a lie doesn't get far. Germany's most famous liar is Baron Münchhausen from Bodenwerder. In one of the stories told about him, he rides through the air on a cannonball."
+    },
+    {
+      "slug": "if-i-had-known",
+      "title": "If I had known",
+      "goal": "Talk about what could have been different.",
+      "description": "Say If I had known, I would have come in German with hätte and wäre in both halves. Talk about mistakes, regrets and missed chances. With table and audio.",
+      "intro": "The chance is gone and the word is said. You can't change the past, but you can talk about how things could have gone. In German, all you need is hätte, wäre and the ge-form.",
+      "sentence": {
+        "text": "Wenn ich das gewusst hätte, wäre ich nicht gekommen.",
+        "translation": "If I had known that, I wouldn't have come.",
+        "parts": [
+          { "t": "Wenn", "means": "if" },
+          { "t": "ich", "means": "I" },
+          { "t": "das", "means": "that" },
+          { "t": "gewusst", "means": "known" },
+          { "t": "hätte,", "means": "had", "note": "With dots, because it isn't what happened. It stands last because of wenn.", "grammar": true },
+          { "t": "wäre", "means": "would have", "note": "Kommen takes sein, so here you need wäre.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "nicht", "means": "not" },
+          { "t": "gekommen.", "means": "come", "note": "The ge-form stands at the end.", "grammar": true }
+        ]
+      },
+      "words": ["der-fehler", "verhindern", "verzeihen", "der-unfall", "bereuen", "rechtzeitig", "die-schuld", "die-gelegenheit"],
+      "grammar": {
+        "title": "hätte gewusst, wäre gekommen",
+        "body": [
+          "For something that didn't happen in the past, use hätte or wäre + the ge-form: ich hätte gefragt, \"I would have asked\". Verbs that take sein take wäre: ich wäre gekommen, \"I would have come\".",
+          "With wenn, both halves are built in the same way: Wenn du gefragt hättest, hätte ich dir geholfen. English has \"had\" in one half and \"would have\" in the other. German doesn't need würde here at all.",
+          "You can leave out wenn. Then hätte or wäre comes first: Hätte ich das gewusst, wäre ich zu Hause geblieben. English can do the same: \"Had I known\".",
+          "With nur, the wenn half alone becomes a wish: Wenn ich nur gefragt hätte! Hätte ich nur gefragt! Both mean \"If only I had asked!\""
+        ],
+        "pattern": "wenn … ge-form + hätte / wäre, hätte / wäre … ge-form",
+        "table": {
+          "head": ["Who", "would have asked", "would have come"],
+          "rows": [
+            ["ich", "hätte gefragt", "wäre gekommen"],
+            ["du", "hättest gefragt", "wärst gekommen"],
+            ["er / sie / es", "hätte gefragt", "wäre gekommen"],
+            ["wir", "hätten gefragt", "wären gekommen"],
+            ["ihr", "hättet gefragt", "wärt gekommen"],
+            ["sie / Sie", "hätten gefragt", "wären gekommen"]
+          ]
+        },
+        "examples": [
+          { "text": "Ohne dich hätte ich diese Gelegenheit verpasst.", "translation": "Without you, I would have missed this opportunity." },
+          { "text": "Wenn er langsamer gefahren wäre, hätte er den Unfall verhindert.", "translation": "If he had driven more slowly, he would have prevented the accident." },
+          { "text": "Hätte ich nur nichts gesagt!", "translation": "If only I hadn't said anything!" }
+        ],
+        "tip": "Two dots make the difference. Ich hatte gefragt really happened, ich hätte gefragt didn't.",
+        "check": {
+          "q": "How do you say \"If you had called, I would have come\"? (to a friend)",
+          "options": ["Wenn du angerufen hättest, wäre ich gekommen.", "Wenn du angerufen hättest, würde ich gekommen.", "Wenn du hättest angerufen, ich wäre gekommen."],
+          "answer": 0,
+          "why": "Hättest goes to the end of the wenn half. In the other half, kommen needs wäre, and it comes right after the comma."
+        }
+      },
+      "fill": [
+        {
+          "text": "Wenn wir früher losgefahren __, hätten wir den Zug nicht verpasst.",
+          "translation": "If we had set off earlier, we wouldn't have missed the train.",
+          "options": ["hätten", "wären", "würden"],
+          "answer": 1,
+          "why": "Losfahren takes sein, like fahren. So you need wären."
+        },
+        {
+          "text": "Mit mehr Geld __ ich in Wien studiert.",
+          "translation": "With more money, I would have studied in Vienna.",
+          "options": ["wäre", "würde", "hätte"],
+          "answer": 2,
+          "why": "Studieren takes haben, so \"would have\" is hätte."
+        },
+        {
+          "text": "Wenn du mir die Wahrheit gesagt __, hätte ich dir verziehen.",
+          "translation": "If you had told me the truth, I would have forgiven you.",
+          "options": ["hättest", "hast", "wärst"],
+          "answer": 0,
+          "why": "You only imagine it, so both halves need the form with dots. Sagen takes haben: hättest."
+        }
+      ],
+      "build": [
+        { "en": "If you had asked me, I would have helped you. (to a friend)", "tiles": ["Wenn du", "mich", "gefragt", "hättest,", "hätte", "ich dir", "geholfen."] },
+        { "en": "If only I had learned more!", "tiles": ["Hätte", "ich", "nur", "mehr", "gelernt!"] },
+        { "en": "I regret that I didn't come.", "tiles": ["Ich", "bereue,", "dass", "ich", "nicht", "gekommen", "bin."] }
+      ],
+      "grow": [
+        { "text": "Ich hätte angerufen.", "translation": "I would have called.", "note": "It didn't happen." },
+        { "text": "Ich hätte dich angerufen.", "translation": "I would have called you.", "note": "The person comes after hätte." },
+        { "text": "Wenn ich Zeit gehabt hätte, hätte ich dich angerufen.", "translation": "If I had had time, I would have called you.", "note": "Two hätte meet at the comma. That is quite normal in German." },
+        {
+          "text": "Wenn ich gestern Zeit gehabt hätte, hätte ich dich rechtzeitig angerufen.",
+          "translation": "If I had had time yesterday, I would have called you in time.",
+          "note": "Rechtzeitig stands before the ge-form."
+        }
+      ],
+      "mistakes": [
+        { "en": "I would have come.", "wrong": "Ich hätte gekommen.", "right": "Ich wäre gekommen.", "why": "Kommen takes sein: ich bin gekommen. So it is wäre, not hätte." },
+        {
+          "en": "If I had known that, I would have stayed at home.",
+          "wrong": "Wenn ich das gewusst hätte, würde ich zu Hause geblieben.",
+          "right": "Wenn ich das gewusst hätte, wäre ich zu Hause geblieben.",
+          "why": "Würde goes with a verb in its dictionary form. With a ge-form, use hätte or wäre."
+        }
+      ],
+      "dialogue": {
+        "scene": "Jonas is reading the lottery numbers on his phone.",
+        "lines": [
+          { "who": "Jonas", "text": "Lena! Unsere Zahlen haben gewonnen! Sieben, zwölf, dreißig!", "translation": "Lena! Our numbers have won! Seven, twelve, thirty!" },
+          { "who": "Lena", "text": "Was? Sind wir jetzt reich?", "translation": "What? Are we rich now?" },
+          { "who": "Jonas", "text": "Wir wären reich, wenn du rechtzeitig gespielt hättest.", "translation": "We would be rich if you had played in time." },
+          { "who": "Lena", "text": "Ich? Das ist nicht meine Schuld! Du wolltest am Montag zum Kiosk gehen.", "translation": "Me? That's not my fault! You wanted to go to the kiosk on Monday." },
+          { "who": "Jonas", "text": "Oh. Das war wohl mein Fehler.", "translation": "Oh. I suppose that was my mistake." },
+          { "who": "Lena", "text": "Mit dem Geld hätten wir ein Haus am See gekauft.", "translation": "With the money, we would have bought a house by the lake." },
+          { "who": "Jonas", "text": "Und dann hätten wir jeden Sonntag im Garten gearbeitet.", "translation": "And then we would have worked in the garden every Sunday." },
+          { "who": "Lena", "text": "Du hast recht. Ich verzeihe dir.", "translation": "You're right. I forgive you." }
+        ],
+        "check": {
+          "q": "Why aren't Jonas and Lena rich?",
+          "options": ["They chose the wrong numbers", "They forgot to play", "They have already bought a house"],
+          "answer": 1,
+          "why": "The numbers were right, but nobody went to the kiosk in time."
+        }
+      },
+      "test": [
+        {
+          "q": "\"Wenn es nicht geregnet hätte, wären wir gewandert.\" What really happened?",
+          "options": ["It didn't rain, and they went hiking.", "It rained, but they went hiking.", "It rained, and they didn't go hiking."],
+          "answer": 2,
+          "why": "Hätte and wären show the opposite of what happened."
+        },
+        {
+          "q": "Which sentence needs wäre?",
+          "options": ["Ich ___ zu Hause geblieben.", "Ich ___ dir geholfen.", "Ich ___ das nicht gesagt."],
+          "answer": 0,
+          "why": "Bleiben takes sein: ich bin geblieben. Helfen and sagen take haben."
+        }
+      ],
+      "culture": "Hätte, hätte, Fahrradkette is what Germans say when somebody goes on too long about what could have been. Fahrradkette is a bicycle chain. It has nothing to do with the topic, it just rhymes. The politician Peer Steinbrück made the phrase famous in 2013."
+    },
+    {
+      "slug": "should-have",
+      "title": "You should have called",
+      "goal": "Say what somebody should have done, and what almost happened.",
+      "description": "Say You should have called in German: Du hättest anrufen sollen. Learn the word order with sollen, können and müssen, and how to say almost.",
+      "intro": "\"You should have told me!\" After a quarrel, a missed train or a burnt cake, somebody always says it. German puts the words in an order that looks strange at first. Learn one sentence by heart, and you have them all.",
+      "sentence": {
+        "text": "Du hättest mich anrufen sollen.",
+        "translation": "You should have called me. (to a friend)",
+        "parts": [
+          { "t": "Du", "means": "you" },
+          { "t": "hättest", "means": "would have", "note": "Always from haben here, with every verb.", "grammar": true },
+          { "t": "mich", "means": "me" },
+          { "t": "anrufen", "means": "call", "note": "The dictionary form, not angerufen.", "grammar": true },
+          { "t": "sollen.", "means": "should", "note": "It stands last, also in the dictionary form.", "grammar": true }
+        ]
+      },
+      "words": ["sich-entschuldigen", "warnen", "enttaeuscht", "sich-kuemmern", "der-streit", "beleidigen", "beinahe", "um-hilfe-bitten"],
+      "grammar": {
+        "title": "hätte … anrufen sollen",
+        "body": [
+          "\"Should have\" is hätte + verb + sollen. Both verbs stand at the end in their dictionary form, and sollen is the last one: Du hättest fragen sollen. There is no ge-form at all.",
+          "Können and müssen work in the same way: Du hättest fragen können, \"You could have asked\". Ich hätte arbeiten müssen, \"I would have had to work\". It is hätte even with gehen and kommen: Du hättest kommen sollen.",
+          "Nicht usually comes just before the two verbs: Du hättest das nicht sagen sollen. After dass, hätte doesn't go to the very end. It stands just before the two verbs: Ich weiß, dass ich dich hätte anrufen sollen.",
+          "For something that almost happened, use beinahe or fast with hätte or wäre + ge-form: Ich hätte beinahe den Bus verpasst. English uses the plain past here: \"I almost missed the bus\"."
+        ],
+        "pattern": "hätte … + verb + sollen / können / müssen",
+        "table": {
+          "head": ["Meaning", "Example"],
+          "rows": [
+            ["should have", "Du hättest anrufen sollen."],
+            ["shouldn't have", "Du hättest das nicht sagen sollen."],
+            ["could have", "Du hättest fragen können."],
+            ["would have had to", "Du hättest warten müssen."],
+            ["almost (with haben)", "Ich hätte dich beinahe vergessen."],
+            ["almost (with sein)", "Ich wäre beinahe gefallen."]
+          ]
+        },
+        "examples": [
+          { "text": "Ich hätte mich entschuldigen sollen.", "translation": "I should have apologised." },
+          { "text": "Sie hätten uns warnen können!", "translation": "You could have warned us! (polite)" },
+          { "text": "Wir wären beinahe zu spät gekommen.", "translation": "We were almost late." }
+        ],
+        "tip": "Learn Das hättest du mir sagen sollen (\"You should have told me that\") by heart. Then you only have to change the words in the middle.",
+        "check": {
+          "q": "How do you say \"You should have asked\"? (to a friend)",
+          "options": ["Du hättest gefragt sollen.", "Du hättest fragen gesollt.", "Du hättest fragen sollen."],
+          "answer": 2,
+          "why": "Two dictionary forms at the end: first the action, then sollen."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ich hätte das nicht sagen __.",
+          "translation": "I shouldn't have said that.",
+          "options": ["sollen", "gesollt", "sollte"],
+          "answer": 0,
+          "why": "After another verb, sollen stays in its dictionary form."
+        },
+        {
+          "text": "Wir __ beinahe ihren Geburtstag vergessen.",
+          "translation": "We almost forgot her birthday.",
+          "options": ["wären", "hätten", "waren"],
+          "answer": 1,
+          "why": "Almost happened: hätte or wäre + ge-form. Vergessen takes haben."
+        },
+        {
+          "text": "Er hätte um Hilfe bitten __.",
+          "translation": "He could have asked for help.",
+          "options": ["gekonnt", "konnte", "können"],
+          "answer": 2,
+          "why": "\"Could have\" is hätte + verb + können. Both verbs keep their dictionary form."
+        }
+      ],
+      "build": [
+        { "en": "You should have apologised. (to a friend)", "tiles": ["Du", "hättest", "dich", "entschuldigen", "sollen."] },
+        {
+          "en": "I should have looked after the children more.",
+          "tiles": ["Ich hätte", "mich", "mehr", "um", "die Kinder", "kümmern", "sollen."],
+          "also": [["Ich hätte", "mich", "um", "die Kinder", "mehr", "kümmern", "sollen."]]
+        },
+        { "en": "She shouldn't have insulted him.", "tiles": ["Sie", "hätte", "ihn", "nicht", "beleidigen", "sollen."] }
+      ],
+      "grow": [
+        { "text": "Du hättest fragen sollen.", "translation": "You should have asked.", "note": "The frame: hättest near the start, the two verbs at the end." },
+        { "text": "Du hättest mich fragen sollen.", "translation": "You should have asked me.", "note": "The person goes into the middle." },
+        { "text": "Du hättest mich vorher fragen sollen.", "translation": "You should have asked me first.", "note": "Vorher is \"beforehand\". It goes into the middle as well." },
+        {
+          "text": "Du hättest mich vorher fragen sollen, dann hätte ich dich gewarnt.",
+          "translation": "You should have asked me first, then I would have warned you.",
+          "note": "The second part is the hätte + ge-form of the last lesson."
+        }
+      ],
+      "mistakes": [
+        { "en": "You should have called.", "wrong": "Du hättest angerufen sollen.", "right": "Du hättest anrufen sollen.", "why": "English says \"called\". German uses the dictionary form: anrufen sollen." },
+        { "en": "I should have gone.", "wrong": "Ich wäre gehen sollen.", "right": "Ich hätte gehen sollen.", "why": "Gehen alone takes wäre: ich wäre gegangen. But with sollen it is hätte, for every verb." }
+      ],
+      "dialogue": {
+        "scene": "Mia has just been on the phone with Clara.",
+        "lines": [
+          { "who": "Mia", "text": "Tim, warum ist Clara so enttäuscht von dir?", "translation": "Tim, why is Clara so disappointed with you?" },
+          { "who": "Tim", "text": "Ich habe unter das Foto von ihrem Kuchen \"Hilfe!\" geschrieben.", "translation": "I wrote \"Help!\" under the photo of her cake." },
+          { "who": "Mia", "text": "Das hättest du nicht machen sollen! Sie hat drei Stunden gebacken.", "translation": "You shouldn't have done that! She baked for three hours." },
+          { "who": "Tim", "text": "Ich weiß. Ich wollte sie nicht beleidigen.", "translation": "I know. I didn't want to offend her." },
+          { "who": "Mia", "text": "Hast du dich entschuldigt?", "translation": "Have you apologised?" },
+          { "who": "Tim", "text": "Ja, mit Blumen. Leider ist sie gegen Blumen allergisch.", "translation": "Yes, with flowers. Unfortunately, she's allergic to flowers." },
+          { "who": "Mia", "text": "Tim! Du hättest mich fragen können!", "translation": "Tim! You could have asked me!" }
+        ],
+        "check": { "q": "What did Tim do first?", "options": ["He forgot Clara's birthday", "He made fun of Clara's cake", "He gave Clara flowers"], "answer": 1, "why": "He wrote Hilfe! under the photo. The flowers came later." }
+      },
+      "story": {
+        "title": "The train to Dresden",
+        "lines": [
+          { "text": "Als Sofia am Bahnhof ankam, war der Zug nach Dresden schon abgefahren.", "translation": "When Sofia arrived at the station, the train to Dresden had already left." },
+          { "text": "\"Ich hätte früher aufstehen sollen\", dachte sie und ging in ein Café.", "translation": "\"I should have got up earlier,\" she thought, and went into a café." },
+          { "text": "Dort saß ein Mann, der auch den Zug verpasst hatte.", "translation": "There sat a man who had missed the train too." },
+          { "text": "Er hieß Paul und hatte seinen Koffer im Taxi vergessen.", "translation": "His name was Paul, and he had left his suitcase in the taxi." },
+          { "text": "Sofia half ihm, und eine Stunde später war der Koffer wieder da.", "translation": "Sofia helped him, and an hour later the suitcase was back." },
+          { "text": "Während sie warteten, tranken sie Kaffee und redeten.", "translation": "While they were waiting, they drank coffee and talked." },
+          { "text": "Beinahe hätten sie auch den nächsten Zug verpasst.", "translation": "They almost missed the next train as well." },
+          { "text": "Das war vor zehn Jahren. Heute haben sie zwei Kinder.", "translation": "That was ten years ago. Today they have two children." },
+          { "text": "Paul sagt oft: \"Wenn ich pünktlich gewesen wäre, hätte ich dich nie kennengelernt.\"", "translation": "Paul often says: \"If I had been on time, I would never have met you.\"" }
+        ],
+        "check": {
+          "q": "Why did Sofia and Paul meet?",
+          "options": ["Both of them missed the train", "They sat next to each other on the train", "They shared a taxi"],
+          "answer": 0,
+          "why": "Paul had missed the train too, so they were in the same café."
+        }
+      },
+      "test": [
+        { "q": "\"Ich wäre beinahe gefallen.\" What happened?", "options": ["I fell.", "I didn't fall.", "I pushed somebody."], "answer": 1, "why": "Beinahe + wäre: it nearly happened, but it didn't." },
+        {
+          "q": "A friend says: \"Du hättest nicht kochen müssen.\" What do they mean?",
+          "options": ["You weren't allowed to cook.", "You didn't cook, and that was wrong.", "You cooked, but it wasn't necessary."],
+          "answer": 2,
+          "why": "Nicht müssen is \"not have to\". The hätte shows that you did it all the same."
+        }
+      ],
+      "culture": "Inside sich entschuldigen is the word Schuld, \"guilt\": you take the guilt away. For small things, Germans say Entschuldigung or simply Sorry. For something serious, Es tut mir leid is warmer, because it says that you feel bad about it."
+    }
+  ]
+}

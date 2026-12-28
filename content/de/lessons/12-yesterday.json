@@ -1,0 +1,641 @@
+{
+  "slug": "yesterday",
+  "title": "Yesterday and long ago",
+  "goal": "Tell stories about the past, from this morning to your school days.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "was-and-had",
+      "title": "I was, I had: war, hatte",
+      "goal": "Say how it was and what you had.",
+      "description": "Learn war and hatte, the two short German past forms you hear in every conversation. Say how your day was, and why you \"had hunger\". With audio and a chat.",
+      "intro": "How was the film? Were you ill? Did you have fun? For sein and haben, most people don't bother with two halves. These two verbs have a short past of their own, and you hear it all the time, in speech too.",
+      "sentence": {
+        "text": "Ich war aufgeregt, aber wir hatten viel Spaß.",
+        "translation": "I was nervous, but we had a lot of fun.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "war", "means": "was", "note": "The past of ich bin.", "grammar": true },
+          { "t": "aufgeregt,", "means": "nervous, excited" },
+          { "t": "aber", "means": "but" },
+          { "t": "wir", "means": "we" },
+          { "t": "hatten", "means": "had", "note": "The past of wir haben.", "grammar": true },
+          { "t": "viel", "means": "a lot of" },
+          { "t": "Spaß.", "means": "fun" }
+        ]
+      },
+      "words": ["allein", "der-hunger", "das-problem", "aufgeregt", "der-spass", "das-glueck", "das-pech", "der-durst"],
+      "grammar": {
+        "title": "The past of sein and haben",
+        "body": [
+          "The past of sein is war, and the past of haben is hatte. You can also say ich bin krank gewesen, but Ich war krank is shorter and much more common.",
+          "The ich form and the er form are the same: ich war, er war; ich hatte, sie hatte. There is no -t for er and sie. All other persons have the endings you know: du warst, wir waren.",
+          "Remember that German has hunger, thirst and luck: Ich hatte Hunger, \"I was hungry\"; Ich hatte Glück, \"I was lucky\"; Ich hatte Pech, \"I was unlucky\". Here you need hatte, not war.",
+          "\"I was\" plus a verb is different. \"I was working\" is Ich habe gearbeitet. German has no special form for something that was going on."
+        ],
+        "pattern": "war + how or where, hatte + thing",
+        "table": {
+          "head": ["Who", "sein", "haben"],
+          "rows": [["ich", "war", "hatte"], ["du", "warst", "hattest"], ["er / sie / es", "war", "hatte"], ["wir", "waren", "hatten"], ["ihr", "wart", "hattet"], ["sie / Sie", "waren", "hatten"]]
+        },
+        "examples": [
+          { "text": "Wie war der Film?", "translation": "How was the film?" },
+          { "text": "Gestern war ich krank.", "translation": "I was ill yesterday." },
+          { "text": "Hattet ihr Spaß?", "translation": "Did you have fun? (to two friends)" }
+        ],
+        "tip": "Ich and er are twins in the past: ich war, er war; ich hatte, er hatte. This is true for every short past form you will meet from now on.",
+        "check": { "q": "How do you say \"She was tired\"?", "options": ["Sie wart müde.", "Sie war müde.", "Sie hatte müde."], "answer": 1, "why": "Sie is like ich here: war, without -t. And being tired needs sein, not haben." }
+      },
+      "fill": [
+        {
+          "text": "Wir __ Hunger und Durst.",
+          "translation": "We were hungry and thirsty.",
+          "options": ["waren", "hattet", "hatten"],
+          "answer": 2,
+          "why": "In German you have hunger and thirst. The wir form of hatte is hatten."
+        },
+        {
+          "text": "Warum __ du gestern allein?",
+          "translation": "Why were you alone yesterday? (to a friend)",
+          "options": ["warst", "war", "hattest"],
+          "answer": 0,
+          "why": "Being alone needs sein, and the du form ends in -st: warst."
+        },
+        { "text": "Ich __ Glück: Der Bus war noch da.", "translation": "I was lucky: the bus was still there.", "options": ["war", "hatte", "hattest"], "answer": 1, "why": "Luck is something you have: Ich hatte Glück." }
+      ],
+      "build": [
+        { "en": "How was your holiday? (to a friend)", "tiles": ["Wie", "war", "dein", "Urlaub?"] },
+        { "en": "We had a lot of bad luck, but it was lovely.", "tiles": ["Wir hatten", "viel Pech,", "aber", "es", "war", "schön."] },
+        { "en": "Were you alone yesterday? (to two friends)", "tiles": ["Wart", "ihr", "gestern", "allein?"] }
+      ],
+      "grow": [
+        { "text": "Ich war krank.", "translation": "I was ill.", "note": "The short past of ich bin krank." },
+        { "text": "Ich war gestern krank.", "translation": "I was ill yesterday.", "note": "The time comes right after the verb." },
+        { "text": "Ich war gestern krank und allein zu Hause.", "translation": "I was ill and alone at home yesterday.", "note": "One war is enough for both." },
+        {
+          "text": "Ich war gestern krank und allein zu Hause, aber ich hatte Suppe und einen Film.",
+          "translation": "I was ill and alone at home yesterday, but I had soup and a film.",
+          "note": "War for how you were, hatte for what you had."
+        }
+      ],
+      "mistakes": [
+        { "en": "I was hungry.", "wrong": "Ich war Hunger.", "right": "Ich hatte Hunger.", "why": "Der Hunger is a noun. You have it, so you need hatte." },
+        { "en": "Yesterday I was working.", "wrong": "Gestern war ich gearbeitet.", "right": "Gestern habe ich gearbeitet.", "why": "There is no \"was -ing\" in German. Take the normal past of arbeiten, with haben." }
+      ],
+      "dialogue": {
+        "scene": "Aylin meets Tim the morning after his big evening.",
+        "lines": [
+          { "who": "Aylin", "text": "Tim! Wie war das Konzert gestern?", "translation": "Tim! How was the concert yesterday?" },
+          { "who": "Tim", "text": "Ich hatte nur Pech. Der Bus war zu spät, ich hatte Durst, und ich war ganz allein.", "translation": "I had nothing but bad luck. The bus was late, I was thirsty, and I was all alone." },
+          { "who": "Aylin", "text": "Allein? Waren Jonas und Mia nicht da?", "translation": "Alone? Weren't Jonas and Mia there?" },
+          { "who": "Tim", "text": "Nein, niemand war da. Keine Leute, keine Musik!", "translation": "No, nobody was there. No people, no music!" },
+          { "who": "Aylin", "text": "Was war das Problem?", "translation": "What was the problem?" },
+          { "who": "Tim", "text": "Das Konzert ist heute.", "translation": "The concert is today." },
+          { "who": "Aylin", "text": "Du hast Glück: Heute habe ich Zeit!", "translation": "You're in luck: I've got time today!" }
+        ],
+        "check": {
+          "q": "Why was nobody at the concert?",
+          "options": ["The concert was too expensive.", "Tim was there on the wrong day.", "The bus was late."],
+          "answer": 1,
+          "why": "Tim says at the end: Das Konzert ist heute. He went a day early."
+        }
+      },
+      "test": [
+        {
+          "q": "Frau Weber wasn't at work yesterday. How do you ask her \"Were you ill?\"",
+          "options": ["Waren Sie krank?", "Warst du krank?", "Wart ihr krank?"],
+          "answer": 0,
+          "why": "You say Sie to Frau Weber, and the Sie form is waren."
+        },
+        { "q": "What does Ich hatte Durst mean?", "options": ["I was tired.", "I had no time.", "I was thirsty."], "answer": 2, "why": "Der Durst is \"thirst\". In German you have it." }
+      ],
+      "culture": "Glück means both luck and happiness. For the New Year, people in Germany and Austria give each other little lucky things: a marzipan pig, a four-leaf clover or a tiny chimney sweep."
+    },
+    {
+      "slug": "could-and-had-to",
+      "title": "I could, I had to: konnte, musste",
+      "goal": "Say what you could, had to and were allowed to do.",
+      "description": "Talk about your childhood in German: what you could, had to, wanted to and were allowed to do. Learn konnte, musste, wollte and durfte, with audio.",
+      "intro": "What were you allowed to do as a child, and what was forbidden? You know können, müssen, dürfen and wollen for today. For the past, they lose their dots and get a -te.",
+      "sentence": {
+        "text": "Früher durfte ich nicht fernsehen, aber ich konnte auf jeden Baum klettern.",
+        "translation": "In the past I wasn't allowed to watch TV, but I could climb any tree.",
+        "parts": [
+          { "t": "Früher", "means": "in the past", "note": "It opens the sentence, so the verb comes next." },
+          { "t": "durfte", "means": "was allowed to", "note": "The past of darf.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "nicht", "means": "not" },
+          { "t": "fernsehen,", "means": "watch TV", "note": "The second verb waits at the end, as always with dürfen." },
+          { "t": "aber", "means": "but" },
+          { "t": "ich", "means": "I" },
+          { "t": "konnte", "means": "could", "note": "The past of kann.", "grammar": true },
+          { "t": "auf", "means": "on, up" },
+          { "t": "jeden", "means": "every, any" },
+          { "t": "Baum", "means": "tree" },
+          { "t": "klettern.", "means": "climb" }
+        ]
+      },
+      "words": ["frueher", "klettern", "verbieten", "das-spielzeug", "erlauben", "streng", "der-kindergarten", "die-kindheit"],
+      "grammar": {
+        "title": "No dots, plus -te",
+        "body": [
+          "These verbs have a short past form too, and people use it in conversation. Take away the dots and add -te: können, konnte; müssen, musste; dürfen, durfte. Wollen and sollen have no dots anyway: wollte, sollte. Mögen changes a little more: mochte.",
+          "The endings are the same as in hatte: ich konnte, du konntest, er konnte. The second verb still stands at the end: Ich musste gestern arbeiten.",
+          "Watch out for \"not\": Ich durfte nicht gehen is \"I wasn't allowed to go\". Ich musste nicht gehen is \"I didn't have to go\".",
+          "To talk about how things used to be, start with früher or als Kind, \"as a child\": Früher habe ich viel gemalt, \"I used to paint a lot\"."
+        ],
+        "pattern": "konnte / musste / durfte / wollte + ... + verb",
+        "table": {
+          "head": ["Who", "können", "müssen", "wollen"],
+          "rows": [
+            ["ich", "konnte", "musste", "wollte"],
+            ["du", "konntest", "musstest", "wolltest"],
+            ["er / sie / es", "konnte", "musste", "wollte"],
+            ["wir", "konnten", "mussten", "wollten"],
+            ["ihr", "konntet", "musstet", "wolltet"],
+            ["sie / Sie", "konnten", "mussten", "wollten"]
+          ]
+        },
+        "examples": [
+          { "text": "Als Kind wollte ich einen Hund haben.", "translation": "As a child I wanted to have a dog." },
+          { "text": "Wir mussten am Samstag in die Schule gehen.", "translation": "We had to go to school on Saturday." },
+          { "text": "Ich mochte keinen Fisch.", "translation": "I didn't like fish." }
+        ],
+        "tip": "The dots belong to today: können, müssen, dürfen. The past has no dots: konnte, musste, durfte.",
+        "check": {
+          "q": "Which sentence means \"I wasn't allowed to go\"?",
+          "options": ["Ich musste nicht gehen.", "Ich durfte nicht gehen.", "Ich wollte nicht gehen."],
+          "answer": 1,
+          "why": "Dürfen is about permission. The first sentence is \"I didn't have to go\", the last one \"I didn't want to go\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "Gestern __ ich nicht kommen. Ich war krank.",
+          "translation": "I couldn't come yesterday. I was ill.",
+          "options": ["könnte", "kann", "konnte"],
+          "answer": 2,
+          "why": "In the past, können loses its dots and gets -te: konnte."
+        },
+        {
+          "text": "Bei Oma __ wir viel Eis essen.",
+          "translation": "At Grandma's we were allowed to eat a lot of ice cream.",
+          "options": ["durften", "durftet", "dürfen"],
+          "answer": 0,
+          "why": "The wir form is durften, without dots."
+        },
+        { "text": "Paul __ gestern arbeiten.", "translation": "Paul had to work yesterday.", "options": ["muss", "musste", "mussten"], "answer": 1, "why": "It was yesterday, and Paul is one person: musste." }
+      ],
+      "build": [
+        { "en": "Did you have to work yesterday? (to a friend)", "tiles": ["Musstest", "du", "gestern", "arbeiten?"] },
+        { "en": "In the past I couldn't swim.", "tiles": ["Früher", "konnte", "ich", "nicht", "schwimmen."] },
+        { "en": "The teacher was strict, but we were allowed to laugh.", "tiles": ["Die Lehrerin", "war", "streng,", "aber", "wir", "durften", "lachen."] }
+      ],
+      "grow": [
+        { "text": "Ich durfte klettern.", "translation": "I was allowed to climb.", "note": "Two verbs: durfte in second place, klettern at the end." },
+        { "text": "Als Kind durfte ich klettern.", "translation": "As a child I was allowed to climb.", "note": "Als Kind takes first place, so ich moves behind the verb." },
+        { "text": "Als Kind durfte ich nicht klettern.", "translation": "As a child I wasn't allowed to climb.", "note": "Nicht stands before the second verb." },
+        {
+          "text": "Als Kind durfte ich im Kindergarten nicht auf den Tisch klettern.",
+          "translation": "As a child I wasn't allowed to climb on the table at nursery school.",
+          "note": "Auf den Tisch, because you move onto it."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "In the past I could sing well.",
+          "wrong": "Früher könnte ich gut singen.",
+          "right": "Früher konnte ich gut singen.",
+          "why": "With dots, könnte means \"could\" as in \"it could rain\" or \"could you help me\". The past has no dots."
+        },
+        { "en": "We had to wait.", "wrong": "Wir mussten gewartet.", "right": "Wir mussten warten.", "why": "Mussten already shows the past. The second verb keeps its basic form." }
+      ],
+      "dialogue": {
+        "scene": "Sofia is having cake with her grandpa.",
+        "lines": [
+          { "who": "Sofia", "text": "Opa, wie war deine Kindheit?", "translation": "Grandpa, what was your childhood like?" },
+          { "who": "Grandpa", "text": "Schön! Aber die Lehrer waren streng. Wir durften nicht laut reden.", "translation": "Lovely! But the teachers were strict. We weren't allowed to talk loudly." },
+          { "who": "Sofia", "text": "Hattet ihr viel Spielzeug?", "translation": "Did you have a lot of toys?" },
+          { "who": "Grandpa", "text": "Nein, aber wir konnten im Wald spielen und klettern.", "translation": "No, but we could play and climb in the forest." },
+          { "who": "Sofia", "text": "Hat deine Mutter das erlaubt?", "translation": "Did your mother allow that?" },
+          { "who": "Grandpa", "text": "Nein, sie hat es verboten!", "translation": "No, she forbade it!" },
+          { "who": "Sofia", "text": "Und was habt ihr gemacht?", "translation": "And what did you do?" },
+          { "who": "Grandpa", "text": "Wir sind ganz leise geklettert.", "translation": "We climbed very quietly." }
+        ],
+        "check": {
+          "q": "Climbing was forbidden. What did Grandpa do?",
+          "options": ["He climbed anyway, but quietly.", "He stayed at home.", "He asked his teacher."],
+          "answer": 0,
+          "why": "His last line says it: Wir sind ganz leise geklettert."
+        }
+      },
+      "test": [
+        {
+          "q": "What does Ich musste nicht arbeiten mean?",
+          "options": ["I wasn't allowed to work.", "I couldn't work.", "I didn't have to work."],
+          "answer": 2,
+          "why": "Nicht müssen means that there is no need. \"Wasn't allowed to\" is durfte nicht."
+        },
+        {
+          "q": "What does Früher habe ich viel gemalt mean?",
+          "options": ["I must paint more.", "I used to paint a lot.", "I got up early to paint."],
+          "answer": 1,
+          "why": "Früher with a past form is \"used to\". \"Early\" is früh."
+        }
+      ],
+      "culture": "English borrowed the word kindergarten from German. Friedrich Fröbel, a teacher, chose the name in 1840 for a place where small children learn by playing. In Germany it isn't part of school: children go there from about three until they start school at six."
+    },
+    {
+      "slug": "since-and-ago",
+      "title": "Since and ago: seit and vor",
+      "goal": "Say how long ago something was and how long you have done it.",
+      "description": "How do you say \"two years ago\" and \"for two years\" in German? Learn vor and seit, and why German says \"I live here since two years\". With audio.",
+      "intro": "How long have you lived here? When did you two meet? These questions come up at every party. Two little words answer them, vor and seit, and one of them comes with a surprise about the verb.",
+      "sentence": {
+        "text": "Ich wohne seit zwei Jahren hier und habe vor einem Monat geheiratet.",
+        "translation": "I've lived here for two years and got married a month ago.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "wohne", "means": "live", "note": "Present, because I still live here.", "grammar": true },
+          { "t": "seit", "means": "for, since", "note": "For something that started in the past and still goes on.", "grammar": true },
+          { "t": "zwei", "means": "two" },
+          { "t": "Jahren", "means": "years", "note": "Jahre gets an -n after seit." },
+          { "t": "hier", "means": "here" },
+          { "t": "und", "means": "and" },
+          { "t": "habe", "means": "have" },
+          { "t": "vor", "means": "ago", "note": "It stands before the time, not after it.", "grammar": true },
+          { "t": "einem", "means": "a", "note": "Monat is a der word, so it is einem after vor." },
+          { "t": "Monat", "means": "month" },
+          { "t": "geheiratet.", "means": "got married", "note": "From heiraten." }
+        ]
+      },
+      "words": ["seit", "umziehen", "heiraten", "bis", "dauern", "lange", "kennenlernen", "der-job", "damals"],
+      "grammar": {
+        "title": "vor for \"ago\", seit for \"up to now\"",
+        "body": [
+          "Vor means \"ago\", and it stands before the time: vor einem Jahr, \"a year ago\". The verb is in the past: Ich bin vor einem Jahr umgezogen.",
+          "Seit means \"since\" or \"for\", up to now. If something still goes on, German uses the present: Ich wohne seit einem Jahr hier, \"I have lived here for a year\". Word for word, it is \"I live here since a year\". With \"not\", you often hear the past: Ich habe ihn seit einem Jahr nicht gesehen.",
+          "After both words you need the forms you know from mit: einem Monat, einer Woche, zwei Jahren. In the plural, Jahre, Monate and Tage get an extra -n.",
+          "Bis is \"until\" or \"to\": von acht bis zehn. Ab is \"from\": ab Montag. If something is over, you just name the time: Ich habe zwei Jahre in Rom gewohnt."
+        ],
+        "pattern": "seit + time + present, vor + time + past",
+        "table": {
+          "head": ["Word", "... ago", "for ... (up to now)"],
+          "rows": [["der Monat", "vor einem Monat", "seit drei Monaten"], ["die Woche", "vor einer Woche", "seit drei Wochen"], ["das Jahr", "vor einem Jahr", "seit drei Jahren"], ["der Tag", "vor einem Tag", "seit drei Tagen"]]
+        },
+        "examples": [
+          { "text": "Wie lange dauert der Film?", "translation": "How long does the film last?" },
+          { "text": "Der Kurs dauert von acht bis zehn.", "translation": "The course lasts from eight to ten." },
+          { "text": "Ich habe Lena vor einem Jahr kennengelernt.", "translation": "I got to know Lena a year ago." }
+        ],
+        "tip": "Ask yourself: is it still true? If yes, take seit and the present. If it happened at one point in the past, take vor and a past form.",
+        "check": {
+          "q": "You moved to Berlin six years ago, and you still live there. What do you say?",
+          "options": ["Ich habe sechs Jahre in Berlin gewohnt.", "Ich wohne seit sechs Jahren in Berlin.", "Ich wohne vor sechs Jahren in Berlin."],
+          "answer": 1,
+          "why": "It still goes on, so you need seit and the present. The first sentence says that you don't live there any more."
+        }
+      },
+      "fill": [
+        { "text": "Der Zug ist __ zehn Minuten abgefahren.", "translation": "The train left ten minutes ago.", "options": ["vor", "seit", "bis"], "answer": 0, "why": "\"Ago\" is vor, and it comes before the time." },
+        {
+          "text": "Wie lange __ ihr euch schon?",
+          "translation": "How long have you known each other? (to two friends)",
+          "options": ["habt", "kennt", "gekannt"],
+          "answer": 1,
+          "why": "You still know each other, so German uses the present: ihr kennt euch."
+        },
+        {
+          "text": "Mia lernt __ einem Jahr Deutsch.",
+          "translation": "Mia has been learning German for a year.",
+          "options": ["vor", "bis", "seit"],
+          "answer": 2,
+          "why": "She is still learning. The present lernt goes with seit."
+        }
+      ],
+      "build": [
+        { "en": "We got to know each other three years ago.", "tiles": ["Wir", "haben", "uns", "vor", "drei Jahren", "kennengelernt."] },
+        {
+          "en": "How long have you been learning German? (to a friend)",
+          "tiles": ["Wie lange", "lernst", "du", "schon", "Deutsch?"],
+          "also": [["Wie lange", "schon", "lernst", "du", "Deutsch?"]]
+        },
+        { "en": "Paul moved house a week ago.", "tiles": ["Paul", "ist", "vor", "einer Woche", "umgezogen."] }
+      ],
+      "grow": [
+        { "text": "Ich arbeite hier.", "translation": "I work here.", "note": "The present: it is true now." },
+        { "text": "Ich arbeite seit einem Jahr hier.", "translation": "I've been working here for a year.", "note": "Seit einem Jahr goes before the place. The verb doesn't change." },
+        { "text": "Ich arbeite seit einem Jahr hier und mag meinen Job.", "translation": "I've been working here for a year and I like my job.", "note": "A second verb for the same person." },
+        {
+          "text": "Ich arbeite seit einem Jahr hier und mag meinen Job, aber vor einem Monat war ich krank.",
+          "translation": "I've been working here for a year and I like my job, but a month ago I was ill.",
+          "note": "Seit with the present, vor with the past."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I've lived here for two years, and I still do.",
+          "wrong": "Ich habe zwei Jahre hier gelebt.",
+          "right": "Ich lebe seit zwei Jahren hier.",
+          "why": "The first sentence is good German, but it means that you lived here once and it is over. If you still live here, you need the present with seit."
+        },
+        { "en": "He came an hour ago.", "wrong": "Er ist eine Stunde vor gekommen.", "right": "Er ist vor einer Stunde gekommen.", "why": "\"Ago\" comes after the time in English, but vor comes before it." }
+      ],
+      "dialogue": {
+        "scene": "Herr Klein has moved into the house. He meets Frau Yilmaz on the stairs.",
+        "lines": [
+          { "who": "Herr Klein", "text": "Wohnen Sie schon lange hier, Frau Yilmaz?", "translation": "Have you lived here for a long time, Ms Yilmaz?" },
+          { "who": "Frau Yilmaz", "text": "Seit zwanzig Jahren. Und Sie?", "translation": "For twenty years. And you?" },
+          { "who": "Herr Klein", "text": "Erst seit einem Monat. Ich habe einen Job in der Stadt.", "translation": "Only for a month. I've got a job in town." },
+          { "who": "Frau Yilmaz", "text": "Und wohnen Sie allein?", "translation": "And do you live alone?" },
+          { "who": "Herr Klein", "text": "Nein, mit meiner Frau. Wir haben vor einem Jahr geheiratet.", "translation": "No, with my wife. We got married a year ago." },
+          { "who": "Frau Yilmaz", "text": "Schön! Und wo haben Sie sich kennengelernt?", "translation": "Lovely! And where did you meet?" },
+          { "who": "Herr Klein", "text": "Im Zug nach Köln. Damals hat die Reise acht Stunden gedauert!", "translation": "On the train to Cologne. The trip took eight hours that time!" },
+          { "who": "Frau Yilmaz", "text": "Pech mit dem Zug, Glück mit der Frau!", "translation": "Unlucky with the train, lucky with your wife!" }
+        ],
+        "check": { "q": "Where did Herr Klein meet his wife?", "options": ["At work", "In the house", "On a train"], "answer": 2, "why": "He says: Im Zug nach Köln. The train was very slow, so they had time to talk." }
+      },
+      "test": [
+        {
+          "q": "Tim says: \"Ich bin seit einer Woche krank.\" What do you know?",
+          "options": ["He is still ill.", "He was ill a week ago and is fine now.", "He will be ill for a week."],
+          "answer": 0,
+          "why": "Seit with the present means that it still goes on."
+        },
+        { "q": "What does bis Montag mean?", "options": ["since Monday", "until Monday", "a Monday ago"], "answer": 1, "why": "Bis looks at the end of a time: until. \"Since Monday\" is seit Montag." }
+      ],
+      "culture": "In Germany, only a wedding at the Standesamt, the registry office, counts in law. Many couples have a second one in a church, often on another day. On the evening before, some friends come and smash old plates at the door for luck. That party is called Polterabend."
+    },
+    {
+      "slug": "first-then",
+      "title": "First, then, after that",
+      "goal": "Tell a story step by step.",
+      "description": "Tell a story in German step by step: zuerst, dann, danach, später, am Ende. See where the verb goes after each word, and how nach differs from danach.",
+      "intro": "A good story needs an order: what came first, what came next, and how it ended. German has a handful of words for this. They like first place, and you already know what the verb does then.",
+      "sentence": {
+        "text": "Zuerst haben wir gegessen, dann sind wir ins Kino gegangen.",
+        "translation": "First we ate, then we went to the cinema.",
+        "parts": [
+          { "t": "Zuerst", "means": "first", "note": "The first step. It takes first place.", "grammar": true },
+          { "t": "haben", "means": "have", "note": "The verb stays in second place." },
+          { "t": "wir", "means": "we", "note": "It moves behind the verb.", "grammar": true },
+          { "t": "gegessen,", "means": "eaten" },
+          { "t": "dann", "means": "then", "note": "The next step. Now the verb must follow again.", "grammar": true },
+          { "t": "sind", "means": "have", "note": "Gehen takes sein." },
+          { "t": "wir", "means": "we" },
+          { "t": "ins", "means": "to the", "note": "in + das = ins." },
+          { "t": "Kino", "means": "cinema" },
+          { "t": "gegangen.", "means": "gone" }
+        ]
+      },
+      "words": ["zuerst", "dann", "ploetzlich", "die-geschichte", "danach", "spaeter", "der-anfang", "das-ende", "vorher"],
+      "grammar": {
+        "title": "Order words come first, the verb comes second",
+        "body": [
+          "Zuerst, dann, danach and später put a story in order. They usually stand in first place. The verb comes right after them, and the person after the verb: Dann sind wir gegangen.",
+          "Am Anfang is \"at the beginning\" and am Ende is \"in the end\". Plötzlich, \"suddenly\", brings a surprise. They all work in the same way.",
+          "To say \"after the meal\", use nach and the forms you know from mit: nach dem Essen, nach der Arbeit. \"Before\" is vor: vor dem Essen, vor der Arbeit. With a length of time, vor is still \"ago\": vor einer Stunde.",
+          "Nach and vor always have something after them, usually a noun. On their own, the words are danach, \"after that\", and vorher, \"before that\"."
+        ],
+        "pattern": "zuerst / dann / danach + verb + person + ...",
+        "table": {
+          "head": ["First place", "Verb", "Person", "The rest"],
+          "rows": [
+            ["Zuerst", "habe", "ich", "geduscht."],
+            ["Dann", "bin", "ich", "zum Bahnhof gegangen."],
+            ["Plötzlich", "war", "der Zug", "weg."],
+            ["Nach dem Essen", "haben", "wir", "geredet."],
+            ["Am Ende", "waren", "alle", "müde."]
+          ]
+        },
+        "examples": [
+          { "text": "Danach haben wir einen Kaffee getrunken.", "translation": "After that we had a coffee." },
+          { "text": "Nach der Arbeit bin ich müde.", "translation": "I'm tired after work." },
+          { "text": "Am Ende war alles gut.", "translation": "In the end everything was fine." }
+        ],
+        "tip": "The verb has a reserved seat: number two. If dann sits in seat one, the person has to take seat three.",
+        "check": {
+          "q": "How do you say \"Then I went home\"?",
+          "options": ["Dann ich bin nach Hause gegangen.", "Dann bin ich nach Hause gegangen.", "Dann ich nach Hause gegangen bin."],
+          "answer": 1,
+          "why": "Dann takes first place, so the verb bin comes next and ich moves behind it."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ dem Essen haben wir Kaffee getrunken.",
+          "translation": "After the meal we had coffee.",
+          "options": ["Danach", "Nach", "Dann"],
+          "answer": 1,
+          "why": "Before a noun you need nach. Danach and dann stand on their own."
+        },
+        {
+          "text": "Zuerst haben wir gekocht, dann __ gegessen.",
+          "translation": "First we cooked, then we ate.",
+          "options": ["haben wir", "wir haben", "sind wir"],
+          "answer": 0,
+          "why": "After dann comes the verb, and eating takes haben."
+        },
+        {
+          "text": "Wir waren im Wald. __ war ein Hund da!",
+          "translation": "We were in the forest. Suddenly there was a dog!",
+          "options": ["Zuerst", "Vorher", "Plötzlich"],
+          "answer": 2,
+          "why": "Plötzlich is \"suddenly\". Zuerst is \"first\" and vorher is \"before that\"."
+        }
+      ],
+      "build": [
+        { "en": "First I have a shower, then I have breakfast.", "tiles": ["Zuerst", "dusche", "ich,", "dann", "frühstücke", "ich."] },
+        { "en": "At the beginning the film was boring, but later we laughed.", "tiles": ["Am Anfang", "war", "der Film", "langweilig,", "aber", "später", "haben wir gelacht."] },
+        { "en": "After work we went to the cinema.", "tiles": ["Nach", "der Arbeit", "sind", "wir", "ins Kino", "gegangen."] }
+      ],
+      "grow": [
+        { "text": "Ich habe gefrühstückt.", "translation": "I had breakfast.", "note": "One step, nothing before or after it." },
+        { "text": "Zuerst habe ich gefrühstückt.", "translation": "First I had breakfast.", "note": "Zuerst takes first place, and ich moves behind habe." },
+        { "text": "Zuerst habe ich gefrühstückt, dann bin ich zur Arbeit gefahren.", "translation": "First I had breakfast, then I went to work.", "note": "The same order after dann: verb, person." },
+        {
+          "text": "Zuerst habe ich gefrühstückt, dann bin ich zur Arbeit gefahren. Dort war niemand.",
+          "translation": "First I had breakfast, then I went to work. Nobody was there.",
+          "note": "Dort, \"there\", takes first place too."
+        },
+        {
+          "text": "Zuerst habe ich gefrühstückt, dann bin ich zur Arbeit gefahren. Dort war niemand. Es war Sonntag!",
+          "translation": "First I had breakfast, then I went to work. Nobody was there. It was Sunday!",
+          "note": "A good story has a surprise at the end."
+        }
+      ],
+      "mistakes": [
+        { "en": "Then we danced.", "wrong": "Dann wir haben getanzt.", "right": "Dann haben wir getanzt.", "why": "In a statement like this, the verb comes second. Dann is number one, so haben is number two." },
+        {
+          "en": "After that we went home.",
+          "wrong": "Nach sind wir nach Hause gegangen.",
+          "right": "Danach sind wir nach Hause gegangen.",
+          "why": "Nach needs something after it, as in nach dem Essen. On its own, the word is danach."
+        }
+      ],
+      "dialogue": {
+        "scene": "Lena has a scary story for Jonas. At least the beginning is scary.",
+        "lines": [
+          { "who": "Lena", "text": "Ich habe eine Geschichte für dich! Am Anfang war ich allein zu Hause.", "translation": "I've got a story for you! At the beginning I was home alone." },
+          { "who": "Jonas", "text": "Und dann?", "translation": "And then?" },
+          { "who": "Lena", "text": "Zuerst habe ich gelesen. Plötzlich habe ich etwas in der Küche gehört!", "translation": "First I read. Suddenly I heard something in the kitchen!" },
+          { "who": "Jonas", "text": "Oh nein! War vorher alles ruhig?", "translation": "Oh no! Was everything quiet before?" },
+          { "who": "Lena", "text": "Ja! Ich bin ganz langsam in die Küche gegangen.", "translation": "Yes! I went into the kitchen very slowly." },
+          { "who": "Jonas", "text": "Und was ist danach passiert?", "translation": "And what happened after that?" },
+          { "who": "Lena", "text": "Da war die Katze! Aber mein Fisch war nicht mehr da.", "translation": "There was the cat! But my fish wasn't there any more." },
+          { "who": "Jonas", "text": "Ein gutes Ende! Für die Katze.", "translation": "A good ending! For the cat." }
+        ],
+        "check": { "q": "What did Lena hear in the kitchen?", "options": ["The cat", "The window", "Jonas"], "answer": 0, "why": "She found the cat there, and her fish was gone." }
+      },
+      "test": [
+        {
+          "q": "Which word can stand on its own and means \"after that\"?",
+          "options": ["nach", "vorher", "danach"],
+          "answer": 2,
+          "why": "Danach stands on its own. Nach needs something after it, as in nach dem Essen, and vorher is \"before that\"."
+        },
+        {
+          "q": "You take your tablets vor dem Essen. When is that?",
+          "options": ["After the meal", "Before the meal", "During the meal"],
+          "answer": 1,
+          "why": "Vor with a noun is \"before\". \"After the meal\" is nach dem Essen."
+        }
+      ],
+      "culture": "On German television, the evening film usually starts at 20:15, not on the hour. First comes the Tagesschau, the best-known news programme. It has started at eight in the evening for decades and lasts fifteen minutes. Many other channels start their films at 20:15 too."
+    },
+    {
+      "slug": "once-upon-a-time",
+      "title": "Once upon a time: ging, kam, sah",
+      "goal": "Read a fairy tale and understand the written past.",
+      "description": "Books, news and fairy tales use a short German past: ging, kam, sah, sagte. Learn to spot it, and read a little fairy tale about a king and a wolf.",
+      "intro": "Open a German book and you find words such as ging, kam and sah. They mean the same as the past you know, but they belong to stories and news. War and hatte have already shown you how they work.",
+      "sentence": {
+        "text": "Der Wolf ging in den Wald und kam nie wieder.",
+        "translation": "The wolf went into the forest and never came back.",
+        "parts": [
+          { "t": "Der", "means": "the" },
+          { "t": "Wolf", "means": "wolf" },
+          { "t": "ging", "means": "went", "note": "From gehen. One word instead of ist gegangen.", "grammar": true },
+          { "t": "in", "means": "into" },
+          { "t": "den", "means": "the", "note": "Den, because he moves into the forest." },
+          { "t": "Wald", "means": "forest" },
+          { "t": "und", "means": "and" },
+          { "t": "kam", "means": "came", "note": "From kommen.", "grammar": true },
+          { "t": "nie", "means": "never" },
+          { "t": "wieder.", "means": "again", "note": "Nie wieder is \"never again\"." }
+        ]
+      },
+      "words": ["sterben", "leben", "arm", "der-wolf", "das-maerchen", "der-koenig", "das-schloss", "die-tochter"],
+      "grammar": {
+        "title": "The past in books: one word",
+        "body": [
+          "In books, news and fairy tales, the past is often one word: er ging instead of er ist gegangen. In conversation, most people keep saying er ist gegangen. The meaning is the same.",
+          "Regular verbs get -te: machen, machte; sagen, sagte; leben, lebte. Others change their vowel and get no ending for ich and er: gehen, ging; kommen, kam; sehen, sah; geben, gab; finden, fand; sterben, starb. Es gab is \"there was\" or \"there were\".",
+          "Ich and er are twins again: ich ging, er ging. For the others you know the endings: du gingst, wir gingen. You will mostly read the er and sie forms.",
+          "This is the middle one of the three forms: finden, fand, gefunden. Now your rhyme is complete."
+        ],
+        "pattern": "regular verbs: -te, others: new vowel and no ending for ich and er",
+        "table": {
+          "head": ["Who", "machen", "gehen", "sehen"],
+          "rows": [
+            ["ich", "machte", "ging", "sah"],
+            ["du", "machtest", "gingst", "sahst"],
+            ["er / sie / es", "machte", "ging", "sah"],
+            ["wir", "machten", "gingen", "sahen"],
+            ["ihr", "machtet", "gingt", "saht"],
+            ["sie / Sie", "machten", "gingen", "sahen"]
+          ]
+        },
+        "examples": [
+          { "text": "Es war einmal ein König.", "translation": "Once upon a time there was a king." },
+          { "text": "Oma erzählte ein Märchen.", "translation": "Grandma told a fairy tale." },
+          { "text": "Im Wald gab es einen Wolf.", "translation": "There was a wolf in the forest." }
+        ],
+        "tip": "Es war einmal, \"there once was\", opens many German fairy tales. When you read it, get ready for ging, kam and sah.",
+        "check": {
+          "q": "A fairy tale says \"The wolf came and saw the girl\". Which sentence is right?",
+          "options": ["Der Wolf kommte und sehte das Mädchen.", "Der Wolf kam und sah das Mädchen.", "Der Wolf kamt und saht das Mädchen."],
+          "answer": 1,
+          "why": "Kommen and sehen change their vowel: kam, sah. For one person there is no ending."
+        }
+      },
+      "fill": [
+        {
+          "text": "Das Mädchen __ in den Wald und sah einen Wolf.",
+          "translation": "The girl went into the forest and saw a wolf.",
+          "options": ["gehte", "gegangen", "ging"],
+          "answer": 2,
+          "why": "Gehen has its own form: ging. Gegangen would need ist before it."
+        },
+        { "text": "Die Tochter __ allein in einem Schloss.", "translation": "The daughter lived alone in a castle.", "options": ["lebte", "gelebt", "lebten"], "answer": 0, "why": "Leben is regular: -te for one person." },
+        { "text": "Der König __ nichts.", "translation": "The king said nothing.", "options": ["sagtet", "sagte", "gesagt"], "answer": 1, "why": "Sagen is regular, and the er form is sagte. Gesagt would need hat." }
+      ],
+      "build": [
+        { "en": "Once upon a time there was a poor king.", "tiles": ["Es war", "einmal", "ein", "armer", "König."] },
+        { "en": "The wolf came out of the forest and saw the castle.", "tiles": ["Der Wolf", "kam", "aus dem Wald", "und", "sah", "das Schloss."] },
+        { "en": "The daughter found the ring and gave it to the king.", "tiles": ["Die Tochter", "fand", "den Ring", "und", "gab", "ihn", "dem König."] }
+      ],
+      "grow": [
+        { "text": "Es war einmal ein König.", "translation": "Once upon a time there was a king.", "note": "This is how fairy tales begin." },
+        { "text": "Es war einmal ein König. Er lebte in einem Schloss.", "translation": "Once upon a time there was a king. He lived in a castle.", "note": "Lebte: a regular verb with -te." },
+        {
+          "text": "Es war einmal ein König. Er lebte in einem Schloss und hatte eine Tochter.",
+          "translation": "Once upon a time there was a king. He lived in a castle and had a daughter.",
+          "note": "Hatte works in books and in conversation."
+        },
+        {
+          "text": "Es war einmal ein König. Er lebte in einem Schloss und hatte eine Tochter. Plötzlich kam ein Wolf.",
+          "translation": "Once upon a time there was a king. He lived in a castle and had a daughter. Suddenly a wolf came.",
+          "note": "After plötzlich, the verb comes second: kam."
+        }
+      ],
+      "mistakes": [
+        { "en": "The king went home.", "wrong": "Der König gehte nach Hause.", "right": "Der König ging nach Hause.", "why": "Gehen isn't regular. English has \"went\", not \"goed\", and German has ging." },
+        { "en": "She saw the wolf.", "wrong": "Sie saht den Wolf.", "right": "Sie sah den Wolf.", "why": "In the past, er and sie have no -t. They look like ich: ich sah, sie sah." }
+      ],
+      "dialogue": {
+        "scene": "Bedtime. Paul reads a fairy tale to little Mia.",
+        "lines": [
+          { "who": "Paul", "text": "\"Es war einmal ein König. Er lebte in einem Schloss.\"", "translation": "\"Once upon a time there was a king. He lived in a castle.\"" },
+          { "who": "Mia", "text": "War er arm?", "translation": "Was he poor?" },
+          { "who": "Paul", "text": "Nein, er hatte viel Geld. \"Ein Wolf kam und hatte Hunger.\"", "translation": "No, he had a lot of money. \"A wolf came and was hungry.\"" },
+          { "who": "Mia", "text": "Ist der König gestorben?", "translation": "Did the king die?" },
+          { "who": "Paul", "text": "Nein! \"Der König gab dem Wolf eine Suppe.\"", "translation": "No! \"The king gave the wolf some soup.\"" },
+          { "who": "Mia", "text": "Und dann?", "translation": "And then?" },
+          { "who": "Paul", "text": "\"Der Wolf probierte die Suppe und ging schnell nach Hause.\"", "translation": "\"The wolf tried the soup and quickly went home.\"" },
+          { "who": "Mia", "text": "Papa, war das deine Suppe?", "translation": "Daddy, was that your soup?" }
+        ],
+        "check": {
+          "q": "What does Mia think of her dad's soup?",
+          "options": ["It is good enough for a king.", "She wants some now.", "It isn't very good."],
+          "answer": 2,
+          "why": "The wolf ran away from the soup, and Mia thinks of her dad's cooking."
+        }
+      },
+      "story": {
+        "title": "The wolf and the king's daughter",
+        "lines": [
+          { "text": "Es war einmal ein Wolf. Er lebte im Wald und war sehr arm.", "translation": "Once upon a time there was a wolf. He lived in the forest and was very poor." },
+          { "text": "Im Schloss gab es viel Essen, aber der König war streng und gab ihm nichts.", "translation": "There was a lot of food in the castle, but the king was strict and gave him nothing." },
+          { "text": "Der König hatte eine Tochter. Sie ging oft in den Wald.", "translation": "The king had a daughter. She often went into the forest." },
+          { "text": "Dort sah sie den Wolf und gab ihm Brot.", "translation": "There she saw the wolf and gave him bread." },
+          { "text": "Im Winter kam der Schnee, und die Tochter fand das Schloss nicht mehr.", "translation": "In winter the snow came, and the daughter couldn't find the castle any more." },
+          { "text": "Plötzlich kam der Wolf und sagte: \"Komm mit, ich helfe dir!\"", "translation": "Suddenly the wolf came and said: \"Come with me, I'll help you!\"" },
+          { "text": "So kam sie nach Hause, und der König sagte: \"Danke, lieber Wolf!\"", "translation": "So she got home, and the king said: \"Thank you, dear wolf!\"" },
+          { "text": "Danach lebte der Wolf im Schloss. Das Essen war gut, aber das Sofa war noch besser.", "translation": "After that the wolf lived in the castle. The food was good, but the sofa was even better." }
+        ],
+        "check": {
+          "q": "How did the daughter get home in the snow?",
+          "options": ["The wolf helped her.", "The king found her.", "She waited until spring."],
+          "answer": 0,
+          "why": "The wolf says Ich helfe dir, \"I'll help you\", and so she gets home."
+        }
+      },
+      "test": [
+        { "q": "What does Es gab kein Brot mean?", "options": ["He gave no bread.", "There was no bread.", "It wasn't his bread."], "answer": 1, "why": "Es gab is the past of es gibt: \"there was\"." },
+        { "q": "Which three forms belong together?", "options": ["sehen, sah, gesehen", "sehen, sehte, gesehen", "sehen, sah, geseht"], "answer": 0, "why": "Sehen changes its vowel to sah, and its ge-form ends in -en." }
+      ],
+      "culture": "Jacob and Wilhelm Grimm published their first book of fairy tales in 1812. The best-known last sentence of a German tale is this one: Und wenn sie nicht gestorben sind, dann leben sie noch heute. \"And if they haven't died, they are still alive today.\""
+    }
+  ]
+}

@@ -1,0 +1,588 @@
+{
+  "slug": "can-want-must",
+  "title": "Can, want, must",
+  "goal": "Say what you can, want and have to do, and what is allowed.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "can-you",
+      "title": "Can you swim? können",
+      "goal": "Say what you can and can't do, and ask others.",
+      "description": "Say what you can do in German with ich kann, du kannst and wir können. Learn why the second verb waits at the end, and talk about music, languages and sport.",
+      "intro": "With one new verb, können, all the verbs you know become twice as useful. You can say what you are good at, ask for help and turn down an invitation. The new thing is the place of the second verb: it waits until the very end.",
+      "sentence": {
+        "text": "Ich kann gut schwimmen, aber ich kann nicht Rad fahren.",
+        "translation": "I can swim well, but I can't ride a bike.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "kann", "means": "can", "note": "From können. With ich, it has an a and no ending.", "grammar": true },
+          { "t": "gut", "means": "well" },
+          { "t": "schwimmen,", "means": "swim", "note": "The second verb goes to the end, in the form from the dictionary.", "grammar": true },
+          { "t": "aber", "means": "but" },
+          { "t": "ich", "means": "I" },
+          { "t": "kann", "means": "can", "grammar": true },
+          { "t": "nicht", "means": "not" },
+          { "t": "Rad fahren.", "means": "ride a bike", "note": "Two words that belong together. Again at the end.", "grammar": true }
+        ]
+      },
+      "words": ["koennen", "malen", "schnell", "das-klavier", "rad-fahren", "die-sprache", "die-gitarre", "langsam"],
+      "grammar": {
+        "title": "kann in second place, the other verb at the end",
+        "body": [
+          "Können means \"can\". For one person it has an a: ich kann, du kannst, er kann. Ich and er have no ending, just as in ich mag, er mag. For several people and for the polite Sie, the ö comes back: wir können, Sie können.",
+          "The second verb says what you can do. It goes to the end of the sentence and keeps its -en: Ich kann heute nicht kommen. English keeps the two verbs together, German puts everything else between them.",
+          "In a question, können goes first, and the other verb still waits at the end: Kannst du Klavier spielen? With instruments, there is no word for \"the\".",
+          "With languages you can even leave out the second verb: Ich kann Deutsch means \"I can speak German\"."
+        ],
+        "pattern": "person + können + rest + verb in -en",
+        "table": {
+          "head": ["Who", "können", "Middle", "End"],
+          "rows": [
+            ["ich", "kann", "gut", "malen"],
+            ["du", "kannst", "schnell", "lesen"],
+            ["er / sie / es", "kann", "Klavier", "spielen"],
+            ["wir", "können", "heute nicht", "kommen"],
+            ["ihr", "könnt", "gut", "kochen"],
+            ["sie / Sie", "können", "drei Sprachen", "sprechen"]
+          ]
+        },
+        "examples": [
+          { "text": "Kannst du Gitarre spielen?", "translation": "Can you play the guitar? (to a friend)" },
+          { "text": "Meine Mutter kann drei Sprachen.", "translation": "My mother can speak three languages." },
+          { "text": "Wir können heute nicht kommen.", "translation": "We can't come today." }
+        ],
+        "tip": "The two verbs hold the sentence together like a pair of brackets: kann opens it, and the second verb closes it.",
+        "check": {
+          "q": "How do you say \"Lena can read fast\"?",
+          "options": ["Lena kann lesen schnell.", "Lena kann schnell lesen.", "Lena kann schnell liest."],
+          "answer": 1,
+          "why": "The second verb goes to the end and keeps the form from the dictionary: lesen."
+        }
+      },
+      "fill": [
+        { "text": "Tim __ gut malen.", "translation": "Tim can paint well.", "options": ["kannt", "können", "kann"], "answer": 2, "why": "With er and sie, können has no ending: Tim kann." },
+        { "text": "__ ihr heute kommen?", "translation": "Can you come today? (to two friends)", "options": ["Könnt", "Kannst", "Können"], "answer": 0, "why": "Ihr takes -t: ihr könnt." },
+        {
+          "text": "Kannst du das Auto __?",
+          "translation": "Can you wash the car? (to a friend)",
+          "options": ["wäschst", "waschen", "wäscht"],
+          "answer": 1,
+          "why": "Only kannst changes with the person. The second verb stays as in the dictionary."
+        }
+      ],
+      "build": [
+        { "en": "Can your brother ride a bike? (to a friend)", "tiles": ["Kann", "dein", "Bruder", "Rad", "fahren?"] },
+        { "en": "My sister can paint well, but she can't dance.", "tiles": ["Meine Schwester", "kann", "gut malen,", "aber", "sie kann", "nicht", "tanzen."] },
+        { "en": "Can you speak slowly, please? (polite)", "tiles": ["Können", "Sie", "bitte", "langsam", "sprechen?"] }
+      ],
+      "grow": [
+        { "text": "Ich kann schwimmen.", "translation": "I can swim.", "note": "Können and a second verb." },
+        { "text": "Ich kann gut schwimmen.", "translation": "I can swim well.", "note": "Gut goes between the two verbs." },
+        { "text": "Ich kann gut schwimmen, aber nicht schnell.", "translation": "I can swim well, but not fast.", "note": "The second half doesn't need to repeat the verbs." },
+        {
+          "text": "Ich kann gut schwimmen, aber nicht schnell. Kannst du auch schwimmen?",
+          "translation": "I can swim well, but not fast. Can you swim too?",
+          "note": "In the question, kannst goes first and schwimmen stays at the end."
+        }
+      ],
+      "mistakes": [
+        { "en": "I can play the guitar.", "wrong": "Ich kann spielen Gitarre.", "right": "Ich kann Gitarre spielen.", "why": "The second verb has to wait until the end." },
+        { "en": "She can swim.", "wrong": "Sie kann schwimmt.", "right": "Sie kann schwimmen.", "why": "Kann shows the person already, so schwimmen gets no ending of its own." }
+      ],
+      "dialogue": {
+        "scene": "Emre would like to play in Nele's band.",
+        "lines": [
+          { "who": "Nele", "text": "Kannst du Gitarre spielen, Emre?", "translation": "Can you play the guitar, Emre?" },
+          { "who": "Emre", "text": "Ja, aber nicht sehr gut.", "translation": "Yes, but not very well." },
+          { "who": "Nele", "text": "Und Klavier?", "translation": "And the piano?" },
+          { "who": "Emre", "text": "Nein. Aber ich kann gut kochen!", "translation": "No. But I can cook well!" },
+          { "who": "Nele", "text": "Wirklich? Wir können nicht kochen. Kommst du am Montag?", "translation": "Really? We can't cook. Are you coming on Monday?" }
+        ],
+        "check": { "q": "Why does Nele want Emre to come?", "options": ["He plays the guitar very well", "He can cook", "He can play the piano"], "answer": 1, "why": "The band can't cook, but Emre says: Ich kann gut kochen!" }
+      },
+      "test": [
+        { "q": "Which word is missing? \"Meine Kinder ___ zwei Sprachen sprechen.\"", "options": ["kann", "könnt", "können", "kannst"], "answer": 2, "why": "Meine Kinder is \"they\", so the form is können." },
+        {
+          "q": "Somebody speaks too fast for you. What do you say?",
+          "options": ["Können Sie bitte langsam sprechen?", "Können Sie bitte sprechen langsam?", "Sie bitte langsam sprechen können?"],
+          "answer": 0,
+          "why": "In a question können goes first, and sprechen stands at the end."
+        }
+      ],
+      "culture": "Many children in Germany learn to swim on a course and then get a badge with a little seahorse, das Seepferdchen. It is often sewn onto their swimming things, and they are very proud of it."
+    },
+    {
+      "slug": "want-and-would-like",
+      "title": "I want, I would like",
+      "goal": "Say what you want to do, strongly or politely.",
+      "description": "Say what you want in German: ich will is strong, ich möchte is polite. Learn all the forms, avoid the trap with English \"will\", and plan a holiday. With audio.",
+      "intro": "You already order with ich möchte. Now you add a second verb to it and say what you would like to do. And you meet its strong brother, ich will. Careful, it looks like English, but it means something else.",
+      "sentence": {
+        "text": "Ich möchte das Museum besuchen, aber die Kinder wollen Eis essen.",
+        "translation": "I'd like to visit the museum, but the children want to eat ice cream.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "möchte", "means": "would like", "note": "The polite way to say what you want.", "grammar": true },
+          { "t": "das", "means": "the" },
+          { "t": "Museum", "means": "museum" },
+          { "t": "besuchen,", "means": "visit", "note": "The second verb goes to the end, without a word for \"to\".", "grammar": true },
+          { "t": "aber", "means": "but" },
+          { "t": "die", "means": "the" },
+          { "t": "Kinder", "means": "children" },
+          { "t": "wollen", "means": "want", "note": "Stronger than möchten.", "grammar": true },
+          { "t": "Eis", "means": "ice cream" },
+          { "t": "essen.", "means": "eat", "note": "At the end again.", "grammar": true }
+        ]
+      },
+      "words": ["wollen", "kaufen", "besuchen", "bleiben", "reisen", "das-museum", "der-urlaub", "feiern"],
+      "grammar": {
+        "title": "will is strong, möchte is polite",
+        "body": [
+          "Wollen means \"to want\". For one person it has an i: ich will, du willst, er will. For several people and for Sie, the o is back: wir wollen, Sie wollen. The second verb goes to the end, as with können: Ich will heute nicht kochen.",
+          "Ich will looks like \"I will\", but it isn't about the future. Ich will kommen means \"I want to come\".",
+          "Möchte means \"would like\". It can go with a thing, as you know (Ich möchte einen Kaffee), or with a second verb: Ich möchte zahlen. English has \"to\" here, German has nothing.",
+          "Among friends, will is fine for plans and wishes. When you ask somebody for something, say möchte. Ich will einen Kaffee sounds like an order."
+        ],
+        "pattern": "person + will / möchte + rest + verb in -en",
+        "table": {
+          "head": ["Who", "wollen", "möchten"],
+          "rows": [["ich", "will", "möchte"], ["du", "willst", "möchtest"], ["er / sie / es", "will", "möchte"], ["wir", "wollen", "möchten"], ["ihr", "wollt", "möchtet"], ["sie / Sie", "wollen", "möchten"]]
+        },
+        "examples": [
+          { "text": "Willst du das Buch kaufen?", "translation": "Do you want to buy the book? (to a friend)" },
+          { "text": "Wir möchten noch bleiben.", "translation": "We'd like to stay a bit longer." },
+          { "text": "Im Urlaub will ich viel schlafen.", "translation": "On holiday I want to sleep a lot." }
+        ],
+        "tip": "Will is a wish with a strong will behind it. Möchte is a wish with a smile.",
+        "check": { "q": "What does \"Ich will schlafen\" mean?", "options": ["I'll sleep", "I want to sleep", "I'm sleeping"], "answer": 1, "why": "Ich will is \"I want\". It isn't the English \"will\"." }
+      },
+      "fill": [
+        { "text": "Ben __ ein Auto kaufen.", "translation": "Ben wants to buy a car.", "options": ["willt", "wollen", "will"], "answer": 2, "why": "With er and sie, there is no ending: Ben will." },
+        { "text": "__ du noch bleiben?", "translation": "Do you want to stay a bit longer? (to a friend)", "options": ["Willst", "Wollt", "Will"], "answer": 0, "why": "Du takes -st: du willst." },
+        {
+          "text": "Entschuldigung, ich __ bitte zahlen.",
+          "translation": "Excuse me, I'd like to pay, please.",
+          "options": ["möchten", "möchte", "möchtet"],
+          "answer": 1,
+          "why": "With ich it is möchte. The second verb, zahlen, is at the end."
+        }
+      ],
+      "build": [
+        { "en": "Do you want to visit the museum? (to two friends)", "tiles": ["Wollt", "ihr", "das", "Museum", "besuchen?"] },
+        { "en": "I'd like to celebrate my birthday, but not today.", "tiles": ["Ich möchte", "meinen", "Geburtstag", "feiern,", "aber", "nicht", "heute."] },
+        { "en": "On holiday we want to read a lot and swim.", "tiles": ["Im Urlaub", "wollen", "wir", "viel lesen", "und", "schwimmen."] }
+      ],
+      "grow": [
+        { "text": "Ich will reisen.", "translation": "I want to travel.", "note": "No word for \"to\"." },
+        { "text": "Ich will im Urlaub reisen.", "translation": "I want to travel during my holiday.", "note": "The time goes between the two verbs." },
+        { "text": "Ich will im Urlaub reisen, aber Paul will bleiben.", "translation": "I want to travel during my holiday, but Paul wants to stay.", "note": "Ich will and Paul will: the same form, without an ending." },
+        {
+          "text": "Ich will im Urlaub reisen, aber Paul will hier bleiben und feiern.",
+          "translation": "I want to travel during my holiday, but Paul wants to stay here and celebrate.",
+          "note": "One will can carry two verbs: bleiben und feiern."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I'll come tomorrow.",
+          "wrong": "Ich will morgen kommen.",
+          "right": "Ich komme morgen.",
+          "why": "Ich will morgen kommen is a real sentence, but it means \"I want to come tomorrow\". For a plan, the simple form is enough."
+        },
+        { "en": "We want to buy a house.", "wrong": "Wir wollen ein Haus zu kaufen.", "right": "Wir wollen ein Haus kaufen.", "why": "After wollen, there is no zu for \"to\"." }
+      ],
+      "dialogue": {
+        "scene": "Clara and Paul are planning their holiday.",
+        "lines": [
+          { "who": "Clara", "text": "Paul, im Juli haben wir Urlaub! Was willst du machen?", "translation": "Paul, in July we're on holiday! What do you want to do?" },
+          { "who": "Paul", "text": "Ich will zu Hause bleiben und schlafen.", "translation": "I want to stay at home and sleep." },
+          { "who": "Clara", "text": "Schlafen? Ich möchte reisen und Museen besuchen!", "translation": "Sleep? I'd like to travel and visit museums!" },
+          { "who": "Paul", "text": "Museen? Gut, da kann ich auch schlafen.", "translation": "Museums? Fine, I can sleep there too." },
+          { "who": "Clara", "text": "Super! Dann fahren wir!", "translation": "Great! Then we're going!" }
+        ],
+        "check": { "q": "What does Paul want to do in the museums?", "options": ["Look at pictures", "Buy something", "Sleep"], "answer": 2, "why": "He says: Da kann ich auch schlafen, \"I can sleep there too\"." }
+      },
+      "test": [
+        {
+          "q": "You're in a café and want to be polite. What do you say?",
+          "options": ["Ich möchte einen Kaffee, bitte.", "Ich will einen Kaffee!", "Ich mag einen Kaffee, bitte."],
+          "answer": 0,
+          "why": "Möchte is the polite wish. Ich mag says that you like something in general."
+        },
+        {
+          "q": "Which word is missing? \"Wir ___ am Samstag feiern.\" (We want to celebrate on Saturday.)",
+          "options": ["will", "wollt", "wollen", "willst"],
+          "answer": 2,
+          "why": "Wir goes with wollen, the form from the dictionary."
+        }
+      ],
+      "culture": "People who work full time in Germany have a legal right to at least four weeks of paid holiday a year, and many get five or six. In the summer, it is quite normal that a colleague is away for three weeks."
+    },
+    {
+      "slug": "have-to",
+      "title": "Have to: müssen",
+      "goal": "Say what you have to do, and what you don't have to do.",
+      "description": "Learn müssen, the German verb for \"have to\", with all its forms. Find out why du musst nicht doesn't mean \"you must not\", and turn down an invitation nicely.",
+      "intro": "Work, homework, an appointment: some things simply have to be done. For all of them you need müssen. It works like können, so the order is nothing new. But together with nicht it has a surprise for you.",
+      "sentence": {
+        "text": "Ich muss noch putzen, aber du musst nicht bleiben.",
+        "translation": "I still have to clean, but you don't have to stay.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "muss", "means": "have to", "note": "From müssen. With ich, there are no dots and no ending.", "grammar": true },
+          { "t": "noch", "means": "still" },
+          { "t": "putzen,", "means": "clean", "note": "The second verb goes to the end.", "grammar": true },
+          { "t": "aber", "means": "but" },
+          { "t": "du", "means": "you" },
+          { "t": "musst", "means": "have to", "note": "With du, it takes -t, because the s is there already.", "grammar": true },
+          { "t": "nicht", "means": "not", "note": "Together with musst it means \"don't have to\".", "grammar": true },
+          { "t": "bleiben.", "means": "stay" }
+        ]
+      },
+      "words": ["muessen", "putzen", "die-pause", "fertig", "die-arbeit", "der-termin", "die-hausaufgabe", "leider"],
+      "grammar": {
+        "title": "müssen, and the trap with nicht",
+        "body": [
+          "Müssen means \"to have to\". For one person, the two dots are gone: ich muss, du musst, er muss. For several people and for Sie they are back: wir müssen, ihr müsst, Sie müssen. The second verb goes to the end: Ich muss heute arbeiten.",
+          "Du musst nicht looks like \"you must not\", but it means \"you don't have to\". Du musst nicht kommen leaves the choice to you. For \"must not\" there is another verb. It comes in the next lesson.",
+          "\"I need\" can be two things in German. With a thing, use brauchen: Ich brauche eine Pause. With something you have to do, use müssen: Ich muss schlafen, \"I need to sleep\".",
+          "Leider means \"unfortunately\". It makes a no friendlier: Ich muss leider arbeiten."
+        ],
+        "pattern": "person + müssen + rest + verb in -en; nicht müssen = don't have to",
+        "table": {
+          "head": ["Who", "müssen", "Example"],
+          "rows": [
+            ["ich", "muss", "Ich muss arbeiten."],
+            ["du", "musst", "Du musst nicht kommen."],
+            ["er / sie / es", "muss", "Ben muss putzen."],
+            ["wir", "müssen", "Wir müssen lernen."],
+            ["ihr", "müsst", "Ihr müsst nicht bezahlen."],
+            ["sie / Sie", "müssen", "Sie müssen hier bezahlen."]
+          ]
+        },
+        "examples": [
+          { "text": "Musst du heute arbeiten?", "translation": "Do you have to work today? (to a friend)" },
+          { "text": "Mia muss noch Hausaufgaben machen.", "translation": "Mia still has to do homework." },
+          { "text": "Du musst nicht putzen.", "translation": "You don't have to clean. (to a friend)" }
+        ],
+        "tip": "Du musst nicht sets you free: nobody makes you do it.",
+        "check": {
+          "q": "A friend says: \"Du musst nicht bezahlen.\" What does that mean?",
+          "options": ["You must not pay", "You don't have to pay", "You have to pay now"],
+          "answer": 1,
+          "why": "Nicht müssen means that something isn't necessary. You may pay if you like."
+        }
+      },
+      "fill": [
+        { "text": "Clara __ heute nicht arbeiten.", "translation": "Clara doesn't have to work today.", "options": ["muss", "musst", "müssen"], "answer": 0, "why": "With er and sie there is no ending: Clara muss." },
+        {
+          "text": "Ich bin müde. Ich __ eine Pause.",
+          "translation": "I'm tired. I need a break.",
+          "options": ["muss", "müssen", "brauche"],
+          "answer": 2,
+          "why": "A break is a thing, so you need brauchen. Müssen would need a second verb."
+        },
+        { "text": "Wann __ ihr zu Hause sein?", "translation": "When do you have to be home? (to two friends)", "options": ["müssen", "müsst", "musst"], "answer": 1, "why": "Ihr takes -t and keeps the dots: ihr müsst." }
+      ],
+      "build": [
+        { "en": "I have to work, unfortunately.", "tiles": ["Ich", "muss", "leider", "arbeiten."] },
+        { "en": "We still have to clean, and then we're finished.", "tiles": ["Wir", "müssen", "noch putzen", "und", "dann", "sind wir", "fertig."] },
+        { "en": "Do the children have to do homework today?", "tiles": ["Müssen die Kinder", "heute", "Hausaufgaben", "machen?"] }
+      ],
+      "grow": [
+        { "text": "Ich muss arbeiten.", "translation": "I have to work.", "note": "Müssen and a second verb." },
+        { "text": "Ich muss heute arbeiten.", "translation": "I have to work today.", "note": "The time goes between the two verbs." },
+        { "text": "Ich muss heute leider arbeiten.", "translation": "Unfortunately I have to work today.", "note": "Leider shows that you are sorry about it." },
+        {
+          "text": "Ich muss heute leider arbeiten und morgen habe ich einen Termin.",
+          "translation": "Unfortunately I have to work today, and tomorrow I have an appointment.",
+          "note": "Der Termin is what you have, so it is einen Termin."
+        }
+      ],
+      "mistakes": [
+        { "en": "I need to sleep.", "wrong": "Ich brauche schlafen.", "right": "Ich muss schlafen.", "why": "Brauchen goes with a thing. For something you have to do, use müssen." },
+        { "en": "He has to work.", "wrong": "Er musst arbeiten.", "right": "Er muss arbeiten.", "why": "It looks like English \"must\", but the -t belongs to du. Er has no ending." }
+      ],
+      "dialogue": {
+        "scene": "Jonas would like to go out with Nele. She is very busy.",
+        "lines": [
+          { "who": "Jonas", "text": "Nele, kommst du heute ins Kino?", "translation": "Nele, are you coming to the cinema today?" },
+          { "who": "Nele", "text": "Ich kann leider nicht. Ich muss arbeiten.", "translation": "Unfortunately I can't. I have to work." },
+          { "who": "Jonas", "text": "Und morgen?", "translation": "And tomorrow?" },
+          { "who": "Nele", "text": "Morgen habe ich einen Termin und ich muss putzen.", "translation": "Tomorrow I have an appointment, and I have to clean." },
+          { "who": "Jonas", "text": "Du brauchst eine Pause! Ich mache heute Pizza.", "translation": "You need a break! I'm making pizza today." },
+          { "who": "Nele", "text": "Pizza? Gut, ich bin jetzt fertig!", "translation": "Pizza? Good, I'm finished now!" }
+        ],
+        "check": {
+          "q": "What makes Nele stop working?",
+          "options": ["A film", "An appointment", "A pizza"],
+          "answer": 2,
+          "why": "She has no time for the cinema. But when Jonas says Ich mache heute Pizza, she is finished at once."
+        }
+      },
+      "test": [
+        { "q": "Which word is missing? \"Ihr ___ nicht putzen.\" (You don't have to clean.)", "options": ["muss", "müsst", "müssen", "musst"], "answer": 1, "why": "Ihr goes with müsst. Musst belongs to du." },
+        { "q": "How do you say \"I need a break\"?", "options": ["Ich brauche eine Pause.", "Ich muss eine Pause.", "Ich brauche Pause machen."], "answer": 0, "why": "A thing goes with brauchen: eine Pause." }
+      ],
+      "culture": "The time after work has its own word in German: der Feierabend. When colleagues go home, they wish each other Schönen Feierabend! It works for everybody, from the office to the building site."
+    },
+    {
+      "slug": "allowed-or-not",
+      "title": "Allowed or not: dürfen and sollen",
+      "goal": "Ask what is allowed, understand rules and offer to do something.",
+      "description": "Ask Darf ich ...? and understand German rules and signs. Learn dürfen for what is allowed, sollen for what others want, and how to say \"you must not\".",
+      "intro": "May I park here? May I take photos? Before you do something in a new place, it is good to ask. Dürfen is the verb for what is allowed. Its partner, sollen, is for things that somebody else wants from you.",
+      "sentence": {
+        "text": "Darf ich hier fotografieren oder ist das verboten?",
+        "translation": "May I take photos here, or is that not allowed?",
+        "parts": [
+          { "t": "Darf", "means": "may", "note": "From dürfen. In a question it goes first.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "hier", "means": "here" },
+          { "t": "fotografieren", "means": "take photos", "note": "The second verb goes to the end.", "grammar": true },
+          { "t": "oder", "means": "or" },
+          { "t": "ist", "means": "is" },
+          { "t": "das", "means": "that" },
+          { "t": "verboten?", "means": "forbidden", "note": "You see this word on many signs." }
+        ]
+      },
+      "words": ["duerfen", "sollen", "parken", "laut", "rauchen", "verboten", "fotografieren", "leise", "die-regel"],
+      "grammar": {
+        "title": "dürfen: allowed, sollen: somebody wants it",
+        "body": [
+          "Dürfen means \"to be allowed to\". For one person it has an a, for all others the ü stays: ich darf, du darfst, er darf, but wir dürfen, Sie dürfen. Darf ich ...? is a polite way to ask: Darf ich hier parken?",
+          "Nicht dürfen is the German for \"must not\": Du darfst hier nicht parken. Compare it with Du musst hier nicht parken, \"You don't have to park here\".",
+          "Sollen means that somebody else wants it. Ich soll leise sein: my teacher or my neighbour said so. It has the same vowel for everybody: ich soll, du sollst, wir sollen.",
+          "Soll ich ...? is an offer, like \"Shall I ...?\" Soll ich kochen?"
+        ],
+        "pattern": "person + (nicht) dürfen / sollen + rest + verb in -en",
+        "table": {
+          "head": ["Who", "dürfen", "sollen"],
+          "rows": [["ich", "darf", "soll"], ["du", "darfst", "sollst"], ["er / sie / es", "darf", "soll"], ["wir", "dürfen", "sollen"], ["ihr", "dürft", "sollt"], ["sie / Sie", "dürfen", "sollen"]]
+        },
+        "examples": [
+          { "text": "Darf ich hier rauchen?", "translation": "May I smoke here?" },
+          { "text": "Ihr dürft hier nicht laut sein.", "translation": "You must not be loud here. (to two friends)" },
+          { "text": "Soll ich das Essen bezahlen?", "translation": "Shall I pay for the food?" }
+        ],
+        "tip": "Du musst nicht: you are free. Du darfst nicht: stop!",
+        "check": {
+          "q": "There is a no-parking sign. What do you tell a friend?",
+          "options": ["Du musst hier nicht parken.", "Du darfst hier nicht parken.", "Du sollst hier parken."],
+          "answer": 1,
+          "why": "\"Must not\" is nicht dürfen. Du musst nicht would only mean \"You don't have to\"."
+        }
+      },
+      "fill": [
+        { "text": "__ ich hier fotografieren?", "translation": "May I take photos here?", "options": ["Dürfen", "Darfst", "Darf"], "answer": 2, "why": "With ich it is darf, without an ending." },
+        {
+          "text": "Ihr __ hier nicht spielen. Das ist verboten!",
+          "translation": "You must not play here. It's forbidden! (to two children)",
+          "options": ["dürft", "müsst", "dürfen"],
+          "answer": 0,
+          "why": "\"Must not\" is nicht dürfen, and with ihr the form is dürft."
+        },
+        { "text": "Es ist spät. __ ich jetzt kochen?", "translation": "It's late. Shall I cook now?", "options": ["Darf", "Soll", "Sollst"], "answer": 1, "why": "Soll ich ...? is an offer: \"Shall I ...?\"" }
+      ],
+      "build": [
+        { "en": "May I take photos here?", "tiles": ["Darf", "ich", "hier", "fotografieren?"] },
+        { "en": "The rule is: you must not smoke here. (to two friends)", "tiles": ["Die Regel ist:", "Ihr", "dürft", "hier nicht", "rauchen."] },
+        { "en": "The children are supposed to be quiet, but they're very loud.", "tiles": ["Die Kinder", "sollen", "leise", "sein,", "aber", "sie sind", "sehr laut."] }
+      ],
+      "grow": [
+        { "text": "Du darfst hier parken.", "translation": "You may park here. (to a friend)", "note": "It is allowed." },
+        { "text": "Du darfst hier nicht parken.", "translation": "You must not park here.", "note": "One word more, and it is forbidden." },
+        {
+          "text": "Du darfst hier nicht parken und du sollst langsam fahren.",
+          "translation": "You must not park here, and you're supposed to drive slowly.",
+          "note": "Sollst: somebody else wants it, for example the town."
+        },
+        {
+          "text": "Du darfst hier nicht parken und du sollst langsam fahren. Das ist die Regel!",
+          "translation": "You must not park here, and you're supposed to drive slowly. That's the rule!",
+          "note": "Die Regel is a rule for everybody."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "You must not smoke here. (to a friend)",
+          "wrong": "Du musst hier nicht rauchen.",
+          "right": "Du darfst hier nicht rauchen.",
+          "why": "Du musst hier nicht rauchen is a real sentence, but it means \"You don't have to smoke here\"."
+        },
+        { "en": "Am I allowed to park here?", "wrong": "Bin ich erlaubt hier parken?", "right": "Darf ich hier parken?", "why": "\"To be allowed to\" is one word in German: dürfen." }
+      ],
+      "dialogue": {
+        "scene": "Ben is in a museum and asks the guard.",
+        "lines": [
+          { "who": "Ben", "text": "Entschuldigung, darf ich hier fotografieren?", "translation": "Excuse me, may I take photos here?" },
+          { "who": "Guard", "text": "Ja, das dürfen Sie. Aber Sie dürfen nicht so laut sprechen!", "translation": "Yes, you may. But you must not speak so loudly!" },
+          { "who": "Ben", "text": "Oh, Entschuldigung! Und darf ich hier essen?", "translation": "Oh, sorry! And may I eat here?" },
+          { "who": "Guard", "text": "Nein, das ist verboten.", "translation": "No, that's forbidden." },
+          { "who": "Ben", "text": "Und darf mein Hund das Bild auch sehen?", "translation": "And may my dog see the picture too?" },
+          { "who": "Guard", "text": "Hunde sind hier auch verboten!", "translation": "Dogs are forbidden here too!" }
+        ],
+        "check": { "q": "What is Ben allowed to do?", "options": ["Take photos", "Eat", "Bring his dog"], "answer": 0, "why": "The guard answers the first question with Ja, das dürfen Sie. Everything else is forbidden." }
+      },
+      "test": [
+        {
+          "q": "Which sentence stops you from coming?",
+          "options": ["Du musst nicht kommen.", "Du darfst nicht kommen.", "Du sollst kommen."],
+          "answer": 1,
+          "why": "Nicht dürfen means it isn't allowed. With du musst nicht, you may still come."
+        },
+        {
+          "q": "Your teacher wants you to read a book. What do you tell a friend?",
+          "options": ["Ich darf das Buch nicht lesen.", "Ich muss das Buch nicht lesen.", "Ich soll das Buch lesen."],
+          "answer": 2,
+          "why": "Somebody else wants it from you: ich soll."
+        }
+      ],
+      "culture": "In many German blocks of flats, a list of rules hangs near the front door, die Hausordnung. It often says that you should be quiet from ten in the evening until six in the morning. So ask your neighbours before a big party."
+    },
+    {
+      "slug": "get-up-and-call",
+      "title": "Get up, call, shop: verbs in two parts",
+      "goal": "Talk about your day with verbs that come apart.",
+      "description": "Learn German verbs that split in two, such as aufstehen and anrufen. See when the front part goes to the end and when the verb stays whole, with a story.",
+      "intro": "English has pairs such as \"get up\" and \"pick up\". German has them too, but in the dictionary they are written as one word: aufstehen, abholen. In a sentence, the two parts often stand far away from each other.",
+      "sentence": {
+        "text": "Am Samstag stehe ich um zehn auf und rufe Lena an.",
+        "translation": "On Saturday I'm getting up at ten and calling Lena.",
+        "parts": [
+          { "t": "Am", "means": "on" },
+          { "t": "Samstag", "means": "Saturday" },
+          { "t": "stehe", "means": "get up", "note": "From aufstehen. Its front part, auf, stands after zehn.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "um", "means": "at" },
+          { "t": "zehn", "means": "ten" },
+          { "t": "auf", "means": "up", "note": "The front part of aufstehen.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "rufe", "means": "call", "note": "From anrufen. Its front part, an, stands at the end.", "grammar": true },
+          { "t": "Lena", "means": "Lena" },
+          { "t": "an.", "means": "up", "note": "The front part of anrufen. Think of \"call up\".", "grammar": true }
+        ]
+      },
+      "words": ["aufstehen", "anrufen", "einkaufen", "fernsehen", "aufraeumen", "mitkommen", "abholen", "anfangen"],
+      "grammar": {
+        "title": "The front part goes to the end",
+        "body": [
+          "Aufstehen has a front part, auf, and a main part, stehen. In a normal sentence the main part is in second place and changes with the person. The front part goes to the end: Ich stehe um sieben auf.",
+          "Everything else stands between the two: Ich rufe heute meine Mutter an. In a question it is the same: Kommst du mit? Vowel changes stay too: du siehst fern, die Arbeit fängt an.",
+          "With können, müssen, wollen and their friends, the verb goes to the end as one word: Ich muss um sieben aufstehen.",
+          "How do you recognise these verbs? The front part is the loud one: aufstehen, anrufen, einkaufen. In verstehen and bezahlen the front part isn't loud, so they never come apart."
+        ],
+        "pattern": "main part second + rest + front part; müssen + rest + whole verb",
+        "table": {
+          "head": ["Dictionary", "In a sentence", "With a helper such as müssen"],
+          "rows": [
+            ["aufstehen", "Ich stehe um sieben auf.", "Ich muss um sieben aufstehen."],
+            ["anrufen", "Du rufst Lena an.", "Du kannst Lena anrufen."],
+            ["fernsehen", "Nele sieht heute fern.", "Nele darf heute fernsehen."],
+            ["abholen", "Wir holen Tim ab.", "Wir müssen Tim abholen."],
+            ["mitkommen", "Kommt ihr mit?", "Könnt ihr mitkommen?"],
+            ["einkaufen", "Sie kaufen ein.", "Sie wollen einkaufen."]
+          ]
+        },
+        "examples": [
+          { "text": "Kommst du mit?", "translation": "Are you coming along? (to a friend)" },
+          { "text": "Die Arbeit fängt um neun an.", "translation": "Work starts at nine." },
+          { "text": "Ich muss mein Zimmer aufräumen.", "translation": "I have to tidy my room." }
+        ],
+        "tip": "Think of \"Pick the children up\". German sends its \"up\" to the end too, only much more often.",
+        "check": {
+          "q": "How do you say \"I get up at six\"?",
+          "options": ["Ich aufstehe um sechs.", "Ich bin um sechs aufstehen.", "Ich stehe um sechs auf."],
+          "answer": 2,
+          "why": "The main part, stehe, is in second place, and auf goes to the end."
+        }
+      },
+      "fill": [
+        {
+          "text": "Paul __ um sieben auf.",
+          "translation": "Paul gets up at seven.",
+          "options": ["aufsteht", "steht", "stehen"],
+          "answer": 1,
+          "why": "The front part, auf, is at the end already. In second place you need only steht."
+        },
+        {
+          "text": "Kannst du bitte Mia __?",
+          "translation": "Can you pick up Mia, please? (to a friend)",
+          "options": ["abholen", "abholst", "holst ab"],
+          "answer": 0,
+          "why": "With kannst, the verb goes to the end as one word, in the form from the dictionary."
+        },
+        { "text": "Ich rufe heute meine Mutter __.", "translation": "I'm calling my mother today.", "options": ["auf", "ab", "an"], "answer": 2, "why": "\"To call\" is anrufen, so the front part is an." }
+      ],
+      "build": [
+        { "en": "Are you coming along too? (to a friend)", "tiles": ["Kommst", "du", "auch", "mit?"] },
+        { "en": "On Sunday Ben gets up late and watches TV.", "tiles": ["Am Sonntag", "steht", "Ben", "spät", "auf", "und sieht", "fern."] },
+        { "en": "Today we have to tidy up and go shopping.", "tiles": ["Heute", "müssen", "wir", "aufräumen", "und", "einkaufen."] }
+      ],
+      "grow": [
+        { "text": "Ich stehe auf.", "translation": "I get up.", "note": "Main part and front part, side by side." },
+        { "text": "Ich stehe um sieben auf.", "translation": "I get up at seven.", "note": "The time goes between them." },
+        { "text": "Ich stehe um sieben auf und hole Lena ab.", "translation": "I get up at seven and pick Lena up.", "note": "A second verb in two parts: abholen." },
+        {
+          "text": "Ich stehe um sieben auf und hole Lena ab, aber dann muss ich einkaufen.",
+          "translation": "I get up at seven and pick Lena up, but then I have to go shopping.",
+          "note": "With muss, einkaufen stays in one piece."
+        }
+      ],
+      "mistakes": [
+        { "en": "I get up at seven.", "wrong": "Ich aufstehe um sieben.", "right": "Ich stehe um sieben auf.", "why": "In a normal sentence, the front part has to leave the verb and go to the end." },
+        { "en": "I have to call Tim.", "wrong": "Ich muss Tim rufen an.", "right": "Ich muss Tim anrufen.", "why": "After müssen, the verb is one word again." }
+      ],
+      "dialogue": {
+        "scene": "On Saturday, Nele calls Tim.",
+        "lines": [
+          { "who": "Nele", "text": "Hallo Tim! Stehst du gerade auf?", "translation": "Hi Tim! Are you just getting up?" },
+          { "who": "Tim", "text": "Ja. Warum rufst du so früh an?", "translation": "Yes. Why are you calling so early?" },
+          { "who": "Nele", "text": "Früh? Es ist elf Uhr! Wir wollen einkaufen. Kommst du mit?", "translation": "Early? It's eleven o'clock! We want to go shopping. Are you coming along?" },
+          { "who": "Tim", "text": "Ich kann leider nicht mitkommen. Ich muss aufräumen.", "translation": "Unfortunately I can't come along. I have to tidy up." },
+          { "who": "Nele", "text": "Du räumst auf? Bist du krank?", "translation": "You're tidying up? Are you ill?" }
+        ],
+        "check": {
+          "q": "What surprises Nele at the end?",
+          "options": ["Tim wants to tidy up", "Tim is ill", "Tim is up so early"],
+          "answer": 0,
+          "why": "Tim doesn't seem to tidy up very often. That's why she asks: Bist du krank?"
+        }
+      },
+      "story": {
+        "title": "A quiet Saturday",
+        "lines": [
+          { "text": "Am Samstag muss Aylin nicht arbeiten.", "translation": "On Saturday Aylin doesn't have to work." },
+          { "text": "Sie will spät aufstehen und dann fernsehen.", "translation": "She wants to get up late and then watch TV." },
+          { "text": "Aber um acht ruft Paul an: \"Kannst du Nele abholen? Ich muss leider arbeiten.\"", "translation": "But at eight Paul calls: \"Can you pick Nele up? Unfortunately I have to work.\"" },
+          { "text": "Um zehn ruft Tim an: \"Ich muss einkaufen. Kommst du mit?\"", "translation": "At ten Tim calls: \"I have to go shopping. Are you coming along?\"" },
+          { "text": "Um zwei ruft Clara an: \"Ich räume gerade auf. Kannst du kommen?\"", "translation": "At two Clara calls: \"I'm just tidying up. Can you come?\"" },
+          { "text": "Um sieben ist Aylin zu Hause. Sie ist sehr müde.", "translation": "At seven Aylin is at home. She is very tired." },
+          { "text": "Um acht ruft Ben an: \"Was machst du heute?\"", "translation": "At eight Ben calls: \"What are you doing today?\"" },
+          { "text": "Aylin sagt: \"Ich schlafe!\" Und jetzt fängt der Samstag an.", "translation": "Aylin says: \"I'm sleeping!\" And now Saturday begins." }
+        ],
+        "check": {
+          "q": "What does Aylin want to do on Saturday?",
+          "options": ["Go shopping with Tim", "Pick Nele up", "Get up late and watch TV"],
+          "answer": 2,
+          "why": "The second line says: Sie will spät aufstehen und dann fernsehen. Everything else is what her friends want."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you say \"Work starts at nine\"?",
+          "options": ["Die Arbeit anfängt um neun.", "Die Arbeit fängt um neun an.", "Die Arbeit fangt um neun an."],
+          "answer": 1,
+          "why": "The front part, an, goes to the end, and the a in fangen gets its two dots: fängt."
+        },
+        {
+          "q": "A friend asks: \"Kommst du mit?\" You have no time. What do you say?",
+          "options": ["Ich kann leider nicht mitkommen.", "Ich kann leider nicht komme mit.", "Ich mitkomme leider nicht."],
+          "answer": 0,
+          "why": "With kann, mitkommen goes to the end as one word."
+        }
+      ],
+      "culture": "When the phone rings at work or on a landline, many people in Germany answer with their last name: Weber! Then it's your turn to say who you are. On a mobile, a simple Hallo? is common too. At the end of a formal call you may hear Auf Wiederhören, \"until we hear each other again\"."
+    }
+  ]
+}

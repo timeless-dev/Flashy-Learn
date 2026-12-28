@@ -1,0 +1,613 @@
+{
+  "slug": "people-and-places",
+  "title": "People and places",
+  "goal": "Say exactly which person, thing or place you mean.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "the-one-who",
+      "title": "The one who lives next door",
+      "goal": "Say exactly which person or thing you mean.",
+      "description": "Say which person you mean in German: the neighbour who plays the piano, the device that makes coffee. Learn der, die and das as \"who\", with audio.",
+      "intro": "At a party you want to know who somebody is. Not just any man, but the man who is standing at the window. German uses words you know for this \"who\": der, die and das.",
+      "sentence": {
+        "text": "Die Nachbarin, die oben wohnt, ist sehr nett.",
+        "translation": "The neighbour who lives upstairs is very nice.",
+        "parts": [
+          { "t": "Die", "means": "the" },
+          { "t": "Nachbarin,", "means": "neighbour", "note": "The ending -in shows a woman." },
+          { "t": "die", "means": "who", "note": "It points back to die Nachbarin, so it is die as well.", "grammar": true },
+          { "t": "oben", "means": "upstairs" },
+          { "t": "wohnt,", "means": "lives", "note": "The verb goes to the end of this part. Then comes a second comma.", "grammar": true },
+          { "t": "ist", "means": "is", "note": "Now the main sentence goes on." },
+          { "t": "sehr", "means": "very" },
+          { "t": "nett.", "means": "nice" }
+        ]
+      },
+      "words": ["der-nachbar", "nett", "das-geraet", "der-kuenstler", "sympathisch", "der-schauspieler", "der-kollege", "die-person", "der-verkaeufer"],
+      "grammar": {
+        "title": "der, die, das = who, that",
+        "body": [
+          "To add \"who\" or \"that\" to a noun, German repeats its little word: der Mann, der ..., die Frau, die ..., das Kind, das ... For more than one it is die: die Leute, die ...",
+          "It works for things as well. Das Gerät, das nicht funktioniert is \"the device that doesn't work\".",
+          "The verb goes to the end of this part, as after weil and dass. A comma stands in front, and a second one behind if the sentence goes on: Der Mann, der hier wohnt, ist Künstler.",
+          "Don't use wer for this \"who\". Wer is for questions: Wer wohnt hier? And don't leave the word out. English sometimes can, German can't."
+        ],
+        "pattern": "noun, der / die / das + ... + verb, ...",
+        "table": {
+          "head": ["The noun", "who, that", "Example"],
+          "rows": [
+            ["der Nachbar", "der", "der Nachbar, der Klavier spielt"],
+            ["die Kollegin", "die", "die Kollegin, die neu ist"],
+            ["das Gerät", "das", "das Gerät, das kaputt ist"],
+            ["die Leute", "die", "die Leute, die hier wohnen"]
+          ]
+        },
+        "examples": [
+          { "text": "Das ist der Nachbar, der Klavier spielt.", "translation": "That's the neighbour who plays the piano." },
+          { "text": "Ich suche ein Gerät, das Kaffee macht.", "translation": "I'm looking for a device that makes coffee." },
+          { "text": "Kennst du die Leute, die hier wohnen?", "translation": "Do you know the people who live here? (to a friend)" }
+        ],
+        "tip": "The noun brings its own \"who\": der Mann, der. Die Frau, die. Das Kind, das.",
+        "check": {
+          "q": "How do you say \"That's the actress who lives in Vienna\"?",
+          "options": ["Das ist die Schauspielerin, wer in Wien wohnt.", "Das ist die Schauspielerin, die in Wien wohnt.", "Das ist die Schauspielerin, der in Wien wohnt."],
+          "answer": 1,
+          "why": "Schauspielerin is a die word, so \"who\" is die. Wer is only for questions."
+        }
+      },
+      "fill": [
+        { "text": "Das ist der Nachbar, __ Klavier spielt.", "translation": "That's the neighbour who plays the piano.", "options": ["die", "wer", "der"], "answer": 2, "why": "Der Nachbar, der: the same word again." },
+        {
+          "text": "Ich suche ein Gerät, __ gute Suppe macht.",
+          "translation": "I'm looking for a device that makes good soup.",
+          "options": ["die", "das", "der"],
+          "answer": 1,
+          "why": "It is das Gerät, so \"that\" is das."
+        },
+        {
+          "text": "Die Leute, die oben __, sind sehr laut.",
+          "translation": "The people who live upstairs are very noisy.",
+          "options": ["wohnen", "wohnt", "wohne"],
+          "answer": 0,
+          "why": "Die Leute are several people, so the verb is wohnen."
+        }
+      ],
+      "build": [
+        { "en": "The neighbour who lives upstairs is an actor. (a man)", "tiles": ["Der Nachbar,", "der", "oben", "wohnt,", "ist", "Schauspieler."] },
+        { "en": "I'm looking for a device that makes good coffee.", "tiles": ["Ich suche", "ein Gerät,", "das", "guten", "Kaffee", "macht."] },
+        { "en": "The colleagues who work with me are nice.", "tiles": ["Die Kollegen,", "die", "mit mir", "arbeiten,", "sind", "nett."] }
+      ],
+      "grow": [
+        { "text": "Die Verkäuferin ist nett.", "translation": "The shop assistant is nice.", "note": "But which one?" },
+        { "text": "Die Verkäuferin, die hier arbeitet, ist nett.", "translation": "The shop assistant who works here is nice.", "note": "The extra part stands between two commas." },
+        { "text": "Die Verkäuferin, die am Samstag hier arbeitet, ist nett.", "translation": "The shop assistant who works here on Saturdays is nice.", "note": "Time first, then place, and the verb at the end." },
+        {
+          "text": "Die Verkäuferin, die am Samstag hier arbeitet, ist nett und kennt alle Leute im Dorf.",
+          "translation": "The shop assistant who works here on Saturdays is nice and knows everybody in the village.",
+          "note": "The main sentence can go on as long as you like."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "The man who lives here is a teacher.",
+          "wrong": "Der Mann, wer hier wohnt, ist Lehrer.",
+          "right": "Der Mann, der hier wohnt, ist Lehrer.",
+          "why": "Wer is only for questions. After a noun, \"who\" is der, die or das."
+        },
+        {
+          "en": "The woman who works here is nice.",
+          "wrong": "Die Frau, die arbeitet hier, ist nett.",
+          "right": "Die Frau, die hier arbeitet, ist nett.",
+          "why": "The verb stands at the end of the part between the commas."
+        }
+      ],
+      "dialogue": {
+        "scene": "Clara doesn't know many people at the party. Emre helps her.",
+        "lines": [
+          { "who": "Clara", "text": "Wer ist der Mann, der am Fenster steht?", "translation": "Who is the man who is standing at the window?" },
+          { "who": "Emre", "text": "Das ist der Nachbar, der immer so laut Musik hört.", "translation": "That's the neighbour who always listens to loud music." },
+          { "who": "Clara", "text": "Und die Frau, die mit ihm spricht?", "translation": "And the woman who is talking to him?" },
+          { "who": "Emre", "text": "Eine Künstlerin, die sehr große Bilder malt.", "translation": "An artist who paints very big pictures." },
+          { "who": "Clara", "text": "Sie ist mir sympathisch. Und die Person, die gerade den Salat isst?", "translation": "I like her. And the person who is eating the salad?" },
+          { "who": "Emre", "text": "Das ist mein Kollege Ben.", "translation": "That's my colleague Ben." },
+          { "who": "Clara", "text": "Und wer ist die Frau da hinten, die so müde aussieht?", "translation": "And who is the woman back there who looks so tired?" },
+          { "who": "Emre", "text": "Clara, das ist ein Spiegel.", "translation": "Clara, that's a mirror." }
+        ],
+        "check": { "q": "Who is the tired woman?", "options": ["The artist", "Emre's colleague", "Clara herself"], "answer": 2, "why": "Emre says that there is a mirror. Clara sees herself." }
+      },
+      "test": [
+        {
+          "q": "Which word is missing? \"Die Kinder, ___ im Garten spielen, sind laut.\"",
+          "options": ["das", "die", "der"],
+          "answer": 1,
+          "why": "One child is das Kind, but here there are several. For the plural it is die."
+        },
+        {
+          "q": "\"Der Verkäufer, der mir geholfen hat, war sehr nett.\" Who helped whom?",
+          "options": ["The shop assistant helped me.", "I helped the shop assistant.", "Somebody else helped both of us."],
+          "answer": 0,
+          "why": "Der points back to the shop assistant: he is the one who helped, and mir is \"me\"."
+        }
+      ],
+      "culture": "Flats in Germany usually have no number. You find the right one by the surname next to the bell. So if you live with a friend, put your name on the letterbox too, or your post may go back."
+    },
+    {
+      "slug": "the-one-i-know",
+      "title": "The one I know: den, dem",
+      "goal": "Say who you know, help or trust, all in one sentence.",
+      "description": "The man I know, the friend I trust: learn when German \"who\" becomes den, dem or denen, and how one small test helps you find the right form. With audio.",
+      "intro": "The man who knows me and the man who I know: English uses \"who\" for both, and in the second one you can even drop it. German shows the difference with one letter: der or den.",
+      "sentence": {
+        "text": "Der Gast, den ich eingeladen habe, kommt aus Wien.",
+        "translation": "The guest I invited is from Vienna.",
+        "parts": [
+          { "t": "Der", "means": "the" },
+          { "t": "Gast,", "means": "guest" },
+          { "t": "den", "means": "whom", "note": "I invited him: ihn. So der becomes den.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "eingeladen", "means": "invited" },
+          { "t": "habe,", "means": "have", "note": "The last verb of this part. Then the comma." },
+          { "t": "kommt", "means": "comes" },
+          { "t": "aus", "means": "from" },
+          { "t": "Wien.", "means": "Vienna" }
+        ]
+      },
+      "words": ["empfehlen", "vertrauen", "der-gast", "die-freundschaft", "der-cousin", "ueberraschen", "sich-verlieben", "der-verwandte", "der-chef"],
+      "grammar": {
+        "title": "den, dem, der, denen",
+        "body": [
+          "The noun decides between der, die and das. But the job inside the extra part decides the form. Der Gast, der mich kennt: he knows me. Der Gast, den ich kenne: I know him.",
+          "With verbs that take mir and dir, such as helfen, danken, gefallen, gehören and vertrauen, use dem for der and das words, der for die words, and denen for more than one: die Leute, denen ich helfe.",
+          "A small test: say it as a sentence of its own. Ich kenne ihn, so den. Ich helfe ihm, so dem. Ich helfe ihr, so der. Ich helfe ihnen, so denen.",
+          "English often leaves this word out: \"the guest I know\". In German it has to be there."
+        ],
+        "pattern": "ihn = den, ihm = dem, ihr = der, ihnen = denen",
+        "table": {
+          "head": ["Group", "... kommt", "... ich kenne", "... ich helfe"],
+          "rows": [["der Gast", "der", "den", "dem"], ["die Freundin", "die", "die", "der"], ["das Kind", "das", "das", "dem"], ["die Leute", "die", "die", "denen"]]
+        },
+        "examples": [
+          { "text": "Das ist der Arzt, den ich empfehle.", "translation": "That's the doctor I recommend." },
+          { "text": "Das ist die Freundin, der ich vertraue.", "translation": "That's the friend I trust. (a woman)" },
+          { "text": "Das sind die Verwandten, denen ich geholfen habe.", "translation": "Those are the relatives I helped." }
+        ],
+        "tip": "Listen to the last letter: ihn and den both end in -n, ihm and dem in -m.",
+        "check": { "q": "Which word is missing? \"Der Cousin, ___ ich besuche, wohnt in Graz.\"", "options": ["der", "den", "dem"], "answer": 1, "why": "You visit him: Ich besuche ihn. So it is den." }
+      },
+      "fill": [
+        {
+          "text": "Der Film, __ du empfohlen hast, war wirklich gut.",
+          "translation": "The film you recommended was really good. (to a friend)",
+          "options": ["den", "der", "dem"],
+          "answer": 0,
+          "why": "You recommended it: Du hast ihn empfohlen. So it is den."
+        },
+        { "text": "Das ist die Chefin, __ alle vertrauen.", "translation": "That's the boss everybody trusts.", "options": ["die", "dem", "der"], "answer": 2, "why": "Vertrauen goes with ihr for a woman, so it is der." },
+        {
+          "text": "Die Freunde, __ ich geholfen habe, wohnen jetzt in Bern.",
+          "translation": "The friends I helped live in Bern now.",
+          "options": ["die", "denen", "den"],
+          "answer": 1,
+          "why": "Helfen goes with ihnen for several people, so it is denen."
+        }
+      ],
+      "build": [
+        { "en": "The film you recommended was good. (to a friend)", "tiles": ["Der Film,", "den", "du", "empfohlen", "hast,", "war", "gut."] },
+        { "en": "That's the cousin I trust. (a man)", "tiles": ["Das ist", "der Cousin,", "dem", "ich", "vertraue."] },
+        { "en": "The people we helped are happy.", "tiles": ["Die Leute,", "denen", "wir", "geholfen", "haben,", "sind", "glücklich."] }
+      ],
+      "grow": [
+        { "text": "Der Gast heißt Paul.", "translation": "The guest is called Paul.", "note": "The main sentence." },
+        { "text": "Der Gast, den ich eingeladen habe, heißt Paul.", "translation": "The guest I invited is called Paul.", "note": "I invited him: ihn, so den." },
+        { "text": "Der Gast, den ich für Samstag eingeladen habe, heißt Paul.", "translation": "The guest I invited for Saturday is called Paul.", "note": "The time goes in front of the verbs." },
+        {
+          "text": "Der Gast, den ich für Samstag eingeladen habe, ist ein Freund, dem ich sehr vertraue.",
+          "translation": "The guest I invited for Saturday is a friend I trust a lot.",
+          "note": "A second one at the end: Ich vertraue ihm, so dem."
+        }
+      ],
+      "mistakes": [
+        { "en": "The man I know is a teacher.", "wrong": "Der Mann, der ich kenne, ist Lehrer.", "right": "Der Mann, den ich kenne, ist Lehrer.", "why": "I know him: ihn. So \"who\" is den, although it is der Mann." },
+        { "en": "That's the film I saw.", "wrong": "Das ist der Film ich gesehen habe.", "right": "Das ist der Film, den ich gesehen habe.", "why": "English can drop the word, German can't. You need the comma and den." }
+      ],
+      "dialogue": {
+        "scene": "Lena has been smiling all day. Mia wants to know why.",
+        "lines": [
+          { "who": "Mia", "text": "Was ist denn mit dir los?", "translation": "What's going on with you?" },
+          { "who": "Lena", "text": "Ich habe mich verliebt! In einen Mann, den ich im Zug kennengelernt habe.", "translation": "I've fallen in love! With a man I met on the train." },
+          { "who": "Mia", "text": "Das überrascht mich! Wie heißt er denn?", "translation": "That surprises me! What's his name?" },
+          { "who": "Lena", "text": "Das weiß ich nicht. Aber er hat mir ein Buch gegeben, das er sehr mag.", "translation": "I don't know. But he gave me a book that he likes a lot." },
+          { "who": "Mia", "text": "Zeig mal! Oh, da steht ein Name.", "translation": "Let me see! Oh, there's a name in it." },
+          { "who": "Lena", "text": "Wirklich? Kennst du ihn?", "translation": "Really? Do you know him?" },
+          { "who": "Mia", "text": "Ja, das ist mein Cousin! Und das Buch gehört mir.", "translation": "Yes, that's my cousin! And the book belongs to me." }
+        ],
+        "check": { "q": "Whose book is it?", "options": ["Lena's", "Mia's", "The cousin's"], "answer": 1, "why": "Her cousin gave it away, but Mia says: Das Buch gehört mir." }
+      },
+      "test": [
+        {
+          "q": "You often help your neighbour, a woman. How do you talk about her?",
+          "options": ["die Nachbarin, die ich oft helfe", "die Nachbarin, dem ich oft helfe", "die Nachbarin, der ich oft helfe"],
+          "answer": 2,
+          "why": "Ich helfe ihr, so it is der. This der belongs to the die words, as in mit der Nachbarin."
+        },
+        {
+          "q": "\"Das ist der Mann, den Clara liebt.\" Who loves whom?",
+          "options": ["Clara loves the man.", "The man loves Clara.", "We can't tell."],
+          "answer": 0,
+          "why": "Den shows that the man is the one who is loved. If he loved her, it would be der Clara liebt."
+        }
+      ],
+      "culture": "Be careful with mein Freund. When Lena says it, most people understand \"my boyfriend\". For a friend, she says ein Freund von mir. Freundschaft is a big word for many Germans: people they only know a little aren't Freunde, but Bekannte."
+    },
+    {
+      "slug": "the-place-where",
+      "title": "The place where I grew up",
+      "goal": "Describe places and the people you do things with.",
+      "description": "Talk about the village you grew up in and the friends you travel with. Learn in dem, mit der, wo and alles, was in German, with audio and practice.",
+      "intro": "\"The village I grew up in\": in English, the little word in waits at the end. In German it moves to the front and stands right after the comma. For places there is also a short cut, wo.",
+      "sentence": {
+        "text": "Das Dorf, in dem ich aufgewachsen bin, liegt an einem See.",
+        "translation": "The village I grew up in is by a lake.",
+        "parts": [
+          { "t": "Das", "means": "the" },
+          { "t": "Dorf,", "means": "village" },
+          { "t": "in", "means": "in", "note": "The little word comes first, right after the comma.", "grammar": true },
+          { "t": "dem", "means": "which", "note": "I grew up in the village: in dem Dorf. So it is dem.", "grammar": true },
+          { "t": "ich", "means": "I" },
+          { "t": "aufgewachsen", "means": "grown up", "note": "From aufwachsen, \"to grow up\"." },
+          { "t": "bin,", "means": "have", "note": "Growing up is a change, so it goes with sein." },
+          { "t": "liegt", "means": "lies", "note": "Towns and villages \"lie\" somewhere." },
+          { "t": "an", "means": "by" },
+          { "t": "einem", "means": "a" },
+          { "t": "See.", "means": "lake" }
+        ]
+      },
+      "words": ["das-dorf", "der-strand", "die-landschaft", "sich-wohlfuehlen", "der-ort", "die-gegend", "die-heimat", "verbringen", "das-land", "der-see"],
+      "grammar": {
+        "title": "in dem, mit der, wo, was",
+        "body": [
+          "If a little word such as in, mit, an or für belongs to it, it goes in front: die Freundin, mit der ich reise, \"the friend I travel with\". It can't wait at the end as in English.",
+          "The form is the one you would use anyway: Ich reise mit ihr, so mit der. Ich wohne in dem Dorf, so in dem. For several people or things it is denen: die Leute, mit denen ich arbeite.",
+          "For places, you can also say wo: der Ort, wo ich wohne. After the name of a town or a country, wo is the normal choice: Wien, wo ich wohne.",
+          "After alles, nichts, etwas and das Beste, the word is was: alles, was ich brauche, \"everything I need\"."
+        ],
+        "pattern": "noun, + in / mit / für ... + den / dem / der / denen + ... + verb",
+        "table": {
+          "head": ["German", "English"],
+          "rows": [
+            ["das Dorf, in dem ich wohne", "the village I live in"],
+            ["die Stadt, in der ich arbeite", "the town I work in"],
+            ["der Freund, mit dem ich reise", "the friend I travel with (a man)"],
+            ["die Leute, mit denen ich lerne", "the people I learn with"],
+            ["der Freund, für den ich koche", "the friend I cook for (a man)"],
+            ["der Ort, wo ich wohne", "the place where I live"],
+            ["alles, was ich brauche", "everything I need"]
+          ]
+        },
+        "examples": [
+          { "text": "Das ist die Stadt, in der ich lebe.", "translation": "That's the city I live in." },
+          { "text": "Heimat ist der Ort, wo ich mich wohlfühle.", "translation": "Home is the place where I feel at ease." },
+          { "text": "Das ist alles, was ich weiß.", "translation": "That's all I know." }
+        ],
+        "tip": "Little word first, then dem or der, and the verb at the end. Nothing is left over after the verb.",
+        "check": {
+          "q": "How do you say \"the friend I travel with\" about a man?",
+          "options": ["der Freund, den ich mit reise", "der Freund, mit den ich reise", "der Freund, mit dem ich reise"],
+          "answer": 2,
+          "why": "Mit goes to the front and takes dem: Ich reise mit ihm."
+        }
+      },
+      "fill": [
+        { "text": "Das ist die Gegend, in __ ich mich wohlfühle.", "translation": "That's the area I feel at home in.", "options": ["die", "der", "dem"], "answer": 1, "why": "Where? In der Gegend. So it is in der." },
+        { "text": "Alles, __ ich brauche, ist hier.", "translation": "Everything I need is here.", "options": ["was", "wo", "wer"], "answer": 0, "why": "After alles, the word is was." },
+        {
+          "text": "Die Freunde, mit __ ich den Urlaub verbringe, kommen aus Bern.",
+          "translation": "The friends I'm spending my holiday with are from Bern.",
+          "options": ["die", "den", "denen"],
+          "answer": 2,
+          "why": "Mit and several people: mit ihnen, so mit denen."
+        }
+      ],
+      "build": [
+        { "en": "The village I live in is very small.", "tiles": ["Das Dorf,", "in dem", "ich", "wohne,", "ist", "sehr klein."] },
+        { "en": "That's all I know about the area.", "tiles": ["Das ist alles,", "was", "ich", "über", "die Gegend", "weiß."] },
+        { "en": "The friend I'm travelling with is called Emre.", "tiles": ["Der Freund,", "mit dem", "ich", "reise,", "heißt", "Emre."] }
+      ],
+      "grow": [
+        { "text": "Das ist das Dorf.", "translation": "That's the village.", "note": "Which village?" },
+        { "text": "Das ist das Dorf, in dem ich wohne.", "translation": "That's the village I live in.", "note": "In moves to the front, wohne to the end." },
+        { "text": "Das ist das Dorf, in dem ich mit meiner Familie wohne.", "translation": "That's the village I live in with my family.", "note": "One more piece between ich and the verb." },
+        {
+          "text": "Das ist das Dorf, in dem ich mit meiner Familie wohne und mich sehr wohlfühle.",
+          "translation": "That's the village where I live with my family and feel very much at home.",
+          "note": "In dem works for both verbs, so you say it once."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "The town I live in is big.",
+          "wrong": "Die Stadt, die ich wohne in, ist groß.",
+          "right": "Die Stadt, in der ich wohne, ist groß.",
+          "why": "In can't stay at the end. It goes right after the comma, and then you need der: in der Stadt."
+        },
+        { "en": "That's all I know.", "wrong": "Das ist alles, dass ich weiß.", "right": "Das ist alles, was ich weiß.", "why": "Dass with two s joins whole sentences, as in Ich weiß, dass. After alles you need was." }
+      ],
+      "dialogue": {
+        "scene": "Jonas is back from his holiday. Sofia wants to hear everything.",
+        "lines": [
+          { "who": "Sofia", "text": "Wie war dein Urlaub?", "translation": "How was your holiday?" },
+          { "who": "Jonas", "text": "Super! Das Hotel, in dem ich geschlafen habe, war direkt am See.", "translation": "Great! The hotel I slept in was right by the lake." },
+          { "who": "Sofia", "text": "Und was hast du dort gemacht?", "translation": "And what did you do there?" },
+          { "who": "Jonas", "text": "Ich habe jeden Tag am Strand verbracht. Das war alles, was ich wollte.", "translation": "I spent every day on the beach. That was all I wanted." },
+          { "who": "Sofia", "text": "Schön! In welchem Land war das denn?", "translation": "Lovely! Which country was that in?" },
+          { "who": "Jonas", "text": "Hier in Deutschland. In dem Dorf, in dem meine Oma wohnt.", "translation": "Here in Germany. In the village where my grandma lives." },
+          { "who": "Sofia", "text": "Und das Hotel?", "translation": "And the hotel?" },
+          { "who": "Jonas", "text": "Das war ihr Sofa. Aber ich habe mich sehr wohlgefühlt!", "translation": "That was her sofa. But I felt very much at home!" }
+        ],
+        "check": { "q": "Where did Jonas really sleep?", "options": ["On his grandma's sofa", "In a hotel by the lake", "On the beach"], "answer": 0, "why": "The \"hotel\" was the sofa: Das war ihr Sofa." }
+      },
+      "test": [
+        {
+          "q": "\"Das ist die Landschaft, in der ich mich wohlfühle.\" Which word could stand here instead of in der?",
+          "options": ["wer", "was", "wo"],
+          "answer": 2,
+          "why": "A landscape is a place, so wo works too: die Landschaft, wo ich mich wohlfühle."
+        },
+        { "q": "Which word is missing? \"Der Strand, an ___ wir liegen, ist sehr schön.\"", "options": ["den", "dem", "der"], "answer": 1, "why": "Where are you lying? An dem Strand. No movement, so it is dem." }
+      ],
+      "culture": "Watch the little word: der See is a lake, die See is the sea. So der Bodensee, between Germany, Austria and Switzerland, is a lake, and die Nordsee and die Ostsee are seas. The sea is also called das Meer."
+    },
+    {
+      "slug": "because-of-the-weather",
+      "title": "Because of the weather: des, der",
+      "goal": "Say whose something is, and what things happen because of or despite.",
+      "description": "Learn the German genitive: das Auto des Mannes, wegen des Wetters, trotz, während and Annas Bruder. When you need it, and what people say instead.",
+      "intro": "In news, letters and airport messages you meet a form that says \"of the\": des or der. It also follows wegen, trotz and während. In everyday talk people often go around it, and you will learn that way too.",
+      "sentence": {
+        "text": "Wegen des Sturms fallen heute alle Flüge aus.",
+        "translation": "All flights are cancelled today because of the storm.",
+        "parts": [
+          { "t": "Wegen", "means": "because of" },
+          { "t": "des", "means": "the", "note": "Sturm is a der word: der becomes des.", "grammar": true },
+          { "t": "Sturms", "means": "storm", "note": "With des, the noun gets an -s too.", "grammar": true },
+          { "t": "fallen", "means": "are ...", "note": "Belongs to aus at the end: ausfallen, \"to be cancelled\"." },
+          { "t": "heute", "means": "today" },
+          { "t": "alle", "means": "all" },
+          { "t": "Flüge", "means": "flights" },
+          { "t": "aus.", "means": "... cancelled", "note": "The front part of ausfallen." }
+        ]
+      },
+      "words": ["wegen", "trotz", "waehrend", "der-sturm", "ausfallen", "der-flug", "das-gewitter", "die-hauptstadt", "die-haelfte"],
+      "grammar": {
+        "title": "des and der: \"of the\"",
+        "body": [
+          "This form is called the genitive. It says whose something is, or what it is a part of. Der and das become des, and the noun gets -s or -es: das Auto des Mannes. For die words and plurals it is der, and the noun stays the same: das Auto der Frau.",
+          "Ein and mein get the same endings: eines Mannes, meiner Schwester. Many short nouns take -es (des Kindes), longer ones take -s (des Lehrers). A few words for people take -n instead: des Nachbarn, des Kollegen.",
+          "Wegen, trotz and während take this form: wegen des Wetters, trotz der Verspätung. When people speak, you often hear dem: wegen dem Wetter. In writing, use des.",
+          "For names, just add -s, without an apostrophe: Annas Bruder. Only names that end in an s sound, such as Jonas, take an apostrophe and no extra s: Jonas' Auto. In everyday talk, von is very common: das Auto von meinem Vater instead of das Auto meines Vaters."
+        ],
+        "pattern": "des + noun + -(e)s / der + noun; wegen, trotz, während + des / der",
+        "table": {
+          "head": ["Group", "of the", "of a, of my", "Example"],
+          "rows": [
+            ["der Mann", "des Mannes", "eines Mannes", "das Auto des Mannes"],
+            ["die Frau", "der Frau", "einer Frau", "das Auto der Frau"],
+            ["das Kind", "des Kindes", "eines Kindes", "das Zimmer des Kindes"],
+            ["die Kinder", "der Kinder", "meiner Kinder", "das Zimmer der Kinder"]
+          ]
+        },
+        "examples": [
+          { "text": "Wegen des Wetters bleiben wir zu Hause.", "translation": "We're staying at home because of the weather." },
+          { "text": "Während der Arbeit trinke ich viel Kaffee.", "translation": "I drink a lot of coffee during work." },
+          { "text": "Das ist die Wohnung meiner Schwester.", "translation": "That's my sister's flat." }
+        ],
+        "tip": "Des shares its s with the noun: des Mannes. Der leaves the noun alone: der Frau.",
+        "check": { "q": "How do you write \"my father's car\"?", "options": ["das Auto mein Vaters", "das Auto meines Vaters", "das Auto meiner Vater"], "answer": 1, "why": "Vater is a der word: meines, and the noun gets -s." }
+      },
+      "fill": [
+        { "text": "Wien ist die Hauptstadt __.", "translation": "Vienna is the capital of Austria.", "options": ["Österreich", "der Österreich", "Österreichs"], "answer": 2, "why": "Names simply add -s." },
+        {
+          "text": "Während __ Films hat Ben geschlafen.",
+          "translation": "Ben slept during the film.",
+          "options": ["des", "dem", "der"],
+          "answer": 0,
+          "why": "Film is a der word, and the -s on Films shows it: des Films."
+        },
+        { "text": "Das ist der Hund __ Nachbarin.", "translation": "That's my neighbour's dog.", "options": ["meine", "meiner", "meines"], "answer": 1, "why": "Nachbarin is a die word, so \"of my\" is meiner." }
+      ],
+      "build": [
+        { "en": "Because of the storm, our flight is cancelled.", "tiles": ["Wegen", "des", "Sturms", "fällt", "unser Flug", "aus."] },
+        { "en": "During the exam we aren't allowed to talk.", "tiles": ["Während", "der Prüfung", "dürfen", "wir", "nicht", "reden."] },
+        { "en": "That's my brother's car.", "tiles": ["Das ist", "das Auto", "meines", "Bruders."] }
+      ],
+      "grow": [
+        { "text": "Der Flug fällt aus.", "translation": "The flight is cancelled.", "note": "Ausfallen is a verb in two parts." },
+        { "text": "Der Flug fällt wegen des Sturms aus.", "translation": "The flight is cancelled because of the storm.", "note": "The reason goes between the two parts." },
+        { "text": "Der Flug nach Wien fällt heute wegen des Sturms aus.", "translation": "The flight to Vienna is cancelled today because of the storm.", "note": "Time first, then the reason." },
+        {
+          "text": "Die Hälfte der Flüge nach Wien fällt heute wegen des Sturms aus.",
+          "translation": "Half of the flights to Vienna are cancelled today because of the storm.",
+          "note": "Half of what? Der Flüge. Die Hälfte is one half, so the verb is fällt."
+        }
+      ],
+      "mistakes": [
+        { "en": "That's the man's car.", "wrong": "Das ist das Auto des Mann.", "right": "Das ist das Auto des Mannes.", "why": "Des is only half of it. The noun needs its ending, too." },
+        {
+          "en": "Because of the storm, I'm staying here.",
+          "wrong": "Wegen der Sturm bleibe ich hier.",
+          "right": "Wegen des Sturms bleibe ich hier.",
+          "why": "Sturm is a der word, and after wegen der becomes des. With die words it is der: wegen der Arbeit."
+        }
+      ],
+      "dialogue": {
+        "scene": "At Munich airport. Herr Klein wants to fly to Rome.",
+        "lines": [
+          { "who": "Herr Klein", "text": "Entschuldigung, warum fliegen wir nicht?", "translation": "Excuse me, why aren't we flying?" },
+          { "who": "Clerk", "text": "Wegen des Gewitters fallen heute leider alle Flüge nach Rom aus.", "translation": "I'm afraid all flights to Rome are cancelled today because of the thunderstorm." },
+          { "who": "Herr Klein", "text": "Aber hier scheint doch die Sonne!", "translation": "But the sun is shining here!" },
+          { "who": "Clerk", "text": "Hier schon, aber nicht in der Hauptstadt Italiens.", "translation": "Here it is, but not in the capital of Italy." },
+          { "who": "Herr Klein", "text": "Und was mache ich während der nächsten Stunden?", "translation": "And what do I do during the next few hours?" },
+          { "who": "Clerk", "text": "Gehen Sie doch ins Restaurant. Wir bezahlen die Hälfte der Rechnung.", "translation": "Why don't you go to the restaurant? We pay half of the bill." },
+          { "who": "Herr Klein", "text": "Gut. Dann esse ich nur die Hälfte, die Sie bezahlen.", "translation": "Good. Then I'll only eat the half that you pay for." }
+        ],
+        "check": {
+          "q": "Why isn't there a flight to Rome?",
+          "options": ["There is a thunderstorm in Rome", "There is a storm in Munich", "The plane is broken"],
+          "answer": 0,
+          "why": "The clerk says wegen des Gewitters. In Munich the sun is shining."
+        }
+      },
+      "test": [
+        {
+          "q": "\"Trotz des Sturms fliegen wir.\" What does that mean?",
+          "options": ["We are flying because of the storm.", "The storm doesn't stop our flight.", "The storm stops our flight."],
+          "answer": 1,
+          "why": "Trotz is \"in spite of\": there is a storm, and you fly anyway."
+        },
+        { "q": "How do you write \"the end of the film\"?", "options": ["das Ende der Film", "das Ende des Film", "das Ende des Films"], "answer": 2, "why": "Film is a der word, so it is des and an -s on the noun." }
+      ],
+      "culture": "Many Germans worry that this form is dying out in speech. A bestseller about good German made fun of that in its title: Der Dativ ist dem Genitiv sein Tod. It says \"The dative is the death of the genitive\", and it uses a very casual form where careful German would have des."
+    },
+    {
+      "slug": "something-new",
+      "title": "Something new, nothing special",
+      "goal": "Talk about news and surprises, and ask what kind of thing it is.",
+      "description": "Learn why German writes etwas Neues with a capital letter, how nichts Besonderes works, what ein Deutscher is, and how to ask was für ein. With a story.",
+      "intro": "\"Anything new?\" \"No, nothing special.\" It's a very common little chat. In German, new and special turn into nouns here. They get a capital letter and an ending, and once you know the trick, you can do it with almost any adjective.",
+      "sentence": {
+        "text": "Ich habe etwas Neues gehört, aber nichts Besonderes.",
+        "translation": "I've heard something new, but nothing special.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "habe", "means": "have" },
+          { "t": "etwas", "means": "something" },
+          { "t": "Neues", "means": "new", "note": "After etwas, neu gets a capital letter and -es.", "grammar": true },
+          { "t": "gehört,", "means": "heard" },
+          { "t": "aber", "means": "but" },
+          { "t": "nichts", "means": "nothing" },
+          { "t": "Besonderes.", "means": "special", "note": "The same after nichts.", "grammar": true }
+        ]
+      },
+      "words": ["die-neuigkeit", "besondere", "gar-nichts", "spannend", "die-ueberraschung", "seltsam", "erwarten", "der-deutsche", "so-etwas"],
+      "grammar": {
+        "title": "Adjectives that become nouns",
+        "body": [
+          "After etwas, nichts, viel and wenig, an adjective becomes a noun: capital letter and -es. Etwas Neues, nichts Besonderes, viel Gutes. After alles the ending is -e: alles Gute. One word usually stays small: etwas anderes, \"something else\".",
+          "It works for people too. Der Deutsche is short for der deutsche Mann, so the ending is the one you know: der Deutsche, ein Deutscher, die Deutsche, eine Deutsche, die Deutschen. Der Bekannte (\"acquaintance\") and der Verwandte work the same way.",
+          "To ask what kind, say was für ein: Was für ein Film ist das? Here für doesn't decide the form. The verb does: Was für einen Film siehst du?",
+          "With plurals and things you can't count there is no ein: Was für Bücher liest du? Was für Musik hörst du?"
+        ],
+        "pattern": "etwas / nichts / viel + Adjective + -es, alles + Adjective + -e",
+        "table": {
+          "head": ["First word", "Form", "English"],
+          "rows": [
+            ["etwas", "etwas Neues", "something new"],
+            ["nichts", "nichts Besonderes", "nothing special"],
+            ["viel", "viel Gutes", "a lot of good things"],
+            ["alles", "alles Gute", "all the best"],
+            ["der / die", "der Deutsche, die Deutsche", "the German"],
+            ["ein / eine", "ein Deutscher, eine Deutsche", "a German"],
+            ["die (plural)", "die Deutschen", "the Germans"]
+          ]
+        },
+        "examples": [
+          { "text": "Gibt es etwas Neues?", "translation": "Is there anything new?" },
+          { "text": "Das ist nichts Besonderes.", "translation": "That's nothing special." },
+          { "text": "Was für ein Buch liest du gerade?", "translation": "What kind of book are you reading?" }
+        ],
+        "tip": "Etwas and nichts like a big letter and -es: etwas Schönes, nichts Schlechtes.",
+        "check": {
+          "q": "How do you write \"nothing interesting\"?",
+          "options": ["nichts interessant", "nichts Interessantes", "nichts Interessante"],
+          "answer": 1,
+          "why": "After nichts, the adjective gets a capital letter and -es."
+        }
+      },
+      "fill": [
+        { "text": "Ich wünsche dir alles __!", "translation": "I wish you all the best!", "options": ["Gute", "Gutes", "gut"], "answer": 0, "why": "After alles the ending is only -e: alles Gute." },
+        {
+          "text": "Mein Freund ist __ und wohnt in Bonn.",
+          "translation": "My boyfriend is German and lives in Bonn.",
+          "options": ["Deutsche", "Deutschen", "Deutscher"],
+          "answer": 2,
+          "why": "As with a job, there is no \"a\" here. For a man it is Deutscher, as in ein deutscher Mann."
+        },
+        {
+          "text": "Was für __ Film möchtest du sehen?",
+          "translation": "What kind of film would you like to see? (to a friend)",
+          "options": ["ein", "einen", "einem"],
+          "answer": 1,
+          "why": "The film is what you want to see, so it is einen. Für doesn't change that."
+        }
+      ],
+      "build": [
+        { "en": "I'd like to drink something cold.", "tiles": ["Ich", "möchte", "etwas", "Kaltes", "trinken."] },
+        { "en": "There's nothing interesting on TV today.", "tiles": ["Heute", "gibt", "es", "nichts", "Interessantes", "im Fernsehen."] },
+        { "en": "What kind of music do you like? (to a friend)", "tiles": ["Was", "für", "Musik", "magst", "du?"] }
+      ],
+      "grow": [
+        { "text": "Gibt es etwas Neues?", "translation": "Is there anything new?", "note": "A good start for a phone call." },
+        { "text": "Gibt es bei dir etwas Neues?", "translation": "Is there anything new with you?", "note": "Bei dir is \"in your life\" here." },
+        { "text": "Gibt es bei dir etwas Neues und Spannendes?", "translation": "Is there anything new and exciting with you?", "note": "Two adjectives, two big letters and twice -es." },
+        {
+          "text": "Gibt es bei dir etwas Neues und Spannendes, oder ist gar nichts passiert?",
+          "translation": "Is there anything new and exciting with you, or has nothing happened at all?",
+          "note": "Gar makes nichts stronger."
+        }
+      ],
+      "mistakes": [
+        { "en": "That's nothing special.", "wrong": "Das ist nichts besonders.", "right": "Das ist nichts Besonderes.", "why": "Besonders means \"especially\". After nichts you need the noun: Besonderes." },
+        { "en": "She is German.", "wrong": "Sie ist Deutscher.", "right": "Sie ist Deutsche.", "why": "Deutscher is for a man. For a woman it is Deutsche, as in die deutsche Frau." }
+      ],
+      "dialogue": {
+        "scene": "Nele calls her brother Tim.",
+        "lines": [
+          { "who": "Nele", "text": "Hallo Tim! Gibt es etwas Neues?", "translation": "Hi Tim! Anything new?" },
+          { "who": "Tim", "text": "Nein, gar nichts. Alles wie immer.", "translation": "No, nothing at all. Same as always." },
+          { "who": "Nele", "text": "Wirklich nichts Besonderes?", "translation": "Really nothing special?" },
+          { "who": "Tim", "text": "Na ja, ich habe eine neue Wohnung.", "translation": "Well, I have a new flat." },
+          { "who": "Nele", "text": "Das ist doch eine Neuigkeit! Was für eine Wohnung ist das?", "translation": "But that's news! What kind of flat is it?" },
+          { "who": "Tim", "text": "Eine große, denn seit gestern bin ich verheiratet.", "translation": "A big one, because I've been married since yesterday." },
+          { "who": "Nele", "text": "Was? Und so etwas erzählst du mir erst jetzt?", "translation": "What? And you only tell me something like that now?" },
+          { "who": "Tim", "text": "Natürlich! Es war eine Überraschung.", "translation": "Of course! It was a surprise." }
+        ],
+        "check": {
+          "q": "What is new in Tim's life?",
+          "options": ["Nothing special", "A new flat, but nothing else", "A new flat and a wedding"],
+          "answer": 2,
+          "why": "First he says gar nichts, but then come the flat and seit gestern bin ich verheiratet, \"married since yesterday\"."
+        }
+      },
+      "story": {
+        "title": "Something strange in the garden",
+        "lines": [
+          { "text": "In dem Dorf, in dem Frau Yilmaz lebt, passiert selten etwas Spannendes.", "translation": "In the village where Ms Yilmaz lives, something exciting rarely happens." },
+          { "text": "Aber heute sieht sie etwas Seltsames in ihrem Garten: ein kleines Paket.", "translation": "But today she sees something strange in her garden: a small parcel." },
+          { "text": "Es ist nicht mit der Post gekommen, und sie hat nichts bestellt.", "translation": "It didn't come by post, and she hasn't ordered anything." },
+          { "text": "Sie ruft eine Freundin an, der sie vertraut. \"So etwas habe ich nicht erwartet!\"", "translation": "She calls a friend she trusts. \"I didn't expect anything like that!\"" },
+          { "text": "Die Freundin kommt sofort, und sie machen das Paket vorsichtig auf.", "translation": "The friend comes right away, and they open the parcel carefully." },
+          { "text": "Es ist nichts Schlimmes, nur ein Kuchen und ein Brief.", "translation": "It's nothing bad, just a cake and a letter." },
+          { "text": "\"Wegen unserer Party war es gestern sehr laut. Alles Gute, die neuen Nachbarn.\"", "translation": "\"It was very noisy yesterday because of our party. All the best, your new neighbours.\"" },
+          { "text": "Frau Yilmaz lacht: \"Was für eine Party? Ich habe gar nichts gehört!\"", "translation": "Ms Yilmaz laughs: \"What party? I didn't hear anything at all!\"" }
+        ],
+        "check": {
+          "q": "Why did the neighbours leave a cake?",
+          "options": ["Because their party was noisy", "Because it is Frau Yilmaz's birthday", "Because she had helped them"],
+          "answer": 0,
+          "why": "The letter says Wegen unserer Party war es gestern sehr laut. The funny thing is that she didn't hear it."
+        }
+      },
+      "test": [
+        { "q": "Which one is right for \"something beautiful\"?", "options": ["etwas schönes", "etwas Schöne", "etwas Schönes"], "answer": 2, "why": "A capital letter and -es after etwas." },
+        {
+          "q": "Somebody asks: \"Was für ein Auto hast du?\" What do they want to know?",
+          "options": ["What kind of car you have", "How many cars you have", "What you need the car for"],
+          "answer": 0,
+          "why": "Was für ein asks about the kind. \"What for\" would be wozu."
+        }
+      ],
+      "culture": "Alles Gute zum Geburtstag! is the normal birthday wish. But don't say it before the day. Many Germans believe that this brings bad luck, so wait until the birthday, or say it afterwards."
+    }
+  ]
+}

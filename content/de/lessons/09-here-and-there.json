@@ -1,0 +1,598 @@
+{
+  "slug": "here-and-there",
+  "title": "Here and there",
+  "goal": "Say where things are, get around town and ask the way.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "where-is-it",
+      "title": "Where is it? in, on, under, next to",
+      "goal": "Say where things are at home and in town.",
+      "description": "Say where things are in German: im Schrank, auf dem Tisch, unter der Lampe, an der Wand. Learn the forms dem and der with tables, tips and audio practice.",
+      "intro": "Your glasses have gone again. Are they on the table, under the newspaper, in the wardrobe? For the answer you need a few small place words and a new form of \"the\". You will use it every day.",
+      "sentence": {
+        "text": "Die Brille ist nicht im Schrank, sie ist neben der Lampe.",
+        "translation": "The glasses aren't in the wardrobe, they're next to the lamp.",
+        "parts": [
+          { "t": "Die", "means": "the" },
+          { "t": "Brille", "means": "glasses", "note": "One pair is one Brille." },
+          { "t": "ist", "means": "is" },
+          { "t": "nicht", "means": "not" },
+          { "t": "im", "means": "in the", "note": "In + dem melt into im. Schrank is a der word.", "grammar": true },
+          { "t": "Schrank,", "means": "wardrobe" },
+          { "t": "sie", "means": "it, they", "note": "Sie stands for die Brille." },
+          { "t": "ist", "means": "is" },
+          { "t": "neben", "means": "next to", "note": "A place word.", "grammar": true },
+          { "t": "der", "means": "the", "note": "Not a der word! After a place word, die Lampe becomes der Lampe.", "grammar": true },
+          { "t": "Lampe.", "means": "lamp" }
+        ]
+      },
+      "words": ["auf", "der-schrank", "hinter", "die-wand", "unter", "neben", "zwischen", "das-regal", "an"],
+      "grammar": {
+        "title": "dem and der: where something is",
+        "body": [
+          "When you say where something is, \"the\" changes after the place words in, an, auf, unter, neben, hinter and zwischen. Der and das become dem, and die becomes der: auf dem Tisch, neben der Lampe. This form is called the dative.",
+          "\"A\" changes in the same way: auf einem Tisch, neben einer Lampe. So does mein: in meiner Tasche.",
+          "Two pairs melt together: in + dem = im, and an + dem = am. That's why you say im Winter and am Montag.",
+          "For several things, \"the\" is den, and the noun adds an -n if it can: die Bücher, unter den Büchern. And mind the difference between auf and an: auf is on top of something, an is on the side of it, as in an der Wand."
+        ],
+        "pattern": "place word + dem (der, das) / der (die) / den (plural)",
+        "table": {
+          "head": ["Word", "the", "a"],
+          "rows": [
+            ["der Tisch", "unter dem Tisch", "unter einem Tisch"],
+            ["das Regal", "neben dem Regal", "neben einem Regal"],
+            ["die Lampe", "hinter der Lampe", "hinter einer Lampe"],
+            ["die Bücher (plural)", "zwischen den Büchern", "zwischen Büchern"]
+          ]
+        },
+        "examples": [
+          { "text": "Die Katze ist unter dem Bett.", "translation": "The cat is under the bed." },
+          { "text": "Das Bild ist an der Wand.", "translation": "The picture is on the wall." },
+          { "text": "Der Stift ist zwischen den Büchern.", "translation": "The pen is between the books." }
+        ],
+        "tip": "Dem ends in -m, einem ends in -m, im and am end in -m. Der and das words hum in the dative.",
+        "check": {
+          "q": "The phone is on the chair, der Stuhl. How do you say it?",
+          "options": ["Es ist auf der Stuhl.", "Es ist auf dem Stuhl.", "Es ist auf den Stuhl."],
+          "answer": 1,
+          "why": "You say where it is, so der Stuhl becomes dem Stuhl."
+        }
+      },
+      "fill": [
+        {
+          "text": "Der Hund ist hinter __ Tür.",
+          "translation": "The dog is behind the door.",
+          "options": ["die", "dem", "der"],
+          "answer": 2,
+          "why": "Tür is a die word, and die becomes der when you say where something is."
+        },
+        { "text": "Die Schuhe sind __ Schrank.", "translation": "The shoes are in the wardrobe.", "options": ["im", "am", "in"], "answer": 0, "why": "In + dem = im. In alone would leave out \"the\"." },
+        { "text": "Mein Handy ist unter __ Buch.", "translation": "My phone is under a book.", "options": ["ein", "einem", "einer"], "answer": 1, "why": "Das Buch, so ein becomes einem." }
+      ],
+      "build": [
+        { "en": "The bank is between the station and the park.", "tiles": ["Die Bank", "ist", "zwischen", "dem Bahnhof", "und", "dem Park."] },
+        { "en": "Where are my glasses? They're under your bag. (to a friend)", "tiles": ["Wo ist", "meine Brille?", "Sie", "ist", "unter", "deiner", "Tasche."] },
+        { "en": "The photo is on the wall, next to the shelf.", "tiles": ["Das Foto", "ist", "an", "der Wand,", "neben", "dem Regal."] }
+      ],
+      "grow": [
+        { "text": "Die Katze ist unter dem Bett.", "translation": "The cat is under the bed.", "note": "Das Bett becomes dem Bett." },
+        { "text": "Die Katze ist unter dem Bett und der Hund ist hinter der Tür.", "translation": "The cat is under the bed and the dog is behind the door.", "note": "Die Tür becomes der Tür." },
+        {
+          "text": "Die Katze ist unter dem Bett, der Hund ist hinter der Tür und die Kinder sind im Schrank.",
+          "translation": "The cat is under the bed, the dog is behind the door and the children are in the wardrobe.",
+          "note": "In + dem = im. Somebody is playing hide and seek."
+        }
+      ],
+      "mistakes": [
+        { "en": "The book is on the table.", "wrong": "Das Buch ist auf der Tisch.", "right": "Das Buch ist auf dem Tisch.", "why": "Tisch is a der word. When you say where something is, der becomes dem." },
+        {
+          "en": "The cat is next to the shoes.",
+          "wrong": "Die Katze ist neben die Schuhe.",
+          "right": "Die Katze ist neben den Schuhen.",
+          "why": "The shoes are several things. When you say where something is, die becomes den, and the noun adds an -n."
+        }
+      ],
+      "dialogue": {
+        "scene": "Jonas is looking for something. Lena is reading.",
+        "lines": [
+          { "who": "Jonas", "text": "Lena, wo ist meine Brille?", "translation": "Lena, where are my glasses?" },
+          { "who": "Lena", "text": "Ist sie auf dem Tisch?", "translation": "Are they on the table?" },
+          { "who": "Jonas", "text": "Nein. Und im Regal ist sie auch nicht.", "translation": "No. And they're not on the shelf either." },
+          { "who": "Lena", "text": "Vielleicht ist sie unter den Büchern.", "translation": "Maybe they're under the books." },
+          { "who": "Jonas", "text": "Nein, da ist nur mein Schlüssel.", "translation": "No, there's only my key." },
+          { "who": "Lena", "text": "Jonas, was ist das da auf deiner Nase?", "translation": "Jonas, what's that there on your nose?" },
+          { "who": "Jonas", "text": "Oh. Meine Brille.", "translation": "Oh. My glasses." }
+        ],
+        "check": { "q": "Where are the glasses?", "options": ["On his nose", "Under the books", "On the shelf"], "answer": 0, "why": "Lena asks what is auf deiner Nase, and there they are." }
+      },
+      "test": [
+        {
+          "q": "How do you say \"The key is in my bag\"? It is die Tasche.",
+          "options": ["Der Schlüssel ist in meine Tasche.", "Der Schlüssel ist in meiner Tasche.", "Der Schlüssel ist in meinem Tasche."],
+          "answer": 1,
+          "why": "Die words take -er in the dative: der Tasche, meiner Tasche."
+        },
+        { "q": "\"Das Auto ist hinter dem Haus.\" Where is the car?", "options": ["Next to the house", "Under the house", "Behind the house"], "answer": 2, "why": "Hinter means \"behind\"." }
+      ],
+      "culture": "There are two cities called Frankfurt, and the river tells you which one you mean. Frankfurt am Main is the big one with the airport. Frankfurt an der Oder is on the border with Poland. Now you can see why: it is der Main, but die Oder."
+    },
+    {
+      "slug": "put-it-there",
+      "title": "Put it there: stellen, legen, hängen",
+      "goal": "Say where something goes and where it is now.",
+      "description": "Learn German wo and wohin: auf den Tisch or auf dem Tisch? Put things down with stellen, legen and hängen, and say where they are. With table and audio.",
+      "intro": "You're helping a friend move house. Where does the sofa go? And where is it now? In English, \"on the floor\" fits both. German makes a difference, and you hear it in one small word.",
+      "sentence": {
+        "text": "Ich stelle die Lampe in die Ecke, neben das Sofa.",
+        "translation": "I'm putting the lamp in the corner, next to the sofa.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "stelle", "means": "am putting", "note": "Stellen is for things that stand.", "grammar": true },
+          { "t": "die", "means": "the" },
+          { "t": "Lampe", "means": "lamp" },
+          { "t": "in", "means": "in, into" },
+          { "t": "die", "means": "the", "note": "The lamp is on its way there. So die stays die.", "grammar": true },
+          { "t": "Ecke,", "means": "corner" },
+          { "t": "neben", "means": "next to" },
+          { "t": "das", "means": "the", "note": "Again a goal: das stays das.", "grammar": true },
+          { "t": "Sofa.", "means": "sofa" }
+        ]
+      },
+      "words": ["stellen", "liegen", "der-teppich", "die-ecke", "legen", "stehen", "haengen", "das-sofa", "der-boden"],
+      "grammar": {
+        "title": "wohin or wo: auf den Tisch, auf dem Tisch",
+        "body": [
+          "The place words from the last lesson can answer two questions. Wo? \"Where?\" takes dem and der: Die Lampe steht auf dem Tisch. Wohin? \"Where to?\" takes den, die, das, the accusative: Ich stelle die Lampe auf den Tisch.",
+          "The verbs come in pairs. You stellen something upright, and then it steht. You legen something flat, and then it liegt. Hängen does both jobs: Ich hänge das Bild an die Wand. Das Bild hängt an der Wand.",
+          "It works for people too: Wir gehen in den Park, in die Stadt. In + das melt into ins: Wir gehen ins Kino.",
+          "What counts is a new place, not that something moves. Die Kinder spielen im Park: they run around, but they are in the park the whole time."
+        ],
+        "pattern": "wohin? auf den / die / das; wo? auf dem / der",
+        "table": {
+          "head": ["Word", "Wohin? (where to)", "Wo? (where)"],
+          "rows": [["der Tisch", "auf den Tisch", "auf dem Tisch"], ["die Ecke", "in die Ecke", "in der Ecke"], ["das Regal", "ins Regal", "im Regal"], ["die Stühle (plural)", "neben die Stühle", "neben den Stühlen"]]
+        },
+        "examples": [
+          { "text": "Ich lege das Buch auf den Tisch.", "translation": "I'm putting the book on the table." },
+          { "text": "Das Buch liegt auf dem Tisch.", "translation": "The book is on the table." },
+          { "text": "Wohin hängst du das Bild?", "translation": "Where are you hanging the picture?" }
+        ],
+        "tip": "On the way: den. Arrived: dem.",
+        "check": {
+          "q": "How do you say \"I'm putting the rug in the corner\"?",
+          "options": ["Ich lege den Teppich in die Ecke.", "Ich liege den Teppich in die Ecke.", "Der Teppich liegt in der Ecke."],
+          "answer": 0,
+          "why": "You put it there, so it is legen and in die Ecke. The last sentence says where the rug already is."
+        }
+      },
+      "fill": [
+        { "text": "Das Handy liegt auf __ Boden.", "translation": "The phone is lying on the floor.", "options": ["den", "dem", "der"], "answer": 1, "why": "It is already there: wo? Der Boden becomes dem Boden." },
+        {
+          "text": "Ich hänge das Bild an __ Wand.",
+          "translation": "I'm hanging the picture on the wall.",
+          "options": ["der", "dem", "die"],
+          "answer": 2,
+          "why": "The picture is on its way to the wall: wohin? So it is die Wand."
+        },
+        { "text": "Die Flasche __ auf dem Tisch.", "translation": "The bottle is standing on the table.", "options": ["steht", "stellt", "stellst"], "answer": 0, "why": "Nobody is moving it. It stands there: steht." }
+      ],
+      "build": [
+        { "en": "Where shall I put the lamp?", "tiles": ["Wohin", "soll", "ich", "die Lampe", "stellen?"] },
+        { "en": "I'm putting the bottle on the table, next to the glass.", "tiles": ["Ich stelle", "die Flasche", "auf", "den Tisch,", "neben", "das Glas."] },
+        { "en": "We're not going to the cinema, we're staying at home.", "tiles": ["Wir gehen", "nicht", "ins Kino,", "wir", "bleiben", "zu Hause."] }
+      ],
+      "grow": [
+        { "text": "Ich lege den Teppich auf den Boden.", "translation": "I'm putting the rug on the floor.", "note": "A rug is flat, so legen. The floor is the goal, so den." },
+        { "text": "Ich lege den Teppich auf den Boden und stelle das Sofa in die Ecke.", "translation": "I'm putting the rug on the floor and the sofa in the corner.", "note": "The sofa stands, so stellen." },
+        {
+          "text": "Ich lege den Teppich auf den Boden, stelle das Sofa in die Ecke und hänge das Bild an die Wand.",
+          "translation": "I'm putting the rug on the floor and the sofa in the corner and hanging the picture on the wall.",
+          "note": "Three verbs, three goals, one ich."
+        },
+        {
+          "text": "Ich lege den Teppich auf den Boden, stelle das Sofa in die Ecke und hänge das Bild an die Wand. Jetzt liegt die Katze auf dem Sofa.",
+          "translation": "I'm putting the rug on the floor and the sofa in the corner and hanging the picture on the wall. Now the cat is lying on the sofa.",
+          "note": "The cat has arrived: auf dem Sofa."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm putting the keys on the table.", "wrong": "Ich lege die Schlüssel auf dem Tisch.", "right": "Ich lege die Schlüssel auf den Tisch.", "why": "The table is where the keys go. Wohin? takes den." },
+        { "en": "The book is lying on the table.", "wrong": "Das Buch legt auf dem Tisch.", "right": "Das Buch liegt auf dem Tisch.", "why": "Legen is what you do. Liegen is what the book does afterwards." }
+      ],
+      "dialogue": {
+        "scene": "Tim helps Nele move into her new room.",
+        "lines": [
+          { "who": "Tim", "text": "Wohin soll ich das Sofa stellen?", "translation": "Where shall I put the sofa?" },
+          { "who": "Nele", "text": "In die Ecke, bitte.", "translation": "In the corner, please." },
+          { "who": "Tim", "text": "Gut. Jetzt steht es in der Ecke.", "translation": "OK. Now it's in the corner." },
+          { "who": "Nele", "text": "Hm. Können wir es neben die Tür stellen?", "translation": "Hm. Can we put it next to the door?" },
+          { "who": "Tim", "text": "Gern. Jetzt steht es neben der Tür.", "translation": "Sure. Now it's next to the door." },
+          { "who": "Nele", "text": "Hm, nein, das ist nicht schön. Wir stellen es in die Ecke.", "translation": "Hm, no, that doesn't look nice. We'll put it in the corner." },
+          { "who": "Tim", "text": "Nele, ich lege mich jetzt auf den Boden.", "translation": "Nele, I'm going to lie down on the floor now." }
+        ],
+        "check": {
+          "q": "Where does Nele want the sofa in the end?",
+          "options": ["In the corner, as at first", "Next to the door", "In the other room"],
+          "answer": 0,
+          "why": "First in die Ecke, then neben die Tür, and then in die Ecke again. No wonder Tim is tired."
+        }
+      },
+      "test": [
+        { "q": "Which answer fits the question \"Wohin gehst du?\"", "options": ["In der Stadt.", "In die Stadt.", "In den Städten."], "answer": 1, "why": "Wohin asks for a goal, so it is in die Stadt." },
+        {
+          "q": "A bottle has fallen over. How do you say where it is?",
+          "options": ["Die Flasche steht auf dem Boden.", "Die Flasche legt auf dem Boden.", "Die Flasche liegt auf dem Boden."],
+          "answer": 2,
+          "why": "It isn't upright any more, so it liegt."
+        }
+      ],
+      "culture": "In German, even words can stand. For \"It says so in the newspaper\", people say Das steht in der Zeitung. And cities lie: Hamburg liegt an der Elbe, Köln liegt am Rhein."
+    },
+    {
+      "slug": "getting-around",
+      "title": "By bus, to work, to Berlin",
+      "goal": "Say where you're going and how you get there.",
+      "description": "Get around in German: mit dem Bus, zu Fuß, nach Berlin, zum Arzt, zur Arbeit. Learn when \"to\" is nach and when it is zu, and how to get home. With audio.",
+      "intro": "\"To\" is one word in English. In German you go nach Berlin, but zum Arzt, and nach Hause at the end of the day. This lesson sorts them out and gets you onto the right bus.",
+      "sentence": {
+        "text": "Ich fahre mit dem Bus zur Arbeit.",
+        "translation": "I go to work by bus.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "fahre", "means": "go, travel", "note": "For anything with wheels. On foot it is gehen." },
+          { "t": "mit", "means": "with, by", "note": "The dative follows mit.", "grammar": true },
+          { "t": "dem", "means": "the", "note": "Der Bus becomes dem Bus.", "grammar": true },
+          { "t": "Bus", "means": "bus" },
+          { "t": "zur", "means": "to the", "note": "Zu + der melt into zur. Arbeit is a die word.", "grammar": true },
+          { "t": "Arbeit.", "means": "work" }
+        ]
+      },
+      "words": ["mit", "nach", "die-fahrkarte", "das-fahrrad", "zu-223", "zu-fuss", "umsteigen", "aussteigen", "die-u-bahn", "zu-hause"],
+      "grammar": {
+        "title": "mit, zu, nach, von, aus, bei",
+        "body": [
+          "Six small words take the dative, whatever the question: mit (with, by), zu (to), nach (to, after), von (from), aus (from, out of) and bei (at, near). So it is mit dem Bus, mit der U-Bahn, bei meiner Schwester.",
+          "Some melt together: zu + dem = zum, zu + der = zur, von + dem = vom, bei + dem = beim.",
+          "\"To\" is nach for cities and for countries without \"the\": nach Berlin, nach Italien. For people, for work and for many places in town it is zu: zum Arzt, zur Arbeit, zum Bahnhof. Home has its own phrases: nach Hause is on the way home, zu Hause is at home.",
+          "If a sentence says when, how and where to, that is also the usual order: Ich fahre heute mit dem Zug nach Köln. Travel by something is mit, but on foot is zu Fuß."
+        ],
+        "pattern": "mit dem / der + vehicle; nach + city; zum / zur + place",
+        "table": {
+          "head": ["Where to?", "You say"],
+          "rows": [["a city", "nach Berlin"], ["a country", "nach Italien"], ["a country with \"the\"", "in die Schweiz"], ["a person", "zum Arzt, zu Lena"], ["a place in town", "zum Bahnhof, zur Bank"], ["home", "nach Hause"]]
+        },
+        "examples": [
+          { "text": "Wir fahren morgen nach Wien.", "translation": "We're going to Vienna tomorrow." },
+          { "text": "Ich komme gerade vom Arzt.", "translation": "I'm just coming from the doctor's." },
+          { "text": "Sie wohnt bei meiner Schwester.", "translation": "She lives with my sister." }
+        ],
+        "tip": "A city or country without \"the\"? Then it is nach. A person or a place in town? Then it is mostly zu.",
+        "check": {
+          "q": "How do you say \"I'm going to the station\"?",
+          "options": ["Ich gehe nach Bahnhof.", "Ich gehe zum Bahnhof.", "Ich gehe zur Bahnhof."],
+          "answer": 1,
+          "why": "The station is a place in town, and Bahnhof is a der word: zu + dem = zum."
+        }
+      },
+      "fill": [
+        { "text": "Fährst du mit __ U-Bahn?", "translation": "Are you going by underground? (to a friend)", "options": ["dem", "die", "der"], "answer": 2, "why": "Die U-Bahn becomes der U-Bahn after mit." },
+        {
+          "text": "Es ist spät. Ich gehe jetzt __ Hause.",
+          "translation": "It's late. I'm going home now.",
+          "options": ["nach", "zu", "in"],
+          "answer": 0,
+          "why": "You are on your way, so nach Hause. Zu Hause is where you are when you get there."
+        },
+        { "text": "Im Sommer fahren wir __ Italien.", "translation": "In summer we're going to Italy.", "options": ["zu", "nach", "bei"], "answer": 1, "why": "A country without \"the\" takes nach." }
+      ],
+      "build": [
+        { "en": "I go to work by bike.", "tiles": ["Ich", "fahre", "mit", "dem Fahrrad", "zur", "Arbeit."] },
+        { "en": "Do we have to change trains? No, we get off in Bonn.", "tiles": ["Müssen", "wir", "umsteigen?", "Nein, wir", "steigen", "in Bonn", "aus."] },
+        { "en": "Today we're going home on foot.", "tiles": ["Heute", "gehen", "wir", "zu Fuß", "nach", "Hause."] }
+      ],
+      "grow": [
+        { "text": "Ich fahre nach Berlin.", "translation": "I'm going to Berlin.", "note": "The goal is a city, so nach." },
+        { "text": "Ich fahre morgen nach Berlin.", "translation": "I'm going to Berlin tomorrow.", "note": "When comes before where to." },
+        { "text": "Ich fahre morgen mit dem Zug nach Berlin.", "translation": "I'm going to Berlin by train tomorrow.", "note": "How stands between them." },
+        { "text": "Ich fahre morgen mit dem Zug zu meiner Schwester nach Berlin.", "translation": "I'm taking the train to my sister's in Berlin tomorrow.", "note": "The person with zu, then the city with nach." }
+      ],
+      "mistakes": [
+        {
+          "en": "I go to work by bus.",
+          "wrong": "Ich fahre bei Bus zur Arbeit.",
+          "right": "Ich fahre mit dem Bus zur Arbeit.",
+          "why": "\"By\" looks like bei, but for a vehicle you need mit, and the bus keeps its \"the\"."
+        },
+        { "en": "I'm going home now.", "wrong": "Ich gehe jetzt zu Hause.", "right": "Ich gehe jetzt nach Hause.", "why": "Zu Hause is \"at home\". If you are on your way, it is nach Hause." }
+      ],
+      "dialogue": {
+        "scene": "Frau Weber is on a train. The conductor comes.",
+        "lines": [
+          { "who": "Conductor", "text": "Guten Tag, die Fahrkarte, bitte.", "translation": "Hello, your ticket, please." },
+          { "who": "Frau Weber", "text": "Hier, bitte. Ich fahre zu meiner Schwester nach Köln.", "translation": "Here you are. I'm going to my sister's in Cologne." },
+          { "who": "Conductor", "text": "Nach Köln? Dieser Zug fährt nach Berlin!", "translation": "To Cologne? This train goes to Berlin!" },
+          { "who": "Frau Weber", "text": "Nach Berlin? Oh nein!", "translation": "To Berlin? Oh no!" },
+          { "who": "Conductor", "text": "Kein Problem. Sie können in Hannover aussteigen und umsteigen.", "translation": "No problem. You can get off in Hanover and change trains." },
+          { "who": "Frau Weber", "text": "Gut. Aber wo ist meine Tasche?", "translation": "Good. But where is my bag?" },
+          { "who": "Conductor", "text": "Ist sie nicht hier?", "translation": "Isn't it here?" },
+          { "who": "Frau Weber", "text": "Nein. Sie ist im Zug nach Köln.", "translation": "No. It's on the train to Cologne." }
+        ],
+        "check": { "q": "What is on the right train?", "options": ["Frau Weber's sister", "Frau Weber's bag", "Frau Weber's ticket"], "answer": 1, "why": "The bag is im Zug nach Köln. Only Frau Weber isn't." }
+      },
+      "test": [
+        {
+          "q": "Lena says on the phone: \"Ich bin zu Hause.\" Where is she?",
+          "options": ["At home", "On her way home", "At a friend's house"],
+          "answer": 0,
+          "why": "Zu Hause is \"at home\". On her way would be nach Hause."
+        },
+        { "q": "Which one is right for \"to the doctor\"?", "options": ["nach Arzt", "zur Arzt", "zum Arzt"], "answer": 2, "why": "For people it is zu, and Arzt is a der word: zu + dem = zum." }
+      ],
+      "culture": "Many German underground stations have no gates. You simply walk in, but you need a valid ticket, and in some cities you have to stamp it first. Inspectors in normal clothes check now and then, and riding without a ticket usually costs 60 euros."
+    },
+    {
+      "slug": "ask-the-way",
+      "title": "Ask the way",
+      "goal": "Ask the way in town and understand the answer.",
+      "description": "Ask for directions in German and understand the answer: Gehen Sie geradeaus, biegen Sie links ab, bis zur Ampel, über die Brücke, durch den Park.",
+      "intro": "Your phone battery is empty and the station is somewhere behind those houses. Asking is easy. Understanding the answer is the hard part, so this lesson gives you the phrases people use again and again.",
+      "sentence": {
+        "text": "Gehen Sie geradeaus und biegen Sie an der Ampel links ab.",
+        "translation": "Go straight ahead and turn left at the traffic lights.",
+        "parts": [
+          { "t": "Gehen", "means": "go", "note": "The verb is first, because you tell somebody what to do.", "grammar": true },
+          { "t": "Sie", "means": "you", "note": "It stays in the sentence. Without it, the sentence is wrong.", "grammar": true },
+          { "t": "geradeaus", "means": "straight ahead" },
+          { "t": "und", "means": "and" },
+          { "t": "biegen", "means": "turn", "note": "The first half of abbiegen. The other half is ab.", "grammar": true },
+          { "t": "Sie", "means": "you" },
+          { "t": "an", "means": "at" },
+          { "t": "der", "means": "the", "note": "Die Ampel becomes der Ampel: wo?" },
+          { "t": "Ampel", "means": "traffic lights", "note": "One set of lights is one Ampel." },
+          { "t": "links", "means": "left" },
+          { "t": "ab.", "means": "off", "note": "The second half of abbiegen.", "grammar": true }
+        ]
+      },
+      "words": ["geradeaus", "die-ampel", "die-bruecke", "weit", "abbiegen", "die-kreuzung", "ich-habe-mich-verlaufen", "ueber", "durch"],
+      "grammar": {
+        "title": "Gehen Sie, biegen Sie ab, bis zur Ampel",
+        "body": [
+          "To tell a stranger the way, put the verb first and Sie after it: Gehen Sie geradeaus. Nehmen Sie den Bus. It looks like a question, but the voice goes down at the end. In two-part verbs the front part goes to the end: Biegen Sie rechts ab.",
+          "Durch, \"through\", takes the accusative, like für and ohne: durch den Park. Über, \"over\" or \"across\", takes it too when you cross something: über die Brücke.",
+          "\"As far as\" is bis zu, with the dative: bis zum Bahnhof, bis zur Ampel. \"At\" a crossing or a light is an: an der Ampel.",
+          "Streets are counted: die erste Straße links, die zweite Straße rechts. If you walk, people say gehen. If you're in a car or on a bike, they say fahren."
+        ],
+        "pattern": "verb + Sie + ...: Gehen Sie bis zur Ampel.",
+        "table": {
+          "head": ["German", "English"],
+          "rows": [
+            ["Gehen Sie geradeaus.", "Go straight ahead."],
+            ["Biegen Sie links ab.", "Turn left."],
+            ["Nehmen Sie die zweite Straße rechts.", "Take the second street on the right."],
+            ["Gehen Sie bis zur Kreuzung.", "Go as far as the crossroads."],
+            ["Gehen Sie über die Brücke.", "Go across the bridge."],
+            ["Gehen Sie durch den Park.", "Go through the park."]
+          ]
+        },
+        "examples": [
+          { "text": "Nehmen Sie die erste Straße links.", "translation": "Take the first street on the left." },
+          { "text": "Ist es weit zum Bahnhof?", "translation": "Is it far to the station?" },
+          { "text": "Fahren Sie bis zur Kreuzung.", "translation": "Drive as far as the junction." }
+        ],
+        "tip": "Listen for three things only: how far (bis zur ...), which side (links, rechts), and what comes next.",
+        "check": {
+          "q": "How do you tell a stranger to go through the park?",
+          "options": ["Gehen Sie durch den Park.", "Gehen Sie durch dem Park.", "Gehen durch den Park."],
+          "answer": 0,
+          "why": "Durch takes den, and Sie can't be left out."
+        }
+      },
+      "fill": [
+        {
+          "text": "Gehen Sie __ den Tunnel.",
+          "translation": "Go through the tunnel.",
+          "options": ["über", "durch", "ohne"],
+          "answer": 1,
+          "why": "Durch is \"through\". You go in on one side and out on the other. Über would take you over the top."
+        },
+        { "text": "Gehen Sie bis __ Ampel.", "translation": "Go as far as the traffic lights.", "options": ["zum", "den", "zur"], "answer": 2, "why": "Bis zu takes the dative, and Ampel is a die word: zu + der = zur." },
+        {
+          "text": "__ Sie an der Kreuzung rechts ab.",
+          "translation": "Turn right at the crossroads.",
+          "options": ["Biegen", "Biegt", "Nehmen"],
+          "answer": 0,
+          "why": "Abbiegen is \"to turn\". With Sie, the form ends in -en."
+        }
+      ],
+      "build": [
+        { "en": "Excuse me, I'm lost. (You are on foot.)", "tiles": ["Entschuldigung,", "ich", "habe", "mich", "verlaufen."] },
+        { "en": "Take the second street on the left.", "tiles": ["Nehmen", "Sie", "die", "zweite", "Straße", "links."] },
+        { "en": "Drive straight ahead as far as the junction.", "tiles": ["Fahren", "Sie", "geradeaus", "bis", "zur", "Kreuzung."] }
+      ],
+      "grow": [
+        { "text": "Gehen Sie geradeaus.", "translation": "Go straight ahead.", "note": "Verb, Sie, direction." },
+        { "text": "Gehen Sie geradeaus bis zur Ampel.", "translation": "Go straight ahead as far as the traffic lights.", "note": "Bis zur says where to stop." },
+        { "text": "Gehen Sie geradeaus bis zur Ampel und biegen Sie links ab.", "translation": "Go straight ahead as far as the traffic lights and turn left.", "note": "The next step has its own verb and its own Sie." },
+        {
+          "text": "Gehen Sie geradeaus bis zur Ampel, biegen Sie links ab und gehen Sie über die Brücke.",
+          "translation": "Go straight ahead as far as the traffic lights, turn left and go across the bridge.",
+          "note": "You cross the bridge, so über die Brücke."
+        }
+      ],
+      "mistakes": [
+        { "en": "Go straight ahead. (polite)", "wrong": "Gehen geradeaus.", "right": "Gehen Sie geradeaus.", "why": "English leaves out \"you\" here. With the polite form, German keeps Sie." },
+        { "en": "Turn left. (polite)", "wrong": "Drehen Sie links.", "right": "Biegen Sie links ab.", "why": "Drehen is to turn something round, such as a key. For a corner, it is abbiegen." }
+      ],
+      "dialogue": {
+        "scene": "A tourist stops Frau Weber in the street.",
+        "lines": [
+          { "who": "Tourist", "text": "Entschuldigung, ich habe mich verlaufen. Wie komme ich zum Bahnhof?", "translation": "Excuse me, I'm lost. How do I get to the station?" },
+          { "who": "Frau Weber", "text": "Gehen Sie geradeaus bis zur Kreuzung und biegen Sie rechts ab.", "translation": "Go straight ahead as far as the crossroads and turn right." },
+          { "who": "Tourist", "text": "An der Kreuzung rechts. Gut.", "translation": "Right at the crossroads. OK." },
+          { "who": "Frau Weber", "text": "Gehen Sie durch den Park und über die Brücke. Da ist der Bahnhof.", "translation": "Go through the park and across the bridge. That's where the station is." },
+          { "who": "Tourist", "text": "Ist es weit?", "translation": "Is it far?" },
+          { "who": "Frau Weber", "text": "Nein, nur zehn Minuten.", "translation": "No, only ten minutes." },
+          { "who": "Tourist", "text": "Sehr gut! Mein Zug fährt um drei Uhr.", "translation": "Great! My train leaves at three o'clock." },
+          { "who": "Frau Weber", "text": "Um drei? Es ist Viertel nach drei!", "translation": "At three? It's quarter past three!" }
+        ],
+        "check": {
+          "q": "Why won't the directions help the tourist much?",
+          "options": ["The bridge is closed", "The train has already gone", "The station is too far away"],
+          "answer": 1,
+          "why": "The train goes at three, and it is already Viertel nach drei."
+        }
+      },
+      "test": [
+        {
+          "q": "Somebody says: \"Nehmen Sie die dritte Straße rechts.\" What do you do?",
+          "options": ["Take the second street on the right", "Take the third street on the left", "Take the third street on the right"],
+          "answer": 2,
+          "why": "Dritte is \"third\", and rechts is \"right\"."
+        },
+        {
+          "q": "You are in a car and ask a stranger the way. What might they say?",
+          "options": ["Gehen Sie bis zur Ampel.", "Fahren Sie bis zur Ampel.", "Fahren bis zur Ampel."],
+          "answer": 1,
+          "why": "In a car it is fahren, and Sie stays in the sentence."
+        }
+      ],
+      "culture": "In Berlin and other eastern German cities, the little man on the traffic lights wears a hat. He is called das Ampelmännchen, was designed in East Berlin in 1961 and is loved so much that you can buy him on mugs and T-shirts. Do wait for the green one: many people mind if you cross on red, above all when children are watching."
+    },
+    {
+      "slug": "to-me-to-you",
+      "title": "To me, to you: mir, dir, ihm, ihr",
+      "goal": "Say what you like, what belongs to whom, and ask for help.",
+      "description": "Learn German mir, dir, ihm and ihr: Kannst du mir helfen? Das gefällt mir. Mir ist kalt. All persons in one table, the verbs that need them, and a story.",
+      "intro": "You have been saying mir for a long time: Mir geht es gut. Now you find out what it means and meet its family. With these short words you can ask for help, praise the soup and say whose jacket that is.",
+      "sentence": {
+        "text": "Das Kleid gefällt mir, aber es gehört dir.",
+        "translation": "I like the dress, but it belongs to you.",
+        "parts": [
+          { "t": "Das", "means": "the" },
+          { "t": "Kleid", "means": "dress" },
+          { "t": "gefällt", "means": "pleases", "note": "From gefallen. The dress does the pleasing. With du and er, sie, es, the a gets dots.", "grammar": true },
+          { "t": "mir,", "means": "to me", "note": "Ich becomes mir here, not mich.", "grammar": true },
+          { "t": "aber", "means": "but" },
+          { "t": "es", "means": "it" },
+          { "t": "gehört", "means": "belongs" },
+          { "t": "dir.", "means": "to you", "note": "Du becomes dir.", "grammar": true }
+        ]
+      },
+      "words": ["mir", "helfen", "gefallen", "schmecken", "dir", "ihm", "gehoeren", "danken"],
+      "grammar": {
+        "title": "mir, dir, ihm, ihr",
+        "body": [
+          "People have a dative too: mir, dir, ihm, ihr and so on. You need it after mit, zu, bei and von: mit mir, zu ihm.",
+          "Some verbs want the person in this form: helfen, danken, gehören, gefallen and schmecken. Kannst du mir helfen? Ich danke dir. There's no rule you can see from English, so learn the verb with mir. Helfen changes its vowel: du hilfst, er hilft.",
+          "Gefallen and schmecken look at things from the other side. The thing does it, and you are the one it happens to: Die Schuhe gefallen mir, \"The shoes please me\". Schmecken is for food and drink: Schmeckt dir die Suppe?",
+          "How something feels to you also takes mir: Mir ist kalt, \"I'm cold\". Mir ist warm. Nobody says ich bin kalt for that."
+        ],
+        "pattern": "verb + mir, dir, ihm ...: Kannst du mir helfen?",
+        "table": {
+          "head": ["Who", "accusative (lieben, sehen ...)", "dative (helfen, danken ...)"],
+          "rows": [
+            ["ich", "mich", "mir"],
+            ["du", "dich", "dir"],
+            ["er", "ihn", "ihm"],
+            ["sie", "sie", "ihr"],
+            ["es", "es", "ihm"],
+            ["wir", "uns", "uns"],
+            ["ihr", "euch", "euch"],
+            ["sie", "sie", "ihnen"],
+            ["Sie", "Sie", "Ihnen"]
+          ]
+        },
+        "examples": [
+          { "text": "Kannst du mir helfen?", "translation": "Can you help me?" },
+          { "text": "Die Pizza schmeckt uns sehr gut.", "translation": "We like the pizza very much." },
+          { "text": "Gehört Ihnen diese Tasche?", "translation": "Does this bag belong to you? (polite)" }
+        ],
+        "tip": "Compare: dem and ihm, der and ihr. The endings are the same as in the dative of \"the\".",
+        "check": {
+          "q": "How do you say \"The dress belongs to her\"?",
+          "options": ["Das Kleid gehört sie.", "Das Kleid gehört ihm.", "Das Kleid gehört ihr."],
+          "answer": 2,
+          "why": "Gehören takes the dative, and sie becomes ihr. Ihm would be \"to him\"."
+        }
+      },
+      "fill": [
+        { "text": "Herr Klein, kann ich __ helfen?", "translation": "Mr Klein, can I help you?", "options": ["Sie", "Ihnen", "dir"], "answer": 1, "why": "Helfen takes the dative, and the polite Sie becomes Ihnen." },
+        { "text": "Das ist Paul. Das Fahrrad gehört __.", "translation": "That's Paul. The bike belongs to him.", "options": ["ihm", "ihn", "er"], "answer": 0, "why": "Gehören takes the dative: er becomes ihm." },
+        {
+          "text": "Wie __ dir die Schuhe?",
+          "translation": "How do you like the shoes? (to a friend)",
+          "options": ["gefällst", "gefällt", "gefallen"],
+          "answer": 2,
+          "why": "The shoes do the pleasing, and they are several: gefallen."
+        }
+      ],
+      "build": [
+        { "en": "Can you help me, please? (to a friend)", "tiles": ["Kannst", "du", "mir", "bitte", "helfen?"] },
+        { "en": "Do you like the soup? Yes, it tastes very good. (to a friend)", "tiles": ["Schmeckt", "dir", "die Suppe?", "Ja,", "sie schmeckt", "sehr", "gut."] },
+        { "en": "This bag doesn't belong to us.", "tiles": ["Diese", "Tasche", "gehört", "uns", "nicht."] }
+      ],
+      "grow": [
+        { "text": "Das Bild gefällt mir.", "translation": "I like the picture.", "note": "The picture is the one that does something: it pleases me." },
+        { "text": "Das Bild gefällt mir sehr gut.", "translation": "I like the picture very much.", "note": "With gefallen, \"very much\" is sehr gut." },
+        { "text": "Das Bild gefällt mir sehr gut, aber es gehört mir nicht.", "translation": "I like the picture very much, but it doesn't belong to me.", "note": "Gehören takes mir too." },
+        {
+          "text": "Das Bild gefällt mir sehr gut, aber es gehört mir nicht. Es gehört meiner Schwester.",
+          "translation": "I like the picture very much, but it doesn't belong to me. It belongs to my sister.",
+          "note": "With a noun, it is the dative again: meiner Schwester."
+        }
+      ],
+      "mistakes": [
+        { "en": "Can you help me? (to a friend)", "wrong": "Kannst du mich helfen?", "right": "Kannst du mir helfen?", "why": "Helfen takes the dative, so it is mir." },
+        { "en": "I'm cold.", "wrong": "Ich bin kalt.", "right": "Mir ist kalt.", "why": "Mir ist kalt says how you feel. Ich bin kalt would mean that your body is cold to the touch, or that you have a cold heart." }
+      ],
+      "dialogue": {
+        "scene": "Lukas has cooked for Clara.",
+        "lines": [
+          { "who": "Lukas", "text": "Schmeckt dir die Suppe?", "translation": "Do you like the soup?" },
+          { "who": "Clara", "text": "Ja. Ein bisschen.", "translation": "Yes. A little." },
+          { "who": "Lukas", "text": "Und wie gefällt dir mein Pullover?", "translation": "And how do you like my jumper?" },
+          { "who": "Clara", "text": "Er gefällt mir sehr gut. Lukas, das ist mein Pullover!", "translation": "I like it a lot. Lukas, that's my jumper!" },
+          { "who": "Lukas", "text": "Ja, er gehört dir. Aber mir ist kalt.", "translation": "Yes, it belongs to you. But I'm cold." },
+          { "who": "Clara", "text": "Gut, jetzt gehört er dir.", "translation": "All right, now it belongs to you." },
+          { "who": "Lukas", "text": "Oh, ich danke dir!", "translation": "Oh, thank you!" },
+          { "who": "Clara", "text": "Gern. Und die Suppe gehört dir auch.", "translation": "You're welcome. And the soup belongs to you too." }
+        ],
+        "check": {
+          "q": "Why does Clara give Lukas the soup as well?",
+          "options": ["She doesn't really like it", "She has already eaten", "She knows he is ill"],
+          "answer": 0,
+          "why": "She said that it tastes good ein bisschen, \"a little\". That wasn't praise."
+        }
+      },
+      "story": {
+        "title": "The bag on the train",
+        "lines": [
+          { "text": "Frau Weber fährt mit dem Zug nach Hause.", "translation": "Ms Weber is going home by train." },
+          { "text": "Eine Tasche steht neben ihr.", "translation": "There's a bag next to her." },
+          { "text": "Ein Mann fragt: \"Gehört Ihnen diese Tasche?\"", "translation": "A man asks: \"Does this bag belong to you?\"" },
+          { "text": "\"Nein, sie gehört mir nicht\", sagt Frau Weber.", "translation": "\"No, it doesn't belong to me\", says Ms Weber." },
+          { "text": "Der Mann dankt ihr und nimmt die Tasche.", "translation": "The man thanks her and takes the bag." },
+          { "text": "In Köln steigt er mit der Tasche aus.", "translation": "In Cologne he gets off with the bag." },
+          { "text": "Zu Hause sagt Herr Weber: \"Ich suche meine Tasche. Hast du sie?\"", "translation": "At home, Mr Weber says: \"I'm looking for my bag. Do you have it?\"" }
+        ],
+        "check": {
+          "q": "Whose bag was it?",
+          "options": ["It belonged to the man on the train", "It belonged to Herr Weber", "It belonged to Frau Weber"],
+          "answer": 1,
+          "why": "Herr Weber is looking for his bag at home. It was on the train with his wife."
+        }
+      },
+      "test": [
+        {
+          "q": "You like your friend's jacket. What do you say?",
+          "options": ["Deine Jacke gefällt mich.", "Deine Jacke gefällt mir.", "Deine Jacke gefalle ich."],
+          "answer": 1,
+          "why": "The jacket pleases you, and gefallen takes mir."
+        },
+        { "q": "What does \"Sie hilft ihr\" mean?", "options": ["They help him", "He helps her", "She helps her"], "answer": 2, "why": "Hilft goes with \"she\", and ihr is \"her\"." }
+      ],
+      "culture": "Restaurants and hosts like to ask Schmeckt es Ihnen? or simply Schmeckt's? The easy answer is Ja, sehr gut, danke. And in a shop, somebody will come up to you with Kann ich Ihnen helfen? If you only want to look around, say Danke, ich schaue nur."
+    }
+  ]
+}

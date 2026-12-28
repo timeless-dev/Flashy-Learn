@@ -1,0 +1,609 @@
+{
+  "slug": "day-to-day",
+  "title": "Day to day",
+  "goal": "Talk about your day, the people in it and the weather.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "me-you-him",
+      "title": "Me, you, him: mich, dich, ihn",
+      "goal": "Talk about people and things without saying their names again and again.",
+      "description": "Learn German object pronouns: mich, dich, ihn, uns and euch. Say who you know, love and invite, and why a coffee is \"him\" in German. With audio.",
+      "intro": "\"Do you know Paul? I'm inviting Paul.\" Nobody talks like that. After the first time, Paul becomes \"him\". This lesson gives you the short words for that, and shows you why a cup of coffee is also \"him\" in German.",
+      "sentence": {
+        "text": "Ich kenne ihn, aber er kennt mich nicht.",
+        "translation": "I know him, but he doesn't know me.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "kenne", "means": "know", "note": "Kennen is for people and places you know." },
+          { "t": "ihn,", "means": "him", "note": "Er becomes ihn when he is not the one who does it.", "grammar": true },
+          { "t": "aber", "means": "but" },
+          { "t": "er", "means": "he" },
+          { "t": "kennt", "means": "knows" },
+          { "t": "mich", "means": "me", "note": "Ich becomes mich.", "grammar": true },
+          { "t": "nicht.", "means": "not", "note": "It comes after mich." }
+        ]
+      },
+      "words": ["mich", "ihn", "kennen", "einladen", "dich", "lieben", "uns", "euch"],
+      "grammar": {
+        "title": "mich, dich, ihn: the person it happens to",
+        "body": [
+          "You know that der Kaffee becomes den Kaffee when you drink it. Grammar books call this form the accusative. The words for people have it too, just as in English: \"I\" becomes \"me\", \"he\" becomes \"him\". Ich becomes mich, du becomes dich, er becomes ihn.",
+          "Sie and es stay as they are. Ich kenne sie can mean \"I know her\" or \"I know them\". With a capital S it is the polite \"you\": Ich kenne Sie.",
+          "Ihn isn't only for men. It stands for every der word: Der Kaffee ist gut. Ich trinke ihn gern. English says \"it\" here. A die word becomes sie, and a das word becomes es.",
+          "These short words like to stand right after the verb: Ich lade dich ein. If you add nicht, it comes later: Ich kenne ihn nicht."
+        ],
+        "pattern": "who + verb + mich / dich / ihn / ...",
+        "table": {
+          "head": ["Who does it", "Who it happens to", "English"],
+          "rows": [
+            ["ich", "mich", "me"],
+            ["du", "dich", "you (a friend)"],
+            ["er", "ihn", "him, it"],
+            ["sie", "sie", "her, it"],
+            ["es", "es", "it"],
+            ["wir", "uns", "us"],
+            ["ihr", "euch", "you (several friends)"],
+            ["sie", "sie", "them"],
+            ["Sie", "Sie", "you (polite)"]
+          ]
+        },
+        "examples": [
+          { "text": "Ich liebe dich.", "translation": "I love you." },
+          { "text": "Der Saft ist gut. Ich trinke ihn gern.", "translation": "The juice is good. I like drinking it." },
+          { "text": "Wir laden euch ein.", "translation": "We're inviting you. (to several friends)" }
+        ],
+        "tip": "Ihn ends in -n, just like den and einen. They all do the same job.",
+        "check": {
+          "q": "You are looking for your key, der Schlüssel. How do you say \"I'm looking for it\"?",
+          "options": ["Ich suche es.", "Ich suche ihn.", "Ich suche er."],
+          "answer": 1,
+          "why": "Schlüssel is a der word, and it is what you are looking for. So \"it\" is ihn."
+        }
+      },
+      "fill": [
+        { "text": "Das ist Lena. Kennst du __?", "translation": "That's Lena. Do you know her?", "options": ["sie", "ihn", "ich"], "answer": 0, "why": "Sie doesn't change: \"she\" and \"her\" are both sie." },
+        {
+          "text": "Ich rufe __ morgen an, Herr Klein.",
+          "translation": "I'll call you tomorrow, Mr Klein.",
+          "options": ["dich", "euch", "Sie"],
+          "answer": 2,
+          "why": "Somebody you call Herr Klein is Sie, and Sie stays the same here."
+        },
+        {
+          "text": "Paul liebt den Hund, und der Hund liebt __.",
+          "translation": "Paul loves the dog, and the dog loves him.",
+          "options": ["er", "ihn", "es"],
+          "answer": 1,
+          "why": "Now Paul is the one who is loved: er becomes ihn."
+        }
+      ],
+      "build": [
+        { "en": "I know you, but you don't know me. (to a friend)", "tiles": ["Ich kenne", "dich,", "aber du", "kennst", "mich", "nicht."] },
+        { "en": "When are you inviting us? (to a friend)", "tiles": ["Wann", "lädst", "du", "uns", "ein?"] },
+        { "en": "Where is the coffee? I'm drinking it right now.", "tiles": ["Wo ist", "der Kaffee?", "Ich", "trinke", "ihn", "gerade."] }
+      ],
+      "grow": [
+        { "text": "Ich kenne ihn.", "translation": "I know him.", "note": "Er becomes ihn, because he is the one you know." },
+        { "text": "Ich kenne ihn nicht gut.", "translation": "I don't know him well.", "note": "Nicht gut comes after ihn." },
+        { "text": "Ich kenne ihn nicht gut, aber ich mag ihn.", "translation": "I don't know him well, but I like him.", "note": "Another verb, and the same ihn." },
+        { "text": "Ich kenne ihn nicht gut, aber ich mag ihn und lade ihn ein.", "translation": "I don't know him well, but I like him and I'm inviting him.", "note": "Einladen has two parts. Ihn stands between them." }
+      ],
+      "mistakes": [
+        { "en": "Can you hear me? (to a friend)", "wrong": "Hörst du ich?", "right": "Hörst du mich?", "why": "You are the one who is heard, so ich becomes mich." },
+        {
+          "en": "The coffee is good. I like drinking it.",
+          "wrong": "Der Kaffee ist gut. Ich trinke es gern.",
+          "right": "Der Kaffee ist gut. Ich trinke ihn gern.",
+          "why": "\"It\" follows the group of the noun. Kaffee is a der word, so it is ihn."
+        }
+      ],
+      "dialogue": {
+        "scene": "Tim and Mia are at a birthday party.",
+        "lines": [
+          { "who": "Tim", "text": "Kennst du den Mann da links?", "translation": "Do you know the man over there on the left?" },
+          { "who": "Mia", "text": "Ja, ich kenne ihn. Er heißt Paul.", "translation": "Yes, I know him. His name is Paul." },
+          { "who": "Tim", "text": "Und die Frau? Kennst du sie auch?", "translation": "And the woman? Do you know her too?" },
+          { "who": "Mia", "text": "Ja, das ist meine Schwester.", "translation": "Yes, that's my sister." },
+          { "who": "Tim", "text": "Sie ist sehr nett. Ich möchte sie ins Kino einladen.", "translation": "She's very nice. I'd like to invite her to the cinema." },
+          { "who": "Mia", "text": "Tim, sie liebt Paul. Und Paul liebt sie!", "translation": "Tim, she loves Paul. And Paul loves her!" },
+          { "who": "Tim", "text": "Oh. Gut, ich lade ihn auch ein.", "translation": "Oh. Fine, I'll invite him too." }
+        ],
+        "check": {
+          "q": "Why does Tim want to invite Paul too?",
+          "options": ["Mia's sister and Paul are a couple", "Paul is Tim's best friend", "Paul has no money for the cinema"],
+          "answer": 0,
+          "why": "Mia says: sie liebt Paul, und Paul liebt sie."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend asks: \"Magst du den Salat?\" You like it a lot. What do you say?",
+          "options": ["Ja, ich mag es sehr.", "Ja, ich mag sie sehr.", "Ja, ich mag ihn sehr."],
+          "answer": 2,
+          "why": "Salat is a der word. After mögen, it becomes ihn."
+        },
+        {
+          "q": "What does \"Paul lädt euch ein\" mean?",
+          "options": ["You are inviting Paul", "Paul is inviting you and your friend", "Paul is inviting us"],
+          "answer": 1,
+          "why": "Euch is \"you\" for two or more friends. \"Us\" would be uns."
+        }
+      ],
+      "culture": "Ich lade dich ein often means more than \"come along\". If a friend says it in a café, they want to pay for you. If nobody says it, people often pay for themselves, and the waiter asks: Zusammen oder getrennt?, \"Together or separately?\""
+    },
+    {
+      "slug": "my-morning",
+      "title": "My morning: ich ziehe mich an",
+      "goal": "Describe your morning from waking up to catching the bus.",
+      "description": "Talk about your morning in German: wake up, shower, get dressed, hurry. Learn the verbs with sich and when to say mich, dich or uns. With audio.",
+      "intro": "In English you just get dressed and hurry. In German you dress yourself and hurry yourself. Some verbs always bring a little word along, and you already know most of them from the last lesson.",
+      "sentence": {
+        "text": "Ich dusche, ziehe mich an und frühstücke.",
+        "translation": "I shower, get dressed and have breakfast.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "dusche,", "means": "shower" },
+          { "t": "ziehe", "means": "dress", "note": "The first half of anziehen. The other half is an.", "grammar": true },
+          { "t": "mich", "means": "myself", "note": "Ich dresses ich, so you need mich.", "grammar": true },
+          { "t": "an", "means": "on", "note": "The second half of anziehen.", "grammar": true },
+          { "t": "und", "means": "and" },
+          { "t": "frühstücke.", "means": "have breakfast", "note": "One word in German, and no mich." }
+        ]
+      },
+      "words": ["sich-anziehen", "duschen", "sich-beeilen", "fruehstuecken", "aufwachen", "der-spiegel", "der-bus", "sich-setzen"],
+      "grammar": {
+        "title": "Verbs with sich",
+        "body": [
+          "Some German verbs need a short word for the same person: Ich ziehe mich an, word for word \"I dress myself\". In a dictionary you find them with sich: sich anziehen, sich beeilen, sich setzen.",
+          "The short word changes with the person: mich, dich, uns and euch are the ones you know. For er, sie, es, for \"they\" and for the polite Sie, there is only one: sich.",
+          "It stands where mich and ihn stand in other sentences: after the verb. In a question it comes after the person: Beeilst du dich? With müssen or können, the verb goes to the end as usual: Ich muss mich beeilen.",
+          "English doesn't tell you which verbs need sich. Frühstücken and aufwachen don't. Duschen works without it too, but you may also hear ich dusche mich."
+        ],
+        "pattern": "ich ... mich, du ... dich, er / sie ... sich",
+        "table": {
+          "head": ["Who", "sich anziehen", "sich beeilen"],
+          "rows": [
+            ["ich", "ziehe mich an", "beeile mich"],
+            ["du", "ziehst dich an", "beeilst dich"],
+            ["er / sie / es", "zieht sich an", "beeilt sich"],
+            ["wir", "ziehen uns an", "beeilen uns"],
+            ["ihr", "zieht euch an", "beeilt euch"],
+            ["sie / Sie", "ziehen sich an", "beeilen sich"]
+          ]
+        },
+        "examples": [
+          { "text": "Ich muss mich beeilen.", "translation": "I have to hurry." },
+          { "text": "Die Kinder ziehen sich an.", "translation": "The children are getting dressed." },
+          { "text": "Wir setzen uns und frühstücken.", "translation": "We sit down and have breakfast." }
+        ],
+        "tip": "Learn the sich together with the verb. Not beeilen, but sich beeilen.",
+        "check": {
+          "q": "How do you say \"She's getting dressed\"?",
+          "options": ["Sie zieht sie an.", "Sie zieht an.", "Sie zieht sich an."],
+          "answer": 2,
+          "why": "For the same person it is sich. Sie zieht sie an means that she is dressing somebody else, for example a child."
+        }
+      },
+      "fill": [
+        {
+          "text": "Der Bus kommt! Wir müssen __ beeilen.",
+          "translation": "The bus is coming! We have to hurry.",
+          "options": ["sich", "uns", "euch"],
+          "answer": 1,
+          "why": "Uns goes with wir. Sich is only for he, she, it, they and Sie."
+        },
+        { "text": "Paul wacht auf und zieht __ an.", "translation": "Paul wakes up and gets dressed.", "options": ["sich", "mich", "dich"], "answer": 0, "why": "Paul is \"he\", and he dresses himself: sich." },
+        { "text": "Möchtest du __ setzen?", "translation": "Would you like to sit down? (to a friend)", "options": ["mich", "sich", "dich"], "answer": 2, "why": "Du and dich belong together." }
+      ],
+      "build": [
+        { "en": "I have to hurry, the bus is coming.", "tiles": ["Ich", "muss", "mich", "beeilen,", "der Bus", "kommt."] },
+        { "en": "We get dressed and have breakfast.", "tiles": ["Wir", "ziehen", "uns", "an", "und", "frühstücken."] },
+        { "en": "When does he wake up? At half past six.", "tiles": ["Wann", "wacht", "er", "auf?", "Um", "halb sieben."] }
+      ],
+      "grow": [
+        { "text": "Ich wache auf.", "translation": "I wake up.", "note": "Aufwachen has two parts, and it needs no mich." },
+        { "text": "Ich wache um sieben Uhr auf.", "translation": "I wake up at seven o'clock.", "note": "The time stands between the two parts." },
+        { "text": "Ich wache um sieben Uhr auf und dusche.", "translation": "I wake up at seven o'clock and shower.", "note": "The same person, so you don't repeat ich." },
+        { "text": "Ich wache um sieben Uhr auf, dusche und ziehe mich an.", "translation": "I wake up at seven o'clock, shower and get dressed.", "note": "Here comes the mich. It belongs to anziehen only." }
+      ],
+      "mistakes": [
+        { "en": "I have to hurry.", "wrong": "Ich muss beeilen.", "right": "Ich muss mich beeilen.", "why": "Beeilen always needs its short word: mich, dich, sich, uns or euch." },
+        { "en": "He's getting dressed.", "wrong": "Er zieht ihn an.", "right": "Er zieht sich an.", "why": "Er zieht ihn an means that he is dressing another person, perhaps his little son. For himself, it is sich." }
+      ],
+      "dialogue": {
+        "scene": "Lena and Ben share a flat. Lena knocks at Ben's door.",
+        "lines": [
+          { "who": "Lena", "text": "Ben, es ist halb acht! Wann stehst du auf?", "translation": "Ben, it's half past seven! When are you getting up?" },
+          { "who": "Ben", "text": "Jetzt! Ich dusche und ziehe mich an.", "translation": "Now! I'll shower and get dressed." },
+          { "who": "Lena", "text": "Der Bus kommt um acht. Du musst dich beeilen!", "translation": "The bus comes at eight. You have to hurry!" },
+          { "who": "Ben", "text": "Ich beeile mich! Aber wer ist der Mann da im Spiegel?", "translation": "I am hurrying! But who's that man in the mirror?" },
+          { "who": "Lena", "text": "Das bist du, Ben. Guten Morgen!", "translation": "That's you, Ben. Good morning!" },
+          { "who": "Ben", "text": "Lena, heute ist Sonntag. Ich muss nicht arbeiten!", "translation": "Lena, today is Sunday. I don't have to work!" },
+          { "who": "Lena", "text": "Oh. Gut, wir setzen uns und frühstücken.", "translation": "Oh. Fine, then we'll sit down and have breakfast." }
+        ],
+        "check": { "q": "Why doesn't Ben have to hurry?", "options": ["The bus is late", "He's already dressed", "It's Sunday"], "answer": 2, "why": "Ben says: heute ist Sonntag. He doesn't have to work." }
+      },
+      "test": [
+        {
+          "q": "A visitor comes to your office. How do you offer them a seat?",
+          "options": ["Möchten Sie sich setzen?", "Möchten Sie setzen?", "Möchten Sie dich setzen?"],
+          "answer": 0,
+          "why": "Sich setzen is \"to sit down\", and sich goes with the polite Sie."
+        },
+        {
+          "q": "How do you say \"I'm having breakfast\"?",
+          "options": ["Ich frühstücke mich.", "Ich frühstücke.", "Ich bin frühstücke."],
+          "answer": 1,
+          "why": "Frühstücken needs no mich and no bin. The one word says it all."
+        }
+      ],
+      "culture": "On Sundays, many Germans take their time over breakfast, often with fresh rolls from the bakery. The rolls have a different name in almost every region: Brötchen in much of the north and west, Schrippen in Berlin, and Semmeln in Bavaria and Austria."
+    },
+    {
+      "slug": "how-often",
+      "title": "Always, often, never",
+      "goal": "Say how often you do things.",
+      "description": "Say how often you do something in German: immer, oft, manchmal, selten, nie. Learn where these words stand, and how to say every day or once a week.",
+      "intro": "How often do you do sport? Be honest. This lesson gives you the words from always to never, and the one place in the sentence where English speakers often put them wrong.",
+      "sentence": {
+        "text": "Ich lese jeden Tag, aber ich mache nie Sport.",
+        "translation": "I read every day, but I never do any sport.",
+        "parts": [
+          { "t": "Ich", "means": "I" },
+          { "t": "lese", "means": "read" },
+          { "t": "jeden", "means": "every", "note": "Jeder has the same endings as der. Here it ends in -en, like den.", "grammar": true },
+          { "t": "Tag,", "means": "day" },
+          { "t": "aber", "means": "but" },
+          { "t": "ich", "means": "I" },
+          { "t": "mache", "means": "do", "note": "Germans \"make\" sport." },
+          { "t": "nie", "means": "never", "note": "It comes after the verb, not before it.", "grammar": true },
+          { "t": "Sport.", "means": "sport" }
+        ]
+      },
+      "words": ["immer", "manchmal", "jeder-jede-jedes", "der-sport", "oft", "nie", "meistens", "einmal", "selten"],
+      "grammar": {
+        "title": "Where often and never stand",
+        "body": [
+          "In English you say \"I often cook\". In German, the verb comes before the word: Ich koche oft. Nothing squeezes in between ich and the verb.",
+          "Many of these words can also start the sentence. The verb is still in second place, so the person moves behind it: Manchmal koche ich. Immer and nie usually stay after the verb.",
+          "\"Every\" is jeder, jede, jedes, with the endings of der, die, das. To say how often, use jeden Tag, jede Woche, jedes Jahr. Tag is a der word, so it is jeden.",
+          "\"Once a week\" is einmal pro Woche, \"twice\" is zweimal. And if you do something every Monday, you can say montags, with a small letter and -s. Time comes before place: Ich gehe oft ins Kino."
+        ],
+        "pattern": "ich + verb + oft; Manchmal + verb + ich",
+        "table": {
+          "head": ["German", "English", "Example"],
+          "rows": [
+            ["immer", "always", "Er ist immer müde."],
+            ["meistens", "mostly", "Meistens koche ich."],
+            ["oft", "often", "Wir spielen oft Fußball."],
+            ["manchmal", "sometimes", "Manchmal lese ich."],
+            ["selten", "rarely", "Sie ruft selten an."],
+            ["nie", "never", "Ich rauche nie."]
+          ]
+        },
+        "examples": [
+          { "text": "Ich gehe oft ins Kino.", "translation": "I often go to the cinema." },
+          { "text": "Manchmal schlafe ich schlecht.", "translation": "Sometimes I sleep badly." },
+          { "text": "Sie macht zweimal pro Woche Sport.", "translation": "She does sport twice a week." }
+        ],
+        "tip": "If your German sentence starts with ich oft or ich immer, stop. The verb wants that place.",
+        "check": { "q": "How do you say \"I often cook\"?", "options": ["Ich oft koche.", "Ich koche oft.", "Oft ich koche."], "answer": 1, "why": "The verb is in second place, right after ich. Oft follows it." }
+      },
+      "fill": [
+        {
+          "text": "Wir spielen __ Montag Fußball.",
+          "translation": "We play football every Monday.",
+          "options": ["jede", "jedes", "jeden"],
+          "answer": 2,
+          "why": "Montag is a der word, so it is jeden Montag, like jeden Tag."
+        },
+        { "text": "Nein, danke. Ich rauche __.", "translation": "No, thanks. I never smoke.", "options": ["nie", "immer", "oft"], "answer": 0, "why": "Nie is \"never\". You don't need nicht as well." },
+        {
+          "text": "Manchmal __ bis zehn Uhr.",
+          "translation": "Sometimes I sleep until ten o'clock.",
+          "options": ["ich schlafe", "schlafe ich", "ich schläft"],
+          "answer": 1,
+          "why": "Manchmal takes first place, so the verb comes next and ich moves behind it."
+        }
+      ],
+      "build": [
+        { "en": "She never reads, but she often listens to music.", "tiles": ["Sie liest", "nie,", "aber", "sie hört", "oft", "Musik."] },
+        { "en": "Once a week I call my mother.", "tiles": ["Einmal", "pro Woche", "rufe", "ich", "meine Mutter", "an."] },
+        { "en": "I do sport every day.", "tiles": ["Ich", "mache", "jeden", "Tag", "Sport."] }
+      ],
+      "grow": [
+        { "text": "Ich koche.", "translation": "I cook.", "note": "Person and verb." },
+        { "text": "Ich koche oft.", "translation": "I often cook.", "note": "Oft comes after the verb." },
+        { "text": "Ich koche oft, aber ich putze selten.", "translation": "I often cook, but I rarely clean.", "note": "The second half is built in the same way." },
+        {
+          "text": "Ich koche oft, aber ich putze selten. Meistens putzt Jonas.",
+          "translation": "I often cook, but I rarely clean. Usually Jonas cleans.",
+          "note": "Meistens is in first place, so the verb comes before Jonas."
+        }
+      ],
+      "mistakes": [
+        { "en": "I always drink coffee.", "wrong": "Ich immer trinke Kaffee.", "right": "Ich trinke immer Kaffee.", "why": "The verb is in second place. Immer comes after it." },
+        { "en": "I work every day.", "wrong": "Ich arbeite jeder Tag.", "right": "Ich arbeite jeden Tag.", "why": "When it tells you how often, Tag takes the form with -en: jeden Tag." }
+      ],
+      "dialogue": {
+        "scene": "Herr Klein is at the doctor's.",
+        "lines": [
+          { "who": "Doctor", "text": "Machen Sie Sport, Herr Klein?", "translation": "Do you do any sport, Mr Klein?" },
+          { "who": "Herr Klein", "text": "Ja, oft!", "translation": "Yes, often!" },
+          { "who": "Doctor", "text": "Sehr gut. Wie oft pro Woche?", "translation": "Very good. How often a week?" },
+          { "who": "Herr Klein", "text": "Zweimal. Samstags und sonntags sehe ich Fußball im Fernsehen.", "translation": "Twice. On Saturdays and Sundays I watch football on TV." },
+          { "who": "Doctor", "text": "Das ist kein Sport, Herr Klein.", "translation": "That's not sport, Mr Klein." },
+          { "who": "Herr Klein", "text": "Doch! Ich bin immer sehr müde.", "translation": "Yes, it is! I'm always very tired." }
+        ],
+        "check": { "q": "What does Herr Klein do twice a week?", "options": ["He plays football", "He watches football", "He sees the doctor"], "answer": 1, "why": "He says: sehe ich Fußball im Fernsehen. He watches it on TV." }
+      },
+      "test": [
+        { "q": "Which word means every Monday, week after week?", "options": ["am Montag", "Montag", "montags"], "answer": 2, "why": "With the ending -s and a small letter, montags means \"on Mondays\"." },
+        { "q": "What does \"Er ist selten zu Hause\" mean?", "options": ["He isn't often at home", "He's never at home", "He's usually at home"], "answer": 0, "why": "Selten is \"rarely\". It happens, but not often." }
+      ],
+      "culture": "Many people in Germany do their sport in a Verein, a club. There are tens of thousands of sports clubs, for football, gymnastics, table tennis and much more. Volunteers do a lot of the work, so membership often doesn't cost much."
+    },
+    {
+      "slug": "weather-and-seasons",
+      "title": "The weather and the seasons",
+      "goal": "Talk about the weather today and in every season.",
+      "description": "Talk about the weather in German: es regnet, es schneit, die Sonne scheint. Learn why es is always there, and how to say in winter or in autumn.",
+      "intro": "The weather is a safe topic with neighbours, in the lift and on the phone. Two things help you: the little word es, which does the same job as English \"it\", and im for the seasons.",
+      "sentence": {
+        "text": "Es regnet und es ist kalt, aber morgen scheint die Sonne.",
+        "translation": "It's raining and it's cold, but tomorrow the sun will shine.",
+        "parts": [
+          { "t": "Es", "means": "it", "note": "Nobody rains. Es is only there to fill the place.", "grammar": true },
+          { "t": "regnet", "means": "is raining", "note": "Rains or is raining, it is one form." },
+          { "t": "und", "means": "and" },
+          { "t": "es", "means": "it", "note": "The same es.", "grammar": true },
+          { "t": "ist", "means": "is" },
+          { "t": "kalt,", "means": "cold" },
+          { "t": "aber", "means": "but" },
+          { "t": "morgen", "means": "tomorrow", "note": "A time word in first place, so the verb comes next." },
+          { "t": "scheint", "means": "shines", "note": "For the future, the present is enough." },
+          { "t": "die", "means": "the" },
+          { "t": "Sonne.", "means": "sun" }
+        ]
+      },
+      "words": ["das-wetter", "regnen", "kalt", "der-schnee", "warm", "der-winter", "der-herbst", "scheinen", "der-wind"],
+      "grammar": {
+        "title": "es regnet, es ist kalt",
+        "body": [
+          "Who rains? Nobody. But a German sentence needs somebody in that place, so you say es: Es regnet. Es schneit. Es ist kalt. English does the same with \"it\".",
+          "When a time word starts the sentence, es stays. It only moves behind the verb: Heute regnet es. Im Winter ist es kalt. Beginners often drop it.",
+          "When something real does it or is described, you don't need es: Die Sonne scheint. Der Wind ist kalt. To ask about it, say Wie ist das Wetter?, word for word \"How is the weather?\"",
+          "The four seasons are all der words, and \"in\" is im: im Frühling (spring), im Sommer, im Herbst, im Winter. \"A lot of snow\" is viel Schnee."
+        ],
+        "pattern": "Es regnet. Heute regnet es.",
+        "table": {
+          "head": ["English", "German", "With a time word first"],
+          "rows": [
+            ["It's raining.", "Es regnet.", "Heute regnet es."],
+            ["It's snowing.", "Es schneit.", "Im Winter schneit es."],
+            ["It's cold.", "Es ist kalt.", "Im Januar ist es kalt."],
+            ["It's warm.", "Es ist warm.", "Im Sommer ist es warm."],
+            ["The sun is shining.", "Die Sonne scheint.", "Morgen scheint die Sonne."]
+          ]
+        },
+        "examples": [
+          { "text": "Wie ist das Wetter in Wien?", "translation": "What's the weather like in Vienna?" },
+          { "text": "Im Herbst regnet es oft.", "translation": "In autumn it often rains." },
+          { "text": "Hier gibt es viel Schnee.", "translation": "There's a lot of snow here." }
+        ],
+        "tip": "Turn the sentence around in your head: Es ist kalt, heute ist es kalt. Same three words, and none gets lost.",
+        "check": {
+          "q": "How do you say \"It's cold today\"?",
+          "options": ["Heute ist kalt.", "Heute es ist kalt.", "Heute ist es kalt."],
+          "answer": 2,
+          "why": "Heute is first and the verb second. Es comes right behind the verb."
+        }
+      },
+      "fill": [
+        {
+          "text": "Im Winter __ oft.",
+          "translation": "In winter it often snows.",
+          "options": ["schneit es", "es schneit", "schneit"],
+          "answer": 0,
+          "why": "Im Winter takes first place, then comes the verb, and es stays in the sentence."
+        },
+        { "text": "Morgen __ die Sonne.", "translation": "Tomorrow the sun will shine.", "options": ["macht", "scheint", "regnet"], "answer": 1, "why": "The sun does the shining: die Sonne scheint." },
+        { "text": "__ ist das Wetter heute?", "translation": "What's the weather like today?", "options": ["Was", "Wo", "Wie"], "answer": 2, "why": "German asks how the weather is: Wie ist das Wetter?" }
+      ],
+      "build": [
+        { "en": "It's raining and the wind is cold.", "tiles": ["Es regnet", "und", "der Wind", "ist", "kalt."] },
+        { "en": "In autumn it's often warm.", "tiles": ["Im Herbst", "ist", "es", "oft", "warm."] },
+        { "en": "Is it raining? No, the sun is shining.", "tiles": ["Regnet", "es?", "Nein,", "die Sonne", "scheint."] }
+      ],
+      "grow": [
+        { "text": "Es schneit.", "translation": "It's snowing.", "note": "Es and the verb, that's all." },
+        { "text": "Im Winter schneit es.", "translation": "In winter it snows.", "note": "Im Winter is first, so es moves behind the verb." },
+        { "text": "Im Winter schneit es oft.", "translation": "In winter it often snows.", "note": "Oft comes after es." },
+        {
+          "text": "Im Winter schneit es oft, aber im Sommer ist es sehr warm.",
+          "translation": "In winter it often snows, but in summer it's very warm.",
+          "note": "The second half has a new season in first place, and es again."
+        }
+      ],
+      "mistakes": [
+        { "en": "It's raining today.", "wrong": "Heute regnet.", "right": "Heute regnet es.", "why": "Es can't be left out. It only moves behind the verb." },
+        { "en": "It's cold in winter.", "wrong": "In Winter ist es kalt.", "right": "Im Winter ist es kalt.", "why": "Seasons and months take im, not in." }
+      ],
+      "dialogue": {
+        "scene": "Lukas in Hamburg calls Clara in Vienna.",
+        "lines": [
+          { "who": "Lukas", "text": "Hallo Clara! Wie ist das Wetter in Wien?", "translation": "Hi Clara! What's the weather like in Vienna?" },
+          { "who": "Clara", "text": "Sehr schön! Die Sonne scheint und es ist warm. Und in Hamburg?", "translation": "Lovely! The sun is shining and it's warm. And in Hamburg?" },
+          { "who": "Lukas", "text": "Es regnet.", "translation": "It's raining." },
+          { "who": "Clara", "text": "Oh. Und morgen?", "translation": "Oh. And tomorrow?" },
+          { "who": "Lukas", "text": "Morgen regnet es auch. Und es gibt viel Wind.", "translation": "It'll rain tomorrow too. And there'll be a lot of wind." },
+          { "who": "Clara", "text": "Gibt es in Hamburg keinen Sommer?", "translation": "Isn't there a summer in Hamburg?" },
+          { "who": "Lukas", "text": "Doch, im Juli! Von zwei bis vier Uhr.", "translation": "Yes, there is, in July! From two to four o'clock." }
+        ],
+        "check": {
+          "q": "What is Lukas joking about?",
+          "options": ["Summer in Hamburg is very short", "Clara always calls too late", "It never rains in Vienna"],
+          "answer": 0,
+          "why": "He says the summer is im Juli, von zwei bis vier Uhr: two hours long."
+        }
+      },
+      "test": [
+        {
+          "q": "Somebody asks: \"Regnet es?\" It doesn't. What do you answer?",
+          "options": ["Nein, es regnet kein.", "Nein, es regnet nicht.", "Nein, es nicht regnet."],
+          "answer": 1,
+          "why": "You deny a verb with nicht, and it comes after the verb."
+        },
+        {
+          "q": "What does \"Im Winter scheint die Sonne selten\" mean?",
+          "options": ["The sun never shines in winter", "The sun seems small in winter", "The sun rarely shines in winter"],
+          "answer": 2,
+          "why": "Scheinen is \"to shine\" here, and selten is \"rarely\"."
+        }
+      ],
+      "culture": "Warm, sunny days in September and October are called Altweibersommer in Germany, a kind of late summer. And in Austria, January has a name of its own: Jänner instead of Januar."
+    },
+    {
+      "slug": "shall-we-meet",
+      "title": "Shall we meet?",
+      "goal": "Make plans with a friend, say yes, maybe or no.",
+      "description": "Make plans in German: ask if a friend is free, suggest a concert, say yes, maybe or no. With Hast du etwas vor?, Lust haben and Wollen wir …?",
+      "intro": "You know the days, the times and what you like doing. Now you put them together and ask somebody to come along. You also learn how to say no without hurting anybody.",
+      "sentence": {
+        "text": "Hast du am Samstag etwas vor?",
+        "translation": "Do you have any plans on Saturday?",
+        "parts": [
+          { "t": "Hast", "means": "have", "note": "The first half of vorhaben, \"to have plans\". The other half is vor.", "grammar": true },
+          { "t": "du", "means": "you" },
+          { "t": "am", "means": "on", "note": "An + dem melt into am." },
+          { "t": "Samstag", "means": "Saturday" },
+          { "t": "etwas", "means": "something" },
+          { "t": "vor?", "means": "planned", "note": "The second half of vorhaben. It stays at the end, also in a question.", "grammar": true }
+        ]
+      },
+      "words": ["die-zeit", "vorhaben", "vielleicht", "das-konzert", "die-lust", "zusammen", "das-wochenende", "frei", "bis-bald"],
+      "grammar": {
+        "title": "Wollen wir …? and Hast du Lust?",
+        "body": [
+          "To suggest something, ask Wollen wir …? and put the second verb at the end: Wollen wir ins Kino gehen? You know it as \"Do we want to\", but here it means \"Shall we\".",
+          "Vorhaben is a verb in two parts. In a question, haben goes to the front, and vor stays at the end: Hast du heute etwas vor? The answer can be: Nein, ich habe Zeit.",
+          "Zeit and Lust stand with haben, and without \"the\" or \"a\": Ich habe Zeit. Ich habe keine Lust. Hast du Lust? is harmless. It only asks \"Do you feel like it?\"",
+          "Vielleicht leaves things open: Vielleicht komme ich mit. When the plan is made, say when you'll meet again: Bis Samstag! Bis dann! Bis bald!"
+        ],
+        "pattern": "Wollen wir + ... + verb? Hast du ... Zeit / Lust?",
+        "table": {
+          "head": ["You want to", "German", "English"],
+          "rows": [
+            ["ask", "Hast du am Samstag Zeit?", "Are you free on Saturday?"],
+            ["suggest", "Wollen wir ins Kino gehen?", "Shall we go to the cinema?"],
+            ["say yes", "Ja, gern! Wann?", "Yes, I'd love to! When?"],
+            ["say maybe", "Vielleicht. Ich rufe dich an.", "Maybe. I'll call you."],
+            ["say no", "Leider habe ich keine Zeit.", "Sorry, I don't have time."],
+            ["say goodbye", "Bis Samstag!", "See you on Saturday!"]
+          ]
+        },
+        "examples": [
+          { "text": "Wollen wir zusammen kochen?", "translation": "Shall we cook together?" },
+          { "text": "Am Sonntag habe ich frei.", "translation": "I have Sunday off." },
+          { "text": "Vielleicht komme ich mit.", "translation": "Maybe I'll come along." }
+        ],
+        "tip": "Bis means \"until\". So Bis Samstag! is simply \"Until Saturday!\" It works with every day and time.",
+        "check": {
+          "q": "How do you say \"Shall we have breakfast together?\"",
+          "options": ["Wollen wir zusammen frühstücken?", "Wollen wir frühstücken zusammen?", "Willst wir zusammen frühstücken?"],
+          "answer": 0,
+          "why": "Wollen goes with wir, and the second verb stands at the end."
+        }
+      },
+      "fill": [
+        {
+          "text": "Hast du am Wochenende etwas __?",
+          "translation": "Do you have any plans at the weekend? (to a friend)",
+          "options": ["mit", "vor", "ein"],
+          "answer": 1,
+          "why": "Vor belongs to hast. Together they are vorhaben, \"to have plans\"."
+        },
+        {
+          "text": "Ich komme leider nicht mit, ich habe keine __.",
+          "translation": "I'm afraid I'm not coming, I don't have time.",
+          "options": ["Lust", "Pause", "Zeit"],
+          "answer": 2,
+          "why": "Zeit is \"time\". Keine Lust would mean that you don't feel like it."
+        },
+        { "text": "__ wir am Freitag Fußball spielen?", "translation": "Shall we play football on Friday?", "options": ["Haben", "Wollen", "Will"], "answer": 1, "why": "Wollen wir …? is how you suggest something." }
+      ],
+      "build": [
+        { "en": "Are you free at the weekend? (to a friend)", "tiles": ["Hast", "du", "am", "Wochenende", "Zeit?"] },
+        { "en": "Shall we go to a concert together?", "tiles": ["Wollen", "wir", "zusammen ins Konzert", "gehen?"] },
+        { "en": "I have time on Sunday. See you soon!", "tiles": ["Am Sonntag", "habe", "ich", "Zeit.", "Bis", "bald!"] }
+      ],
+      "grow": [
+        { "text": "Hast du Zeit?", "translation": "Are you free?", "note": "The short question to a friend." },
+        { "text": "Hast du am Samstag Zeit?", "translation": "Are you free on Saturday?", "note": "The day stands before Zeit." },
+        { "text": "Hast du am Samstag Zeit? Wollen wir ins Konzert gehen?", "translation": "Are you free on Saturday? Shall we go to a concert?", "note": "Now comes the idea, with gehen at the end." },
+        {
+          "text": "Hast du am Samstag Zeit? Wollen wir ins Konzert gehen, oder hast du etwas vor?",
+          "translation": "Are you free on Saturday? Shall we go to a concert, or do you have plans?",
+          "note": "The way out makes it friendly."
+        }
+      ],
+      "mistakes": [
+        { "en": "I don't have time.", "wrong": "Ich habe nein Zeit.", "right": "Ich habe keine Zeit.", "why": "\"No\" before a noun is kein. Zeit is a die word, so keine." },
+        { "en": "Shall we go to the cinema?", "wrong": "Wollen wir gehen ins Kino?", "right": "Wollen wir ins Kino gehen?", "why": "After wollen, the second verb goes to the end." }
+      ],
+      "dialogue": {
+        "scene": "Emre calls Sofia.",
+        "lines": [
+          { "who": "Emre", "text": "Hallo Sofia! Hast du am Samstag etwas vor?", "translation": "Hi Sofia! Do you have any plans on Saturday?" },
+          { "who": "Sofia", "text": "Nein, ich habe Zeit. Warum?", "translation": "No, I'm free. Why?" },
+          { "who": "Emre", "text": "Es gibt ein Konzert im Park. Hast du Lust?", "translation": "There's a concert in the park. Do you feel like going?" },
+          { "who": "Sofia", "text": "Vielleicht. Wer spielt?", "translation": "Maybe. Who's playing?" },
+          { "who": "Emre", "text": "Ich! Ich spiele Klavier und mein Bruder spielt Gitarre.", "translation": "Me! I play the piano and my brother plays the guitar." },
+          { "who": "Sofia", "text": "Oh. Am Samstag muss ich leider putzen.", "translation": "Oh. I'm afraid I have to clean on Saturday." },
+          { "who": "Emre", "text": "Das Konzert fängt um neun an. Putzt du so spät?", "translation": "The concert starts at nine. Do you clean so late?" },
+          { "who": "Sofia", "text": "Ja, immer!", "translation": "Yes, always!" }
+        ],
+        "check": {
+          "q": "Why does Sofia suddenly have to clean?",
+          "options": ["Her mother is coming to visit", "The concert starts too early", "She doesn't want to hear Emre play"],
+          "answer": 2,
+          "why": "She has time until she hears who is playing."
+        }
+      },
+      "story": {
+        "title": "Nobody has time",
+        "lines": [
+          { "text": "Es ist Freitag, und Nele hat am Wochenende frei.", "translation": "It's Friday, and Nele has the weekend off." },
+          { "text": "Sie ruft Ben an: \"Wollen wir zusammen ins Kino gehen?\"", "translation": "She calls Ben: \"Shall we go to the cinema together?\"" },
+          { "text": "Ben hat keine Zeit. Er muss arbeiten.", "translation": "Ben doesn't have time. He has to work." },
+          { "text": "Clara hat keine Lust, und Paul hat etwas vor.", "translation": "Clara doesn't feel like it, and Paul has plans." },
+          { "text": "Am Samstag regnet es. Nele bleibt zu Hause und liest.", "translation": "On Saturday it's raining. Nele stays at home and reads." },
+          { "text": "Um acht Uhr kommen Ben, Clara und Paul.", "translation": "At eight o'clock, Ben, Clara and Paul arrive." },
+          { "text": "Paul sagt: \"Hallo Nele! Heute ist dein Geburtstag. Hast du etwas vor?\"", "translation": "Paul says: \"Hi Nele! It's your birthday today. Do you have any plans?\"" }
+        ],
+        "check": {
+          "q": "Why did nobody have time for Nele?",
+          "options": ["They were planning a surprise", "They had forgotten her birthday", "They don't like the cinema"],
+          "answer": 0,
+          "why": "They all come on Saturday, on Nele's birthday."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend asks: \"Hast du Lust?\" What do they want to know?",
+          "options": ["If you have lost something", "If you feel like doing it", "If you are in love"],
+          "answer": 1,
+          "why": "Lust haben means that you feel like doing something."
+        },
+        {
+          "q": "Which one is a friendly no?",
+          "options": ["Vielleicht komme ich mit.", "Ja, gern! Wann?", "Leider habe ich keine Zeit."],
+          "answer": 2,
+          "why": "Leider, \"unfortunately\", makes the no softer. Vielleicht is only a maybe."
+        }
+      ],
+      "culture": "If a German friend invites you for seven, come at seven, or a few minutes later. Universities have a rule of their own: many lectures start a quarter of an hour after the time in the timetable. That is called das akademische Viertel."
+    }
+  ]
+}
