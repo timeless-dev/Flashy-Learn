@@ -1,0 +1,605 @@
+{
+  "slug": "plain-forms",
+  "title": "The short forms behind the verbs",
+  "goal": "Talk about hobbies, skills, duties and experience.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "my-hobby",
+      "title": "My hobby is collecting stamps",
+      "goal": "Say what your hobbies are and what you like doing.",
+      "description": "Talk about your hobbies in Japanese: learn the dictionary form of all three verb groups and turn any verb into a thing you like doing with こと.",
+      "intro": "\"What do you do in your free time?\" is a good way to get to know people. So far you could answer with a noun: music, tennis. Now you learn to say whole activities, such as collecting stamps or playing the piano. For that you need the short form of the verb.",
+      "sentence": {
+        "text": "{私|わたし} の {趣味|しゅみ} は {切手|きって} を {集|あつ}める こと です。",
+        "translation": "My hobby is collecting stamps.",
+        "parts": [
+          { "t": "{私|わたし} の", "means": "my" },
+          { "t": "{趣味|しゅみ}", "means": "hobby" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{切手|きって}", "means": "stamps" },
+          { "t": "を", "means": "marks what the action is done to" },
+          { "t": "{集|あつ}める", "means": "to collect", "note": "The dictionary form of 集めます.", "grammar": true },
+          { "t": "こと", "means": "the thing of doing it", "note": "It turns the verb into a noun, like -ing in \"collecting\".", "grammar": true },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["shumi", "koto", "atsumeru", "hiku-502", "piano", "shousetsu", "suiei", "jogingu"],
+      "grammar": {
+        "title": "Dictionary form + こと: doing something",
+        "body": [
+          "You know this form from your word cards: 集める, 弾く, 読む. Dictionaries list verbs this way, so it is called the dictionary form. Now you use it inside a sentence.",
+          "Coming from ます, there are three groups. With an e sound before ます, change ます to る: 集めます, 集める. Some verbs with an i sound do the same: 見る, 起きる, 着る, 借りる. In all other verbs the i sound becomes u: 弾きます, 弾く. Only する and 来る go their own way.",
+          "A verb can't stand directly before です or が好きです. Put こと after it, and the action becomes a thing: 集めること, \"collecting\". Now it works like any noun: 小説を読むことが好きです, \"I like reading novels\"."
+        ],
+        "pattern": "趣味は + dictionary form + ことです。 / dictionary form + ことが好きです。",
+        "table": {
+          "head": ["ます form", "Dictionary form", "What changes"],
+          "rows": [
+            ["{集|あつ}めます", "{集|あつ}める", "ます becomes る"],
+            ["{見|み}ます", "{見|み}る", "ます becomes る"],
+            ["{弾|ひ}きます", "{弾|ひ}く", "ki becomes ku"],
+            ["{読|よ}みます", "{読|よ}む", "mi becomes mu"],
+            ["{話|はな}します", "{話|はな}す", "shi becomes su"],
+            ["{買|か}います", "{買|か}う", "i becomes u"],
+            ["します", "する", "irregular"],
+            ["{来|き}ます", "{来|く}る", "irregular"]
+          ]
+        },
+        "examples": [
+          { "text": "{趣味|しゅみ} は ピアノ を {弾|ひ}く こと です。", "translation": "My hobby is playing the piano." },
+          { "text": "{小説|しょうせつ} を {読|よ}む こと が {好|す}き です。", "translation": "I like reading novels." },
+          { "text": "{父|ちち} の {趣味|しゅみ} は {山|やま} に {登|のぼ}る こと です。", "translation": "My father's hobby is climbing mountains." }
+        ],
+        "tip": "Think of こと as a box. Put a verb in it, and you can carry the box to any place where a noun goes.",
+        "check": {
+          "q": "How do you say \"My hobby is reading novels\"?",
+          "options": ["趣味は小説を読みますです", "趣味は小説を読むことです", "趣味は小説を読むです"],
+          "answer": 1,
+          "why": "The verb takes the dictionary form, and こと turns it into a thing. Only then can です follow."
+        }
+      },
+      "fill": [
+        { "text": "{趣味|しゅみ} は お{菓子|かし} を {作|つく}る __ です。", "translation": "My hobby is making sweets.", "options": ["を", "こと", "ます"], "answer": 1, "why": "こと makes a noun out of 作る, so です can follow." },
+        {
+          "text": "{毎朝|まいあさ} {歩|ある}__ こと が {好|す}き です。",
+          "translation": "I like walking every morning.",
+          "options": ["いて", "きます", "く"],
+          "answer": 2,
+          "why": "Before こと stands the dictionary form. 歩きます becomes 歩く: ki turns into ku."
+        },
+        { "text": "{私|わたし} の {趣味|しゅみ} は {水泳|すいえい} __。", "translation": "My hobby is swimming.", "options": ["こと です", "です", "する です"], "answer": 1, "why": "水泳 is a noun already. You only need こと after a verb." }
+      ],
+      "build": [
+        { "en": "My hobby is collecting old stamps.", "tiles": ["{私|わたし} の", "{趣味|しゅみ} は", "{古|ふる}い", "{切手|きって} を", "{集|あつ}める", "こと です。"] },
+        { "en": "I like listening to music.", "tiles": ["{音楽|おんがく}", "を", "{聞|き}く", "こと", "が", "{好|す}き です。"] },
+        {
+          "en": "My mother's hobby is jogging in the park.",
+          "tiles": ["{母|はは} の", "{趣味|しゅみ} は", "{公園|こうえん} で", "ジョギング を", "する", "こと です。"],
+          "also": [["{母|はは} の", "{趣味|しゅみ} は", "ジョギング を", "{公園|こうえん} で", "する", "こと です。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{趣味|しゅみ} は {音楽|おんがく} です。", "translation": "My hobby is music.", "note": "A noun goes straight before です." },
+        { "text": "{趣味|しゅみ} は {音楽|おんがく} を {聞|き}く こと です。", "translation": "My hobby is listening to music.", "note": "Now it is an action, so it needs the dictionary form and こと." },
+        { "text": "{趣味|しゅみ} は {部屋|へや} で {音楽|おんがく} を {聞|き}く こと です。", "translation": "My hobby is listening to music in my room.", "note": "The place goes before the verb, as in any sentence." },
+        {
+          "text": "{趣味|しゅみ} は {夜|よる}、{部屋|へや} で {音楽|おんがく} を {聞|き}く こと です。",
+          "translation": "My hobby is listening to music in my room at night.",
+          "note": "The time goes before the place. Everything up to こと is one big noun."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I like playing the piano.",
+          "wrong": "ピアノ を {弾|ひ}きます こと が {好|す}き です。",
+          "right": "ピアノ を {弾|ひ}く こと が {好|す}き です。",
+          "why": "Before こと stands the dictionary form, not the ます form. The sentence is polite because of です at the end."
+        },
+        { "en": "My hobby is playing tennis.", "wrong": "{趣味|しゅみ} は テニス を する です。", "right": "{趣味|しゅみ} は テニス を する こと です。", "why": "です can't follow the dictionary form directly. こと has to stand between them." }
+      ],
+      "dialogue": {
+        "scene": "Misaki and Mark have started at the same company. They are having lunch together.",
+        "lines": [
+          { "who": "Misaki", "text": "マーク さん の {趣味|しゅみ} は {何|なん} です か。", "translation": "What are your hobbies, Mark?" },
+          { "who": "Mark", "text": "{小説|しょうせつ} を {読|よ}む こと です。ピアノ を {弾|ひ}く こと も {好|す}き です。", "translation": "Reading novels. I also like playing the piano." },
+          { "who": "Misaki", "text": "いい です ね。どんな {小説|しょうせつ} を {読|よ}みます か。", "translation": "How nice. What kind of novels do you read?" },
+          { "who": "Mark", "text": "{日本|にほん} の {小説|しょうせつ} です。{美咲|みさき} さん の {趣味|しゅみ} は {何|なん} です か。", "translation": "Japanese novels. What is your hobby, Misaki?" },
+          { "who": "Misaki", "text": "{寝|ね}る こと です。", "translation": "Sleeping." },
+          { "who": "Mark", "text": "それ も いい {趣味|しゅみ} です ね。", "translation": "That's a good hobby too." }
+        ],
+        "check": { "q": "What is Misaki's hobby?", "options": ["Reading novels", "Playing the piano", "Sleeping"], "answer": 2, "why": "Misaki answers 寝ることです. 寝る is \"to sleep\", and こと makes it a hobby." }
+      },
+      "test": [
+        { "q": "What is the dictionary form of 飲みます?", "options": ["飲みる", "飲める", "飲む"], "answer": 2, "why": "The i sound before ます becomes u: mi turns into mu, so 飲みます becomes 飲む." },
+        {
+          "q": "What does 友達と話すことが好きです mean?",
+          "options": ["I like my friend's stories", "I like talking with friends", "I want to talk with my friend"],
+          "answer": 1,
+          "why": "話すこと is \"talking\", and が好きです says that you like it. \"I want to talk\" would be 話したいです."
+        }
+      ],
+      "culture": "Many Japanese job application forms have a box for 趣味 and special skills. Reading, music and travel are popular answers, and interviewers may ask about them. The polite way to ask someone is ご趣味は何ですか."
+    },
+    {
+      "slug": "can-do",
+      "title": "What can you do?",
+      "goal": "Say what you and others can do, and praise a skill.",
+      "description": "Say what you can and can't do in Japanese with ことができます, name a skill with が, and praise people with 上手 without praising yourself by mistake.",
+      "intro": "Can you drive? Can you read kanji? Questions like these come up at work, at school and among friends. You already know the dictionary form with こと, so you only need one more verb: できます. You also learn how to praise somebody.",
+      "sentence": {
+        "text": "アンナ さん は {漢字|かんじ} を {読|よ}む こと が できます。",
+        "translation": "Anna can read kanji.",
+        "parts": [
+          { "t": "アンナ さん", "means": "Anna" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{漢字|かんじ}", "means": "kanji" },
+          { "t": "を", "means": "marks what the action is done to" },
+          { "t": "{読|よ}む", "means": "to read", "note": "The dictionary form." },
+          { "t": "こと が", "means": "the thing of doing it", "note": "こと makes \"reading\" out of \"to read\". が marks what is possible.", "grammar": true },
+          { "t": "できます", "means": "is possible, can", "note": "From できる.", "grammar": true }
+        ]
+      },
+      "words": ["dekiru", "kanji", "jouzu", "heta", "nihongo", "unten", "yakyuu", "juudou"],
+      "grammar": {
+        "title": "ことができます: can",
+        "body": [
+          "Put ことができます after the dictionary form to say \"can\": 読むことができます, \"can read\". Word for word it says that the reading is possible. For \"can't\", use できません.",
+          "When a noun already names the skill, you don't need こと: 日本語ができます, 運転ができます, 野球ができます. The skill takes が, not を.",
+          "It also works for what is possible in a place: 図書館で映画を見ることができます, \"You can watch movies at the library\".",
+          "上手 (good at) and 下手 (bad at) say how well somebody does it. They take が too: 柔道が上手です. But 上手 is praise. Use it for others and not for yourself, or it sounds like boasting."
+        ],
+        "pattern": "dictionary form + ことができます / noun + ができます",
+        "table": {
+          "head": ["", "Can", "Can't"],
+          "rows": [
+            ["{読|よ}む", "{読|よ}む こと が できます", "{読|よ}む こと が できません"],
+            ["{泳|およ}ぐ", "{泳|およ}ぐ こと が できます", "{泳|およ}ぐ こと が できません"],
+            ["{見|み}る", "{見|み}る こと が できます", "{見|み}る こと が できません"],
+            ["{来|く}る", "{来|く}る こと が できます", "{来|く}る こと が できません"],
+            ["{運転|うんてん} する", "{運転|うんてん} する こと が できます", "{運転|うんてん} する こと が できません"],
+            ["{日本語|にほんご}", "{日本語|にほんご} が できます", "{日本語|にほんご} が できません"]
+          ]
+        },
+        "examples": [
+          { "text": "{弟|おとうと} は {泳|およ}ぐ こと が できます。", "translation": "My younger brother can swim." },
+          { "text": "{私|わたし} は {運転|うんてん} が できません。", "translation": "I can't drive." },
+          { "text": "{由美|ゆみ} さん は {柔道|じゅうどう} が とても {上手|じょうず} です。", "translation": "Yumi is very good at judo." }
+        ],
+        "tip": "What you like, what you can do and what you are good at all take が: 好きです, できます, 上手です.",
+        "check": { "q": "How do you say \"I can play baseball\"?", "options": ["野球をできます", "野球ことができます", "野球ができます"], "answer": 2, "why": "野球 is a noun, so it goes straight before できます, and its particle is が." }
+      },
+      "fill": [
+        { "text": "ピアノ を {弾|ひ}く __ できます。", "translation": "I can play the piano.", "options": ["を", "こと が", "が"], "answer": 1, "why": "弾く is a verb. It needs こと before が can follow." },
+        { "text": "{日本語|にほんご} __ できます か。", "translation": "Do you speak Japanese?", "options": ["が", "を", "に"], "answer": 0, "why": "What you can do takes が, even where English has an object." },
+        {
+          "text": "{弟|おとうと} は {車|くるま} を {運転|うんてん} __ こと が できません。",
+          "translation": "My younger brother can't drive a car.",
+          "options": ["します", "して", "する"],
+          "answer": 2,
+          "why": "Before こと stands the dictionary form, and する is the one that belongs to します."
+        }
+      ],
+      "build": [
+        { "en": "Mark can write kanji.", "tiles": ["マーク さん は", "{漢字|かんじ} を", "{書|か}く", "こと が", "できます。"] },
+        {
+          "en": "Sakura is very good at baseball.",
+          "tiles": ["さくら さん は", "{野球|やきゅう} が", "とても", "{上手|じょうず} です。"],
+          "also": [["さくら さん は", "とても", "{野球|やきゅう} が", "{上手|じょうず} です。"]]
+        },
+        { "en": "You can't swim in this river.", "tiles": ["この", "{川|かわ} で", "{泳|およ}ぐ", "こと が", "できません。"] }
+      ],
+      "grow": [
+        { "text": "{日本語|にほんご} が できます。", "translation": "(They) know Japanese.", "note": "A noun plus ができます: the shortest way." },
+        { "text": "{日本語|にほんご} を {話|はな}す こと が できます。", "translation": "(They) can speak Japanese.", "note": "With a verb you say exactly what is possible. Now 日本語 takes を, because it belongs to 話す." },
+        { "text": "アンナ さん は {日本語|にほんご} を {話|はな}す こと が できます。", "translation": "Anna can speak Japanese.", "note": "は says who we are talking about." },
+        { "text": "アンナ さん は {日本語|にほんご} を {話|はな}す こと と、{漢字|かんじ} を {読|よ}む こと が できます。", "translation": "Anna can speak Japanese and read kanji.", "note": "話すこと is a noun now, so と can join it to a second one." }
+      ],
+      "mistakes": [
+        { "en": "I can speak Japanese.", "wrong": "{日本語|にほんご} を {話|はな}します が できます。", "right": "{日本語|にほんご} を {話|はな}す こと が できます。", "why": "Two ます verbs can't be stacked. The first one takes the dictionary form plus こと." },
+        {
+          "en": "I can cook. (You talk about yourself.)",
+          "wrong": "{私|わたし} は {料理|りょうり} が {上手|じょうず} です。",
+          "right": "{私|わたし} は {料理|りょうり} が できます。",
+          "why": "The first sentence is correct Japanese, but it means \"I'm a great cook\". 上手 is praise, and praising yourself sounds like boasting. Just say that you can do it."
+        }
+      ],
+      "dialogue": {
+        "scene": "Minji would like to work at a small hotel. Tanaka asks the questions.",
+        "lines": [
+          { "who": "Tanaka", "text": "どうぞ、{座|すわ}って ください。ミンジ さん は {英語|えいご} が できます か。", "translation": "Please, have a seat. Do you speak English, Minji?" },
+          { "who": "Minji", "text": "はい、できます。{韓国語|かんこくご} も できます。", "translation": "Yes, I do. I speak Korean too." },
+          { "who": "Tanaka", "text": "いい です ね。{漢字|かんじ} を {読|よ}む こと が できます か。", "translation": "Very good. Can you read kanji?" },
+          { "who": "Minji", "text": "{少|すこ}し できます。{人|ひと} の {名前|なまえ} は とても {難|むずか}しい です。", "translation": "A little. People's names are very hard." },
+          { "who": "Tanaka", "text": "{私|わたし} も {時々|ときどき} {読|よ}む こと が できません。いつ から {働|はたら}く こと が できます か。", "translation": "Sometimes I can't read them either. When can you start working?" },
+          { "who": "Minji", "text": "{明日|あした} から できます。", "translation": "I can start tomorrow." }
+        ],
+        "check": {
+          "q": "What is hard for both of them?",
+          "options": ["Speaking English", "Reading names in kanji", "Starting tomorrow"],
+          "answer": 1,
+          "why": "Minji says that names are very hard. Tanaka answers 私も時々読むことができません, \"sometimes I can't read them either\"."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend shows you a great judo throw. How do you praise it?",
+          "options": ["柔道が下手ですね", "柔道を上手ですね", "柔道ができませんね", "柔道が上手ですね"],
+          "answer": 3,
+          "why": "上手 is \"good at\", and the skill takes が. 下手 means \"bad at\"."
+        },
+        { "q": "What does 運転ができません mean?", "options": ["You mustn't drive here", "I can't drive", "I don't want to drive"], "answer": 1, "why": "できません says that something isn't possible. A ban would be 運転してはいけません." }
+      ],
+      "culture": "Say one sentence in Japanese, and you may hear 日本語が上手ですね. It is friendly encouragement more than a judgment of your level. A modest answer that people like is まだまだです, \"I still have a long way to go\"."
+    },
+    {
+      "slug": "please-dont",
+      "title": "Please don't forget",
+      "goal": "Ask somebody politely not to do something.",
+      "description": "Make the Japanese ない form of every verb group, from 買う to 来る, and use it with ないでください to ask people politely not to do something.",
+      "intro": "You can ask people to do things: 待ってください. Now you learn the opposite: please don't push, please don't worry, please don't forget. The new form, ない, is the short form of ません, and you will need it again and again.",
+      "sentence": {
+        "text": "{傘|かさ} を {忘|わす}れないで ください。",
+        "translation": "Please don't forget your umbrella.",
+        "parts": [
+          { "t": "{傘|かさ}", "means": "umbrella" },
+          { "t": "を", "means": "marks what the action is done to" },
+          { "t": "{忘|わす}れないで", "means": "not forgetting", "note": "忘れる loses る and gets ない, \"not\". で links it to ください.", "grammar": true },
+          { "t": "ください", "means": "please", "note": "The same word as in 待ってください.", "grammar": true }
+        ]
+      },
+      "words": ["wasureru", "osu", "shinpai", "okureru", "nakusu", "otosu", "okoru", "muri"],
+      "grammar": {
+        "title": "ないでください: please don't",
+        "body": [
+          "The ない form says \"not\". In verbs of the 食べる group, ない takes the place of る: 忘れる, 忘れない. In most other verbs the last sound changes from u to a before ない: 押す, 押さない and 飲む, 飲まない.",
+          "Verbs that end in う get わ, not あ: 買う, 買わない. する becomes しない. 来る becomes 来ない, and here the kanji is said ko. ある has only ない.",
+          "Add でください, and you have a polite request: 押さないでください, \"please don't push\". Compare it with 押してはいけません, which states a rule: \"you must not push\"."
+        ],
+        "pattern": "ない form + でください",
+        "table": {
+          "head": ["Verb", "Not", "Please don't"],
+          "rows": [
+            ["{忘|わす}れる", "{忘|わす}れない", "{忘|わす}れないで ください"],
+            ["{見|み}る", "{見|み}ない", "{見|み}ないで ください"],
+            ["{押|お}す", "{押|お}さない", "{押|お}さないで ください"],
+            ["{飲|の}む", "{飲|の}まない", "{飲|の}まないで ください"],
+            ["{待|ま}つ", "{待|ま}たない", "{待|ま}たないで ください"],
+            ["{買|か}う", "{買|か}わない", "{買|か}わないで ください"],
+            ["する", "しない", "しないで ください"],
+            ["{来|く}る", "{来|こ}ない", "{来|こ}ないで ください"]
+          ]
+        },
+        "examples": [
+          { "text": "{心配|しんぱい} しないで ください。", "translation": "Please don't worry." },
+          { "text": "ドア を {押|お}さないで ください。", "translation": "Please don't push the door." },
+          { "text": "{明日|あした} は {遅|おく}れないで ください。", "translation": "Please don't be late tomorrow." }
+        ],
+        "tip": "Verbs in う hide a w. It comes out before an a sound: 買う, 買わない.",
+        "check": { "q": "What is the ない form of 買う?", "options": ["買あない", "買いない", "買わない"], "answer": 2, "why": "Verbs that end in う get わ before ない." }
+      },
+      "fill": [
+        {
+          "text": "{財布|さいふ} を {落|お}__ ください。",
+          "translation": "Please don't drop your wallet.",
+          "options": ["として", "とさないで", "としないで"],
+          "answer": 1,
+          "why": "落とす ends in す, and su becomes sa before ない. 落としてください would ask for the opposite."
+        },
+        { "text": "{心配|しんぱい} __ ください。", "translation": "Please don't worry.", "options": ["しないで", "さないで", "すないで"], "answer": 0, "why": "心配する is a する verb, and する becomes しない." },
+        { "text": "この お{皿|さら} を {使|つか}__ ください。", "translation": "Please don't use this plate.", "options": ["あないで", "いないで", "わないで"], "answer": 2, "why": "使う ends in う, so わ stands before ない: 使わない." }
+      ],
+      "build": [
+        { "en": "Please don't lose the ticket.", "tiles": ["チケット", "を", "なくさないで", "ください。"] },
+        { "en": "Please don't be late for tomorrow's exam.", "tiles": ["{明日|あした} の", "{試験|しけん}", "に", "{遅|おく}れないで", "ください。"] },
+        { "en": "Please don't touch the pictures in the museum.", "tiles": ["{美術館|びじゅつかん} の", "{絵|え} に", "{触|さわ}らないで", "ください。"] }
+      ],
+      "grow": [
+        { "text": "{忘|わす}れないで ください。", "translation": "Please don't forget it.", "note": "ない form + でください. When it is clear what you mean, that is enough." },
+        { "text": "{傘|かさ} を {忘|わす}れないで ください。", "translation": "Please don't forget your umbrella.", "note": "を marks what should not be forgotten." },
+        { "text": "{電車|でんしゃ} に {傘|かさ} を {忘|わす}れないで ください。", "translation": "Please don't leave your umbrella on the train.", "note": "The place where a forgotten thing stays takes に." },
+        { "text": "{今日|きょう} は {電車|でんしゃ} に {傘|かさ} を {忘|わす}れないで ください。", "translation": "Please don't leave your umbrella on the train today.", "note": "は after 今日 hints that it was different on other days." }
+      ],
+      "mistakes": [
+        { "en": "Please don't buy it.", "wrong": "{買|か}あないで ください。", "right": "{買|か}わないで ください。", "why": "Verbs in う take わ before ない. あない doesn't exist in any verb." },
+        { "en": "Please don't wait.", "wrong": "{待|ま}ちません で ください。", "right": "{待|ま}たないで ください。", "why": "ません can't stand before でください. The short form 待たない does that job, and ください makes it polite." }
+      ],
+      "dialogue": {
+        "scene": "At the station. Naoki has an exam in another city today, and Yumi has come along.",
+        "lines": [
+          { "who": "Yumi", "text": "{直樹|なおき} さん、{切符|きっぷ} を なくさないで ください。", "translation": "Naoki, please don't lose your ticket." },
+          { "who": "Naoki", "text": "{切符|きっぷ} は かばん の {中|なか} に あります。{心配|しんぱい} しないで ください。", "translation": "The ticket is in my bag. Please don't worry." },
+          { "who": "Yumi", "text": "{試験|しけん} に {遅|おく}れないで ください。{無理|むり} も しないで ください。", "translation": "Please don't be late for the exam. And don't push yourself too hard." },
+          { "who": "Naoki", "text": "はい。あ、{電車|でんしゃ} が {来|き}ました。じゃあ、また。", "translation": "I won't. Oh, the train is here. See you." },
+          { "who": "Yumi", "text": "{直樹|なおき} さん！かばん を {忘|わす}れないで ください！", "translation": "Naoki! Please don't forget your bag!" }
+        ],
+        "check": {
+          "q": "What does Naoki almost leave behind?",
+          "options": ["An umbrella", "The bag with the ticket", "A book for the exam"],
+          "answer": 1,
+          "why": "Yumi calls かばんを忘れないでください, and Naoki has just said that the ticket is in the bag."
+        }
+      },
+      "test": [
+        { "q": "What does 怒らないでください mean?", "options": ["Please don't get angry", "You mustn't be late", "I'm not angry"], "answer": 0, "why": "怒る is \"to get angry\". ないでください asks somebody not to do it." },
+        { "q": "来る means \"to come\". How do you say 来ない?", "options": ["くない", "きない", "こない"], "answer": 2, "why": "来る is irregular. The kanji stays the same, but its sound changes: くる, きます, こない." }
+      ],
+      "culture": "Announcements in Japanese stations often use おやめください, \"please refrain from it\", instead of ないでください. 駆け込み乗車はおやめください asks passengers not to rush onto the train as the doors close."
+    },
+    {
+      "slug": "have-to",
+      "title": "I have to, I don't have to",
+      "goal": "Say what you have to do and what isn't necessary.",
+      "description": "Say what you must do in Japanese with なければなりません and ないといけません, and learn how なくてもいいです tells people they don't have to.",
+      "intro": "Homework, bills, an early train: some things can't wait. Japanese has no single word for \"must\". It says \"if I don't, it won't do\" instead. In this lesson you learn two ways to say it, and how to tell somebody that they don't have to.",
+      "sentence": {
+        "text": "{薬|くすり} を {飲|の}まなければ なりません。",
+        "translation": "I have to take medicine.",
+        "parts": [
+          { "t": "{薬|くすり}", "means": "medicine", "note": "In Japanese you drink medicine, even pills." },
+          { "t": "を", "means": "marks what the action is done to" },
+          { "t": "{飲|の}まなければ", "means": "if I don't drink", "note": "飲まない loses its い and gets ければ, \"if\".", "grammar": true },
+          { "t": "なりません", "means": "it won't do", "note": "Together the two parts say \"have to\".", "grammar": true }
+        ]
+      },
+      "words": ["kusuri", "harau", "shukudai", "hayai", "yoyaku", "junbi", "okosu", "kanarazu"],
+      "grammar": {
+        "title": "Must and don't have to",
+        "body": [
+          "Start from the ない form. Take off い and add ければなりません: 払わない, 払わなければなりません, \"I have to pay\". Word for word: \"if I don't pay, it won't do\".",
+          "ないといけません means the same: 払わないといけません. You hear it a lot in conversation. なければなりません sounds a little more formal and fits rules and duties.",
+          "For \"don't have to\", take off い and add くてもいいです: 払わなくてもいいです, \"you don't have to pay\". Word for word: \"even if you don't pay, it's fine\". Don't mix it up with 払ってはいけません, \"you mustn't pay\"."
+        ],
+        "pattern": "〜なければなりません / 〜ないといけません = have to; 〜なくてもいいです = don't have to",
+        "table": {
+          "head": ["Verb", "Have to", "Don't have to"],
+          "rows": [
+            ["{払|はら}う", "{払|はら}わなければ なりません", "{払|はら}わなくて も いい です"],
+            ["{飲|の}む", "{飲|の}まなければ なりません", "{飲|の}まなくて も いい です"],
+            ["{行|い}く", "{行|い}かなければ なりません", "{行|い}かなくて も いい です"],
+            ["{起|お}きる", "{起|お}きなければ なりません", "{起|お}きなくて も いい です"],
+            ["する", "しなければ なりません", "しなくて も いい です"],
+            ["{来|く}る", "{来|こ}なければ なりません", "{来|こ}なくて も いい です"]
+          ]
+        },
+        "examples": [
+          { "text": "{今日|きょう} {宿題|しゅくだい} を しなければ なりません。", "translation": "I have to do my homework today." },
+          { "text": "{早|はや}い {電車|でんしゃ} で {行|い}かない と いけません。", "translation": "I have to take an early train." },
+          { "text": "{子供|こども} は お{金|かね} を {払|はら}わなくて も いい です。", "translation": "Children don't have to pay." }
+        ],
+        "tip": "Count the no's. Two of them, ない and ません, make a must. One no and いい sets you free.",
+        "check": {
+          "q": "The museum is free today. What do they tell you at the entrance?",
+          "options": ["払わなければなりません", "払わなくてもいいです", "払わないといけません"],
+          "answer": 1,
+          "why": "Nobody has to pay today, so なくてもいいです fits. The other two both say that you must pay."
+        }
+      },
+      "fill": [
+        {
+          "text": "{明日|あした} {必|かなら}ず {払|はら}わ__。",
+          "translation": "I have to pay tomorrow without fail.",
+          "options": ["なくて も いい です", "ないで ください", "なければ なりません"],
+          "answer": 2,
+          "why": "なければなりません says that something has to happen. 必ず, \"without fail\", goes well with it."
+        },
+        { "text": "{子供|こども} を {起|お}こさない __ いけません。", "translation": "I have to wake the children.", "options": ["と", "て", "で"], "answer": 0, "why": "と means \"if\" here: if I don't wake them, it won't do." },
+        {
+          "text": "{日曜日|にちようび} は {学校|がっこう} に {行|い}か__ いい です。",
+          "translation": "You don't have to go to school on Sundays.",
+          "options": ["なくて は", "なくて も", "て も"],
+          "answer": 1,
+          "why": "なくて plus も, \"even if not\", and いいです: it's fine even if you don't go."
+        }
+      ],
+      "build": [
+        {
+          "en": "I have to book a hotel today.",
+          "tiles": ["{今日|きょう}", "ホテル を", "{予約|よやく}", "しなければ", "なりません。"],
+          "also": [["ホテル を", "{今日|きょう}", "{予約|よやく}", "しなければ", "なりません。"]]
+        },
+        { "en": "You don't have to wait here.", "tiles": ["ここ", "で", "{待|ま}たなくて も", "いい です。"] },
+        {
+          "en": "You have to take this medicine without fail.",
+          "tiles": ["この", "{薬|くすり} を", "{必|かなら}ず", "{飲|の}まない と", "いけません。"],
+          "also": [["{必|かなら}ず", "この", "{薬|くすり} を", "{飲|の}まない と", "いけません。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{払|はら}わなければ なりません。", "translation": "I have to pay.", "note": "払う, 払わない, 払わなければ: ければ takes the place of い." },
+        { "text": "お{金|かね} を {払|はら}わなければ なりません。", "translation": "I have to pay money.", "note": "What you pay takes を." },
+        { "text": "{病院|びょういん} で お{金|かね} を {払|はら}わなければ なりません。", "translation": "I have to pay money at the hospital.", "note": "で marks where it happens." },
+        { "text": "{今日|きょう} {病院|びょういん} で お{金|かね} を {払|はら}わなければ なりません。", "translation": "I have to pay money at the hospital today.", "note": "The time goes first." }
+      ],
+      "mistakes": [
+        {
+          "en": "You don't have to come tomorrow.",
+          "wrong": "{明日|あした} {来|き}て は いけません。",
+          "right": "{明日|あした} {来|こ}なくて も いい です。",
+          "why": "The first sentence is correct Japanese, but it means \"You mustn't come tomorrow\". なくてもいいです leaves the choice to the other person."
+        },
+        { "en": "I have to pay.", "wrong": "{払|はら}いなければ なりません。", "right": "{払|はら}わなければ なりません。", "why": "なければ is made from the ない form, 払わない, and not from 払います." }
+      ],
+      "dialogue": {
+        "scene": "Sakura would like to go to the movies with Kenta.",
+        "lines": [
+          { "who": "Sakura", "text": "{金曜日|きんようび} に {一緒|いっしょ} に {映画|えいが} を {見|み}ません か。", "translation": "Would you like to see a movie together on Friday?" },
+          { "who": "Kenta", "text": "すみません。{金曜日|きんようび} は {宿題|しゅくだい} を しなければ なりません。", "translation": "I'm sorry. I have to do my homework on Friday." },
+          { "who": "Sakura", "text": "{土曜日|どようび} は どう です か。", "translation": "How about Saturday?" },
+          { "who": "Kenta", "text": "{土曜日|どようび} は {試験|しけん} の {準備|じゅんび} を しない と いけません。", "translation": "On Saturday I have to prepare for an exam." },
+          { "who": "Sakura", "text": "{日曜日|にちようび} も {勉強|べんきょう} しなければ なりません か。", "translation": "Do you have to study on Sunday too?" },
+          { "who": "Kenta", "text": "いいえ、{日曜日|にちようび} は しなくて も いい です。", "translation": "No, I don't have to on Sunday." },
+          { "who": "Sakura", "text": "じゃあ、{日曜日|にちようび} に {行|い}きましょう。", "translation": "Then let's go on Sunday." },
+          { "who": "Kenta", "text": "すみません。{日曜日|にちようび} は {寝|ね}なければ なりません。", "translation": "I'm sorry. On Sunday I have to sleep." }
+        ],
+        "check": { "q": "On which day does Kenta not have to study?", "options": ["On Friday", "On Saturday", "On Sunday"], "answer": 2, "why": "Of Sunday Kenta says しなくてもいいです, \"I don't have to\"." }
+      },
+      "test": [
+        {
+          "q": "What does 予約しなくてもいいです mean?",
+          "options": ["You mustn't book", "You don't have to book", "You have to book"],
+          "answer": 1,
+          "why": "なくてもいいです says that it is fine even without it, so booking isn't necessary."
+        },
+        {
+          "q": "Your train leaves at six in the morning. What do you say about tomorrow?",
+          "options": ["五時に起きなければなりません", "五時に起きなくてもいいです", "五時に起きてはいけません"],
+          "answer": 0,
+          "why": "The early train leaves you no choice, so you need \"have to\", なければなりません."
+        }
+      ],
+      "culture": "In everyday talk these long endings get shorter. Friends say 行かなきゃ or 行かないと, \"I've got to go\", and leave out the second half. Everybody can add the \"it won't do\" in their head."
+    },
+    {
+      "slug": "have-you-ever",
+      "title": "Have you ever been there?",
+      "goal": "Talk about things you have done or have never done.",
+      "description": "Ask \"have you ever\" in Japanese with the た form and ことがあります, say how many times you did something, and read a short story about an inn.",
+      "intro": "Have you ever climbed Mt. Fuji? Have you ever eaten natto? Such questions are great for getting to know people. You need the た form, and it's good news: if you can make the て form, you can already make this one.",
+      "sentence": {
+        "text": "{富士山|ふじさん} に {登|のぼ}った こと が あります か。",
+        "translation": "Have you ever climbed Mt. Fuji?",
+        "parts": [
+          { "t": "{富士山|ふじさん}", "means": "Mt. Fuji" },
+          { "t": "に", "means": "up, onto", "note": "登る takes に for the mountain." },
+          { "t": "{登|のぼ}った", "means": "climbed", "note": "The た form: 登って with た in place of て.", "grammar": true },
+          { "t": "こと が", "means": "the experience of", "note": "こと makes a thing out of the action.", "grammar": true },
+          { "t": "あります", "means": "there is, have", "note": "The experience exists: you have it.", "grammar": true },
+          { "t": "か", "means": "makes it a question" }
+        ]
+      },
+      "words": ["ichido", "kai", "jinja", "ryokan", "jishin", "inaka", "nyuuin", "hajimete"],
+      "grammar": {
+        "title": "たことがあります: have done before",
+        "body": [
+          "The た form is the short form of the past. Make the て form and change the last letter: て becomes た, で becomes だ. So 行って gives 行った, and 飲んで gives 飲んだ.",
+          "た form + ことがあります says that you have done something at some point in your life. For \"never\", use ありません: 納豆を食べたことがありません. To answer a question, はい、あります or いいえ、ありません is enough.",
+          "You can add how often: 一度, 二回, 三回. With も and ありません, 一度 becomes \"not even once\": 一度も行ったことがありません.",
+          "Don't use it with a time like yesterday or last week. When you say when it happened, use ました: 昨日行きました. English does the same: \"I went yesterday\", not \"I have been yesterday\"."
+        ],
+        "pattern": "た form + ことがあります / ことがありません",
+        "table": {
+          "head": ["Verb", "て form", "た form"],
+          "rows": [
+            ["{行|い}く", "{行|い}って", "{行|い}った"],
+            ["{会|あ}う", "{会|あ}って", "{会|あ}った"],
+            ["{飲|の}む", "{飲|の}んで", "{飲|の}んだ"],
+            ["{泳|およ}ぐ", "{泳|およ}いで", "{泳|およ}いだ"],
+            ["{話|はな}す", "{話|はな}して", "{話|はな}した"],
+            ["{食|た}べる", "{食|た}べて", "{食|た}べた"],
+            ["{見|み}る", "{見|み}て", "{見|み}た"],
+            ["する", "して", "した"],
+            ["{来|く}る", "{来|き}て", "{来|き}た"]
+          ]
+        },
+        "examples": [
+          { "text": "{旅館|りょかん} に {行|い}った こと が あります。", "translation": "I have been to a Japanese inn." },
+          { "text": "{納豆|なっとう} を {一度|いちど} も {食|た}べた こと が ありません。", "translation": "I have never once eaten natto." },
+          { "text": "{入院|にゅういん} した こと が あります か。", "translation": "Have you ever been in the hospital?" }
+        ],
+        "tip": "て becomes た, で becomes だ. Everything else you know from てください.",
+        "check": {
+          "q": "How do you say \"I have never seen snow\"?",
+          "options": ["雪を見ることがありません", "雪を見たことがありません", "雪を見てことがありません"],
+          "answer": 1,
+          "why": "An experience takes the た form: 見た. ことがありません says that you don't have it. With 見る it would mean that you don't get to see snow, as a habit."
+        }
+      },
+      "fill": [
+        {
+          "text": "お{好|この}み{焼|や}き を {食|た}べ__ こと が あります か。",
+          "translation": "Have you ever eaten okonomiyaki?",
+          "options": ["て", "ます", "た"],
+          "answer": 2,
+          "why": "Before ことがあります stands the た form when you ask about an experience."
+        },
+        {
+          "text": "{田舎|いなか} に {住|す}んだ こと が __。",
+          "translation": "I have never lived in the countryside.",
+          "options": ["です", "ありません", "いません"],
+          "answer": 1,
+          "why": "こと is a thing, not a person, so it goes with ある: あります or ありません."
+        },
+        {
+          "text": "{先週|せんしゅう} {友達|ともだち} と {神社|じんじゃ} に {行|い}__。",
+          "translation": "Last week I went to a shrine with a friend.",
+          "options": ["きました", "った こと が あります", "く こと です"],
+          "answer": 0,
+          "why": "先週 says when it happened, so the normal past with ました is right."
+        }
+      ],
+      "build": [
+        { "en": "I have never been in the hospital.", "tiles": ["{私|わたし} は", "{入院|にゅういん}", "した", "こと が", "ありません。"] },
+        { "en": "Have you ever been to a Japanese inn?", "tiles": ["{旅館|りょかん}", "に", "{行|い}った", "こと", "が", "あります か。"] },
+        {
+          "en": "I have climbed Mt. Fuji twice.",
+          "tiles": ["{富士山|ふじさん} に", "{2回|にかい}", "{登|のぼ}った", "こと が", "あります。"],
+          "also": [["{2回|にかい}", "{富士山|ふじさん} に", "{登|のぼ}った", "こと が", "あります。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{神社|じんじゃ} に {行|い}きました。", "translation": "I went to a shrine.", "note": "The normal past: it happened, and that's it." },
+        { "text": "{神社|じんじゃ} に {行|い}った こと が あります。", "translation": "I have been to a shrine.", "note": "Now it is an experience you have." },
+        { "text": "{神社|じんじゃ} に {3回|さんかい} {行|い}った こと が あります。", "translation": "I have been to a shrine three times.", "note": "How often goes before the verb, without a particle." },
+        { "text": "{田舎|いなか} の {神社|じんじゃ} に {3回|さんかい} {行|い}った こと が あります。", "translation": "I have been to a shrine in the countryside three times.", "note": "の links the place to the shrine." }
+      ],
+      "mistakes": [
+        {
+          "en": "I saw that movie yesterday.",
+          "wrong": "{昨日|きのう} その {映画|えいが} を {見|み}た こと が あります。",
+          "right": "{昨日|きのう} その {映画|えいが} を {見|み}ました。",
+          "why": "たことがあります is about your life so far. With yesterday, use the normal past."
+        },
+        {
+          "en": "I have been to Korea.",
+          "wrong": "{韓国|かんこく} に {行|い}く こと が あります。",
+          "right": "{韓国|かんこく} に {行|い}った こと が あります。",
+          "why": "The first sentence is correct Japanese, but it means \"I sometimes go to Korea\". An experience needs the た form."
+        }
+      ],
+      "dialogue": {
+        "scene": "The office has just shaken a little. Anna is holding on to the desk.",
+        "lines": [
+          { "who": "Tanaka", "text": "アンナ さん、{地震|じしん} は {初|はじ}めて です か。", "translation": "Anna, is this your first earthquake?" },
+          { "who": "Anna", "text": "はい、{初|はじ}めて です。{田中|たなか} さん は？", "translation": "Yes, it is. And you, Tanaka?" },
+          { "who": "Tanaka", "text": "{私|わたし} は {何回|なんかい} も あります。{心配|しんぱい} しないで ください。", "translation": "I've had many. Please don't worry." },
+          { "who": "Anna", "text": "ありがとう ございます。{田中|たなか} さん、{今|いま} どこ に います か。", "translation": "Thank you. Tanaka, where are you right now?" },
+          { "who": "Tanaka", "text": "{机|つくえ} の {下|した} です。", "translation": "Under my desk." },
+          { "who": "Anna", "text": "{私|わたし} は {机|つくえ} の {下|した} に {入|はい}った こと が ありません。", "translation": "I've never been under a desk." },
+          { "who": "Tanaka", "text": "どうぞ。ここ は とても {静|しず}か です。", "translation": "Come on in. It's very quiet here." }
+        ],
+        "check": { "q": "Where is Tanaka while telling Anna not to worry?", "options": ["Outside", "Next to the door", "Under the desk"], "answer": 2, "why": "Anna asks 今どこにいますか, and the answer is 机の下です." }
+      },
+      "story": {
+        "title": "My first Japanese inn",
+        "lines": [
+          { "text": "{私|わたし} の {趣味|しゅみ} は {旅行|りょこう} を する こと です。", "translation": "My hobby is traveling." },
+          { "text": "{中国|ちゅうごく} と {韓国|かんこく} に {行|い}った こと が あります。", "translation": "I have been to China and Korea." },
+          { "text": "{日本|にほん} の {旅館|りょかん} は {初|はじ}めて です。", "translation": "This is my first time at a Japanese inn." },
+          { "text": "{旅館|りょかん} は {田舎|いなか} に あります。{駅|えき} から {1時間|いちじかん} {歩|ある}かなければ なりません。", "translation": "The inn is in the countryside. You have to walk an hour from the station." },
+          { "text": "{部屋|へや} は {古|ふる}い です。とても {静|しず}か です。", "translation": "The room is old. It is very quiet." },
+          { "text": "{夜|よる}、{大|おお}きい お{風呂|ふろ} に {入|はい}りました。", "translation": "At night I took a bath in the big bathtub." },
+          { "text": "{今日|きょう} の {朝|あさ}ご{飯|はん} は {納豆|なっとう} でした。{私|わたし} は {納豆|なっとう} を {食|た}べた こと が ありません でした。", "translation": "Breakfast today was natto. I had never eaten natto." },
+          { "text": "{少|すこ}し {食|た}べて みました。とても おいしかった です。", "translation": "I tried a little. It was delicious." },
+          { "text": "{明日|あした} {帰|かえ}らなければ なりません。もっと ここ に いたい です。", "translation": "I have to go home tomorrow. I want to stay here longer." }
+        ],
+        "check": {
+          "q": "What did the writer do for the first time at the inn?",
+          "options": ["Travel to another country", "Eat natto", "Walk for an hour"],
+          "answer": 1,
+          "why": "納豆を食べたことがありませんでした says that they had never eaten natto before. Then they tried some."
+        }
+      },
+      "test": [
+        {
+          "q": "When do you say 食べました and not 食べたことがあります?",
+          "options": ["When you have never eaten it", "When you talk about yesterday", "When you talk to a friend"],
+          "answer": 1,
+          "why": "With a time such as yesterday you use the normal past. たことがあります is for experience in general."
+        },
+        { "q": "What is the た form of 泳ぐ?", "options": ["泳いた", "泳ぐた", "泳いだ"], "answer": 2, "why": "The て form is 泳いで. で becomes だ, so it is 泳いだ." }
+      ],
+      "culture": "神社 are Shinto shrines, お寺 are Buddhist temples. A gate called 鳥居, often red, stands at the entrance of a shrine. Many visitors rinse their hands at a basin before they go up to pray."
+    }
+  ]
+}

@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 import { test } from "node:test";
 import { romanizeKorean } from "../src/lib/hangul.ts";
 import { addReadings, showReadings } from "../src/lib/readings.ts";
+import { readLessons } from "../scripts/lessons-lib.mjs";
 import { missingReadings } from "../scripts/readings-lib.mjs";
 
 const read = (lang, file) => JSON.parse(readFileSync(new URL(`../content/${lang}/${file}.json`, import.meta.url), "utf8"));
@@ -46,7 +47,7 @@ test("the readings can be hidden again without a trace", () => {
 });
 
 test("every Japanese and Chinese phrase in our texts has a reading", () => {
-  for (const lang of ["ja", "zh"]) assert.deepEqual(missingReadings(lang, (file) => read(lang, file), maps[lang]).slice(0, 20), [], lang);
+  for (const lang of ["ja", "zh"]) assert.deepEqual(missingReadings(lang, (file) => (file === "lessons" ? readLessons(`content/${lang}`) : read(lang, file)), maps[lang]).slice(0, 20), [], lang);
 });
 
 test("a phrase from the cards is read as on its card, and particles by their sound", () => {

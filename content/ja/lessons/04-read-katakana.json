@@ -1,0 +1,293 @@
+{
+  "slug": "read-katakana",
+  "title": "Read katakana: words you know",
+  "goal": "Read menus, signs and the many words borrowed from English.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "katakana-cake",
+      "title": "Katakana 1: cake, cola and guitar",
+      "goal": "Read ten katakana and the long line ー, and seven words you know from English.",
+      "description": "Start reading katakana, the Japanese letters for words from other languages. Learn ten letters and the long line ー, and read cake, cola and guitar.",
+      "intro": "Here is the script that gives you words for free. Katakana has the same sounds as hiragana, but it is used for words from other languages, and many of those come from English. Read the letters aloud, listen to yourself, and suddenly ケーキ is a cake.",
+      "letters": [
+        { "char": "ア", "sound": "a", "hint": "Like \"a\" in \"father\", but short. Picture an axe: the blade on top, the handle hanging down." },
+        { "char": "カ", "sound": "ka", "hint": "You know this one. It is か without the little stroke on the right." },
+        { "char": "キ", "sound": "ki", "hint": "It is き without the curve at the bottom. What is left looks like a key with two teeth." },
+        { "char": "ク", "sound": "ku", "hint": "Like \"coo\", but short. Picture a cook's hat that has slipped to one side." },
+        { "char": "ケ", "sound": "ke", "hint": "Like \"ke\" in \"kettle\". It looks like a letter K that is leaning back." },
+        { "char": "コ", "sound": "ko", "hint": "Like \"co\" in \"corner\", but short, and it has two corners. The open side is on the left." },
+        { "char": "ス", "sound": "su", "hint": "Like \"soo\", but short and with relaxed lips. Picture a hanger for a suit." },
+        { "char": "タ", "sound": "ta", "hint": "Like \"ta\" in \"taco\". It is ク with a line inside: a taco shell with something in it." },
+        { "char": "ト", "sound": "to", "hint": "Like \"to\" in \"total\", but short. Picture a totem pole with one wing." },
+        { "char": "ラ", "sound": "ra", "hint": "The light tap you know from ら. The short stroke on top of ら has become a straight line." },
+        { "char": "ー", "sound": "long vowel", "hint": "It has no sound of its own. It holds the vowel in front of it for one more beat." }
+      ],
+      "sounds": ["ア", "カ", "ガ", "キ", "ギ", "ク", "タ", "ケ", "コ", "ス", "ズ", "ト", "ド", "ラ", "カー", "コー"],
+      "words": ["keeki", "koora", "gitaa", "sukaato", "doa", "gasu", "garasu"],
+      "grammar": {
+        "title": "What katakana is for",
+        "body": [
+          "Japanese uses its scripts side by side. Hiragana writes Japanese words and all the little endings. Katakana is for words that came from other languages, and for names from abroad. In これはケーキです you can see at a glance which word is the borrowed one.",
+          "The sounds are the ones you know, and so are the two little lines: カ is \"ka\" and ガ is \"ga\", ト is \"to\" and ド is \"do\".",
+          "Hiragana adds a vowel letter to make a sound long. Katakana just draws a line: ー. The vowel in front of it lasts two beats. You often find it where English has a vowel with an r: the \"ar\" in \"guitar\" becomes ター.",
+          "There is no l in Japanese. Words with an l get the letters for r, so cola is コーラ."
+        ],
+        "pattern": "vowel + ー = hold it for two beats",
+        "table": {
+          "head": ["English", "Katakana", "Long sound"],
+          "rows": [["cake", "ケーキ", "ケー"], ["cola", "コーラ", "コー"], ["guitar", "ギター", "ター"], ["skirt", "スカート", "カー"]]
+        },
+        "examples": [
+          { "text": "ケーキ", "translation": "cake" },
+          { "text": "ギター", "translation": "guitar" },
+          { "text": "ココア", "translation": "cocoa, hot chocolate" }
+        ],
+        "tip": "Curves mean hiragana, corners and straight lines mean katakana. か is round, カ is sharp.",
+        "check": { "q": "Which word is \"card\"?", "options": ["カド", "カード", "コード"], "answer": 1, "why": "The \"ar\" in \"card\" becomes a long カー. コード is a cord, and カド has no long sound at all." }
+      },
+      "build": [
+        { "en": "cake (ke-e-ki)", "tiles": ["ケ", "ー", "キ"], "spell": true },
+        { "en": "skirt (su-ka-a-to)", "tiles": ["ス", "カ", "ー", "ト"], "spell": true },
+        { "en": "guitar (gi-ta-a)", "tiles": ["ギ", "タ", "ー"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "What does ー tell you?",
+          "options": ["Leave out the next letter", "Raise your voice", "Hold the vowel in front of it"],
+          "answer": 2,
+          "why": "ー adds one beat to the vowel before it: ケ is one beat, ケー is two."
+        },
+        {
+          "q": "You see a word in katakana on a menu. What is the best guess?",
+          "options": ["It is an old Japanese word", "It comes from another language", "It is the most expensive dish", "It is a verb"],
+          "answer": 1,
+          "why": "Katakana is mostly for borrowed words. Read it aloud and you may recognise it."
+        }
+      ],
+      "culture": "Katakana was made by Buddhist monks more than a thousand years ago. They needed quick notes beside Chinese texts, so they wrote only a piece of a character. カ is the left half of the kanji 加."
+    },
+    {
+      "slug": "katakana-tv",
+      "title": "Katakana 2: ramen, camera and TV",
+      "goal": "Read ten more katakana and see through words that Japanese has cut short.",
+      "description": "Learn ten more katakana and read ramen, camera, curry and tennis. See how Japanese cuts long English words short, so that television is just テレビ.",
+      "intro": "Ten new letters, and three of them are almost free, because they look like their hiragana. You will also meet a Japanese habit: long English words get cut. Once you know that, words like コンビニ stop being a riddle.",
+      "letters": [
+        { "char": "イ", "sound": "i", "hint": "Like \"ee\" in \"see\", but short. Picture an easel seen from the side." },
+        { "char": "エ", "sound": "e", "hint": "Like \"e\" in \"pet\". Picture an elevator shaft: the ceiling, the floor and the cable between them." },
+        { "char": "テ", "sound": "te", "hint": "Like \"te\" in \"ten\". It looks like a telephone pole with two wires." },
+        { "char": "ナ", "sound": "na", "hint": "Like \"na\" in \"nacho\". It is the cross on the left of な, and nothing else." },
+        { "char": "ニ", "sound": "ni", "hint": "Like \"knee\", but short. Two lines, and に has the same two lines on its right side." },
+        { "char": "ヒ", "sound": "hi", "hint": "Like \"he\", but short. Somebody sits on the floor with their legs out and laughs: hee hee." },
+        { "char": "メ", "sound": "me", "hint": "Like \"me\" in \"met\". An X on the map: this is where we met." },
+        { "char": "リ", "sound": "ri", "hint": "Almost the same as り, only a bit straighter." },
+        { "char": "レ", "sound": "re", "hint": "Like \"re\" in \"red\", with a light tap. It looks like a check mark: ready!" },
+        { "char": "ン", "sound": "n", "hint": "Like ん, a beat of its own. A short stroke on the left, and a long one that swings up from below." }
+      ],
+      "sounds": ["イ", "エ", "テ", "デ", "ナ", "ニ", "ヒ", "ビ", "ピ", "メ", "リ", "レ", "ン", "ラ", "ナン", "メン"],
+      "words": ["raamen", "kamera", "anime", "toire", "karee", "tesuto", "tenisu", "katakana"],
+      "grammar": {
+        "title": "Japanese cuts long words short",
+        "body": [
+          "Say \"television\" in Japanese beats and it gets very long. So people kept the beginning and dropped the rest: テレビ. The same happened to animation, which is アニメ, and to ice cream, which is often just アイス.",
+          "When there are two words, each may give its first part. An air conditioner is エアコン: エア from air, and コン from conditioner.",
+          "So if a katakana word makes no sense at first, read it aloud and ask yourself how it could go on. テレ… tele… television."
+        ],
+        "pattern": "long English word → its first two to four beats",
+        "table": {
+          "head": ["English", "Japanese", "What is left"],
+          "rows": [["television", "テレビ", "televi"], ["animation", "アニメ", "anime"], ["convenience store", "コンビニ", "conveni"], ["air conditioner", "エアコン", "air con"]]
+        },
+        "examples": [
+          { "text": "テレビ", "translation": "TV" },
+          { "text": "コンビニ", "translation": "convenience store" },
+          { "text": "アイス", "translation": "ice cream" }
+        ],
+        "tip": "Read it aloud, then let the word grow in your head: アニメ, anime, animation.",
+        "check": { "q": "Which word is \"air conditioner\"?", "options": ["アイデア", "エアコン", "コンビニ"], "answer": 1, "why": "エア is air and コン is the start of conditioner. アイデア is an idea." }
+      },
+      "build": [
+        { "en": "camera (ka-me-ra)", "tiles": ["カ", "メ", "ラ"], "spell": true },
+        { "en": "America (a-me-ri-ka)", "tiles": ["ア", "メ", "リ", "カ"], "spell": true },
+        { "en": "TV (te-re-bi)", "tiles": ["テ", "レ", "ビ"], "spell": true }
+      ],
+      "test": [
+        { "q": "What is コンビニ short for?", "options": ["combination", "computer", "convenience store", "concert"], "answer": 2, "why": "コン and ビニ are the start of \"convenience\". There is no v, so ビ stands in for it." },
+        { "q": "How many beats does ラーメン have?", "options": ["Two", "Three", "Four"], "answer": 2, "why": "ラ, ー, メ and ン. The long line and ン each count as a full beat." }
+      ],
+      "culture": "Curry came to Japan from Britain in the late 1800s, not straight from India. Japanese カレー is thick and mild and comes with rice. It is eaten with a spoon, not with chopsticks, and it is a classic school lunch."
+    },
+    {
+      "slug": "katakana-hotel",
+      "title": "Katakana 3: hotel, bus and notebook",
+      "goal": "Read nine more katakana and hear the extra vowel at the end of borrowed words.",
+      "description": "Learn nine more katakana, small ッ included, and read hotel, bus, salad and bed. Find out why Japanese adds a little vowel to so many English words.",
+      "intro": "Why does a bus become バス and a bed ベッド? Because a Japanese beat can't end in a consonant, except for ン. In this lesson you learn nine letters and the simple rule behind those extra vowels. Then you can say English words the way people in Japan understand them.",
+      "letters": [
+        { "char": "ハ", "sound": "ha", "hint": "Two laugh lines on either side of a mouth: ha ha! ハ also becomes バ and パ." },
+        { "char": "フ", "sound": "fu", "hint": "A soft f: blow gently, as if at a candle. It looks like a flag folded by the wind." },
+        { "char": "ヘ", "sound": "he", "hint": "The same as へ. You know it already." },
+        { "char": "ホ", "sound": "ho", "hint": "Like \"ho\" in \"hotel\", but short. Picture a holy cross with rays of light on both sides." },
+        { "char": "マ", "sound": "ma", "hint": "Like \"ma\" in \"martini\". It looks like a martini glass with a broken stem." },
+        { "char": "ノ", "sound": "no", "hint": "Like \"no\", but short. One stroke, like the slash through a \"no\" sign." },
+        { "char": "ル", "sound": "ru", "hint": "Like \"roo\", but short, with a light tap. A route that splits in two." },
+        { "char": "サ", "sound": "sa", "hint": "Like \"sa\" in \"salsa\". Picture a sawhorse: a beam on two legs, the right one longer." },
+        { "char": "ッ", "sound": "small pause", "hint": "The katakana twin of small っ. Stay silent for one beat before the next letter." }
+      ],
+      "sounds": ["ハ", "バ", "パ", "フ", "ブ", "プ", "ヘ", "ベ", "ペ", "ホ", "ボ", "ポ", "マ", "ノ", "ル", "サ"],
+      "words": ["basu", "beddo", "hoteru", "teeburu", "nooto", "sarada", "suupaa", "tomato"],
+      "grammar": {
+        "title": "The extra vowel at the end",
+        "body": [
+          "A Japanese beat ends in a vowel or in ン. So when an English word has a loose consonant, Japanese gives it a vowel. Most of the time this is u, the quietest one: bus is バス, table is テーブル, mask is マスク.",
+          "After t and d the extra vowel is usually o: ト and ド. That is why a bed is ベッド and a notebook, from \"note\", is ノート. A few words go their own way, and you know one of them: cake is ケーキ, with an i.",
+          "Many short English words also get a small ッ before the last sound: bed is ベッド, cup is カップ. It works like small っ in hiragana. Hold still for one beat, then let go."
+        ],
+        "pattern": "loose consonant + u, but t and d + o",
+        "table": {
+          "head": ["English", "Katakana", "Extra vowel"],
+          "rows": [["bus", "バス", "u after s"], ["hotel", "ホテル", "u after l"], ["soup", "スープ", "u after p"], ["note", "ノート", "o after t"], ["bed", "ベッド", "o after d"]]
+        },
+        "examples": [
+          { "text": "バス", "translation": "bus" },
+          { "text": "カップ", "translation": "cup" },
+          { "text": "デパート", "translation": "department store" }
+        ],
+        "tip": "Say the extra vowel very lightly. In バス you hardly hear the u at all.",
+        "check": { "q": "Which word is \"mask\"?", "options": ["マスカ", "マスク", "マスコ"], "answer": 1, "why": "A loose k gets a u, so it ends in ク: マスク. The extra o comes after t and d." }
+      },
+      "build": [
+        { "en": "hotel (ho-te-ru)", "tiles": ["ホ", "テ", "ル"], "spell": true },
+        { "en": "bed (be-d-do)", "tiles": ["ベ", "ッ", "ド"], "spell": true },
+        { "en": "table (te-e-bu-ru)", "tiles": ["テ", "ー", "ブ", "ル"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "Why does ベッド end in ド and not in a plain d?",
+          "options": ["Beds are always plural", "It makes the word polite", "A beat can't end in d"],
+          "answer": 2,
+          "why": "Only ン can end a beat without a vowel. A loose d gets an o."
+        },
+        { "q": "What do you do at the ッ in カップ?", "options": ["Say \"tsu\" quickly", "Hold still for one beat", "Make the a longer"], "answer": 1, "why": "Small ッ is a silent beat, exactly like small っ in きって." }
+      ],
+      "culture": "Not every katakana word is English. パン, bread, came with the Portuguese in the 1500s, and ビール, beer, comes from Dutch. So if a word doesn't sound like English, that may be why."
+    },
+    {
+      "slug": "katakana-taxi",
+      "title": "Katakana 4: taxi, news and chocolate",
+      "goal": "Tell シ, ツ, ソ and ン apart, and read words with small ャ, ュ and ョ.",
+      "description": "Tell the four katakana look-alikes シ, ツ, ソ and ン apart for good. Read taxi, news, ticket and chocolate in Japanese, with small ャ, ュ and ョ.",
+      "intro": "This lesson has the most famous trap in Japanese writing: シ, ツ, ソ and ン. They look like four smiling faces from the same family. There is a clear way to tell them apart, and once you see it, you can't unsee it.",
+      "letters": [
+        { "char": "シ", "sound": "shi", "hint": "Like \"she\", but short. Two short strokes stacked on the left, and a long one that sweeps up, just as し ends going up." },
+        { "char": "ツ", "sound": "tsu", "hint": "Like \"ts\" in \"cats\" with a short u. Two short strokes side by side on top, and a long one that falls down." },
+        { "char": "ソ", "sound": "so", "hint": "Like \"so\", but short. One short stroke on top and one long one falling: a needle and thread to sew with." },
+        { "char": "セ", "sound": "se", "hint": "Like \"se\" in \"set\". It is せ with one stroke less." },
+        { "char": "チ", "sound": "chi", "hint": "Like \"chee\" in \"cheese\", but short. A cheerleader with both arms out." },
+        { "char": "ロ", "sound": "ro", "hint": "Like \"ro\" in \"robot\", with a light tap. A square: the mouth of a robot." },
+        { "char": "ネ", "sound": "ne", "hint": "Like \"ne\" in \"net\". Somebody with a small hat and arms out, ready for a necktie, which is ネクタイ." },
+        { "char": "ャ", "sound": "small ya", "hint": "Works like small ゃ. シ and ャ melt into one beat: シャ, \"sha\"." },
+        { "char": "ュ", "sound": "small yu", "hint": "Works like small ゅ. ニ and ュ make ニュ, \"nyu\"." },
+        { "char": "ョ", "sound": "small yo", "hint": "Works like small ょ. チ and ョ make チョ, \"cho\"." }
+      ],
+      "sounds": ["シ", "ツ", "ソ", "ン", "セ", "チ", "ロ", "ネ", "シャ", "シュ", "ショ", "チャ", "チュ", "チョ", "ニュ", "ジュ"],
+      "words": ["takushii", "shatsu", "pasokon", "nyuusu", "chokoreeto", "chiketto", "seetaa", "netto"],
+      "grammar": {
+        "title": "シ, ツ, ソ, ン: watch the strokes",
+        "body": [
+          "Look at the short strokes first. In シ and ン they stand on the left, one under the other. In ツ and ソ they stand at the top, side by side.",
+          "Then follow the long stroke. In シ and ン it starts at the bottom and goes up. In ツ and ソ it starts at the top and comes down.",
+          "That leaves the number of short strokes. シ and ツ have two, ン and ソ have one. パソコン has ソ and ン in one word, so it is the best word to practise with.",
+          "Small ャ, ュ and ョ do the same job as small ゃ, ゅ and ょ: シャツ is two beats, シャ and ツ."
+        ],
+        "pattern": "シ ン: from the left, going up · ツ ソ: from the top, going down",
+        "table": {
+          "head": ["Letter", "Sound", "Short strokes", "Long stroke"],
+          "rows": [["シ", "shi", "two, on the left", "goes up"], ["ン", "n", "one, on the left", "goes up"], ["ツ", "tsu", "two, on top", "comes down"], ["ソ", "so", "one, on top", "comes down"]]
+        },
+        "examples": [
+          { "text": "シャツ", "translation": "shirt" },
+          { "text": "パソコン", "translation": "computer, PC" },
+          { "text": "チーズ", "translation": "cheese" }
+        ],
+        "tip": "Lay the hiragana over it: し goes down and then up on the right, like シ. つ runs along the top and then down, like ツ.",
+        "check": { "q": "Which one is \"tsu\"?", "options": ["シ", "ソ", "ツ", "ン"], "answer": 2, "why": "Two short strokes side by side on top, and a long one coming down: ツ. シ has them stacked on the left." }
+      },
+      "build": [
+        { "en": "taxi (ta-ku-shi-i)", "tiles": ["タ", "ク", "シ", "ー"], "spell": true },
+        { "en": "computer, PC (pa-so-ko-n)", "tiles": ["パ", "ソ", "コ", "ン"], "spell": true },
+        { "en": "news (nyu-u-su)", "tiles": ["ニ", "ュ", "ー", "ス"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "How do you read ロシア?",
+          "options": ["ro-tsu-a, a kind of tour", "ro-shi-a, Russia", "ro-so-a, a rose"],
+          "answer": 1,
+          "why": "The short strokes of シ are stacked on the left and the long one goes up, so it is \"shi\"."
+        },
+        {
+          "q": "What do ソ and ン have in common?",
+          "options": ["Both have one short stroke", "Both long strokes go up", "Both are a beat without a vowel"],
+          "answer": 0,
+          "why": "Each has a single short stroke. The long one comes down in ソ and goes up in ン."
+        }
+      ],
+      "culture": "In a Japanese taxi, don't reach for the back door: the driver opens and closes it with a lever. Tips are not expected either. You pay what the meter says."
+    },
+    {
+      "slug": "katakana-party",
+      "title": "Katakana 5: party, radio and karaoke",
+      "goal": "Read the last katakana and the small vowels for foreign sounds.",
+      "description": "Finish the katakana: read the last ten letters and the small vowels in ティ and フォ, and read party, karaoke and shower on any sign or menu in Japanese.",
+      "intro": "These are the last letters, and then you can read every katakana word you see. The new idea is a small vowel. Japanese had no \"ti\" and no \"fo\" of its own, so it built them from two letters, and that is how a party became パーティー.",
+      "letters": [
+        { "char": "ウ", "sound": "u", "hint": "Like \"oo\" in \"moon\", but short. It is う with straight sides, like a roof with a chimney." },
+        { "char": "オ", "sound": "o", "hint": "Like \"o\" in \"opera\", but short. A singer with arms out and one leg kicked to the side." },
+        { "char": "ヌ", "sound": "nu", "hint": "Like \"noo\" in \"noodle\", but short. It is ス with a line across: a chopstick through a noodle." },
+        { "char": "ミ", "sound": "mi", "hint": "Like \"me\", but short. Three lines, and mi is the third note in do, re, mi." },
+        { "char": "ム", "sound": "mu", "hint": "Like \"moo\", but short. It looks like the nose of a cow from the side." },
+        { "char": "モ", "sound": "mo", "hint": "Almost the same as も, but the bottom turns in a corner." },
+        { "char": "ヤ", "sound": "ya", "hint": "It is や without its little stroke on top. You know the small one from シャ." },
+        { "char": "ユ", "sound": "yu", "hint": "Like \"you\", but short. A submarine, a U-boat, with its flat bottom. コ has no line sticking out." },
+        { "char": "ヨ", "sound": "yo", "hint": "Like \"yo\" in \"yoga\", but short. A letter E that looks the other way." },
+        { "char": "ワ", "sound": "wa", "hint": "Like \"wa\" in \"water\". A wide glass upside down. It is ウ without the chimney." },
+        { "char": "ティ", "sound": "ti", "hint": "Like \"tea\", but short. テ gives the t, and the small ィ gives the vowel." },
+        { "char": "フォ", "sound": "fo", "hint": "Like \"fo\" in \"fork\", but short. フ gives the f, and the small ォ gives the vowel." }
+      ],
+      "sounds": ["ウ", "ワ", "フ", "オ", "ヌ", "ス", "ミ", "ム", "モ", "ヤ", "ユ", "ヨ", "ティ", "ディ", "フォ", "フィ"],
+      "words": ["paatii", "fooku", "karaoke", "rajio", "shawaa", "sumaho", "waishatsu", "rimokon"],
+      "grammar": {
+        "title": "Small vowels for foreign sounds",
+        "body": [
+          "Hiragana has た, ち, つ, て, と, but no \"ti\". To write it, Japanese takes テ and hangs a small ィ on it. The small vowel pushes out the vowel of the big letter: テ and ィ make ティ, one single beat.",
+          "フ works the same way. With a small ォ it becomes フォ, as in フォーク. So when you see a small vowel, take only the consonant from the letter in front.",
+          "Words that came to Japan earlier often do without this. A ticket is チケット, with チ, because people used the closest sound they had.",
+          "One katakana is left: ヲ, the twin of を. You will hardly ever see it, so just remember that it exists."
+        ],
+        "pattern": "big letter + small vowel = one beat with the small vowel",
+        "table": {
+          "head": ["Letters", "Sound", "Example"],
+          "rows": [["テ + ィ = ティ", "ti", "パーティー (party)"], ["デ + ィ = ディ", "di", "メロディー (melody)"], ["フ + ォ = フォ", "fo", "フォーク (fork)"], ["フ + ィ = フィ", "fi", "フィリピン (Philippines)"]]
+        },
+        "examples": [
+          { "text": "パーティー", "translation": "party" },
+          { "text": "フォーク", "translation": "fork" },
+          { "text": "スマホ", "translation": "smartphone" }
+        ],
+        "tip": "The small vowel wins. In フォ you hear the ォ, and only the f of フ.",
+        "check": { "q": "How is フォ said?", "options": ["fu-o, two beats", "fo, one beat", "ho, one beat"], "answer": 1, "why": "The small ォ takes the place of the u in フ, and both letters share one beat." }
+      },
+      "build": [
+        { "en": "fork (fo-o-ku)", "tiles": ["フ", "ォ", "ー", "ク"], "spell": true },
+        { "en": "party (pa-a-ti-i)", "tiles": ["パ", "ー", "テ", "ィ", "ー"], "spell": true },
+        { "en": "karaoke (ka-ra-o-ke)", "tiles": ["カ", "ラ", "オ", "ケ"], "spell": true }
+      ],
+      "test": [
+        { "q": "What is リモコン short for?", "options": ["remote control", "limousine company", "real monitor"], "answer": 0, "why": "リモ is the start of remote and コン the start of control. Two words, one piece of each." },
+        { "q": "Which word is \"wine\"?", "options": ["ウイン", "フイン", "ワイン", "ヤイン"], "answer": 2, "why": "ワ is \"wa\". ウ looks similar, but it has a short stroke on top." }
+      ],
+      "culture": "The kara in カラオケ is a Japanese word for \"empty\", and oke is short for orchestra: music without a singer. In Japan you usually rent a private room by the hour, so only your friends hear you sing."
+    }
+  ]
+}

@@ -159,7 +159,7 @@ export function ExampleSentence({
   return (
     <div className="rounded-2xl bg-slate-50 p-3.5 text-left">
       <div className="flex items-start gap-2">
-        <p lang={code} className={cn("font-kr flex-1 text-[15px] font-medium leading-relaxed text-ink", ja && "text-[17px] leading-[2.1]")}>
+        <p lang={code} className={cn("font-kr flex-1 text-[15px] font-medium leading-relaxed text-ink", ja && "text-[17px] leading-[2.1] break-normal")}>
           {ja ? (
             <WithFurigana text={card.example} term={card.term} marks={card.example_marks} reading={reading} />
           ) : (

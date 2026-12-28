@@ -1,0 +1,470 @@
+{
+  "slug": "first-words",
+  "title": "Your first conversations",
+  "goal": "Greet people, say who you are and ask what things are.",
+  "stage": "Start from zero",
+  "oldCheckpoint": 1,
+  "lessons": [
+    {
+      "slug": "say-hello",
+      "title": "Say hello and thank you in Japanese",
+      "goal": "Greet someone at any time of day and thank them politely.",
+      "description": "Learn Japanese greetings for morning, afternoon and evening, how to say thank you and good night, and when ございます makes a phrase polite.",
+      "intro": "Japanese has a different greeting for morning, daytime and evening. In this lesson you learn all three, plus how to thank someone and say good night. You also learn one ending, ございます, that turns two friendly phrases into polite ones.",
+      "sentence": {
+        "text": "{先生|せんせい}、おはよう ございます。",
+        "translation": "Good morning, teacher.",
+        "parts": [
+          { "t": "{先生|せんせい}", "means": "teacher", "note": "You can call a teacher just that, without a name." },
+          { "t": "おはよう", "means": "good morning", "note": "On its own it is friendly and short." },
+          { "t": "ございます", "means": "makes it polite", "note": "The final u is almost silent.", "grammar": true }
+        ]
+      },
+      "words": ["ohayou-gozaimasu", "arigatou-gozaimasu", "konnichi-wa", "konban-wa", "douzo", "dou-itashimashite", "oyasumi-nasai", "mata-ne"],
+      "grammar": {
+        "title": "ございます makes it polite",
+        "body": [
+          "おはよう means \"good morning\" and ありがとう means \"thanks\". Both are friendly and short. Add ございます and they become polite: おはようございます, ありがとうございます.",
+          "Use the short form with family and close friends. Use the long form with everyone else: teachers, shop staff, colleagues, people you have just met. If you are not sure, choose the long form.",
+          "A common mistake is to add ございます to every greeting. こんにちは and こんばんは never take it. They are fine with almost anyone just as they are."
+        ],
+        "pattern": "おはよう / ありがとう + ございます = polite",
+        "table": {
+          "head": ["When", "To a friend", "To everyone else"],
+          "rows": [["in the morning", "おはよう", "おはよう ございます"], ["during the day", "こんにち は", "こんにち は"], ["in the evening", "こんばん は", "こんばん は"], ["to say thanks", "ありがとう", "ありがとう ございます"], ["before bed", "おやすみ", "おやすみなさい"]]
+        },
+        "examples": [
+          { "text": "おはよう ございます。", "translation": "Good morning. (To a teacher or colleague.)" },
+          { "text": "おはよう。", "translation": "Morning. (To a friend or your family.)" },
+          { "text": "ありがとう ございます。", "translation": "Thank you. (To someone you don't know well.)" }
+        ],
+        "tip": "Longer usually means more polite. The u at the end of ございます is almost silent, so it sounds like \"gozaimas\".",
+        "check": {
+          "q": "A stranger picks up your glove and gives it to you. What do you say?",
+          "options": ["ありがとう", "おはようございます", "ありがとうございます"],
+          "answer": 2,
+          "why": "You don't know this person, so the polite long form fits. ありがとう alone is for friends and family."
+        }
+      },
+      "fill": [
+        { "text": "おはよう __。", "translation": "Good morning. (To your boss.)", "options": ["ございます", "どうぞ", "なさい"], "answer": 0, "why": "ございます makes おはよう polite, and you want to be polite to your boss." },
+        { "text": "おやすみ__。", "translation": "Good night. (Polite.)", "options": ["ございます", "なさい", "どうぞ"], "answer": 1, "why": "\"Good night\" becomes polite with なさい, not with ございます." },
+        { "text": "__、 またね。", "translation": "Thanks, see you. (To a friend.)", "options": ["こんばん は", "どういたしまして", "ありがとう"], "answer": 2, "why": "To a friend the short ありがとう is enough. どういたしまして is the answer to thanks." }
+      ],
+      "build": [
+        { "en": "Good morning. Here you are. (Polite)", "tiles": ["おはよう", "ございます。", "どうぞ。"] },
+        { "en": "Thank you. Good night. (Polite)", "tiles": ["ありがとう", "ございます。", "おやすみなさい。"] },
+        {
+          "en": "Good evening, teacher. Here you are.",
+          "tiles": ["{先生|せんせい}、", "こんばん", "は。", "どうぞ。"],
+          "also": [["こんばん", "は。", "{先生|せんせい}、", "どうぞ。"]]
+        }
+      ],
+      "grow": [
+        { "text": "ありがとう。", "translation": "Thanks.", "note": "Short and friendly: for family and friends." },
+        { "text": "ありがとう ございます。", "translation": "Thank you.", "note": "ございます makes it polite." },
+        { "text": "どうも ありがとう ございます。", "translation": "Thank you very much.", "note": "どうも in front makes the thanks stronger." },
+        { "text": "{先生|せんせい}、どうも ありがとう ございます。", "translation": "Thank you very much, teacher.", "note": "Say who you are talking to first." }
+      ],
+      "mistakes": [
+        { "en": "Good evening. (To a neighbour.)", "wrong": "こんばん は ございます。", "right": "こんばん は。", "why": "こんばんは is complete. Of the greetings in this lesson, only おはよう and ありがとう take ございます." },
+        { "en": "It is 8 p.m. and you meet a friend.", "wrong": "おやすみなさい。", "right": "こんばん は。", "why": "おやすみなさい is what you say when you part at night or go to bed. When you meet, say こんばんは." }
+      ],
+      "dialogue": {
+        "scene": "In the morning, a teacher hands a student a worksheet.",
+        "lines": [
+          { "who": "Student", "text": "おはよう ございます。", "translation": "Good morning." },
+          { "who": "Teacher", "text": "おはよう。はい、どうぞ。", "translation": "Morning. Here you are." },
+          { "who": "Student", "text": "ありがとう ございます。", "translation": "Thank you." },
+          { "who": "Teacher", "text": "どういたしまして。", "translation": "You're welcome." }
+        ],
+        "check": {
+          "q": "Why does only the student add ございます to おはよう?",
+          "options": ["The student is speaking to a teacher", "The student arrived later", "Only the first speaker may use it"],
+          "answer": 0,
+          "why": "A student speaks politely to a teacher. A teacher can use the short form with a student."
+        }
+      },
+      "test": [
+        { "q": "Which phrase can NOT take ございます?", "options": ["おはよう", "こんにちは", "ありがとう"], "answer": 1, "why": "こんにちは is already complete and never takes ございます. The other two become polite with it." },
+        {
+          "q": "It is 8 p.m. and you meet your neighbour on the street. What do you say?",
+          "options": ["おはようございます", "おやすみなさい", "どういたしまして", "こんばんは"],
+          "answer": 3,
+          "why": "こんばんは is the greeting when you meet someone in the evening. おやすみなさい is for parting at night or going to bed."
+        }
+      ],
+      "culture": "Textbooks often teach さようなら for \"goodbye\", but it can sound like a long parting. Friends usually say またね instead. A small bow goes well with polite greetings and thanks."
+    },
+    {
+      "slug": "introduce-yourself",
+      "title": "Introduce yourself in Japanese",
+      "goal": "Say your name and what you do when you meet someone.",
+      "description": "Meet someone new in Japanese: say your name and your job with the pattern 〜は〜です, use さん correctly, and follow a short first meeting with audio.",
+      "intro": "One pattern is enough for a first introduction: \"A is B\". With it you can say your name, your job and where you belong. You also learn what to say the first time you meet someone, and how to use さん after a name.",
+      "sentence": {
+        "text": "{私|わたし} は {学生|がくせい} です。",
+        "translation": "I am a student.",
+        "parts": [
+          { "t": "{私|わたし}", "means": "I", "note": "Everyone can use it. The small letters above a kanji show how to read it." },
+          { "t": "は", "means": "marks the topic", "note": "\"As for me …\". It is written with the letter for ha, but as a marker it is said wa.", "grammar": true },
+          { "t": "{学生|がくせい}", "means": "student", "note": "Japanese has no word for \"a\"." },
+          { "t": "です", "means": "am, is, are", "note": "It closes the sentence. It sounds like \"dess\".", "grammar": true }
+        ]
+      },
+      "words": ["watashi", "gakusei", "isha", "nihonjin", "hajimemashite", "san-7151", "namae"],
+      "grammar": {
+        "title": "〜は〜です: A is B",
+        "body": [
+          "To say \"A is B\", put は after A and です after B: 私は学生です, \"I am a student\". は marks what you are talking about. です does the job of am, is or are, and it comes at the end.",
+          "は is normally read ha, but here it is said wa. Japanese also has no word for \"a\" or \"the\", so 学生 can be \"a student\" or \"the student\".",
+          "English speakers often start every sentence with 私は. When it is clear that you mean yourself, leave it out: 学生です is a full sentence."
+        ],
+        "pattern": "A は B です = A is B",
+        "table": {
+          "head": ["A", "は", "B", "です"],
+          "rows": [["{私|わたし}", "は", "{学生|がくせい}", "です"], ["{由美|ゆみ} さん", "は", "{医者|いしゃ}", "です"], ["{名前|なまえ}", "は", "{健太|けんた}", "です"]]
+        },
+        "examples": [
+          { "text": "{私|わたし} は {学生|がくせい} です。", "translation": "I am a student." },
+          { "text": "{由美|ゆみ} さん は {医者|いしゃ} です。", "translation": "Yumi is a doctor." },
+          { "text": "{健太|けんた} さん は {日本人|にほんじん} です。", "translation": "Kenta is Japanese." }
+        ],
+        "tip": "です closes the sentence. The final u is almost silent: it sounds like \"dess\".",
+        "check": { "q": "How do you say \"I am a doctor\"?", "options": ["私です医者は", "私は医者です", "医者は私"], "answer": 1, "why": "First the topic with は, then what it is, and です at the very end: 私は医者です." }
+      },
+      "fill": [
+        { "text": "{私|わたし} __ {医者|いしゃ} です。", "translation": "I am a doctor.", "options": ["です", "は", "さん"], "answer": 1, "why": "は comes after the topic, 私, and is said wa." },
+        { "text": "{名前|なまえ} は {由美|ゆみ} __。", "translation": "My name is Yumi.", "options": ["さん", "は", "です"], "answer": 2, "why": "です closes the sentence. You never add さん to your own name." },
+        { "text": "{健太|けんた} __ は {学生|がくせい} です。", "translation": "Kenta is a student.", "options": ["さん", "です", "{私|わたし}"], "answer": 0, "why": "さん goes after other people's names, before は." }
+      ],
+      "build": [
+        { "en": "I am Japanese.", "tiles": ["{私|わたし}", "は", "{日本人|にほんじん}", "です。"] },
+        { "en": "Yumi is a student.", "tiles": ["{由美|ゆみ} さん", "は", "{学生|がくせい}", "です。"] },
+        { "en": "Nice to meet you. My name is Kenta.", "tiles": ["はじめまして。", "{名前|なまえ}", "は", "{健太|けんた}", "です。"] }
+      ],
+      "grow": [
+        { "text": "{学生|がくせい} です。", "translation": "I'm a student.", "note": "When it is clear that you mean yourself, this is enough." },
+        { "text": "{私|わたし} は {学生|がくせい} です。", "translation": "I am a student.", "note": "Put 私は in front when you want to say who you mean." },
+        { "text": "はじめまして。 {私|わたし} は {学生|がくせい} です。", "translation": "Nice to meet you. I am a student.", "note": "はじめまして opens a first meeting." },
+        {
+          "text": "はじめまして。 {私|わたし} は {健太|けんた} です。{学生|がくせい} です。",
+          "translation": "Nice to meet you. I'm Kenta. I'm a student.",
+          "note": "Your name comes first. After that it is clear who you mean, so the second sentence needs no 私は."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm Kenta.", "wrong": "{健太|けんた} さん です。", "right": "{健太|けんた} です。", "why": "さん shows respect to other people. Never use it for yourself." },
+        { "en": "I am a doctor.", "wrong": "{私|わたし} は です {医者|いしゃ}。", "right": "{私|わたし} は {医者|いしゃ} です。", "why": "です doesn't stand where am stands in English. It goes to the very end." }
+      ],
+      "dialogue": {
+        "scene": "Yumi and Kenta meet for the first time at a party.",
+        "lines": [
+          { "who": "Yumi", "text": "はじめまして。 {私|わたし} は {由美|ゆみ} です。", "translation": "Nice to meet you. I'm Yumi." },
+          { "who": "Kenta", "text": "はじめまして。 {健太|けんた} です。よろしく お{願|ねが}いします。", "translation": "Nice to meet you. I'm Kenta. I look forward to getting to know you." },
+          { "who": "Yumi", "text": "よろしく お{願|ねが}いします。{学生|がくせい} です。", "translation": "Likewise. I'm a student." },
+          { "who": "Kenta", "text": "{私|わたし} は {医者|いしゃ} です。", "translation": "I'm a doctor." }
+        ],
+        "check": {
+          "q": "Kenta says only 健太です, without 私は. Why is that fine?",
+          "options": ["It is clear who Kenta is talking about", "Names never go with は", "Yumi is a close friend"],
+          "answer": 0,
+          "why": "Japanese leaves out what is already clear. This is a self-introduction, so 私は is not needed."
+        }
+      },
+      "test": [
+        {
+          "q": "Your name is Anna. How do you introduce yourself?",
+          "options": ["アンナさんです", "アンナは", "アンナです", "私はアンナさんです"],
+          "answer": 2,
+          "why": "Name + です is enough. さん shows respect to other people, so never add it to your own name."
+        },
+        { "q": "In 健太さんは医者です, how is は said?", "options": ["ha", "wa", "ho"], "answer": 1, "why": "When は marks the topic of a sentence, it is said wa, although it is written with the letter for ha." }
+      ],
+      "culture": "People in Japan usually give their family name first, as in 田中由美 (Tanaka Yumi). Adults who have just met normally call each other by family name with さん. First names are more common among friends."
+    },
+    {
+      "slug": "yes-no-questions",
+      "title": "Ask yes or no questions in Japanese",
+      "goal": "Ask a simple question and answer it with yes or no.",
+      "description": "Turn any Japanese sentence into a question with か, answer with はい or いいえ, and say what you are not with じゃありません. Includes a talk about jobs.",
+      "intro": "In English you change the word order to ask a question. In Japanese you just add one small sound at the end. In this lesson you ask people about their jobs, answer yes or no, and correct a wrong guess politely.",
+      "sentence": {
+        "text": "いいえ、{先生|せんせい} じゃ ありません。",
+        "translation": "No, I'm not a teacher.",
+        "parts": [
+          { "t": "いいえ", "means": "no", "note": "Hold the first i: ii-e." },
+          { "t": "{先生|せんせい}", "means": "teacher", "note": "You can leave out 私は here. It is clear who is meant." },
+          { "t": "じゃ ありません", "means": "am not, is not, are not", "note": "It takes the place of です.", "grammar": true }
+        ]
+      },
+      "words": ["hai", "iie", "sensei", "kaishain", "ryuugakusei", "shigoto", "nan", "sou-desu-ka"],
+      "grammar": {
+        "title": "か asks, じゃありません says no",
+        "body": [
+          "To make a question, add か to the end of the sentence. 先生です is \"I am a teacher\". 先生ですか is \"Are you a teacher?\". Nothing else moves.",
+          "To answer yes, say はい and repeat the sentence with です. To answer no, say いいえ and change です to じゃありません, \"am not, is not, are not\". In formal speech and writing you also meet ではありません, where は is said wa.",
+          "Don't move the verb to the front as in English. Also, Japanese usually ends a question with か and a normal full stop, 。, not a question mark."
+        ],
+        "pattern": "A は B ですか。 / A は B じゃありません。",
+        "table": {
+          "head": ["", "Ending", "With {学生|がくせい}"],
+          "rows": [["It is", "です", "{学生|がくせい} です"], ["Is it?", "です か", "{学生|がくせい} です か"], ["It is not", "じゃ ありません", "{学生|がくせい} じゃ ありません"]]
+        },
+        "examples": [
+          { "text": "{先生|せんせい} です か。", "translation": "Are you a teacher?" },
+          { "text": "はい、{先生|せんせい} です。", "translation": "Yes, I'm a teacher." },
+          { "text": "いいえ、{会社員|かいしゃいん} じゃ ありません。", "translation": "No, I'm not an office worker." }
+        ],
+        "tip": "Think of か as a spoken question mark.",
+        "check": { "q": "Someone asks 会社員ですか, but you are a student. What do you answer?", "options": ["はい、会社員です", "はい、学生ですか", "いいえ、会社員じゃありません"], "answer": 2, "why": "The guess is wrong, so you start with いいえ and use じゃありません." }
+      },
+      "fill": [
+        { "text": "{留学生|りゅうがくせい} です __。", "translation": "Are you an international student?", "options": ["は", "か", "はい"], "answer": 1, "why": "か at the end turns the sentence into a question." },
+        { "text": "いいえ、{学生|がくせい} __。", "translation": "No, I'm not a student.", "options": ["です", "です か", "じゃ ありません"], "answer": 2, "why": "After いいえ you say what you are not, so です becomes じゃありません." },
+        { "text": "お{仕事|しごと} は __ です か。", "translation": "What is your job?", "options": ["{何|なん}", "はい", "{私|わたし}"], "answer": 0, "why": "何 means \"what\". It stands where the answer will stand." }
+      ],
+      "build": [
+        { "en": "Yumi, are you an international student?", "tiles": ["{由美|ゆみ} さん", "は", "{留学生|りゅうがくせい}", "です か。"] },
+        { "en": "I am not a teacher.", "tiles": ["{私|わたし}", "は", "{先生|せんせい}", "じゃ", "ありません。"] },
+        { "en": "No, Kenta is not an office worker.", "tiles": ["いいえ、", "{健太|けんた} さん", "は", "{会社員|かいしゃいん}", "じゃ ありません。"] }
+      ],
+      "grow": [
+        { "text": "{会社員|かいしゃいん} です。", "translation": "I'm an office worker.", "note": "Start with what you know." },
+        { "text": "{会社員|かいしゃいん} です か。", "translation": "Are you an office worker?", "note": "One か and it is a question." },
+        { "text": "{健太|けんた} さん は {会社員|かいしゃいん} です か。", "translation": "Is Kenta an office worker?", "note": "The name with は in front says who you are asking about." },
+        { "text": "いいえ、{健太|けんた} さん は {会社員|かいしゃいん} じゃ ありません。", "translation": "No, Kenta is not an office worker.", "note": "いいえ opens the answer, and じゃありません takes the place of ですか." }
+      ],
+      "mistakes": [
+        { "en": "Are you a teacher?", "wrong": "です か {先生|せんせい}。", "right": "{先生|せんせい} です か。", "why": "English moves \"are\" to the front. Japanese moves nothing and adds か at the end." },
+        { "en": "No, I'm not a student.", "wrong": "いいえ、{学生|がくせい} です じゃ ありません。", "right": "いいえ、{学生|がくせい} じゃ ありません。", "why": "じゃありません replaces です. The two never stand side by side." }
+      ],
+      "dialogue": {
+        "scene": "Sakura and Naoki meet at an event for international students.",
+        "lines": [
+          { "who": "Sakura", "text": "{直樹|なおき} さん は {先生|せんせい} です か。", "translation": "Naoki, are you a teacher?" },
+          { "who": "Naoki", "text": "いいえ、{先生|せんせい} じゃ ありません。", "translation": "No, I'm not a teacher." },
+          { "who": "Sakura", "text": "そう です か。お{仕事|しごと} は {何|なん} です か。", "translation": "I see. What is your job?" },
+          { "who": "Naoki", "text": "{会社員|かいしゃいん} です。さくら さん は {学生|がくせい} です か。", "translation": "I'm an office worker. Are you a student, Sakura?" },
+          { "who": "Sakura", "text": "はい、{学生|がくせい} です。", "translation": "Yes, I'm a student." }
+        ],
+        "check": {
+          "q": "What does Sakura learn about Naoki?",
+          "options": ["Naoki teaches at a school", "Naoki works for a company", "Naoki is a student"],
+          "answer": 1,
+          "why": "先生じゃありません rules out teaching. Then Naoki says 会社員です, an office worker."
+        }
+      },
+      "test": [
+        { "q": "How do you turn 学生です into a question?", "options": ["ですか学生", "学生ですか", "か学生です", "学生じゃありません"], "answer": 1, "why": "か goes at the very end and the rest of the sentence stays the same." },
+        {
+          "q": "Someone asks 日本人ですか and the guess is right. Which answer fits?",
+          "options": ["いいえ、日本人です", "はい、日本人じゃありません", "はい、日本人ですか", "はい、日本人です"],
+          "answer": 3,
+          "why": "はい agrees, and です confirms it. いいえ goes with じゃありません."
+        }
+      ],
+      "culture": "Japanese speakers rarely use あなた (\"you\") with someone whose name they know. They use the name with さん instead, even when speaking directly to that person, as Sakura and Naoki do here."
+    },
+    {
+      "slug": "this-and-that",
+      "title": "This and that in Japanese: これ, それ, あれ",
+      "goal": "Point at things and ask what they are.",
+      "description": "Learn the three Japanese words for this and that, and choose the right one by asking who is closer. Ask \"what is that?\" about sweets and a temple.",
+      "intro": "English has two pointing words: this and that. Japanese has three, because it matters whether a thing is near you, near the other person, or far from both. With them you can ask the name of anything you see.",
+      "sentence": {
+        "text": "それ は {何|なん} です か。",
+        "translation": "What is that? (You're holding it.)",
+        "parts": [
+          { "t": "それ", "means": "that, near you", "note": "For a thing close to the person you are talking to.", "grammar": true },
+          { "t": "は", "means": "marks the topic", "note": "Said wa." },
+          { "t": "{何|なん}", "means": "what", "note": "It stands where the answer will stand." },
+          { "t": "です", "means": "is" },
+          { "t": "か", "means": "makes it a question" }
+        ]
+      },
+      "words": ["kore", "sore", "are", "kasa", "okashi", "otera", "hon", "eki"],
+      "grammar": {
+        "title": "これ, それ or あれ: who is closer?",
+        "body": [
+          "これ is for a thing near you, the speaker. それ is for a thing near the person you are talking to. あれ is for a thing away from both of you.",
+          "So the word can change with the speaker. If you hold an umbrella, you call it これ. The person facing you calls the same umbrella それ.",
+          "English speakers often use それ for everything that is \"that\". For a building across the street, away from you both, say あれ. These three words stand alone. They don't go directly in front of a noun, so これ本 for \"this book\" is wrong."
+        ],
+        "pattern": "これ / それ / あれ + は + 〜です",
+        "table": {
+          "head": ["Word", "Where the thing is", "Example"],
+          "rows": [["これ", "near me", "これ は {傘|かさ} です。"], ["それ", "near you", "それ は {本|ほん} です。"], ["あれ", "away from both of us", "あれ は {駅|えき} です。"]]
+        },
+        "examples": [
+          { "text": "これ は {傘|かさ} です。", "translation": "This is an umbrella. (I'm holding it.)" },
+          { "text": "それ は {何|なん} です か。", "translation": "What is that? (You're holding it.)" },
+          { "text": "あれ は お{寺|てら} です か。", "translation": "Is that a temple? (It's over there.)" }
+        ],
+        "tip": "Ko is close to me, so is close to you, a is away from us.",
+        "check": { "q": "Your friend is holding a book. You ask about it. Which word do you use?", "options": ["それ", "これ", "あれ"], "answer": 0, "why": "The book is near the person you are talking to, so it is それ." }
+      },
+      "fill": [
+        { "text": "__ は {駅|えき} です。", "translation": "That is the station. (It's down the road.)", "options": ["これ", "それ", "あれ"], "answer": 2, "why": "The station is away from both of you, so it is あれ." },
+        {
+          "text": "__ は {傘|かさ} じゃ ありません。",
+          "translation": "This is not an umbrella. (I'm holding it.)",
+          "options": ["これ", "それ", "{何|なん}"],
+          "answer": 0,
+          "why": "The thing is in the speaker's own hand, so it is これ. それ would be in the other person's hand."
+        },
+        { "text": "これ は お{菓子|かし} __ か。", "translation": "Are these sweets?", "options": ["は", "です", "じゃ"], "answer": 1, "why": "A question is the normal sentence with です, and then か." }
+      ],
+      "build": [
+        { "en": "What is this?", "tiles": ["これ", "は", "{何|なん}", "です か。"] },
+        { "en": "That over there is a temple.", "tiles": ["あれ", "は", "お{寺|てら}", "です。"] },
+        { "en": "That is not an umbrella. (You're holding it.)", "tiles": ["それ", "は", "{傘|かさ}", "じゃ", "ありません。"] }
+      ],
+      "grow": [
+        { "text": "{本|ほん} です。", "translation": "It's a book.", "note": "Name the thing, and that is a sentence." },
+        { "text": "これ は {本|ほん} です。", "translation": "This is a book.", "note": "これは in front says which thing you mean." },
+        { "text": "これ は {本|ほん} じゃ ありません。", "translation": "This is not a book.", "note": "じゃありません turns it around." },
+        { "text": "これ は {本|ほん} じゃ ありません。お{菓子|かし} です。", "translation": "This is not a book. It's sweets.", "note": "First what it isn't, then what it is. The second sentence doesn't need これは again." }
+      ],
+      "mistakes": [
+        { "en": "What is that? (A tower far away.)", "wrong": "それ は {何|なん} です か。", "right": "あれ は {何|なん} です か。", "why": "それ is for things near the other person. A tower far from both of you is あれ." },
+        {
+          "en": "What is that? (Your friend is holding it.)",
+          "wrong": "{何|なん} は それ です か。",
+          "right": "それ は {何|なん} です か。",
+          "why": "English starts with \"what\". Japanese starts with the thing you ask about, and 何 stands where the answer will stand."
+        }
+      ],
+      "dialogue": {
+        "scene": "Yumi and Kenta are out for a walk. Kenta is holding a small box.",
+        "lines": [
+          { "who": "Yumi", "text": "{健太|けんた} さん、それ は {何|なん} です か。", "translation": "Kenta, what is that?" },
+          { "who": "Kenta", "text": "これ は お{菓子|かし} です。どうぞ。", "translation": "These are sweets. Have some." },
+          { "who": "Yumi", "text": "ありがとう ございます。あれ は お{寺|てら} です か。", "translation": "Thank you. Is that a temple over there?" },
+          { "who": "Kenta", "text": "いいえ、お{寺|てら} じゃ ありません。あれ は {駅|えき} です。", "translation": "No, it's not a temple. That's the station." },
+          { "who": "Yumi", "text": "そう です か。", "translation": "Oh, I see." }
+        ],
+        "check": {
+          "q": "Yumi calls the sweets それ, but Kenta calls them これ. Why?",
+          "options": ["Kenta is more polite", "Yumi doesn't know what they are", "Kenta is the one holding them"],
+          "answer": 2,
+          "why": "The sweets are near Kenta. For Kenta they are これ, and for Yumi they are それ."
+        }
+      },
+      "test": [
+        { "q": "You and a friend look at a mountain far away. How do you ask what it is?", "options": ["これは何ですか", "あれは何ですか", "それは何ですか"], "answer": 1, "why": "The mountain is far from both of you, so it is あれ." },
+        { "q": "You are holding an umbrella. A friend asks それは何ですか. How do you begin your answer?", "options": ["それは", "あれは", "何は", "これは"], "answer": 3, "why": "It is near you, so in your mouth それ becomes これ: これは傘です." }
+      ],
+      "culture": "Many people in Japan bring back a box of sweets from a trip for colleagues or friends. These gifts are called お土産 (omiyage), and stations often have shops that sell them."
+    },
+    {
+      "slug": "where-are-you-from",
+      "title": "Where are you from? Me too!",
+      "goal": "Say where you are from and that the same is true for you.",
+      "description": "Say your nationality in Japanese with 人, ask which country someone is from, and learn how the small word も says \"also\" and takes the place of は.",
+      "intro": "\"Where are you from?\" is one of the first things people ask you in Japan. The answer is easy: the name of your country and one more word. You also learn も, the small word for \"me too\".",
+      "sentence": {
+        "text": "{私|わたし} も {学生|がくせい} です。",
+        "translation": "I'm a student too.",
+        "parts": [
+          { "t": "{私|わたし}", "means": "I" },
+          { "t": "も", "means": "also, too", "note": "It takes the place of は.", "grammar": true },
+          { "t": "{学生|がくせい}", "means": "student" },
+          { "t": "です", "means": "am" }
+        ]
+      },
+      "words": ["kuni", "chuugoku", "kankoku", "amerika", "jin", "gaikokujin", "sou-desu", "chigaimasu"],
+      "grammar": {
+        "title": "も: also, too",
+        "body": [
+          "When the same is true for one more person or thing, use も. Somebody says 学生です, and you are a student as well: 私も学生です, \"I'm a student too\".",
+          "も stands exactly where は would stand, and は goes away. So it is 私も, never 私はも.",
+          "To say where somebody belongs, put 人 after the name of a country. In this use it is said jin: 中国人 is \"Chinese person\". For \"I'm from America\" you can also say アメリカから来ました, \"I came from America\". Learn it as one phrase for now."
+        ],
+        "pattern": "A は B です。 C も B です。 = A is B. C is B too.",
+        "table": {
+          "head": ["Country", "Person", "\"… too\""],
+          "rows": [
+            ["{日本|にほん}", "{日本人|にほんじん}", "{私|わたし} も {日本人|にほんじん} です"],
+            ["{中国|ちゅうごく}", "{中国人|ちゅうごくじん}", "{私|わたし} も {中国人|ちゅうごくじん} です"],
+            ["{韓国|かんこく}", "{韓国人|かんこくじん}", "{私|わたし} も {韓国人|かんこくじん} です"],
+            ["{アメリカ|あめりか}", "{アメリカ人|あめりかじん}", "{私|わたし} も {アメリカ人|あめりかじん} です"]
+          ]
+        },
+        "examples": [
+          { "text": "{私|わたし} は {韓国人|かんこくじん} です。", "translation": "I'm Korean." },
+          { "text": "{由美|ゆみ} さん も {学生|がくせい} です か。", "translation": "Is Yumi a student too?" },
+          { "text": "これ も お{菓子|かし} です。", "translation": "These are sweets too." }
+        ],
+        "tip": "も pushes は out of its seat. There is room for only one of them.",
+        "check": { "q": "Yumi says 会社員です. You are an office worker as well. What do you say?", "options": ["私は会社員です", "私も会社員です", "私はも会社員です"], "answer": 1, "why": "The same is true for you, so も takes the place of は." }
+      },
+      "fill": [
+        {
+          "text": "{健太|けんた} さん は {先生|せんせい} です。 {由美|ゆみ} さん __ {先生|せんせい} です。",
+          "translation": "Kenta is a teacher. Yumi is a teacher too.",
+          "options": ["は", "か", "も"],
+          "answer": 2,
+          "why": "The same is true for a second person, so it is も."
+        },
+        { "text": "{私|わたし} は {中国|ちゅうごく}__ です。", "translation": "I'm Chinese.", "options": ["{国|くに}", "{人|じん}", "も"], "answer": 1, "why": "Country + 人 is a person from there. Here 人 is said jin." },
+        {
+          "text": "お{国|くに} は __ です か。",
+          "translation": "What country are you from?",
+          "options": ["どちら", "これ", "はい"],
+          "answer": 0,
+          "why": "どちら is a polite word for \"where\" or \"which\". お国はどちらですか is a polite way to ask."
+        }
+      ],
+      "build": [
+        { "en": "I am American too.", "tiles": ["{私|わたし}", "も", "{アメリカ人|あめりかじん}", "です。"] },
+        { "en": "Is that a temple too?", "tiles": ["あれ", "も", "お{寺|てら}", "です か。"] },
+        { "en": "No, I'm not Japanese. I'm a foreigner.", "tiles": ["いいえ、", "{日本人|にほんじん}", "じゃ", "ありません。", "{外国人|がいこくじん}", "です。"] }
+      ],
+      "grow": [
+        { "text": "{韓国人|かんこくじん} です。", "translation": "I'm Korean.", "note": "Country + 人 + です." },
+        { "text": "{私|わたし} も {韓国人|かんこくじん} です。", "translation": "I'm Korean too.", "note": "も: the same is true for me." },
+        { "text": "そう です か。 {私|わたし} も {韓国人|かんこくじん} です。", "translation": "Really? I'm Korean too.", "note": "そうですか shows that you heard the news." },
+        { "text": "そう です か。 {私|わたし} も {韓国人|かんこくじん} です。よろしく お{願|ねが}いします。", "translation": "Really? I'm Korean too. Nice to meet you.", "note": "And this closes a first meeting." }
+      ],
+      "mistakes": [
+        { "en": "I am a teacher too.", "wrong": "{私|わたし} は も {先生|せんせい} です。", "right": "{私|わたし} も {先生|せんせい} です。", "why": "も and は don't stand together here. も takes the seat of は." },
+        { "en": "I am American.", "wrong": "{私|わたし} は {アメリカ|あめりか} です。", "right": "{私|わたし} は {アメリカ人|あめりかじん} です。", "why": "Without 人 you say that you are the country itself." }
+      ],
+      "dialogue": {
+        "scene": "Naoki sits down next to Minji at a language exchange evening. Everyone wears a name tag.",
+        "lines": [
+          { "who": "Naoki", "text": "こんばん は。{日本人|にほんじん} です か。", "translation": "Good evening. Are you Japanese?" },
+          { "who": "Minji", "text": "いいえ、{違|ちが}います。{韓国人|かんこくじん} です。", "translation": "No, I'm not. I'm Korean." },
+          { "who": "Naoki", "text": "あ、すみません。{留学生|りゅうがくせい} です か。", "translation": "Oh, sorry. Are you an international student?" },
+          { "who": "Minji", "text": "はい、そう です。{直樹|なおき} さん も {学生|がくせい} です か。", "translation": "Yes, that's right. Are you a student too, Naoki?" },
+          { "who": "Naoki", "text": "いいえ、{会社員|かいしゃいん} です。", "translation": "No, I'm an office worker." }
+        ],
+        "check": { "q": "Who is a student?", "options": ["Both of them", "Only Minji", "Only Naoki"], "answer": 1, "why": "Minji answers そうです to the question about being an international student. Naoki says 会社員です." }
+      },
+      "story": {
+        "title": "At the party",
+        "lines": [
+          { "text": "こんばん は。はじめまして。", "translation": "Good evening. Nice to meet you." },
+          { "text": "{私|わたし} は {アンナ|あんな} です。", "translation": "I'm Anna." },
+          { "text": "{アメリカ人|あめりかじん} です。{留学生|りゅうがくせい} です。", "translation": "I'm American. I'm an international student." },
+          { "text": "{由美|ゆみ} さん は {日本人|にほんじん} です。{由美|ゆみ} さん も {学生|がくせい} です。", "translation": "Yumi is Japanese. Yumi is a student too." },
+          { "text": "{健太|けんた} さん は {学生|がくせい} じゃ ありません。{医者|いしゃ} です。", "translation": "Kenta is not a student. Kenta is a doctor." },
+          { "text": "あれ は {何|なん} です か。お{菓子|かし} です か。", "translation": "What is that over there? Is it sweets?" },
+          { "text": "はい、そう です。どうぞ。", "translation": "Yes, that's right. Help yourself." }
+        ],
+        "check": { "q": "What is true?", "options": ["Kenta and Yumi are both students", "Anna and Yumi are both students", "Anna is a doctor"], "answer": 1, "why": "Anna is a 留学生, and of Yumi the text says 由美さんも学生です." }
+      },
+      "test": [
+        {
+          "q": "Someone asks 中国人ですか. You are from Korea. What do you say?",
+          "options": ["はい、そうです", "いいえ、違います。韓国人です", "私も中国人です", "お国はどちらですか"],
+          "answer": 1,
+          "why": "違います tells them politely that the guess is wrong. Then you say what is right."
+        },
+        { "q": "これは本です。それ__本です。 You want to say \"That is a book too\". What goes in the gap?", "options": ["か", "は", "も"], "answer": 2, "why": "The same is true for a second thing, so も takes the place of は." }
+      ],
+      "culture": "外国人 is the neutral word for people from other countries. You may also hear 外人 (gaijin). It is shorter, and some people find it rude, so 外国人 is the safer choice."
+    }
+  ]
+}

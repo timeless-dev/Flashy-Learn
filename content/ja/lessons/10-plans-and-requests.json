@@ -1,0 +1,655 @@
+{
+  "slug": "plans-and-requests",
+  "title": "Make plans and ask for things",
+  "goal": "Invite people, ask politely and say what you are doing.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "shall-we",
+      "title": "Shall we go? Invite someone",
+      "goal": "Invite someone, agree on a plan and turn an invitation down softly.",
+      "description": "Learn to invite people in Japanese with ませんか, say let's with ましょう, ask shall we with ましょうか, and say no kindly with それはちょっと.",
+      "intro": "You know how to say what you do and what you want. Now you bring somebody else along. Three endings do the work: one invites, one says \"let's\", and one asks \"shall we?\". You also learn how to say no without saying no.",
+      "sentence": {
+        "text": "{今度|こんど} {一緒|いっしょ} に {映画館|えいがかん} へ {行|い}きません か。",
+        "translation": "Would you like to go to the movies together sometime?",
+        "parts": [
+          { "t": "{今度|こんど}", "means": "sometime soon", "note": "It can also mean next time or this time." },
+          { "t": "{一緒|いっしょ} に", "means": "together" },
+          { "t": "{映画館|えいがかん}", "means": "movie theater" },
+          { "t": "へ", "means": "to" },
+          { "t": "{行|い}きません", "means": "won't go", "note": "行きます in its negative form. In an invitation it isn't negative at all.", "grammar": true },
+          { "t": "か", "means": "question", "note": "ません + か asks what the other person would like.", "grammar": true }
+        ]
+      },
+      "words": ["eigakan", "kondo", "shokuji", "asobu", "yotei", "ii-desu-ne", "mochiron", "sore-wa-chotto"],
+      "grammar": {
+        "title": "ませんか, ましょう and ましょうか",
+        "body": [
+          "To invite someone, ask with ませんか: 行きませんか. Word for word it is \"won't you go?\", but it means \"would you like to go?\". The other person is free to say no.",
+          "ましょう means \"let's\". Use it when everybody already agrees, or to accept an invitation: はい、行きましょう.",
+          "ましょうか is \"shall we?\". It is clear that you will do something together, and you ask about the details: 何時に会いましょうか, \"What time shall we meet?\""
+        ],
+        "pattern": "ます → ませんか (would you like to?) / ましょう (let's) / ましょうか (shall we?)",
+        "table": {
+          "head": ["ます form", "Would you like to?", "Let's", "Shall we?"],
+          "rows": [
+            ["{行|い}きます", "{行|い}きません か", "{行|い}きましょう", "{行|い}きましょう か"],
+            ["{会|あ}います", "{会|あ}いません か", "{会|あ}いましょう", "{会|あ}いましょう か"],
+            ["{遊|あそ}びます", "{遊|あそ}びません か", "{遊|あそ}びましょう", "{遊|あそ}びましょう か"],
+            ["{食|た}べます", "{食|た}べません か", "{食|た}べましょう", "{食|た}べましょう か"],
+            ["{見|み}ます", "{見|み}ません か", "{見|み}ましょう", "{見|み}ましょう か"],
+            ["します", "しません か", "しましょう", "しましょう か"],
+            ["{来|き}ます", "{来|き}ません か", "{来|き}ましょう", "{来|き}ましょう か"]
+          ]
+        },
+        "examples": [
+          { "text": "{日曜日|にちようび} に {公園|こうえん} で {遊|あそ}びません か。", "translation": "Would you like to hang out in the park on Sunday?" },
+          { "text": "{今度|こんど} {食事|しょくじ} を しましょう。", "translation": "Let's have a meal together sometime." },
+          { "text": "どこ で {会|あ}いましょう か。", "translation": "Where shall we meet?" }
+        ],
+        "tip": "ませんか holds the door open. ましょう walks through it together.",
+        "check": {
+          "q": "You have no idea if Yumi has time or wants to come. How do you invite them?",
+          "options": ["行きましょう", "行きませんか", "行きません"],
+          "answer": 1,
+          "why": "ませんか leaves the choice to the other person. 行きましょう takes the yes for granted, and 行きません only says \"I'm not going\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "{土曜日|どようび} に {一緒|いっしょ} に {遊|あそ}び__。",
+          "translation": "Would you like to hang out together on Saturday?",
+          "options": ["ません か", "ました か", "ます"],
+          "answer": 0,
+          "why": "An invitation takes ませんか. 遊びましたか asks about the past: \"Did you hang out?\""
+        },
+        { "text": "はい、 {行|い}き__。", "translation": "Yes, let's go.", "options": ["たい です か", "ません", "ましょう"], "answer": 2, "why": "You accept the plan, so you say \"let's\" with ましょう." },
+        {
+          "text": "{明日|あした} {何時|なんじ} に {会|あ}いましょう __。",
+          "translation": "What time shall we meet tomorrow?",
+          "options": ["は", "か", "も"],
+          "answer": 1,
+          "why": "\"Shall we?\" is a question, so か closes the sentence: ましょうか."
+        }
+      ],
+      "build": [
+        {
+          "en": "Would you like to have a meal together sometime?",
+          "tiles": ["{今度|こんど} {一緒|いっしょ} に", "{食事|しょくじ}", "を", "しません", "か。"],
+          "also": [["{食事|しょくじ}", "を", "{今度|こんど} {一緒|いっしょ} に", "しません", "か。"]]
+        },
+        {
+          "en": "What time shall we meet tomorrow?",
+          "tiles": ["{明日|あした}", "{何時|なんじ}", "に", "{会|あ}いましょう", "か。"],
+          "also": [["{何時|なんじ}", "に", "{明日|あした}", "{会|あ}いましょう", "か。"]]
+        },
+        { "en": "That sounds good. Let's go by train.", "tiles": ["いい です ね。", "{電車|でんしゃ}", "で", "{行|い}きましょう。"] }
+      ],
+      "grow": [
+        { "text": "{遊|あそ}びません か。", "translation": "Would you like to hang out?", "note": "The invitation alone is a full sentence." },
+        { "text": "{一緒|いっしょ} に {遊|あそ}びません か。", "translation": "Would you like to hang out together?", "note": "一緒に makes it warmer: you and me." },
+        { "text": "{公園|こうえん} で {一緒|いっしょ} に {遊|あそ}びません か。", "translation": "Would you like to hang out together in the park?", "note": "The place takes で, because you do something there." },
+        { "text": "{日曜日|にちようび} に {公園|こうえん} で {一緒|いっしょ} に {遊|あそ}びません か。", "translation": "Would you like to hang out together in the park on Sunday?", "note": "The time comes first and takes に." }
+      ],
+      "mistakes": [
+        {
+          "en": "Would you like some coffee?",
+          "wrong": "コーヒー を {飲|の}みたい です か。",
+          "right": "コーヒー を {飲|の}みません か。",
+          "why": "たいですか asks straight out what somebody wishes for, and that can sound blunt. Offer and invite with ませんか."
+        },
+        {
+          "en": "I'm afraid Saturday is no good.",
+          "wrong": "いいえ、 {行|い}きません。",
+          "right": "すみません、 {土曜日|どようび} は ちょっと…。",
+          "why": "いいえ、行きません is correct grammar, but as an answer to an invitation it is a door slammed shut. Name the problem, add ちょっと and let the sentence fade out."
+        }
+      ],
+      "dialogue": {
+        "scene": "Kenta and Misaki leave the office at the same time.",
+        "lines": [
+          { "who": "Kenta", "text": "{美咲|みさき} さん、 {今度|こんど} {一緒|いっしょ} に {食事|しょくじ} を しません か。", "translation": "Misaki, would you like to have a meal together sometime?" },
+          { "who": "Misaki", "text": "いい です ね。 いつ が いい です か。", "translation": "That sounds good. When would be good?" },
+          { "who": "Kenta", "text": "{土曜日|どようび} は どう です か。", "translation": "How about Saturday?" },
+          { "who": "Misaki", "text": "{土曜日|どようび} は ちょっと…。 {予定|よてい} が あります。", "translation": "Saturday isn't good, I'm afraid. I have plans." },
+          { "who": "Kenta", "text": "じゃあ、 {日曜日|にちようび} は どう です か。", "translation": "Then how about Sunday?" },
+          { "who": "Misaki", "text": "{日曜日|にちようび} は {暇|ひま} です。 すし を {食|た}べません か。", "translation": "I'm free on Sunday. Would you like to have sushi?" },
+          { "who": "Kenta", "text": "もちろん です。 {12時|じゅうにじ} に {駅|えき} で {会|あ}いましょう。", "translation": "Of course. Let's meet at the station at twelve." }
+        ],
+        "check": {
+          "q": "Misaki says 土曜日はちょっと…. What does it tell Kenta?",
+          "options": ["Saturday doesn't work", "The restaurant is a bit expensive", "Misaki needs time to think"],
+          "answer": 0,
+          "why": "土曜日はちょっと is a soft no, just like それはちょっと. The rest, \"is difficult\", stays unsaid. Then Misaki gives the reason: 予定があります."
+        }
+      },
+      "test": [
+        {
+          "q": "A colleague invites you to karaoke tonight, and you don't want to go. What is a soft way to say so?",
+          "options": ["もちろん", "いいですね", "それはちょっと…", "行きましょう"],
+          "answer": 2,
+          "why": "それはちょっと… turns something down without a hard no. The other three all say yes."
+        },
+        {
+          "q": "Everyone has agreed on sushi and the plates are on the table. You say \"Let's eat!\"",
+          "options": ["食べませんか", "食べましょう", "食べました"],
+          "answer": 1,
+          "why": "The decision is made, so it is ましょう. 食べませんか would ask if anyone would like to eat at all."
+        }
+      ],
+      "culture": "When people in Japan turn down an invitation, they often leave the sentence unfinished: 土曜日はちょっと…. The missing word is something like \"difficult\", and everybody hears it. If you would like to go another time, say so or suggest a day. Otherwise the other person may not ask again."
+    },
+    {
+      "slug": "go-to-do",
+      "title": "Go somewhere to do something",
+      "goal": "Say what you are going, coming or returning somewhere to do.",
+      "description": "Learn to say why you go somewhere in Japanese: 借りに行きます, 食べに来ます, 花見に行きます. One small に after the verb stem gives the purpose.",
+      "intro": "You go to the library to borrow a book. You go to the airport to pick somebody up. English uses \"to\" both for the place and for the reason. In Japanese the reason gets its own little pattern, and you already know all the pieces.",
+      "sentence": {
+        "text": "{図書館|としょかん} へ {本|ほん} を {借|か}り に {行|い}きます。",
+        "translation": "I'm going to the library to borrow a book.",
+        "parts": [
+          { "t": "{図書館|としょかん}", "means": "library" },
+          { "t": "へ", "means": "to", "note": "It marks the place you are going to." },
+          { "t": "{本|ほん}", "means": "book" },
+          { "t": "を", "means": "marks what you borrow" },
+          { "t": "{借|か}り", "means": "borrow", "note": "借ります without ます.", "grammar": true },
+          { "t": "に", "means": "in order to", "note": "Here it marks the reason for the trip.", "grammar": true },
+          { "t": "{行|い}きます", "means": "go" }
+        ]
+      },
+      "words": ["kariru", "mukaeru", "hanami", "kaesu", "bijutsukan", "hirugohan", "kuukou", "kaigan"],
+      "grammar": {
+        "title": "Stem + に + 行きます",
+        "body": [
+          "Take the ます form, cut off ます and add に: 借ります becomes 借りに. After it comes a verb of movement: 行きます, 来ます or 帰ります.",
+          "The place takes へ or に as always. It can stand before the reason or after it: 図書館へ本を借りに行きます and 本を借りに図書館へ行きます are both fine.",
+          "Some nouns are already something you do: 花見, 買い物, 散歩, 食事. They need no verb. Put に straight after them: 花見に行きます.",
+          "Only the last verb changes for time. 借りに行きました is \"I went to borrow\"."
+        ],
+        "pattern": "Place へ + ます form without ます + に + 行きます / 来ます / 帰ります",
+        "table": {
+          "head": ["What you do", "The reason", "With the trip"],
+          "rows": [
+            ["{借|か}ります", "{借|か}り に", "{借|か}り に {行|い}きます"],
+            ["{返|かえ}します", "{返|かえ}し に", "{返|かえ}し に {行|い}きます"],
+            ["{迎|むか}えます", "{迎|むか}え に", "{迎|むか}え に {来|き}ます"],
+            ["{食|た}べます", "{食|た}べ に", "{食|た}べ に {帰|かえ}ります"],
+            ["{泳|およ}ぎます", "{泳|およ}ぎ に", "{泳|およ}ぎ に {行|い}きます"],
+            ["テニス を します", "テニス を し に", "テニス を し に {行|い}きます"],
+            ["{花見|はなみ} (noun)", "{花見|はなみ} に", "{花見|はなみ} に {行|い}きます"],
+            ["{買|か}い{物|もの} (noun)", "{買|か}い{物|もの} に", "{買|か}い{物|もの} に {行|い}きます"]
+          ]
+        },
+        "examples": [
+          { "text": "{空港|くうこう} へ {母|はは} を {迎|むか}え に {行|い}きます。", "translation": "I'm going to the airport to pick up my mother." },
+          { "text": "{昨日|きのう} {友達|ともだち} が {遊|あそ}び に {来|き}ました。", "translation": "A friend came over yesterday." },
+          { "text": "{春|はる} に {友達|ともだち} と {花見|はなみ} に {行|い}きます。", "translation": "In spring I go to see the cherry blossoms with friends." }
+        ],
+        "tip": "Cut off ます, glue on に, and go.",
+        "check": {
+          "q": "How do you say \"I'm going to eat lunch\" when you are on your way out?",
+          "options": ["昼ご飯を食べますに行きます", "昼ご飯を食べに行きます", "昼ご飯に食べを行きます"],
+          "answer": 1,
+          "why": "食べます loses its ます and takes に: 食べに. Lunch is still what you eat, so it keeps を."
+        }
+      },
+      "fill": [
+        { "text": "{図書館|としょかん} へ {本|ほん} を {返|かえ}し __ {行|い}きます。", "translation": "I'm going to the library to return a book.", "options": ["を", "へ", "に"], "answer": 2, "why": "The reason for the trip takes に: 返しに行きます." },
+        {
+          "text": "{美術館|びじゅつかん} __ {絵|え} を {見|み} に {行|い}きます。",
+          "translation": "I'm going to the art museum to see the pictures.",
+          "options": ["へ", "を", "が"],
+          "answer": 0,
+          "why": "The museum is where you are going, so it takes へ. を is already busy with 絵."
+        },
+        {
+          "text": "{海岸|かいがん} へ __ に {行|い}きました。",
+          "translation": "We went to the coast to swim.",
+          "options": ["{泳|およ}ぎます", "{泳|およ}ぎました", "{泳|およ}ぎ"],
+          "answer": 2,
+          "why": "Before に there is no ます and no ました. The past is only in 行きました."
+        }
+      ],
+      "build": [
+        {
+          "en": "I'm going to the convenience store to buy bread.",
+          "tiles": ["コンビニ へ", "パン", "を", "{買|か}い に", "{行|い}きます。"],
+          "also": [["パン", "を", "コンビニ へ", "{買|か}い に", "{行|い}きます。"], ["パン", "を", "{買|か}い に", "コンビニ へ", "{行|い}きます。"]]
+        },
+        {
+          "en": "Would you like to go and see a movie on Sunday?",
+          "tiles": ["{日曜日|にちようび} に", "{映画|えいが} を", "{見|み} に", "{行|い}きません か。"],
+          "also": [["{映画|えいが} を", "{日曜日|にちようび} に", "{見|み} に", "{行|い}きません か。"], ["{映画|えいが} を", "{見|み} に", "{日曜日|にちようび} に", "{行|い}きません か。"]]
+        },
+        {
+          "en": "A friend came over yesterday.",
+          "tiles": ["{昨日|きのう}", "{友達|ともだち} が", "{遊|あそ}び", "に", "{来|き}ました。"],
+          "also": [["{友達|ともだち} が", "{昨日|きのう}", "{遊|あそ}び", "に", "{来|き}ました。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{空港|くうこう} へ {行|い}きます。", "translation": "I'm going to the airport.", "note": "A place and a movement." },
+        { "text": "{空港|くうこう} へ {迎|むか}え に {行|い}きます。", "translation": "I'm going to the airport to pick someone up.", "note": "The reason goes between the place and 行きます." },
+        { "text": "{空港|くうこう} へ {父|ちち} を {迎|むか}え に {行|い}きます。", "translation": "I'm going to the airport to pick up my father.", "note": "The person you pick up takes を and stands before 迎え." },
+        { "text": "{明日|あした} {空港|くうこう} へ {父|ちち} を {迎|むか}え に {行|い}きます。", "translation": "Tomorrow I'm going to the airport to pick up my father.", "note": "The time comes first, as usual." }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm going to buy milk.",
+          "wrong": "{牛乳|ぎゅうにゅう} を {買|か}う に {行|い}きます。",
+          "right": "{牛乳|ぎゅうにゅう} を {買|か}い に {行|い}きます。",
+          "why": "The form on the word card, 買う, doesn't work here. Start from 買います and cut off ます."
+        },
+        {
+          "en": "I went to the art museum to see the pictures.",
+          "wrong": "{美術館|びじゅつかん} で {絵|え} を {見|み} に {行|い}きました。",
+          "right": "{美術館|びじゅつかん} へ {絵|え} を {見|み} に {行|い}きました。",
+          "why": "You think of the museum as the place where you look, but the main verb is 行きました. The place you go to takes へ or に."
+        }
+      ],
+      "dialogue": {
+        "scene": "Early in the morning, Sakura meets Mark at the station.",
+        "lines": [
+          { "who": "Sakura", "text": "おはよう ございます。 マーク さん、 どこ へ {行|い}きます か。", "translation": "Good morning. Where are you going, Mark?" },
+          { "who": "Mark", "text": "{空港|くうこう} へ {母|はは} を {迎|むか}え に {行|い}きます。", "translation": "I'm going to the airport to pick up my mother." },
+          { "who": "Sakura", "text": "いい です ね。 {旅行|りょこう} です か。", "translation": "How nice. Is it a trip?" },
+          { "who": "Mark", "text": "はい。 {母|はは} は {花見|はなみ} に {来|き}ます。", "translation": "Yes. My mother is coming to see the cherry blossoms." },
+          { "who": "Sakura", "text": "{何時|なんじ} の {飛行機|ひこうき} です か。", "translation": "What time is the plane?" },
+          { "who": "Mark", "text": "{午後|ごご} {3時|さんじ} です。", "translation": "At three in the afternoon." },
+          { "who": "Sakura", "text": "{3時|さんじ} です か。 {今|いま} {8時|はちじ} です。", "translation": "Three? It's eight now." },
+          { "who": "Mark", "text": "はい。 {空港|くうこう} の カレー を {食|た}べ に {行|い}きます。", "translation": "Yes. I'm going to eat the airport curry." }
+        ],
+        "check": {
+          "q": "Why is Mark on the way so early?",
+          "options": ["The plane lands at eight", "Mark wants to eat curry at the airport", "Mark has to buy flowers first"],
+          "answer": 1,
+          "why": "カレーを食べに行きます gives the real reason. The plane comes at three."
+        }
+      },
+      "test": [
+        {
+          "q": "You walk into the library with two books under your arm. Why are you there?",
+          "options": ["本を返しに来ました", "本を返すに来ました", "本を返しへ来ました"],
+          "answer": 0,
+          "why": "返します without ます is 返し, and the reason takes に. You are already there, so it is 来ました."
+        },
+        { "q": "散歩__行きます。 \"I'm going for a walk.\" What goes in the gap?", "options": ["を", "で", "が", "に"], "answer": 3, "why": "散歩 is a noun for something you do. It takes に directly, like 花見に行きます." }
+      ],
+      "culture": "花見 means \"looking at flowers\", and the flowers are cherry blossoms. Friends, families and whole offices sit down under the trees with food and drinks. The blossoms last only about a week or two, so the news shows a forecast of when they will open in each part of the country."
+    },
+    {
+      "slug": "please-do",
+      "title": "Please wait: the て-form",
+      "goal": "Make the て-form of any verb and ask people to do things.",
+      "description": "Learn the Japanese て-form for every kind of verb, with a table of all sound changes, and use it with ください to make polite requests like 待ってください.",
+      "intro": "This is the lesson that opens the most doors. The て-form is one form of the verb, and Japanese uses it for requests, for telling a story, for \"right now\" and for asking permission. Today you learn how to make it, and you put it to work with ください, \"please\".",
+      "sentence": {
+        "text": "ここ で {少|すこ}し {待|ま}って ください。",
+        "translation": "Please wait here for a moment.",
+        "parts": [
+          { "t": "ここ", "means": "here" },
+          { "t": "で", "means": "at", "note": "You do something here, namely wait." },
+          { "t": "{少|すこ}し", "means": "a little" },
+          { "t": "{待|ま}って", "means": "wait", "note": "The て-form of 待ちます: ち drops out and って takes its place.", "grammar": true },
+          { "t": "ください", "means": "please", "note": "The same word as in 水をください.", "grammar": true }
+        ]
+      },
+      "words": ["matsu", "hanasu", "isogu", "miseru", "tatsu", "suwaru", "iu", "mou-ichido-onegai-shimasu"],
+      "grammar": {
+        "title": "How to make the て-form",
+        "body": [
+          "Start from the ます form and look at the sound before ます. If it is an e sound, just swap ます for て: 見せます, 見せて. A few short verbs with an i sound do the same: 見て, 起きて, 借りて, 着て. So do します and 来ます: して, 来て.",
+          "All other verbs have an i sound before ます, and it changes. い, ち, り become って. み, に, び become んで. き becomes いて, ぎ becomes いで, and し becomes して.",
+          "One verb breaks the rule. 行きます has き, but its て-form is 行って.",
+          "Add ください and you have a polite request or instruction: 待ってください, \"please wait\"."
+        ],
+        "pattern": "て-form + ください = please do …",
+        "table": {
+          "head": ["On the card", "ます form", "て-form", "What happens"],
+          "rows": [
+            ["{待|ま}つ", "{待|ま}ちます", "{待|ま}って", "ち → って"],
+            ["{座|すわ}る", "{座|すわ}ります", "{座|すわ}って", "り → って"],
+            ["{言|い}う", "{言|い}います", "{言|い}って", "い → って"],
+            ["{飲|の}む", "{飲|の}みます", "{飲|の}んで", "み → んで"],
+            ["{遊|あそ}ぶ", "{遊|あそ}びます", "{遊|あそ}んで", "び → んで"],
+            ["{書|か}く", "{書|か}きます", "{書|か}いて", "き → いて"],
+            ["{急|いそ}ぐ", "{急|いそ}ぎます", "{急|いそ}いで", "ぎ → いで"],
+            ["{話|はな}す", "{話|はな}します", "{話|はな}して", "し → して"],
+            ["{見|み}せる", "{見|み}せます", "{見|み}せて", "ます → て"],
+            ["する", "します", "して", "ます → て"],
+            ["{来|く}る", "{来|き}ます", "{来|き}て", "ます → て"],
+            ["{行|い}く", "{行|い}きます", "{行|い}って", "the exception"]
+          ]
+        },
+        "examples": [
+          { "text": "{写真|しゃしん} を {見|み}せて ください。", "translation": "Please show me the photo." },
+          { "text": "ここ に {座|すわ}って ください。", "translation": "Please sit down here." },
+          { "text": "すみません、 もう {一度|いちど} {言|い}って ください。", "translation": "Sorry, please say that once more." }
+        ],
+        "tip": "Say it like a song until it sticks: いちり って, みにび んで, き いて, ぎ いで, し して. Students of Japanese all over the world do.",
+        "check": { "q": "What is the て-form of 飲みます?", "options": ["飲みて", "飲んで", "飲って"], "answer": 1, "why": "み before ます becomes んで: 飲んで. The same happens to に and び." }
+      },
+      "fill": [
+        { "text": "ここ に {名前|なまえ} を {書|か}__ ください。", "translation": "Please write your name here.", "options": ["いて", "きて", "って"], "answer": 0, "why": "き becomes いて: 書きます, 書いて." },
+        { "text": "すみません、 {急|いそ}__ ください。", "translation": "Excuse me, please hurry.", "options": ["いて", "んで", "いで"], "answer": 2, "why": "ぎ has two little lines, and the て-form keeps them: 急ぎます, 急いで." },
+        {
+          "text": "{明日|あした} {8時|はちじ} に ここ へ __ ください。",
+          "translation": "Please come here at eight tomorrow.",
+          "options": ["{来|き}って", "{来|き}て", "{来|き}ます"],
+          "answer": 1,
+          "why": "来ます is irregular, but its て-form is easy: swap ます for て."
+        }
+      ],
+      "build": [
+        { "en": "Please wait in front of the station.", "tiles": ["{駅|えき}", "の {前|まえ}", "で", "{待|ま}って", "ください。"] },
+        { "en": "Excuse me, please show me that bag.", "tiles": ["すみません、", "その かばん", "を", "{見|み}せて", "ください。"] },
+        {
+          "en": "Please write your name here.",
+          "tiles": ["ここ に", "{名前|なまえ}", "を", "{書|か}いて", "ください。"],
+          "also": [["{名前|なまえ}", "を", "ここ に", "{書|か}いて", "ください。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{待|ま}って ください。", "translation": "Please wait.", "note": "て-form plus ください: a full request." },
+        { "text": "{少|すこ}し {待|ま}って ください。", "translation": "Please wait a moment.", "note": "少し makes it sound lighter." },
+        { "text": "ここ で {少|すこ}し {待|ま}って ください。", "translation": "Please wait here for a moment.", "note": "The place takes で and comes first." },
+        { "text": "すみません、 ここ で {少|すこ}し {待|ま}って ください。", "translation": "Excuse me, please wait here for a moment.", "note": "すみません in front makes any request friendlier." }
+      ],
+      "mistakes": [
+        { "en": "Please go by taxi.", "wrong": "タクシー で {行|い}いて ください。", "right": "タクシー で {行|い}って ください。", "why": "行きます looks like 書きます, but it is the one exception. Its て-form is 行って." },
+        { "en": "Please wait for Yumi.", "wrong": "{由美|ゆみ} さん に {待|ま}って ください。", "right": "{由美|ゆみ} さん を {待|ま}って ください。", "why": "English waits \"for\" somebody. In Japanese the person you wait for takes を." }
+      ],
+      "dialogue": {
+        "scene": "Anna jumps into a taxi with a suitcase.",
+        "lines": [
+          { "who": "Driver", "text": "おはよう ございます。 どちら まで です か。", "translation": "Good morning. Where to?" },
+          { "who": "Anna", "text": "{空港|くうこう} まで です。 {急|いそ}いで ください。", "translation": "To the airport. Please hurry." },
+          { "who": "Driver", "text": "すみません、 もう {一度|いちど} お{願|ねが}いします。", "translation": "Sorry, once more, please." },
+          { "who": "Anna", "text": "{空港|くうこう} です。 {飛行機|ひこうき} は {10時|じゅうじ} です。", "translation": "The airport. My plane is at ten." },
+          { "who": "Driver", "text": "{10時|じゅうじ} です か。 はい、 {急|いそ}ぎましょう。", "translation": "At ten? All right, let's hurry." },
+          { "who": "Anna", "text": "あ、 {待|ま}って ください。", "translation": "Oh, please wait." },
+          { "who": "Driver", "text": "どう しました か。", "translation": "What's the matter?" },
+          { "who": "Anna", "text": "かばん が ありません。 {家|いえ} に あります。", "translation": "My bag isn't here. It's at home." }
+        ],
+        "check": {
+          "q": "Why does Anna say 待ってください?",
+          "options": ["The driver went the wrong way", "Anna's bag is still at home", "The plane leaves later than planned"],
+          "answer": 1,
+          "why": "Anna notices it at the last moment: かばんがありません. 家にあります."
+        }
+      },
+      "test": [
+        {
+          "q": "Somebody speaks fast and you missed it. What do you say?",
+          "options": ["急いでください", "見せてください", "もう一度お願いします"],
+          "answer": 2,
+          "why": "もう一度 is \"one more time\". The other two ask somebody to hurry and to show something."
+        },
+        { "q": "Which verb makes its て-form with んで, like 飲みます?", "options": ["急ぎます", "立ちます", "話します", "遊びます"], "answer": 3, "why": "み, に and び become んで: 遊びます, 遊んで. The others are 急いで, 立って and 話して." }
+      ],
+      "culture": "てください is polite, but it still tells somebody what to do. You hear it from staff, teachers and doctors. To offer something nice, like a seat or a cup of tea, a simple どうぞ is often enough. For a real favour there are softer phrases, and you will meet them later in the course."
+    },
+    {
+      "slug": "and-then",
+      "title": "I get up, wash and leave: link actions",
+      "goal": "Tell what you do step by step, in one sentence.",
+      "description": "Learn to link actions in Japanese with the て-form, say after doing something with てから, and describe your morning from getting up to going out.",
+      "intro": "Short sentences one after the other sound like a list. With the て-form you can join them: get up, eat, go out. You also learn てから, which makes clear that one thing is finished before the next one starts.",
+      "sentence": {
+        "text": "{起|お}きて、 {朝|あさ}ご{飯|はん} を {食|た}べて、 {出|で}かけます。",
+        "translation": "I get up, eat breakfast and go out.",
+        "parts": [
+          { "t": "{起|お}きて", "means": "get up and", "note": "て-form of 起きます.", "grammar": true },
+          { "t": "{朝|あさ}ご{飯|はん}", "means": "breakfast" },
+          { "t": "を", "means": "marks what you eat" },
+          { "t": "{食|た}べて", "means": "eat and", "note": "て-form of 食べます. The て does the work of \"and\".", "grammar": true },
+          { "t": "{出|で}かけます", "means": "go out", "note": "Only the last verb has ます." }
+        ]
+      },
+      "words": ["asagohan", "dekakeru", "migaku", "hairu", "wa", "ofuro", "deru", "sorekara"],
+      "grammar": {
+        "title": "て, て … and てから",
+        "body": [
+          "To say several things you do one after another, put each verb into the て-form. Only the last one gets ます: 起きて、食べて、出かけます.",
+          "The て-form has no time of its own. The last verb decides for the whole sentence: with 出かけます it is what you do or will do, with 出かけました it all happened in the past.",
+          "When the order matters, add から: 食べてから is \"after eating\". The first action is finished, then comes the second.",
+          "それから starts a new sentence and means \"after that\"."
+        ],
+        "pattern": "A て、 B て、 C ます (A, B and then C) · A てから、 B ます (after A, B)",
+        "table": {
+          "head": ["ます form", "… and then", "after …"],
+          "rows": [
+            ["{磨|みが}きます", "{磨|みが}いて", "{磨|みが}いて から"],
+            ["{入|はい}ります", "{入|はい}って", "{入|はい}って から"],
+            ["{飲|の}みます", "{飲|の}んで", "{飲|の}んで から"],
+            ["{話|はな}します", "{話|はな}して", "{話|はな}して から"],
+            ["{出|で}ます", "{出|で}て", "{出|で}て から"],
+            ["{起|お}きます", "{起|お}きて", "{起|お}きて から"],
+            ["{掃除|そうじ} します", "{掃除|そうじ} して", "{掃除|そうじ} して から"],
+            ["{来|き}ます", "{来|き}て", "{来|き}て から"]
+          ]
+        },
+        "examples": [
+          { "text": "お{風呂|ふろ} に {入|はい}って、 {寝|ね}ます。", "translation": "I take a bath and go to bed." },
+          { "text": "{朝|あさ}ご{飯|はん} を {食|た}べて から、 {歯|は} を {磨|みが}きます。", "translation": "After eating breakfast, I brush my teeth." },
+          { "text": "{駅|えき} で {友達|ともだち} に {会|あ}って、 {一緒|いっしょ} に {買|か}い{物|もの} を しました。", "translation": "I met a friend at the station and we went shopping together." }
+        ],
+        "tip": "Think of a train. The て-forms are the cars, and the last verb is the engine: it alone shows the time.",
+        "check": { "q": "How do you say \"I went home and slept\"?", "options": ["帰って、寝ます", "帰りました寝ました", "帰って、寝ました"], "answer": 2, "why": "The first verb is in the て-form. The past is shown once, at the very end: 寝ました." }
+      },
+      "fill": [
+        { "text": "お{風呂|ふろ} に __、 {寝|ね}ます。", "translation": "I take a bath and go to bed.", "options": ["{入|はい}りて", "{入|はい}って", "{入|はい}んで"], "answer": 1, "why": "り becomes って: 入ります, 入って." },
+        {
+          "text": "{仕事|しごと} が {終|お}わって __、 パーティー に {行|い}きます。",
+          "translation": "After work is over, I'm going to a party.",
+          "options": ["から", "まで", "に"],
+          "answer": 0,
+          "why": "て-form plus から means \"after\". まで would be \"until\", and it doesn't go with the て-form."
+        },
+        {
+          "text": "{昨日|きのう} {家|いえ} を {出|で}て、 {本|ほん} を __。",
+          "translation": "Yesterday I left the house and bought a book.",
+          "options": ["{買|か}います", "{買|か}って", "{買|か}いました"],
+          "answer": 2,
+          "why": "昨日 is past, and the last verb has to say so. The place you leave takes を: 家を出ます."
+        }
+      ],
+      "build": [
+        { "en": "I drink coffee and go out.", "tiles": ["コーヒー", "を", "{飲|の}んで、", "{出|で}かけます。"] },
+        {
+          "en": "After taking a bath, I read a book.",
+          "tiles": ["お{風呂|ふろ} に", "{入|はい}って", "から、", "{本|ほん} を", "{読|よ}みます。"],
+          "also": [["{本|ほん} を", "お{風呂|ふろ} に", "{入|はい}って", "から、", "{読|よ}みます。"]]
+        },
+        { "en": "I met a friend and watched a movie.", "tiles": ["{友達|ともだち}", "に", "{会|あ}って、", "{映画|えいが} を", "{見|み}ました。"] }
+      ],
+      "grow": [
+        { "text": "{出|で}かけます。", "translation": "I go out.", "note": "The last step of the morning, and the end of every sentence below." },
+        { "text": "{朝|あさ}ご{飯|はん} を {食|た}べて、 {出|で}かけます。", "translation": "I eat breakfast and go out.", "note": "What comes before goes in front, in the て-form." },
+        { "text": "{起|お}きて、 {朝|あさ}ご{飯|はん} を {食|た}べて、 {出|で}かけます。", "translation": "I get up, eat breakfast and go out.", "note": "You can add another step in the same way." },
+        { "text": "{7時|しちじ} に {起|お}きて、 {朝|あさ}ご{飯|はん} を {食|た}べて、 {出|で}かけます。", "translation": "I get up at seven, eat breakfast and go out.", "note": "Each verb can have its own time, place or object." }
+      ],
+      "mistakes": [
+        {
+          "en": "I ate breakfast and went out.",
+          "wrong": "{朝|あさ}ご{飯|はん} を {食|た}べました と {出|で}かけました。",
+          "right": "{朝|あさ}ご{飯|はん} を {食|た}べて、 {出|で}かけました。",
+          "why": "と joins things: パンと卵. It doesn't join one action to the next. For that, use the て-form."
+        },
+        { "en": "I take a bath.", "wrong": "お{風呂|ふろ} を {入|はい}ります。", "right": "お{風呂|ふろ} に {入|はい}ります。", "why": "In Japanese you don't \"take\" a bath, you go into it. So お風呂 takes に." }
+      ],
+      "dialogue": {
+        "scene": "Minji wants to know how Naoki manages the mornings.",
+        "lines": [
+          { "who": "Minji", "text": "{直樹|なおき} さん、 {毎朝|まいあさ} {何時|なんじ} に {起|お}きます か。", "translation": "Naoki, what time do you get up every morning?" },
+          { "who": "Naoki", "text": "{8時|はちじ} に {起|お}きて、 {8時10分|はちじじゅっぷん} に {家|いえ} を {出|で}ます。", "translation": "I get up at eight and leave the house at ten past eight." },
+          { "who": "Minji", "text": "{10分|じゅっぷん} です か。 {朝|あさ}ご{飯|はん} は いつ {食|た}べます か。", "translation": "Ten minutes? When do you eat breakfast?" },
+          { "who": "Naoki", "text": "{会社|かいしゃ} へ {行|い}って から、 {食|た}べます。", "translation": "I eat it after I get to the office." },
+          { "who": "Minji", "text": "いつ {歯|は} を {磨|みが}きます か。", "translation": "When do you brush your teeth?" },
+          { "who": "Naoki", "text": "{朝|あさ}ご{飯|はん} を {食|た}べて から、 {磨|みが}きます。", "translation": "I brush them after eating breakfast." },
+          { "who": "Minji", "text": "{仕事|しごと} は いつ します か。", "translation": "And when do you work?" },
+          { "who": "Naoki", "text": "コーヒー を {飲|の}んで、 {新聞|しんぶん} を {読|よ}んで、 それから します。", "translation": "I drink a coffee, read the newspaper, and after that I work." }
+        ],
+        "check": {
+          "q": "What does Naoki do right after breakfast?",
+          "options": ["Leave the house", "Brush their teeth", "Read the newspaper"],
+          "answer": 1,
+          "why": "朝ご飯を食べてから、磨きます: first breakfast, then the teeth. The newspaper comes later."
+        }
+      },
+      "test": [
+        {
+          "q": "First you eat breakfast, and only then you brush your teeth. How do you say that?",
+          "options": ["歯を磨いてから、朝ご飯を食べます", "朝ご飯と歯を磨きます", "朝ご飯を食べてから、歯を磨きます"],
+          "answer": 2,
+          "why": "The action that is finished first stands before てから."
+        },
+        {
+          "q": "お茶を飲んで、出かけました。 When was this?",
+          "options": ["It is over", "It happens every day", "It is still to come"],
+          "answer": 0,
+          "why": "The last verb, 出かけました, is in the past, so drinking the tea is in the past too."
+        }
+      ],
+      "culture": "In a Japanese bathroom you wash and rinse yourself outside the tub first. The hot bath is for soaking, so the water stays clean and the whole family uses the same water, one after the other. Most people take their bath in the evening, before they go to bed."
+    },
+    {
+      "slug": "right-now",
+      "title": "What are you doing right now?",
+      "goal": "Say what you and other people are doing at this moment.",
+      "description": "Learn to say what is happening right now in Japanese with ています: 勉強しています, 歌っています. With questions, negatives and a story in the park.",
+      "intro": "On the phone, in a chat, in front of a photo: you often want to say what is going on right now. English uses \"am doing\". Japanese uses the て-form and います, the word you know from \"there is\".",
+      "sentence": {
+        "text": "{今|いま} {部屋|へや} で {勉強|べんきょう} して います。",
+        "translation": "I'm studying in my room right now.",
+        "parts": [
+          { "t": "{今|いま}", "means": "now" },
+          { "t": "{部屋|へや}", "means": "room" },
+          { "t": "で", "means": "in", "note": "Something is going on there, so it is で." },
+          { "t": "{勉強|べんきょう}", "means": "studying" },
+          { "t": "して", "means": "doing", "note": "て-form of します. Many nouns become verbs with します.", "grammar": true },
+          { "t": "います", "means": "am", "note": "て-form + います: the action is going on.", "grammar": true }
+        ]
+      },
+      "words": ["benkyou", "utau", "naku-847", "akachan", "hashiru", "warau", "odoru", "denwa-o-kakeru"],
+      "grammar": {
+        "title": "ています: it is going on now",
+        "body": [
+          "Put います after the て-form, and the action is happening at this moment: 歌います is \"I sing\", 歌っています is \"I'm singing\".",
+          "Only います changes. いません makes it negative, いますか asks, and いました puts it in the past: 歌っていました, \"I was singing\".",
+          "To ask what somebody is doing, say 何をしていますか. The answer has ています too.",
+          "Don't use the ます form for this. 本を読みます says that you read books, or that you will. If the book is in your hands right now, it is 読んでいます."
+        ],
+        "pattern": "て-form + います = am / is / are doing",
+        "table": {
+          "head": ["ます form", "Doing it now", "Not doing it now"],
+          "rows": [
+            ["{歌|うた}います", "{歌|うた}って います", "{歌|うた}って いません"],
+            ["{走|はし}ります", "{走|はし}って います", "{走|はし}って いません"],
+            ["{泣|な}きます", "{泣|な}いて います", "{泣|な}いて いません"],
+            ["{泳|およ}ぎます", "{泳|およ}いで います", "{泳|およ}いで いません"],
+            ["{飲|の}みます", "{飲|の}んで います", "{飲|の}んで いません"],
+            ["{話|はな}します", "{話|はな}して います", "{話|はな}して いません"],
+            ["{食|た}べます", "{食|た}べて います", "{食|た}べて いません"],
+            ["します", "して います", "して いません"]
+          ]
+        },
+        "examples": [
+          { "text": "{赤|あか}ちゃん が {泣|な}いて います。", "translation": "The baby is crying." },
+          { "text": "{弟|おとうと} は {公園|こうえん} で {走|はし}って います。", "translation": "My younger brother is running in the park." },
+          { "text": "{今|いま} {何|なに} を して います か。", "translation": "What are you doing right now?" }
+        ],
+        "tip": "Two halves, just like English. The て-form is \"doing\", and います is \"am\", \"is\" or \"are\".",
+        "check": {
+          "q": "You are in the middle of dinner when a friend calls and asks what you are doing. You say:",
+          "options": ["ご飯を食べます", "ご飯を食べました", "ご飯を食べています"],
+          "answer": 2,
+          "why": "It is going on at this moment, so it is ています. ご飯を食べます would be a habit or a plan."
+        }
+      },
+      "fill": [
+        { "text": "{子供|こども} が {外|そと} で {遊|あそ}__ います。", "translation": "The children are playing outside.", "options": ["んで", "って", "びて"], "answer": 0, "why": "び becomes んで: 遊びます, 遊んで. Then います." },
+        { "text": "{今|いま} テレビ を {見|み}て __。", "translation": "I'm not watching TV right now.", "options": ["います", "いました", "いません"], "answer": 2, "why": "Only います changes. The negative is いません." },
+        { "text": "みんな は {何|なに} を __ います か。", "translation": "What is everyone doing?", "options": ["します", "して", "した"], "answer": 1, "why": "います needs the て-form in front of it: しています." }
+      ],
+      "build": [
+        {
+          "en": "The baby is sleeping now.",
+          "tiles": ["{赤|あか}ちゃん", "は", "{今|いま}", "{寝|ね}て", "います。"],
+          "also": [["{今|いま}", "{赤|あか}ちゃん", "は", "{寝|ね}て", "います。"]]
+        },
+        {
+          "en": "Kenta is studying at the library.",
+          "tiles": ["{健太|けんた} さん は", "{図書館|としょかん}", "で", "{勉強|べんきょう} して", "います。"],
+          "also": [["{図書館|としょかん}", "で", "{健太|けんた} さん は", "{勉強|べんきょう} して", "います。"]]
+        },
+        {
+          "en": "Who is singing a song?",
+          "tiles": ["{誰|だれ}", "が", "{歌|うた} を", "{歌|うた}って", "います か。"],
+          "also": [["{歌|うた} を", "{誰|だれ}", "が", "{歌|うた}って", "います か。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{走|はし}って います。", "translation": "It is running.", "note": "て-form plus います: it is happening." },
+        { "text": "{犬|いぬ} が {走|はし}って います。", "translation": "A dog is running.", "note": "が marks who does it, when you describe what you see." },
+        { "text": "{犬|いぬ} が {公園|こうえん} で {走|はし}って います。", "translation": "A dog is running in the park.", "note": "The place of the action takes で." },
+        { "text": "{今|いま} {大|おお}きい {犬|いぬ} が {公園|こうえん} で {走|はし}って います。", "translation": "Right now a big dog is running in the park.", "note": "今 opens the sentence, and 大きい stands before its noun." }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm reading the newspaper right now.",
+          "wrong": "{今|いま} {新聞|しんぶん} を {読|よ}みます。",
+          "right": "{今|いま} {新聞|しんぶん} を {読|よ}んで います。",
+          "why": "読みます is for habits and plans. For something you are in the middle of, you need ています."
+        },
+        {
+          "en": "I'm going to the station now.",
+          "wrong": "{今|いま} {駅|えき} へ {行|い}って います。",
+          "right": "{今|いま} {駅|えき} へ {行|い}きます。",
+          "why": "行きます, 来ます and 帰ります are special. 駅へ行っています says that somebody has gone to the station and is there now. For \"I'm going now\", use 行きます."
+        }
+      ],
+      "dialogue": {
+        "scene": "Sakura calls Mark. It is quite loud on Mark's end.",
+        "lines": [
+          { "who": "Sakura", "text": "もしもし、 マーク さん。 {今|いま} {何|なに} を して います か。", "translation": "Hello, Mark. What are you doing right now?" },
+          { "who": "Mark", "text": "こんばん は。 {部屋|へや} で {勉強|べんきょう} して います。", "translation": "Good evening. I'm studying in my room." },
+          { "who": "Sakura", "text": "そう です か。 {誰|だれ} が {歌|うた}って います か。", "translation": "I see. Who is singing?" },
+          { "who": "Mark", "text": "テレビ です。", "translation": "It's the TV." },
+          { "who": "Sakura", "text": "みんな {笑|わら}って います ね。", "translation": "Everybody is laughing." },
+          { "who": "Mark", "text": "すみません。 {勉強|べんきょう} して いません。 {友達|ともだち} と カラオケ で {歌|うた}って います。", "translation": "Sorry. I'm not studying. I'm at karaoke, singing with friends." },
+          { "who": "Sakura", "text": "いい です ね。 どこ です か。", "translation": "That sounds good. Where is it?" },
+          { "who": "Mark", "text": "{駅|えき} の {前|まえ} です。 {一緒|いっしょ} に {歌|うた}いません か。", "translation": "In front of the station. Would you like to sing with us?" }
+        ],
+        "check": { "q": "What is Mark really doing?", "options": ["Studying at home", "Watching TV", "Singing with friends"], "answer": 2, "why": "First Mark says 勉強しています, but then the truth comes out: 友達とカラオケで歌っています." }
+      },
+      "story": {
+        "title": "Under the cherry trees",
+        "lines": [
+          { "text": "{今日|きょう} は {日曜日|にちようび} です。 みんな で {花見|はなみ} に {来|き}ました。", "translation": "Today is Sunday. We have all come to see the cherry blossoms." },
+          { "text": "{健太|けんた} さん は {5時|ごじ} に {起|お}きて、 {公園|こうえん} へ {来|き}ました。", "translation": "Kenta got up at five and came to the park." },
+          { "text": "{今|いま} {12時|じゅうにじ} です。 {美咲|みさき} さん と マーク さん は {歌|うた}って います。", "translation": "It's twelve now. Misaki and Mark are singing." },
+          { "text": "さくら さん は {踊|おど}って います。", "translation": "Sakura is dancing." },
+          { "text": "{田中|たなか} さん の {赤|あか}ちゃん は {泣|な}いて います。", "translation": "Tanaka's baby is crying." },
+          { "text": "アンナ さん は コンビニ へ お{菓子|かし} を {買|か}い に {行|い}きました。", "translation": "Anna has gone to the convenience store to buy sweets." },
+          { "text": "「{健太|けんた} さん も {一緒|いっしょ} に {歌|うた}いません か。」", "translation": "\"Kenta, would you like to sing with us too?\"" },
+          { "text": "{健太|けんた} さん は {歌|うた}いません。 {花|はな} も {見|み}て いません。", "translation": "Kenta doesn't sing. Kenta isn't looking at the blossoms either." },
+          { "text": "{木|き} の {下|した} で {寝|ね}て います。", "translation": "Kenta is asleep under a tree." }
+        ],
+        "check": {
+          "q": "What is Kenta doing while the others sing?",
+          "options": ["Sleeping under a tree", "Buying sweets", "Looking at the blossoms"],
+          "answer": 0,
+          "why": "木の下で寝ています. Getting up at five was a little early. Anna is the one who went to buy sweets."
+        }
+      },
+      "test": [
+        { "q": "Which sentence says that somebody is running at this moment?", "options": ["毎朝公園で走ります", "公園で走っています", "昨日公園で走りました"], "answer": 1, "why": "ています shows that it is going on. 走ります with 毎朝 is a habit." },
+        { "q": "The baby has stopped crying. What do you say now?", "options": ["赤ちゃんは泣いていません", "赤ちゃんは泣いています", "赤ちゃんは泣きますか"], "answer": 0, "why": "The crying isn't going on any more, so います becomes いません." }
+      ],
+      "culture": "もしもし is the hello of the telephone. You say it when you pick up or when you are not sure that the other person can hear you. On trains and buses in Japan you will hardly hear it: announcements ask people to set their phones to silent and not to make calls."
+    }
+  ]
+}

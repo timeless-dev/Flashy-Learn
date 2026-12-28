@@ -1,0 +1,676 @@
+{
+  "slug": "finer-verbs",
+  "title": "Say it more exactly",
+  "goal": "Say what you can do, what went wrong and what is ready.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "can-read",
+      "title": "I can read it: the short way to say can",
+      "goal": "Say what you can and can't do with one short verb, and what you can see and hear.",
+      "description": "Say \"can\" in Japanese with one short verb: 読める, 食べられる, できる. Learn why が replaces を, and when to use 見える and 聞こえる, with audio.",
+      "intro": "You already know one way to say \"can\": 読むことができます. It is correct, but long. In conversation people mostly use a single verb instead: 読めます. You learn how to make it, and you meet two special verbs for what your eyes and ears catch by themselves.",
+      "sentence": {
+        "text": "{小|ちい}さい {字|じ} が {読|よ}めません。",
+        "translation": "I can't read small letters.",
+        "parts": [
+          { "t": "{小|ちい}さい", "means": "small" },
+          { "t": "{字|じ}", "means": "letters, characters" },
+          { "t": "が", "means": "marks what you can or can't do", "note": "With 読みます it would be を. With \"can\" it is usually が.", "grammar": true },
+          { "t": "{読|よ}めません", "means": "can't read", "note": "読む becomes 読める, \"can read\". This is its polite no form.", "grammar": true }
+        ]
+      },
+      "words": ["mieru", "kikoeru", "ji-1104", "kaiwa", "hatsuon", "imi", "tooku", "bunshou"],
+      "grammar": {
+        "title": "The can form: 読む, 読める",
+        "body": [
+          "To say \"can\", you change the verb itself. In most verbs the last sound moves from u to e and る follows: 読む, 読める and 話す, 話せる. Verbs of the 食べる group swap る for られる: 食べられる. Two go their own way: する becomes できる, and 来る becomes 来られる, where the kanji is said ko.",
+          "Every new verb behaves like 食べる: 読めます, 読めない, 読めました. What you can do usually takes が: 漢字が読めます. Other particles stay as they are: 駅に行けます.",
+          "見える and 聞こえる are different. They mean that something reaches your eyes or ears without any effort: 海が見えます, \"you can see the sea from here\". 見られます and 聞けます say that you get the chance: 図書館で古い映画が見られます, \"you can watch old movies at the library\"."
+        ],
+        "pattern": "thing + が + can form (読めます, 食べられます, できます)",
+        "table": {
+          "head": ["Verb", "Can", "Can, polite", "Can't, polite"],
+          "rows": [
+            ["{読|よ}む", "{読|よ}める", "{読|よ}めます", "{読|よ}めません"],
+            ["{話|はな}す", "{話|はな}せる", "{話|はな}せます", "{話|はな}せません"],
+            ["{買|か}う", "{買|か}える", "{買|か}えます", "{買|か}えません"],
+            ["{待|ま}つ", "{待|ま}てる", "{待|ま}てます", "{待|ま}てません"],
+            ["{行|い}く", "{行|い}ける", "{行|い}けます", "{行|い}けません"],
+            ["{食|た}べる", "{食|た}べられる", "{食|た}べられます", "{食|た}べられません"],
+            ["{起|お}きる", "{起|お}きられる", "{起|お}きられます", "{起|お}きられません"],
+            ["する", "できる", "できます", "できません"],
+            ["{来|く}る", "{来|こ}られる", "{来|こ}られます", "{来|こ}られません"]
+          ]
+        },
+        "examples": [
+          { "text": "{田中|たなか} さん は {英語|えいご} の {文章|ぶんしょう} が {書|か}けます。", "translation": "Tanaka can write texts in English." },
+          { "text": "{窓|まど} から {遠|とお}く の {山|やま} が {見|み}えます。", "translation": "You can see the distant mountains from the window." },
+          { "text": "すみません、{土曜日|どようび} は {来|こ}られません。", "translation": "I'm sorry, I can't come on Saturday." }
+        ],
+        "tip": "Listen for the step from u to e: yomu, yomeru. That one small step turns doing into being able to.",
+        "check": { "q": "How do you say \"I can write kanji\"?", "options": ["漢字が書きます", "漢字が書けます", "漢字が書かれます"], "answer": 1, "why": "書く ends in ku, so \"can write\" has ke: 書ける, 書けます. 書きます only says that you write." }
+      },
+      "fill": [
+        { "text": "{日本語|にほんご} の {新聞|しんぶん} __ {読|よ}めます か。", "translation": "Can you read Japanese newspapers?", "options": ["が", "に", "で"], "answer": 0, "why": "What you can do takes が with the can form." },
+        {
+          "text": "{隣|となり} の {部屋|へや} から ピアノ の {音|おと} が __。",
+          "translation": "The sound of a piano reaches us from the next room.",
+          "options": ["{聞|き}きます", "{聞|き}こえます", "{聞|き}いて います"],
+          "answer": 1,
+          "why": "The sound comes by itself, without effort. That is 聞こえます. 聞きます is something you do on purpose, and it takes を."
+        },
+        {
+          "text": "{駅|えき} の {近|ちか}く で テニス が __。",
+          "translation": "You can play tennis near the station.",
+          "options": ["します", "しられます", "できます"],
+          "answer": 2,
+          "why": "する has its own can form: できる. しられます doesn't exist in this meaning."
+        }
+      ],
+      "build": [
+        { "en": "I can't read this character.", "tiles": ["この", "{字|じ}", "が", "{読|よ}めません。"] },
+        {
+          "en": "You can see the mountains from the window.",
+          "tiles": ["{窓|まど}", "から", "{山|やま}", "が", "{見|み}えます。"],
+          "also": [["{山|やま}", "が", "{窓|まど}", "から", "{見|み}えます。"]]
+        },
+        {
+          "en": "Anna can have a conversation in Japanese.",
+          "tiles": ["アンナ さん は", "{日本語|にほんご} で", "{会話|かいわ} が", "できます。"],
+          "also": [["アンナ さん は", "{会話|かいわ} が", "{日本語|にほんご} で", "できます。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{読|よ}めます。", "translation": "I can read it.", "note": "One word is enough: 読む with an e sound before る." },
+        { "text": "{漢字|かんじ} が {読|よ}めます。", "translation": "I can read kanji.", "note": "が marks what you can read." },
+        { "text": "{簡単|かんたん} な {漢字|かんじ} が {読|よ}めます。", "translation": "I can read easy kanji.", "note": "Say which kanji, with な after 簡単." },
+        {
+          "text": "{簡単|かんたん} な {漢字|かんじ} は {読|よ}めます が、{難|むずか}しい {漢字|かんじ} は {読|よ}めません。",
+          "translation": "I can read easy kanji, but I can't read difficult ones.",
+          "note": "Two things side by side: は takes the place of the が after 漢字. The が after 読めます is a different one. It means \"but\"."
+        }
+      ],
+      "mistakes": [
+        { "en": "I can speak Japanese.", "wrong": "{日本語|にほんご} が {話|はな}す できます。", "right": "{日本語|にほんご} が {話|はな}せます。", "why": "できます can't stand right after a verb. Change the verb itself, or use the long way: 話すことができます." },
+        { "en": "I can see the sea from my room.", "wrong": "{部屋|へや} から {海|うみ} を {見|み}えます。", "right": "{部屋|へや} から {海|うみ} が {見|み}えます。", "why": "The sea shows itself to you, so it is が. 見える never takes を." }
+      ],
+      "dialogue": {
+        "scene": "Mark and Yumi sit in a small restaurant. The menu hangs on the far wall.",
+        "lines": [
+          { "who": "Mark", "text": "あの {字|じ} が {見|み}えます か。{遠|とお}くて {読|よ}めません。", "translation": "Can you see those letters? It's so far away that I can't read them." },
+          { "who": "Yumi", "text": "{見|み}えます。でも、{私|わたし} も {読|よ}めません。", "translation": "I can see them. But I can't read them either." },
+          { "who": "Mark", "text": "えっ、どうして です か。", "translation": "What? Why not?" },
+          { "who": "Yumi", "text": "とても {古|ふる}い {字|じ} です から。{意味|いみ} も わかりません。", "translation": "Because it's very old writing. I don't know what it means, either." },
+          { "who": "Mark", "text": "じゃあ、お{店|みせ} の {人|ひと} に {聞|き}きましょう か。", "translation": "Then shall we ask the staff?" },
+          { "who": "Yumi", "text": "あ、{隣|となり} の {人|ひと} の ラーメン が {見|み}えます。おいしそう です ね。", "translation": "Oh, I can see the ramen of the person next to us. It looks tasty." },
+          { "who": "Mark", "text": "じゃあ、「あれ」 に します。{字|じ} が {読|よ}めなくて も、{注文|ちゅうもん} できます ね！", "translation": "Then I'll have \"that\". You can order even if you can't read the letters!" }
+        ],
+        "check": {
+          "q": "Why can't Yumi read the menu?",
+          "options": ["It is too far away", "Yumi forgot some glasses", "It is in very old writing"],
+          "answer": 2,
+          "why": "Yumi says 見えます, \"I can see it\". The problem is 古い字, old writing."
+        }
+      },
+      "test": [
+        {
+          "q": "Music comes from the house next door. You notice it at your desk. What do you say?",
+          "options": ["音楽を聞きます", "音楽が聞こえます", "音楽を聞いてください"],
+          "answer": 1,
+          "why": "The music reaches you by itself, so it is 聞こえます with が."
+        },
+        { "q": "What is the can form of 買う?", "options": ["買られる", "買わせる", "買いれる", "買える"], "answer": 3, "why": "The last sound u becomes e, and る follows: 買える." }
+      ],
+      "culture": "Many people say 食べれる and 見れる instead of 食べられる and 見られる. In a government survey published in 2016, 見れた was more common than 見られた for the first time. Schools and newspapers still keep the ら, so learn the long form and don't be surprised by the short one."
+    },
+    {
+      "slug": "oh-no",
+      "title": "Oh no, I forgot it",
+      "goal": "Say that something went wrong, or that you finished something completely.",
+      "description": "Add a sigh to your Japanese: use てしまいました when something goes wrong or is finished for good, and ちゃった when you talk to friends. With audio.",
+      "intro": "忘れました is a plain report: \"I forgot it\". But when you stand in the rain without your umbrella, you want to say \"oh no\". Japanese has an ending for that. The same ending also says that something is finished down to the last bit.",
+      "sentence": {
+        "text": "{電車|でんしゃ} に {傘|かさ} を {忘|わす}れて しまいました。",
+        "translation": "Oh no, I left my umbrella on the train.",
+        "parts": [
+          { "t": "{電車|でんしゃ}", "means": "train" },
+          { "t": "に", "means": "on, in", "note": "It marks the place where the thing stayed." },
+          { "t": "{傘|かさ}", "means": "umbrella" },
+          { "t": "を", "means": "marks what you forgot" },
+          { "t": "{忘|わす}れて", "means": "forget", "note": "The て form of 忘れる.", "grammar": true },
+          { "t": "しまいました", "means": "oh no; and now it's done", "note": "From しまう. It adds that you can't undo it.", "grammar": true }
+        ]
+      },
+      "words": ["kowareru", "wareru", "zenbu", "wasuremono", "koppu", "yogoreru", "nureru", "zannen"],
+      "grammar": {
+        "title": "てしまいました: it's done, sadly",
+        "body": [
+          "Put しまいました after the て form, and your sentence gets a sigh: 忘れてしまいました, \"I forgot it, oh no\". It fits things that break, get lost or go wrong, and also things you shouldn't have done.",
+          "The same form can say that something is completely finished: 本を全部読んでしまいました, \"I've read the whole book\". Words like 全部 show this meaning. When something bad has happened, it is the sigh.",
+          "With friends it gets shorter. てしまった becomes ちゃった, and でしまった becomes じゃった: 忘れちゃった, 飲んじゃった. You hear these all day long, but keep them out of messages to your boss."
+        ],
+        "pattern": "て form + しまいました = oh no … / completely …",
+        "table": {
+          "head": ["Verb", "Polite", "To a friend"],
+          "rows": [
+            ["{忘|わす}れる", "{忘|わす}れて しまいました", "{忘|わす}れちゃった"],
+            ["{壊|こわ}れる", "{壊|こわ}れて しまいました", "{壊|こわ}れちゃった"],
+            ["{落|お}とす", "{落|お}として しまいました", "{落|お}としちゃった"],
+            ["{飲|の}む", "{飲|の}んで しまいました", "{飲|の}んじゃった"],
+            ["{行|い}く", "{行|い}って しまいました", "{行|い}っちゃった"],
+            ["する", "して しまいました", "しちゃった"],
+            ["{来|く}る", "{来|き}て しまいました", "{来|き}ちゃった"]
+          ]
+        },
+        "examples": [
+          { "text": "スマホ が {壊|こわ}れて しまいました。", "translation": "My phone has broken." },
+          { "text": "{宿題|しゅくだい} は {全部|ぜんぶ} して しまいました。", "translation": "I've done all my homework." },
+          { "text": "ごめん、ケーキ を {全部|ぜんぶ} {食|た}べちゃった。", "translation": "Sorry, I ate the whole cake. (To a friend.)" }
+        ],
+        "tip": "しまう also means \"to put away\". What you have put away is over and done with.",
+        "check": {
+          "q": "Your friend looks at the floor and says コップが割れちゃった. What happened?",
+          "options": ["A glass is about to break", "A glass broke, and it's a pity", "A glass fell but is fine"],
+          "answer": 1,
+          "why": "割れちゃった is the casual form of 割れてしまった: it broke, and it can't be undone."
+        }
+      },
+      "fill": [
+        {
+          "text": "すみません、{約束|やくそく} を {忘|わす}れて __。",
+          "translation": "I'm so sorry, I forgot our appointment.",
+          "options": ["ください", "あげました", "しまいました"],
+          "answer": 2,
+          "why": "You regret it and can't undo it. しまいました adds that feeling."
+        },
+        {
+          "text": "この {小説|しょうせつ} は もう {全部|ぜんぶ} {読|よ}ん__ しまいました。",
+          "translation": "I've already finished this whole novel.",
+          "options": ["で", "て", "に"],
+          "answer": 0,
+          "why": "しまいました follows the て form. For 読む that is 読んで."
+        },
+        { "text": "お{父|とう}さん の コーラ を {飲|の}ん__。", "translation": "I drank Dad's cola, oops. (To a friend.)", "options": ["ちゃった", "じゃった", "しまった"], "answer": 1, "why": "The で of 飲んで gives じゃった. After て it would be ちゃった." }
+      ],
+      "build": [
+        { "en": "My computer has broken, unfortunately.", "tiles": ["パソコン", "が", "{壊|こわ}れて", "しまいました。"] },
+        {
+          "en": "My clothes got wet in the rain, unfortunately.",
+          "tiles": ["{雨|あめ} で", "{服|ふく}", "が", "{濡|ぬ}れて", "しまいました。"],
+          "also": [["{服|ふく}", "が", "{雨|あめ} で", "{濡|ぬ}れて", "しまいました。"]]
+        },
+        {
+          "en": "Oh no, I left my bag at the station.",
+          "tiles": ["{駅|えき} に", "かばん を", "{忘|わす}れて", "しまいました。"],
+          "also": [["かばん を", "{駅|えき} に", "{忘|わす}れて", "しまいました。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{忘|わす}れました。", "translation": "I forgot it.", "note": "A plain report." },
+        { "text": "{忘|わす}れて しまいました。", "translation": "Oh no, I forgot it.", "note": "て form + しまいました: now one can hear that you are sorry." },
+        { "text": "{財布|さいふ} を {忘|わす}れて しまいました。", "translation": "Oh no, I forgot my wallet.", "note": "を marks what you forgot." },
+        { "text": "{家|うち} に {財布|さいふ} を {忘|わす}れて しまいました。", "translation": "Oh no, I left my wallet at home.", "note": "に marks where it stayed." },
+        { "text": "{急|いそ}いで いた ので、{家|うち} に {財布|さいふ} を {忘|わす}れて しまいました。", "translation": "I was in a hurry, so I left my wallet at home.", "note": "The reason goes first, with ので." }
+      ],
+      "mistakes": [
+        { "en": "I've lost my key, oh no.", "wrong": "{鍵|かぎ} を なくす しまいました。", "right": "{鍵|かぎ} を なくして しまいました。", "why": "しまいました can't follow the dictionary form. It needs the て form: なくして." },
+        {
+          "en": "We won the match! (You are happy.)",
+          "wrong": "{試合|しあい} に {勝|か}って しまいました！",
+          "right": "{試合|しあい} に {勝|か}ちました！",
+          "why": "With しまいました it sounds as if you had wanted to lose. Good news takes the normal past."
+        }
+      ],
+      "dialogue": {
+        "scene": "Naoki goes to the lost property counter at the station.",
+        "lines": [
+          { "who": "Naoki", "text": "すみません、{電車|でんしゃ} に {忘|わす}れ{物|もの} を して しまいました。", "translation": "Excuse me, I left something on the train." },
+          { "who": "Clerk", "text": "{何|なに} を {忘|わす}れました か。", "translation": "What did you leave?" },
+          { "who": "Naoki", "text": "{黒|くろ}い {傘|かさ} です。", "translation": "A black umbrella." },
+          { "who": "Clerk", "text": "{黒|くろ}い {傘|かさ} は、{今日|きょう} {五十本|ごじゅっぽん} あります。", "translation": "We have fifty black umbrellas today." },
+          { "who": "Naoki", "text": "えっ、{五十本|ごじゅっぽん}！ {赤|あか}い {星|ほし} の {絵|え} が ついて います。", "translation": "What, fifty! Mine has a picture of a red star on it." },
+          { "who": "Clerk", "text": "これ です か。{少|すこ}し {汚|よご}れて しまいました ね。", "translation": "Is it this one? It got a little dirty, I'm afraid." },
+          { "who": "Naoki", "text": "はい、それ です！ よかった です。ありがとう ございます。", "translation": "Yes, that's it! What a relief. Thank you." },
+          { "who": "Clerk", "text": "あ、{電話|でんわ} を {忘|わす}れないで ください！", "translation": "Oh, please don't forget your phone!" }
+        ],
+        "check": {
+          "q": "How do they find the right umbrella?",
+          "options": ["It has a picture on it", "It is the only black one", "It is the dirtiest one"],
+          "answer": 0,
+          "why": "There are fifty black umbrellas, but Naoki's has 赤い星の絵, a picture of a red star."
+        }
+      },
+      "test": [
+        {
+          "q": "You are visiting a friend. A plate falls off the table and breaks. What do you say?",
+          "options": ["すみません、お皿が割れます", "すみません、お皿が割れてしまいました", "すみません、お皿が割れてください"],
+          "answer": 1,
+          "why": "It has already happened and you are sorry about it, so it is 割れてしまいました. If you dropped the plate yourself, say 割ってしまいました, \"I broke it\"."
+        },
+        { "q": "How does 行ってしまった sound among friends?", "options": ["行っじゃった", "行くちゃった", "行っちゃった", "行きちゃった"], "answer": 2, "why": "The て of 行って melts into ちゃった: 行っちゃった. じゃった only comes from で." }
+      ],
+      "culture": "The police in Tokyo run a huge lost property office. In 2018 people handed in more than 340,000 umbrellas, but very few owners ever come to ask for theirs. If you lose something in Japan, it is worth asking for your 忘れ物."
+    },
+    {
+      "slug": "get-it-ready",
+      "title": "I've put it in the fridge",
+      "goal": "Say what you do in advance and what is already prepared.",
+      "description": "Get things ready in Japanese: use ておきます for what you do in advance and てあります for what is prepared, with a party dialogue and audio.",
+      "intro": "Guests are coming. You buy drinks, set out glasses and put up decorations, all before the bell rings. Japanese has one ending for doing things in advance and another for things that stand there ready. Both build on the て form.",
+      "sentence": {
+        "text": "{飲|の}み{物|もの} を {冷蔵庫|れいぞうこ} に {入|い}れて おきました。",
+        "translation": "I've put the drinks in the fridge, so they're ready.",
+        "parts": [
+          { "t": "{飲|の}み{物|もの}", "means": "drinks" },
+          { "t": "を", "means": "marks what the action is done to" },
+          { "t": "{冷蔵庫|れいぞうこ}", "means": "fridge" },
+          { "t": "に", "means": "into" },
+          { "t": "{入|い}れて", "means": "put in", "note": "From 入れる, \"to put in\". Don't mix it up with 入る, \"to go in\".", "grammar": true },
+          { "t": "おきました", "means": "in advance, for later", "note": "おく means \"to put\". After a て form it says that you prepare something.", "grammar": true }
+        ]
+      },
+      "words": ["reizouko", "naraberu", "haru-491", "kazaru", "nomimono", "youi", "kyaku", "kabe"],
+      "grammar": {
+        "title": "ておきます and てあります",
+        "body": [
+          "て form + おきます: you do something now because it will help later. 飲み物を買っておきます means \"I'll buy drinks in advance\". English often leaves this out. Japanese likes to say it.",
+          "て form + あります: you look at the result. Somebody did it on purpose, and now it is ready: 花が飾ってあります, \"flowers have been put out\". The thing usually takes が, and nobody says who did it.",
+          "Compare 窓が開いています and 窓が開けてあります. The first only says that the window is open. The second says that someone opened it for a reason. That is why てあります needs a verb for something you do to a thing, like 開ける or 入れる, and not 開く or 入る."
+        ],
+        "pattern": "thing を + て form + おきます / thing が + て form + あります",
+        "table": {
+          "head": ["Verb", "Do it in advance", "It has been done"],
+          "rows": [
+            ["{買|か}う", "{買|か}って おきます", "{買|か}って あります"],
+            ["{書|か}く", "{書|か}いて おきます", "{書|か}いて あります"],
+            ["{貼|は}る", "{貼|は}って おきます", "{貼|は}って あります"],
+            ["{並|なら}べる", "{並|なら}べて おきます", "{並|なら}べて あります"],
+            ["{開|あ}ける", "{開|あ}けて おきます", "{開|あ}けて あります"],
+            ["{用意|ようい} する", "{用意|ようい} して おきます", "{用意|ようい} して あります"]
+          ]
+        },
+        "examples": [
+          { "text": "お{客|きゃく}さん が {来|く}る ので、お{菓子|かし} を {買|か}って おきます。", "translation": "Guests are coming, so I'll buy some sweets in advance." },
+          { "text": "{壁|かべ} に {地図|ちず} が {貼|は}って あります。", "translation": "There is a map up on the wall." },
+          { "text": "ホテル は もう {予約|よやく} して あります。", "translation": "The hotel is already booked." }
+        ],
+        "tip": "おきます looks ahead: \"I'll get it ready\". あります looks at what is there: \"it's ready\".",
+        "check": {
+          "q": "The cups already stand on the table for the guests. What do you say?",
+          "options": ["コップが並べてください", "コップを並べてみます", "コップが並べてあります"],
+          "answer": 2,
+          "why": "Someone set them out, and now they are ready. The result takes が and てあります."
+        }
+      },
+      "fill": [
+        {
+          "text": "{旅行|りょこう} の {前|まえ} に {地図|ちず} を {見|み}て __。",
+          "translation": "I'll look at the map before the trip, so that I'm prepared.",
+          "options": ["あります", "おきます", "ください"],
+          "answer": 1,
+          "why": "You do it now because it helps you later. That is ておきます."
+        },
+        {
+          "text": "{教室|きょうしつ} の {壁|かべ} に {絵|え} __ {貼|は}って あります。",
+          "translation": "There are pictures up on the classroom wall.",
+          "options": ["が", "へ", "で"],
+          "answer": 0,
+          "why": "てあります describes the result, and the thing that is there takes が."
+        },
+        {
+          "text": "{冷蔵庫|れいぞうこ} に ケーキ が __ あります。",
+          "translation": "There's a cake in the fridge. Someone put it there.",
+          "options": ["{入|はい}って", "{入|い}れる", "{入|い}れて"],
+          "answer": 2,
+          "why": "てあります needs the verb for what a person does: 入れる, 入れて. With 入る you would say 入っています."
+        }
+      ],
+      "build": [
+        { "en": "I'll look up the way in advance.", "tiles": ["{道|みち}", "を", "{調|しら}べて", "おきます。"] },
+        {
+          "en": "The plates are set out on the table.",
+          "tiles": ["テーブル に", "お{皿|さら}", "が", "{並|なら}べて", "あります。"],
+          "also": [["お{皿|さら}", "が", "テーブル に", "{並|なら}べて", "あります。"]]
+        },
+        {
+          "en": "Flowers have been put out in the entrance.",
+          "tiles": ["{玄関|げんかん}", "に", "{花|はな} が", "{飾|かざ}って", "あります。"],
+          "also": [["{花|はな} が", "{玄関|げんかん}", "に", "{飾|かざ}って", "あります。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{飲|の}み{物|もの} を {買|か}います。", "translation": "I'll buy drinks.", "note": "What you do, plain and simple." },
+        { "text": "{飲|の}み{物|もの} を {買|か}って おきます。", "translation": "I'll buy drinks in advance.", "note": "ておきます says that it is for later." },
+        { "text": "パーティー の {前|まえ} に {飲|の}み{物|もの} を {買|か}って おきます。", "translation": "I'll buy drinks before the party.", "note": "The time goes to the front." },
+        {
+          "text": "パーティー の {前|まえ} に {飲|の}み{物|もの} を {買|か}って、{冷蔵庫|れいぞうこ} に {入|い}れて おきます。",
+          "translation": "I'll buy drinks before the party and put them in the fridge.",
+          "note": "Link the two steps with て. One おきます at the end is enough for both."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "The window is open. (Someone opened it for fresh air.)",
+          "wrong": "{窓|まど} が {開|あ}いて あります。",
+          "right": "{窓|まど} が {開|あ}けて あります。",
+          "why": "開く happens by itself and goes with います. てあります needs 開ける, the thing a person does."
+        },
+        { "en": "I'll book a restaurant for tomorrow.", "wrong": "{明日|あした} の レストラン を {予約|よやく} おきます。", "right": "{明日|あした} の レストラン を {予約|よやく} して おきます。", "why": "予約 is a noun. It needs して before おきます can follow." }
+      ],
+      "dialogue": {
+        "scene": "Sakura and Kenta are throwing a party. The guests will be here in ten minutes.",
+        "lines": [
+          { "who": "Sakura", "text": "もうすぐ お{客|きゃく}さん が {来|き}ます。{飲|の}み{物|もの} は {用意|ようい} して あります か。", "translation": "The guests will be here soon. Are the drinks ready?" },
+          { "who": "Kenta", "text": "はい、{冷蔵庫|れいぞうこ} に {入|い}れて あります。", "translation": "Yes, they're in the fridge." },
+          { "who": "Sakura", "text": "お{皿|さら} は どう です か。", "translation": "How about the plates?" },
+          { "who": "Kenta", "text": "テーブル に {並|なら}べて おきました。{花|はな} も {飾|かざ}って あります。", "translation": "I've set them out on the table. The flowers are out, too." },
+          { "who": "Sakura", "text": "すごい です ね。じゃあ、ケーキ は？", "translation": "Wow. And the cake?" },
+          { "who": "Kenta", "text": "ケーキ も {昨日|きのう} {買|か}って おきました。でも…。", "translation": "I bought the cake yesterday, too. But …" },
+          { "who": "Sakura", "text": "でも？", "translation": "But?" },
+          { "who": "Kenta", "text": "ゆうべ {全部|ぜんぶ} {食|た}べて しまいました。", "translation": "Last night I ate it all." }
+        ],
+        "check": { "q": "What is missing when the guests arrive?", "options": ["The drinks", "The cake", "The flowers"], "answer": 1, "why": "Kenta bought the cake in advance, but then 全部食べてしまいました." }
+      },
+      "test": [
+        {
+          "q": "Which sentence says that a poster has been put up on the wall?",
+          "options": ["壁にポスターが貼ってあります", "壁にポスターが貼っておきます", "壁がポスターを貼ってあります"],
+          "answer": 0,
+          "why": "The result is there to see: the thing takes が, and the verb てあります."
+        },
+        {
+          "q": "Friends are coming tonight. You promise to clean the room before they come. What do you say?",
+          "options": ["掃除してあります", "掃除してしまいました", "掃除しています", "掃除しておきます"],
+          "answer": 3,
+          "why": "You will do it in advance, for later: ておきます. 掃除してあります would mean that it is already done."
+        }
+      ],
+      "culture": "At a traditional 旅館, you often come back from dinner and find your bed on the floor of your room: 布団が敷いてあります, \"the futon has been laid out\". The staff did it while you were eating."
+    },
+    {
+      "slug": "too-much",
+      "title": "Too big, easy to use, hard to read",
+      "goal": "Complain that something is too much and say what is easy or hard to do.",
+      "description": "Say \"too big\", \"easy to use\" and \"hard to read\" in Japanese with すぎます, やすい and にくい, and go shopping for a chair in a dialogue with audio.",
+      "intro": "The shoes are too big, the pen is hard to write with, the map is easy to read. Three small endings let you say all this. You need them in every shop, and also on the morning after you ate too much.",
+      "sentence": {
+        "text": "この ペン は {太|ふと}すぎて、{書|か}きにくい です。",
+        "translation": "This pen is too thick and hard to write with.",
+        "parts": [
+          { "t": "この", "means": "this" },
+          { "t": "ペン", "means": "pen" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{太|ふと}", "means": "thick", "note": "太い without its い." },
+          { "t": "すぎて", "means": "too, and so", "note": "From すぎる, \"to go too far\". The て links it to the next part.", "grammar": true },
+          { "t": "{書|か}き", "means": "write", "note": "書きます without ます." },
+          { "t": "にくい", "means": "hard to", "note": "It makes a describing word that ends in い.", "grammar": true },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["futoi", "hosoi", "hikui", "komakai", "pen", "yawarakai", "fukai", "asai"],
+      "grammar": {
+        "title": "すぎます, やすい and にくい",
+        "body": [
+          "すぎます means \"too much\". Describing words lose their い before it: 太い, 太すぎます. Those with な add it directly: 静かすぎます. Verbs lose ます: 食べます, 食べすぎます, \"eat too much\". いい is special and becomes よすぎます.",
+          "やすい is \"easy to\", and にくい is \"hard to\". Both follow a verb without ます: 使いやすい, 読みにくい. The result works like any describing word with い: 使いやすいペン, 読みにくくないです.",
+          "Don't mix up とても and すぎます. とても大きい is \"very big\", and that can be great. 大きすぎます says that it is a problem.",
+          "やすい can also mean that something happens easily: このコップは割れやすいです, \"this glass breaks easily\"."
+        ],
+        "pattern": "word without い / verb without ます + すぎます; verb without ます + やすい / にくい です",
+        "table": {
+          "head": ["From", "Add", "Result"],
+          "rows": [
+            ["{太|ふと}い", "すぎます", "{太|ふと}すぎます"],
+            ["いい", "すぎます", "よすぎます"],
+            ["{静|しず}か", "すぎます", "{静|しず}かすぎます"],
+            ["{食|た}べます", "すぎます", "{食|た}べすぎます"],
+            ["{飲|の}みます", "すぎます", "{飲|の}みすぎます"],
+            ["します", "すぎます", "しすぎます"],
+            ["{使|つか}います", "やすい", "{使|つか}いやすい です"],
+            ["{読|よ}みます", "にくい", "{読|よ}みにくい です"],
+            ["{来|き}ます", "やすい", "{来|き}やすい です"]
+          ]
+        },
+        "examples": [
+          { "text": "この かばん は {私|わたし} に は {重|おも}すぎます。", "translation": "This bag is too heavy for me." },
+          { "text": "この {字|じ} は {細|こま}かくて {読|よ}みにくい です。", "translation": "These letters are tiny and hard to read." },
+          { "text": "{昨日|きのう} ケーキ を {食|た}べすぎました。", "translation": "Yesterday I ate too much cake." }
+        ],
+        "tip": "安い, \"cheap\", is said just like やすい. Think of it this way: what is 使いやすい costs you little effort.",
+        "check": { "q": "The shoes don't fit. How do you say \"They are too big\"?", "options": ["大きすぎます", "大きいすぎます", "とても大きいです"], "answer": 0, "why": "The い goes away before すぎます. とても大きいです only says \"very big\"." }
+      },
+      "fill": [
+        { "text": "この {椅子|いす} は {低|ひく}__。", "translation": "This chair is too low.", "options": ["いすぎます", "くすぎます", "すぎます"], "answer": 2, "why": "低い loses its い, and すぎます follows directly." },
+        {
+          "text": "この {肉|にく} は {柔|やわ}らかくて、{食|た}べ__ です。",
+          "translation": "This meat is tender and easy to eat.",
+          "options": ["やすい", "にくい", "すぎて"],
+          "answer": 0,
+          "why": "Tender meat is no trouble to eat, so it is やすい, \"easy to\"."
+        },
+        {
+          "text": "ゆうべ {飲|の}み__、{頭|あたま} が {痛|いた}い です。",
+          "translation": "I drank too much last night, and my head hurts.",
+          "options": ["やすくて", "すぎて", "にくくて"],
+          "answer": 1,
+          "why": "飲みすぎる is \"to drink too much\". Its て form gives the reason for the headache."
+        }
+      ],
+      "build": [
+        { "en": "This river is too deep.", "tiles": ["この", "{川|かわ}", "は", "{深|ふか}すぎます。"] },
+        { "en": "This pen is thin and easy to use.", "tiles": ["この ペン", "は", "{細|ほそ}くて", "{使|つか}いやすい", "です。"] },
+        {
+          "en": "I ate too many sweets at yesterday's party.",
+          "tiles": ["{昨日|きのう} の パーティー で", "お{菓子|かし}", "を", "{食|た}べすぎました。"],
+          "also": [["お{菓子|かし}", "を", "{昨日|きのう} の パーティー で", "{食|た}べすぎました。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{太|ふと}い です。", "translation": "It's thick.", "note": "A normal describing word." },
+        { "text": "{太|ふと}すぎます。", "translation": "It's too thick.", "note": "い goes, すぎます comes, and です isn't needed." },
+        { "text": "この ペン は {太|ふと}すぎます。", "translation": "This pen is too thick.", "note": "Name the thing with は." },
+        { "text": "この ペン は {太|ふと}すぎて、{書|か}きにくい です。", "translation": "This pen is too thick and hard to write with.", "note": "すぎて links the reason to the result." },
+        {
+          "text": "この ペン は {太|ふと}すぎて {書|か}きにくい ので、{細|ほそ}い ペン を {貸|か}して ください。",
+          "translation": "This pen is too thick and hard to write with, so please lend me a thin one.",
+          "note": "ので turns all of it into the reason for your request."
+        }
+      ],
+      "mistakes": [
+        { "en": "This bag is so light! (You love it.)", "wrong": "この かばん は {軽|かる}すぎます！", "right": "この かばん は とても {軽|かる}い です！", "why": "With すぎます this sounds like a complaint: too light. For something good, use とても." },
+        { "en": "Kanji are hard to remember.", "wrong": "{漢字|かんじ} は {覚|おぼ}える にくい です。", "right": "{漢字|かんじ} は {覚|おぼ}えにくい です。", "why": "にくい and やすい follow the verb without ます: 覚えます, 覚えにくい." }
+      ],
+      "dialogue": {
+        "scene": "Minji is looking for a new chair. A shop assistant helps.",
+        "lines": [
+          { "who": "Minji", "text": "この {椅子|いす}、{座|すわ}って みて も いい です か。", "translation": "May I try sitting on this chair?" },
+          { "who": "Assistant", "text": "はい、どうぞ。", "translation": "Yes, go ahead." },
+          { "who": "Minji", "text": "うーん、{低|ひく}すぎて {立|た}ちにくい です。", "translation": "Hmm, it's too low and hard to get up from." },
+          { "who": "Assistant", "text": "じゃあ、これ は どう です か。もっと {高|たか}い です よ。", "translation": "Then how about this one? It's higher." },
+          { "who": "Minji", "text": "あ、{柔|やわ}らかくて {座|すわ}りやすい です ね。いくら です か。", "translation": "Oh, it's soft and nice to sit on. How much is it?" },
+          { "who": "Assistant", "text": "{9万円|きゅうまんえん} です。", "translation": "It's 90,000 yen." },
+          { "who": "Minji", "text": "{本当|ほんとう} に {高|たか}い です ね。{値段|ねだん} も {高|たか}すぎます！", "translation": "It really is high. The price is too high as well!" }
+        ],
+        "check": {
+          "q": "What is wrong with the second chair?",
+          "options": ["It is too low", "It is hard to sit on", "It costs too much"],
+          "answer": 2,
+          "why": "高い means both \"high\" and \"expensive\". The chair is comfortable, but 値段も高すぎます."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"This room is too quiet\"?", "options": ["この部屋は静かなすぎます", "この部屋は静かすぎます", "この部屋は静かいすぎます"], "answer": 1, "why": "静か has no い to lose, and it doesn't need な here. すぎます follows directly." },
+        {
+          "q": "What does この道は歩きやすいです mean?",
+          "options": ["You walk too much on this road", "This road is hard to walk on", "This road is cheap to use", "This road is easy to walk on"],
+          "answer": 3,
+          "why": "歩き is 歩きます without ます, and やすい says that it is easy to do."
+        }
+      ],
+      "culture": "An old saying warns against 食べすぎ: 腹八分目 (hara hachibunme). It tells you to stop eating when your stomach is eight tenths full. Parents and doctors still quote it today."
+    },
+    {
+      "slug": "while-listening",
+      "title": "Listen to music while you work",
+      "goal": "Say that you do two things at once, or do one thing without the other.",
+      "description": "Do two things at once in Japanese: join actions with ながら, say what you left out with ないで, and read a short story about a busy student. With audio.",
+      "intro": "Few of us do just one thing at a time. We listen to music and work, or drink coffee and read. In this lesson you join two actions of the same person with ながら. You also learn to say what you did without: without breakfast, without an umbrella, without sleeping.",
+      "sentence": {
+        "text": "{音楽|おんがく} を {聞|き}きながら {仕事|しごと} を します。",
+        "translation": "I work while listening to music.",
+        "parts": [
+          { "t": "{音楽|おんがく}", "means": "music" },
+          { "t": "を", "means": "marks what the action is done to" },
+          { "t": "{聞|き}き", "means": "listen", "note": "聞きます without ます." },
+          { "t": "ながら", "means": "while doing", "note": "It goes with the action in the background.", "grammar": true },
+          { "t": "{仕事|しごと}", "means": "work" },
+          { "t": "を", "means": "marks what the action is done to" },
+          { "t": "します", "means": "do", "note": "The main action comes last." }
+        ]
+      },
+      "words": ["kayou", "kangaeru", "iyahon", "gamen", "arubaito", "seikatsu", "ryouhou"],
+      "grammar": {
+        "title": "ながら: while, ないで: without",
+        "body": [
+          "Take ます off the first verb and add ながら: 聞きます, 聞きながら. Then comes the second verb. The same person does both at the same time.",
+          "What stands last is the main thing. コーヒーを飲みながら新聞を読みます is about reading, with coffee on the side. ながら has no past of its own: 飲みながら読みました. The last verb says when.",
+          "If two different people do something, ながら doesn't work. Use とき: 私が料理しているとき、健太さんは寝ていました.",
+          "To say \"without doing\", use the ない form + で: 朝ご飯を食べないで出かけました, \"I left without eating breakfast\". You know this form from ないでください."
+        ],
+        "pattern": "verb without ます + ながら + main action / ない form + で + main action",
+        "table": {
+          "head": ["Verb", "While doing", "Without doing"],
+          "rows": [
+            ["{聞|き}く", "{聞|き}きながら", "{聞|き}かないで"],
+            ["{飲|の}む", "{飲|の}みながら", "{飲|の}まないで"],
+            ["{話|はな}す", "{話|はな}しながら", "{話|はな}さないで"],
+            ["{使|つか}う", "{使|つか}いながら", "{使|つか}わないで"],
+            ["{見|み}る", "{見|み}ながら", "{見|み}ないで"],
+            ["{考|かんが}える", "{考|かんが}えながら", "{考|かんが}えないで"],
+            ["する", "しながら", "しないで"]
+          ]
+        },
+        "examples": [
+          { "text": "アルバイト を しながら {大学|だいがく} に {通|かよ}って います。", "translation": "I'm going to university while working part-time." },
+          { "text": "{画面|がめん} を {見|み}ながら {歩|ある}かないで ください。", "translation": "Please don't look at your screen while you walk." },
+          { "text": "{今日|きょう} は {傘|かさ} を {持|も}たないで {出|で}かけました。", "translation": "Today I went out without an umbrella." }
+        ],
+        "tip": "ながら is the music in the background. The star of the sentence comes on stage last.",
+        "check": {
+          "q": "You are reading the newspaper, with a coffee beside you. Reading is the main thing. What do you say?",
+          "options": ["新聞を読みながらコーヒーを飲みます", "コーヒーを飲むながら新聞を読みます", "コーヒーを飲みながら新聞を読みます"],
+          "answer": 2,
+          "why": "The background action takes ながら and loses ます. The main one, reading, comes last."
+        }
+      },
+      "fill": [
+        {
+          "text": "{辞書|じしょ} を {使|つか}__ {小説|しょうせつ} を {読|よ}みます。",
+          "translation": "I read novels while using a dictionary.",
+          "options": ["いながら", "うながら", "ってながら"],
+          "answer": 0,
+          "why": "ながら follows the verb without ます: 使います, 使いながら."
+        },
+        {
+          "text": "{電気|でんき} を {消|け}さ__ {寝|ね}て しまいました。",
+          "translation": "I fell asleep without turning off the light.",
+          "options": ["なくても", "ないで", "ながら"],
+          "answer": 1,
+          "why": "What you left undone takes the ない form + で."
+        },
+        {
+          "text": "{歌|うた}い__ {料理|りょうり} を します。",
+          "translation": "I cook while singing.",
+          "options": ["すぎて", "やすくて", "ながら"],
+          "answer": 2,
+          "why": "Two things at the same time: ながら. Cooking is the main one, so it comes last."
+        }
+      ],
+      "build": [
+        { "en": "I walk while listening to music.", "tiles": ["{音楽|おんがく}", "を", "{聞|き}きながら", "{歩|ある}きます。"] },
+        { "en": "Please don't eat while watching TV.", "tiles": ["テレビ", "を", "{見|み}ながら", "{食|た}べないで", "ください。"] },
+        { "en": "I went to bed without brushing my teeth.", "tiles": ["{歯|は}", "を", "{磨|みが}かないで", "{寝|ね}ました。"] }
+      ],
+      "grow": [
+        { "text": "{勉強|べんきょう} して います。", "translation": "I'm studying.", "note": "The main action. It stays at the end." },
+        { "text": "{日本語|にほんご} を {勉強|べんきょう} して います。", "translation": "I'm studying Japanese.", "note": "What you study." },
+        { "text": "アルバイト を しながら {日本語|にほんご} を {勉強|べんきょう} して います。", "translation": "I'm studying Japanese while working part-time.", "note": "The second activity goes in front, with ながら." },
+        { "text": "スーパー で アルバイト を しながら {日本語|にほんご} を {勉強|べんきょう} して います。", "translation": "I'm studying Japanese while working part-time at a supermarket.", "note": "で says where, right before what you do there." },
+        {
+          "text": "{去年|きょねん} から スーパー で アルバイト を しながら {日本語|にほんご} を {勉強|べんきょう} して います。",
+          "translation": "Since last year I've been studying Japanese while working part-time at a supermarket.",
+          "note": "The time opens the sentence."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "While Kenta was cooking, I was cleaning.",
+          "wrong": "{健太|けんた} さん が {料理|りょうり} しながら、{私|わたし} は {掃除|そうじ} して いました。",
+          "right": "{健太|けんた} さん が {料理|りょうり} して いる とき、{私|わたし} は {掃除|そうじ} して いました。",
+          "why": "ながら only works when one person does both things. For two people, use とき."
+        },
+        {
+          "en": "I left the house without eating breakfast.",
+          "wrong": "{朝|あさ}ご{飯|はん} を {食|た}べなくて {出|で}かけました。",
+          "right": "{朝|あさ}ご{飯|はん} を {食|た}べないで {出|で}かけました。",
+          "why": "\"Without doing\" is ないで. なくて gives a reason, as in \"because I didn't\"."
+        }
+      ],
+      "dialogue": {
+        "scene": "In the library. Misaki sits there with earbuds and a phone, and Kenta comes over.",
+        "lines": [
+          { "who": "Kenta", "text": "{美咲|みさき} さん、{勉強|べんきょう} です か。", "translation": "Misaki, are you studying?" },
+          { "who": "Misaki", "text": "はい。{音楽|おんがく} を {聞|き}きながら {勉強|べんきょう} して います。", "translation": "Yes. I'm studying while listening to music." },
+          { "who": "Kenta", "text": "イヤホン の {音|おと} が {聞|き}こえます よ。それ で {勉強|べんきょう} できます か。", "translation": "I can hear the sound from your earbuds. Can you study like that?" },
+          { "who": "Misaki", "text": "{大丈夫|だいじょうぶ} です。{両方|りょうほう} できます。", "translation": "It's fine. I can do both." },
+          { "who": "Kenta", "text": "スマホ の {画面|がめん} も {見|み}て います ね。", "translation": "You're looking at your phone screen, too." },
+          { "who": "Misaki", "text": "はい、{動画|どうが} を {見|み}ながら {休|やす}んで います。", "translation": "Yes, I'm taking a break with a video." },
+          { "who": "Kenta", "text": "{本|ほん} は どこ です か。", "translation": "Where's your book?" },
+          { "who": "Misaki", "text": "あっ！ {1時間|いちじかん} {本|ほん} を {開|ひら}かないで {勉強|べんきょう} して いました！", "translation": "Oh! I've been studying for an hour without opening my book!" }
+        ],
+        "check": {
+          "q": "What does Misaki notice at the end?",
+          "options": ["The earbuds are broken", "The book stayed closed the whole time", "It is time to go home"],
+          "answer": 1,
+          "why": "本を開かないで is \"without opening the book\", and that for 1時間, an hour."
+        }
+      },
+      "story": {
+        "title": "The wrong station",
+        "lines": [
+          { "text": "ミンジ さん は {大学|だいがく} に {通|かよ}いながら、スーパー で アルバイト を して います。", "translation": "Minji goes to university and works part-time at a supermarket." },
+          { "text": "{毎朝|まいあさ}、{日本語|にほんご} の {会話|かいわ} を イヤホン で {聞|き}きながら {駅|えき} まで {歩|ある}きます。", "translation": "Every morning Minji walks to the station, listening to Japanese conversations on earbuds." },
+          { "text": "{生活|せいかつ} は {忙|いそが}しい です が、{大学|だいがく} も アルバイト も、{両方|りょうほう} {好|す}き です。", "translation": "Life is busy, but Minji likes both, university and the job." },
+          { "text": "{昨日|きのう} は {働|はたら}きすぎて、とても {疲|つか}れて しまいました。", "translation": "Yesterday Minji worked too much and got very tired." },
+          { "text": "{晩|ばん}ご{飯|はん} を {食|た}べないで {電車|でんしゃ} に {乗|の}りました。", "translation": "Minji got on the train without eating dinner." },
+          { "text": "{電車|でんしゃ} で、{試験|しけん} の こと を {考|かんが}えながら {寝|ね}て しまいました。", "translation": "On the train, while thinking about an exam, Minji fell asleep." },
+          { "text": "{起|お}きたら、{知|し}らない {駅|えき} でした。{遠|とお}く に {夜|よる} の {海|うみ} が {見|み}えました。", "translation": "On waking up, it was an unknown station. In the distance you could see the sea at night." },
+          { "text": "ミンジ さん は {海|うみ} を {見|み}ながら、コンビニ で {買|か}った パン を {食|た}べました。", "translation": "Looking at the sea, Minji ate some bread from a convenience store." },
+          { "text": "とても きれい でした。でも、{明日|あした} は {寝|ね}ないで {帰|かえ}ります。", "translation": "It was beautiful. But tomorrow Minji will go home without falling asleep." }
+        ],
+        "check": {
+          "q": "Why did Minji end up by the sea?",
+          "options": ["Minji wanted to eat there", "Minji took a day off", "Minji fell asleep on the train"],
+          "answer": 2,
+          "why": "寝てしまいました says that it happened by accident. After that: 起きたら、知らない駅でした."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 朝ご飯を食べないで来ました mean?",
+          "options": ["I came without having breakfast", "I came because there was no breakfast", "I had breakfast while coming here"],
+          "answer": 0,
+          "why": "食べないで is \"without eating\"."
+        },
+        {
+          "q": "How do you say \"I listen to the news while cooking\"?",
+          "options": ["料理するながらニュースを聞きます", "料理しないでニュースを聞きます", "料理しながらニュースを聞きます", "ニュースを聞くながら料理します"],
+          "answer": 2,
+          "why": "します loses ます: 料理しながら. ながら never follows the dictionary form."
+        }
+      ],
+      "culture": "ながら has become a word for a whole habit. ながらスマホ means using your phone while doing something else, and posters in stations warn against it. It is also against the law to look at your phone while riding a bicycle, and since April 2026 the police can give cyclists a ticket for it."
+    }
+  ]
+}

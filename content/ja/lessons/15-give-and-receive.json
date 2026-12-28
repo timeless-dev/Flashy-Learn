@@ -1,0 +1,644 @@
+{
+  "slug": "give-and-receive",
+  "title": "Give, get and help each other",
+  "goal": "Give and receive, ask favours, plan and advise.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "give-and-get",
+      "title": "Give and get: あげる, くれる, もらう",
+      "goal": "Say who gave what to whom.",
+      "description": "Learn the three Japanese verbs for giving and receiving: あげる, くれる and もらう. See which way the present goes, with に and から, a table and a dialogue.",
+      "intro": "In English a present is given, no matter who gets it. Japanese looks at the direction: does it go away from me or come to me? That's why there are two verbs for \"give\" and one for \"get\". Once you see the direction, the three are easy to tell apart.",
+      "sentence": {
+        "text": "{友達|ともだち} が {花瓶|かびん} を くれました。",
+        "translation": "A friend gave me a vase.",
+        "parts": [
+          { "t": "{友達|ともだち}", "means": "friend" },
+          { "t": "が", "means": "marks the giver" },
+          { "t": "{花瓶|かびん}", "means": "vase" },
+          { "t": "を", "means": "marks the present" },
+          { "t": "くれました", "means": "gave (to me)", "note": "\"To me\" is already in the verb, so you don't have to say 私に.", "grammar": true }
+        ]
+      },
+      "words": ["kureru", "morau", "kabin", "yubiwa", "omocha", "okurimono", "oiwai", "orei"],
+      "grammar": {
+        "title": "Which way does the present go?",
+        "body": [
+          "あげる is \"give\" when the present goes away from me: 私は美咲さんに本をあげました. It also works between two other people: 由美さんは健太さんに本をあげました.",
+          "くれる is \"give\" when the present comes to me: 友達が本をくれました. My family counts as my side, so a present for my little brother takes くれる too.",
+          "もらう is \"get\". Now the person who gets it is the topic, and the giver takes に or から: 私は友達に本をもらいました. When you get something from a company or a school, use から.",
+          "くれる and もらう often tell the same event from two sides. 友達が本をくれました looks at the friend. 友達に本をもらいました looks at me."
+        ],
+        "pattern": "giver は person に … を あげる / giver が … を くれる / I は giver に … を もらう",
+        "table": {
+          "head": ["", "あげる", "くれる", "もらう"],
+          "rows": [
+            ["Direction", "away from me", "to me, to my family", "I get it"],
+            ["は or が marks", "the giver", "the giver", "the one who gets it"],
+            ["に marks", "the one who gets it", "me (often left out)", "the giver"],
+            ["polite", "あげます", "くれます", "もらいます"],
+            ["past", "あげました", "くれました", "もらいました"],
+            ["short past", "あげた", "くれた", "もらった"],
+            ["short, not", "あげない", "くれない", "もらわない"]
+          ]
+        },
+        "examples": [
+          { "text": "{私|わたし} は {美咲|みさき} さん に {指輪|ゆびわ} を あげました。", "translation": "I gave Misaki a ring." },
+          { "text": "{田中|たなか} さん が {弟|おとうと} に おもちゃ を くれました。", "translation": "Tanaka gave my little brother a toy." },
+          { "text": "{母|はは} に {時計|とけい} を もらいました。", "translation": "I got a watch from my mother." }
+        ],
+        "tip": "あげる also means \"to raise\". Picture yourself holding a present up to someone else. So it never comes to you: that is くれる.",
+        "check": {
+          "q": "Your friend gave you a book. Which sentence says so?",
+          "options": ["友達が本をくれました", "友達が本をあげました", "友達が本をもらいました"],
+          "answer": 0,
+          "why": "The book came to you, so くれました. With もらいました your friend would be the one who got it."
+        }
+      },
+      "fill": [
+        { "text": "{健太|けんた} さん が {私|わたし} に チケット を __。", "translation": "Kenta gave me a ticket.", "options": ["あげました", "もらいました", "くれました"], "answer": 2, "why": "The ticket comes to me, so \"gave\" is くれました." },
+        { "text": "{姉|あね} __ セーター を もらいました。", "translation": "I got a jumper from my older sister.", "options": ["を", "に", "で"], "answer": 1, "why": "With もらう, the giver takes に or から." },
+        {
+          "text": "{友達|ともだち} の {結婚|けっこん} の お{祝|いわ}い に、{花瓶|かびん} を __。",
+          "translation": "I gave a vase as a present for a friend's wedding.",
+          "options": ["あげました", "くれました", "もらいました"],
+          "answer": 0,
+          "why": "The vase goes away from me, to my friend: あげました."
+        }
+      ],
+      "build": [
+        {
+          "en": "Kenta gave me flowers.",
+          "tiles": ["{健太|けんた} さん", "が", "{花|はな}", "を", "くれました。"],
+          "also": [["{花|はな}", "を", "{健太|けんた} さん", "が", "くれました。"]]
+        },
+        {
+          "en": "I got a ring from my mother.",
+          "tiles": ["{母|はは}", "に", "{指輪|ゆびわ}", "を", "もらいました。"],
+          "also": [["{指輪|ゆびわ}", "を", "{母|はは}", "に", "もらいました。"]]
+        },
+        {
+          "en": "I gave Tanaka a wedding present.",
+          "tiles": ["{田中|たなか} さん に", "{結婚|けっこん}", "の", "お{祝|いわ}い を", "あげました。"],
+          "also": [["{結婚|けっこん}", "の", "お{祝|いわ}い を", "{田中|たなか} さん に", "あげました。"]]
+        }
+      ],
+      "grow": [
+        { "text": "もらいました。", "translation": "I got it.", "note": "The verb already says that you are the one who gets something." },
+        { "text": "{本|ほん} を もらいました。", "translation": "I got a book.", "note": "を marks what you got." },
+        { "text": "{友達|ともだち} に {本|ほん} を もらいました。", "translation": "I got a book from a friend.", "note": "The giver takes に. Here it means \"from\"." },
+        { "text": "{誕生日|たんじょうび} に {友達|ともだち} から {本|ほん} を もらいました。", "translation": "I got a book from a friend for my birthday.", "note": "The day takes に as well. With から for the giver you avoid two に in a row." }
+      ],
+      "mistakes": [
+        {
+          "en": "My friend gave me a book.",
+          "wrong": "{友達|ともだち} が {私|わたし} に {本|ほん} を あげました。",
+          "right": "{友達|ともだち} が {私|わたし} に {本|ほん} を くれました。",
+          "why": "English has one \"give\". In Japanese, whatever comes to you takes くれる, never あげる."
+        },
+        {
+          "en": "Yumi got a ring from Naoki.",
+          "wrong": "{直樹|なおき} さん は {由美|ゆみ} さん に {指輪|ゆびわ} を もらいました。",
+          "right": "{由美|ゆみ} さん は {直樹|なおき} さん に {指輪|ゆびわ} を もらいました。",
+          "why": "The first sentence says that Naoki got the ring. With もらう, は marks the one who gets it and に the giver."
+        }
+      ],
+      "dialogue": {
+        "scene": "It's Sakura's birthday. Kenta has brought a present.",
+        "lines": [
+          { "who": "Kenta", "text": "さくら さん、お{誕生日|たんじょうび} おめでとう ございます。", "translation": "Happy birthday, Sakura." },
+          { "who": "Sakura", "text": "ありがとう ございます。わあ、きれい な {花瓶|かびん} です ね！ どこ で {買|か}いました か。", "translation": "Thank you. Oh, what a pretty vase! Where did you buy it?" },
+          { "who": "Kenta", "text": "{去年|きょねん}、{友達|ともだち} に もらいました。", "translation": "I got it from a friend last year." },
+          { "who": "Sakura", "text": "その {友達|ともだち} は {誰|だれ} です か。", "translation": "Who is that friend?" },
+          { "who": "Kenta", "text": "{美咲|みさき} さん です。{美咲|みさき} さん が くれました。", "translation": "Misaki. Misaki gave it to me." },
+          { "who": "Sakura", "text": "そう です か…。これ は {私|わたし} が {美咲|みさき} さん に あげた {花瓶|かびん} です。", "translation": "I see … This is the vase I gave Misaki." }
+        ],
+        "check": { "q": "Who had the vase first?", "options": ["Misaki", "Kenta", "Sakura"], "answer": 2, "why": "Sakura says 私が美咲さんにあげた花瓶です, \"the vase I gave Misaki\". From Misaki it went to Kenta, and now it's back." }
+      },
+      "test": [
+        {
+          "q": "田中さんが弟に本をくれました. Whose younger brother got the book?",
+          "options": ["Tanaka's", "The speaker's", "The listener's"],
+          "answer": 1,
+          "why": "くれる brings the present to me or my family. So 弟 is the speaker's own brother."
+        },
+        { "q": "アンナさんにお土産をもらいました. Who gave the souvenir?", "options": ["The speaker", "Nobody knows", "Anna"], "answer": 2, "why": "With もらう, に marks the giver: \"I got a souvenir from Anna\"." }
+      ],
+      "culture": "A gift, 贈り物, often brings a gift back. This お返し is usually worth about a third to a half of what you got. Wedding guests give money in a decorated envelope, and friends often choose 30,000 yen: an amount that starts with an odd number can't be split evenly in two."
+    },
+    {
+      "slug": "do-a-favour",
+      "title": "A friend helped me: favours",
+      "goal": "Say who did something for whom.",
+      "description": "Use the て-form with くれる, もらう and あげる to talk about favours in Japanese: 手伝ってくれました, 教えてもらいました. And when てあげる sounds pushy.",
+      "intro": "A friend carries your boxes, your sister explains the kanji, a neighbour fixes your bike. In Japanese you don't only say what they did, you also say that it was a kindness. The three verbs for presents do that job too: just put them after the て-form.",
+      "sentence": {
+        "text": "{友達|ともだち} が {荷物|にもつ} を {運|はこ}んで くれました。",
+        "translation": "A friend carried my luggage for me.",
+        "parts": [
+          { "t": "{友達|ともだち}", "means": "friend" },
+          { "t": "が", "means": "marks who helped" },
+          { "t": "{荷物|にもつ}", "means": "luggage" },
+          { "t": "を", "means": "marks what was carried" },
+          { "t": "{運|はこ}んで", "means": "carry", "note": "The て-form of 運ぶ.", "grammar": true },
+          { "t": "くれました", "means": "did it for me", "note": "The same くれる as for presents. Here the present is an action.", "grammar": true }
+        ]
+      },
+      "words": ["hakobu", "nimotsu", "tetsudau", "oshieru", "naosu", "kasu", "hikkosu", "yasashii-1178"],
+      "grammar": {
+        "title": "An action as a present",
+        "body": [
+          "Put くれる after the て-form and you say \"did it for me\": 運んでくれました. Without くれました it is a bare fact and sounds as if you didn't care. So Japanese speakers add it nearly every time someone helps them.",
+          "てもらう tells the same thing from your side. The helper takes に: 友達に荷物を運んでもらいました, \"I had a friend carry my luggage\". It often means that you asked for it.",
+          "てあげる is for what you do for someone else: 弟に本を読んであげました. Be careful with it. Said to the person's face, it can sound like \"look how kind I am\". To offer help, say 手伝いましょうか.",
+          "手伝う means helping with a task, and the task takes を: 掃除を手伝ってくれました, \"helped me with the cleaning\"."
+        ],
+        "pattern": "helper が 〜て くれる / helper に 〜て もらう / person に 〜て あげる",
+        "table": {
+          "head": ["Verb", "… for me", "I had it done", "… for someone else"],
+          "rows": [
+            ["{教|おし}える", "{教|おし}えて くれる", "{教|おし}えて もらう", "{教|おし}えて あげる"],
+            ["{貸|か}す", "{貸|か}して くれる", "{貸|か}して もらう", "{貸|か}して あげる"],
+            ["{直|なお}す", "{直|なお}して くれる", "{直|なお}して もらう", "{直|なお}して あげる"],
+            ["{運|はこ}ぶ", "{運|はこ}んで くれる", "{運|はこ}んで もらう", "{運|はこ}んで あげる"],
+            ["{手伝|てつだ}う", "{手伝|てつだ}って くれる", "{手伝|てつだ}って もらう", "{手伝|てつだ}って あげる"],
+            ["{掃除|そうじ} する", "{掃除|そうじ} して くれる", "{掃除|そうじ} して もらう", "{掃除|そうじ} して あげる"],
+            ["{来|く}る", "{来|き}て くれる", "{来|き}て もらう", "{来|き}て あげる"]
+          ]
+        },
+        "examples": [
+          { "text": "{姉|あね} が {漢字|かんじ} を {教|おし}えて くれました。", "translation": "My older sister taught me kanji." },
+          { "text": "{直樹|なおき} さん に {自転車|じてんしゃ} を {直|なお}して もらいました。", "translation": "I had Naoki fix my bike." },
+          { "text": "{弟|おとうと} に {本|ほん} を {読|よ}んで あげました。", "translation": "I read a book to my little brother." }
+        ],
+        "tip": "The arrows are the same as for presents: くれる comes to me, あげる goes away from me, もらう is what I get.",
+        "check": {
+          "q": "Kenta lent you an umbrella and you're glad about it. What do you say?",
+          "options": ["健太さんが傘を貸してあげました", "健太さんが傘を貸してもらいました", "健太さんが傘を貸してくれました"],
+          "answer": 2,
+          "why": "The favour came to you, so てくれました. With もらいました you would need 健太さんに."
+        }
+      },
+      "fill": [
+        {
+          "text": "{父|ちち} が {私|わたし} の パソコン を {直|なお}して __。",
+          "translation": "My father fixed my computer for me.",
+          "options": ["あげました", "くれました", "もらいました"],
+          "answer": 1,
+          "why": "My father is the helper, marked with が, and the favour comes to me."
+        },
+        { "text": "{友達|ともだち} __ {写真|しゃしん} を {見|み}せて もらいました。", "translation": "I had a friend show me the photos.", "options": ["に", "が", "を"], "answer": 0, "why": "With てもらう, the person who does it takes に." },
+        {
+          "text": "{荷物|にもつ} が {重|おも}い です か。{手伝|てつだ}い__。",
+          "translation": "Is your luggage heavy? Shall I help you?",
+          "options": ["ました か", "たい です か", "ましょう か"],
+          "answer": 2,
+          "why": "ましょうか is the friendly way to offer help. てあげます would sound pushy here."
+        }
+      ],
+      "build": [
+        {
+          "en": "A friend carried my luggage for me.",
+          "tiles": ["{友達|ともだち} が", "{荷物|にもつ}", "を", "{運|はこ}んで", "くれました。"],
+          "also": [["{荷物|にもつ}", "を", "{友達|ともだち} が", "{運|はこ}んで", "くれました。"]]
+        },
+        {
+          "en": "I had my older sister teach me the piano.",
+          "tiles": ["{姉|あね} に", "ピアノ を", "{教|おし}えて", "もらいました。"],
+          "also": [["ピアノ を", "{姉|あね} に", "{教|おし}えて", "もらいました。"]]
+        },
+        { "en": "The teacher who taught me Japanese was kind.", "tiles": ["{日本語|にほんご} を", "{教|おし}えて", "くれた", "{先生|せんせい} は", "{優|やさ}しかった", "です。"] }
+      ],
+      "grow": [
+        { "text": "{運|はこ}んで くれました。", "translation": "They carried it for me.", "note": "The て-form and くれました. You can already hear that you're grateful." },
+        { "text": "{荷物|にもつ} を {運|はこ}んで くれました。", "translation": "They carried my luggage for me.", "note": "を marks what was carried." },
+        { "text": "{友達|ともだち} が {荷物|にもつ} を {運|はこ}んで くれました。", "translation": "A friend carried my luggage for me.", "note": "The helper takes が." },
+        { "text": "{引|ひ}っ{越|こ}した とき、{友達|ともだち} が {荷物|にもつ} を {運|はこ}んで くれました。", "translation": "When I moved, a friend carried my luggage for me.", "note": "とき puts the scene in front of everything else." }
+      ],
+      "mistakes": [
+        { "en": "Shall I carry your bag? (to your boss)", "wrong": "かばん を {持|も}って あげます。", "right": "かばん を {持|も}ちましょう か。", "why": "てあげます tells your boss that you are doing them a kindness. ましょうか simply offers." },
+        {
+          "en": "My mother made me lunch.",
+          "wrong": "{母|はは} が {昼|ひる}ご{飯|はん} を {作|つく}って もらいました。",
+          "right": "{母|はは} が {昼|ひる}ご{飯|はん} を {作|つく}って くれました。",
+          "why": "With が the helper is the subject, so the verb is くれました. If you want もらいました, say 母に."
+        }
+      ],
+      "dialogue": {
+        "scene": "Monday. Mark moved to a new flat at the weekend, and Misaki asks about it.",
+        "lines": [
+          { "who": "Misaki", "text": "マーク さん、{週末|しゅうまつ} に {引|ひ}っ{越|こ}しました か。", "translation": "Mark, did you move at the weekend?" },
+          { "who": "Mark", "text": "はい。{友達|ともだち} が {三人|さんにん} {来|き}て くれました。", "translation": "Yes. Three friends came to help me." },
+          { "who": "Misaki", "text": "いい です ね。{荷物|にもつ} を {運|はこ}んで もらいました か。", "translation": "That's nice. Did you have them carry your things?" },
+          { "who": "Mark", "text": "はい。{健太|けんた} さん は {机|つくえ} を {運|はこ}んで くれました。{由美|ゆみ} さん は {台所|だいどころ} を {掃除|そうじ} して くれました。", "translation": "Yes. Kenta carried the desk. Yumi cleaned the kitchen." },
+          { "who": "Misaki", "text": "{直樹|なおき} さん は {何|なに} を して くれました か。", "translation": "And what did Naoki do for you?" },
+          { "who": "Mark", "text": "ピアノ を {弾|ひ}いて くれました。", "translation": "Naoki played the piano for us." },
+          { "who": "Misaki", "text": "{荷物|にもつ} は {運|はこ}びません でした か。", "translation": "Naoki didn't carry anything?" },
+          { "who": "Mark", "text": "はい。でも、ピアノ は とても {上手|じょうず} でした。", "translation": "No. But the piano was very good." }
+        ],
+        "check": {
+          "q": "What did Naoki do on moving day?",
+          "options": ["Naoki played the piano", "Naoki cleaned the kitchen", "Naoki carried the desk"],
+          "answer": 0,
+          "why": "ピアノを弾いてくれました. Mark still says くれました, because it was kindly meant. The はい in the last line means \"that's right, nothing\"."
+        }
+      },
+      "test": [
+        { "q": "田中さんに窓を閉めてもらいました. Who closed the window?", "options": ["The speaker", "Tanaka", "We don't know"], "answer": 1, "why": "With てもらう, に marks the person who did it for you." },
+        {
+          "q": "An older neighbour is carrying heavy bags. What do you say?",
+          "options": ["手伝ってあげます", "手伝ってくれました", "手伝ってもらいます", "手伝いましょうか"],
+          "answer": 3,
+          "why": "ましょうか offers help without sounding proud of it. てあげます can sound pushy."
+        }
+      ],
+      "culture": "When people move, many visit the new neighbours with a small gift such as a towel or some sweets, though this is getting rarer in big cities. There is also a noodle for the day, 引っ越しそば. It's a play on words: そば means buckwheat noodles, but also \"near\"."
+    },
+    {
+      "slug": "could-you",
+      "title": "Could you explain it? Polite favours",
+      "goal": "Ask for a favour as politely as the moment needs.",
+      "description": "Ask for favours in Japanese in three steps: てくれませんか, てもらえますか and ていただけませんか. Learn which one fits a friend, a colleague or a teacher.",
+      "intro": "With てください you can ask for things, but it leaves no room for a no. For a real favour you ask a question. Japanese gives you three handy endings, from friendly to very polite. Choose by two things: who you are asking and how much work it is.",
+      "sentence": {
+        "text": "すみません、もう {一度|いちど} {説明|せつめい} して いただけません か。",
+        "translation": "Excuse me, could you please explain it once more?",
+        "parts": [
+          { "t": "すみません", "means": "excuse me", "note": "The usual start of a request." },
+          { "t": "もう {一度|いちど}", "means": "once more" },
+          { "t": "{説明|せつめい} して", "means": "explain", "note": "The て-form of 説明する.", "grammar": true },
+          { "t": "いただけません か", "means": "could you please …?", "note": "Word for word: \"can't I receive it?\". It is the humble partner of もらう. Learn it as one piece.", "grammar": true }
+        ]
+      },
+      "words": ["setsumei", "okuru", "shiraberu", "kopiisuru", "annai", "shoukai", "honyaku", "onegai-shimasu"],
+      "grammar": {
+        "title": "Three steps of politeness",
+        "body": [
+          "All three endings follow the て-form, like the favours in the last lesson. てくれませんか asks \"won't you do it for me?\". It is friendly and polite: good for people you know well.",
+          "てもらえますか asks \"can I have it done?\". It is neutral and safe with colleagues and in shops. ていただけませんか is very polite. Use it with teachers, bosses and strangers, or when the favour is a big one.",
+          "もらえますか and いただけませんか are about you, the one who receives. So don't add \"you\": just say what you need.",
+          "To a close friend the short てくれる？ is enough. And to say yes to help or to order something, use お願いします: コーヒーをお願いします."
+        ],
+        "pattern": "て-form + くれませんか / もらえますか / いただけませんか",
+        "table": {
+          "head": ["Verb", "Friendly", "Polite", "Very polite"],
+          "rows": [
+            ["{送|おく}る", "{送|おく}って くれません か", "{送|おく}って もらえます か", "{送|おく}って いただけません か"],
+            ["{調|しら}べる", "{調|しら}べて くれません か", "{調|しら}べて もらえます か", "{調|しら}べて いただけません か"],
+            ["{書|か}く", "{書|か}いて くれません か", "{書|か}いて もらえます か", "{書|か}いて いただけません か"],
+            ["{直|なお}す", "{直|なお}して くれません か", "{直|なお}して もらえます か", "{直|なお}して いただけません か"],
+            ["{説明|せつめい} する", "{説明|せつめい} して くれません か", "{説明|せつめい} して もらえます か", "{説明|せつめい} して いただけません か"],
+            ["{来|く}る", "{来|き}て くれません か", "{来|き}て もらえます か", "{来|き}て いただけません か"]
+          ]
+        },
+        "examples": [
+          { "text": "{荷物|にもつ} を {運|はこ}んで くれません か。", "translation": "Would you carry the luggage for me? (To someone you know well.)" },
+          { "text": "これ を コピー して もらえます か。", "translation": "Could you photocopy this? (To a colleague.)" },
+          { "text": "{町|まち} を {案内|あんない} して いただけません か。", "translation": "Would you mind showing me around the town? (To someone you hardly know.)" }
+        ],
+        "tip": "Longer is politer, as with ありがとう and ありがとうございます. いただけませんか is the longest of the three.",
+        "check": {
+          "q": "You ask your teacher to correct your translation. What fits best?",
+          "options": ["翻訳を直してくれる？", "翻訳を直していただけませんか", "翻訳を直してあげませんか"],
+          "answer": 1,
+          "why": "A teacher and some real work: that calls for the politest step. てくれる？ is for close friends, and てあげませんか is about helping someone else."
+        }
+      },
+      "fill": [
+        {
+          "text": "メール を {送|おく}って __ か。",
+          "translation": "Could you send me an email? (To a colleague.)",
+          "options": ["もらいました", "あげます", "もらえます"],
+          "answer": 2,
+          "why": "もらえますか asks \"can I have it done?\". あげます goes the wrong way, away from you."
+        },
+        {
+          "text": "{友達|ともだち} を {紹介|しょうかい} __ くれません か。",
+          "translation": "Would you introduce your friend to me?",
+          "options": ["して", "する", "します"],
+          "answer": 0,
+          "why": "All three endings follow the て-form. 紹介する becomes 紹介して."
+        },
+        {
+          "text": "{先生|せんせい}、これ を {英語|えいご} に {翻訳|ほんやく} して __ か。",
+          "translation": "Would you mind translating this into English? (To your teacher.)",
+          "options": ["くれる", "いただけません", "あげません"],
+          "answer": 1,
+          "why": "To a teacher you use the very polite いただけませんか. くれるか sounds rough."
+        }
+      ],
+      "build": [
+        { "en": "Could you explain it in English? (To a colleague.)", "tiles": ["{英語|えいご}", "で", "{説明|せつめい} して", "もらえます", "か。"] },
+        { "en": "Would you mind looking up the train times?", "tiles": ["{電車|でんしゃ} の", "{時間|じかん} を", "{調|しら}べて", "いただけません", "か。"] },
+        { "en": "Would you photocopy this notebook for me? (Friendly.)", "tiles": ["この", "ノート", "を", "コピー して", "くれません", "か。"] }
+      ],
+      "grow": [
+        { "text": "{教|おし}えて いただけません か。", "translation": "Could you please tell me?", "note": "教える is \"teach\", but also \"tell\"." },
+        { "text": "{道|みち} を {教|おし}えて いただけません か。", "translation": "Could you please tell me the way?", "note": "を marks what you want to know." },
+        { "text": "{駅|えき} まで の {道|みち} を {教|おし}えて いただけません か。", "translation": "Could you please tell me the way to the station?", "note": "駅まで の stands in front of 道 and says which way you mean." },
+        { "text": "すみません、{駅|えき} まで の {道|みち} を {教|おし}えて いただけません か。", "translation": "Excuse me, could you please tell me the way to the station?", "note": "すみません opens the request. Now you can ask any stranger." }
+      ],
+      "mistakes": [
+        { "en": "Could you help me?", "wrong": "{手伝|てつだ}って もらいます か。", "right": "{手伝|てつだ}って もらえます か。", "why": "もらいますか asks \"will you get help?\". The request needs もらえますか, \"can I get …?\"." },
+        { "en": "Could you wait, please? (to your teacher)", "wrong": "{先生|せんせい}、{待|ま}って くれる？", "right": "{先生|せんせい}、{待|ま}って いただけません か。", "why": "てくれる？ is casual and only for friends and family." }
+      ],
+      "dialogue": {
+        "scene": "At the office. Anna walks over to Tanaka's desk.",
+        "lines": [
+          { "who": "Anna", "text": "{田中|たなか} さん、すみません。この メール を {日本語|にほんご} に {翻訳|ほんやく} して いただけません か。", "translation": "Tanaka, excuse me. Would you mind translating this email into Japanese?" },
+          { "who": "Tanaka", "text": "はい、いい です よ。", "translation": "Sure, no problem." },
+          { "who": "Anna", "text": "ありがとう ございます。それから、{会議|かいぎ} の {時間|じかん} も {調|しら}べて いただけません か。", "translation": "Thank you. And would you mind looking up the time of the meeting too?" },
+          { "who": "Tanaka", "text": "…はい。", "translation": "… All right." },
+          { "who": "Anna", "text": "それから、{部長|ぶちょう} に その メール を {送|おく}って いただけません か。", "translation": "And then, would you mind sending the email to the head of department?" },
+          { "who": "Tanaka", "text": "アンナ さん、アンナ さん の {仕事|しごと} は {何|なん} です か。", "translation": "Anna, what is your job?" },
+          { "who": "Anna", "text": "{田中|たなか} さん に お{願|ねが}い する {仕事|しごと} です。", "translation": "My job is asking you." }
+        ],
+        "check": {
+          "q": "Why does Tanaka ask about Anna's job?",
+          "options": ["They have only just met", "Tanaka is asked to do all of the work", "Anna wants to work somewhere else"],
+          "answer": 1,
+          "why": "Translating, looking up the time, sending the email: Anna leaves everything to Tanaka, very politely."
+        }
+      },
+      "test": [
+        { "q": "Which request is the most polite?", "options": ["送ってください", "送ってもらえますか", "送っていただけませんか", "送ってくれませんか"], "answer": 2, "why": "いただけませんか is the top step. ください isn't even a question." },
+        {
+          "q": "Someone asks you 町を案内してもらえますか. What do they want?",
+          "options": ["You should show them around", "They will show you around", "They were shown around yesterday"],
+          "answer": 0,
+          "why": "てもらえますか means \"can I have it done?\". They would receive the favour, so you are the guide."
+        }
+      ],
+      "culture": "When people in Japan can't do you a favour, they seldom say いいえ. You will hear すみません、それはちょっと… and then a pause. That is a no. In emails with a request, nearly everyone closes with よろしくお願いします."
+    },
+    {
+      "slug": "im-going-to",
+      "title": "I'm going to: plans and intentions",
+      "goal": "Talk about your plans and make suggestions to friends.",
+      "description": "Talk about plans in Japanese: the let's form 行こう and 食べよう, 〜ようと思っています for ideas and つもりです for firm plans. With a table of all verb groups.",
+      "intro": "Next month you'll start the piano, next year you'll quit coffee. Some plans are still an idea, others are decided. Japanese has a form for each. You also learn the short form of ましょう, so that you can say \"let's go!\" to friends.",
+      "sentence": {
+        "text": "{来月|らいげつ}、ピアノ を {始|はじ}めよう と {思|おも}って います。",
+        "translation": "I'm thinking of starting the piano next month.",
+        "parts": [
+          { "t": "{来月|らいげつ}", "means": "next month" },
+          { "t": "ピアノ", "means": "piano" },
+          { "t": "を", "means": "marks what is started" },
+          { "t": "{始|はじ}めよう", "means": "let me start", "note": "The let's form of 始める. On its own it means \"let's start\".", "grammar": true },
+          { "t": "と", "means": "marks the thought", "note": "The same と as in と思います." },
+          { "t": "{思|おも}って います", "means": "am thinking", "note": "ています, because the plan has been in your head for some time.", "grammar": true }
+        ]
+      },
+      "words": ["tsumori", "hajimeru", "raigetsu", "yameru", "tsuzukeru", "kimeru", "keikaku", "shourai"],
+      "grammar": {
+        "title": "The let's form, 〜ようと思っています and つもりです",
+        "body": [
+          "The let's form is the short form of ましょう. Verbs like 食べる swap る for よう: 食べよう. The others change their last sound to a long o: 行く → 行こう, 飲む → 飲もう. Irregular: する → しよう, 来る → 来よう. On its own you say it to friends: 行こう！",
+          "Add と思っています and it becomes a plan: 行こうと思っています, \"I'm thinking of going\". The plan can still change.",
+          "The dictionary form + つもりです is firmer: 行くつもりです, \"I intend to go\". For what you will not do, put the ない-form in front: 行かないつもりです.",
+          "Use つもり for your own plans. If you ask a teacher or a boss 行くつもりですか, it can sound like criticism. Ask 行きますか instead."
+        ],
+        "pattern": "let's form + と思っています / dictionary form + つもりです",
+        "table": {
+          "head": ["Verb", "Let's …", "I'm thinking of …", "I intend to …"],
+          "rows": [
+            ["{食|た}べる", "{食|た}べよう", "{食|た}べよう と {思|おも}って います", "{食|た}べる つもり です"],
+            ["{始|はじ}める", "{始|はじ}めよう", "{始|はじ}めよう と {思|おも}って います", "{始|はじ}める つもり です"],
+            ["{買|か}う", "{買|か}おう", "{買|か}おう と {思|おも}って います", "{買|か}う つもり です"],
+            ["{行|い}く", "{行|い}こう", "{行|い}こう と {思|おも}って います", "{行|い}く つもり です"],
+            ["{話|はな}す", "{話|はな}そう", "{話|はな}そう と {思|おも}って います", "{話|はな}す つもり です"],
+            ["{待|ま}つ", "{待|ま}とう", "{待|ま}とう と {思|おも}って います", "{待|ま}つ つもり です"],
+            ["{飲|の}む", "{飲|の}もう", "{飲|の}もう と {思|おも}って います", "{飲|の}む つもり です"],
+            ["{帰|かえ}る", "{帰|かえ}ろう", "{帰|かえ}ろう と {思|おも}って います", "{帰|かえ}る つもり です"],
+            ["する", "しよう", "しよう と {思|おも}って います", "する つもり です"],
+            ["{来|く}る", "{来|こ}よう", "{来|こ}よう と {思|おも}って います", "{来|く}る つもり です"]
+          ]
+        },
+        "examples": [
+          { "text": "{疲|つか}れた。{帰|かえ}ろう！", "translation": "I'm tired. Let's go home! (To a friend.)" },
+          { "text": "{週末|しゅうまつ}、{部屋|へや} を {片付|かたづ}けよう と {思|おも}って います。", "translation": "I'm thinking of tidying my room at the weekend." },
+          { "text": "{将来|しょうらい}、{日本|にほん} で {働|はたら}く つもり です。", "translation": "I intend to work in Japan in the future." }
+        ],
+        "tip": "Listen for the long o: 行こう, 飲もう, しよう. It is the sound of a plan.",
+        "check": { "q": "What is the let's form of 飲む?", "options": ["飲よう", "飲みよう", "飲もう"], "answer": 2, "why": "飲む ends in む, so む becomes もう. Only verbs like 食べる take よう." }
+      },
+      "fill": [
+        {
+          "text": "{来月|らいげつ}、{水泳|すいえい} を {始|はじ}め__ と {思|おも}って います。",
+          "translation": "I'm thinking of taking up swimming next month.",
+          "options": ["おう", "よう", "ます"],
+          "answer": 1,
+          "why": "始める is a verb like 食べる: る goes and よう comes."
+        },
+        {
+          "text": "{今年|ことし} は {車|くるま} を {買|か}わない __ です。",
+          "translation": "I don't intend to buy a car this year.",
+          "options": ["つもり", "と", "に"],
+          "answer": 0,
+          "why": "つもり follows the ない-form directly and says what you've decided not to do."
+        },
+        { "text": "{一緒|いっしょ} に お{茶|ちゃ} を {飲|の}__！", "translation": "Let's have tea together! (To a friend.)", "options": ["みよう", "よう", "もう"], "answer": 2, "why": "飲む changes む to もう. It is the casual twin of 飲みましょう." }
+      ],
+      "build": [
+        { "en": "I'm thinking of quitting my job.", "tiles": ["{仕事|しごと} を", "やめよう", "と", "{思|おも}って", "います。"] },
+        { "en": "I intend to live in Tokyo in the future.", "tiles": ["{将来|しょうらい}、", "{東京|とうきょう} に", "{住|す}む", "つもり", "です。"] },
+        {
+          "en": "Let's decide on the plan tomorrow. (To a friend.)",
+          "tiles": ["{計画|けいかく} は", "{明日|あした}", "{決|き}めよう。"],
+          "also": [["{明日|あした}", "{計画|けいかく} は", "{決|き}めよう。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{始|はじ}めよう。", "translation": "Let's start.", "note": "The let's form on its own: a suggestion to friends." },
+        { "text": "{運動|うんどう} を {始|はじ}めよう。", "translation": "Let's start exercising.", "note": "を marks what you start." },
+        { "text": "{運動|うんどう} を {始|はじ}めよう と {思|おも}って います。", "translation": "I'm thinking of starting to exercise.", "note": "With と思っています the suggestion becomes your own plan, and polite." },
+        { "text": "{来月|らいげつ}、{運動|うんどう} を {始|はじ}めよう と {思|おも}って います。", "translation": "I'm thinking of starting to exercise next month.", "note": "The time goes to the front. 来月 needs no に." }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm thinking of going to Japan.",
+          "wrong": "{日本|にほん} に {行|い}きます と {思|おも}って います。",
+          "right": "{日本|にほん} に {行|い}こう と {思|おも}って います。",
+          "why": "ます can't stand before と思っています. For your own plan, use the let's form."
+        },
+        { "en": "I'm thinking of going home.", "wrong": "{帰|かえ}よう と {思|おも}って います。", "right": "{帰|かえ}ろう と {思|おも}って います。", "why": "帰る only looks like 食べる. It becomes 帰ります, not 帰ます, so る changes to ろう." }
+      ],
+      "dialogue": {
+        "scene": "It's the last day of the year. Kenta and Naoki are old friends and speak casually.",
+        "lines": [
+          { "who": "Kenta", "text": "{直樹|なおき}、{来年|らいねん} の {計画|けいかく} は {何|なに}？", "translation": "Naoki, what's your plan for next year?" },
+          { "who": "Naoki", "text": "{毎朝|まいあさ} {走|はし}ろう と {思|おも}って いる。", "translation": "I'm thinking of running every morning." },
+          { "who": "Kenta", "text": "すごい！ いつ {始|はじ}める？", "translation": "Wow! When do you start?" },
+          { "who": "Naoki", "text": "{明日|あした} {始|はじ}める つもり。", "translation": "I'm planning to start tomorrow." },
+          { "who": "Kenta", "text": "でも、{去年|きょねん} も {走|はし}った ね。{何日|なんにち} {続|つづ}けた？", "translation": "But you ran last year too, didn't you? How many days did you keep it up?" },
+          { "who": "Naoki", "text": "{三日|みっか}。", "translation": "Three days." },
+          { "who": "Kenta", "text": "{三日|みっか}？ {来年|らいねん} は？", "translation": "Three days? And next year?" },
+          { "who": "Naoki", "text": "{来年|らいねん} は {四日|よっか} {続|つづ}ける つもり！", "translation": "Next year I intend to keep it up for four days!" }
+        ],
+        "check": { "q": "How long does Naoki intend to run next year?", "options": ["Three days", "Four days", "The whole year"], "answer": 1, "why": "四日続けるつもり: one day more than last time." }
+      },
+      "test": [
+        { "q": "What is the let's form of 来る?", "options": ["来よう", "来ろう", "来おう"], "answer": 0, "why": "来る is irregular: 来よう. する becomes しよう." },
+        {
+          "q": "Someone says 会社をやめないつもりです. What is the plan?",
+          "options": ["To quit the job soon", "To stay in the job", "To look for a new job"],
+          "answer": 1,
+          "why": "やめない is \"not quit\", and つもりです makes it a decision."
+        }
+      ],
+      "culture": "Someone who gives up quickly is called 三日坊主, \"a three-day monk\": they enter the temple full of energy and are gone after three days. People often say it about themselves, for example when they talk about a diary, a diet or a language course."
+    },
+    {
+      "slug": "you-should",
+      "title": "You'd better rest: give advice",
+      "goal": "Give advice, and soften it when you need to.",
+      "description": "Give advice in Japanese with たほうがいいです and ないほうがいいです, make it softer with と思います, and follow a visit to the doctor and a short story.",
+      "intro": "A friend is coughing, a colleague works too late, and you want to say \"you'd better rest\". Japanese has one fixed ending for this. It's quite clear advice, so you also learn how to say it more softly. At the end, everybody has advice for poor Kenta.",
+      "sentence": {
+        "text": "{今日|きょう} は {休|やす}んだ ほう が いい です。",
+        "translation": "You'd better rest today.",
+        "parts": [
+          { "t": "{今日|きょう}", "means": "today" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{休|やす}んだ", "means": "rest", "note": "The た-form, although it's about today, not the past.", "grammar": true },
+          { "t": "ほう", "means": "side, option", "note": "You point at one of two options: resting or not resting.", "grammar": true },
+          { "t": "が", "means": "marks what is good" },
+          { "t": "いい です", "means": "is good", "note": "Together: \"the side where you rest is the good one\".", "grammar": true }
+        ]
+      },
+      "words": ["guai", "kibun", "nodo", "soudan", "naoru", "atatakai", "chuusha", "odaiji-ni"],
+      "grammar": {
+        "title": "たほうがいいです, ないほうがいいです",
+        "body": [
+          "To tell someone what they'd better do, take the た-form and add ほうがいいです: 休んだほうがいいです. The た looks like the past, but the advice is about now or later.",
+          "For what they'd better not do, use the ない-form: 出かけないほうがいいです. Here it is always ない, never なかった.",
+          "This is real advice, close to \"you'd better\". It's fine from a friend or a doctor. To sound softer, make it your opinion with と思います: 休んだほうがいいと思います. です before と goes away.",
+          "You may also hear the dictionary form, as in 休むほうがいい. That compares two choices in general. For advice to one person, the た-form is the usual one."
+        ],
+        "pattern": "た-form / ない-form + ほうがいいです",
+        "table": {
+          "head": ["Verb", "You'd better …", "You'd better not …"],
+          "rows": [
+            ["{寝|ね}る", "{寝|ね}た ほう が いい です", "{寝|ね}ない ほう が いい です"],
+            ["{食|た}べる", "{食|た}べた ほう が いい です", "{食|た}べない ほう が いい です"],
+            ["{飲|の}む", "{飲|の}んだ ほう が いい です", "{飲|の}まない ほう が いい です"],
+            ["{行|い}く", "{行|い}った ほう が いい です", "{行|い}かない ほう が いい です"],
+            ["{話|はな}す", "{話|はな}した ほう が いい です", "{話|はな}さない ほう が いい です"],
+            ["{相談|そうだん} する", "{相談|そうだん} した ほう が いい です", "{相談|そうだん} しない ほう が いい です"],
+            ["{来|く}る", "{来|き}た ほう が いい です", "{来|こ}ない ほう が いい です"]
+          ]
+        },
+        "examples": [
+          { "text": "{病院|びょういん} に {行|い}った ほう が いい です。", "translation": "You'd better go to the hospital." },
+          { "text": "{具合|ぐあい} が {悪|わる}い とき は、{出|で}かけない ほう が いい です。", "translation": "When you feel unwell, you'd better not go out." },
+          { "text": "{先生|せんせい} に {相談|そうだん} した ほう が いい と {思|おも}います。", "translation": "I think you should talk to your teacher." }
+        ],
+        "tip": "Do it: た. Don't: ない. The rest, ほうがいいです, never changes.",
+        "check": {
+          "q": "Your friend has a fever but wants to go out. What do you say?",
+          "options": ["出かけなかったほうがいいです", "出かけたほうがいいです", "出かけないほうがいいです"],
+          "answer": 2,
+          "why": "Advice against something takes the ない-form. 出かけたほうがいいです would send your friend outside."
+        }
+      },
+      "fill": [
+        {
+          "text": "{寒|さむ}い から、{暖|あたた}かい セーター を __ ほう が いい です。",
+          "translation": "It's cold, so you'd better wear a warm jumper.",
+          "options": ["{着|き}て", "{着|き}た", "{着|き}ます"],
+          "answer": 1,
+          "why": "Advice to do something takes the た-form: 着た."
+        },
+        {
+          "text": "{喉|のど} が {痛|いた}い とき は、{歌|うた}わ__ ほう が いい です。",
+          "translation": "When your throat hurts, you'd better not sing.",
+          "options": ["ない", "なかった", "なくて"],
+          "answer": 0,
+          "why": "Advice against something always takes ない."
+        },
+        {
+          "text": "{医者|いしゃ} に {相談|そうだん} した ほう が いい __ {思|おも}います。",
+          "translation": "I think you should talk to a doctor.",
+          "options": ["だ と", "です と", "と"],
+          "answer": 2,
+          "why": "いい is an い-adjective in its short form, so と follows directly."
+        }
+      ],
+      "build": [
+        { "en": "You'd better take some medicine.", "tiles": ["{薬|くすり} を", "{飲|の}んだ", "ほう", "が", "いい です。"] },
+        { "en": "You'd better not go out today.", "tiles": ["{今日|きょう} は", "{出|で}かけない", "ほう が", "いい", "です。"] },
+        { "en": "I think you should talk to your parents.", "tiles": ["{親|おや} に", "{相談|そうだん} した", "ほう が", "いい", "と", "{思|おも}います。"] }
+      ],
+      "grow": [
+        { "text": "{休|やす}んだ ほう が いい です。", "translation": "You'd better rest.", "note": "The た-form and the fixed ending." },
+        { "text": "{家|いえ} で {休|やす}んだ ほう が いい です。", "translation": "You'd better rest at home.", "note": "で marks where." },
+        { "text": "{今日|きょう} は {家|いえ} で {休|やす}んだ ほう が いい です。", "translation": "You'd better rest at home today.", "note": "今日は sets the time." },
+        { "text": "{熱|ねつ} が ある ので、{今日|きょう} は {家|いえ} で {休|やす}んだ ほう が いい です。", "translation": "You have a fever, so you'd better rest at home today.", "note": "The reason goes in front, with ので." },
+        {
+          "text": "{熱|ねつ} が ある ので、{今日|きょう} は {家|いえ} で {休|やす}んだ ほう が いい と {思|おも}います。",
+          "translation": "You have a fever, so I think you'd better rest at home today.",
+          "note": "と思います takes the place of です and makes the advice softer."
+        }
+      ],
+      "mistakes": [
+        { "en": "You'd better go to bed.", "wrong": "{寝|ね}て ほう が いい です。", "right": "{寝|ね}た ほう が いい です。", "why": "ほう is a noun, so the て-form can't stand before it. Use the た-form." },
+        { "en": "You'd better not eat that.", "wrong": "それ を {食|た}べなかった ほう が いい です。", "right": "それ を {食|た}べない ほう が いい です。", "why": "With \"do\" it is た, but with \"don't\" it stays ない." }
+      ],
+      "dialogue": {
+        "scene": "Mark is at the doctor's. The doctor has just taken Mark's temperature.",
+        "lines": [
+          { "who": "Doctor", "text": "どう しました か。", "translation": "What's the matter?" },
+          { "who": "Mark", "text": "{昨日|きのう} から {喉|のど} が {痛|いた}い です。{気分|きぶん} も よくない です。", "translation": "My throat has been hurting since yesterday. I don't feel well either." },
+          { "who": "Doctor", "text": "{熱|ねつ} が あります ね。{注射|ちゅうしゃ} を した ほう が いい です。", "translation": "You have a fever. You'd better have an injection." },
+          { "who": "Mark", "text": "{注射|ちゅうしゃ} です か！ あ、{喉|のど} は {治|なお}りました。", "translation": "An injection! Oh, my throat is better now." },
+          { "who": "Doctor", "text": "{本当|ほんとう} です か。", "translation": "Really?" },
+          { "who": "Mark", "text": "はい。{家|いえ} で {寝|ね}た ほう が いい と {思|おも}います。", "translation": "Yes. I think I'd better sleep at home." },
+          { "who": "Doctor", "text": "{昨日|きのう}、{五歳|ごさい} の {子供|こども} も {注射|ちゅうしゃ} を しました。{泣|な}きません でした。", "translation": "Yesterday a five-year-old had an injection too. The child didn't cry." },
+          { "who": "Mark", "text": "…はい、お{願|ねが}いします。", "translation": "… All right, please go ahead." }
+        ],
+        "check": {
+          "q": "Why does Mark say 喉は治りました?",
+          "options": ["Mark is afraid of the injection", "The medicine has already worked", "The doctor asked about something else"],
+          "answer": 0,
+          "why": "The throat gets well at the very moment the doctor says 注射. In the end Mark agrees, because even a child of five didn't cry."
+        }
+      },
+      "story": {
+        "title": "Everybody has advice",
+        "lines": [
+          { "text": "{昨日|きのう}、{健太|けんた} さん は {具合|ぐあい} が よくなかった です。", "translation": "Yesterday Kenta didn't feel well." },
+          { "text": "{喉|のど} も {頭|あたま} も {痛|いた}かった ので、{友達|ともだち} に {相談|そうだん} しました。", "translation": "Throat and head were both hurting, so Kenta asked some friends for advice." },
+          { "text": "{直樹|なおき} さん は 「{運動|うんどう} した ほう が いい です。」 と {言|い}いました。", "translation": "Naoki said, \"You'd better exercise.\"" },
+          { "text": "{由美|ゆみ} さん は 「{運動|うんどう} しない ほう が いい です。{家|いえ} で {寝|ね}て ください。お{大事|だいじ} に。」 と {言|い}いました。", "translation": "Yumi said, \"You'd better not exercise. Please sleep at home. Get well soon.\"" },
+          { "text": "{部長|ぶちょう} は 「{明日|あした} の {会議|かいぎ} に {来|き}た ほう が いい です。」 と {言|い}いました。", "translation": "The head of department said, \"You'd better come to tomorrow's meeting.\"" },
+          { "text": "{健太|けんた} さん は {困|こま}りました。", "translation": "Kenta didn't know what to do." },
+          { "text": "{夕方|ゆうがた}、おばあさん が {来|き}て、{卵|たまご} の {料理|りょうり} を {作|つく}って くれました。", "translation": "In the evening Grandma came and made an egg dish." },
+          { "text": "{健太|けんた} さん は それ を {食|た}べて、{九時|くじ} に {寝|ね}ました。", "translation": "Kenta ate it and went to bed at nine." },
+          { "text": "{今日|きょう}、{風邪|かぜ} は {治|なお}りました。「{今度|こんど} は、おばあさん に {相談|そうだん} しよう。」", "translation": "Today the cold is gone. \"Next time I'll ask Grandma.\"" }
+        ],
+        "check": {
+          "q": "What helped Kenta in the end?",
+          "options": ["Exercise and fresh air", "Grandma's food and sleep", "The meeting at work"],
+          "answer": 1,
+          "why": "おばあさん made an egg dish, Kenta went to bed at nine, and the next day the cold was gone: 風邪は治りました."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend says 早く寝たほうがいいです. What does it mean?",
+          "options": ["\"You slept early\"", "\"You had better not sleep yet\"", "\"You had better go to bed early\""],
+          "answer": 2,
+          "why": "The た in 寝た isn't the past here. Before ほうがいいです it gives advice for now or later."
+        },
+        {
+          "q": "You want your advice to an older colleague to sound softer. Which one do you choose?",
+          "options": ["病院に行ったほうがいいと思います", "病院に行ったほうがいいです", "病院に行ったほうがいいですと思います"],
+          "answer": 0,
+          "why": "と思います makes it your opinion. です has to go before と."
+        }
+      ],
+      "culture": "Doctors and pharmacists in Japan send you off with お大事に, \"take good care of yourself\". It's the right thing to say to anyone who is ill or hurt, but never about yourself. For a normal cold, many people go to a small local clinic and pick up the medicine at a pharmacy close by."
+    }
+  ]
+}

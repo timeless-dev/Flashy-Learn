@@ -11,7 +11,8 @@ import { type Lesson, lessonMinutes } from "@/lib/lessons/types";
 import { useProgress } from "@/lib/progress/provider";
 import { usePractice } from "@/lib/progress/use-practice";
 import type { Card } from "@/lib/types";
-import { dayKey } from "@/lib/utils";
+import { titleSize } from "@/lib/study-text";
+import { cn, dayKey } from "@/lib/utils";
 import { useLanguage } from "../language-context";
 import { SessionSkeleton, SessionTopBar } from "../session-ui";
 import { Button, buttonVariants } from "../ui/button";
@@ -235,7 +236,7 @@ export function LessonPlayer(props: LessonPlayerProps) {
         <SessionTopBar exitHref={exitHref} title={title} progress={0} total={1} />
         <div className="mx-auto flex w-full max-w-md flex-1 flex-col items-center justify-center px-4 pb-16 pt-6 text-center">
           <p className="text-sm font-bold text-slate-600">{lesson ? `${name} lesson ${props.no}` : `${name}: ${checkpoint.title}`}</p>
-          <h1 className="mt-2 text-balance font-display text-5xl uppercase leading-[0.92] text-ink sm:text-6xl">{lesson ? lesson.title : checkpoint.heading}</h1>
+          <h1 className={cn("mt-2 text-balance font-display uppercase leading-[0.92] text-ink", titleSize(lesson?.title ?? checkpoint!.heading))}>{lesson ? lesson.title : checkpoint.heading}</h1>
           <p className="mt-4 text-base leading-relaxed text-slate-700">
             {lesson ? lesson.goal : "Ten questions on the words, rules and sentences so far. Eight right answers pass."}
           </p>

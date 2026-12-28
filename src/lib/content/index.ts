@@ -101,9 +101,9 @@ export async function getCharacters(lang: string) {
   cacheTag(CONTENT_TAG);
   return (await source.characters(lang)).map((c) => ({
     ...c,
-    sound_hint: withReadings(c.sound_hint, lang),
-    mnemonic: withReadings(c.mnemonic, lang),
-    example_meaning: withReadings(c.example_meaning, lang),
+    sound_hint: withReadings(c.sound_hint, lang, true),
+    mnemonic: withReadings(c.mnemonic, lang, true),
+    example_meaning: withReadings(c.example_meaning, lang, true),
   }));
 }
 

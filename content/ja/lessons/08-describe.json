@@ -1,0 +1,570 @@
+{
+  "slug": "describe",
+  "title": "Describe your world",
+  "goal": "Say what things are like, what you like and what is better.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "big-and-new",
+      "title": "Big, new, cheap: describing words with い",
+      "goal": "Describe things with words like big, new and expensive.",
+      "description": "Describe things in Japanese with い-adjectives: put them before a noun or before です, add とても for \"very\", and ask for prices in a second-hand shop.",
+      "intro": "So far you can name things. Now you can say what they are like: big, old, cheap or tasty. Japanese has two groups of describing words, and this lesson is about the first one. All of its words end in い.",
+      "sentence": {
+        "text": "この {新|あたら}しい {傘|かさ} は とても {高|たか}い です。",
+        "translation": "This new umbrella is very expensive.",
+        "parts": [
+          { "t": "この", "means": "this" },
+          { "t": "{新|あたら}しい", "means": "new", "note": "It stands right in front of the noun.", "grammar": true },
+          { "t": "{傘|かさ}", "means": "umbrella" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "とても", "means": "very", "note": "It goes in front of the describing word." },
+          { "t": "{高|たか}い", "means": "expensive", "note": "The same kind of word, this time before です. It can also mean \"high\".", "grammar": true },
+          { "t": "です", "means": "is", "note": "It makes the sentence polite." }
+        ]
+      },
+      "words": ["atarashii", "takai", "ookii", "totemo", "chiisai", "furui", "yasui", "oishii"],
+      "grammar": {
+        "title": "い-words: before a noun or before です",
+        "body": [
+          "Describing words that end in い go right in front of the noun, as in English: 新しい傘 is \"a new umbrella\". Nothing goes between the two words.",
+          "You can also put the same word at the end, before です: 傘は新しいです, \"the umbrella is new\". The word looks the same in both places.",
+          "The word for \"good\" is いい, and it works just like the others: いい本 is \"a good book\". To say \"very\", put とても in front: とてもいい本.",
+          "Watch 高い. It means \"expensive\" when you talk about prices, and \"high\" or \"tall\" when you talk about mountains and buildings."
+        ],
+        "pattern": "〜い + noun / noun は 〜い + です",
+        "table": {
+          "head": ["Meaning", "Before a noun", "Before です"],
+          "rows": [
+            ["big", "{大|おお}きい {部屋|へや}", "{部屋|へや} は {大|おお}きい です"],
+            ["new", "{新|あたら}しい {車|くるま}", "{車|くるま} は {新|あたら}しい です"],
+            ["high", "{高|たか}い {山|やま}", "{山|やま} は {高|たか}い です"],
+            ["tasty", "おいしい {魚|さかな}", "{魚|さかな} は おいしい です"],
+            ["good", "いい {本|ほん}", "{本|ほん} は いい です"]
+          ]
+        },
+        "examples": [
+          { "text": "これ は {新|あたら}しい かばん です。", "translation": "This is a new bag." },
+          { "text": "この {店|みせ} は とても {安|やす}い です。", "translation": "This shop is very cheap." },
+          { "text": "いい {辞書|じしょ} です。", "translation": "It's a good dictionary." }
+        ],
+        "tip": "The い at the end belongs to the word. Take it with you wherever the word goes: 高い山, 山は高いです.",
+        "check": { "q": "How do you say \"a small car\"?", "options": ["小さいの車", "小さい車", "車小さい"], "answer": 1, "why": "The describing word goes directly in front of the noun. の links two nouns, and 小さい is not a noun." }
+      },
+      "fill": [
+        { "text": "これ は {大|おお}き__ {卵|たまご} です。", "translation": "This is a big egg.", "options": ["い です", "い", "い の"], "answer": 1, "why": "Before a noun the word keeps its い, and nothing comes between them." },
+        {
+          "text": "この ケーキ は __ おいしい です。",
+          "translation": "This cake is very tasty.",
+          "options": ["とても", "あまり", "の"],
+          "answer": 0,
+          "why": "とても means \"very\" and goes in front of the describing word. あまり only goes with \"not\"."
+        },
+        {
+          "text": "この {店|みせ} の コーヒー は __ です。{百円|ひゃくえん} です。",
+          "translation": "The coffee in this shop is cheap. It's 100 yen.",
+          "options": ["{高|たか}い", "{古|ふる}い", "{安|やす}い"],
+          "answer": 2,
+          "why": "安い is for low prices. Its opposite is 高い."
+        }
+      ],
+      "build": [
+        { "en": "This is a new computer.", "tiles": ["これ", "は", "{新|あたら}しい", "パソコン", "です。"] },
+        { "en": "The big shop is very cheap.", "tiles": ["{大|おお}きい", "{店|みせ}", "は", "とても", "{安|やす}い です。"] },
+        { "en": "That mountain over there is very high.", "tiles": ["あの", "{山|やま}", "は", "とても", "{高|たか}い", "です。"] }
+      ],
+      "grow": [
+        { "text": "ラーメン です。", "translation": "It's ramen.", "note": "Start with the thing itself." },
+        { "text": "おいしい ラーメン です。", "translation": "It's tasty ramen.", "note": "The describing word goes right in front of the noun." },
+        { "text": "とても おいしい ラーメン です。", "translation": "It's very tasty ramen.", "note": "とても goes in front of the word it makes stronger." },
+        { "text": "これ は とても おいしい ラーメン です。", "translation": "This is very tasty ramen.", "note": "これは says which thing you mean." }
+      ],
+      "mistakes": [
+        { "en": "It's an old temple.", "wrong": "{古|ふる}い の お{寺|てら} です。", "right": "{古|ふる}い お{寺|てら} です。", "why": "の links two nouns, as in 私の本. An い-word needs no link." },
+        { "en": "Grandpa is old. (90 years old.)", "wrong": "おじいさん は {古|ふる}い です。", "right": "おじいさん は {九十歳|きゅうじゅっさい} です。", "why": "古い is for things, such as clocks and temples. For people, say how old they are." }
+      ],
+      "dialogue": {
+        "scene": "Misaki is looking around in a small second-hand shop.",
+        "lines": [
+          { "who": "Misaki", "text": "すみません、この {古|ふる}い {時計|とけい} は いくら です か。", "translation": "Excuse me, how much is this old clock?" },
+          { "who": "Owner", "text": "{五万円|ごまんえん} です。とても いい {時計|とけい} です。", "translation": "50,000 yen. It's a very good clock." },
+          { "who": "Misaki", "text": "{五万円|ごまんえん} です か。あの {大|おお}きい {時計|とけい} も {高|たか}い です か。", "translation": "50,000 yen? Is that big clock over there expensive too?" },
+          { "who": "Owner", "text": "あれ は {店|みせ} の {時計|とけい} です。", "translation": "That one is the shop's own clock." },
+          { "who": "Misaki", "text": "あ、すみません。この {小|ちい}さい {時計|とけい} は いくら です か。", "translation": "Oh, sorry. How much is this small clock?" },
+          { "who": "Owner", "text": "{千円|せんえん} です。とても {安|やす}い です。", "translation": "1,000 yen. It's very cheap." },
+          { "who": "Misaki", "text": "じゃあ、これ を ください。", "translation": "Then I'll take this one, please." }
+        ],
+        "check": {
+          "q": "Why can't Misaki buy the big clock?",
+          "options": ["It costs 50,000 yen", "It is too old", "It belongs to the shop"],
+          "answer": 2,
+          "why": "店の時計 is \"the shop's clock\". It hangs there so that people can see the time."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"This is a cheap hotel\"?", "options": ["これはホテル安いです", "これは安いのホテルです", "これは安いホテルです"], "answer": 2, "why": "The い-word goes straight in front of the noun, without の." },
+        {
+          "q": "A friend looks at a menu and says このラーメンは高いです. What does your friend mean?",
+          "options": ["It costs a lot", "It is a big portion", "It tastes very good"],
+          "answer": 0,
+          "why": "About a price, 高い means \"expensive\". Big is 大きい and tasty is おいしい."
+        }
+      ],
+      "culture": "When people in Japan taste something good, they often say one single word: おいしい! You will also hear うまい, which means the same. It is casual and can sound a bit rough, so おいしい is the better choice with people you don't know well."
+    },
+    {
+      "slug": "quiet-and-lively",
+      "title": "Quiet, famous, handy: describing with な",
+      "goal": "Describe places and people with words like quiet, famous and kind.",
+      "description": "Learn the second group of Japanese describing words, the な-adjectives: when な appears, when it goes away, and why きれい and 有名 fool many learners.",
+      "intro": "You know the describing words that end in い. The second group doesn't change its ending. Instead it adds a small な when a noun follows. With these words you can talk about your town, your friends and the places you visit.",
+      "sentence": {
+        "text": "ここ は とても {静|しず}か な {町|まち} です。",
+        "translation": "This is a very quiet town.",
+        "parts": [
+          { "t": "ここ", "means": "here, this place" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "とても", "means": "very", "note": "It works with both groups of describing words." },
+          { "t": "{静|しず}か", "means": "quiet" },
+          { "t": "な", "means": "links quiet and town", "note": "It is there because a noun follows.", "grammar": true },
+          { "t": "{町|まち}", "means": "town" },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["shizuka", "kirei", "yuumei", "benri", "nigiyaka", "shinsetsu", "genki", "taisetsu"],
+      "grammar": {
+        "title": "な before a noun, nothing before です",
+        "body": [
+          "Words like 静か need な when a noun follows: 静かな町 is \"a quiet town\". な has no meaning of its own. It only links the two words.",
+          "At the end of the sentence な goes away: 町は静かです, \"the town is quiet\". So these words behave like nouns before です, and the question is simply 静かですか.",
+          "Two words set a trap. In hiragana, きれい and ゆうめい (有名) end in い, but they belong to this group. Say きれいな花 and 有名な店, not きれい花."
+        ],
+        "pattern": "〜 + な + noun / noun は 〜 + です",
+        "table": {
+          "head": ["Meaning", "Before a noun", "Before です"],
+          "rows": [
+            ["quiet", "{静|しず}か な {部屋|へや}", "{部屋|へや} は {静|しず}か です"],
+            ["lively", "にぎやか な {町|まち}", "{町|まち} は にぎやか です"],
+            ["famous", "{有名|ゆうめい} な {歌|うた}", "{歌|うた} は {有名|ゆうめい} です"],
+            ["handy", "{便利|べんり} な {辞書|じしょ}", "{辞書|じしょ} は {便利|べんり} です"],
+            ["beautiful", "きれい な {海|うみ}", "{海|うみ} は きれい です"],
+            ["kind", "{親切|しんせつ} な {先生|せんせい}", "{先生|せんせい} は {親切|しんせつ} です"],
+            ["old (い-word)", "{古|ふる}い {町|まち}", "{町|まち} は {古|ふる}い です"]
+          ]
+        },
+        "examples": [
+          { "text": "{由美|ゆみ} さん は {親切|しんせつ} な {人|ひと} です。", "translation": "Yumi is a kind person." },
+          { "text": "この お{寺|てら} は とても {有名|ゆうめい} です。", "translation": "This temple is very famous." },
+          { "text": "きれい な {花|はな} です。", "translation": "They're beautiful flowers." }
+        ],
+        "tip": "な is a hook for a noun. Before です there is nothing to hook, so な goes away.",
+        "check": { "q": "How do you say \"a clean room\"?", "options": ["きれい部屋", "きれいの部屋", "きれいな部屋"], "answer": 2, "why": "きれい ends in い, but it belongs to the な-group. Before a noun it needs な." }
+      },
+      "fill": [
+        { "text": "{有名|ゆうめい} __ {歌|うた} です。", "translation": "It's a famous song.", "options": ["の", "な", "い"], "answer": 1, "why": "有名 is a な-word, and the noun 歌 follows." },
+        { "text": "この {公園|こうえん} は {静|しず}か __。", "translation": "This park is quiet.", "options": ["です", "な です", "い です"], "answer": 0, "why": "No noun follows, so there is no な. です comes right after 静か." },
+        { "text": "{新|あたら}し__ {駅|えき} は {便利|べんり} です。", "translation": "The new station is handy.", "options": ["な", "い な", "い"], "answer": 2, "why": "新しい belongs to the い-group. It keeps its い and never takes な." }
+      ],
+      "build": [
+        { "en": "Tokyo is a lively town.", "tiles": ["{東京|とうきょう}", "は", "にぎやか", "な", "{町|まち}", "です。"] },
+        { "en": "My mother is very well.", "tiles": ["{母|はは}", "は", "とても", "{元気|げんき}", "です。"] },
+        { "en": "Is this an important photo?", "tiles": ["これ", "は", "{大切|たいせつ} な", "{写真|しゃしん}", "です か。"] }
+      ],
+      "grow": [
+        { "text": "{店|みせ} です。", "translation": "It's a shop.", "note": "Just the noun and です." },
+        { "text": "{有名|ゆうめい} な {店|みせ} です。", "translation": "It's a famous shop.", "note": "な links the describing word to the noun." },
+        { "text": "とても {有名|ゆうめい} な {店|みせ} です。", "translation": "It's a very famous shop.", "note": "とても goes in front of 有名." },
+        { "text": "ここ は とても {有名|ゆうめい} な {店|みせ} です。", "translation": "This is a very famous shop.", "note": "ここは says which place you mean." },
+        { "text": "ここ は とても {有名|ゆうめい} な ラーメン の {店|みせ} です。", "translation": "This is a very famous ramen shop.", "note": "ラーメンの店 is a ramen shop, and the describing words stay in front of it." }
+      ],
+      "mistakes": [
+        { "en": "It's a beautiful sea.", "wrong": "きれい {海|うみ} です。", "right": "きれい な {海|うみ} です。", "why": "きれい looks like an い-word, but it isn't one. It needs な before a noun." },
+        { "en": "This room is quiet.", "wrong": "この {部屋|へや} は {静|しず}か な です。", "right": "この {部屋|へや} は {静|しず}か です。", "why": "な links the word to a noun. Before です it goes away." }
+      ],
+      "dialogue": {
+        "scene": "Sakura shows Mark around the neighbourhood.",
+        "lines": [
+          { "who": "Sakura", "text": "ここ は {私|わたし} の {町|まち} です。{静|しず}か な {町|まち} です。", "translation": "This is my town. It's a quiet town." },
+          { "who": "Mark", "text": "{近|ちか}く に {駅|えき} は あります か。", "translation": "Is there a station nearby?" },
+          { "who": "Sakura", "text": "はい、あります。とても {便利|べんり} です。", "translation": "Yes, there is. It's very handy." },
+          { "who": "Mark", "text": "あの きれい な {店|みせ} は {何|なん} です か。", "translation": "What's that pretty shop over there?" },
+          { "who": "Sakura", "text": "ケーキ の {店|みせ} です。{有名|ゆうめい} です。{私|わたし} は {毎日|まいにち} {行|い}きます。", "translation": "It's a cake shop. It's famous. I go there every day." },
+          { "who": "Mark", "text": "{毎日|まいにち} です か。", "translation": "Every day?" },
+          { "who": "Sakura", "text": "はい。{店|みせ} の {人|ひと} は とても {親切|しんせつ} です。ケーキ も おいしい です。", "translation": "Yes. The people in the shop are very kind. The cakes are good too." }
+        ],
+        "check": {
+          "q": "What does Sakura say about the people in the cake shop?",
+          "options": ["They are famous", "They are kind", "They are quiet"],
+          "answer": 1,
+          "why": "店の人はとても親切です. It is the shop that is famous, and the town that is quiet."
+        }
+      },
+      "test": [
+        { "q": "Which word needs な before a noun?", "options": ["新しい", "おいしい", "古い", "きれい"], "answer": 3, "why": "きれい belongs to the な-group although it ends in い. The other three go directly in front of the noun." },
+        { "q": "How do you say \"The teacher is kind\"?", "options": ["先生は親切です", "先生は親切なです", "先生は親切いです"], "answer": 0, "why": "Before です, a な-word stands alone. な is for when a noun follows." }
+      ],
+      "culture": "元気 is part of the question お元気ですか, \"Are you well?\". People ask it when they haven't seen each other for a while. It isn't a greeting for every day, so with someone you see all the time, こんにちは is enough."
+    },
+    {
+      "slug": "not-so-cold",
+      "title": "Not cold, not easy: say what isn't",
+      "goal": "Say what something is not like and ask how it is.",
+      "description": "Say that something isn't cold, easy or good in Japanese. Learn くない for い-words, じゃない for な-words, and how あまり makes a \"no\" sound softer.",
+      "intro": "\"How is your new job?\" \"Not very difficult.\" For small talk like this you need the \"not\" form of describing words. The two groups each have their own way, and いい is a little special.",
+      "sentence": {
+        "text": "{今日|きょう} は あまり {寒|さむ}くない です。",
+        "translation": "It's not very cold today.",
+        "parts": [
+          { "t": "{今日|きょう}", "means": "today" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "あまり", "means": "(not) very", "note": "It needs a \"not\" later in the sentence." },
+          { "t": "{寒|さむ}くない", "means": "not cold", "note": "寒い loses its last い and takes くない.", "grammar": true },
+          { "t": "です", "means": "is", "note": "It stays, and keeps the sentence polite." }
+        ]
+      },
+      "words": ["samui", "isogashii", "kantan", "hima", "atsui", "muzukashii", "omoshiroi", "sukoshi"],
+      "grammar": {
+        "title": "くないです or じゃないです?",
+        "body": [
+          "For い-words, take off the last い and add くない: 寒い becomes 寒くない. です stays where it is: 寒くないです, \"it isn't cold\".",
+          "な-words work like nouns, so you know this already: 簡単じゃありません, \"it isn't easy\". 簡単じゃないです means the same and is common in conversation. きれい and 有名 go this way too: きれいじゃないです.",
+          "いい is the exception. It becomes よくないです, \"it isn't good\", because it comes from the older word よい.",
+          "あまり with \"not\" means \"not very\": あまり難しくないです. To ask how something is, say どうですか: 仕事はどうですか, \"How is work?\"."
+        ],
+        "pattern": "〜い → 〜くないです / な-word + じゃないです",
+        "table": {
+          "head": ["Meaning", "It is", "It isn't"],
+          "rows": [
+            ["cold", "{寒|さむ}い です", "{寒|さむ}くない です"],
+            ["busy", "{忙|いそが}しい です", "{忙|いそが}しくない です"],
+            ["interesting", "{面白|おもしろ}い です", "{面白|おもしろ}くない です"],
+            ["good", "いい です", "よくない です"],
+            ["easy", "{簡単|かんたん} です", "{簡単|かんたん} じゃ ない です"],
+            ["free, not busy", "{暇|ひま} です", "{暇|ひま} じゃ ない です"],
+            ["clean", "きれい です", "きれい じゃ ない です"]
+          ]
+        },
+        "examples": [
+          { "text": "この {部屋|へや} は {暑|あつ}くない です。", "translation": "This room isn't hot." },
+          { "text": "この {本|ほん} は あまり {難|むずか}しくない です。", "translation": "This book isn't very difficult." },
+          { "text": "{明日|あした} は {暇|ひま} じゃ ありません。", "translation": "I'm not free tomorrow." }
+        ],
+        "tip": "い turns into くない. No い to take off? Then it's じゃない. And \"good\" is never いくない, always よくない.",
+        "check": { "q": "How do you say \"It isn't good\"?", "options": ["いくないです", "いいじゃありません", "よくないです"], "answer": 2, "why": "いい is special. Its \"not\" form is made from よい: よくないです." }
+      },
+      "fill": [
+        { "text": "この {本|ほん} は {面白|おもしろ}__ です。", "translation": "This book isn't interesting.", "options": ["くない", "じゃ ない", "いくない"], "answer": 0, "why": "面白い is an い-word. The last い goes, and くない takes its place." },
+        { "text": "{英語|えいご} は {簡単|かんたん} __。", "translation": "English isn't easy.", "options": ["くない です", "じゃ ありません", "ない です"], "answer": 1, "why": "簡単 is a な-word, so it takes じゃありません, just like a noun." },
+        {
+          "text": "{今日|きょう} は __ {忙|いそが}しくない です。",
+          "translation": "I'm not very busy today.",
+          "options": ["とても", "{少|すこ}し", "あまり"],
+          "answer": 2,
+          "why": "\"Not very\" is あまり with a \"not\" form. とても and 少し go with sentences without \"not\"."
+        }
+      ],
+      "build": [
+        { "en": "It's a little hot today.", "tiles": ["{今日|きょう}", "は", "{少|すこ}し", "{暑|あつ}い", "です。"] },
+        { "en": "This dictionary isn't very good.", "tiles": ["この", "{辞書|じしょ}", "は", "あまり", "よくない", "です。"] },
+        { "en": "How is your new job?", "tiles": ["{新|あたら}しい", "{仕事|しごと}", "は", "どう", "です か。"] }
+      ],
+      "grow": [
+        { "text": "{忙|いそが}しい です。", "translation": "I'm busy.", "note": "One word and です." },
+        { "text": "{忙|いそが}しくない です。", "translation": "I'm not busy.", "note": "い goes away and くない comes in." },
+        { "text": "あまり {忙|いそが}しくない です。", "translation": "I'm not very busy.", "note": "あまり makes the \"not\" softer." },
+        { "text": "{今日|きょう} は あまり {忙|いそが}しくない です。", "translation": "I'm not very busy today.", "note": "The time comes first." },
+        { "text": "{父|ちち} は {今日|きょう} あまり {忙|いそが}しくない です。", "translation": "My father isn't very busy today.", "note": "Now は marks the person, and 今日 can stand without it." }
+      ],
+      "mistakes": [
+        { "en": "It isn't cold.", "wrong": "{寒|さむ}い じゃ ありません。", "right": "{寒|さむ}くない です。", "why": "じゃありません is for nouns and な-words. い-words change their own ending." },
+        { "en": "This room isn't clean.", "wrong": "この {部屋|へや} は きれくない です。", "right": "この {部屋|へや} は きれい じゃ ない です。", "why": "きれい is a な-word. Its い is part of the word and never goes away." }
+      ],
+      "dialogue": {
+        "scene": "In January, Kenta calls Minji, who has just moved to Hokkaido for work.",
+        "lines": [
+          { "who": "Kenta", "text": "ミンジ さん、{北海道|ほっかいどう} は どう です か。", "translation": "Minji, how is Hokkaido?" },
+          { "who": "Minji", "text": "とても {寒|さむ}い です。", "translation": "It's very cold." },
+          { "who": "Kenta", "text": "{仕事|しごと} は どう です か。{難|むずか}しい です か。", "translation": "How is work? Is it difficult?" },
+          { "who": "Minji", "text": "いいえ、あまり {難|むずか}しくない です。{今日|きょう} は {暇|ひま} です。{部屋|へや} で アイス を {食|た}べます。", "translation": "No, it's not very difficult. I'm free today. I'm going to eat ice cream in my room." },
+          { "who": "Kenta", "text": "アイス です か。{寒|さむ}くない です か。", "translation": "Ice cream? Aren't you cold?" },
+          { "who": "Minji", "text": "いいえ、{部屋|へや} は とても {暑|あつ}い です。", "translation": "No, my room is very hot." }
+        ],
+        "check": {
+          "q": "Why does Minji want ice cream in January?",
+          "options": ["The room is hot", "The work is difficult", "Hokkaido isn't cold"],
+          "answer": 0,
+          "why": "It is very cold outside, but 部屋はとても暑いです: the room is hot."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks 明日は暇ですか. You have a lot to do. What do you say?",
+          "options": ["いいえ、暇くないです", "いいえ、暇じゃないです", "いいえ、忙しくないです"],
+          "answer": 1,
+          "why": "暇 is a な-word, so \"not free\" is 暇じゃないです. 忙しくないです would mean that you are not busy."
+        },
+        { "q": "How do you say \"It's not very difficult\"?", "options": ["あまり難しいです", "とても難しくないです", "少し難しいです", "あまり難しくないです"], "answer": 3, "why": "あまり needs the \"not\" form after it: 難しくない." }
+      ],
+      "culture": "Winters in Hokkaido, the northern island of Japan, are long and full of snow. Homes there are built to stay very warm inside. Eating ice cream in a heated room is a well-known winter pleasure."
+    },
+    {
+      "slug": "likes",
+      "title": "Say what you like in Japanese",
+      "goal": "Say what you like and ask others about their taste.",
+      "description": "Talk about food, music, movies and pets in Japanese. Learn why the thing you like takes が with 好きです, and ask what kind someone likes with どんな.",
+      "intro": "Talking about what you like is an easy way to get to know someone. The word is 好き, and it works a little differently from the English verb \"like\". In this lesson you use it for food, animals, music and movies.",
+      "sentence": {
+        "text": "{私|わたし} は {猫|ねこ} が {好|す}き です。",
+        "translation": "I like cats.",
+        "parts": [
+          { "t": "{私|わたし}", "means": "I" },
+          { "t": "は", "means": "marks the topic", "note": "It shows whose taste you talk about." },
+          { "t": "{猫|ねこ}", "means": "cat, cats" },
+          { "t": "が", "means": "marks the thing you like", "note": "English would treat it as an object. Japanese uses が here, not を.", "grammar": true },
+          { "t": "{好|す}き", "means": "liked, favorite", "note": "It is a describing word, not a verb.", "grammar": true },
+          { "t": "です", "means": "is", "note": "好き needs it, just as 静か does." }
+        ]
+      },
+      "words": ["suki", "neko", "ongaku", "donna", "sushi", "inu", "eiga", "tabemono"],
+      "grammar": {
+        "title": "〜が好きです: I like ...",
+        "body": [
+          "Put が after the thing you like and end with 好きです: 猫が好きです, \"I like cats\". 好き is not a verb. It is closer to \"liked\" or \"favorite\", so it needs です, just like 学生です.",
+          "Because it goes with です, the negative is 好きじゃありません and the question is 好きですか. In a negative answer, が often becomes は: 猫は好きじゃありません.",
+          "English \"like\" is a verb, so many learners use を, as in パンを食べます. With 好きです, use が. If you need to say who likes it, start with 私は or a name with は.",
+          "好き is a な-word, so it can stand before a noun too: 好きな食べ物 is \"favorite food\"."
+        ],
+        "pattern": "(person は) thing + が + 好きです",
+        "table": {
+          "head": ["You want to say", "Japanese"],
+          "rows": [
+            ["I like cats.", "{猫|ねこ} が {好|す}き です"],
+            ["Do you like cats?", "{猫|ねこ} が {好|す}き です か"],
+            ["I don't like cats.", "{猫|ねこ} は {好|す}き じゃ ありません"],
+            ["I like cats very much.", "{猫|ねこ} が とても {好|す}き です"],
+            ["my favorite cat", "{好|す}き な {猫|ねこ}"]
+          ]
+        },
+        "examples": [
+          { "text": "すし が {好|す}き です。", "translation": "I like sushi." },
+          { "text": "{私|わたし} は {日本|にほん} の {音楽|おんがく} が {好|す}き です。", "translation": "I like Japanese music." },
+          { "text": "{犬|いぬ} が {好|す}き です か。", "translation": "Do you like dogs?" }
+        ],
+        "tip": "The u in 好き is almost silent, so it sounds like \"ski\".",
+        "check": {
+          "q": "How do you say \"I like dogs\"?",
+          "options": ["私は犬です", "犬が好きです", "犬を好きます"],
+          "answer": 1,
+          "why": "The thing you like takes が, and 好き needs です. 好きます is not how you say \"like\", and 私は犬です means \"I am a dog\"."
+        }
+      },
+      "fill": [
+        { "text": "{姉|あね} は {海|うみ} __ {好|す}き です。", "translation": "My older sister likes the sea.", "options": ["が", "を", "で"], "answer": 0, "why": "は marks the person, and が marks the thing the person likes." },
+        { "text": "__ {本|ほん} が {好|す}き です か。", "translation": "What kind of books do you like?", "options": ["どこ", "{何|なに}", "どんな"], "answer": 2, "why": "どんな goes in front of a noun and asks \"what kind of\"." },
+        {
+          "text": "{弟|おとうと} は {魚|さかな} が {好|す}き __。",
+          "translation": "My younger brother doesn't like fish.",
+          "options": ["くない です", "じゃ ありません", "ません"],
+          "answer": 1,
+          "why": "好き is a な-word, so \"not\" is じゃありません. くない is for い-words."
+        }
+      ],
+      "build": [
+        { "en": "I like movies.", "tiles": ["{私|わたし} は", "{映画|えいが}", "が", "{好|す}き です。"] },
+        { "en": "What kind of food do you like?", "tiles": ["どんな", "{食|た}べ{物|もの}", "が", "{好|す}き", "です か。"] },
+        {
+          "en": "Kenta doesn't like dogs very much.",
+          "tiles": ["{健太|けんた} さん は", "{犬|いぬ} が", "あまり", "{好|す}き", "じゃ ありません。"],
+          "also": [["{健太|けんた} さん は", "あまり", "{犬|いぬ} が", "{好|す}き", "じゃ ありません。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{好|す}き です。", "translation": "I like it.", "note": "If it is clear what you mean, this is a full sentence." },
+        { "text": "{映画|えいが} が {好|す}き です。", "translation": "I like movies.", "note": "が marks what you like." },
+        { "text": "{古|ふる}い {映画|えいが} が {好|す}き です。", "translation": "I like old movies.", "note": "The describing word goes in front of the noun." },
+        { "text": "{日本|にほん} の {古|ふる}い {映画|えいが} が {好|す}き です。", "translation": "I like old Japanese movies.", "note": "の links Japan to the movies." },
+        { "text": "{私|わたし} は {日本|にほん} の {古|ふる}い {映画|えいが} が {好|す}き です。", "translation": "I like old Japanese movies.", "note": "私は in front: others may like something else." }
+      ],
+      "mistakes": [
+        { "en": "I like music.", "wrong": "{音楽|おんがく} を {好|す}き です。", "right": "{音楽|おんがく} が {好|す}き です。", "why": "を marks what you do something to. 好き is not an action, so it takes が." },
+        {
+          "en": "What kind of music do you like?",
+          "wrong": "{何|なに} {音楽|おんがく} が {好|す}き です か。",
+          "right": "どんな {音楽|おんがく} が {好|す}き です か。",
+          "why": "何 doesn't stand directly before a noun like this. \"What kind of\" is どんな."
+        }
+      ],
+      "dialogue": {
+        "scene": "Sakura and Naoki talk about what they like.",
+        "lines": [
+          { "who": "Sakura", "text": "{直樹|なおき} さん は、どんな {音楽|おんがく} が {好|す}き です か。", "translation": "Naoki, what kind of music do you like?" },
+          { "who": "Naoki", "text": "ジャズ が {好|す}き です。", "translation": "I like jazz." },
+          { "who": "Sakura", "text": "どんな {食|た}べ{物|もの} が {好|す}き です か。すし が {好|す}き です か。", "translation": "What kind of food do you like? Do you like sushi?" },
+          { "who": "Naoki", "text": "いいえ、すし は {好|す}き じゃ ありません。ラーメン が {好|す}き です。", "translation": "No, I don't like sushi. I like ramen." },
+          { "who": "Sakura", "text": "そう です か。{私|わたし} は すし が {好|す}き です。", "translation": "I see. I like sushi." }
+        ],
+        "check": { "q": "Which one does only one of them like?", "options": ["Sushi", "Coffee", "Movies"], "answer": 0, "why": "Sakura says すしが好きです, but Naoki says すしは好きじゃありません. They don't talk about coffee or movies." }
+      },
+      "test": [
+        { "q": "Which word is missing? 音楽＿好きです。", "options": ["を", "に", "で", "が"], "answer": 3, "why": "With 好きです the thing you like takes が, not を." },
+        {
+          "q": "Someone asks どんな映画が好きですか. Which answer fits?",
+          "options": ["はい、好きです", "アニメが好きです", "映画を見ます"],
+          "answer": 1,
+          "why": "どんな asks \"what kind\", so you name a kind, such as anime. はい only answers a yes or no question."
+        }
+      ],
+      "culture": "Be careful when the \"thing\" is a person. 好きです said to someone face to face usually means \"I have feelings for you\", and it is a common way to start a relationship."
+    },
+    {
+      "slug": "compare-things",
+      "title": "Bigger, better, best: compare things",
+      "goal": "Compare two things and say which one is the best.",
+      "description": "Compare things in Japanese with より, ask which of two someone prefers with どちら, answer with のほうが, and pick a winner with 一番. With a story.",
+      "intro": "English changes the word: big, bigger, biggest. Japanese leaves the describing word alone and adds a small word somewhere else. In this lesson you compare two things, ask which one is better and name the best of all.",
+      "sentence": {
+        "text": "{電車|でんしゃ} は バス より {便利|べんり} です。",
+        "translation": "The train is handier than the bus.",
+        "parts": [
+          { "t": "{電車|でんしゃ}", "means": "train" },
+          { "t": "は", "means": "marks the topic", "note": "You talk about the train." },
+          { "t": "バス", "means": "bus" },
+          { "t": "より", "means": "than", "note": "It stands after the thing you compare with, not before it.", "grammar": true },
+          { "t": "{便利|べんり}", "means": "handy", "note": "The word itself doesn't change." },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["dochira", "ichiban", "motto", "chikai", "tooi", "omoi", "karui", "tsuyoi"],
+      "grammar": {
+        "title": "より, どちら and 一番",
+        "body": [
+          "To say \"A is bigger than B\", put より after B: 犬は猫より大きいです, \"dogs are bigger than cats\". There is no form like \"bigger\". 大きい stays 大きい.",
+          "To ask about two things, name both with と and use どちらが: 犬と猫とどちらが好きですか. In the answer the winner takes のほうが: 猫のほうが好きです, \"I like cats better\".",
+          "For the best of a group, put 一番 in front of the describing word. The group comes first with の中で: 家族の中で母が一番忙しいです, \"In my family, my mother is the busiest\".",
+          "もっと means \"more\". It is handy when you don't say what you compare with: もっと大きい部屋, \"a bigger room\"."
+        ],
+        "pattern": "A は B より 〜 / A と B と どちらが 〜 / A のほうが 〜 / A が一番 〜",
+        "table": {
+          "head": ["What you do", "Key word", "Example"],
+          "rows": [
+            ["compare", "より", "この {駅|えき} は あの {駅|えき} より {近|ちか}い です"],
+            ["ask about two", "どちら が", "{海|うみ} と {山|やま} と どちら が {好|す}き です か"],
+            ["name the winner", "の ほう が", "{山|やま} の ほう が {好|す}き です"],
+            ["name the best", "{一番|いちばん}", "{家族|かぞく} の {中|なか} で {父|ちち} が {一番|いちばん} {強|つよ}い です"],
+            ["ask for more", "もっと", "もっと {軽|かる}い かばん は あります か"]
+          ]
+        },
+        "examples": [
+          { "text": "{銀行|ぎんこう} は {駅|えき} より {遠|とお}い です。", "translation": "The bank is farther away than the station." },
+          { "text": "コーヒー と お{茶|ちゃ} と どちら が {好|す}き です か。", "translation": "Which do you like better, coffee or tea?" },
+          { "text": "この {店|みせ} の ラーメン が {一番|いちばん} おいしい です。", "translation": "The ramen in this shop is the best." }
+        ],
+        "tip": "より sticks to the loser. In 犬は猫より大きいです, the cat is the smaller one.",
+        "check": { "q": "この犬はあの犬より強いです. Which dog is stronger?", "options": ["This dog", "That dog over there", "They are equal"], "answer": 0, "why": "より comes after あの犬, so that is the dog it is compared with. This dog wins." }
+      },
+      "fill": [
+        {
+          "text": "この かばん は その かばん __ {重|おも}い です。",
+          "translation": "This bag is heavier than that one.",
+          "options": ["の", "より", "もっと"],
+          "answer": 1,
+          "why": "より goes after the thing you compare with. もっと can't link two things."
+        },
+        {
+          "text": "{夏|なつ} と {冬|ふゆ} と __ が {好|す}き です か。",
+          "translation": "Which do you like better, summer or winter?",
+          "options": ["どんな", "{何|なに}", "どちら"],
+          "answer": 2,
+          "why": "For a choice between two things, Japanese uses どちら."
+        },
+        {
+          "text": "{友達|ともだち} の {中|なか} で {健太|けんた} さん が __ {親切|しんせつ} です。",
+          "translation": "Of my friends, Kenta is the kindest.",
+          "options": ["{一番|いちばん}", "もっと", "より"],
+          "answer": 0,
+          "why": "友達の中で names a whole group. The top of a group is 一番."
+        }
+      ],
+      "build": [
+        { "en": "The hospital is closer than the station.", "tiles": ["{病院|びょういん}", "は", "{駅|えき}", "より", "{近|ちか}い です。"] },
+        {
+          "en": "Which is heavier, this one or that one?",
+          "tiles": ["これ と", "それ と", "どちら", "が", "{重|おも}い", "です か。"],
+          "also": [["それ と", "これ と", "どちら", "が", "{重|おも}い", "です か。"]]
+        },
+        {
+          "en": "In my family, my younger brother is the strongest.",
+          "tiles": ["{家族|かぞく} の", "{中|なか} で", "{弟|おとうと} が", "{一番|いちばん}", "{強|つよ}い です。"],
+          "also": [["{弟|おとうと} が", "{家族|かぞく} の", "{中|なか} で", "{一番|いちばん}", "{強|つよ}い です。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{大|おお}きい です。", "translation": "It's big.", "note": "Just the describing word." },
+        { "text": "{犬|いぬ} は {大|おお}きい です。", "translation": "The dog is big.", "note": "は says what you talk about." },
+        { "text": "{犬|いぬ} は {猫|ねこ} より {大|おお}きい です。", "translation": "The dog is bigger than the cat.", "note": "猫より adds what you compare with. 大きい doesn't change." },
+        { "text": "この {犬|いぬ} は {私|わたし} の {猫|ねこ} より {大|おお}きい です。", "translation": "This dog is bigger than my cat.", "note": "この and 私の go in front of their nouns." }
+      ],
+      "mistakes": [
+        {
+          "en": "The train is cheaper than the taxi.",
+          "wrong": "{電車|でんしゃ} は {安|やす}い より タクシー です。",
+          "right": "{電車|でんしゃ} は タクシー より {安|やす}い です。",
+          "why": "\"Than\" comes before the taxi in English. より comes after it, and the describing word stays at the end."
+        },
+        {
+          "en": "Which do you like better, tea or coffee?",
+          "wrong": "お{茶|ちゃ} と コーヒー と {何|なに} が {好|す}き です か。",
+          "right": "お{茶|ちゃ} と コーヒー と どちら が {好|す}き です か。",
+          "why": "何 asks an open question. When you offer two things, ask with どちら."
+        }
+      ],
+      "dialogue": {
+        "scene": "Misaki and Mark are hungry. There are two ramen shops on the street.",
+        "lines": [
+          { "who": "Misaki", "text": "この {店|みせ} と あの {店|みせ} と どちら が いい です か。", "translation": "Which is better, this shop or that one over there?" },
+          { "who": "Mark", "text": "この {店|みせ} の ほう が {有名|ゆうめい} です。", "translation": "This shop is more famous." },
+          { "who": "Misaki", "text": "あの {店|みせ} の ほう が {安|やす}い です。", "translation": "That one is cheaper." },
+          { "who": "Mark", "text": "そう です か。この {町|まち} で どこ が {一番|いちばん} おいしい です か。", "translation": "I see. Where in this town is it the best?" },
+          { "who": "Misaki", "text": "{母|はは} の ラーメン が {一番|いちばん} おいしい です。", "translation": "My mother's ramen is the best." },
+          { "who": "Mark", "text": "お{母|かあ}さん の {家|いえ} は {遠|とお}い です か。", "translation": "Is your mother's house far?" },
+          { "who": "Misaki", "text": "いいえ、とても {近|ちか}い です。あの {店|みせ} です。", "translation": "No, it's very close. It's that shop over there." }
+        ],
+        "check": {
+          "q": "Where can they eat the ramen of Misaki's mother?",
+          "options": ["In the famous shop", "At Misaki's house", "In the cheaper shop"],
+          "answer": 2,
+          "why": "Misaki says あの店のほうが安いです, and at the end あの店です. It is the same shop."
+        }
+      },
+      "story": {
+        "title": "Who is the strongest?",
+        "lines": [
+          { "text": "{私|わたし} の {家族|かぞく} は {四人|よにん} です。", "translation": "There are four people in my family." },
+          { "text": "{父|ちち} は とても {大|おお}きい です。{母|はは} は {父|ちち} より {小|ちい}さい です。", "translation": "My father is very big. My mother is smaller than my father." },
+          { "text": "{父|ちち} と {弟|おとうと} と どちら が {強|つよ}い です か。{父|ちち} の ほう が {強|つよ}い です。", "translation": "Who is stronger, my father or my little brother? My father is stronger." },
+          { "text": "{犬|いぬ} も います。{名前|なまえ} は モモ です。", "translation": "We also have a dog. Its name is Momo." },
+          { "text": "モモ は とても {小|ちい}さい です。{猫|ねこ} より {軽|かる}い です。", "translation": "Momo is very small. It is lighter than a cat." },
+          { "text": "{家|いえ} に いい {椅子|いす} が あります。{父|ちち} の {椅子|いす} です。", "translation": "There is a good chair in our house. It's my father's chair." },
+          { "text": "モモ は {毎日|まいにち} その {椅子|いす} で {寝|ね}ます。{父|ちち} は {小|ちい}さい {椅子|いす} で テレビ を {見|み}ます。", "translation": "Momo sleeps on that chair every day. My father watches TV on a small chair." },
+          { "text": "{家族|かぞく} の {中|なか} で {誰|だれ} が {一番|いちばん} {強|つよ}い です か。モモ です。", "translation": "Who is the strongest in the family? It's Momo." }
+        ],
+        "check": {
+          "q": "Why is Momo called the strongest?",
+          "options": ["Momo is bigger than a cat", "Momo gets the best chair", "Momo is stronger than the brother"],
+          "answer": 1,
+          "why": "The good chair is the father's, but Momo sleeps on it every day."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks 犬と猫とどちらが好きですか. You prefer cats. What do you say?",
+          "options": ["猫より好きです", "はい、好きです", "猫のほうが好きです", "犬のほうが好きです"],
+          "answer": 2,
+          "why": "The winner takes のほうが. より would mark the one that loses."
+        },
+        { "q": "How do you say \"the nearest station\"?", "options": ["もっと近い駅", "一番近い駅", "駅より近い"], "answer": 1, "why": "一番 in front of the describing word means \"the most\". もっと近い駅 is only \"a nearer station\"." }
+      ],
+      "culture": "一番 literally means \"number one\". Shops and towns in Japan proudly call themselves 日本一, \"the best in Japan\", even for one kind of cake. Among friends, どちら often becomes the shorter どっち."
+    }
+  ]
+}

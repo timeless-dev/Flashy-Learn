@@ -1,6 +1,6 @@
 # The lesson standard
 
-How a full course is built, so that every language teaches the same way. Korean is the first. `npm run content:check` enforces the
+How a full course is built, so that every language teaches the same way. Korean and Japanese have one. `npm run content:check` enforces the
 numbers on this page (`scripts/lessons-lib.mjs`).
 
 ## The idea
@@ -42,6 +42,19 @@ checkpoint passed in the short course.
 
 A lesson about letters has `letters` (`char`, `sound`, `hint`) and `sounds` (8–16 blocks to tap and tell apart) instead of `sentence`,
 `grow`, `fill`, `mistakes` and `dialogue`. Its `build` spells words from letters (`"spell": true`).
+
+## Japanese
+
+Japanese has kanji and no spaces, so its lessons write both down. In every field the learner reads as Japanese (`text`, `t`, `tiles`, `also`,
+`wrong`, `right`, the cells of `table`, the `options` of a `fill`):
+
+- Words stand apart, and particles are words of their own: `{私|わたし} は {学生|がくせい} です か。` The site leaves the spaces out on screen and makes the
+  romaji from them.
+- Every kanji and number has its reading in braces. It is shown as small kana above. Until katakana is taught (unit 4), katakana has one too.
+- All other fields are English texts with normal Japanese in them. `npm run readings` adds the pronunciation there.
+
+The script comes in three steps: hiragana in units 1 and 2, katakana in unit 4, the idea of kanji in lesson 5.2. The words of the kana lessons
+are shown in kana. A kanji lesson has no `sounds`, because one kanji has several readings.
 
 ## Rules for writing
 

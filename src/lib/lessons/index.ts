@@ -1,10 +1,12 @@
 import "server-only";
 import de from "../../../content/de/lessons.json";
 import es from "../../../content/es/lessons.json";
-import ja from "../../../content/ja/lessons.json";
 import zh from "../../../content/zh/lessons.json";
 import { getCardsByKeys } from "../content";
 import { readableLesson } from "../content/readings";
+import { plainReading } from "../japanese";
+import type { Card } from "../types";
+import { JAPANESE } from "./japanese";
 import { KOREAN } from "./korean";
 import { CHECKPOINT_EVERY, lessonNumber, type LessonLinks, type LessonRef, type UnitRef } from "./links";
 import type { Lesson, Unit } from "./types";
@@ -12,10 +14,10 @@ import type { Lesson, Unit } from "./types";
 // Lessons are read from the repo, not from Supabase: only their words come from there.
 // The pronunciation is added to the words in their explanations here.
 /** Courses that are divided into units, by docs/lesson-standard.md. The other languages have one list of lessons. */
-const UNITS: Record<string, Unit[]> = { ko: KOREAN };
+const UNITS: Record<string, Unit[]> = { ko: KOREAN, ja: JAPANESE };
 
 const LESSONS: Record<string, Lesson[]> = Object.fromEntries(
-  Object.entries({ ko: KOREAN.flatMap((u) => u.lessons), ja, zh, es, de } as Record<string, Lesson[]>).map(([lang, lessons]) => [lang, lessons.map((l) => readableLesson(l, lang))]),
+  Object.entries({ ...Object.fromEntries(Object.entries(UNITS).map(([lang, units]) => [lang, units.flatMap((u) => u.lessons)])), zh, es, de } as Record<string, Lesson[]>).map(([lang, lessons]) => [lang, lessons.map((l) => readableLesson(l, lang))]),
 );
 
 export const getLessons = (lang: string): Lesson[] => LESSONS[lang] ?? [];
@@ -52,10 +54,17 @@ export function lessonLinks(lang: string): LessonLinks {
   };
 }
 
+/** 家 as いえ, for someone who is still learning hiragana. */
+const inKana = (c: Card): Card =>
+  !c.pronunciation || !/\p{Script=Han}/u.test(c.term) ? c : { ...c, term: plainReading(c.pronunciation), pronunciation: null, notes: [`Usually written ${c.term}.`, c.notes].filter(Boolean).join(" ") };
+
 /** The words of some lessons, in teaching order. A word that was hidden or removed is left out. */
-export function getLessonWords(lang: string, slugs: string[]) {
-  const keys = getLessons(lang).filter((l) => slugs.includes(l.slug)).flatMap((l) => l.words);
-  return getCardsByKeys(lang, keys);
+export async function getLessonWords(lang: string, slugs: string[]) {
+  const lessons = getLessons(lang).filter((l) => slugs.includes(l.slug));
+  const cards = await getCardsByKeys(lang, lessons.flatMap((l) => l.words));
+  if (lang !== "ja") return cards;
+  const kana = new Set(lessons.filter((l) => l.letters && !l.letters.some((x) => /\p{Script=Han}/u.test(x.char))).flatMap((l) => l.words));
+  return cards.map((c) => (kana.has(c.key) ? inKana(c) : c));
 }
 
 /** The lessons a checkpoint covers: 1 is lessons 1–5, 2 is lessons 6–10. */

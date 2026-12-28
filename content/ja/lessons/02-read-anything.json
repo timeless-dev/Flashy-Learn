@@ -1,0 +1,318 @@
+{
+  "slug": "read-anything",
+  "title": "Read hiragana: every sound",
+  "goal": "Read any word written in hiragana.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "hiragana-ga-za",
+      "title": "Two little lines: が and ざ",
+      "goal": "Read g- and z-sounds, and words like key, egg and map.",
+      "description": "Two small strokes turn k into g and s into z. Learn the hiragana が to ぞ with audio and read Japanese words like key, map, egg and glasses.",
+      "intro": "You know all the basic letters, so today you get ten new sounds almost for free. The shapes stay the same. You only add two short strokes at the top right, and か turns into が. Now you can read words like たまご, \"egg\", and かぎ, \"key\".",
+      "letters": [
+        { "char": "が", "sound": "ga", "hint": "か with two strokes. Like \"ga\" in \"garden\"." },
+        { "char": "ぎ", "sound": "gi", "hint": "き with two strokes. Like \"gee\" in \"geese\", but short." },
+        { "char": "ぐ", "sound": "gu", "hint": "く with two strokes. Like \"goo\" in \"goose\", but short." },
+        { "char": "げ", "sound": "ge", "hint": "け with two strokes. Like \"ge\" in \"get\"." },
+        { "char": "ご", "sound": "go", "hint": "こ with two strokes. Like \"go\" in \"gorge\", but short." },
+        { "char": "ざ", "sound": "za", "hint": "さ with two strokes. Like \"zaa\" in \"bazaar\", but short." },
+        { "char": "じ", "sound": "ji", "hint": "し with two strokes. Like \"jee\" in \"jeep\", but short." },
+        { "char": "ず", "sound": "zu", "hint": "す with two strokes. Like \"zoo\", but short." },
+        { "char": "ぜ", "sound": "ze", "hint": "せ with two strokes. Like \"ze\" in \"zest\"." },
+        { "char": "ぞ", "sound": "zo", "hint": "そ with two strokes. Like \"zo\" in \"Zorro\"." }
+      ],
+      "sounds": ["か", "が", "く", "ぐ", "け", "げ", "こ", "ご", "さ", "ざ", "し", "じ", "す", "ず", "そ", "ぞ"],
+      "words": ["kagi", "kaze-150", "tamago", "chizu", "megane", "tegami", "gohan", "gogo"],
+      "grammar": {
+        "title": "Two strokes switch the voice on",
+        "body": [
+          "Put a hand on your throat and say a long s, then a long z. Your mouth hardly moves, but with z your throat starts to buzz. The two strokes ゛ stand for that buzz.",
+          "They work for the whole row: every k becomes g, and every s becomes z. There is one exception, and you can guess it. し is not \"si\" but shi, so じ is not \"zi\" but ji.",
+          "Don't skip the strokes when you read, because they can change the word: かき is a persimmon, かぎ is a key."
+        ],
+        "pattern": "k + ゛ = g · s + ゛ = z",
+        "table": {
+          "head": ["Without", "With ゛", "Example"],
+          "rows": [["か ka", "が ga", "めがね glasses"], ["き ki", "ぎ gi", "かぎ key"], ["こ ko", "ご go", "たまご egg"], ["し shi", "じ ji", "ひつじ sheep"], ["す su", "ず zu", "ちず map"], ["せ se", "ぜ ze", "かぜ wind"]]
+        },
+        "examples": [
+          { "text": "かぎ", "translation": "key" },
+          { "text": "みず", "translation": "water" },
+          { "text": "かぞく", "translation": "family" }
+        ],
+        "tip": "Think of the strokes as two little sound waves. They mean: voice on.",
+        "check": { "q": "Which word is \"ka-gi\", key?", "options": ["かぎ", "かき", "かげ"], "answer": 0, "why": "You need き with the two strokes: ぎ. かき without them is a persimmon, and かげ is a shadow." }
+      },
+      "build": [
+        { "en": "egg (ta-ma-go)", "tiles": ["た", "ま", "ご"], "spell": true },
+        { "en": "glasses (me-ga-ne)", "tiles": ["め", "が", "ね"], "spell": true },
+        { "en": "a letter that you send (te-ga-mi)", "tiles": ["て", "が", "み"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "What do the two strokes ゛ do?",
+          "options": ["They make the vowel longer", "They make the word polite", "They add the voice"],
+          "answer": 2,
+          "why": "k and s are said without the voice. With it they become g and z."
+        },
+        { "q": "How is じ said?", "options": ["zi", "ji", "shi", "gi"], "answer": 1, "why": "し is said shi. Add the voice and you get ji, like the start of \"jeep\"." }
+      ],
+      "culture": "Children in Japan draw a face out of letters: へのへのもへじ. The two へ are the eyebrows, the two の are the eyes, も is the nose and the third へ is the mouth. A big じ goes around it all as the outline of the face."
+    },
+    {
+      "slug": "hiragana-da-ba",
+      "title": "Two little lines: だ and ば",
+      "goal": "Read d- and b-sounds, and words like window, bag and phone.",
+      "description": "Learn the hiragana だ, で, ど and ば to ぼ with audio, see why h turns into b, and read Japanese words like window, telephone, bag and exit.",
+      "intro": "The same two strokes work on two more rows. From t to d is easy to guess. From h to b is a surprise, and there is a good reason for it. At the end of this lesson you can read でぐち, \"exit\", a word that you will need in every station.",
+      "letters": [
+        { "char": "だ", "sound": "da", "hint": "た with two strokes. Like \"da\" in \"dark\", but short." },
+        { "char": "で", "sound": "de", "hint": "て with two strokes. Like \"de\" in \"desk\"." },
+        { "char": "ど", "sound": "do", "hint": "と with two strokes. Like \"do\" in \"door\", but short." },
+        { "char": "ば", "sound": "ba", "hint": "は with two strokes. Like \"ba\" in \"bar\", but short." },
+        { "char": "び", "sound": "bi", "hint": "ひ with two strokes. Like \"bee\", but short." },
+        { "char": "ぶ", "sound": "bu", "hint": "ふ with two strokes. Like \"boo\", but short." },
+        { "char": "べ", "sound": "be", "hint": "へ with two strokes. Like \"be\" in \"bed\"." },
+        { "char": "ぼ", "sound": "bo", "hint": "ほ with two strokes. Like \"bo\" in \"born\", but short." }
+      ],
+      "sounds": ["た", "だ", "て", "で", "と", "ど", "ひ", "び", "ふ", "ぶ", "ほ", "ぼ", "ば", "べ"],
+      "words": ["mado", "kaban", "denwa", "deguchi", "karada", "kudamono", "shinbun", "kotoba"],
+      "grammar": {
+        "title": "From t to d, from h to b",
+        "body": [
+          "た, て and と with two strokes are だ, で and ど. You will need で very soon: polite sentences often end in です. Its last u is whispered, so it sounds like \"dess\".",
+          "But why does は turn into ば? Long ago the letters of this row were said with the lips, much like a p. A p with the voice on is a b. Later the plain letters softened to h, and the ones with strokes stayed as they were.",
+          "ち and つ can take the strokes too. The results, ぢ and づ, are rare, and most people say them exactly like じ and ず. When you hear \"ji\" or \"zu\", it is nearly always written じ or ず."
+        ],
+        "pattern": "t + ゛ = d · h + ゛ = b",
+        "table": {
+          "head": ["Without", "With ゛", "Example"],
+          "rows": [
+            ["た ta", "だ da", "からだ body"],
+            ["て te", "で de", "でぐち exit"],
+            ["と to", "ど do", "まど window"],
+            ["は ha", "ば ba", "かばん bag"],
+            ["ひ hi", "び bi", "えび shrimp"],
+            ["ふ fu", "ぶ bu", "しんぶん newspaper"],
+            ["へ he", "べ be", "なべ pot"],
+            ["ほ ho", "ぼ bo", "つぼ jar"]
+          ]
+        },
+        "examples": [
+          { "text": "でんわ", "translation": "telephone" },
+          { "text": "くだもの", "translation": "fruit" },
+          { "text": "ともだち", "translation": "friend" }
+        ],
+        "tip": "Say h, then b. Only the b needs your lips, and long ago the h did too.",
+        "check": { "q": "ひ with two strokes is び. How is it said?", "options": ["di", "bi", "gi"], "answer": 1, "why": "The h-row turns into b, not into g or d. So ひ becomes び, like a short \"bee\"." }
+      },
+      "build": [
+        { "en": "fruit (ku-da-mo-no)", "tiles": ["く", "だ", "も", "の"], "spell": true },
+        { "en": "newspaper (shi-n-bu-n)", "tiles": ["し", "ん", "ぶ", "ん"], "spell": true },
+        { "en": "friend (to-mo-da-chi)", "tiles": ["と", "も", "だ", "ち"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "How do you read でんわ, \"telephone\"?",
+          "options": ["te-n-wa", "de-n-ne", "do-n-wa", "de-n-wa"],
+          "answer": 3,
+          "why": "て with two strokes is で. Then comes ん with its own beat, and わ, which has no loop at the end."
+        },
+        { "q": "づ is rare. What does it sound like?", "options": ["ず", "ど", "つ"], "answer": 0, "why": "Most people make no difference between づ and ず. Words with a \"zu\" are nearly always written with ず." }
+      ],
+      "culture": "On the phone people say もしもし, which comes from a very polite verb for \"to say\". You can also use it when the line goes quiet, to ask if the other person is still there. At work it sounds too casual, so people answer with the name of their company."
+    },
+    {
+      "slug": "hiragana-pa-small-tsu",
+      "title": "A circle and a pause: ぱ and small っ",
+      "goal": "Read p-sounds and the silent beat in words like ticket and stamp.",
+      "description": "Learn the hiragana ぱ to ぽ and the small っ, a silent beat in the middle of a Japanese word. With audio and words like ticket, tempura and pencil.",
+      "intro": "A small circle instead of two strokes gives you the p-sounds, and that completes the marks. Then you meet a letter that makes no sound at all. The small っ is a short silence in the middle of a word, and leaving it out can turn a husband into a sound.",
+      "letters": [
+        { "char": "ぱ", "sound": "pa", "hint": "は with a circle. Like \"pa\" in \"spa\", but short." },
+        { "char": "ぴ", "sound": "pi", "hint": "ひ with a circle. Like \"pee\" in \"speed\", but short." },
+        { "char": "ぷ", "sound": "pu", "hint": "ふ with a circle. Like \"poo\" in \"spoon\", but short." },
+        { "char": "ぺ", "sound": "pe", "hint": "へ with a circle. Like \"pe\" in \"pen\"." },
+        { "char": "ぽ", "sound": "po", "hint": "ほ with a circle. Like \"po\" in \"sport\", but short." },
+        { "char": "っ", "sound": "a silent beat", "hint": "Smaller than つ, and not said at all. Get your mouth ready for the next letter and wait one beat." }
+      ],
+      "sounds": ["ば", "ぱ", "び", "ぴ", "ぶ", "ぷ", "べ", "ぺ", "ぼ", "ぽ", "おと", "おっと", "さか", "さっか"],
+      "words": ["kitte", "kippu", "sanpo", "zasshi", "enpitsu", "tenpura", "sekken", "nikki"],
+      "grammar": {
+        "title": "Wait for it: small っ",
+        "body": [
+          "The circle ゜ only goes on the h-row, so one shape gives you three sounds: は, ば and ぱ.",
+          "The small っ stands for a beat in which you hear nothing. For きって, \"stamp\", say ki, stop with your tongue already in place for the t, wait one beat, and let go: te. English does this between two words, as in \"hot tea\". Before し you hear a longer sh instead of a silence, as in ざっし.",
+          "In Latin letters the pause is written as a double consonant: kitte, kippu. And it matters: おと is a sound, おっと is a husband.",
+          "You will hear one more thing in these words. Before p, b and m, the letter ん turns into an m all by itself, so さんぽ sounds like \"sampo\"."
+        ],
+        "pattern": "き + っ + て = きって, three beats",
+        "table": {
+          "head": ["Plain", "With ゛", "With ゜"],
+          "rows": [["は ha", "ば ba", "ぱ pa"], ["ひ hi", "び bi", "ぴ pi"], ["ふ fu", "ぶ bu", "ぷ pu"], ["へ he", "べ be", "ぺ pe"], ["ほ ho", "ぼ bo", "ぽ po"]]
+        },
+        "examples": [
+          { "text": "きって", "translation": "postage stamp" },
+          { "text": "おっと", "translation": "husband" },
+          { "text": "さんぽ", "translation": "a walk" }
+        ],
+        "tip": "Clap the word and stay silent for the clap in the middle: ki, clap, te.",
+        "check": { "q": "How many beats does きって have?", "options": ["one", "two", "three"], "answer": 2, "why": "The small っ is silent, but it takes a beat like any other letter: き, っ, て." }
+      },
+      "build": [
+        { "en": "ticket (ki-p-pu)", "tiles": ["き", "っ", "ぷ"], "spell": true },
+        { "en": "pencil (e-n-pi-tsu)", "tiles": ["え", "ん", "ぴ", "つ"], "spell": true },
+        { "en": "soap (se-k-ke-n)", "tiles": ["せ", "っ", "け", "ん"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "What do you do when you see a small っ?",
+          "options": ["Say a short, quiet tsu", "Wait silently for one beat", "Make the vowel before it longer"],
+          "answer": 1,
+          "why": "Small っ has no sound of its own. Your mouth is ready for the next letter, and you hold it there."
+        },
+        { "q": "Which word is \"husband\", with the pause in the middle?", "options": ["おっと", "おと", "おとな"], "answer": 0, "why": "The pause is the small っ: おっと. Without it, おと is a sound, and おとな is an adult." }
+      ],
+      "culture": "The word てんぷら probably comes from Portuguese. Traders and missionaries from Portugal came to Japan in the 16th century, and they knew how to fry food in batter. Later it was a quick snack from street stalls in Edo, as Tokyo was called then."
+    },
+    {
+      "slug": "hiragana-long-sounds",
+      "title": "Hold it: long sounds",
+      "goal": "Read and say long vowels, and tell an aunt from a grandmother.",
+      "description": "Long vowels change the meaning of a Japanese word. Learn how hiragana writes them, with audio and words like mother, father, clock and airplane.",
+      "intro": "There are no new letters today, only a new habit: hold a vowel twice as long. English speakers easily miss it, because in English length hardly changes a word. In Japanese it can turn your aunt into your grandmother.",
+      "letters": [
+        { "char": "ああ", "sound": "long a", "hint": "あ held for two beats. What you say when the doctor looks at your throat." },
+        { "char": "いい", "sound": "long i", "hint": "Like \"cheese\" when you hold it for a photo. It is also a word: いい means \"good\"." },
+        { "char": "うう", "sound": "long u", "hint": "Like the \"oo\" in \"moo\", with relaxed lips." },
+        { "char": "えい", "sound": "long e", "hint": "Written with い, but usually said as one long え." },
+        { "char": "ええ", "sound": "long e", "hint": "The same sound as えい, in just a few words. Not like \"ee\" in \"see\"." },
+        { "char": "おう", "sound": "long o", "hint": "Written with う, but said as one long お. This is the usual way to write it." },
+        { "char": "おお", "sound": "long o", "hint": "The same sound as おう, in just a few words. Not like \"oo\" in \"moon\"." }
+      ],
+      "sounds": ["か", "かあ", "き", "きい", "く", "くう", "け", "けい", "こ", "こう", "せ", "せい", "と", "とう"],
+      "words": ["okaasan", "oniisan", "tokei", "boushi", "otousan", "oneesan", "eigo", "hikouki"],
+      "grammar": {
+        "title": "Same vowel, one beat more",
+        "body": [
+          "A long vowel isn't louder or stronger. You only hold it for one more beat. おかあさん, \"mother\", has five beats: o-ka-a-sa-n.",
+          "Long a, i and u are written as you would expect, with the same vowel again. The other two have a twist: long e is usually written with い, as in とけい, and long o is usually written with う, as in ぼうし. You read them as one long sound, not as two vowels.",
+          "A few common words use ええ and おお instead, such as おねえさん and おおきい, \"big\". Learn those one by one.",
+          "Length can change the word. おばさん is an aunt, おばあさん is a grandmother. Better take your time on that one."
+        ],
+        "pattern": "long e = usually えい · long o = usually おう",
+        "table": {
+          "head": ["Long", "Written", "Example", "Meaning"],
+          "rows": [
+            ["a", "ああ", "おかあさん", "mother"],
+            ["i", "いい", "おにいさん", "older brother"],
+            ["u", "うう", "ゆうき", "courage"],
+            ["e", "えい", "とけい", "clock"],
+            ["e, rare", "ええ", "おねえさん", "older sister"],
+            ["o", "おう", "ぼうし", "hat"],
+            ["o, rare", "おお", "おおきい", "big"]
+          ]
+        },
+        "examples": [
+          { "text": "おばさん", "translation": "aunt" },
+          { "text": "おばあさん", "translation": "grandmother" },
+          { "text": "おおきい", "translation": "big" }
+        ],
+        "tip": "The grandmother has lived longer than the aunt, so her word is longer too.",
+        "check": {
+          "q": "What does the う in ぼうし do?",
+          "options": ["It makes the o longer", "It is said like \"oo\" in \"moon\"", "It is silent and takes no time"],
+          "answer": 0,
+          "why": "おう is a long o. The う isn't heard as a u, but it does take a beat: bo-o-shi."
+        }
+      },
+      "build": [
+        { "en": "hat (bo-u-shi)", "tiles": ["ぼ", "う", "し"], "spell": true },
+        { "en": "airplane (hi-ko-u-ki)", "tiles": ["ひ", "こ", "う", "き"], "spell": true },
+        { "en": "mother (o-ka-a-sa-n)", "tiles": ["お", "か", "あ", "さ", "ん"], "spell": true }
+      ],
+      "test": [
+        { "q": "Which word means \"grandmother\"?", "options": ["おばさん", "おばけ", "おばあさん"], "answer": 2, "why": "The long あ makes the grandmother. おばさん is an aunt, and おばけ is a ghost, so choose with care." },
+        { "q": "How is a long e written in most words?", "options": ["ええ", "えい", "えう"], "answer": 1, "why": "Most words write it with い, as in とけい and えいご. Only a few, such as おねえさん, use ええ." }
+      ],
+      "culture": "Signs in stations put a line over a long vowel: Ōsaka. In passports the length usually disappears. So the family names おおの and おの, which sound different in Japanese, can both end up as Ono."
+    },
+    {
+      "slug": "hiragana-small-ya",
+      "title": "Small letters: きゃ, しゅ, ちょ",
+      "goal": "Read sounds like kya, shu and cho, and any word in hiragana.",
+      "description": "Small ゃ, ゅ and ょ melt with the letter before them into one beat. Learn the last hiragana sounds and read Japanese words like train and hospital.",
+      "intro": "This is the last piece of hiragana. When や, ゆ or よ is written small, it melts with the letter in front of it into a single beat. After this lesson you can read every Japanese word that is written in hiragana, even ぎゅうにゅう.",
+      "letters": [
+        { "char": "きゃ", "sound": "kya", "hint": "き and a small ゃ in one beat. Slide straight from the k into \"ya\"." },
+        { "char": "きゅ", "sound": "kyu", "hint": "Like \"cu\" in \"cute\", but short." },
+        { "char": "きょ", "sound": "kyo", "hint": "The end of \"Tokyo\", but in one beat. Not \"key-oh\"." },
+        { "char": "しゃ", "sound": "sha", "hint": "Like \"sha\" in \"shark\", but short." },
+        { "char": "しゅ", "sound": "shu", "hint": "Like \"shoe\", but short." },
+        { "char": "しょ", "sound": "sho", "hint": "Like \"sho\" in \"short\"." },
+        { "char": "ちゃ", "sound": "cha", "hint": "Like \"cha\" in \"cha-cha-cha\". おちゃ is tea." },
+        { "char": "ちゅ", "sound": "chu", "hint": "Like \"chew\", but short." },
+        { "char": "ちょ", "sound": "cho", "hint": "Like \"cho\" in \"chore\", but short." },
+        { "char": "にゅ", "sound": "nyu", "hint": "Like \"new\" when British people say it, but short." },
+        { "char": "びょ", "sound": "byo", "hint": "b and \"yo\" together, with no \"ee\" in between." },
+        { "char": "りょ", "sound": "ryo", "hint": "The hardest one. Tap your tongue once and be in \"yo\" right away." }
+      ],
+      "sounds": ["きゃ", "きゅ", "きょ", "しゃ", "しゅ", "しょ", "ちゃ", "ちゅ", "ちょ", "にゅ", "びょ", "びよ", "りょ", "りよ", "じゅ", "ぎゅ"],
+      "words": ["byouin", "densha", "kaisha", "gyuunyuu", "ryokou", "jisho", "jugyou", "ryouri"],
+      "grammar": {
+        "title": "Two letters, one beat",
+        "body": [
+          "A small ゃ, ゅ or ょ always hangs on a letter that ends in i, such as き, に or り. The i disappears and the two become one beat: き and ゃ make きゃ.",
+          "After し, ち and じ you don't hear a y either: しゃ is sha and ちゅ is chu.",
+          "The strokes and the circle work here as well, so you can already read じゅ, ぎゅ and ぎょ. Add a う and the sound gets long: ぎゅうにゅう, \"milk\", has four beats, gyu-u-nyu-u.",
+          "Watch the size. びょういん with a small ょ is a hospital. びよういん with a big よ is a hair salon."
+        ],
+        "pattern": "letter with i + small ゃ, ゅ or ょ = one beat",
+        "table": {
+          "head": ["Letter", "+ ゃ", "+ ゅ", "+ ょ"],
+          "rows": [
+            ["き ki", "きゃ kya", "きゅ kyu", "きょ kyo"],
+            ["ぎ gi", "ぎゃ gya", "ぎゅ gyu", "ぎょ gyo"],
+            ["し shi", "しゃ sha", "しゅ shu", "しょ sho"],
+            ["じ ji", "じゃ ja", "じゅ ju", "じょ jo"],
+            ["ち chi", "ちゃ cha", "ちゅ chu", "ちょ cho"],
+            ["に ni", "にゃ nya", "にゅ nyu", "にょ nyo"],
+            ["ひ hi", "ひゃ hya", "ひゅ hyu", "ひょ hyo"],
+            ["び bi", "びゃ bya", "びゅ byu", "びょ byo"],
+            ["ぴ pi", "ぴゃ pya", "ぴゅ pyu", "ぴょ pyo"],
+            ["み mi", "みゃ mya", "みゅ myu", "みょ myo"],
+            ["り ri", "りゃ rya", "りゅ ryu", "りょ ryo"]
+          ]
+        },
+        "examples": [
+          { "text": "おちゃ", "translation": "tea" },
+          { "text": "きょう", "translation": "today" },
+          { "text": "とうきょう", "translation": "Tokyo" }
+        ],
+        "tip": "In English \"Tokyo\" often has three beats: to-ky-o. In Japanese it has four: to-o-kyo-o.",
+        "check": {
+          "q": "You feel ill and need a hospital. Which word do you look for?",
+          "options": ["びよういん", "びょういん", "りょこう"],
+          "answer": 1,
+          "why": "The hospital has the small ょ. With a big よ you end up at a hair salon, and りょこう is a trip."
+        }
+      },
+      "build": [
+        { "en": "train (de-n-sha)", "tiles": ["で", "ん", "し", "ゃ"], "spell": true },
+        { "en": "trip (ryo-ko-u)", "tiles": ["り", "ょ", "こ", "う"], "spell": true },
+        { "en": "milk (gyu-u-nyu-u)", "tiles": ["ぎ", "ゅ", "う", "に", "ゅ", "う"], "spell": true }
+      ],
+      "test": [
+        { "q": "How is しゅ said?", "options": ["shi-yu", "chu", "su", "shu"], "answer": 3, "why": "し and the small ゅ melt into one beat. The i and the y both disappear." },
+        {
+          "q": "Which letters can a small ょ hang on?",
+          "options": ["Letters that end in i", "Any letter you like", "Only the five vowels"],
+          "answer": 0,
+          "why": "It follows き, し, ち, に and the others that end in i, with or without strokes."
+        }
+      ],
+      "culture": "A haiku has 5, 7 and 5 beats, and Japanese counts them just as you have learned. しゅ is one beat. ん, a small っ and the second half of a long vowel are one beat each. So \"Tokyo\" fills four of the five beats in the first line."
+    }
+  ]
+}

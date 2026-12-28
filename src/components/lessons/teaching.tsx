@@ -9,6 +9,7 @@ import { showsRomanization, termSize } from "@/lib/study-text";
 import type { Card } from "@/lib/types";
 import { cn } from "@/lib/utils";
 import { Readable } from "../readable";
+import { breaksBefore, ScriptText } from "../script-text";
 import { AudioButton } from "../audio-button";
 import { ExampleSentence, PronunciationLine, TermBreakdown } from "../card-bits";
 import { useLanguage } from "../language-context";
@@ -73,7 +74,7 @@ function Line({ line, roman, open, onToggle }: { line: LessonExample; roman: boo
   return (
     <div className="flex items-start gap-3">
       <div className="min-w-0 flex-1">
-        <p lang={code} className="font-kr text-lg font-bold leading-snug text-ink">{line.text}</p>
+        <p lang={code} className="font-kr text-lg font-bold leading-snug text-ink"><ScriptText text={line.text} /></p>
         {roman && line.roman && <p className="mt-0.5 text-sm italic text-slate-600">{line.roman}</p>}
         {onToggle && !open ? (
           <button type="button" onClick={onToggle} className="-mb-1 inline-flex min-h-8 items-center text-sm font-semibold text-slate-600 underline decoration-slate-300 underline-offset-4">
@@ -120,7 +121,7 @@ export function LettersStep({ letters }: { letters: Letter[] }) {
 export function SoundsStep({ sounds }: { sounds: string[] }) {
   return (
     <div>
-      <Heading title="Tap and listen">Read each block first, then tap it to hear if you were right.</Heading>
+      <Heading title="Tap and listen">Read each one first, then tap it to hear if you were right.</Heading>
       <SoundGrid sounds={sounds} />
     </div>
   );
@@ -151,11 +152,11 @@ export function GrowStep({ steps, shown }: { steps: Grown[]; shown: number }) {
           <li key={s.text} className="animate-fade-up rounded-3xl bg-card p-4">
             <div className="flex items-start gap-3">
               <div className="min-w-0 flex-1">
-                <p lang={code} className="font-kr text-xl font-bold leading-relaxed text-ink">
+                <p lang={code} className={cn("font-kr text-xl font-bold leading-relaxed text-ink", code === "ja" && "break-keep")}>
                   {added(s.text, steps[n - 1]?.text).map(({ word, fresh }, i) => (
                     <span key={i}>
-                      {i > 0 && " "}
-                      {fresh ? <mark className="rounded-lg bg-lemon px-1 text-ink">{word}</mark> : word}
+                      {i > 0 && (code !== "ja" ? " " : breaksBefore(word) && <wbr />)}
+                      {fresh ? <mark className="rounded-lg bg-lemon px-1 text-ink"><ScriptText text={word} /></mark> : <ScriptText text={word} />}
                     </span>
                   ))}
                 </p>

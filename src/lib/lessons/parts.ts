@@ -2,7 +2,7 @@
 
 import type { SentencePart } from "./types";
 
-const bare = (s: string) => s.replace(/[\s.,!?~…"'“”‘’·:]/g, "");
+const bare = (s: string) => s.replace(/[\s.,!?~…"'“”‘’·:。、！？「」]/g, "");
 
 /** The pieces of each written word: 저는 학생이에요 → [저, 는] [학생, 이에요]. The numbers are places in `parts`. */
 export function wordGroups(text: string, parts: SentencePart[]): number[][] {

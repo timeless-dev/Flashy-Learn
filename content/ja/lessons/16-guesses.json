@@ -1,0 +1,672 @@
+{
+  "slug": "guesses",
+  "title": "Guess, compare and expect",
+  "goal": "Say how sure you are and what things look like.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "maybe-probably",
+      "title": "It might rain tomorrow: かもしれません",
+      "goal": "Say that something may happen or will probably happen.",
+      "description": "Say maybe and probably in Japanese with かもしれません and でしょう, see what happens to だ in front of them, and talk about rain, clouds and typhoons.",
+      "intro": "Nobody knows tomorrow's weather for sure. In this lesson you learn two endings for that. One says \"maybe\", the other says \"probably\". Both go at the very end of the sentence, after the short forms you know.",
+      "sentence": {
+        "text": "{明日|あした} は {雨|あめ} が {降|ふ}る かも しれません。",
+        "translation": "It might rain tomorrow.",
+        "parts": [
+          { "t": "{明日|あした}", "means": "tomorrow" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{雨|あめ}", "means": "rain" },
+          { "t": "が", "means": "marks what does it", "note": "Rain \"falls\" in Japanese, so it takes が." },
+          { "t": "{降|ふ}る", "means": "to fall", "note": "The dictionary form. The polite part comes after it." },
+          { "t": "かも しれません", "means": "might, maybe", "note": "It leaves the door open: maybe yes, maybe no.", "grammar": true }
+        ]
+      },
+      "words": ["furu", "yamu", "taifuu", "tenkiyohou", "asatte", "mousugu", "suzushii", "kumo"],
+      "grammar": {
+        "title": "かもしれません and でしょう",
+        "body": [
+          "Both endings follow the short form of the word before them. 降るかもしれません means \"it might rain\". 降るでしょう means \"it will probably rain\". With かもしれません you can't tell. With でしょう you are fairly sure, and that is why weather forecasts are full of it.",
+          "The past and the negative go in the short form too: 止んだかもしれません, it may have stopped. 降らないでしょう, it probably won't rain.",
+          "Nouns and な-adjectives lose their だ here: 雨かもしれません, 静かでしょう. い-adjectives stay as they are: 涼しいでしょう.",
+          "でしょう is a guess about things you don't decide yourself. For your own plans use と思います or つもりです. With friends, かもしれません shrinks to かもしれない or just かも."
+        ],
+        "pattern": "plain form (no だ) + かもしれません / でしょう",
+        "table": {
+          "head": ["Plain form", "Maybe", "Probably"],
+          "rows": [
+            ["{降|ふ}る", "{降|ふ}る かも しれません", "{降|ふ}る でしょう"],
+            ["{来|こ}ない", "{来|こ}ない かも しれません", "{来|こ}ない でしょう"],
+            ["{止|や}んだ", "{止|や}んだ かも しれません", "{止|や}んだ でしょう"],
+            ["{涼|すず}しい", "{涼|すず}しい かも しれません", "{涼|すず}しい でしょう"],
+            ["{静|しず}か だ", "{静|しず}か かも しれません", "{静|しず}か でしょう"],
+            ["{雨|あめ} だ", "{雨|あめ} かも しれません", "{雨|あめ} でしょう"]
+          ]
+        },
+        "examples": [
+          { "text": "{台風|たいふう} が {来|く}る かも しれません。", "translation": "A typhoon might come." },
+          { "text": "{明後日|あさって} は {涼|すず}しい でしょう。", "translation": "It will probably be cool the day after tomorrow." },
+          { "text": "{田中|たなか} さん は {病気|びょうき} かも しれません。", "translation": "Tanaka might be ill." }
+        ],
+        "tip": "かもしれません is about fifty-fifty. でしょう is the voice of the weather forecast.",
+        "check": {
+          "q": "How do you say \"Kenta might be a doctor\"?",
+          "options": ["健太さんは医者だかもしれません", "健太さんは医者かもしれません", "健太さんは医者なかもしれません"],
+          "answer": 1,
+          "why": "医者 is a noun. だ drops out, and nothing takes its place: 医者かもしれません."
+        }
+      },
+      "fill": [
+        {
+          "text": "{夜|よる}、{雪|ゆき} が __ でしょう。",
+          "translation": "It will probably snow at night.",
+          "options": ["{降|ふ}る", "{降|ふ}ります", "{降|ふ}って"],
+          "answer": 0,
+          "why": "でしょう is polite already, so the verb before it stays in the short form."
+        },
+        {
+          "text": "{雨|あめ} は もうすぐ {止|や}む __。",
+          "translation": "The rain might stop very soon.",
+          "options": ["でしょう", "です", "かも しれません"],
+          "answer": 2,
+          "why": "\"Might\" is かもしれません. でしょう would say that it will probably stop, and です can't follow a verb like this."
+        },
+        {
+          "text": "{明日|あした}、{田中|たなか} さん は __ でしょう。",
+          "translation": "Tanaka is probably free tomorrow.",
+          "options": ["{暇|ひま} だ", "{暇|ひま}", "{暇|ひま} な"],
+          "answer": 1,
+          "why": "暇 is a な-adjective. Before でしょう it takes neither だ nor な."
+        }
+      ],
+      "build": [
+        {
+          "en": "A typhoon might come the day after tomorrow.",
+          "tiles": ["{明後日|あさって}", "{台風|たいふう} が", "{来|く}る", "かも", "しれません。"],
+          "also": [["{台風|たいふう} が", "{明後日|あさって}", "{来|く}る", "かも", "しれません。"]]
+        },
+        {
+          "en": "The rain will probably stop very soon.",
+          "tiles": ["{雨|あめ}", "は", "もうすぐ", "{止|や}む", "でしょう。"],
+          "also": [["もうすぐ", "{雨|あめ}", "は", "{止|や}む", "でしょう。"]]
+        },
+        { "en": "The station at night is probably quiet.", "tiles": ["{夜|よる}", "の", "{駅|えき}", "は", "{静|しず}か", "でしょう。"] }
+      ],
+      "grow": [
+        { "text": "{雨|あめ} が {降|ふ}ります。", "translation": "It rains.", "note": "A plain fact, without any doubt." },
+        { "text": "{雨|あめ} が {降|ふ}る かも しれません。", "translation": "It might rain.", "note": "The verb goes into the short form, and かもしれません adds the \"maybe\"." },
+        { "text": "{明日|あした} は {雨|あめ} が {降|ふ}る かも しれません。", "translation": "It might rain tomorrow.", "note": "The time opens the sentence." },
+        {
+          "text": "{海|うみ} に {行|い}きたい です が、{明日|あした} は {雨|あめ} が {降|ふ}る かも しれません。",
+          "translation": "I want to go to the sea, but it might rain tomorrow.",
+          "note": "Your wish comes first, が means \"but\", and the doubt stays at the end."
+        }
+      ],
+      "mistakes": [
+        { "en": "Tomorrow might be rainy.", "wrong": "{明日|あした} は {雨|あめ} だ かも しれません。", "right": "{明日|あした} は {雨|あめ} かも しれません。", "why": "After a noun, だ disappears before かもしれません and でしょう." },
+        {
+          "en": "I'll probably go home at eight.",
+          "wrong": "{私|わたし} は たぶん {八時|はちじ} に {帰|かえ}る でしょう。",
+          "right": "{私|わたし} は たぶん {八時|はちじ} に {帰|かえ}る と {思|おも}います。",
+          "why": "でしょう guesses about other people and things. About your own evening, say と思います."
+        }
+      ],
+      "dialogue": {
+        "scene": "Mark wants to go up a mountain. Misaki has seen the news.",
+        "lines": [
+          { "who": "Mark", "text": "{明後日|あさって}、{一緒|いっしょ} に {山|やま} に {登|のぼ}りません か。", "translation": "Would you like to climb a mountain with me the day after tomorrow?" },
+          { "who": "Misaki", "text": "{登|のぼ}りたい です。でも、{台風|たいふう} が {来|く}る かも しれません。", "translation": "I'd like to. But a typhoon might come." },
+          { "who": "Mark", "text": "{台風|たいふう} です か。{今日|きょう} は {雲|くも} が ありません よ。", "translation": "A typhoon? There are no clouds today." },
+          { "who": "Misaki", "text": "{天気予報|てんきよほう} を {見|み}ましょう。「{台風|たいふう} は {明日|あした} の {夜|よる} に {来|く}る でしょう。」", "translation": "Let's look at the forecast. \"The typhoon will probably come tomorrow night.\"" },
+          { "who": "Mark", "text": "{明後日|あさって} は？", "translation": "And the day after tomorrow?" },
+          { "who": "Misaki", "text": "「{明後日|あさって} は {晴|は}れ で、{涼|すず}しい でしょう。」", "translation": "\"The day after tomorrow will probably be sunny and cool.\"" },
+          { "who": "Mark", "text": "じゃあ、{山|やま} に {行|い}きましょう！", "translation": "Then let's go to the mountains!" },
+          { "who": "Misaki", "text": "はい。でも、{傘|かさ} を {忘|わす}れないで ください。", "translation": "Yes. But don't forget your umbrella." }
+        ],
+        "check": {
+          "q": "What will the weather probably be like on the day of the climb?",
+          "options": ["There will be a typhoon", "It will be cloudy and hot", "It will be sunny and cool"],
+          "answer": 2,
+          "why": "The typhoon comes tomorrow night. For 明後日 the forecast says 晴れで、涼しいでしょう."
+        }
+      },
+      "test": [
+        {
+          "q": "You are fairly sure that Yumi will come. What do you say?",
+          "options": ["由美さんは来るかもしれません", "由美さんは来るでしょう", "由美さんは来ないでしょう"],
+          "answer": 1,
+          "why": "でしょう shows that you are fairly sure. かもしれません leaves it open, and 来ない turns the meaning around."
+        },
+        {
+          "q": "Which sentence is right?",
+          "options": ["明日は忙しいだかもしれません", "明日は忙しかもしれません", "明日は忙しいですかもしれません", "明日は忙しいかもしれません"],
+          "answer": 3,
+          "why": "い-adjectives keep their い and take かもしれません straight away. です and だ have no place before it."
+        }
+      ],
+      "culture": "The news in Japan calls typhoons by number, not by name. 台風十号 is the tenth typhoon of the year, and in January the count starts again. Most of those that reach Japan come between July and October, so check the forecast before a trip in that season."
+    },
+    {
+      "slug": "looks-tasty",
+      "title": "That looks delicious! おいしそうです",
+      "goal": "Say how something looks and what is about to happen.",
+      "description": "Say that something looks tasty, sad or about to fall in Japanese with 〜そうです. Clear rules, a table with よさそう and なさそう, and a very odd cake.",
+      "intro": "You see a cake in a window. You haven't tasted it, so \"it is delicious\" would be too much. Japanese has a short ending for what you can tell just by looking: そう. It also warns people: that vase is about to fall!",
+      "sentence": {
+        "text": "この ケーキ は おいしそう です。",
+        "translation": "This cake looks delicious.",
+        "parts": [
+          { "t": "この", "means": "this" },
+          { "t": "ケーキ", "means": "cake" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "おいしそう", "means": "looks delicious", "note": "おいしい without its last い, plus そう.", "grammar": true },
+          { "t": "です", "means": "is", "note": "It makes the sentence polite." }
+        ]
+      },
+      "words": ["ochiru", "taoreru", "ureshii", "kowai", "sabishii", "kanashii", "joubu", "hazukashii"],
+      "grammar": {
+        "title": "〜そうです: it looks …",
+        "body": [
+          "そうです says what you think when you look at something. Take the last い off an い-adjective: おいしい becomes おいしそう. な-adjectives stay whole: 丈夫そう. A verb uses its ます-form without ます and means \"looks about to\": 落ちそうです, it's about to fall.",
+          "Two words are special. いい becomes よさそう, and ない becomes なさそう. The ない of adjectives does the same: おいしくない becomes おいしくなさそう.",
+          "そう is for a guess. きれい and 赤い are things you simply see, so きれいそう is wrong. Nouns don't take this そう either: for \"probably a student\" say 学生でしょう.",
+          "嬉しい and 悲しい describe what you feel inside. You can't feel it for others, so about them you say 嬉しそうです. Before a noun, add な: 嬉しそうな顔, a happy-looking face."
+        ],
+        "pattern": "adjective without い / verb without ます + そうです",
+        "table": {
+          "head": ["Word", "Looks …", "Meaning"],
+          "rows": [
+            ["{怖|こわ}い", "{怖|こわ}そう です", "looks scary"],
+            ["{寂|さび}しい", "{寂|さび}しそう です", "looks lonely"],
+            ["いい", "よさそう です", "looks good"],
+            ["ない", "なさそう です", "doesn't seem to be there"],
+            ["{丈夫|じょうぶ}", "{丈夫|じょうぶ}そう です", "looks sturdy"],
+            ["{落|お}ちる", "{落|お}ちそう です", "looks about to fall"],
+            ["{倒|たお}れる", "{倒|たお}れそう です", "looks about to fall over"],
+            ["{泣|な}く", "{泣|な}きそう です", "looks about to cry"],
+            ["{降|ふ}る", "{降|ふ}りそう です", "looks like it's going to rain"],
+            ["{来|く}る", "{来|き}そう です", "looks like it's coming"],
+            ["けんかする", "けんかしそう です", "look about to have a fight"]
+          ]
+        },
+        "examples": [
+          { "text": "{花瓶|かびん} が {落|お}ちそう です。", "translation": "The vase looks about to fall." },
+          { "text": "あの {子供|こども} は {寂|さび}しそう です。", "translation": "That child looks lonely." },
+          { "text": "この かばん は {丈夫|じょうぶ}そう です。", "translation": "This bag looks sturdy." }
+        ],
+        "tip": "そう comes before the first bite. After it, you know, and you say おいしいです.",
+        "check": {
+          "q": "You see sweets in a shop window and haven't tried them. How do you say \"They look tasty\"?",
+          "options": ["おいしいそうです", "おいしでしょう", "おいしそうです"],
+          "answer": 2,
+          "why": "Take the last い off and add そう: おいしそうです. With the い left in, it means something else, and the next lesson is about that."
+        }
+      },
+      "fill": [
+        { "text": "{木|き} が __そう です。", "translation": "The tree looks about to fall over.", "options": ["{倒|たお}れる", "{倒|たお}れ", "{倒|たお}れて"], "answer": 1, "why": "For \"looks about to\", take 倒れます and drop ます: 倒れそうです." },
+        { "text": "この {旅館|りょかん} は __ です。", "translation": "This inn looks good.", "options": ["いいそう", "いさそう", "よさそう"], "answer": 2, "why": "いい is special here, as in よくない and よかった: it becomes よさそう." },
+        {
+          "text": "{直樹|なおき} さん は __ {顔|かお} を して います。",
+          "translation": "Naoki has a sad look on their face.",
+          "options": ["{悲|かな}しそう な", "{悲|かな}しそう", "{悲|かな}しい そう"],
+          "answer": 0,
+          "why": "Before a noun, そう needs な, just like 静かな."
+        }
+      ],
+      "build": [
+        { "en": "That dog looks scary.", "tiles": ["あの", "{犬|いぬ}", "は", "{怖|こわ}そう", "です。"] },
+        { "en": "The old tree looks about to fall over.", "tiles": ["{古|ふる}い", "{木|き}", "が", "{倒|たお}れそう", "です。"] },
+        { "en": "Naoki bought a delicious-looking cake.", "tiles": ["{直樹|なおき} さん は", "おいしそう", "な", "ケーキ", "を", "{買|か}いました。"] }
+      ],
+      "grow": [
+        { "text": "おいしそう です。", "translation": "It looks delicious.", "note": "Point at the food, and this is enough." },
+        { "text": "ケーキ が おいしそう です。", "translation": "The cake looks delicious.", "note": "が marks what catches your eye." },
+        { "text": "この {大|おお}きい ケーキ が おいしそう です。", "translation": "This big cake looks delicious.", "note": "Describing words stand before the noun, as in English." },
+        {
+          "text": "この {大|おお}きい ケーキ は おいしそう です が、{高|たか}い です。",
+          "translation": "This big cake looks delicious, but it's expensive.",
+          "note": "は takes the place of が, because both halves are about the cake. The が after です means \"but\". You can read the price, so 高い needs no そう."
+        }
+      ],
+      "mistakes": [
+        { "en": "That flower is pretty.", "wrong": "あの {花|はな} は きれいそう です。", "right": "あの {花|はな} は きれい です。", "why": "You see that it is pretty. There is nothing to guess, so きれい never takes そう." },
+        { "en": "Misaki looks happy.", "wrong": "{美咲|みさき} さん は {嬉|うれ}しい です。", "right": "{美咲|みさき} さん は {嬉|うれ}しそう です。", "why": "You can't look into other people. Their feelings take そうです. 嬉しいです is for yourself." }
+      ],
+      "dialogue": {
+        "scene": "Anna and Naoki at a summer festival. A stall sells green cakes.",
+        "lines": [
+          { "who": "Anna", "text": "おいしそう な ケーキ です ね。", "translation": "Those cakes look delicious." },
+          { "who": "Naoki", "text": "そう です ね。{抹茶|まっちゃ} の ケーキ でしょう。", "translation": "They do. They're probably matcha cakes." },
+          { "who": "Anna", "text": "{少|すこ}し {苦|にが}そう です ね。", "translation": "They look a bit bitter." },
+          { "who": "Naoki", "text": "{食|た}べて みません か。", "translation": "Why don't you try one?" },
+          { "who": "Anna", "text": "はい、いただきます。 …… {辛|から}い！", "translation": "OK, here goes. … It's hot!" },
+          { "who": "Naoki", "text": "{辛|から}い です か。あ、これ は わさび の ケーキ です！", "translation": "Hot? Oh, these are wasabi cakes!" },
+          { "who": "Anna", "text": "{直樹|なおき} さん、{嬉|うれ}しそう な {顔|かお} を しないで ください。", "translation": "Naoki, please don't look so happy." }
+        ],
+        "check": {
+          "q": "What did Anna expect before the first bite?",
+          "options": ["The cake would be bitter", "The cake would be hot", "The cake would be too sweet"],
+          "answer": 0,
+          "why": "少し苦そうですね: they look a bit bitter. That was a guess, and the guess was wrong."
+        }
+      },
+      "test": [
+        {
+          "q": "Dark clouds are coming. How do you say \"It looks like rain\"?",
+          "options": ["雨が降るそうです", "雨が降りそうです", "雨が降らそうです", "雨そうです"],
+          "answer": 1,
+          "why": "降ります without ます plus そうです: 降りそうです. A noun like 雨 can't take this そう."
+        },
+        {
+          "q": "Why can't you say あの人は学生そうです?",
+          "options": ["学生 needs な before そう", "そう is never used for people", "This そう doesn't go with nouns"],
+          "answer": 2,
+          "why": "This そう follows adjectives and verbs. For a noun, say 学生でしょう or 学生かもしれません."
+        }
+      ],
+      "culture": "You may know 大丈夫, \"it's all right\". It is 大 (big) plus 丈夫 (sturdy). When food comes to the table in Japan, people often say おいしそう before they start. After the first bite it turns into おいしい."
+    },
+    {
+      "slug": "i-heard",
+      "title": "I heard there was an accident",
+      "goal": "Pass on news and say what seems to be going on.",
+      "description": "Pass on news in Japanese with そうです, tell \"I heard\" from \"it looks\", and use みたいです and ようです when you work something out from clues.",
+      "intro": "Last lesson そうです meant \"it looks\". The same そうです after a full short form means \"I heard\". You will learn to tell the two apart, and you get two more words, みたいです and ようです, for what you work out yourself.",
+      "sentence": {
+        "text": "{駅|えき} の {前|まえ} で {事故|じこ} が あった そう です。",
+        "translation": "I heard there was an accident in front of the station.",
+        "parts": [
+          { "t": "{駅|えき}", "means": "station" },
+          { "t": "の", "means": "links the two nouns" },
+          { "t": "{前|まえ}", "means": "front" },
+          { "t": "で", "means": "marks where it happened", "note": "Events take で, even with あります." },
+          { "t": "{事故|じこ}", "means": "accident" },
+          { "t": "が", "means": "marks what there was" },
+          { "t": "あった", "means": "there was", "note": "The short past form of あります." },
+          { "t": "そう です", "means": "I heard, they say", "note": "It comes after a complete short form.", "grammar": true }
+        ]
+      },
+      "words": ["jiko", "nusumu", "kegasuru", "kaji", "dorobou", "keisatsu", "kyuukyuusha", "bangumi"],
+      "grammar": {
+        "title": "I heard, it looks, it seems",
+        "body": [
+          "Put そうです after a short form and you pass on what you heard or read: 事故があったそうです. Nouns and な-adjectives keep their だ: 火事だそうです, 元気だそうです. If you want to name your source, begin with によると, \"according to\": 天気予報によると.",
+          "Listen for what stands before そう. 落ちそうです has a cut verb: it looks about to fall. 落ちるそうです has the whole verb: I heard that it falls. In the same way おいしそうです means \"it looks tasty\" and おいしいそうです means \"I heard it's tasty\".",
+          "ようです and みたいです mean \"it seems\". You put clues together yourself: the lights are off, so 寝ているようです. みたいです is the everyday word, ようです sounds more careful. Both follow short forms, but watch the nouns: 泥棒のようです, and 泥棒みたいです without の.",
+          "The \"I heard\" そうです has no negative and no past of its own. A \"no\" or a past goes into the word before it: 来なかったそうです, I heard they didn't come."
+        ],
+        "pattern": "plain form + そうです / ようです / みたいです",
+        "table": {
+          "head": ["Plain form", "I heard", "It seems", "It seems (everyday)"],
+          "rows": [
+            ["{来|く}る", "{来|く}る そう です", "{来|く}る よう です", "{来|く}る みたい です"],
+            ["{盗|ぬす}んだ", "{盗|ぬす}んだ そう です", "{盗|ぬす}んだ よう です", "{盗|ぬす}んだ みたい です"],
+            ["けがした", "けがした そう です", "けがした よう です", "けがした みたい です"],
+            ["{寒|さむ}い", "{寒|さむ}い そう です", "{寒|さむ}い よう です", "{寒|さむ}い みたい です"],
+            ["{静|しず}か だ", "{静|しず}か だ そう です", "{静|しず}か な よう です", "{静|しず}か みたい です"],
+            ["{火事|かじ} だ", "{火事|かじ} だ そう です", "{火事|かじ} の よう です", "{火事|かじ} みたい です"]
+          ]
+        },
+        "examples": [
+          { "text": "{天気予報|てんきよほう} に よる と、{明日|あした} は {雪|ゆき} が {降|ふ}る そう です。", "translation": "According to the forecast, it will snow tomorrow." },
+          { "text": "{泥棒|どろぼう} が お{金|かね} を {盗|ぬす}んだ そう です。", "translation": "I heard a thief stole the money." },
+          { "text": "{健太|けんた} さん は けがした みたい です。", "translation": "It seems Kenta got hurt." }
+        ],
+        "tip": "Ears need the whole word: 落ちるそうです. Eyes need only a piece of it: 落ちそうです.",
+        "check": {
+          "q": "What does このすしはおいしいそうです mean?",
+          "options": ["This sushi looks tasty", "I heard this sushi is tasty", "This sushi was tasty"],
+          "answer": 1,
+          "why": "おいしい is complete, with its い, so you are passing on what somebody said. \"Looks tasty\" is おいしそうです."
+        }
+      },
+      "fill": [
+        {
+          "text": "{隣|となり} の {町|まち} で {火事|かじ} が __ そう です。",
+          "translation": "I heard there was a fire in the next town.",
+          "options": ["あって", "あり", "あった"],
+          "answer": 2,
+          "why": "\"I heard\" needs a complete short form, and it was in the past: あったそうです."
+        },
+        {
+          "text": "{山田|やまだ} さん は {来月|らいげつ} {結婚|けっこん} する __。",
+          "translation": "I hear Yamada is getting married next month.",
+          "options": ["つもり です", "そう です", "かも しれません"],
+          "answer": 1,
+          "why": "You pass on news, so そうです fits. つもりです would be Yamada's plan, かもしれません only your guess."
+        },
+        {
+          "text": "あの {人|ひと} は {警察|けいさつ} の __ です。",
+          "translation": "That person seems to be from the police.",
+          "options": ["よう", "みたい", "そう"],
+          "answer": 0,
+          "why": "After noun + の comes よう. みたい follows the noun without の."
+        }
+      ],
+      "build": [
+        {
+          "en": "I heard a thief got into the house next door.",
+          "tiles": ["{泥棒|どろぼう} が", "{隣|となり} の", "{家|いえ} に", "{入|はい}った", "そう です。"],
+          "also": [["{隣|となり} の", "{家|いえ} に", "{泥棒|どろぼう} が", "{入|はい}った", "そう です。"]]
+        },
+        { "en": "It seems an ambulance came. (Everyday)", "tiles": ["{救急車|きゅうきゅうしゃ}", "が", "{来|き}た", "みたい", "です。"] },
+        { "en": "I heard this program is interesting.", "tiles": ["この", "{番組|ばんぐみ}", "は", "{面白|おもしろ}い", "そう です。"] }
+      ],
+      "grow": [
+        { "text": "{事故|じこ} が ありました。", "translation": "There was an accident.", "note": "You saw it yourself, or you know it for sure." },
+        { "text": "{事故|じこ} が あった そう です。", "translation": "I heard there was an accident.", "note": "ありました becomes あった, and そうです says that you only heard about it." },
+        { "text": "{駅|えき} の {前|まえ} で {事故|じこ} が あった そう です。", "translation": "I heard there was an accident in front of the station.", "note": "The place goes in front, with で, because something happened there." },
+        { "text": "{昨日|きのう}、{駅|えき} の {前|まえ} で {事故|じこ} が あった そう です。", "translation": "I heard there was an accident in front of the station yesterday.", "note": "The time opens the sentence." },
+        {
+          "text": "ニュース に よる と、{昨日|きのう}、{駅|えき} の {前|まえ} で {事故|じこ} が あった そう です。",
+          "translation": "According to the news, there was an accident in front of the station yesterday.",
+          "note": "によると names your source. そうです still closes the sentence."
+        }
+      ],
+      "mistakes": [
+        { "en": "I heard that Yumi is well.", "wrong": "{由美|ゆみ} さん は {元気|げんき}そう です。", "right": "{由美|ゆみ} さん は {元気|げんき} だ そう です。", "why": "Without だ it means that Yumi looks well. To pass on news, keep the だ." },
+        { "en": "I heard that Tanaka didn't come.", "wrong": "{田中|たなか} さん は {来|き}た そう じゃ ありません。", "right": "{田中|たなか} さん は {来|こ}なかった そう です。", "why": "そうです never turns negative here. The \"didn't\" belongs in the verb." }
+      ],
+      "dialogue": {
+        "scene": "Yumi and Tanaka come out of the station and see a crowd.",
+        "lines": [
+          { "who": "Yumi", "text": "{救急車|きゅうきゅうしゃ} が {来|き}て います。{何|なに} が ありました か。", "translation": "There's an ambulance. What happened?" },
+          { "who": "Tanaka", "text": "{事故|じこ} が あった みたい です ね。", "translation": "It seems there was an accident." },
+          { "who": "Yumi", "text": "{警察|けいさつ} の {人|ひと} も います。{泥棒|どろぼう} かも しれません。", "translation": "The police are here too. It might be a thief." },
+          { "who": "Tanaka", "text": "{少|すこ}し {待|ま}って ください。あの {人|ひと} に {聞|き}いて みます。", "translation": "Wait a moment. I'll ask that person." },
+          { "who": "Yumi", "text": "どう でした か。", "translation": "What did they say?" },
+          { "who": "Tanaka", "text": "テレビ の {番組|ばんぐみ} を {作|つく}って いる そう です！", "translation": "They say they're making a TV program!" },
+          { "who": "Yumi", "text": "じゃあ、あの {泥棒|どろぼう} は ……。", "translation": "So that thief over there is …" },
+          { "who": "Tanaka", "text": "はい。とても {有名|ゆうめい} な {人|ひと} だ そう です よ。", "translation": "Yes. I hear they're very famous." }
+        ],
+        "check": {
+          "q": "Why is there an ambulance?",
+          "options": ["Somebody fell and got hurt", "A thief stole something", "It belongs to a TV program"],
+          "answer": 2,
+          "why": "Tanaka asked and passes on the answer: テレビの番組を作っているそうです."
+        }
+      },
+      "test": [
+        {
+          "q": "You read about it in the paper. How do you tell a friend \"A thief stole a watch\"?",
+          "options": ["泥棒が時計を盗んだそうです", "泥棒が時計を盗みそうです", "泥棒が時計を盗んだでしょう"],
+          "answer": 0,
+          "why": "The complete short form plus そうです passes on news. 盗みそうです means \"looks about to steal\", and でしょう is your own guess."
+        },
+        {
+          "q": "You see people with wet umbrellas come in. What do you work out?",
+          "options": ["雨が降っているそうです", "雨が降っているみたいです", "雨が降りたいです"],
+          "answer": 1,
+          "why": "You have a clue and draw your own conclusion, so it is みたいです. そうです would mean that somebody told you."
+        }
+      ],
+      "culture": "Two short numbers to remember in Japan: 110 for the police, and 119 for a fire or an ambulance. Both calls are free. The first question at 119 is usually 火事ですか、救急ですか: is it a fire or a medical emergency?"
+    },
+    {
+      "slug": "just-like",
+      "title": "Like a doll: say what something is like",
+      "goal": "Compare one thing with another and say what looks alike.",
+      "description": "Compare things in Japanese with のような, のように and the everyday みたいな. Also: how to say \"the same as\" with と同じ and \"looks like\" with に似ている.",
+      "intro": "A cloud like a fish, a friend who swims like one. Comparing makes your Japanese colourful, and you only need よう, which you know from ようです. You also learn to say that two things are the same, or that two people look alike.",
+      "sentence": {
+        "text": "あの {雲|くも} は {魚|さかな} の よう な {形|かたち} です。",
+        "translation": "That cloud has a shape like a fish.",
+        "parts": [
+          { "t": "あの", "means": "that … over there" },
+          { "t": "{雲|くも}", "means": "cloud" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{魚|さかな}", "means": "fish" },
+          { "t": "の", "means": "links the noun to よう", "note": "よう acts like a noun, so の has to stand before it." },
+          { "t": "よう な", "means": "like", "note": "な is there because a noun follows.", "grammar": true },
+          { "t": "{形|かたち}", "means": "shape" },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["onaji", "niru", "katachi", "ningyou", "hikari", "marui", "keshiki", "utsukushii"],
+      "grammar": {
+        "title": "のような, のように, 同じ, 似ている",
+        "body": [
+          "To compare, put のよう after a noun. What follows decides the last sound. A noun needs な: 人形のような顔, a face like a doll. A verb or an adjective needs に: 魚のように泳ぎます, to swim like a fish. At the end of a sentence it is ようです.",
+          "In everyday talk most people say みたい. It works the same way, but without の: 人形みたいな顔, 魚みたいに泳ぐ.",
+          "\"The same as\" is と同じ: 私の傘は由美さんの傘と同じです. Before a noun, 同じ stands alone: 同じ傘, with no な and no の.",
+          "People and things that look alike use に似ています: 私は母に似ています. It describes how you are, not something you do once, so say 似ています, not 似ます."
+        ],
+        "pattern": "A は B のような + noun · B のように + verb",
+        "table": {
+          "head": ["What follows", "Neutral", "Everyday"],
+          "rows": [
+            ["a noun", "{人形|にんぎょう} の よう な {顔|かお}", "{人形|にんぎょう} みたい な {顔|かお}"],
+            ["a verb", "{魚|さかな} の よう に {泳|およ}ぐ", "{魚|さかな} みたい に {泳|およ}ぐ"],
+            ["an adjective", "{雪|ゆき} の よう に {白|しろ}い", "{雪|ゆき} みたい に {白|しろ}い"],
+            ["です", "{人形|にんぎょう} の よう です", "{人形|にんぎょう} みたい です"]
+          ]
+        },
+        "examples": [
+          { "text": "{夜|よる} の {町|まち} の {光|ひかり} は {星|ほし} の よう です。", "translation": "The lights of the town at night are like stars." },
+          { "text": "{私|わたし} は {父|ちち} に {似|に}て います。", "translation": "I look like my father." },
+          { "text": "{健太|けんた} さん の {靴|くつ} は {私|わたし} の {靴|くつ} と {同|おな}じ です。", "translation": "Kenta's shoes are the same as mine." }
+        ],
+        "tip": "ような points at a thing, ように points at an action.",
+        "check": {
+          "q": "How do you say \"Mark sings like a bird\"?",
+          "options": ["マークさんは鳥のような歌います", "マークさんは鳥ように歌います", "マークさんは鳥のように歌います"],
+          "answer": 2,
+          "why": "歌います is a verb, so it takes ように, and の has to stand between 鳥 and よう."
+        }
+      },
+      "fill": [
+        { "text": "{先生|せんせい} の よう __ {説明|せつめい} して ください。", "translation": "Please explain it like a teacher.", "options": ["な", "に", "の"], "answer": 1, "why": "説明して is a verb, so ように comes before it." },
+        {
+          "text": "この お{菓子|かし} は {星|ほし} __ よう な {形|かたち} です。",
+          "translation": "These sweets have a shape like a star.",
+          "options": ["の", "な", "と"],
+          "answer": 0,
+          "why": "A noun always needs の before よう. Only みたい does without it."
+        },
+        {
+          "text": "{私|わたし} の {上着|うわぎ} は さくら さん の {上着|うわぎ} __ {同|おな}じ です。",
+          "translation": "My jacket is the same as Sakura's.",
+          "options": ["に", "は", "と"],
+          "answer": 2,
+          "why": "\"The same as\" is と同じ. に goes with 似ています."
+        }
+      ],
+      "build": [
+        { "en": "Sakura runs like the wind.", "tiles": ["さくら さん は", "{風|かぜ}", "の", "よう に", "{走|はし}ります。"] },
+        { "en": "The child looks like their grandfather.", "tiles": ["{子供|こども}", "は", "おじいさん", "に", "{似|に}て", "います。"] },
+        { "en": "I'm reading the same novel as Naoki.", "tiles": ["{直樹|なおき} さん", "と", "{同|おな}じ", "{小説|しょうせつ} を", "{読|よ}んで", "います。"] }
+      ],
+      "grow": [
+        { "text": "{魚|さかな} の よう です。", "translation": "It's like a fish.", "note": "Noun, の, よう. At the end of the sentence, です follows." },
+        { "text": "{魚|さかな} の よう な {形|かたち} です。", "translation": "It has a shape like a fish.", "note": "Now a noun comes after よう, so な joins them." },
+        { "text": "あの {雲|くも} は {魚|さかな} の よう な {形|かたち} です。", "translation": "That cloud has a shape like a fish.", "note": "The thing you are talking about goes first." },
+        { "text": "あの {大|おお}きい {雲|くも} は {魚|さかな} の よう な {形|かたち} です。", "translation": "That big cloud has a shape like a fish.", "note": "大きい stands directly before the cloud it describes." }
+      ],
+      "mistakes": [
+        { "en": "I look like my mother.", "wrong": "{私|わたし} は {母|はは} に {似|に}ます。", "right": "{私|わたし} は {母|はは} に {似|に}て います。", "why": "Looking alike is a state that lasts, so Japanese uses 似ています, just as in 知っています." },
+        { "en": "We work at the same company.", "wrong": "{同|おな}じ な {会社|かいしゃ} で {働|はたら}いて います。", "right": "{同|おな}じ {会社|かいしゃ} で {働|はたら}いて います。", "why": "同じ goes straight before a noun. It takes neither な nor の." }
+      ],
+      "dialogue": {
+        "scene": "Sakura shows Naoki an old photo of a baby.",
+        "lines": [
+          { "who": "Naoki", "text": "{人形|にんぎょう} の よう な {赤|あか}ちゃん です ね。", "translation": "The baby looks like a doll." },
+          { "who": "Sakura", "text": "そう です か。{顔|かお} が {丸|まる}い から です ね。", "translation": "You think so? That's because the face is round." },
+          { "who": "Naoki", "text": "はい。でも、さくら さん に {似|に}て いません ね。", "translation": "Yes. But the baby doesn't look like you." },
+          { "who": "Sakura", "text": "そう です か。{母|はは} は {同|おな}じ {顔|かお} だ と {言|い}います よ。", "translation": "Really? My mother says it's the same face." },
+          { "who": "Naoki", "text": "えっ、さくら さん の {子供|こども} です か。", "translation": "Oh, is it your child?" },
+          { "who": "Sakura", "text": "いいえ。この {赤|あか}ちゃん は {私|わたし} です。", "translation": "No. This baby is me." }
+        ],
+        "check": { "q": "Who is the baby in the photo?", "options": ["Sakura's child", "Sakura", "Naoki's sister"], "answer": 1, "why": "In the last line Sakura says この赤ちゃんは私です." }
+      },
+      "test": [
+        { "q": "You are chatting with a friend. Which one can replace 人形のような顔?", "options": ["人形のみたいな顔", "人形みたいに顔", "人形みたいな顔"], "answer": 2, "why": "みたい takes no の before it. A noun follows, so it needs な." },
+        { "q": "How do you say \"The scenery was as beautiful as a painting\"?", "options": ["景色は絵のように美しかったです", "景色は絵のような美しかったです", "景色は絵に同じ美しかったです"], "answer": 0, "why": "美しい is an adjective, so ように comes before it." }
+      ],
+      "culture": "Cats turn up in many Japanese comparisons. A very small garden is 猫の額のような庭, a garden like a cat's forehead. And if you are terribly busy, you \"want to borrow even a cat's paws\": 猫の手も借りたい."
+    },
+    {
+      "slug": "should-arrive",
+      "title": "It should arrive today: はずです",
+      "goal": "Say what you expect to be true and what can't be.",
+      "description": "Learn はずです and はずがありません in Japanese to say what should happen and what can't be true, and why はず is never advice. With a story about a late cake.",
+      "intro": "You sent a parcel yesterday, so it should arrive today. That \"should\" is an expectation with a good reason behind it, and Japanese has its own word for it: はず. It is stronger than \"probably\", and it is not the \"should\" of advice.",
+      "sentence": {
+        "text": "{荷物|にもつ} は {今日|きょう} {着|つ}く はず です。",
+        "translation": "The parcel should arrive today.",
+        "parts": [
+          { "t": "{荷物|にもつ}", "means": "parcel, luggage" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{今日|きょう}", "means": "today", "note": "Words like 今日 and 明日 take no に." },
+          { "t": "{着|つ}く", "means": "to arrive", "note": "The short form, because はず follows." },
+          { "t": "はず", "means": "should, I expect so", "note": "You have a reason to believe it.", "grammar": true },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["hazu", "takuhaibin", "yakusoku", "rusu", "todokeru", "machigaeru", "osoi", "juusho"],
+      "grammar": {
+        "title": "はずです: I have a reason to expect it",
+        "body": [
+          "Say はずです when you expect something and could say why: a timetable, a promise, something you did yourself. It follows the short form: 着くはずです, it should arrive. 届けたはずです, I'm sure they delivered it.",
+          "はず acts like a noun. So a noun before it takes の, and a な-adjective takes な: 留守のはずです, they should be out. 暇なはずです, they should be free.",
+          "はずがありません is the opposite: it can't be. 田中さんが忘れるはずがありません means \"There is no way Tanaka would forget\".",
+          "English \"should\" also gives advice. はず never does. \"You should sleep\" is 寝たほうがいいです. And for your own plans, use つもりです."
+        ],
+        "pattern": "plain form + はずです / はずがありません",
+        "table": {
+          "head": ["Plain form", "It should be so", "It can't be"],
+          "rows": [
+            ["{着|つ}く", "{着|つ}く はず です", "{着|つ}く はず が ありません"],
+            ["{来|く}る", "{来|く}る はず です", "{来|く}る はず が ありません"],
+            ["{届|とど}けた", "{届|とど}けた はず です", "{届|とど}けた はず が ありません"],
+            ["{遅|おそ}い", "{遅|おそ}い はず です", "{遅|おそ}い はず が ありません"],
+            ["{暇|ひま} だ", "{暇|ひま} な はず です", "{暇|ひま} な はず が ありません"],
+            ["{留守|るす} だ", "{留守|るす} の はず です", "{留守|るす} の はず が ありません"]
+          ]
+        },
+        "examples": [
+          { "text": "{宅配便|たくはいびん} は {夕方|ゆうがた} に {来|く}る はず です。", "translation": "The delivery should come in the early evening." },
+          { "text": "{山田|やまだ} さん は {今日|きょう} {留守|るす} の はず です。", "translation": "Yamada should be out today." },
+          { "text": "{田中|たなか} さん が {約束|やくそく} を {忘|わす}れる はず が ありません。", "translation": "There is no way Tanaka would forget the appointment." }
+        ],
+        "tip": "Can you add \"because …\"? Then use はずです. If you are only guessing, use かもしれません.",
+        "check": {
+          "q": "A friend has a cold. How do you say \"You should rest\"?",
+          "options": ["休むはずです", "休んだはずです", "休んだほうがいいです"],
+          "answer": 2,
+          "why": "This \"should\" is advice, so it is たほうがいいです. 休むはずです means that you expect them to rest."
+        }
+      },
+      "fill": [
+        {
+          "text": "{会議|かいぎ} は {三時|さんじ} に {終|お}わる __ です。",
+          "translation": "The meeting should be over at three.",
+          "options": ["つもり", "はず", "ほう"],
+          "answer": 1,
+          "why": "You know the schedule, so you expect it: はず. A meeting can't have an intention, so つもり is out."
+        },
+        {
+          "text": "{美咲|みさき} さん は {今日|きょう} {暇|ひま} __ はず です。",
+          "translation": "Misaki should be free today.",
+          "options": ["な", "の", "だ"],
+          "answer": 0,
+          "why": "暇 is a な-adjective. Before はず it takes な, as before any noun."
+        },
+        {
+          "text": "{健太|けんた} さん が {嘘|うそ} を つく __。",
+          "translation": "There is no way Kenta would tell a lie.",
+          "options": ["はず です", "つもり です", "はず が ありません"],
+          "answer": 2,
+          "why": "\"No way\" is はずがありません. はずです would say that you expect a lie."
+        }
+      ],
+      "build": [
+        {
+          "en": "The parcel should arrive tomorrow.",
+          "tiles": ["{荷物|にもつ} は", "{明日|あした}", "{着|つ}く", "はず", "です。"],
+          "also": [["{明日|あした}", "{荷物|にもつ} は", "{着|つ}く", "はず", "です。"]]
+        },
+        {
+          "en": "Naoki should be out today.",
+          "tiles": ["{直樹|なおき} さん は", "{今日|きょう}", "{留守|るす}", "の", "はず", "です。"],
+          "also": [["{今日|きょう}", "{直樹|なおき} さん は", "{留守|るす}", "の", "はず", "です。"]]
+        },
+        { "en": "There is no way the teacher gets it wrong.", "tiles": ["{先生|せんせい}", "が", "{間違|まちが}える", "はず が", "ありません。"] }
+      ],
+      "grow": [
+        { "text": "{着|つ}く はず です。", "translation": "It should arrive.", "note": "Short form plus はずです: you expect it, and you know why." },
+        { "text": "{今日|きょう} {着|つ}く はず です。", "translation": "It should arrive today.", "note": "The time goes before the verb." },
+        { "text": "{荷物|にもつ} は {今日|きょう} {着|つ}く はず です。", "translation": "The parcel should arrive today.", "note": "は tells what you are talking about." },
+        {
+          "text": "{母|はは} が {送|おく}った {荷物|にもつ} は {今日|きょう} {着|つ}く はず です。",
+          "translation": "The parcel my mother sent should arrive today.",
+          "note": "A whole sentence can describe the parcel. It stands in front, and 母 takes が inside it."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "You look ill. You should go to hospital.",
+          "wrong": "{病院|びょういん} に {行|い}く はず です。",
+          "right": "{病院|びょういん} に {行|い}った ほう が いい です。",
+          "why": "はずです is what you expect, never what you advise. Advice is たほうがいいです."
+        },
+        { "en": "Tanaka should be out.", "wrong": "{田中|たなか} さん は {留守|るす} はず です。", "right": "{田中|たなか} さん は {留守|るす} の はず です。", "why": "はず acts like a noun, so another noun before it needs の." }
+      ],
+      "dialogue": {
+        "scene": "Kenta calls Misaki on Misaki's birthday.",
+        "lines": [
+          { "who": "Kenta", "text": "{美咲|みさき} さん、プレゼント は {着|つ}きました か。", "translation": "Misaki, has the present arrived?" },
+          { "who": "Misaki", "text": "いいえ。プレゼント です か。", "translation": "No. A present?" },
+          { "who": "Kenta", "text": "はい。{宅配便|たくはいびん} で {送|おく}った から、{今日|きょう} {着|つ}く はず です。", "translation": "Yes. I sent it by home delivery, so it should arrive today." },
+          { "who": "Misaki", "text": "{住所|じゅうしょ} を {間違|まちが}えました か。", "translation": "Did you get the address wrong?" },
+          { "who": "Kenta", "text": "{間違|まちが}える はず が ありません。{駅|えき} の {前|まえ} の アパート です ね。", "translation": "No way. The apartment in front of the station, right?" },
+          { "who": "Misaki", "text": "{先週|せんしゅう} {引|ひ}っ{越|こ}しました よ。メール を {送|おく}った はず です。", "translation": "I moved last week. I'm sure I sent you a mail." },
+          { "who": "Kenta", "text": "えっ。 ……あ、メール が あります。すみません！", "translation": "What? … Oh, there is a mail. Sorry!" },
+          { "who": "Misaki", "text": "じゃあ、{前|まえ} の アパート に {行|い}って みます。", "translation": "Then I'll go and try my old apartment." }
+        ],
+        "check": {
+          "q": "Where is the present most likely now?",
+          "options": ["At Misaki's old apartment", "Still at Kenta's home", "At Misaki's new apartment"],
+          "answer": 0,
+          "why": "Kenta wrote the address of the apartment in front of the station, but Misaki moved last week."
+        }
+      },
+      "story": {
+        "title": "The late cake",
+        "lines": [
+          { "text": "{今日|きょう} は {私|わたし} の {誕生日|たんじょうび} です。{由美|ゆみ} さん から の ケーキ が {三時|さんじ} に {着|つ}く はず です。", "translation": "Today is my birthday. The cake from Yumi should arrive at three." },
+          { "text": "{今|いま}、{四時|よじ} です。ケーキ は {来|き}ません。{遅|おそ}い です。", "translation": "It is four now. No cake has come. It's late." },
+          { "text": "{由美|ゆみ} さん が {約束|やくそく} を {忘|わす}れる はず が ありません。{住所|じゅうしょ} を {間違|まちが}えた かも しれません。", "translation": "There is no way Yumi would forget a promise. Maybe Yumi got the address wrong." },
+          { "text": "{五時|ごじ} に、{隣|となり} の {山田|やまだ} さん が {来|き}ました。{大|おお}きい {荷物|にもつ} を {持|も}って いました。", "translation": "At five, Yamada from next door came. Yamada was holding a big parcel." },
+          {
+            "text": "「アンナ さん の {荷物|にもつ} の よう です。{宅配便|たくはいびん} の {人|ひと} が {間違|まちが}えて、{私|わたし} の {家|いえ} に {届|とど}けました。」",
+            "translation": "\"This seems to be your parcel, Anna. The delivery person made a mistake and brought it to my home.\""
+          },
+          { "text": "{荷物|にもつ} を {開|あ}けました。{星|ほし} の よう な {形|かたち} の ケーキ でした。とても おいしそう でした。", "translation": "I opened the parcel. It was a cake in the shape of a star. It looked delicious." },
+          { "text": "「{山田|やまだ} さん、{一緒|いっしょ} に {食|た}べません か。」{山田|やまだ} さん は {嬉|うれ}しそう でした。", "translation": "\"Yamada, would you like to eat it with me?\" Yamada looked happy." },
+          { "text": "{一人|ひとり} の {誕生日|たんじょうび} は {寂|さび}しい かも しれません。でも、{今日|きょう} は {二人|ふたり} でした。", "translation": "A birthday alone may be lonely. But today there were two of us." }
+        ],
+        "check": {
+          "q": "Why did Anna have to wait for the cake?",
+          "options": ["Yumi forgot the birthday", "It went to the wrong door", "The shop made it too late"],
+          "answer": 1,
+          "why": "The delivery person made a mistake and took it to Yamada's home: 私の家に届けました."
+        }
+      },
+      "test": [
+        {
+          "q": "The timetable says nine. How do you say \"The train should leave at nine\"?",
+          "options": ["電車は九時に出るつもりです", "電車は九時に出たほうがいいです", "電車は九時に出たいです", "電車は九時に出るはずです"],
+          "answer": 3,
+          "why": "The timetable is your reason to expect it, so it is はずです. Trains have no plans and no wishes."
+        },
+        {
+          "q": "What does 彼が泥棒のはずがありません mean?",
+          "options": ["He might be the thief", "He can't be the thief", "He shouldn't steal"],
+          "answer": 1,
+          "why": "はずがありません says that something can't be true. The の is there because 泥棒 is a noun."
+        }
+      ],
+      "culture": "If nobody is home when a parcel comes, the driver usually leaves a slip of paper, the 不在票. With it you can order a second delivery and choose a time that suits you. Many apartment buildings also have lockers for parcels."
+    }
+  ]
+}

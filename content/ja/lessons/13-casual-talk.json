@@ -1,0 +1,631 @@
+{
+  "slug": "casual-talk",
+  "title": "Talk like friends",
+  "goal": "Speak casually, say what you think and pass on what you heard.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "casual-speech",
+      "title": "Talk to friends: the casual style",
+      "goal": "Chat with friends without です and ます.",
+      "description": "Switch from polite to casual Japanese: use the short forms with friends, know when だ drops out, ask without か and answer with うん or ううん.",
+      "intro": "With です and ます you are polite to everybody. But friends talk differently, and so do people in anime and in families. The good news: casual Japanese is made of the short forms you already know. You mostly leave things out.",
+      "sentence": {
+        "text": "{今日|きょう}、{僕|ぼく} の {家|いえ} に {来|く}る？",
+        "translation": "Will you come to my place today?",
+        "parts": [
+          { "t": "{今日|きょう}", "means": "today" },
+          { "t": "{僕|ぼく} の", "means": "my", "note": "僕 is a casual word for \"I\", used mostly by men and boys." },
+          { "t": "{家|いえ}", "means": "house, home" },
+          { "t": "に", "means": "to" },
+          { "t": "{来|く}る？", "means": "will you come?", "note": "The dictionary form instead of 来ますか. か is gone, and the voice goes up.", "grammar": true }
+        ]
+      },
+      "words": ["un", "boku", "kimi", "hontou", "sugoi", "kare", "kanojo", "dou-shita-no"],
+      "grammar": {
+        "title": "Casual style: the short forms",
+        "body": [
+          "With friends and family, the short form closes the sentence: 行きます becomes 行く, and 行きません becomes 行かない. い-adjectives just lose です: 高い, 高くない. After nouns and な-adjectives, です becomes だ, and じゃありません becomes じゃない.",
+          "To ask a question, drop か and let your voice go up. In writing you see a question mark: 行く？ だ disappears here too: 暇？, \"Are you free?\". Say うん for yes and ううん for no. Friends also drop は, を and the に of a place when the meaning is clear, and ている loses its い: コーヒー飲む？, 図書館行く？, 勉強してない.",
+          "A bare だ at the end can sound blunt. Friends often soften it with よ, \"I'm telling you\", or ね, \"right?\": 本当だよ, きれいだね. These two also go after verbs and い-adjectives, but then without だ: 行くよ, 高いね.",
+          "Keep this style for friends, family and children. With your boss, your teacher or a stranger, stay with です and ます until they suggest something else."
+        ],
+        "pattern": "ます form becomes the short form / です becomes だ, or nothing / か becomes ？",
+        "table": {
+          "head": ["", "Polite", "Casual"],
+          "rows": [
+            ["go", "{行|い}きます", "{行|い}く"],
+            ["don't go", "{行|い}きません", "{行|い}かない"],
+            ["Will you come?", "{来|き}ます か", "{来|く}る？"],
+            ["is expensive", "{高|たか}い です", "{高|たか}い"],
+            ["isn't expensive", "{高|たか}くない です", "{高|たか}くない"],
+            ["is true", "{本当|ほんとう} です", "{本当|ほんとう} だ"],
+            ["isn't true", "{本当|ほんとう} じゃ ありません", "{本当|ほんとう} じゃ ない"],
+            ["Are you free?", "{暇|ひま} です か", "{暇|ひま}？"]
+          ]
+        },
+        "examples": [
+          { "text": "さくら も {行|い}く？", "translation": "Are you going too, Sakura?" },
+          { "text": "ううん、{僕|ぼく} は {行|い}かない。", "translation": "No, I'm not going." },
+          { "text": "この {店|みせ}、{有名|ゆうめい} だ よ。", "translation": "This shop is famous, you know." }
+        ],
+        "tip": "For a casual question, take out か and lift your voice instead.",
+        "check": { "q": "A friend asks 明日、暇？ You have no time. What do you say?", "options": ["うん、暇だよ", "ううん、暇じゃない", "ううん、暇くない"], "answer": 1, "why": "ううん is the casual no. 暇 is a な-adjective, so \"not free\" is 暇じゃない." }
+      },
+      "fill": [
+        {
+          "text": "{君|きみ} も {一緒|いっしょ} に {行|い}__？",
+          "translation": "Are you coming along too? (To a younger classmate.)",
+          "options": ["くだ", "き", "く"],
+          "answer": 2,
+          "why": "The dictionary form is the whole question. The だ that replaces です goes only after nouns and な-adjectives."
+        },
+        { "text": "{彼女|かのじょ} は {学生|がくせい} __ ない よ。", "translation": "She isn't a student.", "options": ["く", "じゃ", "だ"], "answer": 1, "why": "学生 is a noun, so じゃありません becomes じゃない. くない is for い-adjectives." },
+        {
+          "text": "__、コーヒー は {飲|の}まない。",
+          "translation": "No, I don't drink coffee. (A friend asked if you drink it.)",
+          "options": ["ううん", "うん", "どうぞ"],
+          "answer": 0,
+          "why": "ううん is the casual いいえ. The short うん means yes, so watch the length."
+        }
+      ],
+      "build": [
+        { "en": "He is my younger brother's friend.", "tiles": ["{彼|かれ} は", "{弟|おとうと} の", "{友達|ともだち}", "だ よ。"] },
+        {
+          "en": "Are you free this coming weekend, Misaki?",
+          "tiles": ["{美咲|みさき} は", "{今度|こんど} の", "{週末|しゅうまつ}", "{暇|ひま}？"],
+          "also": [["{今度|こんど} の", "{週末|しゅうまつ}", "{美咲|みさき} は", "{暇|ひま}？"]]
+        },
+        {
+          "en": "I don't drink much coffee.",
+          "tiles": ["{僕|ぼく} は", "コーヒー を", "あまり", "{飲|の}まない。"],
+          "also": [["{僕|ぼく} は", "あまり", "コーヒー を", "{飲|の}まない。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{行|い}く？", "translation": "Are you going?", "note": "One verb in the dictionary form and a rising voice." },
+        { "text": "{一緒|いっしょ} に {行|い}く？", "translation": "Shall we go together?", "note": "一緒に turns the question into an invitation." },
+        { "text": "さくら も {一緒|いっしょ} に {行|い}く？", "translation": "Are you coming along too, Sakura?", "note": "も: you as well. Friends say the name where English says \"you\"." },
+        { "text": "{明日|あした}、さくら も {一緒|いっしょ} に {行|い}く？", "translation": "Are you coming along too tomorrow, Sakura?", "note": "The time opens the sentence, as in polite style. Only the end has changed." }
+      ],
+      "mistakes": [
+        { "en": "Are you a student? (To a friend.)", "wrong": "{学生|がくせい} だ か。", "right": "{学生|がくせい}？", "why": "In a casual question both だ and か go. The noun with a rising voice is enough." },
+        { "en": "It's tasty. (To a friend.)", "wrong": "おいしい だ よ。", "right": "おいしい よ。", "why": "だ stands only after nouns and な-adjectives. An い-adjective can close the sentence by itself." }
+      ],
+      "dialogue": {
+        "scene": "In the cafeteria. Sakura is staring at a thick book, and Kenta sits down.",
+        "lines": [
+          { "who": "Kenta", "text": "さくら、どうしたの？", "translation": "Sakura, what's wrong?" },
+          { "who": "Sakura", "text": "{明日|あした} {試験|しけん} が ある。{全然|ぜんぜん} {勉強|べんきょう} してない。", "translation": "I have an exam tomorrow. I haven't studied at all." },
+          { "who": "Kenta", "text": "{本当|ほんとう}？{僕|ぼく} も だ よ。", "translation": "Really? Me too." },
+          { "who": "Sakura", "text": "じゃあ、{一緒|いっしょ} に {図書館|としょかん} {行|い}く？", "translation": "Then shall we go to the library together?" },
+          { "who": "Kenta", "text": "{図書館|としょかん}、{寒|さむ}い よ。{僕|ぼく} の {家|いえ} に {来|く}る？ケーキ も {五|いつ}つ ある よ。", "translation": "The library is cold. Do you want to come to my place? I've got five pieces of cake too." },
+          { "who": "Sakura", "text": "すごい！うん、{行|い}く！", "translation": "Great! Yes, I'm coming!" }
+        ],
+        "check": { "q": "What does Kenta have at home that the library doesn't?", "options": ["A thick book", "Cake", "The exam"], "answer": 1, "why": "Kenta says ケーキも五つあるよ, and Sakura is quick to say うん、行く." }
+      },
+      "test": [
+        { "q": "Which sentence would you say to a friend, but not to your boss?", "options": ["これは高いですか", "明日は行きません", "今日は行かないよ"], "answer": 2, "why": "行かない is the short form. To your boss you would say 行きません." },
+        { "q": "How does 元気ですか sound among friends?", "options": ["元気？", "元気だ？", "元気い？"], "answer": 0, "why": "In a casual question です and か both go, and だ doesn't come in for them." }
+      ],
+      "culture": "彼 and 彼女 also mean \"boyfriend\" and \"girlfriend\", so listen to the situation. In daily life people mostly use names instead of 彼, 彼女 or 君. 君 can sound as if you look down on somebody, so with new friends the name is the better choice."
+    },
+    {
+      "slug": "casual-past",
+      "title": "I didn't sleep: the casual past",
+      "goal": "Tell a friend what happened, and ask for small things.",
+      "description": "Tell friends about last night in Japanese: the casual past of verbs, adjectives and nouns, plus quick casual requests like 待って and 怒らないで.",
+      "intro": "\"I overslept.\" \"The movie was great.\" \"I had a fight with a friend.\" Friends share this kind of news all the time. You know the た form already, so only a few new endings are missing. You also learn how to ask a friend for something in one word.",
+      "sentence": {
+        "text": "ゆうべ、{全然|ぜんぜん} {寝|ね}なかった。",
+        "translation": "I didn't sleep at all last night.",
+        "parts": [
+          { "t": "ゆうべ", "means": "last night" },
+          { "t": "{全然|ぜんぜん}", "means": "not at all", "note": "It goes with a \"not\" at the end." },
+          { "t": "{寝|ね}なかった", "means": "didn't sleep", "note": "寝ない with かった in place of い. In polite style: 寝ませんでした.", "grammar": true }
+        ]
+      },
+      "words": ["yuube", "nemui", "nebou", "kenkasuru", "ayamaru", "sakki", "onaka", "onaka-ga-suku"],
+      "grammar": {
+        "title": "The past among friends",
+        "body": [
+          "The た form is the casual ました: 食べた, \"ate\". For \"didn't\", take the ない form and change い to かった: 食べない, 食べなかった.",
+          "For い-adjectives, drop です from the past you know: 楽しかった, 楽しくなかった. After nouns and な-adjectives, でした becomes だった, and \"wasn't\" is じゃなかった: 雨だった, 雨じゃなかった.",
+          "Questions need only a rising voice: 食べた？, \"Did you eat?\".",
+          "Casual requests are short as well. Leave out ください: 待って, \"wait\", and 怒らないで, \"don't be angry\"."
+        ],
+        "pattern": "〜た / 〜なかった; 〜かった / 〜くなかった; 〜だった / 〜じゃなかった",
+        "table": {
+          "head": ["", "Polite", "Casual"],
+          "rows": [
+            ["ate", "{食|た}べました", "{食|た}べた"],
+            ["didn't eat", "{食|た}べません でした", "{食|た}べなかった"],
+            ["drank", "{飲|の}みました", "{飲|の}んだ"],
+            ["didn't drink", "{飲|の}みません でした", "{飲|の}まなかった"],
+            ["came", "{来|き}ました", "{来|き}た"],
+            ["didn't come", "{来|き}ません でした", "{来|こ}なかった"],
+            ["was fun", "{楽|たの}しかった です", "{楽|たの}しかった"],
+            ["wasn't fun", "{楽|たの}しくなかった です", "{楽|たの}しくなかった"],
+            ["was rainy", "{雨|あめ} でした", "{雨|あめ} だった"],
+            ["wasn't rainy", "{雨|あめ} じゃ なかった です", "{雨|あめ} じゃ なかった"],
+            ["please wait", "{待|ま}って ください", "{待|ま}って"]
+          ]
+        },
+        "examples": [
+          { "text": "さっき {朝|あさ}ご{飯|はん} を {食|た}べた。", "translation": "I had breakfast a little while ago." },
+          { "text": "{試験|しけん} は {難|むずか}しくなかった。", "translation": "The exam wasn't hard." },
+          { "text": "{昨日|きのう} は {雨|あめ} だった ね。", "translation": "It rained yesterday, didn't it?" }
+        ],
+        "tip": "ない behaves like an い-adjective. 高い becomes 高かった, and ない becomes なかった.",
+        "check": { "q": "How do you say 飲みませんでした to a friend?", "options": ["飲まなかった", "飲まないだった", "飲みなかった"], "answer": 0, "why": "Start from the ない form, 飲まない, and change い to かった." }
+      },
+      "fill": [
+        {
+          "text": "{昨日|きのう} の {映画|えいが} は {面白|おもしろ}__。",
+          "translation": "Yesterday's movie was interesting.",
+          "options": ["いだった", "かった", "だった"],
+          "answer": 1,
+          "why": "面白い is an い-adjective. い becomes かった, and no だった is needed."
+        },
+        { "text": "さっき {弟|おとうと} と けんか __。", "translation": "I had a fight with my younger brother a little while ago.", "options": ["した", "しった", "すた"], "answer": 0, "why": "する becomes した, just as して in the て form." },
+        {
+          "text": "{昨日|きのう} の {天気|てんき} は {晴|は}れ __。",
+          "translation": "The weather was sunny yesterday.",
+          "options": ["かった", "だ", "だった"],
+          "answer": 2,
+          "why": "晴れ is a noun, so the casual past is だった. だ alone would mean \"is\"."
+        }
+      ],
+      "build": [
+        { "en": "I overslept today and didn't eat breakfast.", "tiles": ["{今日|きょう} は", "{寝坊|ねぼう} して、", "{朝|あさ}ご{飯|はん} を", "{食|た}べなかった。"] },
+        {
+          "en": "Did you apologize to your friend yesterday?",
+          "tiles": ["{昨日|きのう}", "{友達|ともだち}", "に", "{謝|あやま}った？"],
+          "also": [["{友達|ともだち}", "に", "{昨日|きのう}", "{謝|あやま}った？"]]
+        },
+        { "en": "Yesterday's exam wasn't hard at all.", "tiles": ["{昨日|きのう} の", "{試験|しけん} は", "{全然|ぜんぜん}", "{難|むずか}しくなかった。"] }
+      ],
+      "grow": [
+        { "text": "{寝|ね}なかった。", "translation": "I didn't sleep.", "note": "寝ない with かった: a full sentence among friends." },
+        { "text": "{全然|ぜんぜん} {寝|ね}なかった。", "translation": "I didn't sleep at all.", "note": "全然 makes the \"not\" stronger." },
+        { "text": "ゆうべ、{全然|ぜんぜん} {寝|ね}なかった。", "translation": "I didn't sleep at all last night.", "note": "The time goes first." },
+        {
+          "text": "ゆうべ、{友達|ともだち} と {話|はな}して、{全然|ぜんぜん} {寝|ね}なかった。",
+          "translation": "Last night I talked with a friend and didn't sleep at all.",
+          "note": "The て form links the two actions. Only the last verb shows the past and the casual style."
+        }
+      ],
+      "mistakes": [
+        { "en": "The trip was fun.", "wrong": "{旅行|りょこう} は {楽|たの}しい だった。", "right": "{旅行|りょこう} は {楽|たの}しかった。", "why": "い-adjectives make their own past with かった. だった is for nouns and な-adjectives." },
+        {
+          "en": "I'm hungry.",
+          "wrong": "お{腹|なか} が {空|す}く。",
+          "right": "お{腹|なか} が {空|す}いた。",
+          "why": "The first sentence is correct Japanese, but it means \"I get hungry\", in general or later on. For how you feel now, say that your stomach has become empty: 空いた."
+        }
+      ],
+      "dialogue": {
+        "scene": "Naoki meets Misaki on the way to class.",
+        "lines": [
+          { "who": "Naoki", "text": "{美咲|みさき}、{眠|ねむ}い？", "translation": "Misaki, are you sleepy?" },
+          { "who": "Misaki", "text": "うん。ゆうべ、{全然|ぜんぜん} {寝|ね}なかった。", "translation": "Yeah. I didn't sleep at all last night." },
+          { "who": "Naoki", "text": "どうしたの？", "translation": "What happened?" },
+          { "who": "Misaki", "text": "さくら と けんか した。さくら が {私|わたし} の ケーキ {食|た}べた。", "translation": "I had a fight with Sakura. Sakura ate my cake." },
+          { "who": "Naoki", "text": "{冷蔵庫|れいぞうこ} の {中|なか} の ケーキ？", "translation": "The cake in the fridge?" },
+          { "who": "Misaki", "text": "うん。", "translation": "Yeah." },
+          { "who": "Naoki", "text": "あ…。それ、{僕|ぼく} が {食|た}べた。{怒|おこ}らないで。", "translation": "Oh … I ate that. Don't be angry." },
+          { "who": "Misaki", "text": "えっ！さくら に {謝|あやま}らない と！", "translation": "What! I have to apologize to Sakura!" }
+        ],
+        "check": { "q": "Who ate the cake?", "options": ["Sakura", "Misaki", "Naoki"], "answer": 2, "why": "Naoki admits 僕が食べた. Misaki had blamed Sakura for it." }
+      },
+      "test": [
+        { "q": "How do you ask a friend to wait?", "options": ["待った", "待って", "待つ"], "answer": 1, "why": "The casual request is the て form without ください. 待った means \"waited\"." },
+        { "q": "What is the casual form of 静かじゃなかったです?", "options": ["静かくなかった", "静かじゃない", "静かなかった", "静かじゃなかった"], "answer": 3, "why": "Only です goes. 静か is a な-adjective, so it keeps じゃなかった." }
+      ],
+      "culture": "Hungry friends often drop が and say just お腹空いた. You may also hear 腹減った, which means the same but sounds rough. お腹ぺこぺこ is a playful way to say that you are very hungry."
+    },
+    {
+      "slug": "this-and-that-on-sunday",
+      "title": "Reading, cooking and so on",
+      "goal": "Give a few examples of what you do or did.",
+      "description": "Talk about your day off in Japanese: name a few examples with 〜たり〜たりします, and see how it differs from listing actions in order with the て form.",
+      "intro": "What do you do on a day off? Probably many things, and you don't want to list them all. Japanese has a handy form for this: you name two or three examples, and everyone understands that there was more. You make it from the た form.",
+      "sentence": {
+        "text": "{休|やす}み の {日|ひ} は {本|ほん} を {読|よ}んだり、{料理|りょうり} を したり します。",
+        "translation": "On my days off I read, cook and so on.",
+        "parts": [
+          { "t": "{休|やす}み の {日|ひ}", "means": "day off", "note": "Word for word \"day of rest\"." },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{本|ほん}", "means": "book" },
+          { "t": "を", "means": "marks what the action is done to" },
+          { "t": "{読|よ}んだり", "means": "read, among other things", "note": "読んだ, the た form, plus り.", "grammar": true },
+          { "t": "{料理|りょうり} を", "means": "cooking", "note": "料理をする is \"to cook\"." },
+          { "t": "したり", "means": "do, among other things", "note": "した plus り.", "grammar": true },
+          { "t": "します", "means": "do", "note": "It closes the list and shows the tense.", "grammar": true }
+        ]
+      },
+      "words": ["yasumi", "sentaku", "katazukeru", "yasumu", "taitei", "manga", "douga", "intaanetto"],
+      "grammar": {
+        "title": "〜たり〜たりします: things like that",
+        "body": [
+          "Take the た form and add り: 読んだ, 読んだり. Name two or three actions this way and close with します: 本を読んだり、料理をしたりします. It means \"I do things like reading and cooking\".",
+          "The end of the sentence does the rest. For the past, say しました. For a wish, say したいです. The たり parts never change.",
+          "Compare it with the て form. 本を読んで、寝ました tells two steps in their order: first you read, then you slept. 本を読んだり、寝たりしました gives examples. The order is open, and there may have been more."
+        ],
+        "pattern": "〜たり、〜たり + します / しました",
+        "table": {
+          "head": ["Verb", "た form", "たり"],
+          "rows": [
+            ["{読|よ}む", "{読|よ}んだ", "{読|よ}んだり"],
+            ["{休|やす}む", "{休|やす}んだ", "{休|やす}んだり"],
+            ["{会|あ}う", "{会|あ}った", "{会|あ}ったり"],
+            ["{見|み}る", "{見|み}た", "{見|み}たり"],
+            ["{片付|かたづ}ける", "{片付|かたづ}けた", "{片付|かたづ}けたり"],
+            ["{洗濯|せんたく} を する", "{洗濯|せんたく} を した", "{洗濯|せんたく} を したり"],
+            ["{来|く}る", "{来|き}た", "{来|き}たり"]
+          ]
+        },
+        "examples": [
+          { "text": "{日曜日|にちようび} は {洗濯|せんたく} を したり、{部屋|へや} を {片付|かたづ}けたり します。", "translation": "On Sundays I do the laundry, tidy my room and so on." },
+          { "text": "{昨日|きのう} は {動画|どうが} を {見|み}たり、マンガ を {読|よ}んだり しました。", "translation": "Yesterday I watched videos, read manga and so on." },
+          { "text": "{夏休|なつやす}み は {海|うみ} で {泳|およ}いだり、{山|やま} に {登|のぼ}ったり したい です。", "translation": "In the summer vacation I'd like to swim in the sea, climb mountains and so on." }
+        ],
+        "tip": "たり is made from the past form, but it says nothing about time. Only します or しました does.",
+        "check": {
+          "q": "How do you say \"Yesterday I read, watched TV and so on\"?",
+          "options": ["昨日は本を読んだり、テレビを見たりしました", "昨日は本を読んだり、テレビを見ました", "昨日は本を読みたり、テレビを見たりしました"],
+          "answer": 0,
+          "why": "Both examples take たり, made from the た form, and しました closes the list."
+        }
+      },
+      "fill": [
+        {
+          "text": "{週末|しゅうまつ} は {散歩|さんぽ} を し__、{友達|ともだち} に {会|あ}ったり します。",
+          "translation": "On weekends I take walks, meet friends and so on.",
+          "options": ["た", "たり", "ます"],
+          "answer": 1,
+          "why": "The second example is 会ったり, so the first one takes たり as well."
+        },
+        {
+          "text": "{昨日|きのう} は {音楽|おんがく} を {聞|き}いたり、{休|やす}んだり __。",
+          "translation": "Yesterday I listened to music, rested and so on.",
+          "options": ["ました", "します", "しました"],
+          "answer": 2,
+          "why": "The list closes with a form of する, and yesterday needs the past: しました. ました alone is only an ending."
+        },
+        { "text": "{動画|どうが} を {見|み}たり、コーラ を {飲|の}__ します。", "translation": "I watch videos, drink cola and so on.", "options": ["んだり", "みたり", "ったり"], "answer": 0, "why": "The た form of 飲む is 飲んだ, so with り it is 飲んだり." }
+      ],
+      "build": [
+        { "en": "I usually do the laundry, tidy my room and so on.", "tiles": ["たいてい", "{洗濯|せんたく} を", "したり、", "{部屋|へや} を", "{片付|かたづ}けたり", "します。"] },
+        { "en": "Yesterday I read manga, slept and so on.", "tiles": ["{昨日|きのう} は", "マンガ を", "{読|よ}んだり、", "{寝|ね}たり", "しました。"] },
+        { "en": "I want to swim, eat sushi and so on.", "tiles": ["{泳|およ}いだり、", "すし を", "{食|た}べたり", "したい", "です。"] }
+      ],
+      "grow": [
+        { "text": "{本|ほん} を {読|よ}みます。", "translation": "I read books.", "note": "One action, nothing more." },
+        { "text": "{本|ほん} を {読|よ}んだり します。", "translation": "I read books, among other things.", "note": "Even one たり hints that there is more." },
+        { "text": "{本|ほん} を {読|よ}んだり、{料理|りょうり} を したり します。", "translation": "I read, cook and so on.", "note": "A second example. します comes only once, at the end." },
+        { "text": "{休|やす}み の {日|ひ} は {本|ほん} を {読|よ}んだり、{料理|りょうり} を したり します。", "translation": "On my days off I read, cook and so on.", "note": "は sets the time you are talking about." }
+      ],
+      "mistakes": [
+        {
+          "en": "On Sundays I do the laundry, cook and so on.",
+          "wrong": "{日曜日|にちようび} は {洗濯|せんたく} を したり、{料理|りょうり} を します。",
+          "right": "{日曜日|にちようび} は {洗濯|せんたく} を したり、{料理|りょうり} を したり します。",
+          "why": "The last example takes たり too, and します comes after it. Yes, したりします is right."
+        },
+        {
+          "en": "I got up, washed my face and went out.",
+          "wrong": "{起|お}きたり、{顔|かお} を {洗|あら}ったり、{出|で}かけたり しました。",
+          "right": "{起|お}きて、{顔|かお} を {洗|あら}って、{出|で}かけました。",
+          "why": "The first sentence is possible, but it means that you did such things now and then, in no order. For steps that follow each other you need the て form."
+        }
+      ],
+      "dialogue": {
+        "scene": "Monday morning at the office. Yamada and Minji are making tea.",
+        "lines": [
+          { "who": "Yamada", "text": "ミンジ さん、{休|やす}み の {日|ひ} は {何|なに} を します か。", "translation": "Minji, what do you do on your days off?" },
+          { "who": "Minji", "text": "たいてい {部屋|へや} を {片付|かたづ}けたり、{洗濯|せんたく} を したり します。", "translation": "I usually tidy my room, do the laundry and so on." },
+          { "who": "Yamada", "text": "インターネット で {動画|どうが} も {見|み}ます か。", "translation": "Do you watch videos on the internet too?" },
+          { "who": "Minji", "text": "はい、{見|み}ます。{昨日|きのう} は {猫|ねこ} の {動画|どうが} を {5時間|ごじかん} {見|み}ました。", "translation": "I do. Yesterday I watched cat videos for five hours." },
+          { "who": "Yamada", "text": "{5時間|ごじかん} です か。{部屋|へや} は {片付|かたづ}けました か。", "translation": "Five hours? Did you tidy your room?" },
+          { "who": "Minji", "text": "いいえ。{来週|らいしゅう} {片付|かたづ}けます。", "translation": "No. I'll tidy it next week." }
+        ],
+        "check": { "q": "What did Minji really do yesterday?", "options": ["Tidy the room", "Do the laundry", "Watch cat videos"], "answer": 2, "why": "たいてい is about usual days. Of yesterday Minji says 猫の動画を5時間見ました." }
+      },
+      "test": [
+        {
+          "q": "家の前を行ったり来たりしました. What did the person do?",
+          "options": ["Walked home once", "Walked back and forth", "Wanted to go in"],
+          "answer": 1,
+          "why": "With two opposites, たり shows that both happened again and again: going and coming."
+        },
+        {
+          "q": "Which sentence gives only examples of what you did?",
+          "options": ["洗濯をして、寝ました", "洗濯をしてから、寝ました", "洗濯をしたり、寝たりしました"],
+          "answer": 2,
+          "why": "たり leaves the list open. The て form and てから tell the steps in order."
+        }
+      ],
+      "culture": "In a マンガ喫茶, a manga cafe, you pay for your time and read as many manga as you like. Most have internet and a drinks bar, and many are open all night. Some travelers wait there for the first train."
+    },
+    {
+      "slug": "i-think",
+      "title": "I think it's true",
+      "goal": "Say what you think and how sure you are.",
+      "description": "Give your opinion in Japanese with と思います: which form goes before it, when だ is needed, how to say \"I don't think so\", and たぶん or きっと.",
+      "intro": "Will it rain? Who will win? Is this story true? In this lesson you say what you think. You need the short forms again, even when you speak politely, because they go inside the sentence.",
+      "sentence": {
+        "text": "{彼女|かのじょ} は きっと {勝|か}つ と {思|おも}います。",
+        "translation": "I think she will surely win.",
+        "parts": [
+          { "t": "{彼女|かのじょ}", "means": "she" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "きっと", "means": "surely", "note": "It shows how sure you are." },
+          { "t": "{勝|か}つ", "means": "will win", "note": "The short form, although the whole sentence is polite.", "grammar": true },
+          { "t": "と", "means": "that", "note": "It marks the end of the thought.", "grammar": true },
+          { "t": "{思|おも}います", "means": "I think", "note": "It is clear that you mean yourself.", "grammar": true }
+        ]
+      },
+      "words": ["omou", "kitto", "tabun", "katsu", "chigau", "uso", "shiai", "iken"],
+      "grammar": {
+        "title": "と思います: I think that",
+        "body": [
+          "First comes the thought, then と, then 思います. In English you can leave out \"that\". In Japanese と has to stay.",
+          "The thought itself is in the short form: 勝つと思います, not 勝ちますと思います. 思います at the end makes the whole sentence polite.",
+          "In standard Japanese, nouns and な-adjectives need だ before と: 嘘だと思います, 便利だと思います. い-adjectives and verbs don't: 高いと思います.",
+          "For \"I don't think\", put the \"not\" inside the thought: 来ないと思います, \"I don't think they'll come\". Word for word: \"I think they won't come\"."
+        ],
+        "pattern": "short form + と思います",
+        "table": {
+          "head": ["", "Short form", "I think …"],
+          "rows": [
+            ["wins", "{勝|か}つ", "{勝|か}つ と {思|おも}います"],
+            ["doesn't come", "{来|こ}ない", "{来|こ}ない と {思|おも}います"],
+            ["went", "{行|い}った", "{行|い}った と {思|おも}います"],
+            ["is expensive", "{高|たか}い", "{高|たか}い と {思|おも}います"],
+            ["is handy", "{便利|べんり} だ", "{便利|べんり} だ と {思|おも}います"],
+            ["is a lie", "{嘘|うそ} だ", "{嘘|うそ} だ と {思|おも}います"],
+            ["is true", "{本当|ほんとう} だ", "{本当|ほんとう} だ と {思|おも}います"]
+          ]
+        },
+        "examples": [
+          { "text": "{明日|あした} は たぶん {雨|あめ} だ と {思|おも}います。", "translation": "I think it will probably rain tomorrow." },
+          { "text": "この {本|ほん} は {面白|おもしろ}い と {思|おも}います。", "translation": "I think this book is interesting." },
+          { "text": "{直樹|なおき} さん は {来|こ}ない と {思|おも}います。", "translation": "I don't think Naoki is coming." }
+        ],
+        "tip": "だ is the glue for nouns and な-adjectives. Verbs and い-adjectives stick to と without it.",
+        "check": {
+          "q": "How do you say \"I think that's a lie\"?",
+          "options": ["それは嘘だと思います", "それは嘘ですと思います", "それは嘘いと思います"],
+          "answer": 0,
+          "why": "嘘 is a noun. In the short form です becomes だ, and standard Japanese needs it before と."
+        }
+      },
+      "fill": [
+        {
+          "text": "この アパート は {静|しず}か __ と {思|おも}います。",
+          "translation": "I think this apartment is quiet.",
+          "options": ["な", "だ", "い"],
+          "answer": 1,
+          "why": "静か is a な-adjective. な is for the place before a noun. Before と you need だ."
+        },
+        {
+          "text": "{彼|かれ} は パーティー に {行|い}か__ と {思|おも}います。",
+          "translation": "I don't think he'll go to the party.",
+          "options": ["ない", "ないだ", "ません"],
+          "answer": 0,
+          "why": "The \"not\" goes inside the thought, in the short form: 行かない. だ doesn't follow it."
+        },
+        { "text": "それ は いい {意見|いけん} だ __ {思|おも}います。", "translation": "I think that's a good opinion.", "options": ["を", "が", "と"], "answer": 2, "why": "と marks what you think. Think of it as \"that\"." }
+      ],
+      "build": [
+        { "en": "I think Japanese is interesting.", "tiles": ["{日本語|にほんご} は", "{面白|おもしろ}い", "と", "{思|おも}います。"] },
+        {
+          "en": "I think it will probably be sunny tomorrow.",
+          "tiles": ["{明日|あした} は", "たぶん", "{晴|は}れ", "だ", "と", "{思|おも}います。"],
+          "also": [["たぶん", "{明日|あした} は", "{晴|は}れ", "だ", "と", "{思|おも}います。"]]
+        },
+        { "en": "I don't think that's a lie.", "tiles": ["それ は", "{嘘|うそ}", "じゃ ない", "と", "{思|おも}います。"] }
+      ],
+      "grow": [
+        { "text": "{勝|か}つ と {思|おも}います。", "translation": "I think they'll win.", "note": "The thought is one verb, in the short form." },
+        { "text": "さくら さん は {勝|か}つ と {思|おも}います。", "translation": "I think Sakura will win.", "note": "は shows who the thought is about. You are still the one who thinks." },
+        { "text": "さくら さん は きっと {勝|か}つ と {思|おも}います。", "translation": "I think Sakura will surely win.", "note": "きっと says that you are very sure. With たぶん you would be less sure." },
+        { "text": "さくら さん は {明日|あした} の {試合|しあい} に きっと {勝|か}つ と {思|おも}います。", "translation": "I think Sakura will surely win tomorrow's match.", "note": "The match you win takes に." }
+      ],
+      "mistakes": [
+        {
+          "en": "I think smartphones are handy.",
+          "wrong": "スマホ は {便利|べんり} と {思|おも}います。",
+          "right": "スマホ は {便利|べんり} だ と {思|おも}います。",
+          "why": "便利 is a な-adjective, and in standard Japanese it needs だ before と. Some speakers do leave だ out, but don't copy that."
+        },
+        {
+          "en": "I think she will come.",
+          "wrong": "{彼女|かのじょ} は {来|き}ます と {思|おも}います。",
+          "right": "{彼女|かのじょ} は {来|く}る と {思|おも}います。",
+          "why": "The thought before と takes the short form. The sentence is already polite because of 思います."
+        }
+      ],
+      "dialogue": {
+        "scene": "Anna and Naoki are watching a school baseball match.",
+        "lines": [
+          { "who": "Anna", "text": "どちら が {勝|か}つ と {思|おも}います か。", "translation": "Which team do you think will win?" },
+          { "who": "Naoki", "text": "{弟|おとうと} の {学校|がっこう} が {勝|か}つ と {思|おも}います。とても {強|つよ}い です。", "translation": "I think my little brother's school will win. They're very strong." },
+          { "who": "Anna", "text": "{弟|おとうと}さん も {上手|じょうず} です か。", "translation": "Is your brother good too?" },
+          { "who": "Naoki", "text": "はい。きっと {一番|いちばん} {上手|じょうず} だ と {思|おも}います。", "translation": "Yes. I'm sure he's the best." },
+          { "who": "Anna", "text": "{今|いま} どこ に います か。", "translation": "Where is he now?" },
+          { "who": "Naoki", "text": "あそこ です。あ、{寝|ね}て います。", "translation": "Over there. Oh, he's asleep." },
+          { "who": "Anna", "text": "じゃあ、たぶん {勝|か}たない と {思|おも}います。", "translation": "Then I don't think they'll win." }
+        ],
+        "check": {
+          "q": "What does Anna think at the end?",
+          "options": ["The brother's school will surely win", "The brother's school probably won't win", "The match has already ended"],
+          "answer": 1,
+          "why": "たぶん is \"probably\", and 勝たない is \"won't win\". The best player is asleep."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you say \"I don't think Mark is coming\"?",
+          "options": ["マークさんは来ませんと思います", "マークさんは来ないだと思います", "マークさんは来ないと思います"],
+          "answer": 2,
+          "why": "The thought takes the short form 来ない. It is a verb form, so no だ goes with it."
+        },
+        {
+          "q": "You want to say \"I think it was a good movie\". What goes before と思います?",
+          "options": ["いい映画", "いい映画だった", "いい映画でした"],
+          "answer": 1,
+          "why": "映画 is a noun, and the movie is in the past. The short form of でした is だった."
+        }
+      ],
+      "culture": "When a friend calls out うそ！, you haven't been called a liar. It means \"No way!\". And と思います makes an opinion softer: ちょっと違うと思います sounds much kinder than a flat 違います."
+    },
+    {
+      "slug": "she-said",
+      "title": "She said she'd be late",
+      "goal": "Pass on what somebody said, wrote or asked you to tell.",
+      "description": "Pass on messages in Japanese: use と言っていました for what you heard, 「」 for exact words, and see why the tense doesn't shift as it does in English.",
+      "intro": "Your colleague calls and asks you to tell the others something. At work and among friends you pass on messages all the time. The pattern is the one you know from と思います, just with another verb at the end.",
+      "sentence": {
+        "text": "{部長|ぶちょう} は {少|すこ}し {遅|おく}れる と {言|い}って いました。",
+        "translation": "The department head said they would be a little late.",
+        "parts": [
+          { "t": "{部長|ぶちょう}", "means": "department head", "note": "You can call the person this too, without さん." },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{少|すこ}し", "means": "a little" },
+          { "t": "{遅|おく}れる", "means": "be late", "note": "The short form of what the person said.", "grammar": true },
+          { "t": "と", "means": "that", "note": "It marks the end of the message.", "grammar": true },
+          { "t": "{言|い}って いました", "means": "was saying, said", "note": "From 言う, \"to say\".", "grammar": true }
+        ]
+      },
+      "words": ["buchou", "kaigi", "renraku", "tsutaeru", "kachou", "shachou", "henji", "meeru"],
+      "grammar": {
+        "title": "と言っていました: they said that",
+        "body": [
+          "Put the message in the short form, then と, then 言いました or 言っていました. Nouns and な-adjectives keep だ: 休みだと言っていました. Some speakers do say 休みですと言っていました, but standard Japanese uses the short form here.",
+          "言いました simply says that somebody said it. 言っていました passes on what you heard from that person. For messages, 言っていました is the natural choice.",
+          "English shifts the tense: \"They said they were busy\". Japanese doesn't. If the words were 忙しいです, you say 忙しいと言っていました.",
+          "For the exact words, use the Japanese quotation marks 「」. Then nothing changes, not even です or ます: 「すみません」と言いました. With 伝えてください you ask somebody to pass a message on: 遅れると伝えてください."
+        ],
+        "pattern": "short form + と言っていました / 「…」と言いました",
+        "table": {
+          "head": ["Their words", "You pass it on"],
+          "rows": [
+            ["{行|い}きます", "{行|い}く と {言|い}って いました"],
+            ["{行|い}きません", "{行|い}かない と {言|い}って いました"],
+            ["{来|き}ました", "{来|き}た と {言|い}って いました"],
+            ["{忙|いそが}しい です", "{忙|いそが}しい と {言|い}って いました"],
+            ["{休|やす}み です", "{休|やす}み だ と {言|い}って いました"],
+            ["{元気|げんき} でした", "{元気|げんき} だった と {言|い}って いました"],
+            ["{食|た}べたい です", "{食|た}べたい と {言|い}って いました"]
+          ]
+        },
+        "examples": [
+          { "text": "{課長|かちょう} は {今日|きょう} {休|やす}み だ と {言|い}って いました。", "translation": "The section head said they have the day off today." },
+          { "text": "マーク さん は 「すみません」 と {言|い}いました。", "translation": "Mark said, \"I'm sorry.\"" },
+          { "text": "{会議|かいぎ} は {3時|さんじ} から だ と {伝|つた}えて ください。", "translation": "Please tell them that the meeting starts at three." }
+        ],
+        "tip": "と works like a closing quotation mark you can hear. Whatever comes before it was said or thought.",
+        "check": {
+          "q": "Tanaka told you 明日は行きません. How do you pass it on?",
+          "options": ["田中さんは明日は行かなかったと言っていました", "田中さんは明日は行かないと言っていました", "田中さんは明日は行かないを言っていました"],
+          "answer": 1,
+          "why": "行きません becomes the short form 行かない. The tense stays as it was, and と closes the message."
+        }
+      },
+      "fill": [
+        {
+          "text": "{課長|かちょう} は {明日|あした} は {休|やす}み __ と {言|い}って いました。",
+          "translation": "The section head said that tomorrow is a day off.",
+          "options": ["な", "だ", "で"],
+          "answer": 1,
+          "why": "休み is a noun, so だ has to stand before と."
+        },
+        { "text": "{由美|ゆみ} さん は 「{忙|いそが}しい です」 __ {言|い}いました。", "translation": "Yumi said, \"I'm busy.\"", "options": ["を", "が", "と"], "answer": 2, "why": "What somebody says is marked with と, also after 「」." },
+        {
+          "text": "{社長|しゃちょう} は {返事|へんじ} を {書|か}__ と {言|い}って いました。",
+          "translation": "The company president said they would write a reply.",
+          "options": ["く", "き", "くだ"],
+          "answer": 0,
+          "why": "Without 「」 the message takes the short form. For something still to come, that is the dictionary form 書く. A verb takes no だ before と."
+        }
+      ],
+      "build": [
+        {
+          "en": "Please tell the department head that I'll be late.",
+          "tiles": ["{部長|ぶちょう} に", "{遅|おく}れる", "と", "{伝|つた}えて", "ください。"],
+          "also": [["{遅|おく}れる", "と", "{部長|ぶちょう} に", "{伝|つた}えて", "ください。"]]
+        },
+        {
+          "en": "The company president said they were busy.",
+          "tiles": ["{社長|しゃちょう} は", "{忙|いそが}しい", "と", "{言|い}って", "いました。"],
+          "also": [["{忙|いそが}しい", "と", "{社長|しゃちょう} は", "{言|い}って", "いました。"]]
+        },
+        {
+          "en": "Naoki said they would get in touch tomorrow.",
+          "tiles": ["{直樹|なおき} さん は", "{明日|あした}", "{連絡|れんらく} する", "と", "{言|い}いました。"],
+          "also": [["{明日|あした}", "{連絡|れんらく} する", "と", "{直樹|なおき} さん は", "{言|い}いました。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{来|く}る と {言|い}いました。", "translation": "(They) said they'd come.", "note": "The message in the short form, と and 言いました." },
+        { "text": "{課長|かちょう} は {来|く}る と {言|い}いました。", "translation": "The section head said they'd come.", "note": "は shows who said it." },
+        { "text": "{課長|かちょう} は {会議|かいぎ} に {来|く}る と {言|い}いました。", "translation": "The section head said they'd come to the meeting.", "note": "The message can grow. It always ends at と." },
+        { "text": "{課長|かちょう} は {3時|さんじ} の {会議|かいぎ} に {来|く}る と {言|い}って いました。", "translation": "The section head said they'd come to the three o'clock meeting.", "note": "言っていました shows that you pass on what you heard." }
+      ],
+      "mistakes": [
+        {
+          "en": "Yumi said they were busy. (Yumi's words: 忙しいです.)",
+          "wrong": "{由美|ゆみ} さん は {忙|いそが}しかった と {言|い}って いました。",
+          "right": "{由美|ゆみ} さん は {忙|いそが}しい と {言|い}って いました。",
+          "why": "Japanese keeps the tense of the original words. 忙しかった would mean that Yumi had been busy before that."
+        },
+        { "en": "Mark said they would come.", "wrong": "マーク さん は {来|く}る を {言|い}って いました。", "right": "マーク さん は {来|く}る と {言|い}って いました。", "why": "A message isn't an object, so it takes と and not を." }
+      ],
+      "dialogue": {
+        "scene": "Five to three at the office. Yamada is holding a stack of papers.",
+        "lines": [
+          { "who": "Yamada", "text": "{美咲|みさき} さん、{部長|ぶちょう} は どこ です か。", "translation": "Misaki, where is the department head?" },
+          { "who": "Misaki", "text": "さっき {電話|でんわ} が ありました。{会議|かいぎ} に {遅|おく}れる と {言|い}って いました。", "translation": "They called a moment ago. They said they'd be late for the meeting." },
+          { "who": "Yamada", "text": "じゃあ、{課長|かちょう} に {連絡|れんらく} して ください。", "translation": "Then please contact the section head." },
+          { "who": "Misaki", "text": "{課長|かちょう} は {今日|きょう} {休|やす}み だ と {言|い}って いました。", "translation": "The section head said they have the day off today." },
+          { "who": "Yamada", "text": "そう です か。{会議|かいぎ} で {誰|だれ} が {話|はな}します か。", "translation": "I see. Who is going to speak at the meeting?" },
+          { "who": "Misaki", "text": "{社長|しゃちょう} は、{山田|やまだ} さん が {話|はな}す と {言|い}って いました。", "translation": "The president said that you are going to speak, Yamada." },
+          { "who": "Yamada", "text": "えっ、{私|わたし} です か。", "translation": "What, me?" }
+        ],
+        "check": { "q": "Who has to speak at the meeting?", "options": ["The department head", "The section head", "Yamada"], "answer": 2, "why": "Misaki passes on the president's words: 山田さんが話す." }
+      },
+      "story": {
+        "title": "Nobody at the office",
+        "lines": [
+          { "text": "{朝|あさ}、{会社|かいしゃ} に {行|い}きました。{誰|だれ} も いません でした。", "translation": "In the morning I went to the office. Nobody was there." },
+          { "text": "{課長|かちょう} に {電話|でんわ} を かけました。{課長|かちょう} は {今日|きょう} は {休|やす}み だ と {言|い}いました。", "translation": "I called the section head. They said they had the day off." },
+          { "text": "{部長|ぶちょう} に メール を {書|か}きました。", "translation": "I wrote an email to the department head." },
+          { "text": "{返事|へんじ} が {来|き}ました。「{私|わたし} も {今日|きょう} は {休|やす}み です。」", "translation": "A reply came. \"I have the day off today too.\"" },
+          { "text": "{社長|しゃちょう} も いません でした。", "translation": "The president wasn't there either." },
+          { "text": "きっと {外|そと} で {大|おお}きい {会議|かいぎ} が ある と {思|おも}いました。", "translation": "I thought there must be a big meeting somewhere else." },
+          { "text": "それから、{母|はは} に {電話|でんわ} を かけました。", "translation": "Then I called my mother." },
+          { "text": "{母|はは} は {笑|わら}いました。「{今日|きょう} は {日曜日|にちようび} だ よ」 と {言|い}いました。", "translation": "My mother laughed. \"It's Sunday today,\" she said." },
+          { "text": "{私|わたし} は {家|いえ} に {帰|かえ}って、{寝|ね}ました。", "translation": "I went home and went to bed." }
+        ],
+        "check": { "q": "Why was nobody at the office?", "options": ["There was a big meeting", "It was Sunday", "All the trains were late"], "answer": 1, "why": "The writer thought of a meeting, but the mother says 今日は日曜日だよ." }
+      },
+      "test": [
+        {
+          "q": "Yumi told you 時間がありません. How do you pass it on?",
+          "options": ["由美さんは時間がないと言っていました", "由美さんは時間がありませんを言っていました", "由美さんは時間がなかったと言っていました"],
+          "answer": 0,
+          "why": "The short form of ありません is ない. The tense doesn't shift, so なかった would change the meaning."
+        },
+        {
+          "q": "What does 田中さんに伝えてください ask you to do?",
+          "options": ["Wait for Tanaka", "Pass something on to Tanaka", "Ask Tanaka a question"],
+          "answer": 1,
+          "why": "伝える is \"to pass on\", and に shows who should get the message."
+        }
+      ],
+      "culture": "New employees in Japan often learn the word ほうれんそう, \"spinach\". It stands for 報告, 連絡 and 相談: report, keep in touch and ask for advice. Passing on information early is seen as part of good teamwork."
+    }
+  ]
+}

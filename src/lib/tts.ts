@@ -3,6 +3,8 @@
 // Pronunciation playback: a real audio file when the card has one (uploaded to
 // Supabase Storage), otherwise the browser's built-in text-to-speech.
 
+import { plainText } from "./ruby.ts";
+
 let currentAudio: HTMLAudioElement | null = null;
 /** Kept while they play: browsers can drop an utterance nothing refers to, and then "end" never fires. */
 const queue: SpeechSynthesisUtterance[] = [];
@@ -99,7 +101,7 @@ export function speak(text: string, { locale = "ko-KR", rate = 0.9, audioUrl, on
     ended = true;
     onEnd?.();
   };
-  const utterances = speechChunks(text).map((chunk) => {
+  const utterances = speechChunks(text.includes("\n") ? text : plainText(text)).map((chunk) => {
     const utter = new SpeechSynthesisUtterance(chunk);
     utter.lang = locale;
     utter.rate = rate;

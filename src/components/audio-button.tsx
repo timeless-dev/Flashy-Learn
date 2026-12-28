@@ -4,6 +4,7 @@ import { Volume2 } from "lucide-react";
 import { useState } from "react";
 import { useProgress } from "@/lib/progress/provider";
 import { speak } from "@/lib/tts";
+import { plainText } from "@/lib/ruby";
 import { cn } from "@/lib/utils";
 import { useLanguage } from "./language-context";
 
@@ -37,7 +38,7 @@ export function AudioButton({
   return (
     <button
       type="button"
-      aria-label={label ?? `Play pronunciation of ${text}`}
+      aria-label={label ?? `Play pronunciation of ${/\{[^{}|]+\|/.test(text) ? plainText(text) : text}`}
       onClick={(e) => {
         if (stopPropagation) e.stopPropagation();
         setPlaying(true);

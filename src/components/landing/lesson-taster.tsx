@@ -6,6 +6,8 @@ import { useState } from "react";
 import type { Taster } from "@/lib/lessons/taster";
 import type { LessonExample } from "@/lib/lessons/types";
 import { cn } from "@/lib/utils";
+import { plainText } from "@/lib/ruby";
+import { ScriptText } from "../script-text";
 import { buttonVariants } from "../ui/button";
 import { sayIn, useTaster } from "./tasters";
 
@@ -14,7 +16,7 @@ function Say({ taster, text }: { taster: Taster; text: string }) {
     <button
       type="button"
       onClick={() => sayIn(taster, text)}
-      aria-label={`Hear ${text}`}
+      aria-label={`Hear ${plainText(text)}`}
       className="grid size-11 shrink-0 place-items-center rounded-full bg-lemon text-ink transition hover:bg-tangerine active:scale-95"
     >
       <Volume2 className="size-5" />
@@ -27,7 +29,7 @@ function Sentence({ taster, line }: { taster: Taster; line: LessonExample }) {
     <div className="flex items-center gap-3">
       <div className="min-w-0 flex-1">
         <p lang={taster.code} className="font-kr text-lg font-bold leading-snug">
-          {line.text}
+          <ScriptText text={line.text} />
         </p>
         {line.roman && <p className="text-sm italic text-slate-600">{line.roman}</p>}
         <p className="text-sm font-medium text-slate-700">{line.translation}</p>

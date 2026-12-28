@@ -45,6 +45,9 @@ export function termSize(term: string, lang: string): string {
   return SIZES[n <= 3 ? 5 : n <= 6 ? 4 : n <= 10 ? 3 : 2];
 }
 
+/** A lesson title in the big letters. A long Japanese word has no place to break, so it gets smaller ones on a phone. */
+export const titleSize = (title: string) => (/[\u3040-\u30ff\u4e00-\u9fff]{7}/.test(title) ? "text-4xl wrap-break-word sm:text-6xl" : "text-5xl sm:text-6xl");
+
 // One kanji on its own often has several readings (方: hou or kata), and so do these words.
 const UNSURE_READING = new Set("今日 明日 昨日 一日 二日 上手 下手 人気 市場 大人 一人 二人 一昨日 今朝 上る 下りる 開く 空く 止める 辛い 汚れる 行う 入る 出る 生物 色紙 大勢 十分 何時 何人 何日 最中 仮名 寒気 風車 見物 末期 表 裏".split(" "));
 

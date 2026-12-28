@@ -2,6 +2,8 @@
 
 import type { Card } from "../types";
 import { hasHangul, joinLetters, romanizeKorean } from "../hangul.ts";
+import { kanaSound } from "../japanese.ts";
+import { isKanaText, romajiOf } from "../ruby.ts";
 import { sameAnswer, sample, shuffle } from "../utils.ts";
 import type { FillGap, Lesson, LessonQuestion, Mistake, SentenceBuild } from "./types";
 
@@ -66,7 +68,7 @@ export function writtenExercise(q: LessonQuestion, id: string): ChoiceExercise {
   return { kind: "choice", id, type: "written", q: q.q, options: order.map((i) => ({ text: q.options[i] })), answer: order.indexOf(q.answer), why: q.why };
 }
 
-const termOption = (text: string): ChoiceOption => (hasHangul(text) ? { text, roman: romanizeKorean(text) } : { text });
+const termOption = (text: string): ChoiceOption => (hasHangul(text) ? { text, roman: romanizeKorean(text) } : isKanaText(text) ? { text, roman: romajiOf(text) } : { text });
 
 /** A gap to fill. */
 export function fillExercise(f: FillGap, id: string): ChoiceExercise {
@@ -80,16 +82,19 @@ export function mistakeExercise(m: Mistake, id: string): ChoiceExercise {
   return { kind: "choice", id, type: "mistake", q: m.en, options: options.map(termOption), answer: options.indexOf(m.right), why: m.why };
 }
 
-/** Blocks that sound the same today (애 and 에, 왜 and 웨) can't be told apart by ear. */
-const heard = (block: string) => romanizeKorean(block).replace(/wae|oe/g, "we").replace(/ae/g, "e");
+/** How a Hangul block or a piece of kana sounds. */
+const soundOf = (block: string) => (hasHangul(block) ? romanizeKorean(block) : kanaSound(block));
 
-/** "Which block did you hear?" */
+/** Blocks that sound the same today (애 and 에, 왜 and 웨) can't be told apart by ear. Neither can お and を. */
+const heard = (block: string) => soundOf(block).replace(/wae|oe/g, "we").replace(/ae/g, "e");
+
+/** "Which one did you hear?" */
 export function soundRound(sounds: string[], count = 3): ChoiceExercise[] {
   return sample(sounds, count).map((text, n) => {
     const wrong: string[] = [];
     for (const s of shuffle(sounds)) if (wrong.length < 3 && ![text, ...wrong].some((x) => heard(x) === heard(s))) wrong.push(s);
     const options = shuffle([text, ...wrong]);
-    return { kind: "choice", id: `sound-${n}`, type: "sound", text, options: options.map((o) => ({ text: o, after: romanizeKorean(o) })), answer: options.indexOf(text), why: `${text} is said “${romanizeKorean(text)}”.` };
+    return { kind: "choice", id: `sound-${n}`, type: "sound", text, options: options.map((o) => ({ text: o, after: soundOf(o) })), answer: options.indexOf(text), why: `${text} is said “${soundOf(text)}”.` };
   });
 }
 

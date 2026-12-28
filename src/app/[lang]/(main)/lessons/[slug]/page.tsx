@@ -9,13 +9,15 @@ import { GrammarTable } from "@/components/lessons/grammar-table";
 import { LetterList, SoundGrid } from "@/components/lessons/letters";
 import { SentenceParts } from "@/components/lessons/sentence-parts";
 import { DeckSkeleton } from "@/components/page-skeletons";
+import { ScriptText } from "@/components/script-text";
 import { buttonVariants } from "@/components/ui/button";
 import { getLanguage, getTopics } from "@/lib/content";
 import { getLesson, getLessons, getLessonWords } from "@/lib/lessons";
 import { type LessonExample, lessonMinutes } from "@/lib/lessons/types";
 import { breadcrumbs, ORGANIZATION, pageMeta } from "@/lib/seo";
 import { absolute } from "@/lib/site";
-import { spokenTerm } from "@/lib/study-text";
+import { spokenTerm, titleSize } from "@/lib/study-text";
+import { cn } from "@/lib/utils";
 
 type Props = PageProps<"/[lang]/lessons/[slug]">;
 
@@ -49,7 +51,7 @@ function Sentence({ lang, line, who }: { lang: string; line: LessonExample; who?
     <div className="flex items-start gap-3">
       <div className="min-w-0 flex-1">
         {who && <p className="mb-0.5 text-xs font-bold text-slate-600">{who}</p>}
-        <p lang={lang} className="font-kr text-lg font-bold leading-snug text-ink">{line.text}</p>
+        <p lang={lang} className="font-kr text-lg font-bold leading-snug text-ink"><ScriptText text={line.text} /></p>
         {line.roman && <p className="mt-0.5 text-sm italic text-slate-600">{line.roman}</p>}
         <p className="mt-0.5 text-sm text-slate-700">{line.translation}</p>
       </div>
@@ -68,7 +70,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
   const minutes = lessonMinutes(lesson);
   const path = `/${lang}/lessons/${slug}`;
   const start = (
-    <Link href={`${path}/start`} className={buttonVariants({ size: "xl", variant: "dark" })}>
+    <Link href={`${path}/start`} className={cn(buttonVariants({ size: "xl", variant: "dark" }), "max-sm:px-5")}>
       <Play className="size-4 fill-current" /> Start the interactive lesson
     </Link>
   );
@@ -106,7 +108,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
         <p className="mt-4 text-sm font-bold">
           {language.name} lesson {no}
         </p>
-        <h1 className="mt-1 text-balance font-display text-5xl uppercase leading-[0.9] sm:text-6xl">{lesson.title}</h1>
+        <h1 className={cn("mt-1 text-balance font-display uppercase leading-[0.9]", titleSize(lesson.title))}>{lesson.title}</h1>
         <p className="mt-4 max-w-xl text-lg font-medium leading-snug">{lesson.goal}</p>
         <div className="mt-6">{start}</div>
       </header>
@@ -127,7 +129,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
           <LetterList letters={letters} />
           {sounds && (
             <>
-              <p className="text-base text-slate-700">Read each block first, then tap it to hear if you were right.</p>
+              <p className="text-base text-slate-700">Read each one first, then tap it to hear if you were right.</p>
               <SoundGrid sounds={sounds} />
             </>
           )}
@@ -200,10 +202,10 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
               <li key={m.en} className="rounded-3xl bg-card p-4 text-slate-700">
                 <p className="text-sm">{m.en}</p>
                 <p className="font-kr mt-1.5 flex items-start gap-2 text-lg leading-snug">
-                  <X className="mt-1 size-4 shrink-0 text-tomato" aria-label="Wrong" /> <s lang={lang}>{m.wrong}</s>
+                  <X className="mt-1 size-4 shrink-0 text-tomato" aria-label="Wrong" /> <s lang={lang}><ScriptText text={m.wrong} /></s>
                 </p>
                 <p className="font-kr mt-1 flex items-start gap-2 text-lg font-bold leading-snug text-ink">
-                  <Check className="mt-1 size-4 shrink-0" strokeWidth={3} aria-label="Right" /> <span lang={lang}>{m.right}</span>
+                  <Check className="mt-1 size-4 shrink-0" strokeWidth={3} aria-label="Right" /> <span lang={lang}><ScriptText text={m.right} /></span>
                 </p>
                 <p className="font-kr mt-1.5 text-sm leading-relaxed">{m.why}</p>
               </li>

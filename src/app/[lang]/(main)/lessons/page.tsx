@@ -38,7 +38,8 @@ async function Lessons({ params }: Pick<PageProps<"/[lang]/lessons">, "params">)
   const words = lessons.reduce((n, l) => n + l.words.length, 0);
   const units = unitRefs(lang);
   const script = language.script_name === "Alphabet" ? "the letters" : language.script_name;
-  const letterLessons = lessons.filter((l) => l.letters?.length).length;
+  // Only the ones at the start: katakana and kanji come later.
+  const letterLessons = Math.max(0, lessons.findIndex((l) => !l.letters?.length));
 
   return (
     <div className="mx-auto max-w-3xl space-y-8">

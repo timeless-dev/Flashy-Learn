@@ -1,0 +1,549 @@
+{
+  "slug": "first-verbs",
+  "title": "Your first verbs",
+  "goal": "Say what you do, where, when and with whom.",
+  "stage": "Everyday life",
+  "oldCheckpoint": 2,
+  "lessons": [
+    {
+      "slug": "daily-routine-verbs",
+      "title": "Everyday Japanese verbs: eat, drink, read",
+      "goal": "Say what you do and don't do every day.",
+      "description": "Say what you eat, drink, read and watch in Japanese. Learn the polite verb endings 〜ます and 〜ません and where to put を, with a breakfast chat.",
+      "intro": "The cards show verbs as you find them in a dictionary: 食べる, 飲む. In polite conversation they end in ます: 食べます, 飲みます. In this lesson you use four of these verbs to talk about your morning. Learn each ます form as you meet it.",
+      "sentence": {
+        "text": "{毎朝|まいあさ}、 お{茶|ちゃ} を {飲|の}みます。",
+        "translation": "I drink tea every morning.",
+        "parts": [
+          { "t": "{毎朝|まいあさ}", "means": "every morning", "note": "Time words like to stand at the front." },
+          { "t": "お{茶|ちゃ}", "means": "tea" },
+          { "t": "を", "means": "marks what you drink", "note": "Said o. It follows the thing you do something with.", "grammar": true },
+          { "t": "{飲|の}み", "means": "drink", "note": "The dictionary form is 飲む. Before ます the last sound changes to mi." },
+          { "t": "ます", "means": "polite ending: do, will do", "note": "The u is almost silent. The verb closes the sentence.", "grammar": true }
+        ]
+      },
+      "words": ["taberu", "nomu", "pan", "ocha", "miru", "yomu", "terebi", "maiasa"],
+      "grammar": {
+        "title": "〜を〜ます: say what you do",
+        "body": [
+          "The verb goes at the end of the sentence, and the thing you eat, drink or read goes before it with を: パンを食べます, \"I eat bread\". を is said o.",
+          "ます is the polite ending for things you do regularly or will do. For \"don't\", change ます to ません: パンを食べません. For a question, add か: パンを食べますか.",
+          "How do you get from the card to ます? 食べる and 見る drop their る: 食べます, 見ます. 飲む and 読む change their last sound to み: 飲みます, 読みます. Only two verbs are irregular, する (do) and 来る (come). You meet both soon.",
+          "English speakers often put the verb in the middle, as in \"I eat bread\". In Japanese, wait with the verb until the end. It doesn't change for I, you or they."
+        ],
+        "pattern": "thing + を + verb ます / ません",
+        "table": {
+          "head": ["On the card", "What happens", "I do", "I don't"],
+          "rows": [
+            ["{食|た}べる", "る goes away", "{食|た}べます", "{食|た}べません"],
+            ["{見|み}る", "る goes away", "{見|み}ます", "{見|み}ません"],
+            ["{飲|の}む", "む → み", "{飲|の}みます", "{飲|の}みません"],
+            ["{読|よ}む", "む → み", "{読|よ}みます", "{読|よ}みません"],
+            ["する", "irregular", "します", "しません"],
+            ["{来|く}る", "irregular", "{来|き}ます", "{来|き}ません"]
+          ]
+        },
+        "examples": [
+          { "text": "パン を {食|た}べます。", "translation": "I eat bread." },
+          { "text": "お{茶|ちゃ} を {飲|の}みます。", "translation": "I drink tea." },
+          { "text": "パン を {食|た}べません。", "translation": "I don't eat bread." }
+        ],
+        "tip": "を is the glue between a thing and what you do with it. In front of を, 何 (what) is said nani: 何を飲みますか, \"What do you drink?\"",
+        "check": { "q": "How do you say \"I don't drink tea\"?", "options": ["お茶を飲みます", "飲みませんお茶を", "お茶を飲みません"], "answer": 2, "why": "ません makes it negative, and the verb stays at the end." }
+      },
+      "fill": [
+        { "text": "パン __ {食|た}べます。", "translation": "I eat bread.", "options": ["です", "を", "か"], "answer": 1, "why": "The thing you eat takes を, and the verb follows." },
+        { "text": "コーヒー を {飲|の}み__。", "translation": "I don't drink coffee.", "options": ["ます", "ます か", "ません"], "answer": 2, "why": "ません is the \"don't\" form of ます." },
+        { "text": "{雑誌|ざっし} を __。", "translation": "I read magazines.", "options": ["{読|よ}みます", "{飲|の}みます", "{食|た}べます"], "answer": 0, "why": "読みます is \"read\". 飲みます is \"drink\" and 食べます is \"eat\"." }
+      ],
+      "build": [
+        { "en": "I don't drink coffee.", "tiles": ["コーヒー", "を", "{飲|の}みません。"] },
+        {
+          "en": "I read a book every morning.",
+          "tiles": ["{毎朝|まいあさ}", "{本|ほん}", "を", "{読|よ}みます。"],
+          "also": [["{本|ほん}", "を", "{毎朝|まいあさ}", "{読|よ}みます。"]]
+        },
+        { "en": "Kenta, do you watch TV?", "tiles": ["{健太|けんた} さん、", "テレビ", "を", "{見|み}ます", "か。"] }
+      ],
+      "grow": [
+        { "text": "{飲|の}みます。", "translation": "I drink it.", "note": "When it is clear what you mean, the verb alone is a full sentence." },
+        { "text": "お{茶|ちゃ} を {飲|の}みます。", "translation": "I drink tea.", "note": "What you drink goes before the verb, with を." },
+        { "text": "{毎朝|まいあさ}、 お{茶|ちゃ} を {飲|の}みます。", "translation": "I drink tea every morning.", "note": "The time goes to the front. The verb stays where it is, at the end." },
+        { "text": "{父|ちち} は {毎朝|まいあさ}、 お{茶|ちゃ} を {飲|の}みます。", "translation": "My father drinks tea every morning.", "note": "Now it is about someone else. は shows who, and the verb doesn't change." }
+      ],
+      "mistakes": [
+        { "en": "I eat bread.", "wrong": "{食|た}べます パン を。", "right": "パン を {食|た}べます。", "why": "English puts the verb in the middle. In Japanese everything else comes first and the verb closes the sentence." },
+        { "en": "I don't watch TV.", "wrong": "テレビ を {見|み}ます じゃ ありません。", "right": "テレビ を {見|み}ません。", "why": "じゃありません is the negative of です. A verb says no with its own ending, ません." }
+      ],
+      "dialogue": {
+        "scene": "Yumi asks Kenta what mornings are like.",
+        "lines": [
+          { "who": "Yumi", "text": "{毎朝|まいあさ}、 パン を {食|た}べます か。", "translation": "Do you eat bread every morning?" },
+          { "who": "Kenta", "text": "いいえ、 {食|た}べません。 ご{飯|はん} を {食|た}べます。", "translation": "No, I don't. I eat rice." },
+          { "who": "Yumi", "text": "{何|なに} を {飲|の}みます か。", "translation": "What do you drink?" },
+          { "who": "Kenta", "text": "お{茶|ちゃ} を {飲|の}みます。", "translation": "I drink tea." },
+          { "who": "Yumi", "text": "テレビ を {見|み}ます か。", "translation": "Do you watch TV?" },
+          { "who": "Kenta", "text": "いいえ、 {見|み}ません。 {本|ほん} を {読|よ}みます。", "translation": "No, I don't. I read a book." }
+        ],
+        "check": {
+          "q": "What does Kenta do in the morning?",
+          "options": ["Eats bread and reads", "Drinks tea and reads", "Drinks tea and watches TV"],
+          "answer": 1,
+          "why": "Kenta says お茶を飲みます and 本を読みます, but answers the questions about bread and TV with ません."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks テレビを見ますか. You never do. What do you answer?",
+          "options": ["いいえ、見ません", "いいえ、見ます", "はい、見ます", "いいえ、テレビじゃありません"],
+          "answer": 0,
+          "why": "Verbs say no with ません. じゃありません is the negative of です, not of a verb."
+        },
+        {
+          "q": "Which sentence has the right order for \"Yumi reads a book\"?",
+          "options": ["由美さんは読みます本を", "由美さんは本を読みます", "読みます由美さんは本を"],
+          "answer": 1,
+          "why": "The person comes first with は, then the thing with を, and the verb comes last."
+        }
+      ],
+      "culture": "Before eating, people in Japan say いただきます, and after the meal ごちそうさまでした. Both express thanks for the food. Many people say them even at home."
+    },
+    {
+      "slug": "always-and-never",
+      "title": "Every day, sometimes, never",
+      "goal": "Say how often you do something, and what you never do.",
+      "description": "Say how often you do things in Japanese: every day, often, sometimes, not much or never. Learn why あまり and 全然 go together with ません.",
+      "intro": "Do you watch a lot of TV? Do you play tennis? One small word before the verb says how often. Some of these words go with ます and others with ません. You also learn how to sound natural when you say what you don't do.",
+      "sentence": {
+        "text": "テレビ は あまり {見|み}ません。",
+        "translation": "I don't watch TV much.",
+        "parts": [
+          { "t": "テレビ", "means": "TV" },
+          { "t": "は", "means": "marks what you talk about", "note": "With ません, は often takes the place of を." },
+          { "t": "あまり", "means": "not much", "note": "It prepares the listener for a \"no\" at the end.", "grammar": true },
+          { "t": "{見|み}", "means": "watch", "note": "From 見る. The る is gone." },
+          { "t": "ません", "means": "don't", "note": "あまり needs this ending.", "grammar": true }
+        ]
+      },
+      "words": ["mainichi", "yoku", "amari", "zenzen", "tokidoki", "suru", "kiku", "kaku"],
+      "grammar": {
+        "title": "How often: with ます or with ません",
+        "body": [
+          "The word for how often goes before the verb. It can stand right in front of it or a little earlier: 本をよく読みます and よく本を読みます are both \"I often read books\".",
+          "毎日, よく and 時々 go with ます. あまり and 全然 go with ません: あまり見ません is \"I don't watch it much\", and 全然見ません is \"I never watch it\".",
+          "English says \"never\" once, and the verb stays positive. Japanese says no twice: with 全然 and again with ません. Don't stop halfway and say 全然見ます.",
+          "When you say what you don't do, は often takes the place of を: コーヒーは飲みません. It feels like \"Coffee? No, I don't drink that\". を is not wrong, but は is very common here."
+        ],
+        "pattern": "毎日 / よく / 時々 + 〜ます; あまり / 全然 + 〜ません",
+        "table": {
+          "head": ["How often", "Word", "With a verb"],
+          "rows": [
+            ["every day", "{毎日|まいにち}", "{毎日|まいにち} {読|よ}みます"],
+            ["often", "よく", "よく {食|た}べます"],
+            ["sometimes", "{時々|ときどき}", "{時々|ときどき} {見|み}ます"],
+            ["not much", "あまり", "あまり {飲|の}みません"],
+            ["never, not at all", "{全然|ぜんぜん}", "{全然|ぜんぜん} {見|み}ません"]
+          ]
+        },
+        "examples": [
+          { "text": "{新聞|しんぶん} を {毎日|まいにち} {読|よ}みます。", "translation": "I read the newspaper every day." },
+          { "text": "コーヒー は あまり {飲|の}みません。", "translation": "I don't drink much coffee." },
+          { "text": "{母|はは} は テレビ を {全然|ぜんぜん} {見|み}ません。", "translation": "My mother never watches TV." }
+        ],
+        "tip": "全然 is a double zero, so the verb has to say no too. The three new verbs with ます: 書く becomes 書きます, 聞く becomes 聞きます, and the irregular する becomes します.",
+        "check": {
+          "q": "How do you say \"I don't read newspapers much\"?",
+          "options": ["新聞はあまり読みます", "新聞はあまり読みません", "新聞は全然読みません"],
+          "answer": 1,
+          "why": "\"Not much\" is あまり, and it goes with ません. 全然読みません would be \"I never read them\"."
+        }
+      },
+      "fill": [
+        { "text": "{日記|にっき} を {毎日|まいにち} __。", "translation": "I write in my diary every day.", "options": ["{聞|き}きます", "{飲|の}みます", "{書|か}きます"], "answer": 2, "why": "書く is \"write\". Its く changes to き before ます." },
+        {
+          "text": "テニス は __ しません。",
+          "translation": "I don't play tennis much.",
+          "options": ["あまり", "{毎日|まいにち}", "{時々|ときどき}"],
+          "answer": 0,
+          "why": "あまり with ません is \"not much\". 毎日 means \"every day\" and 時々 means \"sometimes\"."
+        },
+        { "text": "ラジオ は {全然|ぜんぜん} {聞|き}き__。", "translation": "I never listen to the radio.", "options": ["ます", "ません", "ます か"], "answer": 1, "why": "全然 is only half of \"never\". The other half is ません." }
+      ],
+      "build": [
+        {
+          "en": "I often listen to the radio.",
+          "tiles": ["よく", "ラジオ", "を", "{聞|き}きます。"],
+          "also": [["ラジオ", "を", "よく", "{聞|き}きます。"]]
+        },
+        {
+          "en": "I never play tennis.",
+          "tiles": ["テニス", "は", "{全然|ぜんぜん}", "しません。"],
+          "also": [["{全然|ぜんぜん}", "テニス", "は", "しません。"]]
+        },
+        {
+          "en": "My father sometimes writes letters.",
+          "tiles": ["{父|ちち} は", "{時々|ときどき}", "{手紙|てがみ}", "を", "{書|か}きます。"],
+          "also": [["{父|ちち} は", "{手紙|てがみ}", "を", "{時々|ときどき}", "{書|か}きます。"], ["{時々|ときどき}", "{父|ちち} は", "{手紙|てがみ}", "を", "{書|か}きます。"]]
+        }
+      ],
+      "grow": [
+        { "text": "ニュース を {見|み}ます。", "translation": "I watch the news.", "note": "The thing, を and the verb." },
+        { "text": "{毎日|まいにち} ニュース を {見|み}ます。", "translation": "I watch the news every day.", "note": "How often goes before the verb, here at the front." },
+        { "text": "{父|ちち} は {毎日|まいにち} ニュース を {見|み}ます。", "translation": "My father watches the news every day.", "note": "Who it is about comes first, with は." },
+        {
+          "text": "{父|ちち} は {毎日|まいにち} ニュース を {見|み}ます。 アニメ は {全然|ぜんぜん} {見|み}ません。",
+          "translation": "My father watches the news every day. Anime, never.",
+          "note": "A second sentence for the other side. アニメ takes は, because it stands against ニュース."
+        }
+      ],
+      "mistakes": [
+        { "en": "I never drink coffee.", "wrong": "コーヒー は {全然|ぜんぜん} {飲|の}みます。", "right": "コーヒー は {全然|ぜんぜん} {飲|の}みません。", "why": "In English \"never\" is enough. In Japanese the verb has to say no as well, with ません." },
+        { "en": "I watch anime often.", "wrong": "アニメ を {見|み}ます よく。", "right": "よく アニメ を {見|み}ます。", "why": "Nothing comes after the verb. Words like よく stand before it." }
+      ],
+      "dialogue": {
+        "scene": "Kenta is a doctor. Today Tanaka is here for a check-up.",
+        "lines": [
+          { "who": "Kenta", "text": "{田中|たなか} さん、 よく {散歩|さんぽ} を します か。", "translation": "Tanaka, do you often go for a walk?" },
+          { "who": "Tanaka", "text": "いいえ、 あまり しません。", "translation": "No, not much." },
+          { "who": "Kenta", "text": "{果物|くだもの} を {食|た}べます か。", "translation": "Do you eat fruit?" },
+          { "who": "Tanaka", "text": "はい、 {時々|ときどき} {食|た}べます。", "translation": "Yes, sometimes." },
+          { "who": "Kenta", "text": "チョコレート は？", "translation": "And chocolate?" },
+          { "who": "Tanaka", "text": "チョコレート は、 {毎日|まいにち} {食|た}べます。", "translation": "Chocolate I eat every day." },
+          { "who": "Kenta", "text": "{毎日|まいにち} です か。", "translation": "Every day?" },
+          { "who": "Tanaka", "text": "はい。 コーラ は {全然|ぜんぜん} {飲|の}みません。", "translation": "Yes. And I never drink cola." }
+        ],
+        "check": { "q": "What does Tanaka do every day?", "options": ["Take a walk", "Eat chocolate", "Drink cola"], "answer": 1, "why": "チョコレートは、毎日食べます. Walks get あまり and cola gets 全然, both with ません." }
+      },
+      "test": [
+        { "q": "What does あまりしません mean?", "options": ["I often do it", "I never do it", "I sometimes do it", "I don't do it much"], "answer": 3, "why": "あまり with ません is \"not much\". \"Never\" is 全然しません." },
+        { "q": "What is the ます form of 書く?", "options": ["書くます", "書ます", "書きます"], "answer": 2, "why": "The く at the end changes to き, and then ます follows: 書きます. 聞く works the same way." }
+      ],
+      "culture": "Every morning at 6:30, Japanese radio plays ラジオ体操, a few minutes of exercises to piano music. It started in 1928, and most people know the moves from school. In summer, children and older people often do them together in a park."
+    },
+    {
+      "slug": "places-and-going",
+      "title": "Say where you are going in Japanese",
+      "goal": "Say where you are going and what you do there.",
+      "description": "Going to the park or reading in the library? Learn when a Japanese place takes に or へ and when it takes で, with everyday places around town.",
+      "intro": "Small words after a place tell you if someone is going there or is already doing something there. In this lesson you learn the names of places in town, ask where someone is going, and say what you do when you get there.",
+      "sentence": {
+        "text": "{図書館|としょかん} で {本|ほん} を {読|よ}みます。",
+        "translation": "I read books at the library.",
+        "parts": [
+          { "t": "{図書館|としょかん}", "means": "library" },
+          { "t": "で", "means": "at, in: where you do something", "note": "If you go there, it is に instead: 図書館に行きます.", "grammar": true },
+          { "t": "{本|ほん}", "means": "book", "note": "Japanese doesn't show if it is one book or many." },
+          { "t": "を", "means": "marks what you read", "note": "Said o." },
+          { "t": "{読|よ}みます", "means": "read", "note": "Reading is an activity. That is why the place takes で." }
+        ]
+      },
+      "words": ["iku", "toshokan", "konbini", "kau", "doko", "kouen", "gakkou"],
+      "grammar": {
+        "title": "に行きます or で: going or doing?",
+        "body": [
+          "With 行きます, \"go\", put に after the place: 図書館に行きます, \"I go to the library\". に marks where you end up. You can also hear へ, said e. With 行きます it means the same.",
+          "When you do something at a place, put で after it: 図書館で本を読みます, \"I read books at the library\". で marks where the action happens.",
+          "English speakers often use に for every \"in\" and \"at\". Look at the verb instead. If it is \"go\", use に. If it is eat, read, buy or another activity, use で.",
+          "The new verbs change their last sound before ます, like 飲む: 行く becomes 行きます, and 買う becomes 買います."
+        ],
+        "pattern": "place + に / へ + 行きます; place + で + activity",
+        "table": {
+          "head": ["What you say", "Small word", "Example"],
+          "rows": [["where you go", "に", "{公園|こうえん} に {行|い}きます"], ["where you go", "へ (said e)", "{公園|こうえん} へ {行|い}きます"], ["where you read", "で", "{公園|こうえん} で {本|ほん} を {読|よ}みます"], ["where you buy", "で", "コンビニ で パン を {買|か}います"]]
+        },
+        "examples": [
+          { "text": "{図書館|としょかん} に {行|い}きます。", "translation": "I go to the library." },
+          { "text": "{図書館|としょかん} で {本|ほん} を {読|よ}みます。", "translation": "I read books at the library." },
+          { "text": "コンビニ で パン を {買|か}います。", "translation": "I buy bread at the convenience store." }
+        ],
+        "tip": "に is like an arrow to the place. で is like a stage where something happens.",
+        "check": { "q": "Which word is missing? 図書館__お茶を飲みません。", "options": ["に", "を", "で"], "answer": 2, "why": "Drinking is an activity that happens at the library, so the place takes で." }
+      },
+      "fill": [
+        { "text": "{学校|がっこう} __ {行|い}きます。", "translation": "I go to school.", "options": ["で", "を", "に"], "answer": 2, "why": "School is where you end up, so 行きます takes に." },
+        { "text": "{公園|こうえん} __ テニス を します。", "translation": "I play tennis in the park.", "options": ["に", "で", "へ"], "answer": 1, "why": "Playing tennis is an activity, and the park is its stage: で." },
+        { "text": "__ に {行|い}きます か。", "translation": "Where are you going?", "options": ["どこ", "{何|なに}", "これ"], "answer": 0, "why": "どこ asks for a place. 何 asks for a thing." }
+      ],
+      "build": [
+        {
+          "en": "I buy water at the convenience store.",
+          "tiles": ["コンビニ", "で", "{水|みず}", "を", "{買|か}います。"],
+          "also": [["{水|みず}", "を", "コンビニ", "で", "{買|か}います。"]]
+        },
+        {
+          "en": "I go to school every morning.",
+          "tiles": ["{毎朝|まいあさ}", "{学校|がっこう}", "に", "{行|い}きます。"],
+          "also": [["{学校|がっこう}", "に", "{毎朝|まいあさ}", "{行|い}きます。"]]
+        },
+        {
+          "en": "Where do you read books?",
+          "tiles": ["どこ", "で", "{本|ほん}", "を", "{読|よ}みます か。"],
+          "also": [["{本|ほん}", "を", "どこ", "で", "{読|よ}みます か。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{買|か}います。", "translation": "I buy it.", "note": "The verb is enough when you both know what you mean." },
+        { "text": "{水|みず} を {買|か}います。", "translation": "I buy water.", "note": "What you buy goes before the verb, with を." },
+        { "text": "コンビニ で {水|みず} を {買|か}います。", "translation": "I buy water at the convenience store.", "note": "The place comes earlier. Buying is an activity, so it takes で." },
+        { "text": "{毎朝|まいあさ}、 コンビニ で {水|みず} を {買|か}います。", "translation": "Every morning I buy water at the convenience store.", "note": "Time first, then the place, the thing and the verb. This order always works." }
+      ],
+      "mistakes": [
+        {
+          "en": "I read books at the library.",
+          "wrong": "{図書館|としょかん} に {本|ほん} を {読|よ}みます。",
+          "right": "{図書館|としょかん} で {本|ほん} を {読|よ}みます。",
+          "why": "に looks like \"at\", but you don't go anywhere here. You do something, so the place takes で."
+        },
+        { "en": "I'm going to the park.", "wrong": "{公園|こうえん} で {行|い}きます。", "right": "{公園|こうえん} に {行|い}きます。", "why": "The park is where you end up. With 行きます that is に or へ, never で." }
+      ],
+      "dialogue": {
+        "scene": "Naoki meets Sakura on the street.",
+        "lines": [
+          { "who": "Naoki", "text": "さくら さん、 どこ に {行|い}きます か。", "translation": "Sakura, where are you going?" },
+          { "who": "Sakura", "text": "{公園|こうえん} に {行|い}きます。", "translation": "I'm going to the park." },
+          { "who": "Naoki", "text": "{公園|こうえん} で {何|なに} を します か。", "translation": "What are you going to do at the park?" },
+          { "who": "Sakura", "text": "{本|ほん} を {読|よ}みます。 {直樹|なおき} さん は？", "translation": "I'm going to read a book. And you, Naoki?" },
+          { "who": "Naoki", "text": "コンビニ に {行|い}きます。 お{茶|ちゃ} を {買|か}います。", "translation": "I'm going to the convenience store. I'm going to buy tea." }
+        ],
+        "check": {
+          "q": "Sakura says 公園に, but Naoki asks 公園で何をしますか. Why で?",
+          "options": ["The question is about an activity at the park", "The park is far away", "It is the first word of the question"],
+          "answer": 0,
+          "why": "します, \"do\", is an activity, so the place where it happens takes で."
+        }
+      },
+      "test": [
+        {
+          "q": "You want to say that you are on your way to the station. Which sentence is right?",
+          "options": ["駅で行きます", "駅に行きます", "駅を行きます", "駅は行きますか"],
+          "answer": 1,
+          "why": "The station is where you end up, so it takes に (or へ) with 行きます."
+        },
+        { "q": "How is へ said in 公園へ行きます?", "options": ["he", "ha", "ni", "e"], "answer": 3, "why": "As a direction word after a place, へ is said e, although it is written with the letter for he." }
+      ],
+      "culture": "Most convenience stores in Japan are open day and night. Besides snacks and hot drinks, many have a cash machine, and you can pay bills or send parcels there."
+    },
+    {
+      "slug": "by-train-with-a-friend",
+      "title": "By train, with a friend",
+      "goal": "Say how you get somewhere and who you go with.",
+      "description": "Say how you travel and who comes along in Japanese: で for trains and bikes, と for people, 一緒に for together, and the phrase for going on foot.",
+      "intro": "You can already say where you go. Now you add how, and with whom. Two small words do the work: で after the train, the bus or the bike, and と after a person. You also learn to say that you come, go home and walk.",
+      "sentence": {
+        "text": "{友達|ともだち} と {電車|でんしゃ} で {行|い}きます。",
+        "translation": "I'm going by train with a friend.",
+        "parts": [
+          { "t": "{友達|ともだち}", "means": "friend" },
+          { "t": "と", "means": "with", "note": "It follows the person who does it together with you.", "grammar": true },
+          { "t": "{電車|でんしゃ}", "means": "train" },
+          { "t": "で", "means": "by", "note": "Here で marks what you use, not where you are.", "grammar": true },
+          { "t": "{行|い}きます", "means": "go" }
+        ]
+      },
+      "words": ["jitensha", "kuru", "kaeru", "issho", "dare", "chikatetsu", "aruku", "au"],
+      "grammar": {
+        "title": "で = by, と = with",
+        "body": [
+          "で also marks what you use to do something. After a train or a bus it is \"by\": 電車で行きます, \"I go by train\". It works for tools too: スマホでニュースを読みます, \"I read the news on my phone\".",
+          "と after a person is \"with\": 友達と行きます. Add 一緒に to stress that you do it together: 友達と一緒に行きます. To ask \"with whom?\", say 誰と.",
+          "Walking is different. \"On foot\" is 歩いて, and it takes no で: 歩いて行きます. Learn it as a fixed phrase for now.",
+          "来る is irregular. Its ます form is 来ます, and the kanji changes its sound from ku to ki. 帰る ends like 食べる, but it keeps its r: 帰ります. Use it for going back to where you belong, above all home."
+        ],
+        "pattern": "thing you use + で; person + と; then the verb",
+        "table": {
+          "head": ["How or with whom", "Say this", "With a verb"],
+          "rows": [
+            ["by train", "{電車|でんしゃ} で", "{電車|でんしゃ} で {行|い}きます"],
+            ["by bike", "{自転車|じてんしゃ} で", "{自転車|じてんしゃ} で {来|き}ます"],
+            ["on foot", "{歩|ある}いて", "{歩|ある}いて {帰|かえ}ります"],
+            ["with a friend", "{友達|ともだち} と", "{友達|ともだち} と {行|い}きます"],
+            ["together with a friend", "{友達|ともだち} と {一緒|いっしょ} に", "{友達|ともだち} と {一緒|いっしょ} に {帰|かえ}ります"]
+          ]
+        },
+        "examples": [
+          { "text": "{自転車|じてんしゃ} で {学校|がっこう} に {行|い}きます。", "translation": "I go to school by bike." },
+          { "text": "{母|はは} と {一緒|いっしょ} に {来|き}ます。", "translation": "I'm coming together with my mother." },
+          { "text": "{歩|ある}いて {帰|かえ}ります。", "translation": "I walk home." }
+        ],
+        "tip": "What you use takes で, who joins you takes と. One verb is different: with 会う, the person you meet takes に: 友達に会います, \"I meet a friend\".",
+        "check": { "q": "How do you say \"I'm going with Yumi\"?", "options": ["由美さんで行きます", "由美さんと行きます", "由美さんを行きます"], "answer": 1, "why": "Yumi is a person who goes along, so it is と. で is for the train or the bus." }
+      },
+      "fill": [
+        { "text": "バス __ {駅|えき} に {行|い}きます。", "translation": "I go to the station by bus.", "options": ["と", "を", "で"], "answer": 2, "why": "The bus is what you use, so it takes で." },
+        { "text": "__ と {行|い}きます か。", "translation": "Who are you going with?", "options": ["{誰|だれ}", "どこ", "{何|なに}"], "answer": 0, "why": "誰 asks for a person, and と adds \"with\"." },
+        {
+          "text": "{友達|ともだち} __ {一緒|いっしょ} に カラオケ に {行|い}きます。",
+          "translation": "I'm going to karaoke with a friend.",
+          "options": ["で", "と", "を"],
+          "answer": 1,
+          "why": "と marks the person who comes along. 一緒に only adds \"together\"."
+        }
+      ],
+      "build": [
+        {
+          "en": "I go to the office by subway.",
+          "tiles": ["{地下鉄|ちかてつ} で", "{会社|かいしゃ}", "に", "{行|い}きます。"],
+          "also": [["{会社|かいしゃ}", "に", "{地下鉄|ちかてつ} で", "{行|い}きます。"]]
+        },
+        {
+          "en": "I walk home with a friend.",
+          "tiles": ["{友達|ともだち}", "と", "{歩|ある}いて", "{帰|かえ}ります。"],
+          "also": [["{歩|ある}いて", "{友達|ともだち}", "と", "{帰|かえ}ります。"]]
+        },
+        {
+          "en": "Who are you going to the party with?",
+          "tiles": ["{誰|だれ}", "と", "パーティー", "に", "{行|い}きます か。"],
+          "also": [["パーティー", "に", "{誰|だれ}", "と", "{行|い}きます か。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{帰|かえ}ります。", "translation": "I'm going home.", "note": "帰ります already has \"home\" in it." },
+        { "text": "{電車|でんしゃ} で {帰|かえ}ります。", "translation": "I'm going home by train.", "note": "で adds what you use." },
+        { "text": "{友達|ともだち} と {電車|でんしゃ} で {帰|かえ}ります。", "translation": "I'm going home by train with a friend.", "note": "と adds who comes along. The person often comes before the train." },
+        { "text": "{毎日|まいにち} {友達|ともだち} と {電車|でんしゃ} で {帰|かえ}ります。", "translation": "I go home by train with a friend every day.", "note": "The time word goes to the front, and nothing else moves." }
+      ],
+      "mistakes": [
+        { "en": "I go on foot.", "wrong": "{足|あし} で {行|い}きます。", "right": "{歩|ある}いて {行|い}きます。", "why": "\"By foot\" doesn't work word for word. On foot is the fixed phrase 歩いて." },
+        { "en": "I'm going with Kenta.", "wrong": "{健太|けんた} さん で {行|い}きます。", "right": "{健太|けんた} さん と {行|い}きます。", "why": "で would turn Kenta into a vehicle. People who come along take と." }
+      ],
+      "dialogue": {
+        "scene": "Misaki and Mark talk about Sakura's party.",
+        "lines": [
+          { "who": "Misaki", "text": "マーク さん、 パーティー に {行|い}きます か。", "translation": "Mark, are you going to the party?" },
+          { "who": "Mark", "text": "はい、 ミンジ さん と {一緒|いっしょ} に {行|い}きます。", "translation": "Yes, I'm going together with Minji." },
+          { "who": "Misaki", "text": "{電車|でんしゃ} で {行|い}きます か。", "translation": "Are you going by train?" },
+          { "who": "Mark", "text": "いいえ、 {自転車|じてんしゃ} で {行|い}きます。 ケーキ も {買|か}います。", "translation": "No, by bike. We're buying a cake too." },
+          { "who": "Misaki", "text": "{自転車|じてんしゃ} で？ ケーキ と {一緒|いっしょ} に？", "translation": "By bike? Together with a cake?" },
+          { "who": "Mark", "text": "あ… タクシー で {行|い}きます。", "translation": "Oh … We'll go by taxi." }
+        ],
+        "check": { "q": "What makes Mark choose the taxi?", "options": ["The rain", "The cake", "The time"], "answer": 1, "why": "Misaki asks ケーキと一緒に？, and Mark sees that a cake and a bike are not a good match." }
+      },
+      "test": [
+        {
+          "q": "You take the bus to the hospital. Which sentence is right?",
+          "options": ["バスと病院に行きます", "バスに病院で行きます", "バスで病院に行きます"],
+          "answer": 2,
+          "why": "The bus is what you use, so it takes で. The hospital is where you end up, so it takes に."
+        },
+        { "q": "How is 来ます said?", "options": ["kimasu", "kumasu", "kurimasu"], "answer": 0, "why": "来る is irregular: the kanji is said ku in 来る, but ki in 来ます." }
+      ],
+      "culture": "Trains in Japan are quiet. Signs and announcements ask you to set your phone to マナーモード, \"manner mode\", which is the Japanese name for silent mode, and not to make calls. Writing messages is fine."
+    },
+    {
+      "slug": "time-and-days",
+      "title": "Tell the time in Japanese",
+      "goal": "Ask the time and say when you do something.",
+      "description": "Ask what time it is, say o'clock and half past in Japanese, and learn why seven o'clock takes に but tomorrow does not. With a chat before bed.",
+      "intro": "To tell the time, put a number before 時, \"o'clock\". Most are regular: 五時 goji is five, 十時 juuji is ten. Learn three by heart: 四時 yoji (four), 七時 shichiji (seven) and 九時 kuji (nine). For half past, add 半.",
+      "sentence": {
+        "text": "{毎朝|まいあさ}、 {七時|しちじ} に {起|お}きます。",
+        "translation": "I get up at seven every morning.",
+        "parts": [
+          { "t": "{毎朝|まいあさ}", "means": "every morning", "note": "No に here." },
+          { "t": "{七時|しちじ}", "means": "seven o'clock", "note": "The number seven and 時, \"o'clock\".", "grammar": true },
+          { "t": "に", "means": "at", "note": "It marks the time on the clock when something happens.", "grammar": true },
+          { "t": "{起|お}きます", "means": "get up", "note": "The dictionary form is 起きる. The る goes away before ます." }
+        ]
+      },
+      "words": ["ji", "okiru", "neru", "ashita", "kyou", "ima", "han", "raishuu"],
+      "grammar": {
+        "title": "に says when: at seven, on Sunday",
+        "body": [
+          "Put に after a clock time to say when something happens: 七時に起きます, \"I get up at seven\". The same に works for days of the week: 日曜日に, \"on Sunday\".",
+          "Some time words don't take に: 今日 (today), 明日 (tomorrow), 来週 (next week), 今 (now) and 毎朝 (every morning). English is similar here. You say \"at seven\" and \"on Sunday\", but not \"at tomorrow\".",
+          "The usual mistake is to put に after 明日. Say 明日、六時に起きます: no に after \"tomorrow\", but に after \"six o'clock\"."
+        ],
+        "pattern": "clock time / day of the week + に + verb",
+        "table": {
+          "head": ["Time", "O'clock", "Half past"],
+          "rows": [
+            ["1:00", "{一時|いちじ}", "{一時半|いちじはん}"],
+            ["2:00", "{二時|にじ}", "{二時半|にじはん}"],
+            ["3:00", "{三時|さんじ}", "{三時半|さんじはん}"],
+            ["4:00", "{四時|よじ}", "{四時半|よじはん}"],
+            ["5:00", "{五時|ごじ}", "{五時半|ごじはん}"],
+            ["6:00", "{六時|ろくじ}", "{六時半|ろくじはん}"],
+            ["7:00", "{七時|しちじ}", "{七時半|しちじはん}"],
+            ["8:00", "{八時|はちじ}", "{八時半|はちじはん}"],
+            ["9:00", "{九時|くじ}", "{九時半|くじはん}"],
+            ["10:00", "{十時|じゅうじ}", "{十時半|じゅうじはん}"],
+            ["11:00", "{十一時|じゅういちじ}", "{十一時半|じゅういちじはん}"],
+            ["12:00", "{十二時|じゅうにじ}", "{十二時半|じゅうにじはん}"]
+          ]
+        },
+        "examples": [
+          { "text": "{七時|しちじ} に {起|お}きます。", "translation": "I get up at seven." },
+          { "text": "{日曜日|にちようび} に {友達|ともだち} に {会|あ}います。", "translation": "I'm meeting a friend on Sunday." },
+          { "text": "{明日|あした}、 {六時|ろくじ} に {起|お}きます。", "translation": "Tomorrow I'm getting up at six." }
+        ],
+        "tip": "If English uses \"at\" or \"on\" before the time, Japanese usually uses に after it.",
+        "check": { "q": "How do you say \"I go to bed at ten\"?", "options": ["十時に寝ます", "十時で寝ます", "十時を寝ます"], "answer": 0, "why": "A clock time takes に. で is for the place where you do something." }
+      },
+      "fill": [
+        { "text": "{十一時|じゅういちじ} __ {寝|ね}ます。", "translation": "I go to bed at eleven.", "options": ["で", "に", "を"], "answer": 1, "why": "A time on the clock takes に." },
+        { "text": "{今|いま}、 {何時|なんじ} __ か。", "translation": "What time is it now?", "options": ["に", "ます", "です"], "answer": 2, "why": "You ask what the time is, and \"is\" is です." },
+        {
+          "text": "__、 {公園|こうえん} に {行|い}きます。",
+          "translation": "I'm going to the park tomorrow.",
+          "options": ["{明日|あした}", "{明日|あした} に", "{明日|あした} で"],
+          "answer": 0,
+          "why": "明日 stands alone, just like \"tomorrow\" in English."
+        }
+      ],
+      "build": [
+        { "en": "I get up at six thirty.", "tiles": ["{六時半|ろくじはん}", "に", "{起|お}きます。"] },
+        { "en": "Tomorrow I'm going to bed at nine.", "tiles": ["{明日|あした}、", "{九時|くじ}", "に", "{寝|ね}ます。"] },
+        {
+          "en": "What time do you go to school?",
+          "tiles": ["{何時|なんじ} に", "{学校|がっこう}", "に", "{行|い}きます", "か。"],
+          "also": [["{学校|がっこう}", "に", "{何時|なんじ} に", "{行|い}きます", "か。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{起|お}きます。", "translation": "I get up.", "note": "The verb alone." },
+        { "text": "{六時|ろくじ} に {起|お}きます。", "translation": "I get up at six.", "note": "The time comes before the verb, with に." },
+        { "text": "{六時半|ろくじはん} に {起|お}きます。", "translation": "I get up at half past six.", "note": "半 goes right after 時, and に stays at the end of the time." },
+        { "text": "{毎朝|まいあさ}、 {六時半|ろくじはん} に {起|お}きます。", "translation": "I get up at half past six every morning.", "note": "The bigger time comes first. 毎朝 takes no に." }
+      ],
+      "mistakes": [
+        { "en": "I'm going tomorrow.", "wrong": "{明日|あした} に {行|い}きます。", "right": "{明日|あした} {行|い}きます。", "why": "明日 already says when. に goes with clock times and days of the week." },
+        { "en": "It's half past seven.", "wrong": "{半|はん} {七時|しちじ} です。", "right": "{七時半|しちじはん} です。", "why": "English says \"half past\" first. In Japanese the hour comes first and 半 follows it." }
+      ],
+      "dialogue": {
+        "scene": "Yumi and Kenta are staying at a hotel in the mountains. It is evening.",
+        "lines": [
+          { "who": "Yumi", "text": "{今|いま}、 {何時|なんじ} です か。", "translation": "What time is it now?" },
+          { "who": "Kenta", "text": "{九時半|くじはん} です。", "translation": "It's half past nine." },
+          { "who": "Yumi", "text": "{明日|あした}、 {何時|なんじ} に {起|お}きます か。", "translation": "What time are you getting up tomorrow?" },
+          { "who": "Kenta", "text": "{五時|ごじ} に {起|お}きます。 {山|やま} に {行|い}きます。", "translation": "I'm getting up at five. I'm going to the mountain." },
+          { "who": "Yumi", "text": "{五時|ごじ} です か。 {明日|あした} は {日曜日|にちようび} です よ。", "translation": "At five? Tomorrow is Sunday, you know." },
+          { "who": "Kenta", "text": "はい。 {今日|きょう} は {十時|じゅうじ} に {寝|ね}ます。", "translation": "Yes. I'm going to bed at ten today." }
+        ],
+        "check": {
+          "q": "How long is it until Kenta goes to bed?",
+          "options": ["An hour and a half", "Half an hour", "One hour"],
+          "answer": 1,
+          "why": "It is 九時半, 9:30, and Kenta goes to bed at 十時, 10:00. The よ in 日曜日ですよ tells the other person something they should know, like \"you know\"."
+        }
+      },
+      "story": {
+        "title": "The train at six",
+        "lines": [
+          { "text": "{私|わたし} は さくら です。 {学生|がくせい} です。", "translation": "I'm Sakura. I'm a student." },
+          { "text": "{毎朝|まいあさ}、 {七時|しちじ} に {起|お}きます。 {自転車|じてんしゃ} で {学校|がっこう} に {行|い}きます。", "translation": "Every morning I get up at seven. I go to school by bike." },
+          { "text": "{明日|あした} は {土曜日|どようび} です。 {学校|がっこう} に {行|い}きません。", "translation": "Tomorrow is Saturday. I'm not going to school." },
+          { "text": "アンナ さん と {一緒|いっしょ} に {海|うみ} に {行|い}きます。", "translation": "I'm going to the sea with Anna." },
+          { "text": "{電車|でんしゃ} は {六時|ろくじ} です。 アンナ さん は {五時|ごじ} に {起|お}きます。", "translation": "The train is at six. Anna is getting up at five." },
+          { "text": "{今|いま}、 {十一時半|じゅういちじはん} です。 {私|わたし} は {寝|ね}ません。 アニメ を {見|み}ます。", "translation": "It's half past eleven now. I'm not going to bed. I'm going to watch anime." },
+          { "text": "アンナ さん、 すみません。 {明日|あした} は {十時|じゅうじ} に {起|お}きます。", "translation": "Sorry, Anna. Tomorrow I'm getting up at ten." }
+        ],
+        "check": { "q": "Why will the trip not work?", "options": ["Anna is ill", "There is no train on Saturday", "Sakura is getting up at ten"], "answer": 2, "why": "The train is at 六時, but Sakura says 十時に起きます." }
+      },
+      "test": [
+        { "q": "Which sentence is correct?", "options": ["明日に行きます", "今に寝ます", "日曜日に行きます"], "answer": 2, "why": "Days of the week take に. 明日 and 今 stand alone, without に." },
+        { "q": "How do you read 七時?", "options": ["shichiji", "yoji", "kuji", "ichiji"], "answer": 0, "why": "七時 is shichiji. Yoji is four o'clock and kuji is nine o'clock." }
+      ],
+      "culture": "Timetables in Japan usually use the 24-hour clock, so a train at 15:00 leaves at three in the afternoon. In conversation people say 三時, sanji, and put 午後 (gogo, p.m.) in front if it isn't clear."
+    }
+  ]
+}

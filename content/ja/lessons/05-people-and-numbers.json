@@ -1,0 +1,489 @@
+{
+  "slug": "people-and-numbers",
+  "title": "Numbers, places and people",
+  "goal": "Count, shop, find the restroom and talk about your family.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "count-to-ten",
+      "title": "Count from one to ten in Japanese",
+      "goal": "Count to ten, build any number up to 99 and give a phone number.",
+      "description": "Count from one to ten in Japanese, build every number up to 99 from those ten words, and find out why 4, 7 and 9 each have two names. With audio.",
+      "intro": "Ten words are enough for every number up to 99, because Japanese puts its numbers together like simple maths. With them you can understand a room number, give a phone number and win at bingo. You will also find out why 4, 7 and 9 have two names each.",
+      "sentence": {
+        "text": "お{部屋|へや} は {二十三番|にじゅうさんばん} です。",
+        "translation": "Your room is number 23.",
+        "parts": [
+          { "t": "お{部屋|へや}", "means": "room", "note": "お is a polite extra. Here it shows that it is the guest's room." },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{二|に}", "means": "two", "note": "Two tens. A number before 十 says how many tens there are.", "grammar": true },
+          { "t": "{十|じゅう}", "means": "ten", "grammar": true },
+          { "t": "{三|さん}", "means": "three", "note": "What comes after 十 is added.", "grammar": true },
+          { "t": "{番|ばん}", "means": "number …", "note": "It comes after the number of a room, a seat or a bus." },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["ichi", "ni", "san", "juu", "shi", "go", "roku", "shichi", "hachi", "kyuu"],
+      "grammar": {
+        "title": "Two-ten-three: numbers up to 99",
+        "body": [
+          "There is no special word for eleven or twenty. Say what you see: 十一 is ten-one, 11. 二十 is two-ten, 20. 二十三 is two-ten-three, 23. It works like this all the way up to 九十九.",
+          "When a number is the name of something, such as a room or a bus, put 番 after it: 二十三番 is \"number 23\".",
+          "Three numbers have two names. 4 is し or よん, 7 is しち or なな, and 9 is きゅう or く. When you count one, two, three, you often hear し and しち. In bigger numbers and in phone numbers, say よん, なな and きゅう: 四十 is よんじゅう.",
+          "For a phone number, say the digits one by one. Where English makes a pause, people often say の. Zero is ゼロ, or れい."
+        ],
+        "pattern": "(how many tens) + 十 + (ones)",
+        "table": {
+          "head": ["Ones", "Other name", "Tens", "Together"],
+          "rows": [
+            ["{一|いち}", "–", "{十|じゅう}", "{十一|じゅういち}"],
+            ["{二|に}", "–", "{二十|にじゅう}", "{二十二|にじゅうに}"],
+            ["{三|さん}", "–", "{三十|さんじゅう}", "{三十三|さんじゅうさん}"],
+            ["{四|よん}", "{四|し}", "{四十|よんじゅう}", "{四十四|よんじゅうよん}"],
+            ["{五|ご}", "–", "{五十|ごじゅう}", "{五十五|ごじゅうご}"],
+            ["{六|ろく}", "–", "{六十|ろくじゅう}", "{六十六|ろくじゅうろく}"],
+            ["{七|なな}", "{七|しち}", "{七十|ななじゅう}", "{七十七|ななじゅうなな}"],
+            ["{八|はち}", "–", "{八十|はちじゅう}", "{八十八|はちじゅうはち}"],
+            ["{九|きゅう}", "{九|く}", "{九十|きゅうじゅう}", "{九十九|きゅうじゅうきゅう}"]
+          ]
+        },
+        "examples": [
+          { "text": "{十六|じゅうろく} です。", "translation": "It's 16." },
+          { "text": "{六十|ろくじゅう} です。", "translation": "It's 60." },
+          { "text": "{電話|でんわ} は {2|に} {5|ご} の {0|ぜろ} {7|なな} {4|よん} {9|きゅう} です。", "translation": "The phone number is 25-0749." }
+        ],
+        "tip": "Before 十 you multiply, after 十 you add: 三十五 is 3 × 10 + 5.",
+        "check": { "q": "Which number is 35?", "options": ["五十三", "三十五", "三五十"], "answer": 1, "why": "Three tens first, then five: 三十五. 五十三 is 53." }
+      },
+      "fill": [
+        { "text": "{二|に}__{三|さん} です。", "translation": "It's 23.", "options": ["{三|さん}", "{百|ひゃく}", "{十|じゅう}"], "answer": 2, "why": "23 is two tens and three, so 十 stands in the middle." },
+        {
+          "text": "{一|いち}、{二|に}、{三|さん}、__、{五|ご}。",
+          "translation": "One, two, three, four, five.",
+          "options": ["{四|し}", "{六|ろく}", "{九|きゅう}"],
+          "answer": 0,
+          "why": "四 comes between 三 and 五. When you count up like this, both し and よん are fine."
+        },
+        {
+          "text": "いいえ、{九十|きゅうじゅう} __ ありません。{十九|じゅうきゅう} です。",
+          "translation": "No, it's not 90. It's 19.",
+          "options": ["です", "じゃ", "か"],
+          "answer": 1,
+          "why": "Numbers work like any other noun, so \"it is not\" is じゃありません."
+        }
+      ],
+      "build": [
+        { "en": "Your room is number 47.", "tiles": ["お{部屋|へや}", "は", "{四|よん}", "{十|じゅう}", "{七|なな}", "{番|ばん} です。"] },
+        { "en": "No, it's not number 17.", "tiles": ["いいえ、", "{十|じゅう}", "{七|なな}", "{番|ばん}", "じゃ", "ありません。"] },
+        { "en": "Sakura, is your room number 36?", "tiles": ["さくら さん、", "お{部屋|へや}", "は", "{三十六番|さんじゅうろくばん}", "です か。"] }
+      ],
+      "grow": [
+        { "text": "{三|さん} です。", "translation": "It's 3.", "note": "One of the ten words you know." },
+        { "text": "{十三|じゅうさん} です。", "translation": "It's 13.", "note": "十 in front adds ten." },
+        { "text": "{二十三|にじゅうさん} です。", "translation": "It's 23.", "note": "二 in front of 十 makes it two tens." },
+        { "text": "お{部屋|へや} は {二十三番|にじゅうさんばん} です。", "translation": "Your room is number 23.", "note": "Now you say what the number belongs to, and 番 makes it \"number 23\"." },
+        { "text": "マーク さん、お{部屋|へや} は {二十三番|にじゅうさんばん} です。", "translation": "Mark, your room is number 23.", "note": "And who you are talking to comes first." }
+      ],
+      "mistakes": [
+        { "en": "It's 12.", "wrong": "{二十|にじゅう} です。", "right": "{十二|じゅうに} です。", "why": "The order decides. After 十 the 2 is added: 12. Before 十 it says how many tens there are: 20." },
+        { "en": "It's 40.", "wrong": "{四十|しじゅう} です。", "right": "{四十|よんじゅう} です。", "why": "For tens, use the names よん, なな and きゅう. しじゅう is an old word that you only find in a few set phrases." }
+      ],
+      "dialogue": {
+        "scene": "In the evening, Mark arrives at a karaoke place where friends are waiting in a room.",
+        "lines": [
+          { "who": "Clerk", "text": "こんばん は。お{部屋|へや} は {十一番|じゅういちばん} です。", "translation": "Good evening. Your room is number 11." },
+          { "who": "Mark", "text": "{十七番|じゅうしちばん} です か。", "translation": "Number 17?" },
+          { "who": "Clerk", "text": "いいえ、{十七番|じゅうななばん} じゃ ありません。{十一番|じゅういちばん} です。", "translation": "No, not number 17. It's number 11." },
+          { "who": "Mark", "text": "あ、{十一番|じゅういちばん} です か。すみません。", "translation": "Oh, number 11. Sorry." },
+          { "who": "Clerk", "text": "いいえ。どうぞ。", "translation": "Not at all. Go ahead." },
+          { "who": "Mark", "text": "ありがとう ございます。", "translation": "Thank you." }
+        ],
+        "check": {
+          "q": "Why does Mark get the number wrong?",
+          "options": ["The clerk says it too politely", "いち and しち sound very similar", "Mark can't count to twenty"],
+          "answer": 1,
+          "why": "いち is 1 and しち is 7. To keep them apart, the clerk then says なな for 7."
+        }
+      },
+      "test": [
+        { "q": "How do you say 74?", "options": ["四十七", "七四十", "七十四"], "answer": 2, "why": "Seven tens and four: 七十四. 四十七 is 47." },
+        {
+          "q": "Your phone number has a 7 in it. Which name is the safer choice?",
+          "options": ["なな, because しち is easy to mix up with いち", "しち, because なな is rude", "Either, but only after 5 p.m."],
+          "answer": 0,
+          "why": "On the phone しち can sound like いち, so people say なな."
+        }
+      ],
+      "culture": "Some hotels and hospitals in Japan have no room 4 or 9. し sounds just like the word for death, and く like the word for suffering. That is one more reason why people like to say よん and きゅう."
+    },
+    {
+      "slug": "first-kanji",
+      "title": "Your first kanji: the days of the week",
+      "goal": "Recognise eight kanji and read all seven days of the week.",
+      "description": "Learn your first eight kanji: sun, moon, fire, water, tree, gold, earth and the sign for a weekday. With them you can read every day of the week in Japanese.",
+      "intro": "Hiragana and katakana write sounds. Kanji write meanings, and many of the oldest ones began as small pictures. You learn seven short ones here, plus one long one that means weekday, and together they give you the whole week.",
+      "letters": [
+        { "char": "日", "sound": "nichi, hi, bi", "hint": "Sun, and also day. Once it was a circle with a dot in it. Now it looks like a window with the sun behind it." },
+        { "char": "月", "sound": "getsu, tsuki", "hint": "Moon, and also month. A crescent moon standing upright, with two lines inside." },
+        { "char": "火", "sound": "ka, hi", "hint": "Fire. A flame in the middle with a spark flying off on each side." },
+        { "char": "水", "sound": "sui, mizu", "hint": "Water. A stream runs down the middle and splashes to both sides." },
+        { "char": "木", "sound": "moku, ki", "hint": "Tree, and also wood. A trunk, branches, and roots spreading out at the bottom." },
+        { "char": "金", "sound": "kin, kane", "hint": "Gold, and also money. Imagine a roof with two nuggets of gold hidden under it." },
+        { "char": "土", "sound": "do, tsuchi", "hint": "Earth, soil. A small plant is coming out of the ground." },
+        { "char": "曜", "sound": "you", "hint": "Day of the week. It has 18 strokes, so for now just learn to spot it. On its left side stands 日." }
+      ],
+      "words": ["getsuyoubi", "kayoubi", "suiyoubi", "nichiyoubi", "mokuyoubi", "kinyoubi", "doyoubi", "shuumatsu"],
+      "grammar": {
+        "title": "One kanji, several readings",
+        "body": [
+          "A kanji stands for a meaning, and the sound depends on the word it is in. Most kanji have at least two readings. One is the old Japanese word, the other came from China together with the character.",
+          "Take 水. On its own it is みず, the Japanese word for water. In 水曜日 it is すい, the reading from China. You will often see this pattern: alone the Japanese word, inside a longer word the reading from China. There are many exceptions, so learn whole words, not lists of readings.",
+          "The days are all built the same way: one kanji, then 曜日. In 日曜日, Sunday, you meet 日 twice with two readings. The first one is にち and means sun, the last one is び and means day."
+        ],
+        "pattern": "月 火 水 木 金 土 日 + 曜日 = the days from Monday to Sunday",
+        "table": {
+          "head": ["Kanji on its own", "Meaning", "Day", "In English"],
+          "rows": [
+            ["{月|つき}", "moon", "{月曜日|げつようび}", "Monday"],
+            ["{火|ひ}", "fire", "{火曜日|かようび}", "Tuesday"],
+            ["{水|みず}", "water", "{水曜日|すいようび}", "Wednesday"],
+            ["{木|き}", "tree", "{木曜日|もくようび}", "Thursday"],
+            ["{金|きん}", "gold", "{金曜日|きんようび}", "Friday"],
+            ["{土|つち}", "earth", "{土曜日|どようび}", "Saturday"],
+            ["{日|ひ}", "sun, day", "{日曜日|にちようび}", "Sunday"]
+          ]
+        },
+        "examples": [
+          { "text": "{水曜日|すいようび}", "translation": "Wednesday" },
+          { "text": "{日曜日|にちようび}", "translation": "Sunday" },
+          { "text": "{日本|にほん}", "translation": "Japan (literally \"origin of the sun\")" }
+        ],
+        "tip": "English helps at both ends: Sunday is the sun's day and Monday is the moon's day in Japanese too. For Friday, think of payday: 金 is money.",
+        "check": { "q": "Which day has the tree in it?", "options": ["火曜日", "木曜日", "水曜日"], "answer": 1, "why": "木 is a tree with branches and roots, so 木曜日 is Thursday. 火 is fire and 水 is water." }
+      },
+      "build": [
+        { "en": "Monday (getsu-you-bi)", "tiles": ["月", "曜", "日"], "spell": true },
+        { "en": "Thursday (moku-you-bi)", "tiles": ["木", "曜", "日"], "spell": true },
+        { "en": "Saturday (do-you-bi)", "tiles": ["土", "曜", "日"], "spell": true }
+      ],
+      "test": [
+        { "q": "水 alone is read みず. How is it read in 水曜日?", "options": ["みず, as always", "か", "もく", "すい"], "answer": 3, "why": "Inside a longer word you often need the reading from China. For 水 that is すい." },
+        {
+          "q": "Why is 日 in 日曜日 twice?",
+          "options": ["It makes the word more polite", "It means two days, so the weekend", "Once it means sun and once day"],
+          "answer": 2,
+          "why": "The first 日 is the sun, like Sun in Sunday. The last one is day, and it ends all seven names."
+        }
+      ],
+      "culture": "Tuesday to Saturday are named after planets, and the planets carry the same kanji. Mars is 火星, the fire star, and Mercury is 水星, the water star. On calendars and shop signs you often see only the first kanji: 月 火 水 木 金 土 日."
+    },
+    {
+      "slug": "numbers-and-shopping",
+      "title": "Numbers and shopping in Japanese",
+      "goal": "Ask for a price, understand it and buy something.",
+      "description": "Order a coffee in Japanese: ask how much it is, understand prices in yen, say how many you want and ask for it politely with をください.",
+      "intro": "You can count to 99, but in Japan that doesn't buy you much. For prices you need 百, which is 100. Put a number before it for more: 二百 is 200, 五百 is 500. Then add one polite word for \"please give me\", and you are ready to order a coffee.",
+      "sentence": {
+        "text": "コーヒー を {二|ふた}つ ください。",
+        "translation": "Two coffees, please.",
+        "parts": [
+          { "t": "コーヒー", "means": "coffee" },
+          { "t": "を", "means": "marks what you want", "note": "It comes right after the thing and is said o.", "grammar": true },
+          { "t": "{二|ふた}つ", "means": "two", "note": "A counting word for things. It is not the plain number 二." },
+          { "t": "ください", "means": "please give me", "note": "It closes the sentence, so there is no です.", "grammar": true }
+        ]
+      },
+      "words": ["koohii", "mizu", "futatsu", "hitotsu", "ikura-desu-ka", "hyaku", "en", "sumimasen"],
+      "grammar": {
+        "title": "〜をください: please give me",
+        "body": [
+          "To ask for something in a shop or café, say the thing, then をください. お水をください means \"Water, please\". を marks the thing you want and is said o. You can also point and say これをください, \"This one, please\".",
+          "To say how many, put 一つ (one) or 二つ (two) after を: コーヒーを二つください. These counting words work for most things.",
+          "English puts the number first: \"two coffees\". In Japanese, the thing comes first and the number follows it.",
+          "The answer to いくらですか is a number with 円. Three of the hundreds change their sound: 三百, 六百 and 八百. You see them all in the table."
+        ],
+        "pattern": "thing + を (+ how many) + ください",
+        "table": {
+          "head": ["100 to 300", "400 to 600", "700 to 900"],
+          "rows": [["{百円|ひゃくえん}", "{四百円|よんひゃくえん}", "{七百円|ななひゃくえん}"], ["{二百円|にひゃくえん}", "{五百円|ごひゃくえん}", "{八百円|はっぴゃくえん}"], ["{三百円|さんびゃくえん}", "{六百円|ろっぴゃくえん}", "{九百円|きゅうひゃくえん}"]]
+        },
+        "examples": [
+          { "text": "お{水|みず} を ください。", "translation": "Water, please." },
+          { "text": "コーヒー を {二|ふた}つ ください。", "translation": "Two coffees, please." },
+          { "text": "これ を {一|ひと}つ ください。", "translation": "One of these, please." }
+        ],
+        "tip": "The お in お水 is a polite extra. People usually say お水 when they order water.",
+        "check": { "q": "Which word is missing? これ＿ください。", "options": ["は", "を", "か"], "answer": 1, "why": "を marks the thing you ask for: これをください." }
+      },
+      "fill": [
+        { "text": "コーヒー を __ ください。", "translation": "One coffee, please.", "options": ["{二|ふた}つ", "{円|えん}", "{一|ひと}つ"], "answer": 2, "why": "一つ is one thing. It stands between を and ください." },
+        { "text": "これ は __ です か。", "translation": "How much is this?", "options": ["いくら", "{何|なん}", "{百|ひゃく}"], "answer": 0, "why": "いくら asks for the price. 何 would ask what the thing is." },
+        { "text": "お{菓子|かし} __ {二|ふた}つ ください。", "translation": "Two sweets, please.", "options": ["です", "を", "か"], "answer": 1, "why": "The thing you want takes を, then comes how many." }
+      ],
+      "build": [
+        { "en": "Two waters, please.", "tiles": ["お{水|みず}", "を", "{二|ふた}つ", "ください。"] },
+        { "en": "Excuse me. How much is this?", "tiles": ["すみません。", "これ", "は", "いくら", "です か。"] },
+        { "en": "Excuse me. One of those, please.", "tiles": ["すみません。", "それ", "を", "{一|ひと}つ ください。"] }
+      ],
+      "grow": [
+        { "text": "コーヒー を ください。", "translation": "A coffee, please.", "note": "The thing, を, and the request." },
+        { "text": "コーヒー を {二|ふた}つ ください。", "translation": "Two coffees, please.", "note": "How many goes after を." },
+        { "text": "すみません。コーヒー を {二|ふた}つ ください。", "translation": "Excuse me. Two coffees, please.", "note": "すみません gets the attention of the staff." },
+        { "text": "すみません。コーヒー を {二|ふた}つ ください。いくら です か。", "translation": "Excuse me. Two coffees, please. How much is it?", "note": "The thing is clear by now, so いくらですか is enough." }
+      ],
+      "mistakes": [
+        { "en": "Two coffees, please.", "wrong": "{二|に} コーヒー を ください。", "right": "コーヒー を {二|ふた}つ ください。", "why": "The plain number 二 can't count things on its own. Use 二つ, and put it after the thing." },
+        { "en": "Water, please.", "wrong": "お{水|みず} です ください。", "right": "お{水|みず} を ください。", "why": "です says what something is. To ask for something, use を." }
+      ],
+      "dialogue": {
+        "scene": "A customer orders at a small coffee stand.",
+        "lines": [
+          { "who": "Customer", "text": "すみません。コーヒー は いくら です か。", "translation": "Excuse me. How much is a coffee?" },
+          { "who": "Clerk", "text": "{二百円|にひゃくえん} です。", "translation": "It's 200 yen." },
+          { "who": "Customer", "text": "じゃあ、コーヒー を {二|ふた}つ ください。", "translation": "Then two coffees, please." },
+          { "who": "Clerk", "text": "はい、{四百円|よんひゃくえん} です。", "translation": "Sure, that's 400 yen." },
+          { "who": "Customer", "text": "はい、どうぞ。", "translation": "Here you are." },
+          { "who": "Clerk", "text": "ありがとう ございます。", "translation": "Thank you." }
+        ],
+        "check": {
+          "q": "Why does the clerk say 四百円?",
+          "options": ["One coffee costs 400 yen", "The customer gave 400 yen by mistake", "The customer ordered two coffees"],
+          "answer": 2,
+          "why": "One coffee is 二百円, 200 yen. Two coffees, 二つ, make 四百円, 400 yen."
+        }
+      },
+      "test": [
+        {
+          "q": "You have seen the price and decided to buy the thing in your hand. What do you say?",
+          "options": ["これをください", "これはいくらですか", "これは何ですか", "これじゃありません"],
+          "answer": 0,
+          "why": "をください asks for the thing. いくらですか only asks about the price."
+        },
+        { "q": "Which sentence orders one coffee?", "options": ["コーヒーは一つですか", "一つはコーヒーです", "コーヒーを一つください"], "answer": 2, "why": "The thing with を comes first, then the number, then ください." }
+      ],
+      "culture": "Many shops in Japan have a small tray at the checkout. Put your money there instead of in the clerk's hand. Price tags often show two prices, and the one marked 税込 includes tax."
+    },
+    {
+      "slug": "here-and-there",
+      "title": "Here, there, over there",
+      "goal": "Ask where a place is and understand the answer.",
+      "description": "Ask where the restroom, the entrance or the reception desk is in Japanese, and point to people and places with ここ, そこ, あそこ and この, その, あの.",
+      "intro": "You need the restroom, and you need it now. In this lesson you ask where a place is and understand the answer: here, there or over there. The words follow the pattern of これ, それ and あれ, so you know half of them already.",
+      "sentence": {
+        "text": "すみません、お{手洗|てあら}い は どこ です か。",
+        "translation": "Excuse me, where is the restroom?",
+        "parts": [
+          { "t": "すみません", "means": "excuse me", "note": "The polite way to stop somebody." },
+          { "t": "お{手洗|てあら}い", "means": "restroom", "note": "A polite word. It really means \"hand washing\"." },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "どこ", "means": "where", "note": "It stands where the answer will stand.", "grammar": true },
+          { "t": "です", "means": "is" },
+          { "t": "か", "means": "makes it a question" }
+        ]
+      },
+      "words": ["koko", "soko", "asoko", "otearai", "uketsuke", "iriguchi", "shokudou", "kyoushitsu"],
+      "grammar": {
+        "title": "ここ for a place, この before a noun",
+        "body": [
+          "You know これ, それ and あれ for things. For places, say ここ, そこ and あそこ. ここ is here, where I am. そこ is there, where you are. あそこ is over there, away from both of us.",
+          "To ask for a place, use どこ, \"where\": お手洗いはどこですか. The answer goes in the same spot: お手洗いはあそこです.",
+          "To say \"this umbrella\" or \"that person\", you need a third set: この, その and あの. They always need a noun after them: この傘, あの人. これ stands alone, この never does."
+        ],
+        "pattern": "place + は どこですか。 · この / その / あの + noun",
+        "table": {
+          "head": ["", "A thing", "A place", "Before a noun"],
+          "rows": [["near me", "これ", "ここ", "この {本|ほん}"], ["near you", "それ", "そこ", "その {本|ほん}"], ["away from both of us", "あれ", "あそこ", "あの {本|ほん}"], ["which? where?", "どれ", "どこ", "どの {本|ほん}"]]
+        },
+        "examples": [
+          { "text": "{受付|うけつけ} は どこ です か。", "translation": "Where is the reception desk?" },
+          { "text": "{入口|いりぐち} は ここ です。", "translation": "The entrance is here." },
+          { "text": "あの {人|ひと} は {先生|せんせい} です。", "translation": "That person over there is a teacher." }
+        ],
+        "tip": "The first sound tells you the distance: ko is near me, so is near you, a is far from us, and do asks.",
+        "check": { "q": "How do you say \"this umbrella\"?", "options": ["これ傘", "ここ傘", "この傘"], "answer": 2, "why": "Right before a noun you need この. これ and ここ stand alone." }
+      },
+      "fill": [
+        { "text": "すみません、{食堂|しょくどう} は __ です か。", "translation": "Excuse me, where is the cafeteria?", "options": ["どこ", "この", "{何|なん}"], "answer": 0, "why": "どこ asks for a place. 何 asks what something is." },
+        { "text": "__ {人|ひと} は {医者|いしゃ} です か。", "translation": "Is that person over there a doctor?", "options": ["あれ", "あの", "あそこ"], "answer": 1, "why": "Before a noun it has to be あの. あれ and あそこ stand on their own." },
+        { "text": "{受付|うけつけ} は __ です。", "translation": "The reception desk is right here.", "options": ["この", "これ", "ここ"], "answer": 2, "why": "You are talking about a place near you, so it is ここ." }
+      ],
+      "build": [
+        { "en": "Excuse me, where is the entrance?", "tiles": ["すみません、", "{入口|いりぐち}", "は", "どこ", "です か。"] },
+        { "en": "No, the classroom isn't here.", "tiles": ["いいえ、", "{教室|きょうしつ} は", "ここ", "じゃ", "ありません。"] },
+        { "en": "That person over there is a teacher too.", "tiles": ["あの", "{人|ひと}", "も", "{先生|せんせい}", "です。"] }
+      ],
+      "grow": [
+        { "text": "どこ です か。", "translation": "Where is it?", "note": "Enough when it is clear what you are looking for." },
+        { "text": "お{手洗|てあら}い は どこ です か。", "translation": "Where is the restroom?", "note": "Name the place first, with は." },
+        { "text": "すみません、お{手洗|てあら}い は どこ です か。", "translation": "Excuse me, where is the restroom?", "note": "すみません makes it a polite question to a stranger." },
+        { "text": "すみません、お{手洗|てあら}い は どこ です か。あそこ です か。", "translation": "Excuse me, where is the restroom? Is it over there?", "note": "Add your own guess, and people can simply say はい or いいえ." }
+      ],
+      "mistakes": [
+        {
+          "en": "This umbrella is 500 yen.",
+          "wrong": "これ {傘|かさ} は {五百円|ごひゃくえん} です。",
+          "right": "この {傘|かさ} は {五百円|ごひゃくえん} です。",
+          "why": "English uses \"this\" for both. In Japanese, これ stands alone and この goes before a noun."
+        },
+        { "en": "Where is the station?", "wrong": "どこ は {駅|えき} です か。", "right": "{駅|えき} は どこ です か。", "why": "English starts with \"where\". Japanese starts with the place, and どこ waits where the answer will be." }
+      ],
+      "dialogue": {
+        "scene": "First day at a language school. Minji walks up to a desk where Tanaka is sitting.",
+        "lines": [
+          { "who": "Minji", "text": "すみません、{受付|うけつけ} は どこ です か。", "translation": "Excuse me, where is the reception desk?" },
+          { "who": "Tanaka", "text": "{受付|うけつけ} は ここ です。", "translation": "This is the reception desk." },
+          { "who": "Minji", "text": "あ、すみません。{教室|きょうしつ} は どこ です か。あそこ です か。", "translation": "Oh, sorry. Where is the classroom? Is it over there?" },
+          { "who": "Tanaka", "text": "いいえ、あそこ は {食堂|しょくどう} です。{教室|きょうしつ} は そこ です。", "translation": "No, that's the cafeteria. The classroom is right there, next to you." },
+          { "who": "Minji", "text": "この {教室|きょうしつ} です か。", "translation": "This classroom?" },
+          { "who": "Tanaka", "text": "はい、そう です。あの {人|ひと} は {先生|せんせい} です。", "translation": "Yes, that's right. That person over there is a teacher." },
+          { "who": "Minji", "text": "ありがとう ございます。", "translation": "Thank you." }
+        ],
+        "check": {
+          "q": "Tanaka says そこ for the classroom. What does that tell you?",
+          "options": ["It is next to the cafeteria", "It is close to Minji", "It is behind Tanaka's desk"],
+          "answer": 1,
+          "why": "そこ is a place near the person you are talking to. That is why Minji then says この教室."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks you for the station. It is far from both of you, and you point at it. What do you say?",
+          "options": ["ここです", "そこです", "どこです", "あそこです"],
+          "answer": 3,
+          "why": "A place away from both of you is あそこ. そこ would be close to the other person."
+        },
+        { "q": "Your friend is holding a book. How do you say \"that book\"?", "options": ["その本", "それ本", "そこ本"], "answer": 0, "why": "It is near your friend, so it starts with so, and before a noun that is その." }
+      ],
+      "culture": "Big Japanese stations can have dozens of exits, each with a name or a number. When people meet at a station, they agree on the exit first. 入口 is the way in and 出口 the way out, and both end in 口, \"mouth\"."
+    },
+    {
+      "slug": "family-and-friends",
+      "title": "Talk about family and friends in Japanese",
+      "goal": "Show a photo and say who the people in it are.",
+      "description": "Use の to say my friend, my mother's name or a family photo in Japanese, and learn why your own father and someone else's father are different words.",
+      "intro": "Japanese has two sets of family words. For your own family you say 母 (mother) and 父 (father). For someone else's you say お母さん and お父さん, with a respectful さん. In this lesson you learn the words for your own family and link them with の.",
+      "sentence": {
+        "text": "{父|ちち} の {友達|ともだち} は {医者|いしゃ} です。",
+        "translation": "My father's friend is a doctor.",
+        "parts": [
+          { "t": "{父|ちち}", "means": "(my) father", "note": "Only for your own father. It has \"my\" built in." },
+          { "t": "の", "means": "links two nouns, like 's", "note": "The first word tells you whose friend it is.", "grammar": true },
+          { "t": "{友達|ともだち}", "means": "friend", "note": "The main word. The sentence is about the friend." },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{医者|いしゃ}", "means": "doctor" },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["tomodachi", "chichi", "haha", "shashin", "kazoku", "ane", "otouto"],
+      "grammar": {
+        "title": "の links two nouns, like 's",
+        "body": [
+          "の joins two words, and the first one tells you more about the second. It often means \"whose\", like 's in English: 母の写真, \"my mother's photo\". With 私 it gives \"my\": 私の友達, \"my friend\".",
+          "It also covers many uses of \"of\": 家族の写真 is \"a photo of the family\". The main thing always comes last. 家族の写真 is a kind of photo, not a kind of family.",
+          "Because English \"of\" works the other way round, English speakers often reverse the order. 友達の先生 is a friend's teacher, but 先生の友達 is the teacher's friend."
+        ],
+        "pattern": "A の B = A's B, the B of A",
+        "table": {
+          "head": ["", "My own", "Someone else's", "With の"],
+          "rows": [
+            ["mother", "{母|はは}", "お{母|かあ}さん", "{母|はは} の {名前|なまえ}"],
+            ["father", "{父|ちち}", "お{父|とう}さん", "{父|ちち} の {仕事|しごと}"],
+            ["older sister", "{姉|あね}", "お{姉|ねえ}さん", "{姉|あね} の {友達|ともだち}"],
+            ["younger brother", "{弟|おとうと}", "{弟|おとうと}さん", "{弟|おとうと} の {本|ほん}"],
+            ["family", "{家族|かぞく}", "ご{家族|かぞく}", "{家族|かぞく} の {写真|しゃしん}"]
+          ]
+        },
+        "examples": [
+          { "text": "{私|わたし} の {友達|ともだち} です。", "translation": "This is my friend." },
+          { "text": "{母|はは} の {名前|なまえ} は {由美|ゆみ} です。", "translation": "My mother's name is Yumi." },
+          { "text": "これ は {家族|かぞく} の {写真|しゃしん} です。", "translation": "This is a photo of my family." }
+        ],
+        "tip": "Read の as 's and the order is the same as in English: 母の名前, mother's name.",
+        "check": { "q": "How do you say \"my friend's name\"?", "options": ["友達の名前", "名前の友達", "友達は名前"], "answer": 0, "why": "The owner comes first, then の, then the thing: 友達の名前." }
+      },
+      "fill": [
+        { "text": "{私|わたし} __ {弟|おとうと} は {学生|がくせい} です。", "translation": "My younger brother is a student.", "options": ["は", "の", "です"], "answer": 1, "why": "私の is \"my\". There is already a は after 弟." },
+        {
+          "text": "{姉|あね} の __ は さくら です。",
+          "translation": "My older sister's name is Sakura.",
+          "options": ["{名前|なまえ}", "{写真|しゃしん}", "{家族|かぞく}"],
+          "answer": 0,
+          "why": "The thing that belongs to the sister comes after の. Here it is the name."
+        },
+        {
+          "text": "{直樹|なおき} さん、__ は {先生|せんせい} です か。",
+          "translation": "Naoki, is your mother a teacher?",
+          "options": ["{母|はは}", "{私|わたし} の {母|はは}", "お{母|かあ}さん"],
+          "answer": 2,
+          "why": "You are talking about someone else's mother, so it is お母さん. 母 is your own."
+        }
+      ],
+      "build": [
+        { "en": "This is a photo of my family.", "tiles": ["これ は", "{私|わたし}", "の", "{家族|かぞく}", "の", "{写真|しゃしん} です。"] },
+        { "en": "My younger brother's friend is a student.", "tiles": ["{弟|おとうと}", "の", "{友達|ともだち}", "は", "{学生|がくせい} です。"] },
+        { "en": "Is this your older sister's umbrella?", "tiles": ["これ", "は", "お{姉|ねえ}さん", "の", "{傘|かさ}", "です か。"] }
+      ],
+      "grow": [
+        { "text": "{友達|ともだち} です。", "translation": "It's a friend.", "note": "Start with the main word." },
+        { "text": "{姉|あね} の {友達|ともだち} です。", "translation": "It's my older sister's friend.", "note": "Whose friend? That goes in front, with の." },
+        { "text": "この {人|ひと} は {姉|あね} の {友達|ともだち} です。", "translation": "This person is my older sister's friend.", "note": "この人は says who you are pointing at." },
+        { "text": "この {人|ひと} は {姉|あね} の {友達|ともだち} の アンナ さん です。", "translation": "This is my older sister's friend Anna.", "note": "の can also add a name: the friend, namely Anna." }
+      ],
+      "mistakes": [
+        { "en": "This is my father's photo.", "wrong": "これ は {写真|しゃしん} の {父|ちち} です。", "right": "これ は {父|ちち} の {写真|しゃしん} です。", "why": "The main thing comes last. You are showing a photo, so 写真 goes to the end." },
+        {
+          "en": "My mother is a doctor. (To a colleague.)",
+          "wrong": "お{母|かあ}さん は {医者|いしゃ} です。",
+          "right": "{母|はは} は {医者|いしゃ} です。",
+          "why": "To other people, call your own mother 母. お母さん sounds like someone else's mother, or like a child talking. At home, calling your own mother お母さん is normal."
+        }
+      ],
+      "dialogue": {
+        "scene": "Naoki sees a photo on Sakura's desk.",
+        "lines": [
+          { "who": "Naoki", "text": "これ は ご{家族|かぞく} の {写真|しゃしん} です か。", "translation": "Is this a photo of your family?" },
+          { "who": "Sakura", "text": "はい、{私|わたし} の {家族|かぞく} です。これ は {父|ちち} です。", "translation": "Yes, it's my family. This is my father." },
+          { "who": "Naoki", "text": "お{父|とう}さん は {会社員|かいしゃいん} です か。", "translation": "Is your father an office worker?" },
+          { "who": "Sakura", "text": "いいえ、{父|ちち} は {先生|せんせい} です。", "translation": "No, my father is a teacher." },
+          { "who": "Naoki", "text": "これ は お{姉|ねえ}さん です か。", "translation": "Is this your older sister?" },
+          { "who": "Sakura", "text": "いいえ、{姉|あね} の {友達|ともだち} です。", "translation": "No, that's my older sister's friend." }
+        ],
+        "check": {
+          "q": "Naoki says お父さん, but Sakura says 父. Why?",
+          "options": ["They mean two different men", "It is Sakura's own father", "父 is the more polite word"],
+          "answer": 1,
+          "why": "You use 父 for your own father when you talk to others. For someone else's father you say お父さん."
+        }
+      },
+      "story": {
+        "title": "Who is that in the photo?",
+        "lines": [
+          { "text": "これ は {私|わたし} の {家族|かぞく} の {写真|しゃしん} です。", "translation": "This is a photo of my family." },
+          { "text": "この {人|ひと} は {父|ちち} です。{会社員|かいしゃいん} です。", "translation": "This is my father, an office worker." },
+          { "text": "{父|ちち} の {隣|となり} は {母|はは} です。{英語|えいご} の {先生|せんせい} です。", "translation": "Next to my father is my mother, an English teacher." },
+          { "text": "これ は {姉|あね} です。{姉|あね} は {医者|いしゃ} です。", "translation": "This is my older sister. My sister is a doctor." },
+          { "text": "この {人|ひと} も ご{家族|かぞく} です か。", "translation": "\"Is this person in your family too?\"" },
+          { "text": "いいえ、{違|ちが}います。{弟|おとうと} の {友達|ともだち} の マーク さん です。", "translation": "No. That's Mark, my younger brother's friend." },
+          { "text": "これ は {日曜日|にちようび} の {写真|しゃしん} です。この {人|ひと} も マーク さん です。", "translation": "This is a photo from Sunday. This person is Mark too." },
+          { "text": "その {写真|しゃしん} も、あの {写真|しゃしん} も、マーク さん です。", "translation": "That photo near you and that one over there: Mark again." }
+        ],
+        "check": {
+          "q": "Who is Mark?",
+          "options": ["The younger brother in the family", "A friend of the older sister", "A friend of the younger brother"],
+          "answer": 2,
+          "why": "弟の友達のマークさん: the friend of the younger brother, called Mark."
+        }
+      },
+      "test": [
+        {
+          "q": "姉の友達は先生です。 Who is the teacher?",
+          "options": ["My older sister", "My friend", "My friend's older sister", "My older sister's friend"],
+          "answer": 3,
+          "why": "The main word comes last: 姉の友達 is a friend, namely my older sister's."
+        },
+        { "q": "Which one means \"my older sister's photo\"?", "options": ["写真の姉", "姉は写真", "姉の写真"], "answer": 2, "why": "Owner + の + thing. 写真の姉 would be \"the older sister in the photo\"." }
+      ],
+      "culture": "Japanese words for brothers and sisters show age. 姉 is an older sister and 妹 (imouto) is a younger one. 兄 (ani) is an older brother and 弟 is a younger one."
+    }
+  ]
+}

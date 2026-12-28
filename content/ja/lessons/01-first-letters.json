@@ -1,0 +1,289 @@
+{
+  "slug": "first-letters",
+  "title": "Read hiragana: the first letters",
+  "goal": "Read and say your first Japanese words.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "hiragana-a-ka",
+      "title": "First letters: あ to こ",
+      "goal": "Read the five vowels and the k-row, and your first eight words.",
+      "description": "Start reading Japanese today: learn the first ten hiragana, あ to こ, with audio and memory pictures, and read eight real words. For total beginners.",
+      "intro": "Japanese is written with three sets of signs, and hiragana is the one to start with. You can write any Japanese word with it. There are 46 basic letters, and you learn about ten at a time. The first ten already give you a house, a face and a voice.",
+      "letters": [
+        { "char": "あ", "sound": "a", "hint": "Like \"a\" in \"father\", but short. Look for the capital A hiding in the crossed lines, with a big loop around it." },
+        { "char": "い", "sound": "i", "hint": "Like \"ee\" in \"see\", but short. Two strokes side by side, like two eels standing up." },
+        { "char": "う", "sound": "u", "hint": "Like \"oo\" in \"moon\", but short and with relaxed lips. A bent back with a bag on top: \"Ooh, heavy!\"" },
+        { "char": "え", "sound": "e", "hint": "Like \"e\" in \"bed\". A runner with a small head and long legs, out for exercise." },
+        { "char": "お", "sound": "o", "hint": "Like \"o\" in \"or\", but short. It has a dot at the top right, like a golf ball flying off: \"Oh no!\"" },
+        { "char": "か", "sound": "ka", "hint": "Like \"ca\" in \"car\", but short. A knife comes down and a small piece flies off to the right: cut!" },
+        { "char": "き", "sound": "ki", "hint": "Like \"key\", but short. It even looks like a key with two teeth. In print the curve at the bottom is often joined to the rest." },
+        { "char": "く", "sound": "ku", "hint": "Like \"coo\" in \"cool\", but short. The open beak of a cuckoo." },
+        { "char": "け", "sound": "ke", "hint": "Like \"ke\" in \"kettle\". A letter K that came apart: a long line on the left, the rest on the right." },
+        { "char": "こ", "sound": "ko", "hint": "Like \"co\" in \"core\", but short. Two koi fish, one swimming above the other." }
+      ],
+      "sounds": ["あ", "い", "う", "え", "お", "か", "き", "く", "け", "こ", "いえ", "あお", "かお", "こえ"],
+      "words": ["ie", "ao", "kao", "koe", "aki", "aka", "ike", "e"],
+      "grammar": {
+        "title": "One letter, one beat",
+        "body": [
+          "A hiragana letter is a whole sound, not half of one. か is a k and an a together, and you can't take them apart. Every letter gets one beat, and all beats are equally long: いえ, \"house\", is two beats, i-e.",
+          "The five vowels never change. In English the a in \"cat\", \"cake\" and \"car\" is three different sounds. In Japanese あ is the same in every word.",
+          "The vowels always come in the same order: a, i, u, e, o. The next five letters are these vowels again with a k in front. Every row you will learn works like this."
+        ],
+        "pattern": "い + え = いえ, two letters and two beats",
+        "table": {
+          "head": ["Vowel", "On its own", "With k"],
+          "rows": [["a", "あ", "か"], ["i", "い", "き"], ["u", "う", "く"], ["e", "え", "け"], ["o", "お", "こ"]]
+        },
+        "examples": [
+          { "text": "かお", "translation": "face" },
+          { "text": "こえ", "translation": "voice" },
+          { "text": "いいえ", "translation": "no" }
+        ],
+        "tip": "Clap once for each letter. If one clap takes longer than the others, say the word again.",
+        "check": { "q": "Which word is \"a-ki\", fall?", "options": ["あか", "あき", "いけ"], "answer": 1, "why": "The second letter has to be き, the key with two teeth. あか is the color red, いけ is a pond." }
+      },
+      "build": [
+        { "en": "red, as in \"a red car\" (a-ka-i)", "tiles": ["あ", "か", "い"], "spell": true },
+        { "en": "blue, as in \"a blue car\" (a-o-i)", "tiles": ["あ", "お", "い"], "spell": true },
+        { "en": "no (i-i-e)", "tiles": ["い", "い", "え"], "spell": true }
+      ],
+      "test": [
+        { "q": "How do you read こえ?", "options": ["ke-o", "ko-i", "ko-e", "ku-e"], "answer": 2, "why": "Read letter by letter: first こ, then え. Together they mean \"voice\"." },
+        {
+          "q": "What happens to the e at the end of こえ?",
+          "options": ["You say it, like the e in \"bed\"", "It is silent, like the e in \"shoe\"", "It sounds like the ee in \"see\""],
+          "answer": 0,
+          "why": "No vowel is ever silent just because it comes last. Each letter has its beat, so え is said in full."
+        }
+      ],
+      "culture": "Hiragana grew out of Chinese characters that people wrote faster and faster, until only a few curves were left. About a thousand years ago the women at court wrote mostly in hiragana. One of them wrote The Tale of Genji, often called the first novel in the world."
+    },
+    {
+      "slug": "hiragana-sa-ta",
+      "title": "The next ten: さ to と",
+      "goal": "Read the s-row and the t-row, with the three letters that break the pattern.",
+      "description": "Learn the hiragana さ to と with audio, see why Japanese says shi, chi and tsu, and read everyday words like desk, chair, shoes and salt.",
+      "intro": "Ten more letters, two more rows. Seven of them do exactly what you expect. The other three, し, ち and つ, have a sound of their own, and you will hear them all day long in Japan. By the end you can read what is in your room: desk, chair, shoes.",
+      "letters": [
+        { "char": "さ", "sound": "sa", "hint": "Like \"sa\" in \"salsa\". It is き with one bar less." },
+        { "char": "し", "sound": "shi", "hint": "Like \"she\", but short. Long hair that falls down and curls up at the end: she has long hair." },
+        { "char": "す", "sound": "su", "hint": "Like \"soo\" in \"soon\", but short. A straw with a loop in it, for your soup." },
+        { "char": "せ", "sound": "se", "hint": "Like \"se\" in \"set\". A small chair pushed up to a table: the table is set." },
+        { "char": "そ", "sound": "so", "hint": "Like \"so\" in \"sort\", but short. One zigzag line, like the thread when you sew." },
+        { "char": "た", "sound": "ta", "hint": "Like \"ta\" in \"taco\". You can see a small t on the left and a こ on the right." },
+        { "char": "ち", "sound": "chi", "hint": "Like \"chee\" in \"cheek\", but short. A number 5 with a round cheek." },
+        { "char": "つ", "sound": "tsu", "hint": "Like the end of \"cats\" with a short \"oo\" after it. One big wave: a tsunami." },
+        { "char": "て", "sound": "te", "hint": "Like \"te\" in \"ten\". A capital T with a leg that bends to the left and back." },
+        { "char": "と", "sound": "to", "hint": "Like \"to\" in \"tore\", but short. A tow hook with a short piece of rope on top." }
+      ],
+      "sounds": ["さ", "し", "す", "せ", "そ", "た", "ち", "つ", "て", "と", "くつ", "くち", "すし", "そと"],
+      "words": ["tsukue", "kutsu", "kuchi", "ashi", "isu", "shio", "soto", "uta"],
+      "grammar": {
+        "title": "Shi, chi, tsu, and a whispered u",
+        "body": [
+          "Most letters follow their row: さ, す, せ and そ all start with a plain s. Three letters go their own way: し is shi, ち is chi and つ is tsu. Japanese words have no plain \"si\", \"ti\" or \"tu\".",
+          "つ needs a little practice, because in English only borrowed words such as \"tsunami\" start like that, and many people drop the t. Say \"cats\", stay on the ts, and add a short u. くつ, \"shoes\", ends in it.",
+          "Sometimes the u or i is only whispered. すき, which means \"like\", sounds almost like \"ski\". It happens between quiet sounds such as s, k, t and ch, so you will also hear it in つくえ and くち. The letter still keeps its beat."
+        ],
+        "pattern": "s-row: sa, shi, su, se, so · t-row: ta, chi, tsu, te, to",
+        "table": {
+          "head": ["Vowel", "s-row", "t-row"],
+          "rows": [["a", "さ sa", "た ta"], ["i", "し shi", "ち chi"], ["u", "す su", "つ tsu"], ["e", "せ se", "て te"], ["o", "そ so", "と to"]]
+        },
+        "examples": [
+          { "text": "すし", "translation": "sushi" },
+          { "text": "くつ", "translation": "shoes" },
+          { "text": "つくえ", "translation": "desk" }
+        ],
+        "tip": "Picture the wave and say \"tsunami\" with a clear t at the start. That is つ.",
+        "check": { "q": "Which word is \"ku-chi\", mouth?", "options": ["くつ", "うち", "くち"], "answer": 2, "why": "く comes first, then ち, the 5 with a round cheek. くつ ends in the wave and means \"shoes\"." }
+      },
+      "build": [
+        { "en": "desk (tsu-ku-e)", "tiles": ["つ", "く", "え"], "spell": true },
+        { "en": "tomorrow (a-shi-ta)", "tiles": ["あ", "し", "た"], "spell": true },
+        { "en": "subway (chi-ka-te-tsu)", "tiles": ["ち", "か", "て", "つ"], "spell": true }
+      ],
+      "test": [
+        { "q": "How is つ said?", "options": ["su", "tsu", "tu", "chu"], "answer": 1, "why": "It starts like the end of \"cats\". There is no plain \"tu\" in Japanese words." },
+        {
+          "q": "Someone says すき and you hear \"ski\". Why?",
+          "options": ["The u is only whispered", "They are talking about winter sports", "す is silent before every letter"],
+          "answer": 0,
+          "why": "Between quiet sounds like s and k the u is hardly voiced. Its beat is still there."
+        }
+      ],
+      "culture": "Sumo wrestlers throw しお into the ring before a fight. Salt is thought to make a place pure. For the same reason some restaurants put a small, neat pile of it beside the door."
+    },
+    {
+      "slug": "hiragana-na-ha",
+      "title": "Ten more: な to ほ",
+      "goal": "Read the n-row and the h-row, and tell letters apart that look alike.",
+      "description": "Learn the hiragana な to ほ with audio, tell look-alikes such as は and ほ or ぬ and ね apart, and read Japanese words like flower, fish and star.",
+      "intro": "After this lesson you know 30 letters. The sounds are easy this time, with one exception: ふ is not quite an English f. The shapes need more care, because a few of these letters look like twins. You will learn the one detail to look for in each pair.",
+      "letters": [
+        { "char": "な", "sound": "na", "hint": "Like \"na\" in \"nacho\". A cross, a dot and a loop at the bottom: a sailor's knot with loose ends." },
+        { "char": "に", "sound": "ni", "hint": "Like \"nee\" in \"need\", but short. A needle on the left, two bits of thread on the right." },
+        { "char": "ぬ", "sound": "nu", "hint": "Like \"noo\" in \"noodle\", but short. Two noodles that cross each other, with a small loop at the end." },
+        { "char": "ね", "sound": "ne", "hint": "Like \"ne\" in \"net\". A pole on the left and a net with a loop at the end." },
+        { "char": "の", "sound": "no", "hint": "Like \"no\" in \"north\", but short. One round stroke, like a \"no entry\" sign." },
+        { "char": "は", "sound": "ha", "hint": "Like \"ha\" in \"haha\". A letter H whose right leg ends in a loop." },
+        { "char": "ひ", "sound": "hi", "hint": "Like \"hee\" in \"heel\", but short and with plenty of breath. A wide smile: \"hee hee\"." },
+        { "char": "ふ", "sound": "fu", "hint": "Between \"foo\" and \"hoo\". Blow through your lips as if to cool soup. The shape is Mount Fuji with its slopes." },
+        { "char": "へ", "sound": "he", "hint": "Like \"he\" in \"help\". A low hill with one long slope." },
+        { "char": "ほ", "sound": "ho", "hint": "Like \"ho\" in \"horse\", but short. It is は with a second bar, and that bar closes the top." }
+      ],
+      "sounds": ["な", "に", "ぬ", "ね", "の", "ひ", "ふ", "ほ", "はな", "はこ", "ほし", "ふね", "いぬ", "へた"],
+      "words": ["hana", "fune", "hoshi", "hako", "sakana", "niku", "natsu", "fuku"],
+      "grammar": {
+        "title": "Letters that look like twins",
+        "body": [
+          "Some letters differ only in one small detail. は and ほ are the best example: ほ has one bar more, and its loop line doesn't stick out at the top.",
+          "ぬ and ね both end in a small loop. Look at the left side instead: ね has a straight pole, ぬ has two lines that cross.",
+          "ふ is the odd one in its row. The others start with an h, but ふ is made by blowing softly through both lips. Your teeth never touch your lip as they do for an English f. That is why Mount Fuji begins with it."
+        ],
+        "pattern": "は + one more bar = ほ",
+        "table": {
+          "head": ["Letter", "Twin", "How to tell them apart"],
+          "rows": [["は ha", "ほ ho", "ほ has two bars"], ["ぬ nu", "ね ne", "ね has a straight pole"], ["さ sa", "き ki", "き has two bars"], ["さ sa", "ち chi", "they face opposite ways"], ["た ta", "な na", "な has a loop"]]
+        },
+        "examples": [
+          { "text": "ねこ", "translation": "cat" },
+          { "text": "いぬ", "translation": "dog" },
+          { "text": "さかな", "translation": "fish" }
+        ],
+        "tip": "The cat, ねこ, sits by a pole. The dog, いぬ, has run around in circles and got tangled up.",
+        "check": { "q": "Which word is \"ho-shi\", star?", "options": ["ほし", "はし", "ほね"], "answer": 0, "why": "ほ has two bars, は only one. はし means \"chopsticks\" or \"bridge\", and ほね is a bone." }
+      },
+      "build": [
+        { "en": "fish (sa-ka-na)", "tiles": ["さ", "か", "な"], "spell": true },
+        { "en": "two, for things (fu-ta-tsu)", "tiles": ["ふ", "た", "つ"], "spell": true },
+        { "en": "money (o-ka-ne)", "tiles": ["お", "か", "ね"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "What does your mouth do for ふ?",
+          "options": ["The upper teeth touch the lower lip", "Both lips come close and you blow", "It stays wide open"],
+          "answer": 1,
+          "why": "ふ is only air between your two lips. Teeth on the lip would make an English f."
+        },
+        { "q": "How do you read ふね?", "options": ["fu-nu", "ho-ne", "fu-ke", "fu-ne"], "answer": 3, "why": "The second letter has a pole on the left and a loop at the end, so it is ね. ふね is a ship or a boat." }
+      ],
+      "culture": "In old Japanese poems はな, \"flower\", on its own nearly always means one flower: the cherry blossom. People still wait for it every spring, and the news reports how far north the trees have opened."
+    },
+    {
+      "slug": "hiragana-ma-ya",
+      "title": "Eight letters: ま to よ",
+      "goal": "Read the m-row and や, ゆ, よ, and find the words in a line without spaces.",
+      "description": "Learn the hiragana ま to よ with audio and read Japanese words like sea, mountain, snow and rain. Also: how to read when there are no spaces.",
+      "intro": "Only eight letters today, and they take you outdoors: sea, mountains, rain and snow. You also find out something that surprises every beginner. Japanese puts no spaces between its words, and still nobody gets lost.",
+      "letters": [
+        { "char": "ま", "sound": "ma", "hint": "Like \"ma\" in \"mama\". The mast of a ship with two sails and a loop of rope at the bottom." },
+        { "char": "み", "sound": "mi", "hint": "Like \"mi\" in \"do, re, mi\", but short. One curling line with a stroke through its tail, like a sign in sheet music." },
+        { "char": "む", "sound": "mu", "hint": "Like \"moo\", but short. A cow lying down, with a dot for the tip of its tail." },
+        { "char": "め", "sound": "me", "hint": "Like \"me\" in \"met\". It is ぬ without the last loop. On its own め means \"eye\"." },
+        { "char": "も", "sound": "mo", "hint": "Like \"mo\" in \"more\", but short. It is し with two bars: a fishhook that wants more." },
+        { "char": "や", "sound": "ya", "hint": "Like \"ya\" in \"yard\". A yacht leaning over in the wind." },
+        { "char": "ゆ", "sound": "yu", "hint": "Like \"you\", but short. A line that goes around and comes back: a U-turn." },
+        { "char": "よ", "sound": "yo", "hint": "Like \"yo\" in \"York\", but short. A yo-yo on its string, with a loop at the end." }
+      ],
+      "sounds": ["ま", "み", "む", "め", "も", "や", "ゆ", "よ", "まめ", "ゆめ", "やま", "うみ"],
+      "words": ["yama", "yuki", "umi", "fuyu", "machi", "mise", "ame", "heya"],
+      "grammar": {
+        "title": "Words without spaces",
+        "body": [
+          "A line of Japanese has no gaps. \"The sea in winter\" is written ふゆのうみ, all in one piece. It is three words: ふゆ is winter, うみ is the sea, and the little の in the middle connects them.",
+          "So how do you find the words? Read letter by letter and wait for one that you know. The more words you learn, the faster they jump out at you. Later you will also learn kanji, the characters that came from China. They help too, because they show at a glance where a word begins.",
+          "You may have noticed that the y-row has only three letters: や, ゆ and よ. The other two are not missing by mistake. Modern Japanese has no \"yi\" and no \"ye\" of its own."
+        ],
+        "pattern": "word + word + word, with no spaces",
+        "table": {
+          "head": ["In a text", "The words in it", "Meaning"],
+          "rows": [["ふゆのうみ", "ふゆ + の + うみ", "the sea in winter"], ["やまのゆき", "やま + の + ゆき", "the snow in the mountains"], ["まちのみせ", "まち + の + みせ", "a shop in town"]]
+        },
+        "examples": [
+          { "text": "やま", "translation": "mountain" },
+          { "text": "ゆき", "translation": "snow" },
+          { "text": "へや", "translation": "room" }
+        ],
+        "tip": "め is an eye and has no loop. ぬ has one, like a noodle.",
+        "check": { "q": "One of these is a word in やまのゆき. Which one means \"snow\"?", "options": ["やま", "のゆ", "ゆき"], "answer": 2, "why": "The line is やま, の and ゆき. やま is the mountain, and ゆき is the snow." }
+      },
+      "build": [
+        { "en": "name (na-ma-e)", "tiles": ["な", "ま", "え"], "spell": true },
+        { "en": "cold, of weather (sa-mu-i)", "tiles": ["さ", "む", "い"], "spell": true },
+        { "en": "a day off (ya-su-mi)", "tiles": ["や", "す", "み"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "Which letters does the y-row have?",
+          "options": ["ya, yu and yo", "ya, ye and yo", "all five vowels with y"],
+          "answer": 0,
+          "why": "There are only three: や, ゆ and よ. Japanese has no \"yi\" and no \"ye\" of its own."
+        },
+        { "q": "How do you read ゆめ, \"dream\"?", "options": ["yo-me", "yu-me", "yu-nu", "ya-mu"], "answer": 1, "why": "ゆ is the U-turn. The second letter has no loop at the end, so it is め and not ぬ." }
+      ],
+      "culture": "Japan has a public holiday for the sea, on the third Monday in July, and one for the mountains, on 11 August. Mountain Day is quite new: people first had the day off in 2016."
+    },
+    {
+      "slug": "hiragana-ra-wa-n",
+      "title": "The last ones: ら to ん",
+      "goal": "Read all 46 basic hiragana, and say the Japanese r and ん.",
+      "description": "Finish the 46 basic hiragana: learn ら to ん with audio, say the light Japanese r, and see what を and ん do. With words like car, sky and river.",
+      "intro": "These eight letters complete the basic set. Two of them are special: ん is the only letter without a vowel, and を is a letter with just one job. You also learn the Japanese r, which is neither the English r nor the English l.",
+      "letters": [
+        { "char": "ら", "sound": "ra", "hint": "One quick tap of the tongue, like the \"tt\" in American \"water\", then a. A rabbit sitting up, with one ear above its head." },
+        { "char": "り", "sound": "ri", "hint": "One tap, then a short \"ee\". Two ends of a ribbon hanging down, the right one longer." },
+        { "char": "る", "sound": "ru", "hint": "One tap, then a short \"oo\". It ends in a little ring: a ruby ring." },
+        { "char": "れ", "sound": "re", "hint": "One tap, then \"e\" as in \"red\". A pole like the one in ね, and a red scarf that blows out to the right." },
+        { "char": "ろ", "sound": "ro", "hint": "One tap, then a short \"o\". It is る without the ring. Somebody robbed it." },
+        { "char": "わ", "sound": "wa", "hint": "Like the start of \"wow\", with relaxed lips. A pole like the one in ね, and a round belly without a loop: wow, what a meal!" },
+        { "char": "を", "sound": "o", "hint": "Said just like お. It is always a word of its own, never part of another. Someone trips over a stone: \"Oh!\"" },
+        { "char": "ん", "sound": "n", "hint": "Like the n in \"sun\", held for a whole beat. It looks like a handwritten n." }
+      ],
+      "sounds": ["ら", "り", "る", "れ", "ろ", "わ", "そら", "さる", "とり", "これ", "かわ", "ほん", "にわ", "よる"],
+      "words": ["minna", "sora", "kuruma", "tori", "kawa", "niwa", "haru", "yoru"],
+      "grammar": {
+        "title": "ん has a beat, を has a job",
+        "body": [
+          "ん is the only letter without a vowel, and it still gets a whole beat. みんな, \"everyone\", is mi-n-na: three beats, not two. No ordinary Japanese word starts with ん.",
+          "を sounds like お, but you never find it inside a word. It stands after a thing and shows that something is done to it. In ほんをよむ, \"to read a book\", the book is what gets read, so を comes after it.",
+          "For ら, り, る, れ and ろ, let the tip of your tongue touch the ridge behind your upper teeth once, very quickly. Don't curl it back as in the English \"red\", and don't let it rest there as in \"let\"."
+        ],
+        "pattern": "み + ん + な = みんな, three beats",
+        "table": {
+          "head": ["Letter", "What is special", "Example", "Meaning"],
+          "rows": [["らりるれろ", "one light tap of the tongue", "そら", "sky"], ["ん", "a beat without a vowel", "みんな", "everyone"], ["を", "marks what you do something to", "ほん を よむ", "to read a book"]]
+        },
+        "examples": [
+          { "text": "くるま", "translation": "car" },
+          { "text": "にほん", "translation": "Japan" },
+          { "text": "みんな", "translation": "everyone" }
+        ],
+        "tip": "Say \"butter\" the American way, fast. The sound in the middle is very close to the Japanese r.",
+        "check": { "q": "How many beats does みんな have?", "options": ["two", "three", "four"], "answer": 1, "why": "Count the letters: み, ん, な. The ん is a beat too, so give it time." }
+      },
+      "build": [
+        { "en": "car (ku-ru-ma)", "tiles": ["く", "る", "ま"], "spell": true },
+        { "en": "everyone (mi-n-na)", "tiles": ["み", "ん", "な"], "spell": true },
+        { "en": "cherry blossom (sa-ku-ra)", "tiles": ["さ", "く", "ら"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "What is を for?",
+          "options": ["It starts words that begin with o", "It makes the vowel before it longer", "It marks what you do something to"],
+          "answer": 2,
+          "why": "を comes after a thing: ほんをよむ, \"to read a book\". Inside words the sound is written with お."
+        },
+        {
+          "q": "How do you read これ, \"this\"?",
+          "options": ["ko-ne", "ko-wa", "so-re", "ko-re"],
+          "answer": 3,
+          "why": "The last letter has a pole on the left and an end that swings out to the right. That is れ. ね ends in a loop, and わ curves inward."
+        }
+      ],
+      "culture": "There is a poem, about a thousand years old, that uses every letter of its time exactly once. Only ん is missing. It is called いろは, after its first three letters. For centuries Japan used its order the way English uses A, B, C."
+    }
+  ]
+}

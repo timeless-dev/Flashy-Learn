@@ -1,0 +1,575 @@
+{
+  "slug": "past-and-wishes",
+  "title": "Yesterday, tomorrow and wishes",
+  "goal": "Talk about the past and say what you want.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "past-verbs",
+      "title": "What did you do yesterday?",
+      "goal": "Say what you did and what you didn't do.",
+      "description": "Talk about yesterday and last week in Japanese. One ending, ました, turns every verb into the past, and ませんでした says what you didn't do.",
+      "intro": "On Monday morning everybody asks the same thing: what did you do on the weekend? To answer, you need the past. In Japanese it is easier than in English, because every verb makes it in the same way.",
+      "sentence": {
+        "text": "{昨日|きのう} {動物園|どうぶつえん} に {行|い}きました。",
+        "translation": "I went to the zoo yesterday.",
+        "parts": [
+          { "t": "{昨日|きのう}", "means": "yesterday", "note": "It stands on its own, without に." },
+          { "t": "{動物園|どうぶつえん}", "means": "zoo" },
+          { "t": "に", "means": "to", "note": "It marks the place you go to." },
+          { "t": "{行|い}き", "means": "go", "note": "The part of 行きます before ます." },
+          { "t": "ました", "means": "did", "note": "ます turns into ました, and you are in the past.", "grammar": true }
+        ]
+      },
+      "words": ["kinou", "doubutsuen", "senshuu", "tsukuru", "oyogu", "arau", "kaimono", "souji"],
+      "grammar": {
+        "title": "ました: I did. ませんでした: I didn't.",
+        "body": [
+          "Change ます to ました and you talk about the past: 行きます is \"I go\", 行きました is \"I went\". There are no irregular forms like \"went\" or \"ate\". It works with every verb.",
+          "For something you didn't do, take ません and add でした: 行きませんでした, \"I didn't go\".",
+          "昨日 and 先週 go without に, like 今日 and 明日. Clock times and days of the week still take it: 日曜日に, 3時に.",
+          "買い物 and 掃除 are nouns. Add をします to use them as verbs: 買い物をしました, \"I went shopping\", 掃除をしました, \"I cleaned\"."
+        ],
+        "pattern": "〜ます → 〜ました / 〜ません → 〜ませんでした",
+        "table": {
+          "head": ["Verb", "I do", "I did", "I didn't"],
+          "rows": [
+            ["{行|い}く", "{行|い}きます", "{行|い}きました", "{行|い}きません でした"],
+            ["{泳|およ}ぐ", "{泳|およ}ぎます", "{泳|およ}ぎました", "{泳|およ}ぎません でした"],
+            ["{作|つく}る", "{作|つく}ります", "{作|つく}りました", "{作|つく}りません でした"],
+            ["{洗|あら}う", "{洗|あら}います", "{洗|あら}いました", "{洗|あら}いません でした"],
+            ["{食|た}べる", "{食|た}べます", "{食|た}べました", "{食|た}べません でした"],
+            ["{見|み}る", "{見|み}ます", "{見|み}ました", "{見|み}ません でした"],
+            ["する", "します", "しました", "しません でした"],
+            ["{来|く}る", "{来|き}ます", "{来|き}ました", "{来|き}ません でした"]
+          ]
+        },
+        "examples": [
+          { "text": "{昨日|きのう} ケーキ を {作|つく}りました。", "translation": "I made a cake yesterday." },
+          { "text": "{先週|せんしゅう} {海|うみ} で {泳|およ}ぎました。", "translation": "I swam in the sea last week." },
+          { "text": "{日曜日|にちようび} に {買|か}い{物|もの} を しません でした。", "translation": "I didn't go shopping on Sunday." }
+        ],
+        "tip": "Listen to the very end. When you hear した (the i is almost silent: \"shta\"), it's over and done.",
+        "check": { "q": "How do you say \"I didn't eat\"?", "options": ["食べました", "食べませんでした", "食べません"], "answer": 1, "why": "食べません is \"I don't eat\". Add でした and it moves to the past." }
+      },
+      "fill": [
+        { "text": "{先週|せんしゅう} {車|くるま} を {洗|あら}い__。", "translation": "I washed the car last week.", "options": ["ます", "ません", "ました"], "answer": 2, "why": "Last week is over, so ます becomes ました." },
+        { "text": "{昨日|きのう} テレビ を {見|み}__。", "translation": "I didn't watch TV yesterday.", "options": ["ません", "ません でした", "ました"], "answer": 1, "why": "\"Didn't\" is ません plus でした. ません alone is about now or tomorrow." },
+        {
+          "text": "{昨日|きのう} {部屋|へや} の {掃除|そうじ} を __。",
+          "translation": "I cleaned my room yesterday.",
+          "options": ["しました", "{洗|あら}いました", "ありました"],
+          "answer": 0,
+          "why": "掃除 is a noun. It becomes a verb with をします, and in the past をしました."
+        }
+      ],
+      "build": [
+        {
+          "en": "I bought bread yesterday.",
+          "tiles": ["{昨日|きのう}", "パン", "を", "{買|か}いました。"],
+          "also": [["パン", "を", "{昨日|きのう}", "{買|か}いました。"]]
+        },
+        {
+          "en": "I didn't go to the zoo last week.",
+          "tiles": ["{先週|せんしゅう}", "{動物園|どうぶつえん}", "に", "{行|い}きません", "でした。"],
+          "also": [["{動物園|どうぶつえん}", "に", "{先週|せんしゅう}", "{行|い}きません", "でした。"]]
+        },
+        {
+          "en": "Did Naoki swim in the sea yesterday?",
+          "tiles": ["{直樹|なおき} さん は", "{昨日|きのう} {海|うみ} で", "{泳|およ}ぎました", "か。"],
+          "also": [["{昨日|きのう} {海|うみ} で", "{直樹|なおき} さん は", "{泳|およ}ぎました", "か。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{作|つく}りました。", "translation": "I made it.", "note": "The verb alone is enough when it is clear what you made." },
+        { "text": "ケーキ を {作|つく}りました。", "translation": "I made a cake.", "note": "を marks what you made." },
+        { "text": "{昨日|きのう} ケーキ を {作|つく}りました。", "translation": "I made a cake yesterday.", "note": "The time goes to the front, without に." },
+        { "text": "{昨日|きのう} {友達|ともだち} と ケーキ を {作|つく}りました。", "translation": "I made a cake with a friend yesterday.", "note": "と tells you who was there too." },
+        { "text": "{昨日|きのう} {友達|ともだち} と {大|おお}きい ケーキ を {作|つく}りました。", "translation": "I made a big cake with a friend yesterday.", "note": "大きい goes right in front of ケーキ." }
+      ],
+      "mistakes": [
+        {
+          "en": "I met a friend yesterday.",
+          "wrong": "{昨日|きのう} に {友達|ともだち} に {会|あ}いました。",
+          "right": "{昨日|きのう} {友達|ともだち} に {会|あ}いました。",
+          "why": "昨日 stands without に. The に after 友達 is right: it marks the person you meet."
+        },
+        { "en": "I didn't swim.", "wrong": "{泳|およ}ぎました じゃ ありません。", "right": "{泳|およ}ぎません でした。", "why": "じゃありません is for nouns and な-words. A verb says \"didn't\" with ませんでした." }
+      ],
+      "dialogue": {
+        "scene": "It's Monday morning in the office. Mark asks Tanaka about Sunday.",
+        "lines": [
+          { "who": "Mark", "text": "{田中|たなか} さん、{日曜日|にちようび} に {何|なに} を しました か。", "translation": "Tanaka, what did you do on Sunday?" },
+          { "who": "Tanaka", "text": "{動物園|どうぶつえん} に {行|い}きました。", "translation": "I went to the zoo." },
+          { "who": "Mark", "text": "{何|なに} を {見|み}ました か。", "translation": "What did you see?" },
+          { "who": "Tanaka", "text": "ライオン を {見|み}ました。{全然|ぜんぜん} {起|お}きません でした。", "translation": "I saw a lion. It didn't wake up at all." },
+          { "who": "Mark", "text": "そう です か。じゃあ、{田中|たなか} さん は {何|なに} を しました か。", "translation": "I see. So what did you do?" },
+          { "who": "Tanaka", "text": "ライオン の {前|まえ} で {私|わたし} も {寝|ね}ました。", "translation": "I slept too, in front of the lion." }
+        ],
+        "check": { "q": "What did the lion do when Tanaka was there?", "options": ["It slept", "It ate", "It swam"], "answer": 0, "why": "全然起きませんでした: it didn't wake up at all. Tanaka fell asleep as well: 私も寝ました." }
+      },
+      "test": [
+        {
+          "q": "You want to know what a friend did yesterday. What do you ask?",
+          "options": ["昨日何をしますか", "明日何をしますか", "昨日何をしましたか"],
+          "answer": 2,
+          "why": "Yesterday is over, so you need しました. しますか asks about now or the future."
+        },
+        { "q": "Which of these goes without に?", "options": ["日曜日", "先週", "3時"], "answer": 1, "why": "Words that depend on today, such as 昨日, 今日 and 先週, stand alone. Days of the week and clock times take に." }
+      ],
+      "culture": "Ueno Zoo in Tokyo opened in 1882 and is the oldest zoo in Japan. In 1972 it welcomed two giant pandas from China, the first in Japan. The lines were so long that many visitors saw them only for a few seconds."
+    },
+    {
+      "slug": "past-descriptions",
+      "title": "It was fun: describe the past",
+      "goal": "Say how something was: fun, cold, boring or good.",
+      "description": "Say how your trip, the exam or the weather was in Japanese. Learn かったです for い-words, でした for all others, and why いい turns into よかった.",
+      "intro": "\"I went to a festival\" is only half a story. People want to know how it was. In this lesson the describing words from the last unit go into the past, so you can talk about the weather, an exam or your vacation.",
+      "sentence": {
+        "text": "お{祭|まつ}り は とても {楽|たの}しかった です。",
+        "translation": "The festival was a lot of fun.",
+        "parts": [
+          { "t": "お{祭|まつ}り", "means": "festival" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "とても", "means": "very" },
+          { "t": "{楽|たの}しかった", "means": "was fun", "note": "楽しい loses its last い and takes かった.", "grammar": true },
+          { "t": "です", "means": "makes it polite", "note": "It doesn't change. The past is already in かった." }
+        ]
+      },
+      "words": ["tanoshii", "omatsuri", "tenki", "hare", "kumori", "tsumaranai", "natsuyasumi", "shiken"],
+      "grammar": {
+        "title": "かったです or でした?",
+        "body": [
+          "い-words carry the past themselves. Take off the last い and add かった: 楽しい, 楽しかったです. です stays です, so 楽しいでした is wrong.",
+          "For \"it wasn't\", start from くない. It ends in い as well, so the same thing happens: 楽しくない, 楽しくなかったです.",
+          "Nouns and な-words need です to show the past: 晴れでした, \"it was sunny\", 静かでした, \"it was quiet\". For \"it wasn't\", say 静かじゃなかったです, or a little more formally 静かじゃありませんでした.",
+          "いい goes its own way again: よかったです, \"it was good\", and よくなかったです. つまらない looks like a \"not\" form, but it is a normal い-word: つまらなかったです, \"it was boring\"."
+        ],
+        "pattern": "〜い → 〜かったです / noun, な-word + でした",
+        "table": {
+          "head": ["Meaning", "It is", "It was", "It wasn't"],
+          "rows": [
+            ["fun", "{楽|たの}しい です", "{楽|たの}しかった です", "{楽|たの}しくなかった です"],
+            ["cold", "{寒|さむ}い です", "{寒|さむ}かった です", "{寒|さむ}くなかった です"],
+            ["difficult", "{難|むずか}しい です", "{難|むずか}しかった です", "{難|むずか}しくなかった です"],
+            ["good", "いい です", "よかった です", "よくなかった です"],
+            ["quiet", "{静|しず}か です", "{静|しず}か でした", "{静|しず}か じゃ なかった です"],
+            ["sunny", "{晴|は}れ です", "{晴|は}れ でした", "{晴|は}れ じゃ なかった です"]
+          ]
+        },
+        "examples": [
+          { "text": "{試験|しけん} は {難|むずか}しかった です。", "translation": "The exam was difficult." },
+          { "text": "{昨日|きのう} は いい {天気|てんき} でした。", "translation": "The weather was nice yesterday." },
+          { "text": "ホテル は あまり きれい じゃ なかった です。", "translation": "The hotel wasn't very clean." }
+        ],
+        "tip": "い goes, かった comes. With nouns and な-words, きれい too, です changes to でした.",
+        "check": { "q": "How do you say \"The weather was good\"?", "options": ["天気はいいでした", "天気はよかったです", "天気はいかったです"], "answer": 1, "why": "いい makes its forms from よい: よくない, よかった. The past sits in the word, so です stays." }
+      },
+      "fill": [
+        { "text": "{夏休|なつやす}み は {楽|たの}し__。", "translation": "The summer vacation was fun.", "options": ["い でした", "かった です", "い です"], "answer": 1, "why": "楽しい is an い-word: い goes, かった comes, and です stays." },
+        { "text": "{昨日|きのう} は {曇|くも}り __。", "translation": "It was cloudy yesterday.", "options": ["でした", "かった です", "い でした"], "answer": 0, "why": "曇り is a noun, so です changes to でした." },
+        {
+          "text": "この {映画|えいが} は {面白|おもしろ}く__ です。",
+          "translation": "This movie wasn't interesting.",
+          "options": ["ない", "じゃ なかった", "なかった"],
+          "answer": 2,
+          "why": "面白くない is \"isn't interesting\". In the past ない becomes なかった."
+        }
+      ],
+      "build": [
+        { "en": "The exam was very difficult.", "tiles": ["{試験|しけん}", "は", "とても", "{難|むずか}しかった", "です。"] },
+        { "en": "Was yesterday's weather good?", "tiles": ["{昨日|きのう}", "の", "{天気|てんき}", "は", "よかった", "です か。"] },
+        { "en": "The festival wasn't lively.", "tiles": ["お{祭|まつ}り", "は", "にぎやか", "じゃ なかった", "です。"] }
+      ],
+      "grow": [
+        { "text": "{楽|たの}しかった です。", "translation": "It was fun.", "note": "The past is in かった, so です doesn't change." },
+        { "text": "お{祭|まつ}り は {楽|たの}しかった です。", "translation": "The festival was fun.", "note": "は says what you talk about." },
+        { "text": "お{祭|まつ}り は とても {楽|たの}しかった です。", "translation": "The festival was a lot of fun.", "note": "とても makes it stronger." },
+        { "text": "{先週|せんしゅう} の お{祭|まつ}り は とても {楽|たの}しかった です。", "translation": "Last week's festival was a lot of fun.", "note": "の links the time to the festival." }
+      ],
+      "mistakes": [
+        { "en": "The festival was fun.", "wrong": "お{祭|まつ}り は {楽|たの}しい でした。", "right": "お{祭|まつ}り は {楽|たの}しかった です。", "why": "With い-words the describing word goes into the past, not です." },
+        { "en": "It was sunny yesterday.", "wrong": "{昨日|きのう} は {晴|は}れかった です。", "right": "{昨日|きのう} は {晴|は}れ でした。", "why": "晴れ is a noun, and nouns can't take かった. です becomes でした." }
+      ],
+      "dialogue": {
+        "scene": "The summer is over. Yumi asks Naoki about the vacation.",
+        "lines": [
+          { "who": "Yumi", "text": "{夏休|なつやす}み は どう でした か。", "translation": "How was your summer vacation?" },
+          { "who": "Naoki", "text": "{海|うみ} に {行|い}きました。{天気|てんき} は あまり よくなかった です。", "translation": "I went to the sea. The weather wasn't very good." },
+          { "who": "Yumi", "text": "{雨|あめ} でした か。", "translation": "Was it rainy?" },
+          { "who": "Naoki", "text": "いいえ、{曇|くも}り でした。とても {寒|さむ}かった です。", "translation": "No, it was cloudy. It was very cold." },
+          { "who": "Yumi", "text": "そう です か。{海|うみ} で {泳|およ}ぎました か。", "translation": "I see. Did you swim in the sea?" },
+          { "who": "Naoki", "text": "いいえ。ホテル で {毎日|まいにち} ラーメン を {食|た}べました。{楽|たの}しかった です。", "translation": "No. I ate ramen at the hotel every day. It was fun." }
+        ],
+        "check": { "q": "What was the weather like?", "options": ["Sunny and hot", "Rainy and cold", "Cloudy and cold"], "answer": 2, "why": "Naoki says 曇りでした and 寒かったです. To the question about rain the answer was いいえ." }
+      },
+      "test": [
+        {
+          "q": "You had dinner at a new place last night. How do you say \"It was tasty\"?",
+          "options": ["おいしかったです", "おいしいでした", "おいしいです"],
+          "answer": 0,
+          "why": "おいしい is an い-word, so the past is おいしかった, and です stays the same."
+        },
+        {
+          "q": "The hotel was next to a big street. How do you say \"It wasn't quiet\"?",
+          "options": ["静かくなかったです", "静かじゃないです", "静かでした", "静かじゃなかったです"],
+          "answer": 3,
+          "why": "静か is a な-word, so \"not\" is じゃない, and in the past じゃなかった."
+        }
+      ],
+      "culture": "Many neighborhoods in Japan hold a festival in July or August. The street fills with food stalls called 屋台, which sell fried noodles, grilled corn and shaved ice. Some visitors wear a 浴衣, a light cotton kimono for summer."
+    },
+    {
+      "slug": "from-until",
+      "title": "From nine to five: from, until, how long",
+      "goal": "Say from when until when, and how long something takes.",
+      "description": "Give opening hours and travel times in Japanese with から and まで, tell \"three o'clock\" from \"three hours\", and say how long a trip takes with かかります.",
+      "intro": "When does the shop open? How long does the train take? Two small words answer the first question, から and まで. For the second one you need hours and minutes as a length of time.",
+      "sentence": {
+        "text": "{仕事|しごと} は {9時|くじ} から {5時|ごじ} まで です。",
+        "translation": "Work is from nine to five.",
+        "parts": [
+          { "t": "{仕事|しごと}", "means": "work" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{9時|くじ}", "means": "nine o'clock" },
+          { "t": "から", "means": "from", "note": "It comes after the starting point, not before it.", "grammar": true },
+          { "t": "{5時|ごじ}", "means": "five o'clock" },
+          { "t": "まで", "means": "until, to", "note": "It comes after the end point.", "grammar": true },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["hajimaru", "owaru", "kakaru", "jikan-7143", "fun", "gozen", "hiruyasumi", "yuugata"],
+      "grammar": {
+        "title": "から, まで and 〜時間",
+        "body": [
+          "から means \"from\" and まで means \"until\" or \"to\". Both come after their word: 9時から5時まで. They work for places too: 家から駅まで, \"from home to the station\". You can also use only one of them: 授業は10時からです, \"class is from ten\".",
+          "時 names a point on the clock, 時間 is a length of time. 3時 is \"three o'clock\", 3時間 is \"three hours\". A length of time takes no に: 3時間泳ぎました, \"I swam for three hours\". 分 is used for both.",
+          "To say how long something takes, use かかります: 駅まで10分かかります, \"It takes ten minutes to the station\". The question is どのくらいかかりますか, \"How long does it take?\"."
+        ],
+        "pattern": "A から B まで / (length of time) + かかります",
+        "table": {
+          "head": ["Number", "O'clock", "Hours", "Minutes"],
+          "rows": [
+            ["1", "{1時|いちじ}", "{1時間|いちじかん}", "{1分|いっぷん}"],
+            ["2", "{2時|にじ}", "{2時間|にじかん}", "{2分|にふん}"],
+            ["3", "{3時|さんじ}", "{3時間|さんじかん}", "{3分|さんぷん}"],
+            ["4", "{4時|よじ}", "{4時間|よじかん}", "{4分|よんぷん}"],
+            ["5", "{5時|ごじ}", "{5時間|ごじかん}", "{5分|ごふん}"],
+            ["6", "{6時|ろくじ}", "{6時間|ろくじかん}", "{6分|ろっぷん}"],
+            ["7", "{7時|しちじ}", "{7時間|しちじかん}", "{7分|ななふん}"],
+            ["8", "{8時|はちじ}", "{8時間|はちじかん}", "{8分|はっぷん}"],
+            ["9", "{9時|くじ}", "{9時間|くじかん}", "{9分|きゅうふん}"],
+            ["10", "{10時|じゅうじ}", "{10時間|じゅうじかん}", "{10分|じゅっぷん}"]
+          ]
+        },
+        "examples": [
+          { "text": "{銀行|ぎんこう} は {午前|ごぜん} {9時|くじ} から です。", "translation": "The bank is open from 9 a.m." },
+          { "text": "{映画|えいが} は {7時|しちじ} に {始|はじ}まります。", "translation": "The movie starts at seven." },
+          { "text": "{東京|とうきょう} から {大阪|おおさか} まで {2時間半|にじかんはん} かかります。", "translation": "It takes two and a half hours from Tokyo to Osaka." }
+        ],
+        "tip": "時 is a dot on the clock. 時間 is a line from one dot to another.",
+        "check": {
+          "q": "How do you say \"I slept for seven hours\"?",
+          "options": ["7時に寝ました", "7時まで寝ました", "7時間寝ました"],
+          "answer": 2,
+          "why": "7時間 is a length of time and stands without a particle. 7時に寝ました means \"I went to bed at seven\"."
+        }
+      },
+      "fill": [
+        { "text": "{授業|じゅぎょう} は {10時|じゅうじ} __ {12時|じゅうにじ} まで です。", "translation": "Class is from ten to twelve.", "options": ["から", "に", "で"], "answer": 0, "why": "まで marks the end, so the start needs から." },
+        {
+          "text": "{駅|えき} まで バス で {20分|にじゅっぷん} __。",
+          "translation": "It takes 20 minutes to the station by bus.",
+          "options": ["{始|はじ}まります", "かかります", "{終|お}わります"],
+          "answer": 1,
+          "why": "かかります says how much time something takes."
+        },
+        {
+          "text": "{昨日|きのう} __ {泳|およ}ぎました。",
+          "translation": "Yesterday I swam for three hours.",
+          "options": ["{3時|さんじ} に", "{3時間|さんじかん}", "{3時|さんじ} まで"],
+          "answer": 1,
+          "why": "\"For three hours\" is a length of time: 3時間, without に."
+        }
+      ],
+      "build": [
+        { "en": "The lunch break is from twelve to one.", "tiles": ["{昼休|ひるやす}み", "は", "{12時|じゅうにじ}", "から", "{1時|いちじ}", "まで", "です。"] },
+        {
+          "en": "What time does the movie end?",
+          "tiles": ["{映画|えいが}", "は", "{何時|なんじ} に", "{終|お}わります", "か。"],
+          "also": [["{何時|なんじ} に", "{映画|えいが}", "は", "{終|お}わります", "か。"]]
+        },
+        {
+          "en": "It takes thirty minutes from the school to the station.",
+          "tiles": ["{学校|がっこう} から", "{駅|えき} まで", "{30分|さんじゅっぷん}", "かかります。"],
+          "also": [["{駅|えき} まで", "{学校|がっこう} から", "{30分|さんじゅっぷん}", "かかります。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{1時間|いちじかん} かかります。", "translation": "It takes an hour.", "note": "The length of time goes right before かかります." },
+        { "text": "{会社|かいしゃ} まで {1時間|いちじかん} かかります。", "translation": "It takes an hour to the office.", "note": "まで marks where the way ends." },
+        { "text": "{家|いえ} から {会社|かいしゃ} まで {1時間|いちじかん} かかります。", "translation": "It takes an hour from home to the office.", "note": "から marks where it starts." },
+        { "text": "{家|いえ} から {会社|かいしゃ} まで {電車|でんしゃ} で {1時間|いちじかん} かかります。", "translation": "It takes an hour by train from home to the office.", "note": "で says how you travel." }
+      ],
+      "mistakes": [
+        { "en": "The shop is open from ten.", "wrong": "{店|みせ} は から {10時|じゅうじ} です。", "right": "{店|みせ} は {10時|じゅうじ} から です。", "why": "English says \"from ten\". Japanese says \"ten from\"." },
+        { "en": "I read a book for two hours.", "wrong": "{2時|にじ} {本|ほん} を {読|よ}みました。", "right": "{2時間|にじかん} {本|ほん} を {読|よ}みました。", "why": "2時 is two o'clock. For how long, you need 間 as well." }
+      ],
+      "dialogue": {
+        "scene": "It's Anna's first day at the office. Yamada explains the working hours.",
+        "lines": [
+          { "who": "Yamada", "text": "{仕事|しごと} は {午前|ごぜん} {9時|くじ} から {夕方|ゆうがた} の {5時|ごじ} まで です。", "translation": "Work is from 9 a.m. until five in the evening." },
+          { "who": "Anna", "text": "{昼休|ひるやす}み は {何時|なんじ} から です か。", "translation": "What time does the lunch break start?" },
+          { "who": "Yamada", "text": "{12時|じゅうにじ} から です。{1時間|いちじかん} です。アンナ さん の {家|いえ} は {遠|とお}い です か。", "translation": "From twelve. It's one hour. Is your home far away, Anna?" },
+          { "who": "Anna", "text": "はい。{会社|かいしゃ} まで {電車|でんしゃ} で {2時間|にじかん} かかります。", "translation": "Yes. It takes two hours by train to the office." },
+          { "who": "Yamada", "text": "{2時間|にじかん} です か。{何時|なんじ} に {起|お}きます か。", "translation": "Two hours? What time do you get up?" },
+          { "who": "Anna", "text": "{6時|ろくじ} に {起|お}きます。{電車|でんしゃ} で {少|すこ}し {寝|ね}ます。", "translation": "I get up at six. I sleep a little on the train." }
+        ],
+        "check": { "q": "How long is Anna's way to the office?", "options": ["One hour", "Two hours", "Six hours"], "answer": 1, "why": "会社まで電車で2時間かかります. One hour is the lunch break, and 6時 is when Anna gets up." }
+      },
+      "test": [
+        {
+          "q": "A sign on a shop says 午前10時〜午後6時. How would you say this?",
+          "options": ["10時まで6時からです", "10時間6時です", "10時から6時までです"],
+          "answer": 2,
+          "why": "The shop opens at ten, so 10時 takes から. It closes at six, so 6時 takes まで."
+        },
+        {
+          "q": "You want to know how long the way takes. What do you ask?",
+          "options": ["どのくらいかかりますか", "何時に始まりますか", "何時までですか"],
+          "answer": 0,
+          "why": "かかります is about how much time you need. The other two ask for a time on the clock."
+        }
+      ],
+      "culture": "The fastest Shinkansen trains go from Tokyo to Osaka in a little under two and a half hours. That is more than 500 kilometers. On average the trains on this line are only a minute or two late, even if you count the days with storms and heavy snow."
+    },
+    {
+      "slug": "want-to",
+      "title": "What do you want to do?",
+      "goal": "Say what you want to do and what you don't want to do.",
+      "description": "Say what you want to do in Japanese with たいです, and what you don't with たくないです. Plan a year in Japan with Mount Fuji, kimono and souvenirs.",
+      "intro": "Travel plans, dinner, the weekend: you often want to say what you would like to do. In Japanese \"want to\" is not a word of its own. It is an ending that you put on the verb.",
+      "sentence": {
+        "text": "{富士山|ふじさん} に {登|のぼ}りたい です。",
+        "translation": "I want to climb Mount Fuji.",
+        "parts": [
+          { "t": "{富士山|ふじさん}", "means": "Mount Fuji" },
+          { "t": "に", "means": "to, onto", "note": "登る uses に for the mountain you go up." },
+          { "t": "{登|のぼ}り", "means": "climb", "note": "The part of 登ります before ます." },
+          { "t": "たい", "means": "want to", "note": "It takes the place of ます.", "grammar": true },
+          { "t": "です", "means": "makes it polite" }
+        ]
+      },
+      "words": ["fujisan", "noboru", "kimono", "kiru", "narau", "gaikoku", "omiyage", "zehi"],
+      "grammar": {
+        "title": "〜たいです: I want to …",
+        "body": [
+          "Take the ます-form, remove ます and add たいです: 登ります, 登りたいです, \"I want to climb\". This works with every verb for something you do.",
+          "たい ends in い and behaves like an い-word. So \"I don't want to\" is 登りたくないです, and \"I wanted to\" is 登りたかったです.",
+          "The thing you want to eat, see or buy can take を or が: すしを食べたいです and すしが食べたいです are both right. が puts a little more weight on the sushi. Other particles, such as に, stay as they are.",
+          "Use たいです for yourself, and in questions to others. Don't use it to state what somebody else wants, as in 由美さんは行きたいです. In Japanese you can't look into another person's head. Later you will learn to say \"Yumi says …\"."
+        ],
+        "pattern": "ます-form without ます + たいです / たくないです",
+        "table": {
+          "head": ["Verb", "I do", "I want to", "I don't want to"],
+          "rows": [
+            ["{行|い}く", "{行|い}きます", "{行|い}きたい です", "{行|い}きたくない です"],
+            ["{登|のぼ}る", "{登|のぼ}ります", "{登|のぼ}りたい です", "{登|のぼ}りたくない です"],
+            ["{習|なら}う", "{習|なら}います", "{習|なら}いたい です", "{習|なら}いたくない です"],
+            ["{飲|の}む", "{飲|の}みます", "{飲|の}みたい です", "{飲|の}みたくない です"],
+            ["{着|き}る", "{着|き}ます", "{着|き}たい です", "{着|き}たくない です"],
+            ["{食|た}べる", "{食|た}べます", "{食|た}べたい です", "{食|た}べたくない です"],
+            ["する", "します", "したい です", "したくない です"],
+            ["{来|く}る", "{来|き}ます", "{来|き}たい です", "{来|き}たくない です"]
+          ]
+        },
+        "examples": [
+          { "text": "{着物|きもの} を {着|き}たい です。", "translation": "I want to wear a kimono." },
+          { "text": "{明日|あした} は どこ に {行|い}きたい です か。", "translation": "Where do you want to go tomorrow?" },
+          { "text": "{今日|きょう} は {会社|かいしゃ} に {行|い}きたくない です。", "translation": "I don't want to go to the office today." }
+        ],
+        "tip": "たい sounds like the English word \"tie\". Take off ます and tie your wish to the verb.",
+        "check": { "q": "How do you say \"I want to drink water\"?", "options": ["水を飲むたいです", "水を飲みたいです", "水を飲みますたいです"], "answer": 1, "why": "たい takes the place of ます: 飲みます, 飲みたいです." }
+      },
+      "fill": [
+        { "text": "{外国|がいこく} に {行|い}き__ です。", "translation": "I want to go abroad.", "options": ["たい", "たく", "ます"], "answer": 0, "why": "行きます loses ます, and たいです comes in." },
+        { "text": "ピアノ は {習|なら}い__ です。", "translation": "I don't want to take piano lessons.", "options": ["たいない", "くない", "たくない"], "answer": 2, "why": "たい works like an い-word: い goes and くない comes, so it is たくない." },
+        { "text": "お{土産|みやげ} を {買|か}__ です。", "translation": "I want to buy souvenirs.", "options": ["うたい", "いたい", "いますたい"], "answer": 1, "why": "The ます-form is 買います. Without ます that leaves 買い, and then you add たい." }
+      ],
+      "build": [
+        { "en": "I want to wear a kimono.", "tiles": ["{着物|きもの}", "を", "{着|き}", "たい", "です。"] },
+        { "en": "What do you want to eat tomorrow?", "tiles": ["{明日|あした} は", "{何|なに} を", "{食|た}べ", "たい", "です か。"] },
+        { "en": "I don't want to climb a high mountain.", "tiles": ["{高|たか}い", "{山|やま}", "に", "{登|のぼ}り", "たくない", "です。"] }
+      ],
+      "grow": [
+        { "text": "{行|い}きたい です。", "translation": "I want to go.", "note": "The verb with たいです is a full sentence." },
+        { "text": "{外国|がいこく} に {行|い}きたい です。", "translation": "I want to go abroad.", "note": "に marks where." },
+        { "text": "{友達|ともだち} と {外国|がいこく} に {行|い}きたい です。", "translation": "I want to go abroad with a friend.", "note": "と says with whom." },
+        { "text": "{来年|らいねん} {友達|ともだち} と {外国|がいこく} に {行|い}きたい です。", "translation": "I want to go abroad with a friend next year.", "note": "The time goes to the front. 来年 needs no に." },
+        { "text": "{来年|らいねん} ぜひ {友達|ともだち} と {外国|がいこく} に {行|い}きたい です。", "translation": "I really want to go abroad with a friend next year.", "note": "ぜひ shows that you mean it." }
+      ],
+      "mistakes": [
+        { "en": "I don't want to go.", "wrong": "{行|い}きたい じゃ ありません。", "right": "{行|い}きたくない です。", "why": "たい is like an い-word, so its \"not\" form is たくない." },
+        {
+          "en": "Would you like some tea? (To a guest.)",
+          "wrong": "お{茶|ちゃ} を {飲|の}みたい です か。",
+          "right": "お{茶|ちゃ} は いかが です か。",
+          "why": "The grammar is right, but asking a guest or your boss about their wishes so directly can sound rude. Offer it with いかがですか, the polite form of どうですか."
+        }
+      ],
+      "dialogue": {
+        "scene": "Minji has just arrived for a year in Japan. Misaki asks what Minji has planned.",
+        "lines": [
+          { "who": "Misaki", "text": "{日本|にほん} で {何|なに} を したい です か。", "translation": "What do you want to do in Japan?" },
+          { "who": "Minji", "text": "{富士山|ふじさん} に {登|のぼ}りたい です。{着物|きもの} も {着|き}たい です。", "translation": "I want to climb Mount Fuji. I want to wear a kimono too." },
+          { "who": "Misaki", "text": "{着物|きもの} で {富士山|ふじさん} に {登|のぼ}ります か。", "translation": "Are you going to climb Mount Fuji in a kimono?" },
+          { "who": "Minji", "text": "いいえ、{違|ちが}います。{着物|きもの} は {京都|きょうと} で {着|き}たい です。", "translation": "No, no. I want to wear the kimono in Kyoto." },
+          { "who": "Misaki", "text": "{私|わたし} も {京都|きょうと} に {行|い}きたい です。", "translation": "I want to go to Kyoto too." },
+          { "who": "Minji", "text": "じゃあ、ぜひ {一緒|いっしょ} に。{富士山|ふじさん} に も {一緒|いっしょ} に {行|い}きます か。", "translation": "Then let's go together. Are you coming along to Mount Fuji too?" },
+          { "who": "Misaki", "text": "いいえ、{山|やま} に は {登|のぼ}りたくない です。", "translation": "No, I don't want to climb mountains." }
+        ],
+        "check": { "q": "What does Misaki want to do?", "options": ["Climb Mount Fuji", "Buy a kimono", "Travel to Kyoto"], "answer": 2, "why": "Misaki says 私も京都に行きたいです, but about the mountain 登りたくないです." }
+      },
+      "test": [
+        { "q": "A friend asks 何を飲みたいですか. Which answer fits?", "options": ["お茶が飲みたいです", "はい、飲みたいです", "お茶を飲みました"], "answer": 0, "why": "何 asks for a thing, so you name one. With たい it can take が as well as を." },
+        {
+          "q": "Which sentence sounds odd in Japanese?",
+          "options": ["私は泳ぎたいです", "由美さん、泳ぎたいですか", "由美さんは泳ぎたいです"],
+          "answer": 2,
+          "why": "You can state your own wishes and ask about those of others. You don't state someone else's wish as a fact."
+        }
+      ],
+      "culture": "Mount Fuji is 3,776 meters high, the highest mountain in Japan. The climbing season is short, from July to early September. Many climbers sleep a few hours in a mountain hut on the way and go on in the dark to see the sunrise from the top. It has its own name: ご来光."
+    },
+    {
+      "slug": "want-a-thing",
+      "title": "I want new shoes",
+      "goal": "Say which things you want and ask what others want.",
+      "description": "Say what you want to have in Japanese with 欲しいです, tell it apart from たいです, and talk about birthday presents. With a short story about a gift.",
+      "intro": "In the last lesson you said what you want to do. For things you want to have, Japanese uses another word: 欲しい. It is an い-word, so you already know all of its forms.",
+      "sentence": {
+        "text": "{新|あたら}しい {靴|くつ} が {欲|ほ}しい です。",
+        "translation": "I want new shoes.",
+        "parts": [
+          { "t": "{新|あたら}しい", "means": "new" },
+          { "t": "{靴|くつ}", "means": "shoes" },
+          { "t": "が", "means": "marks the thing you want", "note": "It is が, as with 好き.", "grammar": true },
+          { "t": "{欲|ほ}しい", "means": "wanted", "note": "A describing word, not a verb.", "grammar": true },
+          { "t": "です", "means": "makes it polite" }
+        ]
+      },
+      "words": ["hoshii", "okane", "purezento", "petto", "jikan", "saifu", "kutsushita", "uwagi"],
+      "grammar": {
+        "title": "〜が欲しいです: I want a …",
+        "body": [
+          "Put が after the thing you want and end with 欲しいです: お金が欲しいです, \"I want money\". English \"want\" is a verb, but 欲しい is an い-word, like 楽しい. That is why the thing takes が.",
+          "It changes like every い-word: 欲しくないです, \"I don't want it\", and 欲しかったです, \"I wanted it\". In a \"not\" sentence, が often becomes は.",
+          "欲しい goes with a noun, たい goes with a verb. Compare 靴が欲しいです, \"I want shoes\", and 靴を買いたいです, \"I want to buy shoes\".",
+          "As with たい, use it for yourself and in questions to friends and family: 何が欲しいですか. When you order something in a shop, 〜をください is better."
+        ],
+        "pattern": "thing + が + 欲しいです",
+        "table": {
+          "head": ["Meaning", "Form", "Example"],
+          "rows": [
+            ["want", "{欲|ほ}しい です", "お{金|かね} が {欲|ほ}しい です"],
+            ["don't want", "{欲|ほ}しくない です", "お{金|かね} は {欲|ほ}しくない です"],
+            ["wanted", "{欲|ほ}しかった です", "{犬|いぬ} が {欲|ほ}しかった です"],
+            ["didn't want", "{欲|ほ}しくなかった です", "{犬|いぬ} は {欲|ほ}しくなかった です"],
+            ["Do you want …?", "{欲|ほ}しい です か", "{何|なに} が {欲|ほ}しい です か"]
+          ]
+        },
+        "examples": [
+          { "text": "{大|おお}きい {上着|うわぎ} が {欲|ほ}しい です。", "translation": "I want a big jacket." },
+          { "text": "プレゼント は {何|なに} が {欲|ほ}しい です か。", "translation": "What do you want as a present?" },
+          { "text": "ペット は {欲|ほ}しくない です。", "translation": "I don't want a pet." }
+        ],
+        "tip": "Can you wrap it as a present? Then it's 欲しい. Is it something you do? Then it's たい.",
+        "check": {
+          "q": "How do you say \"I want a dog\"?",
+          "options": ["犬をしたいです", "犬が好きです", "犬が欲しいです"],
+          "answer": 2,
+          "why": "A dog is something you want to have, so it is 欲しい, and the dog takes が. 犬が好きです only says that you like dogs."
+        }
+      },
+      "fill": [
+        { "text": "もっと {時間|じかん} __ {欲|ほ}しい です。", "translation": "I want more time.", "options": ["を", "が", "に"], "answer": 1, "why": "欲しい is a describing word, not a verb. What you want takes が." },
+        { "text": "{新|あたら}しい {財布|さいふ} は {欲|ほ}し__ です。", "translation": "I don't want a new wallet.", "options": ["くない", "じゃ ない", "い ない"], "answer": 0, "why": "欲しい is an い-word: い goes, くない comes." },
+        {
+          "text": "{今日|きょう} は {映画|えいが} を {見|み}__ です。",
+          "translation": "I want to watch a movie today.",
+          "options": ["{欲|ほ}しい", "が {欲|ほ}しい", "たい"],
+          "answer": 2,
+          "why": "Watching is something you do. Verbs take たい, and only nouns go with 欲しい."
+        }
+      ],
+      "build": [
+        { "en": "I want new socks.", "tiles": ["{新|あたら}しい", "{靴下|くつした}", "が", "{欲|ほ}しい", "です。"] },
+        { "en": "What do you want for your birthday?", "tiles": ["{誕生日|たんじょうび} に", "{何|なに}", "が", "{欲|ほ}しい", "です か。"] },
+        { "en": "I don't want a heavy jacket.", "tiles": ["{重|おも}い", "{上着|うわぎ}", "は", "{欲|ほ}しくない", "です。"] }
+      ],
+      "grow": [
+        { "text": "{欲|ほ}しい です。", "translation": "I want it.", "note": "Enough when you both see the thing." },
+        { "text": "{時計|とけい} が {欲|ほ}しい です。", "translation": "I want a watch.", "note": "が marks what you want." },
+        { "text": "{新|あたら}しい {時計|とけい} が {欲|ほ}しい です。", "translation": "I want a new watch.", "note": "The describing word goes in front of the noun." },
+        { "text": "{誕生日|たんじょうび} に {新|あたら}しい {時計|とけい} が {欲|ほ}しい です。", "translation": "I want a new watch for my birthday.", "note": "に marks the day, as with all dates." }
+      ],
+      "mistakes": [
+        { "en": "I want a new bag.", "wrong": "{新|あたら}しい かばん を {欲|ほ}しい です。", "right": "{新|あたら}しい かばん が {欲|ほ}しい です。", "why": "を needs a verb. 欲しい is an い-word and takes が." },
+        { "en": "I want to sleep.", "wrong": "{寝|ね}ます が {欲|ほ}しい です。", "right": "{寝|ね}たい です。", "why": "欲しい goes with a noun. For something you want to do, put たい on the verb." }
+      ],
+      "dialogue": {
+        "scene": "Yumi wants to buy a birthday present for Kenta, who works in a hospital.",
+        "lines": [
+          { "who": "Yumi", "text": "{来週|らいしゅう} は {健太|けんた} さん の {誕生日|たんじょうび} です。{何|なに} が {欲|ほ}しい です か。", "translation": "Your birthday is next week, Kenta. What do you want?" },
+          { "who": "Kenta", "text": "{時間|じかん} が {欲|ほ}しい です。{毎日|まいにち} {忙|いそが}しい です。", "translation": "I want time. I'm busy every day." },
+          { "who": "Yumi", "text": "{時間|じかん} です か。{時計|とけい} は どう です か。", "translation": "Time? How about a watch?" },
+          { "who": "Kenta", "text": "{時計|とけい} は {三|みっ}つ あります。{寝|ね}たい です。", "translation": "I have three watches. I want to sleep." },
+          { "who": "Yumi", "text": "じゃあ、まくら は どう です か。", "translation": "Then how about a pillow?" },
+          { "who": "Kenta", "text": "あ、いい まくら が {欲|ほ}しい です。ありがとう ございます。", "translation": "Oh, I do want a good pillow. Thank you." }
+        ],
+        "check": { "q": "Why doesn't Kenta need a watch?", "options": ["Kenta has three of them", "Watches are too expensive", "Kenta doesn't like them"], "answer": 0, "why": "時計は三つあります: Kenta already has three watches." }
+      },
+      "story": {
+        "title": "A present for Tanaka",
+        "lines": [
+          { "text": "{先週|せんしゅう} の {金曜日|きんようび} は {会社|かいしゃ} の {田中|たなか} さん の {誕生日|たんじょうび} でした。", "translation": "Last Friday was the birthday of Tanaka from my office." },
+          { "text": "{田中|たなか} さん の {財布|さいふ} は とても {古|ふる}かった です。{私|わたし} は {新|あたら}しい {財布|さいふ} を {買|か}いたかった です。", "translation": "Tanaka's wallet was very old. I wanted to buy a new one." },
+          {
+            "text": "{木曜日|もくようび} の {夕方|ゆうがた}、デパート に {行|い}きました。{会社|かいしゃ} から {30分|さんじゅっぷん} かかりました。",
+            "translation": "On Thursday in the late afternoon I went to a department store. It took thirty minutes from the office."
+          },
+          { "text": "きれい な {財布|さいふ} が ありました。{三万円|さんまんえん} でした。とても {高|たか}かった です。", "translation": "There was a beautiful wallet. It was 30,000 yen. It was very expensive." },
+          { "text": "お{金|かね} が あまり ありません でした。{靴下|くつした} を {買|か}いました。", "translation": "I didn't have much money. I bought socks." },
+          {
+            "text": "{金曜日|きんようび} の {昼休|ひるやす}み に {食堂|しょくどう} で {田中|たなか} さん に {会|あ}いました。「{田中|たなか} さん、プレゼント です。どうぞ。」",
+            "translation": "During the lunch break on Friday I met Tanaka in the cafeteria. \"Tanaka, a present. Here you are.\""
+          },
+          { "text": "「ありがとう ございます。{新|あたら}しい {靴下|くつした} が {欲|ほ}しかった です。」", "translation": "\"Thank you very much. I wanted new socks.\"" },
+          { "text": "{夕方|ゆうがた}、{一緒|いっしょ} に {田中|たなか} さん の {家|いえ} に {行|い}きました。", "translation": "In the early evening we went to Tanaka's home together." },
+          { "text": "{田中|たなか} さん の {靴下|くつした} は {財布|さいふ} より {古|ふる}かった です。", "translation": "Tanaka's socks were older than the wallet." }
+        ],
+        "check": {
+          "q": "Why did the writer buy socks?",
+          "options": ["Tanaka asked for them", "The wallet cost too much", "The shop had no wallets"],
+          "answer": 1,
+          "why": "The wallet was 三万円, and お金があまりありませんでした: there wasn't enough money."
+        }
+      },
+      "test": [
+        {
+          "q": "Which sentence is about something you want to do?",
+          "options": ["車が欲しいです", "車を買いたいです", "車が好きです", "車があります"],
+          "answer": 1,
+          "why": "買いたいです has a verb with たい. 車が欲しいです only names the thing you want to have."
+        },
+        {
+          "q": "How do you say \"I don't want money\"?",
+          "options": ["お金はありません", "お金は欲しいじゃないです", "お金は欲しかったです", "お金は欲しくないです"],
+          "answer": 3,
+          "why": "欲しい is an い-word, so \"not\" is 欲しくない. お金はありません means \"I have no money\"."
+        }
+      ],
+      "culture": "At New Year, children in Japan get お年玉: money in a small decorated envelope from their parents, grandparents and other relatives. For gifts, many people avoid sets of four, because 四 can be said shi, and that is also the word for death. And good socks matter more than you think: when you visit someone at home, you take off your shoes at the door."
+    }
+  ]
+}

@@ -6,6 +6,7 @@ import { romanizeKorean } from "../hangul";
 import type { Lesson, LessonQuestion, SentenceBuild } from "../lessons/types";
 import { kanaToRomaji } from "../japanese";
 import { addReadings, showReadings } from "../readings";
+import { isKanaText, romajiOf } from "../ruby";
 import type { Card, Question } from "../types";
 
 // Adds the pronunciation to Korean, Japanese and Chinese words in our English texts, when they are read. The texts
@@ -16,16 +17,19 @@ const MAPS: Record<string, Record<string, string>> = { ko, ja, zh };
 const lookup = (lang: string) => (run: string): string | undefined =>
   lang === "ko" ? romanizeKorean(run.replace(/[\uac00-\ud7a3]+/g, (w) => MAPS.ko[w] ?? w)) : (MAPS[lang][run] ?? (lang === "ja" && /^[\u3041-\u30ff\s〜？！。、]+$/.test(run) ? kanaToRomaji(run) : undefined));
 
-function marked<T extends string | null | undefined>(text: T, lang: string, card?: Card): T {
+/** In a text about letters は and へ are the letters ha and he, elsewhere the particles wa and e. */
+const LETTERS: Record<string, string> = { は: "ha", へ: "he" };
+
+function marked<T extends string | null | undefined>(text: T, lang: string, card?: Card, letters = false): T {
   if (!text || !MAPS[lang]) return text;
-  const find = lookup(lang);
+  const find = letters && lang === "ja" ? (run: string) => LETTERS[run] ?? lookup(lang)(run) : lookup(lang);
   // A card knows best how its own word is read.
   return addReadings(text, lang, (run) => (card && run === card.term && card.romanization ? card.romanization : find(run))) as T;
 }
 
 /** Always with the pronunciation, for text that has no romanization setting. */
-export const withReadings = <T extends string | null | undefined>(text: T, lang: string): T => {
-  const out = marked(text, lang);
+export const withReadings = <T extends string | null | undefined>(text: T, lang: string, letters = false): T => {
+  const out = marked(text, lang, undefined, letters);
   return (out ? showReadings(out, true) : out) as T;
 };
 
@@ -49,17 +53,21 @@ export const asksSound = (q: string) => /\b(?:is|are) \S+ said\b|\baloud\b|how d
 /** How a Korean sentence is said. Lessons don't write it down: it follows from the spelling. */
 const koreanSound = (text: string) => romanizeKorean(text.replace(/[\uac00-\ud7a3]+/g, (w) => MAPS.ko[w] ?? w)).replace(/\.$/, "");
 
+/** Japanese lessons give the reading in the sentence itself. */
+const sound = (text: string, lang: string) => (lang === "ko" ? koreanSound(text) : lang === "ja" && isKanaText(text) ? romajiOf(text) : undefined);
+
 function withRoman<T extends { text: string; roman?: string }>(e: T, lang: string): T {
-  return lang === "ko" && !e.roman ? { ...e, roman: koreanSound(e.text) } : e;
+  return e.roman ? e : { ...e, roman: sound(e.text, lang) };
 }
 
 function buildWithRoman(b: SentenceBuild, lang: string): SentenceBuild {
-  return lang === "ko" && !b.roman && !b.spell ? { ...b, roman: b.tiles.map((t) => koreanSound(t).replace(/[.,!?]$/, "")) } : b;
+  if (b.roman || b.spell || (lang !== "ko" && lang !== "ja")) return b;
+  return { ...b, roman: b.tiles.map((t) => (sound(t, lang) ?? t).replace(/[.,!?]+$/, "")) };
 }
 
 export function readableLesson(l: Lesson, lang: string): Lesson {
   if (!MAPS[lang]) return l;
-  const r = (text: string) => withReadings(text, lang);
+  const r = (text: string) => withReadings(text, lang, !!l.letters);
   // Who learns the letters has to read them without help.
   const question = (q: LessonQuestion): LessonQuestion => (l.letters || asksSound(q.q) ? { ...q, why: r(q.why) } : { ...q, q: r(q.q), options: q.options.map(r), why: r(q.why) });
   const example = <T extends { text: string; roman?: string; translation: string }>(e: T): T => withRoman({ ...e, translation: r(e.translation) }, lang);

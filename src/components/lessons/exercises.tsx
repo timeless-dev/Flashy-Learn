@@ -9,13 +9,15 @@ import { showsRomanization, spokenTerm, termSize } from "@/lib/study-text";
 import { speak } from "@/lib/tts";
 import type { Card } from "@/lib/types";
 import { cn, shuffle } from "@/lib/utils";
+import { plainText } from "@/lib/ruby";
 import { Readable } from "../readable";
+import { ScriptText } from "../script-text";
 import { useLanguage } from "../language-context";
 import { Button } from "../ui/button";
 
 const PAINT = { meaning: "bg-pop-emerald", reverse: "bg-pop-sky", listening: "bg-candy", written: "bg-lemon", build: "bg-tangerine", fill: "bg-tangerine", sound: "bg-candy", mistake: "bg-pop-sky" };
 
-const PROMPT = { meaning: "What does this mean?", listening: "What did you hear?", written: "Choose the right answer", fill: "Fill the gap", sound: "Which block did you hear?", mistake: "Which one is right?" };
+const PROMPT = { meaning: "What does this mean?", listening: "What did you hear?", written: "Choose the right answer", fill: "Fill the gap", sound: "Which one did you hear?", mistake: "Which one is right?" };
 
 /** Says text in the language being learned, at the learner's speed. */
 export function useSay() {
@@ -107,9 +109,9 @@ export function ChoiceStep({ exercise, active, onAnswer }: { exercise: ChoiceExe
         {gap && (
           <>
             <p lang={code} className="font-kr text-balance text-2xl font-black leading-relaxed sm:text-3xl">
-              {gap[0]}
-              <span className={cn("mx-0.5 inline-block min-w-14 border-b-4 border-ink px-1", answered && "rounded-t-lg bg-cream")}>{answered ? options[answer].text : <>&nbsp;</>}</span>
-              {gap[1]}
+              <ScriptText text={gap[0]} />
+              <span className={cn("mx-0.5 inline-block min-w-14 border-b-4 border-ink px-1", answered && "rounded-t-lg bg-cream")}>{answered ? <ScriptText text={options[answer].text} /> : <>&nbsp;</>}</span>
+              <ScriptText text={gap[1]} />
             </p>
             {roman && !answered && exercise.roman && <p className="mt-2 text-sm font-medium text-ink/80">{exercise.roman}</p>}
             <p className="mt-2 text-balance text-base font-semibold">{exercise.q}</p>
@@ -181,7 +183,7 @@ export function ChoiceStep({ exercise, active, onAnswer }: { exercise: ChoiceExe
                 {right ? <Check className="size-4" /> : wrong ? <X className="size-4" /> : i + 1}
               </span>
               <span className="min-w-0 flex-1">
-                <span lang={optionIsTerm ? code : undefined} className={cn("font-kr block font-semibold leading-snug text-ink", optionIsTerm && "text-lg")}>{o.text}</span>
+                <span lang={optionIsTerm ? code : undefined} className={cn("font-kr block font-semibold leading-snug text-ink", optionIsTerm && "text-lg")}><ScriptText text={o.text} /></span>
                 {optionIsTerm && roman && o.roman && <span className="block text-sm text-slate-600">{o.roman}</span>}
                 {answered && o.after && <span lang={optionIsTerm ? undefined : code} className="font-kr mt-0.5 block text-xs text-slate-500">{o.after}</span>}
               </span>
@@ -233,10 +235,10 @@ export function BuildStep({ exercise, onAnswer }: { exercise: BuildExercise; onA
       type="button"
       disabled={answered}
       onClick={onClick}
-      aria-label={`${label} ${build.tiles[i]}`}
+      aria-label={`${label} ${plainText(build.tiles[i])}`}
       className="animate-pop rounded-2xl border-2 border-ink/10 bg-card px-4 py-2 text-center text-ink transition enabled:hover:border-ink enabled:active:scale-95"
     >
-      <span lang={code} className="font-kr block text-xl font-bold leading-snug">{build.tiles[i]}</span>
+      <span lang={code} className="font-kr block text-xl font-bold leading-snug"><ScriptText text={build.tiles[i]} /></span>
       {roman && build.roman && <span className="block text-xs text-slate-600">{build.roman[i]}</span>}
     </button>
   );
@@ -267,7 +269,7 @@ export function BuildStep({ exercise, onAnswer }: { exercise: BuildExercise; onA
         <Feedback correct={result}>
           <p>
             {!result && (build.spell ? "It is spelled: " : "The right order is: ")}
-            <b lang={code} className="font-kr">{result ? made(placed) : sentence}</b>
+            <b lang={code} className="font-kr"><ScriptText text={result ? made(placed) : sentence} /></b>
             {build.spell && !result && <span lang={code} className="font-kr"> ({build.tiles.join(" + ")})</span>}
           </p>
         </Feedback>

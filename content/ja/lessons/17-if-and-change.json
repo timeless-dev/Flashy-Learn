@@ -1,0 +1,655 @@
+{
+  "slug": "if-and-change",
+  "title": "If, even if, and change",
+  "goal": "Talk about conditions and how things change.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "if-and-when",
+      "title": "If it rains, when I arrive: たら",
+      "goal": "Say what you will do if or when something happens.",
+      "description": "Say if and when in Japanese with たら: take the short past and add ら. Make plans for a rainy day, give a gentle push with たらどうですか, and dream a little.",
+      "intro": "\"If it rains, I'll stay at home.\" \"When I get there, I'll call you.\" English uses two words here, and Japanese gets by with one ending: たら. You already know the hard part, because it is built on the short past.",
+      "sentence": {
+        "text": "もし {雨|あめ} が {降|ふ}ったら、{家|いえ} で {映画|えいが} を {見|み}ます。",
+        "translation": "If it rains, I'll watch a film at home.",
+        "parts": [
+          { "t": "もし", "means": "if", "note": "It warns the listener that an \"if\" is coming. You can leave it out." },
+          { "t": "{雨|あめ}", "means": "rain" },
+          { "t": "が", "means": "marks what falls" },
+          { "t": "{降|ふ}ったら", "means": "if it falls", "note": "The short past 降った plus ら.", "grammar": true },
+          { "t": "{家|いえ}", "means": "home, house" },
+          { "t": "で", "means": "marks where you do it" },
+          { "t": "{映画|えいが}", "means": "film" },
+          { "t": "を", "means": "marks the object" },
+          { "t": "{見|み}ます", "means": "will watch", "note": "The main point stays at the end." }
+        ]
+      },
+      "words": ["moshi", "maniau", "komu", "koshou", "atsumaru", "yume", "sekai", "otona"],
+      "grammar": {
+        "title": "た-form + ら: if and when",
+        "body": [
+          "Take the short past and add ら: 降った becomes 降ったら, 着いた becomes 着いたら. It works for every kind of word: 安かったら, if it's cheap. 暇だったら, if you're free. 来なかったら, if they don't come.",
+          "The part with たら comes first, and the rest follows from it. It's not about the past, though. た only says that this step is in place before the next one begins.",
+          "That is why たら also means \"when\" for things that are certain: 駅に着いたら、電話をかけてください. もし goes only with a real \"if\". It can't make an \"if\" by itself, so you always need たら as well.",
+          "たらどうですか means \"why don't you …?\": 休んだらどうですか. It can sound a little impatient, so keep it for people you know well."
+        ],
+        "pattern": "(もし) short past + ら、 …",
+        "table": {
+          "head": ["Word", "Short past", "If, when"],
+          "rows": [
+            ["{込|こ}む", "{込|こ}んだ", "{込|こ}んだら"],
+            ["{間|ま}に{合|あ}う", "{間|ま}に{合|あ}った", "{間|ま}に{合|あ}ったら"],
+            ["{着|つ}く", "{着|つ}いた", "{着|つ}いたら"],
+            ["{食|た}べる", "{食|た}べた", "{食|た}べたら"],
+            ["{来|く}る", "{来|き}た", "{来|き}たら"],
+            ["{故障|こしょう} する", "{故障|こしょう} した", "{故障|こしょう} したら"],
+            ["{来|こ}ない", "{来|こ}なかった", "{来|こ}なかったら"],
+            ["{安|やす}い", "{安|やす}かった", "{安|やす}かったら"],
+            ["{暇|ひま} だ", "{暇|ひま} だった", "{暇|ひま} だったら"],
+            ["{大人|おとな} だ", "{大人|おとな} だった", "{大人|おとな} だったら"]
+          ]
+        },
+        "examples": [
+          { "text": "バス に {間|ま}に{合|あ}わなかったら、タクシー で {行|い}きます。", "translation": "If I don't make it to the bus, I'll go by taxi." },
+          { "text": "{駅|えき} に {着|つ}いたら、{電話|でんわ} を かけて ください。", "translation": "When you get to the station, please call me." },
+          { "text": "{少|すこ}し {休|やす}んだら どう です か。", "translation": "Why don't you rest a little?" }
+        ],
+        "tip": "Finish step one, then comes step two. A finished step needs た, and the ら opens the door to the next one.",
+        "check": {
+          "q": "What does 家に帰ったら、お風呂に入ります mean?",
+          "options": ["When I get home, I'll take a bath", "I got home and took a bath", "I'll take a bath before I go home"],
+          "answer": 0,
+          "why": "入ります is not in the past, so the whole thing is a plan. First you get home, then comes the bath."
+        }
+      },
+      "fill": [
+        {
+          "text": "{電車|でんしゃ} が {込|こ}んで __、バス で {行|い}きます。",
+          "translation": "If the train is crowded, I'll go by bus.",
+          "options": ["いるたら", "いたら", "いてたら"],
+          "answer": 1,
+          "why": "\"It is crowded\" is 込んでいる. The short past of いる is いた. Add ら: 込んでいたら."
+        },
+        {
+          "text": "もし {明日|あした} {暇|ひま}__、{海|うみ} に {行|い}きません か。",
+          "translation": "If you're free tomorrow, would you like to go to the sea?",
+          "options": ["たら", "だら", "だったら"],
+          "answer": 2,
+          "why": "暇 is a な-adjective. Its short past is 暇だった, so it becomes 暇だったら."
+        },
+        {
+          "text": "{課長|かちょう} に __ どう です か。",
+          "translation": "Why don't you talk it over with the section manager?",
+          "options": ["{相談|そうだん} したら", "{相談|そうだん} する", "{相談|そうだん} して"],
+          "answer": 0,
+          "why": "The suggestion \"why don't you\" is always たらどうですか."
+        }
+      ],
+      "build": [
+        { "en": "If that jacket is cheap, I'll buy it.", "tiles": ["その", "{上着|うわぎ}", "が", "{安|やす}かったら、", "{買|か}います。"] },
+        { "en": "When everybody is here, let's start the meeting.", "tiles": ["みんな", "が", "{集|あつ}まったら、", "{会議|かいぎ}", "を", "{始|はじ}めましょう。"] },
+        { "en": "Why don't you try asking the teacher?", "tiles": ["{先生|せんせい} に", "{聞|き}いて", "みたら", "どう", "です か。"] }
+      ],
+      "grow": [
+        { "text": "{映画|えいが} を {見|み}ます。", "translation": "I'll watch a film.", "note": "Begin with the plan. It will stay at the end." },
+        { "text": "{家|いえ} で {映画|えいが} を {見|み}ます。", "translation": "I'll watch a film at home.", "note": "The place goes before the object." },
+        { "text": "{雨|あめ} が {降|ふ}ったら、{家|いえ} で {映画|えいが} を {見|み}ます。", "translation": "If it rains, I'll watch a film at home.", "note": "The condition stands in front, and たら closes it." },
+        {
+          "text": "もし {明日|あした} {雨|あめ} が {降|ふ}ったら、{家|いえ} で {映画|えいが} を {見|み}ます。",
+          "translation": "If it rains tomorrow, I'll watch a film at home.",
+          "note": "もし opens the sentence, so everybody knows an \"if\" is coming."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "When I get to the airport, I'll call.",
+          "wrong": "{空港|くうこう} に {着|つ}くたら、{電話|でんわ} を かけます。",
+          "right": "{空港|くうこう} に {着|つ}いたら、{電話|でんわ} を かけます。",
+          "why": "たら is built on the short past, never on the dictionary form."
+        },
+        { "en": "If Naoki comes, let's start.", "wrong": "もし {直樹|なおき} さん が {来|き}ます、{始|はじ}めましょう。", "right": "もし {直樹|なおき} さん が {来|き}たら、{始|はじ}めましょう。", "why": "もし alone doesn't mean \"if\". The verb has to end in たら." }
+      ],
+      "dialogue": {
+        "scene": "Misaki and Mark talk about dreams during the lunch break.",
+        "lines": [
+          { "who": "Misaki", "text": "マーク さん の {夢|ゆめ} は {何|なん} です か。", "translation": "Mark, what is your dream?" },
+          { "who": "Mark", "text": "{世界|せかい} を {旅行|りょこう} する こと です。お{金|かね} が あったら、{仕事|しごと} を やめて、{明日|あした} {出発|しゅっぱつ} します。", "translation": "To travel the world. If I had the money, I'd quit my job and leave tomorrow." },
+          { "who": "Misaki", "text": "いい です ね。どこ に {行|い}きたい です か。", "translation": "Nice. Where would you like to go?" },
+          {
+            "who": "Mark",
+            "text": "{中国|ちゅうごく} に {行|い}って、それから {韓国|かんこく} に {行|い}きます。もし {時間|じかん} が あったら、アメリカ に も {行|い}きたい です。",
+            "translation": "I'd go to China and then to Korea. If there is time, I'd like to go to America too."
+          },
+          { "who": "Misaki", "text": "{今|いま}、お{金|かね} は いくら あります か。", "translation": "How much money do you have now?" },
+          { "who": "Mark", "text": "{千円|せんえん} です。", "translation": "A thousand yen." },
+          { "who": "Misaki", "text": "じゃあ、{仕事|しごと} を {続|つづ}けたら どう です か。", "translation": "Then why don't you keep your job?" }
+        ],
+        "check": {
+          "q": "What does Misaki suggest?",
+          "options": ["Mark should leave tomorrow", "Mark should go on working", "Mark should go to Korea first"],
+          "answer": 1,
+          "why": "続けたらどうですか is a suggestion: why don't you continue with the job? A thousand yen won't take Mark far."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you ask \"What will you do if the car breaks down?\"",
+          "options": ["車が故障するたら、どうしますか", "車が故障でたら、どうしますか", "車が故障したら、どうしますか"],
+          "answer": 2,
+          "why": "The short past of 故障する is 故障した. Add ら, and you have the \"if\"."
+        },
+        {
+          "q": "What do you learn from 宿題が終わったら、遊びます?",
+          "options": ["Playing comes before the homework", "The homework comes before playing", "The homework is done already"],
+          "answer": 1,
+          "why": "The part with たら is the first step. 遊びます is what comes after it."
+        }
+      ],
+      "culture": "Since April 2022 you are legally a 大人 in Japan at 18. Before that it was 20. Buying alcohol and cigarettes is still only allowed from 20. Most towns also still hold their January ceremony for people of about 20, and many of them come in kimono."
+    },
+    {
+      "slug": "if-you-push",
+      "title": "Push it and it opens: と and ば",
+      "goal": "Say what always follows, and what it takes to get there.",
+      "description": "Learn two more ways to say if in Japanese: と for things that always follow, and ば for what is needed. Use a vending machine and ask what you should do.",
+      "intro": "You push the button and the door opens. Every time. For such things Japanese uses a short と. A second ending, ば, says what it takes: if you hurry, you'll make it. With ば you can also ask one very useful question: what should I do?",
+      "sentence": {
+        "text": "この ボタン を {押|お}す と、ドア が {開|あ}きます。",
+        "translation": "When you push this button, the door opens.",
+        "parts": [
+          { "t": "この", "means": "this" },
+          { "t": "ボタン", "means": "button" },
+          { "t": "を", "means": "marks the object" },
+          { "t": "{押|お}す", "means": "to push", "note": "A verb before と is in the dictionary form or the ない form." },
+          { "t": "と", "means": "when, if", "note": "Whenever the first thing happens, the second one follows.", "grammar": true },
+          { "t": "ドア", "means": "door" },
+          { "t": "が", "means": "marks what opens" },
+          { "t": "{開|あ}きます", "means": "opens", "note": "The door opens by itself, so it is 開く and not 開ける." }
+        ]
+      },
+      "words": ["botan", "aku", "jidouhanbaiki", "saku", "yu", "danbou", "bangou", "kisetsu"],
+      "grammar": {
+        "title": "と: it always follows. ば: that's what it takes",
+        "body": [
+          "Put と after the dictionary form or after ない: 春が来ると、花が咲きます. The second part follows by itself, every time. It fits machines, nature and directions: 右に曲がると、駅があります.",
+          "After と comes no request, no suggestion and no wish of your own. For those, go back to たら: 駅に着いたら、電話をかけてください. It is also the safe choice when you can't decide between たら and ば.",
+          "ば says what is needed so that something works: 急げば、間に合います, if you hurry, you'll make it. Change the last u-sound of the verb to e and add ば: 押す becomes 押せば, 食べる becomes 食べれば. い-adjectives change い to ければ: 安ければ. You know なければ from なければなりません.",
+          "どうすればいいですか means \"what should I do?\". Any verb fits in there: 何番を押せばいいですか. After nouns and な-adjectives, simply stay with だったら."
+        ],
+        "pattern": "dictionary form + と · verb with e-sound + ば",
+        "table": {
+          "head": ["Word", "と", "ば"],
+          "rows": [
+            ["{押|お}す", "{押|お}す と", "{押|お}せば"],
+            ["{咲|さ}く", "{咲|さ}く と", "{咲|さ}けば"],
+            ["{使|つか}う", "{使|つか}う と", "{使|つか}えば"],
+            ["{待|ま}つ", "{待|ま}つ と", "{待|ま}てば"],
+            ["{開|あ}ける", "{開|あ}ける と", "{開|あ}ければ"],
+            ["{来|く}る", "{来|く}る と", "{来|く}れば"],
+            ["する", "する と", "すれば"],
+            ["{押|お}さない", "{押|お}さない と", "{押|お}さなければ"],
+            ["{安|やす}い", "{安|やす}い と", "{安|やす}ければ"],
+            ["いい", "いい と", "よければ"]
+          ]
+        },
+        "examples": [
+          { "text": "{春|はる} が {来|く}る と、{花|はな} が {咲|さ}きます。", "translation": "When spring comes, the flowers bloom." },
+          { "text": "この ボタン を {押|お}せば、お{湯|ゆ} が {出|で}ます。", "translation": "If you push this button, hot water comes out." },
+          { "text": "どう すれば いい です か。", "translation": "What should I do?" }
+        ],
+        "tip": "と is a machine: push, and it happens. ば is a key: this is what you need.",
+        "check": {
+          "q": "Which one can NOT come after 窓を開けると?",
+          "options": ["寒いです", "風が入ります", "閉めてください"],
+          "answer": 2,
+          "why": "閉めてください is a request, and と can't stand before one. The other two just happen when the window is open."
+        }
+      },
+      "fill": [
+        {
+          "text": "{角|かど} を {右|みぎ} に {曲|ま}がる __、 {銀行|ぎんこう} が あります。",
+          "translation": "If you turn right at the corner, there is a bank.",
+          "options": ["と", "ば", "たら"],
+          "answer": 0,
+          "why": "曲がる is the dictionary form, and only と can follow it. The others would be 曲がれば and 曲がったら."
+        },
+        {
+          "text": "__、{間|ま}に{合|あ}います。",
+          "translation": "If you hurry, you'll make it.",
+          "options": ["{急|いそ}ぐば", "{急|いそ}ぎば", "{急|いそ}げば"],
+          "answer": 2,
+          "why": "The last sound of 急ぐ changes from gu to ge, and then comes ば."
+        },
+        { "text": "{安|やす}__、{買|か}います。", "translation": "If it's cheap, I'll buy it.", "options": ["くば", "ければ", "いば"], "answer": 1, "why": "い-adjectives drop い and take ければ." }
+      ],
+      "build": [
+        { "en": "When you turn on the heating, it's warm.", "tiles": ["{暖房|だんぼう}", "を", "つける", "と、", "{暖|あたた}かい", "です。"] },
+        {
+          "en": "If you turn left at the corner, there is a vending machine.",
+          "tiles": ["{角|かど} を", "{左|ひだり} に", "{曲|ま}がる", "と、", "{自動販売機|じどうはんばいき} が", "あります。"],
+          "also": [["{左|ひだり} に", "{角|かど} を", "{曲|ま}がる", "と、", "{自動販売機|じどうはんばいき} が", "あります。"]]
+        },
+        { "en": "Which number should I press?", "tiles": ["{何番|なんばん}", "を", "{押|お}せば", "いい", "です か。"] }
+      ],
+      "grow": [
+        { "text": "ドア が {開|あ}きます。", "translation": "The door opens.", "note": "This is the result, and it stays at the end." },
+        { "text": "ボタン を {押|お}す と、ドア が {開|あ}きます。", "translation": "When you push the button, the door opens.", "note": "What makes it happen goes in front, closed with と." },
+        { "text": "この ボタン を {押|お}す と、ドア が {開|あ}きます。", "translation": "When you push this button, the door opens.", "note": "この points at the button." },
+        { "text": "この {赤|あか}い ボタン を {押|お}す と、{玄関|げんかん} の ドア が {開|あ}きます。", "translation": "When you push this red button, the front door opens.", "note": "Each noun gets its own describing word in front." }
+      ],
+      "mistakes": [
+        { "en": "When you get to the station, please wait.", "wrong": "{駅|えき} に {着|つ}く と、{待|ま}って ください。", "right": "{駅|えき} に {着|つ}いたら、{待|ま}って ください。", "why": "A request can't follow と. たら takes any ending you like." },
+        {
+          "en": "If it isn't expensive, I'll buy it.",
+          "wrong": "{高|たか}い じゃ なければ、{買|か}います。",
+          "right": "{高|たか}く なければ、{買|か}います。",
+          "why": "The \"not\" of 高い is 高くない, so the \"if not\" is 高くなければ. じゃ is for nouns and な-adjectives."
+        }
+      ],
+      "dialogue": {
+        "scene": "A cold morning. Anna stands at a vending machine, and Kenta walks by.",
+        "lines": [
+          { "who": "Anna", "text": "すみません。コーヒー を {買|か}いたい です。どう すれば いい です か。", "translation": "Excuse me. I'd like to buy a coffee. What should I do?" },
+          { "who": "Kenta", "text": "お{金|かね} を {入|い}れて、{番号|ばんごう} を {押|お}す と、{出|で}ます よ。", "translation": "Put in the money, press the number, and it comes out." },
+          { "who": "Anna", "text": "{七番|ななばん} です ね。 …… あ、これ は コーヒー じゃ ありません！", "translation": "Number seven, right? … Oh, this isn't coffee!" },
+          { "who": "Kenta", "text": "{七番|ななばん} は スープ です よ。コーヒー は {八番|はちばん} です。", "translation": "Number seven is soup. Coffee is number eight." },
+          { "who": "Anna", "text": "えっ、スープ も あります か。", "translation": "Really, they have soup too?" },
+          { "who": "Kenta", "text": "{寒|さむ}い {季節|きせつ} は スープ も おいしい です よ。{飲|の}んで みません か。", "translation": "In the cold season soup tastes good too. Why don't you try it?" },
+          { "who": "Anna", "text": "はい。 …… わあ、おいしい！ {明日|あした} も {七番|ななばん} を {押|お}します。", "translation": "OK. … Wow, that's good! I'll press seven again tomorrow." }
+        ],
+        "check": { "q": "Why did Anna get soup?", "options": ["The coffee was sold out", "Anna pressed number seven", "Kenta pressed the button"], "answer": 1, "why": "Kenta explains it: 七番はスープですよ. The coffee is number eight." }
+      },
+      "test": [
+        { "q": "What is the ば-form of 来る?", "options": ["来ば", "来るば", "来れば"], "answer": 2, "why": "来る becomes 来れば, just as する becomes すれば." },
+        {
+          "q": "You want to say \"When spring comes, let's go and see the blossoms\". Which one is right?",
+          "options": ["春が来たら、花見に行きましょう", "春が来ると、花見に行きましょう", "春が来て、花見に行きました"],
+          "answer": 0,
+          "why": "行きましょう is a suggestion, so と can't come before it. たら can."
+        }
+      ],
+      "culture": "Many vending machines in Japan sell hot and cold drinks side by side in the cold months. A blue label usually means cold, a red one hot. Besides coffee and tea you will find cans of corn soup, still warm when they drop out."
+    },
+    {
+      "slug": "even-if",
+      "title": "Even if it's hard: ても",
+      "goal": "Say that something happens anyway, whatever comes.",
+      "description": "Say even if in Japanese with ても, でも and なくても. Learn how to say no matter how much with いくら, and never say never without 決して and ません.",
+      "intro": "With たら, one thing leads to another. But life isn't always like that: it rains, and you go out all the same. For that you need \"even if\", and in Japanese it is just the て-form with も behind it.",
+      "sentence": {
+        "text": "{漢字|かんじ} は {難|むずか}しくて も、{毎日|まいにち} {練習|れんしゅう} します。",
+        "translation": "Even if kanji are difficult, I practise every day.",
+        "parts": [
+          { "t": "{漢字|かんじ}", "means": "kanji" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{難|むずか}しくて も", "means": "even if they are difficult", "note": "The て-form of 難しい is 難しくて. も adds the \"even\".", "grammar": true },
+          { "t": "{毎日|まいにち}", "means": "every day" },
+          { "t": "{練習|れんしゅう} します", "means": "practise" }
+        ]
+      },
+      "words": ["renshuu", "ganbaru", "shippai", "oboeru", "hantai", "kesshite", "omoidasu", "fukushuu"],
+      "grammar": {
+        "title": "て-form + も: even if",
+        "body": [
+          "Take the て-form and add も: 雨が降っても、行きます, even if it rains, I'll go. The first part doesn't stop the second. You know this も from 食べてもいいです, \"it's fine even if you eat\".",
+          "い-adjectives end in くても: 高くても. Nouns and な-adjectives take でも: 日曜日でも, even on a Sunday. The negative is なくても: 熱がなくても, even without a fever.",
+          "With いくら in front it means \"no matter how much\": いくら練習しても, no matter how much I practise. Other question words work too: 何を食べても, whatever I eat. 誰が来ても, whoever comes.",
+          "決して, never, makes such sentences even stronger. It always needs a negative at the end: 失敗しても、決してやめません."
+        ],
+        "pattern": "(いくら) て-form + も、 …",
+        "table": {
+          "head": ["Word", "て-form", "Even if"],
+          "rows": [
+            ["{降|ふ}る", "{降|ふ}って", "{降|ふ}って も"],
+            ["{頑張|がんば}る", "{頑張|がんば}って", "{頑張|がんば}って も"],
+            ["{飲|の}む", "{飲|の}んで", "{飲|の}んで も"],
+            ["{覚|おぼ}える", "{覚|おぼ}えて", "{覚|おぼ}えて も"],
+            ["{来|く}る", "{来|き}て", "{来|き}て も"],
+            ["{失敗|しっぱい} する", "{失敗|しっぱい} して", "{失敗|しっぱい} して も"],
+            ["{来|こ}ない", "{来|こ}なくて", "{来|こ}なくて も"],
+            ["{高|たか}い", "{高|たか}くて", "{高|たか}くて も"],
+            ["{有名|ゆうめい} だ", "{有名|ゆうめい} で", "{有名|ゆうめい} で も"],
+            ["{雨|あめ} だ", "{雨|あめ} で", "{雨|あめ} で も"]
+          ]
+        },
+        "examples": [
+          { "text": "{親|おや} が {反対|はんたい} して も、{外国|がいこく} で {働|はたら}きます。", "translation": "Even if my parents are against it, I'll work abroad." },
+          { "text": "いくら {覚|おぼ}えて も、{忘|わす}れます。", "translation": "No matter how much I memorize, I forget it." },
+          { "text": "{日曜日|にちようび} で も {六時|ろくじ} に {起|お}きます。", "translation": "Even on Sundays I get up at six." }
+        ],
+        "tip": "たら: it rains, so the plan changes. ても: it rains, and the plan stays.",
+        "check": {
+          "q": "What does 雨でも行きます mean?",
+          "options": ["I'll go if it rains", "I'll go even if it rains", "I won't go because of the rain"],
+          "answer": 1,
+          "why": "雨 is a noun, so \"even if\" is でも. The rain changes nothing: 行きます."
+        }
+      },
+      "fill": [
+        { "text": "{高|たか}__、{買|か}います。", "translation": "I'll buy it even if it's expensive.", "options": ["いて も", "で も", "くて も"], "answer": 2, "why": "The て-form of 高い is 高くて. Add も for \"even if\"." },
+        {
+          "text": "{薬|くすり} を __、{治|なお}りません。",
+          "translation": "Even if I take medicine, it doesn't get better.",
+          "options": ["{飲|の}んで も", "{飲|の}んだら", "{飲|の}む と"],
+          "answer": 0,
+          "why": "You expect medicine to help, but it doesn't. That \"even if\" is ても."
+        },
+        { "text": "お{金|かね} が __、{楽|たの}しい です。", "translation": "Even without money, it's fun.", "options": ["ないで も", "なくて も", "なかった も"], "answer": 1, "why": "ない changes like an い-adjective: なくて, and then も." }
+      ],
+      "build": [
+        { "en": "Even if I fail, I will never quit.", "tiles": ["{失敗|しっぱい} して", "も、", "{決|けっ}して", "やめません。"] },
+        { "en": "I'll go to work even if I'm tired.", "tiles": ["{疲|つか}れて", "いて", "も、", "{仕事|しごと} に", "{行|い}きます。"] },
+        { "en": "No matter how much I practise, I'm bad at it.", "tiles": ["いくら", "{練習|れんしゅう} して", "も、", "{下手|へた}", "です。"] }
+      ],
+      "grow": [
+        { "text": "{練習|れんしゅう} します。", "translation": "I practise.", "note": "One verb, one sentence." },
+        { "text": "{毎日|まいにち} {練習|れんしゅう} します。", "translation": "I practise every day.", "note": "How often goes before the verb." },
+        { "text": "{難|むずか}しくて も、{毎日|まいにち} {練習|れんしゅう} します。", "translation": "Even if it's difficult, I practise every day.", "note": "What could stop you goes in front, with ても." },
+        { "text": "いくら {難|むずか}しくて も、{毎日|まいにち} {練習|れんしゅう} します。", "translation": "No matter how difficult it is, I practise every day.", "note": "いくら turns \"even if\" into \"no matter how\"." }
+      ],
+      "mistakes": [
+        {
+          "en": "I'll go even if it rains.",
+          "wrong": "{雨|あめ} が {降|ふ}ったら、{行|い}きます。",
+          "right": "{雨|あめ} が {降|ふ}って も、{行|い}きます。",
+          "why": "With たら you are waiting for the rain: if it rains, then I'll go. \"Even if\" needs ても."
+        },
+        { "en": "I will never forget this.", "wrong": "これ は {決|けっ}して {忘|わす}れます。", "right": "これ は {決|けっ}して {忘|わす}れません。", "why": "決して only makes a \"no\" stronger. The \"no\" itself has to be in the verb: 忘れません." }
+      ],
+      "dialogue": {
+        "scene": "Minji sits in a café with a pile of kanji cards. Sakura sits down too.",
+        "lines": [
+          { "who": "Minji", "text": "{漢字|かんじ} は、いくら {覚|おぼ}えて も、{忘|わす}れます。", "translation": "No matter how many kanji I memorize, I forget them." },
+          { "who": "Sakura", "text": "{私|わたし} も {子供|こども} の とき、よく {忘|わす}れました。", "translation": "I often forgot them too when I was a child." },
+          { "who": "Minji", "text": "{日本人|にほんじん} で も {忘|わす}れます か。", "translation": "Even Japanese people forget them?" },
+          { "who": "Sakura", "text": "{大人|おとな} で も {忘|わす}れます よ。だから、{復習|ふくしゅう} が {大切|たいせつ} です。", "translation": "Even adults forget them. That's why review is important." },
+          { "who": "Minji", "text": "{間違|まちが}えて も いい です か。", "translation": "Is it OK to make mistakes?" },
+          { "who": "Sakura", "text": "はい。{失敗|しっぱい} して も、{続|つづ}けて ください。", "translation": "Yes. Even if you fail, keep going." },
+          { "who": "Minji", "text": "ありがとう ございます。じゃあ、この {漢字|かんじ} は どう {読|よ}みます か。", "translation": "Thank you. So how do you read this kanji?" },
+          { "who": "Sakura", "text": "それ は ……。{思|おも}い{出|だ}したら、{電話|でんわ} を かけます！", "translation": "That one is … When I remember, I'll call you!" }
+        ],
+        "check": {
+          "q": "Why does Sakura want to call later?",
+          "options": ["Sakura has forgotten how to read it", "Sakura has no time for review", "Minji's card is too hard to see"],
+          "answer": 0,
+          "why": "思い出したら means \"when I remember\". So even Sakura has forgotten this kanji."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"Even if I'm tired, I run every day\"?", "options": ["疲れたら、毎日走ります", "疲れたから、毎日走ります", "疲れていても、毎日走ります"], "answer": 2, "why": "Being tired doesn't stop you, so it is ても: 疲れていても." },
+        {
+          "q": "What does 誰が反対しても、結婚します mean?",
+          "options": ["Nobody is against the marriage", "I'll marry, whoever is against it", "If someone is against it, I won't marry"],
+          "answer": 1,
+          "why": "A question word plus ても means \"no matter who\". The wedding takes place in any case."
+        }
+      ],
+      "culture": "The proverb 七転び八起き says \"fall seven times, get up eight\". Its symbol is the round red daruma doll, which always rolls back upright. Many people paint in one eye when they set a goal, and the second one when they have reached it."
+    },
+    {
+      "slug": "it-gets-warmer",
+      "title": "It's getting warmer: くなる, になる",
+      "goal": "Say how people, places and the weather change.",
+      "description": "Talk about change in Japanese with くなる and になる, and say what you have started doing or learned to do with ようになる. Weather, health and growing up.",
+      "intro": "Children grow, days get longer, habits change. For all of that Japanese has one verb: なる, to become. You only need to know what to put in front of it: く, に or ように.",
+      "sentence": {
+        "text": "{春|はる} に なって、だんだん {暖|あたた}かく なりました。",
+        "translation": "Spring came, and it gradually got warmer.",
+        "parts": [
+          { "t": "{春|はる}", "means": "spring" },
+          { "t": "に", "means": "marks what it becomes", "note": "Nouns take に before なる.", "grammar": true },
+          { "t": "なって", "means": "became, and", "note": "The て-form of なる links the two parts.", "grammar": true },
+          { "t": "だんだん", "means": "gradually, little by little" },
+          { "t": "{暖|あたた}かく", "means": "warm", "note": "暖かい changes its い to く before なる.", "grammar": true },
+          { "t": "なりました", "means": "became, got", "note": "The change has happened, so it's in the past.", "grammar": true }
+        ]
+      },
+      "words": ["naru", "dandan", "sei", "kawaru", "nareru", "fueru", "futoru", "yaseru"],
+      "grammar": {
+        "title": "く + なる, に + なる, ように + なる",
+        "body": [
+          "い-adjectives change い to く before なる: 寒くなる, to get cold. いい becomes よくなる, to get better. Nouns and な-adjectives take に: 医者になる, to become a doctor. 静かになる, to get quiet.",
+          "If you can see the change already, use the past: 背が高くなりましたね, you've got taller! English often says \"it is cold now\" where Japanese says 寒くなりました.",
+          "For a new habit or a new skill, take the dictionary form plus ようになる: 早く起きるようになりました, I get up early now. 日本語ができるようになりました, now I can speak Japanese. If you have stopped, ない turns into なく: 食べなくなりました, I don't eat it any more.",
+          "Some verbs have the change built in, so they don't need なる: 太る, 痩せる, 増える, 変わる, 慣れる. Say 痩せました, I've lost weight. 慣れる and 変わる go with に: 仕事に慣れました, I've got used to the work."
+        ],
+        "pattern": "い → く / noun + に / verb + ように + なる",
+        "table": {
+          "head": ["Word", "With なる", "Meaning"],
+          "rows": [
+            ["{寒|さむ}い", "{寒|さむ}く なる", "get cold"],
+            ["いい", "よく なる", "get better"],
+            ["{元気|げんき}", "{元気|げんき} に なる", "get well"],
+            ["{大人|おとな}", "{大人|おとな} に なる", "grow up"],
+            ["{早|はや}く {起|お}きる", "{早|はや}く {起|お}きる よう に なる", "start getting up early"],
+            ["{走|はし}る", "{走|はし}る よう に なる", "start running"],
+            ["{来|く}る", "{来|く}る よう に なる", "start coming"],
+            ["できる", "できる よう に なる", "become able to"],
+            ["{運動|うんどう} する", "{運動|うんどう} する よう に なる", "start exercising"],
+            ["{食|た}べない", "{食|た}べなく なる", "stop eating"]
+          ]
+        },
+        "examples": [
+          { "text": "{背|せい} が {高|たか}く なりました ね。", "translation": "You've got taller!" },
+          { "text": "{将来|しょうらい}、{先生|せんせい} に なりたい です。", "translation": "I want to become a teacher in the future." },
+          { "text": "{毎朝|まいあさ} {走|はし}る よう に なりました。", "translation": "I've started running every morning." }
+        ],
+        "tip": "い-adjectives swap い for く. Nouns and な-adjectives take に, and that includes きれい.",
+        "check": { "q": "How do you say \"I want to become a doctor\"?", "options": ["医者くなりたいです", "医者なりたいです", "医者になりたいです"], "answer": 2, "why": "医者 is a noun, so に goes before なる. く is only for い-adjectives." }
+      },
+      "fill": [
+        { "text": "{部屋|へや} が {暗|くら}__ なりました。", "translation": "The room got dark.", "options": ["く", "に", "い"], "answer": 0, "why": "暗い is an い-adjective. Its い becomes く before なる." },
+        {
+          "text": "この {町|まち} は にぎやか __ なりました。",
+          "translation": "This town has become lively.",
+          "options": ["く", "な", "に"],
+          "answer": 2,
+          "why": "にぎやか is a な-adjective. Before a noun it takes な, but before なる it takes に."
+        },
+        { "text": "{日本語|にほんご} が __ よう に なりました。", "translation": "I can speak Japanese now.", "options": ["できて", "できる", "でき"], "answer": 1, "why": "The dictionary form stands before ようになる." }
+      ],
+      "build": [
+        {
+          "en": "The number of foreigners has gradually increased.",
+          "tiles": ["{外国人|がいこくじん}", "が", "だんだん", "{増|ふ}えました。"],
+          "also": [["だんだん", "{外国人|がいこくじん}", "が", "{増|ふ}えました。"]]
+        },
+        { "en": "My child has got taller.", "tiles": ["{子供|こども} の", "{背|せい}", "が", "{高|たか}く", "なりました。"] },
+        { "en": "Kenta has started eating breakfast.", "tiles": ["{健太|けんた} さん は", "{朝|あさ}ご{飯|はん} を", "{食|た}べる", "よう に", "なりました。"] }
+      ],
+      "grow": [
+        { "text": "{暖|あたた}かく なりました。", "translation": "It got warm.", "note": "い becomes く, and なりました says that it has changed." },
+        { "text": "だんだん {暖|あたた}かく なりました。", "translation": "It gradually got warmer.", "note": "だんだん shows that it took its time." },
+        { "text": "{春|はる} に なって、だんだん {暖|あたた}かく なりました。", "translation": "Spring came, and it gradually got warmer.", "note": "The reason comes first, linked with なって." },
+        { "text": "{春|はる} に なって、{朝|あさ} も {夜|よる} も だんだん {暖|あたた}かく なりました。", "translation": "Spring came, and both mornings and nights gradually got warmer.", "note": "も … も means \"both … and\"." }
+      ],
+      "mistakes": [
+        { "en": "It has got cold.", "wrong": "{寒|さむ}い に なりました。", "right": "{寒|さむ}く なりました。", "why": "に is for nouns and な-adjectives. An い-adjective changes its own ending to く." },
+        { "en": "I've lost weight.", "wrong": "{痩|や}せる に なりました。", "right": "{痩|や}せました。", "why": "痩せる already means \"to become thin\". It needs no なる." }
+      ],
+      "dialogue": {
+        "scene": "Tanaka and Yamada run into each other. They haven't met for three years.",
+        "lines": [
+          { "who": "Tanaka", "text": "{山田|やまだ} さん！ {髪|かみ} が {短|みじか}く なりました ね。", "translation": "Yamada! Your hair has got shorter." },
+          { "who": "Yamada", "text": "はい。{田中|たなか} さん は {痩|や}せました ね。", "translation": "Yes. And you've lost weight, Tanaka." },
+          { "who": "Tanaka", "text": "{毎日|まいにち} {自転車|じてんしゃ} で {会社|かいしゃ} に {行|い}く よう に なりました。", "translation": "I've started going to work by bike every day." },
+          { "who": "Yamada", "text": "すごい です ね。{私|わたし} は {太|ふと}りました。", "translation": "That's great. I've put on weight." },
+          { "who": "Tanaka", "text": "{仕事|しごと} が {忙|いそが}しく なりました か。", "translation": "Has your work got busier?" },
+          { "who": "Yamada", "text": "いいえ。{子供|こども} が ケーキ を {作|つく}る よう に なりました。{毎日|まいにち} {作|つく}ります。", "translation": "No. My child has started baking cakes. Every day." },
+          { "who": "Tanaka", "text": "おいしい です か。", "translation": "Are they good?" },
+          { "who": "Yamada", "text": "はい。だんだん {上手|じょうず} に なりました。だから、{困|こま}って います！", "translation": "Yes. They've got better and better. That's the problem!" }
+        ],
+        "check": {
+          "q": "Why has Yamada put on weight?",
+          "options": ["Yamada has no time to cook", "Yamada goes to work by car", "Yamada's child bakes cakes"],
+          "answer": 2,
+          "why": "子供がケーキを作るようになりました: the child has started baking, and the cakes are good."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you say \"It has become quiet\"?",
+          "options": ["静かくなりました", "静かになりました", "静かなりました", "静かなになりました"],
+          "answer": 1,
+          "why": "静か is a な-adjective, although it ends in か and not in い. It takes に before なる."
+        },
+        {
+          "q": "What does 納豆を食べるようになりました mean?",
+          "options": ["I eat natto now, but I didn't before", "I ate natto for the first time", "I decided to stop eating natto"],
+          "answer": 0,
+          "why": "ようになりました is about a new habit. A first time would be 初めて食べました."
+        }
+      ],
+      "culture": "On the old Japanese calendar spring begins around 4 February, 立春, when it is still freezing. The saying 三寒四温, \"three cold, four warm\", describes what comes next: a few cold days, a few warm ones, and slowly it is spring."
+    },
+    {
+      "slug": "make-it-smaller",
+      "title": "Make it quieter, please: くする, にする",
+      "goal": "Change things, order food and say what you try to do.",
+      "description": "Ask people to change things in Japanese with くする and にする, order food with にします, and say what you try to do with ようにする. With a story about a piano.",
+      "intro": "Last lesson, things changed by themselves. Now somebody changes them: you turn the sound down, you cut the cake in half. Just put する where なる was. And the same にする is how you say what you'll have in a restaurant.",
+      "sentence": {
+        "text": "{音|おと} を {小|ちい}さく して ください。",
+        "translation": "Please turn the sound down.",
+        "parts": [
+          { "t": "{音|おと}", "means": "sound" },
+          { "t": "を", "means": "marks the object", "note": "Somebody changes the sound, so it takes を." },
+          { "t": "{小|ちい}さく", "means": "small", "note": "小さい changes its い to く, as before なる.", "grammar": true },
+          { "t": "して", "means": "make", "note": "The て-form of する.", "grammar": true },
+          { "t": "ください", "means": "please" }
+        ]
+      },
+      "words": ["oto", "hanbun", "usui", "atsui-24", "satou", "sageru", "ageru", "kaeru-1007"],
+      "grammar": {
+        "title": "くする, にする: you make the change",
+        "body": [
+          "なる and する are a pair. 部屋が暖かくなりました: the room got warm. 部屋を暖かくしました: somebody made it warm. The word in front changes the same way, く for い-adjectives and に for the rest. Only the particle is new: what you change takes を.",
+          "にします also means that you have decided. In a restaurant, say コーヒーにします, I'll have coffee. It works for days, colours and presents as well: 土曜日にします.",
+          "ようにする is about effort. 毎日運動するようにしています means \"I try to exercise every day\". With ない you try to avoid something: 遅れないようにします, I'll make sure I'm not late.",
+          "A few verbs have the change built in, so they need no する: 上げる, to raise. 下げる, to lower. 変える, to change: 予約を変えます."
+        ],
+        "pattern": "A を + く / に + する · verb + ようにする",
+        "table": {
+          "head": ["Word", "It changes: なる", "You change it: する"],
+          "rows": [
+            ["{小|ちい}さい", "{小|ちい}さく なる", "{小|ちい}さく する"],
+            ["{薄|うす}い", "{薄|うす}く なる", "{薄|うす}く する"],
+            ["いい", "よく なる", "よく する"],
+            ["{静|しず}か", "{静|しず}か に なる", "{静|しず}か に する"],
+            ["{半分|はんぶん}", "{半分|はんぶん} に なる", "{半分|はんぶん} に する"],
+            ["{寝|ね}る", "{寝|ね}る よう に なる", "{寝|ね}る よう に する"]
+          ]
+        },
+        "examples": [
+          { "text": "{味|あじ} を {少|すこ}し {薄|うす}く して ください。", "translation": "Please make the taste a little lighter." },
+          { "text": "{私|わたし} は {抹茶|まっちゃ} に します。", "translation": "I'll have matcha." },
+          { "text": "{砂糖|さとう} を {使|つか}わない よう に して います。", "translation": "I try not to use sugar." }
+        ],
+        "tip": "なる: it happens. する: somebody does it.",
+        "check": {
+          "q": "The waiter asks what you want. How do you say \"I'll have the fish\"?",
+          "options": ["魚になります", "魚にします", "魚くします"],
+          "answer": 1,
+          "why": "にします says what you have chosen. 魚になります would mean that you turn into a fish."
+        }
+      },
+      "fill": [
+        { "text": "{部屋|へや} を {明|あか}る__ して ください。", "translation": "Please make the room brighter.", "options": ["く", "い", "に"], "answer": 0, "why": "明るい is an い-adjective, so い becomes く before する." },
+        { "text": "ケーキ を {半分|はんぶん} __ しましょう。", "translation": "Let's cut the cake in half.", "options": ["く", "を", "に"], "answer": 2, "why": "半分 is a noun, and nouns take に before する." },
+        {
+          "text": "{早|はや}く {寝|ね}る __ して います。",
+          "translation": "I try to go to bed early.",
+          "options": ["に", "よう に", "く"],
+          "answer": 1,
+          "why": "For something you make an effort to do, use the dictionary form plus ようにする."
+        }
+      ],
+      "build": [
+        {
+          "en": "Please make the meat thicker.",
+          "tiles": ["{肉|にく}", "を", "もっと", "{厚|あつ}く", "して", "ください。"],
+          "also": [["もっと", "{肉|にく}", "を", "{厚|あつ}く", "して", "ください。"]]
+        },
+        { "en": "I'll take the blue shirt.", "tiles": ["{青|あお}い", "シャツ", "に", "します。"] },
+        { "en": "I try not to be late for meetings.", "tiles": ["{会議|かいぎ} に", "{遅|おく}れない", "よう に", "して", "います。"] }
+      ],
+      "grow": [
+        { "text": "{小|ちい}さく して ください。", "translation": "Please make it smaller.", "note": "い becomes く, and してください makes it a request." },
+        { "text": "{音|おと} を {小|ちい}さく して ください。", "translation": "Please turn the sound down.", "note": "What should change goes in front, with を." },
+        { "text": "テレビ の {音|おと} を {小|ちい}さく して ください。", "translation": "Please turn the TV down.", "note": "の tells which sound you mean." },
+        { "text": "テレビ の {音|おと} を {少|すこ}し {小|ちい}さく して ください。", "translation": "Please turn the TV down a little.", "note": "少し makes the request softer. It stands before the word it goes with." },
+        {
+          "text": "{赤|あか}ちゃん が {寝|ね}て いる ので、テレビ の {音|おと} を {少|すこ}し {小|ちい}さく して ください。",
+          "translation": "The baby is sleeping, so please turn the TV down a little.",
+          "note": "Give the reason first, with ので. That is polite."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "Please make the room warmer.",
+          "wrong": "{部屋|へや} を もっと {暖|あたた}かく なって ください。",
+          "right": "{部屋|へや} を もっと {暖|あたた}かく して ください。",
+          "why": "You ask somebody to change the room, so it is する. なる only says that something happens, so it can't go with を."
+        },
+        { "en": "I'll have tea, please. (You are ordering.)", "wrong": "お{茶|ちゃ} を します。", "right": "お{茶|ちゃ} に します。", "why": "What you choose takes に. お茶をする means going out for tea with someone." }
+      ],
+      "dialogue": {
+        "scene": "Nine in the evening at a café. Mark wants to sleep well tonight.",
+        "lines": [
+          { "who": "Clerk", "text": "{何|なに} に します か。", "translation": "What would you like?" },
+          { "who": "Mark", "text": "コーヒー に します。でも、{砂糖|さとう} を {半分|はんぶん} に して ください。", "translation": "I'll have a coffee. But please halve the sugar." },
+          { "who": "Clerk", "text": "はい。{大|おお}きい コーヒー に します か。", "translation": "OK. Would you like a large one?" },
+          { "who": "Mark", "text": "いいえ、{小|ちい}さい コーヒー に します。それから、{薄|うす}く して ください。", "translation": "No, I'll have a small one. And please make it weak." },
+          { "who": "Clerk", "text": "{少|すこ}し {薄|うす}く します か。", "translation": "A little weaker?" },
+          { "who": "Mark", "text": "もっと、もっと {薄|うす}く して ください。", "translation": "Weaker, much weaker, please." },
+          { "who": "Clerk", "text": "それ は …… お{湯|ゆ} です ね。", "translation": "That would be … hot water." },
+          { "who": "Mark", "text": "いい です ね。じゃあ、お{湯|ゆ} に します！", "translation": "Sounds good. Then I'll have hot water!" }
+        ],
+        "check": {
+          "q": "Why does the clerk speak of hot water?",
+          "options": ["The café has no coffee left", "Mark asked for tea first", "So little coffee would be left"],
+          "answer": 2,
+          "why": "Mark wants the coffee もっと薄く, weaker and weaker. In the end it is only お湯."
+        }
+      },
+      "story": {
+        "title": "The piano next door",
+        "lines": [
+          { "text": "{私|わたし} の アパート は {静|しず}か でした。でも、{去年|きょねん} の {秋|あき}、{変|か}わりました。", "translation": "My apartment was quiet. But last autumn that changed." },
+          { "text": "{夜|よる} に なる と、{隣|となり} の {人|ひと} が ピアノ を {弾|ひ}く よう に なりました。とても {下手|へた} でした。", "translation": "The person next door started playing the piano when night came. They were very bad at it." },
+          { "text": "「{音|おと} を {小|ちい}さく して ください」と {言|い}いたかった です。でも、{恥|は}ずかしくて、{言|い}いません でした。", "translation": "I wanted to say \"Please turn the sound down\". But I was embarrassed and didn't say it." },
+          { "text": "{日曜日|にちようび}、{玄関|げんかん} で {隣|となり} の {人|ひと} に {会|あ}いました。{八十歳|はちじゅっさい} の おじいさん でした。", "translation": "On Sunday I met my neighbour at the front door. It was an old man of eighty." },
+          {
+            "text": "「{来年|らいねん}、{妻|つま} の {誕生日|たんじょうび} に ピアノ を {弾|ひ}きたい です。だから、{毎日|まいにち} {練習|れんしゅう} して います。うるさかったら、{言|い}って ください。」",
+            "translation": "\"I want to play the piano on my wife's birthday next year. So I practise every day. If it's too loud, please tell me.\""
+          },
+          { "text": "{私|わたし} は「いくら {音|おと} が {大|おお}きくて も、いい です よ」と {言|い}いました。", "translation": "I said, \"It's fine, no matter how loud it is.\"" },
+          { "text": "おじいさん は {毎日|まいにち} {頑張|がんば}って、だんだん {上手|じょうず} に なりました。", "translation": "The old man worked hard every day and gradually got better." },
+          { "text": "{今|いま} は、ピアノ の {音|おと} が ない と、{寂|さび}しい です。", "translation": "Now I feel lonely when there is no piano." }
+        ],
+        "check": {
+          "q": "Why does the old man practise every day?",
+          "options": ["The neighbours asked him to", "He wants to play for a birthday", "He teaches piano at a school"],
+          "answer": 1,
+          "why": "He says it himself: 誕生日にピアノを弾きたいです. 妻 means \"my wife\"."
+        }
+      },
+      "test": [
+        {
+          "q": "部屋が暖かくなりました and 部屋を暖かくしました. What is the difference?",
+          "options": ["The second one is more polite", "The first one is about tomorrow", "In the second one, somebody did it"],
+          "answer": 2,
+          "why": "なる says that it got warm. する says that somebody made it warm, and so the room takes を."
+        },
+        {
+          "q": "How do you say \"I try to exercise every day\"?",
+          "options": ["毎日運動するようにしています", "毎日運動するようになります", "毎日運動にします"],
+          "answer": 0,
+          "why": "Effort is ようにする, and ています shows that you keep doing it. ようになる would be a change that comes about."
+        }
+      ],
+      "culture": "Some ramen shops ask how you want your bowl: how firm the noodles, how strong the taste, how much oil. For a lighter taste say 薄め, for a stronger one 濃いめ. If everything is fine as it is, 普通で is enough."
+    }
+  ]
+}

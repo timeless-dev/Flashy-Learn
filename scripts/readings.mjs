@@ -7,16 +7,28 @@ import path from "node:path";
 import { romanizeKorean } from "../src/lib/hangul.ts";
 import { isHan, splitPinyin, toneOf } from "../src/lib/chinese.ts";
 import { furigana, kanaSound, kanaToRomaji, plainReading } from "../src/lib/japanese.ts";
-import { readLessons } from "./lessons-lib.mjs";
+import { japaneseTexts, readLessons } from "./lessons-lib.mjs";
+import { kanaText, plainText, romajiOf } from "../src/lib/ruby.ts";
 import { textsWithReadings } from "./readings-lib.mjs";
 import { scriptRuns } from "../src/lib/readings.ts";
 
 // Corrections by hand, for a whole phrase as it stands in the text.
 const FIXES = {
-  ja: { 就活: "shuukatsu", では: "de wa", 日本: "nihon", 時: "ji", アンナです: "anna desu", 今に寝ます: "ima ni nemasu" },
+  ja: { 就活: "shuukatsu", では: "de wa", 日本: "nihon", 時: "ji", アンナです: "anna desu", 今に寝ます: "ima ni nemasu", 歳を取る: "toshi o toru", 一日: "ichinichi",
+    角で右を曲がってください: "kado de migi o magatte kudasai", 角に右を曲がってください: "kado ni migi o magatte kudasai", 角を右に曲がります: "kado o migi ni magarimasu", 角を曲がります: "kado o magarimasu",
+    家の前を行ったり来たりしました: "ie no mae o ittari kitari shimashita", 猫の額のような庭: "neko no hitai no you na niwa", 十九日: "juukunichi", 令和八年: "reiwa hachinen", "月 火 水 木 金 土 日": "getsu ka sui moku kin do nichi",
+    今家を出るところです: "ima ie o deru tokoro desu", 毎朝公園で走ります: "maiasa kouen de hashirimasu", ふゆのうみ: "fuyu no umi", やまのゆき: "yama no yuki", はいけません: "wa ikemasen", 私はも: "watashi wa mo", 私はも会社員です: "watashi wa mo kaishain desu", きれいだね: "kirei da ne", 勉強してない: "benkyou shitenai",
+    翻訳を直していただけませんか: "hon'yaku o naoshite itadakemasen ka", 雨が降りたいです: "ame ga furitai desu",
+    // Forms that don't exist: wrong answers to choose from.
+    静かくなかった: "shizukakunakatta", 静かくなかったです: "shizukakunakatta desu", 静かくなりました: "shizukaku narimashita", 買あない: "kaanai", 買いない: "kainai", 買られる: "kairareru", 帰ます: "kaemasu", 書ます: "kamasu",
+    来おう: "koou", 来ば: "kuba", 来ろう: "korou", 行っじゃった: "ijjatta", 飲って: "notte", 飲よう: "noyou", 飲みる: "nomiru", 待させる: "masaseru",
+  },
   zh: {},
   ko: {},
 };
+
+// Words in kana that the lessons don't have, and that would fall apart: もの is no も with a の.
+const KANA_WORDS = "もの できない できたら できて はいって はいない ほんと いられない いただけます たがって したがって おおった おおくて おおの おおゆき やまない られます んだって もしも ときたら まちました まっている それから どうどう どうにか またいで よりそう だけだ".split(" ");
 
 const require = createRequire(import.meta.url);
 const TEST = process.argv.includes("--test");
@@ -34,6 +46,7 @@ const cardsOf = (lang) => read(lang, "cards").map((c) => ({ ...c, example: (c.ex
 function dictionary() {
   const all = new Map();
   return {
+    has: (word) => all.has(word),
     add(word, reading, weight = 1) {
       const r = all.get(word) ?? all.set(word, new Map()).get(word);
       r.set(reading, (r.get(reading) ?? 0) + weight);
@@ -207,7 +220,7 @@ const makers = {
       // 〜は〜です: every gap starts a new word, and a particle after it is said as one.
       if (/[〜～]/.test(text)) {
         const pieces = text.split(/[〜～]/);
-        return tidy(pieces.map((p) => (/[\p{L}]/u.test(p) ? p.replace(/^は(?!い[っるりまろれ]|い$|[じずなっんらや])/, "は ").replace(/^へ(?=と|の|$)/, "へ ") : p)).map((p) => (/^(は|へ) /.test(p) ? `${p[0] === "は" ? "wa" : "e"} ${p.slice(2) ? plainSay(dict)(p.slice(2)) : ""}` : p ? plainSay(dict)(p) : "")).join(" ~")).replace(/~ +/g, "~");
+        return tidy(pieces.map((p) => (/[\p{L}]/u.test(p) ? p.replace(/^は(?!い[っるりまろれ]|い$|[じずなっんらや])/, "は ").replace(/^へ(?=と|の|$)/, "へ ") : p)).map((p) => (/^(は|へ) /.test(p) ? `${p[0] === "は" ? "wa" : "e"} ${p.slice(2) ? plainSay(dict)(p.slice(2)) : ""}` : p ? plainSay(dict, true)(p) : "")).join(" ~")).replace(/~ +/g, "~");
       }
       return plainSay(dict)(text);
     };
@@ -235,7 +248,32 @@ const makers = {
           )
           .join(" o "),
       );
-    const plainSay = (dict) => (text) => {
+    // Lessons are written with spaces, so they show where kana words begin and end: あまりしません is あまり しません.
+    const written = [...new Set(japaneseTexts(read("ja", "lessons")))].filter((t) => !/[A-Za-z_]/.test(t));
+    const kanaOnly = (w) => /^[\u3041-\u3096\u30a1-\u30fc]+$/.test(w);
+    const pieces = written.flatMap((t) => t.split(/[\s、。！？「」]+/));
+    const whole = new Set([...pieces.filter(kanaOnly), ...KANA_WORDS]);
+    // かったです after 〜: the first piece may be an ending, as in {高|たか}かった.
+    const endings = new Set(pieces.map((w) => /\}([^{}]+)$/.exec(w)?.[1]).filter((w) => w && kanaOnly(w)));
+    /** The fewest words of our lessons that make up the text, or null. */
+    const cut = (text, open) => {
+      const best = [[]];
+      for (let end = 1; end <= text.length; end++)
+        for (let at = 0; at < end; at++) {
+          const w = text.slice(at, end);
+          const fits = whole.has(w) || (at === 0 && open && endings.has(w));
+          // One letter alone is a particle, and that never comes first.
+          if (!best[at] || !fits || (w.length === 1 && (at === 0 ? !open : !/[はがをにでともかへよねの]/.test(w)))) continue;
+          if (!best[end] || best[at].length + 1 < best[end].length) best[end] = [...best[at], w];
+        }
+      return best[text.length] ?? null;
+    };
+    const plainSay = (dict, after = false) => (text) => {
+      // ています and にします stand for what comes after a word, also without 〜.
+      const open = after || /^[てでに]/.test(text);
+      const [, kana, stop] = /^([\u3041-\u3096\u30a1-\u30fc]*)([。？！]?)$/.exec(text) ?? [];
+      const words = kana && !kanaWords.has(kana) && cut(kana, open);
+      if (words) return tidy(kanaToRomaji(words.join(" ") + stop));
       if (/^[\u3041-\u30ff\s。？！、]+$/.test(text)) {
         if (/\s/.test(text.trim())) return tidy(kanaToRomaji(text.trim().split(/\s+/).map(cutKana).join(" ")));
         if (kanaWords.has(text) || (text.length < 6 && !/[はへを]./.test(text) && !/.[はへを]$/.test(text))) return sayKana(text);
@@ -275,7 +313,7 @@ const makers = {
         const end = tokens[i + n - 1];
         const verb = /動詞|形容詞|助動詞/.test(last?.pos ?? "");
         const joins =
-          !last || t.pos === "記号" || t.pos_detail_1 === "接尾" || last.pos === "接頭詞" ||
+          !last || t.pos === "記号" || t.pos_detail_1 === "接尾" || (last.pos === "接頭詞" && !/^[今朝]$/.test(last.surface_form)) ||
           (t.pos === "助動詞" && verb && !/^(です|でし|だ|だっ|な|で|なら|でしょ|だろ)$/.test(t.surface_form)) ||
           (t.pos_detail_1 === "接続助詞" && /^(て|で|ば|ちゃ|じゃ)$/.test(t.surface_form) && verb) ||
           (last.pos_detail_1 === "数" && (t.pos_detail_1 === "数" || t.pos_detail_2 === "助数詞"));
@@ -289,8 +327,17 @@ const makers = {
       const [a, b] = halves(cards);
       report("ja", b, maker(learn(a)), (c) => kanaToRomaji(c.example_romanization));
     }
-    const dict = learn(cards);
-    const say = maker(dict);
+    // Lessons write the reading into their sentences, so what they explain is said the same way.
+    // The cards come first: a lesson only helps with words they don't have.
+    const [fromCard, fromLesson] = [learn(cards), learn(written.map((t) => ({ example: plainText(t), example_romanization: kanaText(t) })))];
+    const maySay = maker({ get: (word, share) => (fromCard.has(word) ? fromCard : fromLesson).get(word, share) });
+    const known = new Map();
+    // 一日 is tsuitachi or ichinichi: words with two readings are left to the context.
+    for (const t of written) {
+      const [text, roman] = [plainText(t).replace(/。$/, ""), romajiOf(t)];
+      known.set(text, known.has(text) && known.get(text) !== roman ? null : roman);
+    }
+    const say = (r) => known.get(r.replace(/。$/, "")) ?? maySay(r);
     // One kanji that is no word by itself has several readings, and which one depends on the word it is taken from.
     const words = new Set(cards.map((c) => c.term));
     const unsure = (r) => /^[\u3400-\u9fff]$/.test(r) && !words.has(r);

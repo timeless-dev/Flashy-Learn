@@ -9,7 +9,8 @@ import { fileURLToPath } from "node:url";
 import { joinLetters } from "../src/lib/hangul.ts";
 import { fillExercise, mistakeExercise, soundRound } from "../src/lib/lessons/exercises.ts";
 import { added, wordGroups } from "../src/lib/lessons/parts.ts";
-import { lessonProblems, readLessons, readUnits, unitProblems } from "../scripts/lessons-lib.mjs";
+import { japaneseProblems, japaneseTexts, lessonProblems, readLessons, readUnits, unitProblems } from "../scripts/lessons-lib.mjs";
+import { plainText, romajiOf, rubyParts } from "../src/lib/ruby.ts";
 
 const read = (lang, file) => JSON.parse(readFileSync(new URL(`../content/${lang}/${file}.json`, import.meta.url), "utf8"));
 const LANGS = ["ko", "ja", "zh", "es", "de"];
@@ -20,13 +21,43 @@ const data = Object.fromEntries(
   }),
 );
 
-const UNITS = readUnits(fileURLToPath(new URL("../content/ko", import.meta.url)));
+const unitsOf = (lang) => readUnits(fileURLToPath(new URL(`../content/${lang}`, import.meta.url)));
+const UNITS = unitsOf("ko");
+const COURSES = { ko: "korean", ja: "japanese" };
 
-test("Korean has 100 lessons in 20 units, in the order the site imports them", () => {
-  assert.deepEqual(unitProblems(UNITS), []);
-  assert.equal(UNITS.length, 20);
-  const code = readFileSync(new URL("../src/lib/lessons/korean.ts", import.meta.url), "utf8");
-  assert.deepEqual([...code.matchAll(/\/\d\d-([a-z0-9-]+)\.json/g)].map((m) => m[1]), UNITS.map((u) => u.slug));
+test("a full course has 100 lessons in 20 units, in the order the site imports them", () => {
+  for (const [lang, file] of Object.entries(COURSES)) {
+    const units = unitsOf(lang);
+    assert.deepEqual(unitProblems(units), [], lang);
+    assert.equal(units.length, 20, lang);
+    const code = readFileSync(new URL(`../src/lib/lessons/${file}.ts`, import.meta.url), "utf8");
+    assert.deepEqual([...code.matchAll(/\/\d\d-([a-z0-9-]+)\.json/g)].map((m) => m[1]), units.map((u) => u.slug), lang);
+  }
+});
+
+test("the ten lessons Japanese started with are still there, and so are their checkpoints", () => {
+  const slugs = data.ja.lessons.map((l) => l.slug);
+  for (const s of ["say-hello", "introduce-yourself", "yes-no-questions", "this-and-that", "numbers-and-shopping", "family-and-friends", "daily-routine-verbs", "places-and-going", "time-and-days", "likes"]) assert.ok(slugs.includes(s), s);
+  const passed = (mode) => unitsOf("ja").filter((u) => checkpointPassed(lessonResults([{ mode, total: 10, correct: 9 }]), { id: u.slug, oldCheckpoint: u.oldCheckpoint })).map((u) => u.slug);
+  assert.deepEqual(passed("checkpoint:1"), ["first-words"]);
+  assert.deepEqual(passed("checkpoint:2"), ["first-verbs"]);
+});
+
+test("Japanese in lessons carries its reading: kana above the kanji, romaji from the spaces", () => {
+  const text = "{私|わたし} は {3時|さんじ} に お{茶|ちゃ} を {飲|の}みます。";
+  assert.equal(plainText(text), "私は3時にお茶を飲みます。");
+  assert.equal(romajiOf(text), "watashi wa sanji ni ocha o nomimasu");
+  // A kanji that is read は is a word, not the particle.
+  assert.equal(romajiOf("{歯|は} は {白|しろ}い です。"), "ha wa shiroi desu");
+  assert.equal(romajiOf("{歯|は} を みがきます。"), "ha o migakimasu");
+  assert.deepEqual(rubyParts("お{茶|ちゃ} を"), [{ text: "お", ruby: null }, { text: "茶", ruby: "ちゃ" }, { text: "を", ruby: null }]);
+  assert.equal(plainText("after {食|た}べる form"), "after 食べる form");
+  // Other languages stay as they are.
+  assert.equal(plainText("저는 학생이에요."), "저는 학생이에요.");
+  assert.deepEqual(japaneseProblems(text), []);
+  assert.match(japaneseProblems("私 は {学生|がくせい} です。").join(), /no reading for 私/);
+  assert.match(japaneseProblems("{私|わたし}は {学生|がくせい} です。").join(), /needs a space/);
+  for (const l of data.ja.lessons) for (const t of japaneseTexts(l)) assert.ok(!/[{}|]/.test(plainText(t)) && !/[{}|\u3041-\u9fff]/.test(romajiOf(t)), `${l.slug}: ${t}`);
 });
 
 test("the ten lessons Korean started with are still there, so nobody loses a result", () => {
@@ -99,6 +130,14 @@ test("gaps, mistakes and sounds keep their right answer, and blocks that sound a
       const shown = s.options.map((o) => o.text).join("");
       assert.ok(!/애.*에|에.*애|개.*게|게.*개|[왜웨외].*[왜웨외]/.test(shown), shown);
     }
+  }
+});
+
+test("kana to tap keep their sounds apart: お and を never meet", () => {
+  for (let i = 0; i < 30; i++) for (const s of soundRound(["お", "を", "か", "きゃ", "じ", "ぢ"])) {
+    assert.equal(s.options[s.answer].text, s.text);
+    const shown = s.options.map((o) => o.text);
+    assert.ok(!(shown.includes("お") && shown.includes("を")) && !(shown.includes("じ") && shown.includes("ぢ")), shown.join());
   }
 });
 

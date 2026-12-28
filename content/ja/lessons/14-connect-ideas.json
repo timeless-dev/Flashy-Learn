@@ -1,0 +1,640 @@
+{
+  "slug": "connect-ideas",
+  "title": "Connect your ideas",
+  "goal": "Give reasons, contrast, and say when something happens.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "because-so",
+      "title": "Because I'm tired: から and ので",
+      "goal": "Give a reason, ask why and answer.",
+      "description": "Learn to give reasons in Japanese with から and ので, ask why with どうして, and start a sentence with だから. With a table, exercises and a dentist joke.",
+      "intro": "You're leaving early, you can't come, you don't want coffee: sooner or later somebody wants to know why. Japanese has two small words for this, から and ので. In this lesson you learn where they go, what comes in front of them and which one sounds softer.",
+      "sentence": {
+        "text": "{頭|あたま} が {痛|いた}い ので、{今日|きょう} は {帰|かえ}ります。",
+        "translation": "My head hurts, so I'm going home today.",
+        "parts": [
+          { "t": "{頭|あたま}", "means": "head" },
+          { "t": "が", "means": "marks what hurts" },
+          { "t": "{痛|いた}い", "means": "hurts", "note": "An い-adjective: \"is painful\". Here it stands in its short form, without です." },
+          { "t": "ので", "means": "so, because", "note": "It closes the reason. What follows is the result.", "grammar": true },
+          { "t": "{今日|きょう}", "means": "today" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{帰|かえ}ります", "means": "go home", "note": "The end of the sentence sets the style: ます keeps everything polite." }
+        ]
+      },
+      "words": ["tsukareru", "itai", "atama", "kaze", "netsu", "byouki", "dakara", "haisha"],
+      "grammar": {
+        "title": "から and ので: first the reason, then the result",
+        "body": [
+          "Both から and ので stand right after the reason, and the result comes second. That is the same order as English \"so\": 頭が痛いので、帰ります is \"my head hurts, so I'm going home\".",
+          "The reason goes in its short form: 疲れた, 痛い, 時間がない. Nouns and な-adjectives need a helper. Before から it is だ: 病気だから. Before ので it is な: 病気なので. In polite talk you can also keep です and ます in front of から: 疲れましたから.",
+          "ので sounds softer, so it is the safe choice for excuses and for people you are polite to. から is more direct. It fits plans, requests and talk with friends.",
+          "どうして asks \"why?\". A short answer ends in からです: 熱があるからです, \"because I have a fever\". To start a new sentence with \"so\", use だから."
+        ],
+        "pattern": "reason + から / ので、 result",
+        "table": {
+          "head": ["Reason", "With から", "With ので"],
+          "rows": [
+            ["{疲|つか}れた (verb)", "{疲|つか}れた から", "{疲|つか}れた ので"],
+            ["{時間|じかん} が ない (verb, not)", "{時間|じかん} が ない から", "{時間|じかん} が ない ので"],
+            ["{痛|いた}い (い-adjective)", "{痛|いた}い から", "{痛|いた}い ので"],
+            ["{暇|ひま} (な-adjective)", "{暇|ひま} だ から", "{暇|ひま} な ので"],
+            ["{病気|びょうき} (noun)", "{病気|びょうき} だ から", "{病気|びょうき} な ので"]
+          ]
+        },
+        "examples": [
+          { "text": "{暑|あつ}い から、{窓|まど} を {開|あ}けて ください。", "translation": "It's hot, so please open the window." },
+          { "text": "{明日|あした} は {試験|しけん} な ので、{今日|きょう} は {出|で}かけません。", "translation": "I have an exam tomorrow, so I'm not going out today." },
+          { "text": "{熱|ねつ} が ある から です。", "translation": "Because I have a fever. (The answer to どうして.)" }
+        ],
+        "tip": "Read から and ので as \"so\", not as \"because\". Then the Japanese order is the same as the English one.",
+        "check": { "q": "How do you say \"I'm ill, so I'm not going\"?", "options": ["病気ので、行きません", "病気だので、行きません", "病気なので、行きません"], "answer": 2, "why": "病気 is a noun, and a noun needs な before ので. だ is the helper before から." }
+      },
+      "fill": [
+        { "text": "{暇|ひま} __ から、{一緒|いっしょ} に {行|い}きます。", "translation": "I'm free, so I'll come along.", "options": ["だ", "な", "の"], "answer": 0, "why": "暇 is a な-adjective. Before から it takes だ. な is only for ので." },
+        { "text": "{今日|きょう} は {日曜日|にちようび} __ ので、{銀行|ぎんこう} は {休|やす}み です。", "translation": "Today is Sunday, so the bank is closed.", "options": ["だ", "の", "な"], "answer": 2, "why": "A noun needs な before ので: 日曜日なので." },
+        {
+          "text": "{疲|つか}れました。 __、{今日|きょう} は {料理|りょうり} しません。",
+          "translation": "I'm tired. So I'm not cooking today.",
+          "options": ["どうして", "だから", "ので"],
+          "answer": 1,
+          "why": "だから opens a new sentence. ので can't: it has to hang on to the reason in front of it."
+        }
+      ],
+      "build": [
+        { "en": "I have a cold, so I'm taking the day off work.", "tiles": ["{風邪|かぜ}", "な", "ので、", "{仕事|しごと} を", "{休|やす}みます。"] },
+        { "en": "My tooth hurts, so I'm going to the dentist.", "tiles": ["{歯|は} が", "{痛|いた}い", "から、", "{歯医者|はいしゃ} に", "{行|い}きます。"] },
+        {
+          "en": "Why didn't you come yesterday?",
+          "tiles": ["どうして", "{昨日|きのう}", "{来|き}ません", "でした", "か。"],
+          "also": [["{昨日|きのう}", "どうして", "{来|き}ません", "でした", "か。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{帰|かえ}ります。", "translation": "I'm going home.", "note": "The result on its own. People will wonder why." },
+        { "text": "{頭|あたま} が {痛|いた}い ので、{帰|かえ}ります。", "translation": "My head hurts, so I'm going home.", "note": "The reason goes in front, closed by ので." },
+        { "text": "{頭|あたま} が {痛|いた}い ので、{今日|きょう} は {帰|かえ}ります。", "translation": "My head hurts, so I'm going home today.", "note": "今日は belongs to the result, so it stands after the comma." },
+        {
+          "text": "{昨日|きのう} から {頭|あたま} が {痛|いた}い ので、{今日|きょう} は {帰|かえ}ります。",
+          "translation": "My head has been hurting since yesterday, so I'm going home today.",
+          "note": "This から is the old one, \"from, since\". It follows a time. The から for reasons follows a verb, an adjective or だ."
+        }
+      ],
+      "mistakes": [
+        { "en": "I was tired, so I went to bed.", "wrong": "{疲|つか}れて から、{寝|ね}ました。", "right": "{疲|つか}れた から、{寝|ね}ました。", "why": "After the て-form, から means \"after doing\". For a reason, put it after the short form: 疲れた." },
+        { "en": "I'm not going because I'm busy.", "wrong": "から {忙|いそが}しい、{行|い}きません。", "right": "{忙|いそが}しい から、{行|い}きません。", "why": "English \"because\" stands before the reason. から stands after it." }
+      ],
+      "dialogue": {
+        "scene": "At the office. Kenta is holding one cheek and goes to see Tanaka, the boss.",
+        "lines": [
+          { "who": "Kenta", "text": "すみません。{歯|は} が {痛|いた}い ので、{今日|きょう} は {3時|さんじ} に {帰|かえ}って も いい です か。", "translation": "Excuse me. My tooth hurts, so may I go home at three today?" },
+          { "who": "Tanaka", "text": "もちろん。{歯医者|はいしゃ} の {予約|よやく} は {何時|なんじ} です か。", "translation": "Of course. What time is your dentist appointment?" },
+          { "who": "Kenta", "text": "{5時|ごじ} です。", "translation": "At five." },
+          { "who": "Tanaka", "text": "{5時|ごじ} です か。どうして {3時|さんじ} です か。", "translation": "At five? Then why three o'clock?" },
+          { "who": "Kenta", "text": "{歯医者|はいしゃ} が {怖|こわ}い から です。{公園|こうえん} を {歩|ある}いて から {行|い}きます。", "translation": "Because I'm scared of the dentist. I'll walk in the park first and then go." }
+        ],
+        "check": {
+          "q": "Why does Kenta want to leave at three?",
+          "options": ["The dentist closes early", "Kenta is nervous and wants a walk first", "Tanaka has a meeting at five"],
+          "answer": 1,
+          "why": "Kenta says 歯医者が怖いからです, \"because I'm scared of the dentist\", and plans a walk in the park before going."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you say \"I'm hungry because I didn't have breakfast\"?",
+          "options": ["お腹が空いたので、朝ご飯を食べませんでした", "朝ご飯を食べなくてから、お腹が空きました", "朝ご飯を食べなかったので、お腹が空きました"],
+          "answer": 2,
+          "why": "The reason comes first, in its short form, with ので after it. The first sentence says that being hungry was the reason for not eating."
+        },
+        {
+          "q": "Someone asks どうして行きませんか. Which short answer is right?",
+          "options": ["熱があるのでです", "熱があるからです", "熱があるだからです"],
+          "answer": 1,
+          "why": "A short answer ends in からです. ので can't be followed by です, and だ comes only after nouns and な-adjectives."
+        }
+      ],
+      "culture": "In Japan, people with a cold often wear a face mask to protect those around them. That was normal long before 2020. If you call in sick at work or school, be ready to say your exact temperature: many people take 37 degrees or more seriously."
+    },
+    {
+      "slug": "but-however",
+      "title": "Small but bright: が, けど and でも",
+      "goal": "Say \"but\" in three ways and compare two things.",
+      "description": "Three Japanese words for but: が, けど and でも. Learn where each one stands, when to use it, and why は shows a contrast. With a flat viewing.",
+      "intro": "The flat is small, but it's bright. It's bright, but the station is far away. As soon as you talk about real things, you need \"but\". Japanese has three common words for it, and the main difference is where they stand.",
+      "sentence": {
+        "text": "{台所|だいどころ} は {狭|せま}い です が、{部屋|へや} は {広|ひろ}い です。",
+        "translation": "The kitchen is small, but the room is big.",
+        "parts": [
+          { "t": "{台所|だいどころ}", "means": "kitchen" },
+          { "t": "は", "means": "as for (contrast)", "note": "With two は in one sentence you compare two things.", "grammar": true },
+          { "t": "{狭|せま}い です", "means": "is small", "note": "狭い is for places. For things, use 小さい." },
+          { "t": "が", "means": "but", "note": "It closes the first half. This is not the が that marks who or what.", "grammar": true },
+          { "t": "{部屋|へや}", "means": "room" },
+          { "t": "は", "means": "as for (contrast)", "note": "The second half of the comparison.", "grammar": true },
+          { "t": "{広|ひろ}い です", "means": "is big", "note": "The opposite of 狭い." }
+        ]
+      },
+      "words": ["demo", "semai", "hiroi", "akarui", "kurai", "daidokoro", "fuben", "genkan"],
+      "grammar": {
+        "title": "Where \"but\" stands: が, けど, でも",
+        "body": [
+          "が and けど join two sentences into one. They stand at the end of the first half, before the comma: 狭いですが、明るいです. でも opens a new sentence: 狭いです。でも、明るいです.",
+          "が after です and ます is polite, and also common in writing. けど is the everyday word and works in polite and casual talk: 狭いですけど or 狭いけど. After the short form of a noun or な-adjective, keep だ: 不便だけど.",
+          "When you compare two things, mark both with は. This は even takes the place of が and を: 肉は食べますが、魚は食べません, \"I eat meat, but not fish\".",
+          "が and けど also soften the start of a question. In すみませんが、駅はどこですか nothing is \"but\". It only sounds more polite."
+        ],
+        "pattern": "A が、B / A けど、B / A。でも、B",
+        "table": {
+          "head": ["", "が", "けど", "でも"],
+          "rows": [
+            ["い-adjective", "{狭|せま}い です が、…", "{狭|せま}い けど、…", "{狭|せま}い です。でも、…"],
+            ["な-adjective", "{不便|ふべん} です が、…", "{不便|ふべん} だ けど、…", "{不便|ふべん} です。でも、…"],
+            ["noun", "{休|やす}み です が、…", "{休|やす}み だ けど、…", "{休|やす}み です。でも、…"],
+            ["verb", "{行|い}きます が、…", "{行|い}く けど、…", "{行|い}きます。でも、…"],
+            ["past", "{行|い}きました が、…", "{行|い}った けど、…", "{行|い}きました。でも、…"]
+          ]
+        },
+        "examples": [
+          { "text": "{玄関|げんかん} は {暗|くら}い けど、{部屋|へや} は {明|あか}るい です。", "translation": "The entrance hall is dark, but the rooms are bright." },
+          { "text": "{肉|にく} は {食|た}べます が、{魚|さかな} は {食|た}べません。", "translation": "I eat meat, but I don't eat fish." },
+          { "text": "この {町|まち} は {不便|ふべん} です。でも、とても きれい です。", "translation": "This town is inconvenient. But it's very pretty." }
+        ],
+        "tip": "が and けど hold on to the sentence before them. でも starts a new one after the full stop.",
+        "check": {
+          "q": "How do you say \"The room is small, but it's bright\"?",
+          "options": ["部屋は狭いでも、明るいです", "部屋は狭いですが、明るいです", "が部屋は狭いです、明るいです"],
+          "answer": 1,
+          "why": "が closes the first half, right before the comma. でも could only open a new sentence, after 狭いです。"
+        }
+      },
+      "fill": [
+        {
+          "text": "この {台所|だいどころ} は {狭|せま}い です。 __、{明|あか}るい です。",
+          "translation": "This kitchen is small. But it's bright.",
+          "options": ["でも", "だから", "どうして"],
+          "answer": 0,
+          "why": "After a full stop, でも says \"but\". だから would mean \"so\"."
+        },
+        {
+          "text": "{不便|ふべん} __ けど、{静|しず}か です。",
+          "translation": "It's inconvenient, but it's quiet.",
+          "options": ["な", "の", "だ"],
+          "answer": 2,
+          "why": "不便 is a な-adjective. Before けど it takes だ, just as it does before から."
+        },
+        { "text": "コーヒー は {好|す}き です が、お{茶|ちゃ} __ {好|す}き じゃ ありません。", "translation": "I like coffee, but I don't like tea.", "options": ["を", "は", "も"], "answer": 1, "why": "Coffee and tea are compared, so both get は." }
+      ],
+      "build": [
+        { "en": "This flat is old, but it's handy.", "tiles": ["この", "アパート は", "{古|ふる}い", "です が、", "{便利|べんり}", "です。"] },
+        { "en": "The station is far away. But the supermarket is near.", "tiles": ["{駅|えき} は", "{遠|とお}い です。", "でも、", "スーパー は", "{近|ちか}い です。"] },
+        { "en": "I read novels, but I don't read manga.", "tiles": ["{小説|しょうせつ} は", "{読|よ}みます", "が、", "マンガ は", "{読|よ}みません。"] }
+      ],
+      "grow": [
+        { "text": "{部屋|へや} は {広|ひろ}い です。", "translation": "The room is big.", "note": "Start with the good news." },
+        { "text": "{部屋|へや} は {広|ひろ}い です が、{台所|だいどころ} は {狭|せま}い です。", "translation": "The room is big, but the kitchen is small.", "note": "が closes the first half. は marks both sides of the comparison." },
+        { "text": "この アパート の {部屋|へや} は {広|ひろ}い です が、{台所|だいどころ} は {狭|せま}い です。", "translation": "The room in this flat is big, but the kitchen is small.", "note": "この…の in front says which room." },
+        {
+          "text": "この アパート の {部屋|へや} は {広|ひろ}い です が、{台所|だいどころ} は {狭|せま}い です。でも、{駅|えき} に {近|ちか}い です。",
+          "translation": "The room in this flat is big, but the kitchen is small. But it's near the station.",
+          "note": "One more \"but\". でも opens a sentence of its own, so the first one doesn't get too long."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "It's small, but it's bright.",
+          "wrong": "{狭|せま}い でも、{明|あか}るい です。",
+          "right": "{狭|せま}い です が、{明|あか}るい です。",
+          "why": "でも can't close the first half. Use が or けど there, or finish the sentence and start again with でも."
+        },
+        { "en": "It's inconvenient, but I like it.", "wrong": "{不便|ふべん} けど、{好|す}き です。", "right": "{不便|ふべん} だ けど、{好|す}き です。", "why": "A な-adjective or noun needs だ before けど. Only い-adjectives and verbs go without it." }
+      ],
+      "dialogue": {
+        "scene": "Anna is looking at a flat. Yamada works for the estate agent.",
+        "lines": [
+          { "who": "Yamada", "text": "どうぞ。ここ が {玄関|げんかん} です。", "translation": "Come in. This is the entrance hall." },
+          { "who": "Anna", "text": "{少|すこ}し {暗|くら}い です ね。", "translation": "It's a bit dark." },
+          { "who": "Yamada", "text": "はい。でも、{部屋|へや} は {明|あか}るい です。", "translation": "Yes. But the room is bright." },
+          { "who": "Anna", "text": "{部屋|へや} は いい です が、{台所|だいどころ} は とても {狭|せま}い です。", "translation": "The room is nice, but the kitchen is very small." },
+          { "who": "Yamada", "text": "{狭|せま}い です けど、{掃除|そうじ} が {簡単|かんたん} です。", "translation": "It's small, but it's easy to clean." },
+          { "who": "Anna", "text": "{駅|えき} は {近|ちか}い です か。", "translation": "Is the station near?" },
+          { "who": "Yamada", "text": "{近|ちか}くない です。でも、{毎日|まいにち} {散歩|さんぽ} が できます！", "translation": "It isn't. But you can have a walk every day!" },
+          { "who": "Anna", "text": "{山田|やまだ} さん は {仕事|しごと} が {上手|じょうず} です けど、この アパート は ちょっと…。", "translation": "You're good at your job, but this flat is a bit …" }
+        ],
+        "check": {
+          "q": "How does Yamada answer Anna's doubts?",
+          "options": ["By offering a lower price", "By showing another flat", "By finding something good each time"],
+          "answer": 2,
+          "why": "A dark hall, but a bright room. A small kitchen, but easy to clean. Each time, でも or けど turns to something good."
+        }
+      },
+      "test": [
+        { "q": "Which one is right for \"It's quiet, but it's far away\"?", "options": ["静かけど、遠いです", "静かだけど、遠いです", "静かなけど、遠いです"], "answer": 1, "why": "静か is a な-adjective, so it needs だ before けど." },
+        {
+          "q": "You invite a friend. The answer is 行きたいですが… and then a pause. What does it mean?",
+          "options": ["Your friend would like to come but probably can't", "Your friend is asking who else is coming", "Your friend is on the way"],
+          "answer": 0,
+          "why": "が after です means \"but\". Many people stop there and let you guess the rest: probably a no."
+        }
+      ],
+      "culture": "Room sizes in Japanese flat ads are often given in tatami mats, even when the floor is wood. One mat counts as about 1.6 square metres, so a room of six mats has around ten. A code like 1LDK means one room plus a living, dining and kitchen area."
+    },
+    {
+      "slug": "when-i-was-young",
+      "title": "When I was a child: とき",
+      "goal": "Say when something happens or happened.",
+      "description": "Learn to say when in Japanese with とき: 若いとき, 暇なとき, 子供のとき. See why 行くとき and 行ったとき are not the same. With table and practice.",
+      "intro": "Many stories start with \"when\": when I was a child, when I got lost, when I'm free. In Japanese you say all of them with one word, とき. The interesting part is what stands in front of it, because that decides what happened first.",
+      "sentence": {
+        "text": "{道|みち} に {迷|まよ}った とき、{交番|こうばん} で {聞|き}きました。",
+        "translation": "When I got lost, I asked at a police box.",
+        "parts": [
+          { "t": "{道|みち} に {迷|まよ}った", "means": "got lost", "note": "The short past form. First you were lost, then you asked.", "grammar": true },
+          { "t": "とき", "means": "when", "note": "It means \"time\" and follows the words it belongs to.", "grammar": true },
+          { "t": "{交番|こうばん}", "means": "police box" },
+          { "t": "で", "means": "at" },
+          { "t": "{聞|き}きました", "means": "asked", "note": "聞く is both \"listen\" and \"ask\"." }
+        ]
+      },
+      "words": ["michi-ni-mayou", "komaru", "kouban", "wakai", "mukashi", "nyuugaku", "sotsugyou", "umareru"],
+      "grammar": {
+        "title": "とき: the time when …",
+        "body": [
+          "とき is a noun that means \"time\". So the words in front join it the way they join any noun: 若いとき, 暇なとき, 子供のとき. Verbs stand in their short form: 困ったとき.",
+          "With verbs you choose between two forms. The dictionary form says the action isn't finished yet: 帰るとき is \"when I go home\", on the way. The た-form says it is finished: 帰ったとき is \"when I got home\", at the door.",
+          "This choice doesn't depend on past or future. 家に帰るとき、卵を買いました is about yesterday, but you bought the eggs before you were home, so it is 帰る.",
+          "For adjectives and nouns the basic form is enough, even when you talk about the past: 若いとき、大阪で働いていました. The end of the sentence tells the time."
+        ],
+        "pattern": "verb (short form) / い / な / の + とき",
+        "table": {
+          "head": ["Word", "とき with the basic form", "とき with the past form"],
+          "rows": [
+            ["{行|い}く", "{行|い}く とき", "{行|い}った とき"],
+            ["{食|た}べる", "{食|た}べる とき", "{食|た}べた とき"],
+            ["{帰|かえ}る", "{帰|かえ}る とき", "{帰|かえ}った とき"],
+            ["{卒業|そつぎょう} する", "{卒業|そつぎょう} する とき", "{卒業|そつぎょう} した とき"],
+            ["{来|く}る", "{来|く}る とき", "{来|き}た とき"],
+            ["{若|わか}い", "{若|わか}い とき", "{若|わか}かった とき"],
+            ["{暇|ひま}", "{暇|ひま} な とき", "{暇|ひま} だった とき"],
+            ["{子供|こども}", "{子供|こども} の とき", "{子供|こども} だった とき"]
+          ]
+        },
+        "examples": [
+          { "text": "{家|いえ} に {帰|かえ}る とき、スーパー で {卵|たまご} を {買|か}いました。", "translation": "On my way home, I bought eggs at the supermarket." },
+          { "text": "{家|いえ} に {帰|かえ}った とき、{猫|ねこ} が {玄関|げんかん} に いました。", "translation": "When I got home, the cat was in the entrance hall." },
+          { "text": "{父|ちち} は {若|わか}い とき、{大阪|おおさか} で {働|はたら}いて いました。", "translation": "When my father was young, he worked in Osaka." }
+        ],
+        "tip": "Ask yourself: at that moment, is the first action finished? Not yet: dictionary form. Yes: た-form.",
+        "check": {
+          "q": "You bought a bag at home, for your trip to Korea. What do you say?",
+          "options": ["韓国に行ったとき、かばんを買いました", "韓国に行くのとき、かばんを買いました", "韓国に行くとき、かばんを買いました"],
+          "answer": 2,
+          "why": "You hadn't gone yet when you bought it, so 行く stays in the dictionary form. 行ったとき would mean that you bought it in Korea."
+        }
+      },
+      "fill": [
+        {
+          "text": "{昔|むかし}、{父|ちち} が {学生|がくせい} __ とき、スマホ は ありません でした。",
+          "translation": "Long ago, when my father was a student, there were no smartphones.",
+          "options": ["な", "の", "だ"],
+          "answer": 1,
+          "why": "学生 is a noun, and a noun joins とき with の."
+        },
+        { "text": "{暇|ひま} __ とき、{何|なに} を します か。", "translation": "What do you do when you're free?", "options": ["な", "の", "だ"], "answer": 0, "why": "暇 is a な-adjective, so it keeps its な before the noun とき." },
+        {
+          "text": "__ とき、「おやすみなさい」 と {言|い}います。",
+          "translation": "When you go to bed, you say \"good night\".",
+          "options": ["{寝|ね}て", "{寝|ね}た", "{寝|ね}る"],
+          "answer": 2,
+          "why": "You say it before you are asleep, so the action isn't finished: dictionary form."
+        }
+      ],
+      "build": [
+        { "en": "When I don't know what to do, I ask my mother.", "tiles": ["{困|こま}った", "とき、", "{母|はは}", "に", "{聞|き}きます。"] },
+        { "en": "Where did you live when you were a student?", "tiles": ["{学生|がくせい}", "の", "とき、", "どこ に", "{住|す}んで", "いました か。"] },
+        {
+          "en": "When my younger brother was born, I was five.",
+          "tiles": ["{弟|おとうと} が", "{生|う}まれた", "とき、", "{私|わたし} は", "{5歳|ごさい}", "でした。"],
+          "also": [["{私|わたし} は", "{弟|おとうと} が", "{生|う}まれた", "とき、", "{5歳|ごさい}", "でした。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{聞|き}きました。", "translation": "I asked.", "note": "The end of the sentence: past and polite." },
+        { "text": "{交番|こうばん} で {聞|き}きました。", "translation": "I asked at a police box.", "note": "で marks the place where you did it." },
+        { "text": "{道|みち} に {迷|まよ}った とき、{交番|こうばん} で {聞|き}きました。", "translation": "When I got lost, I asked at a police box.", "note": "The \"when\" part goes in front, with とき at its end." },
+        {
+          "text": "{昨日|きのう} {京都|きょうと} で {道|みち} に {迷|まよ}った とき、{交番|こうばん} で {聞|き}きました。",
+          "translation": "When I got lost in Kyoto yesterday, I asked at a police box.",
+          "note": "Time and place of getting lost stand in front of 道に迷った."
+        }
+      ],
+      "mistakes": [
+        { "en": "When I started university, I had no friends.", "wrong": "{入学|にゅうがく} とき、{友達|ともだち} が いません でした。", "right": "{入学|にゅうがく} の とき、{友達|ともだち} が いません でした。", "why": "入学 is a noun, so it needs の before とき." },
+        { "en": "When are you coming?", "wrong": "とき {来|き}ます か。", "right": "いつ {来|き}ます か。", "why": "とき can't ask a question. The question word \"when?\" is いつ." }
+      ],
+      "dialogue": {
+        "scene": "It's evening. Mark is standing in front of an officer at a police box.",
+        "lines": [
+          { "who": "Mark", "text": "すみません。{道|みち} に {迷|まよ}いました。ホテル に {帰|かえ}りたい です。", "translation": "Excuse me. I'm lost. I want to go back to my hotel." },
+          { "who": "Officer", "text": "ホテル の {名前|なまえ} は {何|なん} です か。", "translation": "What's the name of the hotel?" },
+          { "who": "Mark", "text": "{出|で}かける とき、{名前|なまえ} を {書|か}きません でした…。", "translation": "When I went out, I didn't write down the name …" },
+          { "who": "Officer", "text": "そう です か。ホテル の {近|ちか}く に {何|なに} が あります か。", "translation": "I see. What is there near the hotel?" },
+          { "who": "Mark", "text": "ホテル を {出|で}た とき、{交番|こうばん} を {見|み}ました。", "translation": "When I came out of the hotel, I saw a police box." },
+          { "who": "Officer", "text": "その {交番|こうばん} は ここ です。ホテル は この {後|うし}ろ です。", "translation": "That police box is this one. The hotel is right behind here." }
+        ],
+        "check": { "q": "Where is Mark's hotel?", "options": ["Across the bridge", "Next to the station", "Behind the police box"], "answer": 2, "why": "The officer says ホテルはこの後ろです. Mark had been standing in front of it." }
+      },
+      "test": [
+        {
+          "q": "家に帰ったとき、パンを食べました. Where did the speaker eat the bread?",
+          "options": ["On the way home", "At home", "Before leaving the office"],
+          "answer": 1,
+          "why": "帰った is the た-form, so the way home was finished. On the way it would be 帰るとき."
+        },
+        { "q": "Which one is right for \"when I was young\"?", "options": ["若いとき", "若いのとき", "若いなとき"], "answer": 0, "why": "若い is an い-adjective and joins a noun directly. の is for nouns, な for な-adjectives." }
+      ],
+      "culture": "A 交番 is a tiny police station, often near a railway station. The officers know the area, show people the way on a map and take in lost property. If you lose your wallet in Japan, ask there first: a lot of lost money really is handed in."
+    },
+    {
+      "slug": "the-one-who",
+      "title": "The person with the red hat",
+      "goal": "Describe people and things with a whole sentence.",
+      "description": "Say \"the person who …\" in Japanese: put a short sentence in front of a noun, as in 赤い帽子をかぶっている人. With colours, table and dialogue.",
+      "intro": "At a party you want to know who somebody is. \"That person\" isn't enough: you need \"the person who is wearing the red hat\". English needs a small word like who or that. Japanese needs none, but the order is turned around.",
+      "sentence": {
+        "text": "{赤|あか}い {帽子|ぼうし} を かぶって いる {人|ひと} は {誰|だれ} です か。",
+        "translation": "Who is the person wearing the red hat?",
+        "parts": [
+          { "t": "{赤|あか}い", "means": "red" },
+          { "t": "{帽子|ぼうし}", "means": "hat" },
+          { "t": "を", "means": "marks what is worn" },
+          { "t": "かぶって いる", "means": "is wearing (on the head)", "note": "From かぶる, \"to put on your head\". The short form, because a noun follows.", "grammar": true },
+          { "t": "{人|ひと}", "means": "person", "note": "Everything before it describes this person.", "grammar": true },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{誰|だれ}", "means": "who", "note": "This \"who\" is the question word." },
+          { "t": "です か", "means": "is …?" }
+        ]
+      },
+      "words": ["akai", "kami-1056", "nagai", "kakeru", "shiroi", "kuroi", "aoi", "mijikai"],
+      "grammar": {
+        "title": "A whole sentence in front of a noun",
+        "body": [
+          "English describes after the noun: the person who is wearing a hat. Japanese puts all of it before the noun: 帽子をかぶっている人. There is no word for \"who\", \"which\" or \"that\".",
+          "A verb at the end of the describing part takes its short form: 買った本, \"the book I bought\", 来る人, \"the person who is coming\", 食べない人, \"a person who doesn't eat it\". ます and です can't stand there. Politeness comes at the end of the whole sentence.",
+          "If the description says who does something, mark that person with が, not は: 母が作ったケーキ, \"the cake my mother made\". You will also hear の here: 母の作ったケーキ.",
+          "Clothes need the right verb: かぶる for hats, 着る for shirts and jackets, はく for trousers and shoes, かける for glasses. \"Is wearing\" is ている."
+        ],
+        "pattern": "sentence in the short form + noun",
+        "table": {
+          "head": ["Sentence", "In front of a noun", "Meaning"],
+          "rows": [
+            ["{人|ひと} が {来|き}ます", "{来|く}る {人|ひと}", "the person who is coming"],
+            ["{本|ほん} を {買|か}いました", "{買|か}った {本|ほん}", "the book I bought"],
+            ["{母|はは} が ケーキ を {作|つく}りました", "{母|はは} が {作|つく}った ケーキ", "the cake my mother made"],
+            ["{肉|にく} を {食|た}べません", "{肉|にく} を {食|た}べない {人|ひと}", "a person who doesn't eat meat"],
+            ["{駅|えき} で {待|ま}って います", "{駅|えき} で {待|ま}って いる {人|ひと}", "the person waiting at the station"],
+            ["{漢字|かんじ} を {勉強|べんきょう} しました", "{勉強|べんきょう} した {漢字|かんじ}", "the kanji I studied"],
+            ["{髪|かみ} が {長|なが}い です", "{髪|かみ} が {長|なが}い {人|ひと}", "a person with long hair"]
+          ]
+        },
+        "examples": [
+          { "text": "めがね を かけて いる {人|ひと} は {田中|たなか} さん です。", "translation": "The person wearing glasses is Tanaka." },
+          { "text": "これ は {母|はは} が {作|つく}った ケーキ です。", "translation": "This is the cake my mother made." },
+          { "text": "{昨日|きのう} {見|み}た {映画|えいが} は {長|なが}かった です。", "translation": "The film I saw yesterday was long." }
+        ],
+        "tip": "Say the small sentence first, in its short form. Then put the noun on its end like a lid.",
+        "check": { "q": "How do you say \"the book that Yumi wrote\"?", "options": ["由美さんは書いた本", "由美さんが書いた本", "本由美さんが書いた"], "answer": 1, "why": "The description comes before 本, and the person inside it takes が, not は." }
+      },
+      "fill": [
+        {
+          "text": "{姉|あね} __ {作|つく}った カレー は {辛|から}かった です。",
+          "translation": "The curry my older sister made was spicy.",
+          "options": ["は", "を", "が"],
+          "answer": 2,
+          "why": "Your sister is the one who acts inside the description, so が. は is already used for the topic, the curry."
+        },
+        {
+          "text": "{髪|かみ} が __ {人|ひと} は {直樹|なおき} さん です。",
+          "translation": "The person with short hair is Naoki.",
+          "options": ["{短|みじか}い", "{短|みじか}い の", "{短|みじか}い な"],
+          "answer": 0,
+          "why": "An い-adjective joins the noun directly: 短い人, 髪が短い人."
+        },
+        {
+          "text": "{明日|あした} __ {人|ひと} は {誰|だれ} です か。",
+          "translation": "Who is the person coming tomorrow?",
+          "options": ["{来|き}ます", "{来|く}る", "{来|き}て"],
+          "answer": 1,
+          "why": "In front of a noun you need the short form. ます can't stand there."
+        }
+      ],
+      "build": [
+        { "en": "Who is the person wearing the white shirt?", "tiles": ["{白|しろ}い", "シャツ を", "{着|き}て いる", "{人|ひと}", "は", "{誰|だれ} です か。"] },
+        { "en": "This is the blue umbrella I bought yesterday.", "tiles": ["これ は", "{昨日|きのう}", "{買|か}った", "{青|あお}い {傘|かさ}", "です。"] },
+        { "en": "The cat sleeping on the chair is black.", "tiles": ["{椅子|いす} の", "{上|うえ} で", "{寝|ね}て", "いる", "{猫|ねこ} は", "{黒|くろ}い です。"] }
+      ],
+      "grow": [
+        { "text": "{本|ほん} です。", "translation": "It's a book.", "note": "Just the noun." },
+        { "text": "{買|か}った {本|ほん} です。", "translation": "It's a book I bought.", "note": "The verb goes in front of 本, in the short past form." },
+        { "text": "{東京|とうきょう} で {買|か}った {本|ほん} です。", "translation": "It's a book I bought in Tokyo.", "note": "The place goes in front of its verb, as always." },
+        { "text": "{姉|あね} が {東京|とうきょう} で {買|か}った {本|ほん} です。", "translation": "It's a book my older sister bought in Tokyo.", "note": "Who bought it? 姉, with が." },
+        {
+          "text": "これ は {姉|あね} が {去年|きょねん} {東京|とうきょう} で {買|か}った {本|ほん} です。",
+          "translation": "This is a book my older sister bought in Tokyo last year.",
+          "note": "これは is the topic of the whole sentence. All the rest still belongs to 本."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "The person wearing glasses is Kenta.",
+          "wrong": "{人|ひと} めがね を かけて いる は {健太|けんた} さん です。",
+          "right": "めがね を かけて いる {人|ひと} は {健太|けんた} さん です。",
+          "why": "That is English order. In Japanese 人 comes after its description, and は follows 人."
+        },
+        {
+          "en": "This is the cake I made.",
+          "wrong": "これ は {私|わたし} が {作|つく}りました ケーキ です。",
+          "right": "これ は {私|わたし} が {作|つく}った ケーキ です。",
+          "why": "Before a noun, ました becomes the short form: 作った. です at the end keeps the sentence polite."
+        }
+      ],
+      "dialogue": {
+        "scene": "At a party in the park. Minji doesn't know many people there yet.",
+        "lines": [
+          { "who": "Minji", "text": "さくら さん、{赤|あか}い {帽子|ぼうし} を かぶって いる {人|ひと} は {誰|だれ} です か。", "translation": "Sakura, who is the person in the red hat?" },
+          { "who": "Sakura", "text": "{直樹|なおき} さん です。{大学|だいがく} の {友達|ともだち} です。", "translation": "That's Naoki, a friend from university." },
+          { "who": "Minji", "text": "{髪|かみ} が {長|なが}い {人|ひと} は {誰|だれ} です か。", "translation": "And who is the person with the long hair?" },
+          { "who": "Sakura", "text": "{美咲|みさき} さん です。この ケーキ を {作|つく}った {人|ひと} です。", "translation": "That's Misaki, the one who made this cake." },
+          { "who": "Minji", "text": "あそこ で {歌|うた}って いる {人|ひと} は {誰|だれ} です か。{歌|うた} が あまり {上手|じょうず} じゃ ありません…。", "translation": "Who is the person singing over there? They're not very good at it …" },
+          { "who": "Sakura", "text": "あの {黒|くろ}い シャツ の {人|ひと} です か。{私|わたし} の {父|ちち} です。", "translation": "The one in the black shirt? That's my father." },
+          { "who": "Minji", "text": "あ、すみません！ とても {元気|げんき} な お{父|とう}さん です ね。", "translation": "Oh, sorry! Your father is very lively." }
+        ],
+        "check": {
+          "q": "Why does Minji say sorry?",
+          "options": ["The singer is Sakura's father", "Minji ate Misaki's cake", "Naoki was standing behind them"],
+          "answer": 0,
+          "why": "Minji said that the singer wasn't very good. Then Sakura says 私の父です."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 母が読んでいる本 mean?",
+          "options": ["My mother is reading a book", "the book my mother is reading", "the book about my mother"],
+          "answer": 1,
+          "why": "本 comes last, so everything before it describes the book. \"My mother is reading a book\" would end in the verb: 母は本を読んでいます."
+        },
+        {
+          "q": "How do you say \"a person who doesn't drink coffee\"?",
+          "options": ["コーヒーを飲みません人", "人コーヒーを飲まない", "コーヒーを飲まないの人", "コーヒーを飲まない人"],
+          "answer": 3,
+          "why": "The short ない-form stands right before the noun. ません can't stand there, and no の is needed."
+        }
+      ],
+      "culture": "青い covers more than blue. The green traffic light is 青信号, and a green apple is 青りんご. Red and white make a pair for celebrations and for teams: in a big singing show every New Year's Eve, a red team sings against a white one."
+    },
+    {
+      "slug": "before-and-after",
+      "title": "Before eating, after working",
+      "goal": "Say what you do before and after something.",
+      "description": "Say before and after in Japanese with 前に and 後で: 食べる前に, 食べた後で, 仕事の後で. Plus まで for until, and what to say before and after a meal.",
+      "intro": "You brush your teeth before bed and have dinner after work. With 前に and 後で you can put two actions in order. Each of them always wants the same verb form, whatever the time. In the story you find out why ごちそうさまでした can come too early.",
+      "sentence": {
+        "text": "{電車|でんしゃ} に {乗|の}る {前|まえ} に、お{茶|ちゃ} を {買|か}いました。",
+        "translation": "Before I got on the train, I bought some tea.",
+        "parts": [
+          { "t": "{電車|でんしゃ}", "means": "train" },
+          { "t": "に", "means": "onto", "note": "乗る takes に for what you get on." },
+          { "t": "{乗|の}る", "means": "get on", "note": "The dictionary form, although it all happened in the past.", "grammar": true },
+          { "t": "{前|まえ} に", "means": "before", "note": "前 is \"front\". For time it means \"before\".", "grammar": true },
+          { "t": "お{茶|ちゃ}", "means": "tea" },
+          { "t": "を", "means": "marks what is bought" },
+          { "t": "{買|か}いました", "means": "bought", "note": "Only the end of the sentence shows the past." }
+        ]
+      },
+      "words": ["ato", "noru", "tsuku", "bangohan", "undou", "shuppatsu", "itadakimasu", "gochisousama-deshita"],
+      "grammar": {
+        "title": "前に takes the dictionary form, 後で the た-form",
+        "body": [
+          "前に means \"before\" and follows the dictionary form. Always, even when everything is in the past: 電車に乗る前に、お茶を買いました. At that moment you weren't on the train yet.",
+          "後で means \"after\" and follows the た-form. Always, even when everything is still to come: 仕事が終わった後で、行きます. By then the work will be finished.",
+          "A noun takes の first: 食事の前に, \"before the meal\", 運動の後で, \"after exercise\".",
+          "まで after the dictionary form means \"until\": バスが来るまで待ちます, \"I'll wait until the bus comes\"."
+        ],
+        "pattern": "dictionary form + 前に / た-form + 後で / noun + の + 前に, 後で",
+        "table": {
+          "head": ["Word", "Before", "After"],
+          "rows": [
+            ["{食|た}べる", "{食|た}べる {前|まえ} に", "{食|た}べた {後|あと} で"],
+            ["{飲|の}む", "{飲|の}む {前|まえ} に", "{飲|の}んだ {後|あと} で"],
+            ["{乗|の}る", "{乗|の}る {前|まえ} に", "{乗|の}った {後|あと} で"],
+            ["{着|つ}く", "{着|つ}く {前|まえ} に", "{着|つ}いた {後|あと} で"],
+            ["{出発|しゅっぱつ} する", "{出発|しゅっぱつ} する {前|まえ} に", "{出発|しゅっぱつ} した {後|あと} で"],
+            ["{来|く}る", "{来|く}る {前|まえ} に", "{来|き}た {後|あと} で"],
+            ["{食事|しょくじ} (noun)", "{食事|しょくじ} の {前|まえ} に", "{食事|しょくじ} の {後|あと} で"]
+          ]
+        },
+        "examples": [
+          { "text": "{寝|ね}る {前|まえ} に、{本|ほん} を {読|よ}みます。", "translation": "Before I go to sleep, I read." },
+          { "text": "{映画|えいが} を {見|み}た {後|あと} で、{晩|ばん}ご{飯|はん} を {食|た}べました。", "translation": "After we watched the film, we had dinner." },
+          { "text": "{運動|うんどう} の {後|あと} で、{水|みず} を {飲|の}みます。", "translation": "After exercise I drink water." }
+        ],
+        "tip": "The same question as with とき: is it finished at that moment? Before: no, so dictionary form. After: yes, so た.",
+        "check": { "q": "How do you say \"Before I came to Japan, …\"?", "options": ["日本に来る前に", "日本に来た前に", "日本に来るの前に"], "answer": 0, "why": "前に always takes the dictionary form, even for the past. の is only for nouns." }
+      },
+      "fill": [
+        { "text": "{出発|しゅっぱつ} __ {前|まえ} に、{電話|でんわ} を かけて ください。", "translation": "Please call before the departure.", "options": ["な", "の", "に"], "answer": 1, "why": "出発 is a noun here, and a noun takes の before 前に." },
+        {
+          "text": "{仕事|しごと} が __ {後|あと} で、{買|か}い{物|もの} に {行|い}きます。",
+          "translation": "After work finishes, I'll go shopping.",
+          "options": ["{終|お}わる", "{終|お}わって", "{終|お}わった"],
+          "answer": 2,
+          "why": "後で always follows the た-form, even though you haven't gone shopping yet."
+        },
+        {
+          "text": "バス が {来|く}る __、ここ で {待|ま}ちます。",
+          "translation": "I'll wait here until the bus comes.",
+          "options": ["まで", "{後|あと} で", "を"],
+          "answer": 0,
+          "why": "まで after the dictionary form means \"until\". 後で would need 来た."
+        }
+      ],
+      "build": [
+        { "en": "Before I get on the bus, I buy a ticket.", "tiles": ["バス に", "{乗|の}る", "{前|まえ} に、", "{切符|きっぷ} を", "{買|か}います。"] },
+        {
+          "en": "After the match, we had dinner together.",
+          "tiles": ["{試合|しあい}", "の", "{後|あと} で、", "{一緒|いっしょ} に", "{晩|ばん}ご{飯|はん} を", "{食|た}べました。"],
+          "also": [["{試合|しあい}", "の", "{後|あと} で、", "{晩|ばん}ご{飯|はん} を", "{一緒|いっしょ} に", "{食|た}べました。"]]
+        },
+        { "en": "After I arrived at the hotel, I took a bath.", "tiles": ["ホテル に", "{着|つ}いた", "{後|あと} で、", "お{風呂|ふろ} に", "{入|はい}りました。"] }
+      ],
+      "grow": [
+        { "text": "お{茶|ちゃ} を {買|か}いました。", "translation": "I bought some tea.", "note": "The main action comes last." },
+        { "text": "{電車|でんしゃ} に {乗|の}る {前|まえ} に、お{茶|ちゃ} を {買|か}いました。", "translation": "Before I got on the train, I bought some tea.", "note": "The \"before\" part goes in front. 乗る stays in the dictionary form." },
+        {
+          "text": "{電車|でんしゃ} に {乗|の}る {前|まえ} に、{駅|えき} の コンビニ で お{茶|ちゃ} を {買|か}いました。",
+          "translation": "Before I got on the train, I bought some tea at the convenience store in the station.",
+          "note": "The place belongs to 買いました, so it comes after the comma."
+        },
+        {
+          "text": "{昨日|きのう}、{電車|でんしゃ} に {乗|の}る {前|まえ} に、{駅|えき} の コンビニ で お{茶|ちゃ} を {買|か}いました。",
+          "translation": "Yesterday, before I got on the train, I bought some tea at the convenience store in the station.",
+          "note": "昨日 sets the time for everything, so it opens the sentence."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "Before I ate the tomatoes, I washed them.",
+          "wrong": "トマト を {食|た}べた {前|まえ} に、{洗|あら}いました。",
+          "right": "トマト を {食|た}べる {前|まえ} に、{洗|あら}いました。",
+          "why": "\"Ate\" tempts you to say 食べた. But 前に always takes the dictionary form."
+        },
+        { "en": "After work I'm going swimming.", "wrong": "{仕事|しごと} {後|あと} で、{泳|およ}ぎ に {行|い}きます。", "right": "{仕事|しごと} の {後|あと} で、{泳|およ}ぎ に {行|い}きます。", "why": "仕事 is a noun, so it needs の before 後で." }
+      ],
+      "dialogue": {
+        "scene": "Saturday morning. Misaki and Naoki are close friends and want to go running, so they speak casually.",
+        "lines": [
+          { "who": "Misaki", "text": "{直樹|なおき}、{朝|あさ}ご{飯|はん} は {食|た}べた？", "translation": "Naoki, have you had breakfast?" },
+          { "who": "Naoki", "text": "うん、{食|た}べた。{美咲|みさき} は？", "translation": "Yeah, I have. You?" },
+          { "who": "Misaki", "text": "{私|わたし} は {運動|うんどう} の {後|あと} で {食|た}べる。", "translation": "I'll eat after the exercise." },
+          { "who": "Naoki", "text": "{僕|ぼく} も {走|はし}った {後|あと} で ケーキ を {食|た}べたい。", "translation": "I'd like some cake after running too." },
+          { "who": "Misaki", "text": "{駅|えき} の {隣|となり} の {店|みせ} まで {走|はし}る？ ケーキ が おいしい よ。", "translation": "Shall we run to the shop next to the station? Their cake is good." },
+          { "who": "Naoki", "text": "いい ね！ ケーキ を {食|た}べた {後|あと} で {帰|かえ}る。", "translation": "Great! After the cake we'll go home." },
+          { "who": "Misaki", "text": "また {走|はし}る？", "translation": "Running again?" },
+          { "who": "Naoki", "text": "ううん、{帰|かえ}る とき は バス に {乗|の}る。", "translation": "No, on the way home I'll take the bus." }
+        ],
+        "check": { "q": "How does Naoki want to get home?", "options": ["Running", "By train", "By bus"], "answer": 2, "why": "Naoki says 帰るときはバスに乗る. Running is only for the way to the cake." }
+      },
+      "story": {
+        "title": "Two important phrases",
+        "lines": [
+          { "text": "{先週|せんしゅう}、アンナ さん は {由美|ゆみ} さん の {家|いえ} に {晩|ばん}ご{飯|はん} を {食|た}べ に {行|い}きました。", "translation": "Last week, Anna went to Yumi's house for dinner." },
+          { "text": "{電車|でんしゃ} に {乗|の}る {前|まえ} に、{駅|えき} で {花|はな} を {買|か}いました。", "translation": "Before getting on the train, Anna bought flowers at the station." },
+          { "text": "{家|いえ} に {着|つ}いた とき、{由美|ゆみ} さん の お{母|かあ}さん は {台所|だいどころ} に いました。", "translation": "When Anna arrived at the house, Yumi's mother was in the kitchen." },
+          { "text": "アンナ さん は お{腹|なか} が {空|す}いて いた ので、{座|すわ}って、すし を {食|た}べました。", "translation": "Anna was hungry, and so sat down and ate some sushi." },
+          { "text": "「アンナ さん、{食|た}べる {前|まえ} に、『いただきます』 と {言|い}います。」 と {由美|ゆみ} さん が {言|い}いました。", "translation": "\"Anna, before you eat, you say 'itadakimasu',\" said Yumi." },
+          { "text": "アンナ さん は {聞|き}きました。「{食|た}べた {後|あと} で、{何|なん} と {言|い}います か。」", "translation": "Anna asked, \"What do you say after you've eaten?\"" },
+          { "text": "「『ごちそうさまでした』 です。」", "translation": "\"It's 'gochisousama deshita'.\"" },
+          { "text": "{食事|しょくじ} が {終|お}わった {後|あと} で、アンナ さん は {大|おお}きい {声|こえ} で 「ごちそうさまでした！」 と {言|い}いました。", "translation": "After the meal was over, Anna said \"Gochisousama deshita!\" in a loud voice." },
+          { "text": "お{母|かあ}さん は {笑|わら}いました。「アンナ さん、ケーキ も あります よ。」", "translation": "Yumi's mother laughed. \"Anna, there's cake too.\"" }
+        ],
+        "check": {
+          "q": "Why did Yumi's mother laugh?",
+          "options": ["Anna said ごちそうさまでした before the cake", "Anna forgot to bring flowers", "Anna said いただきます after eating"],
+          "answer": 0,
+          "why": "ごちそうさまでした closes the meal. But the mother still had cake: ケーキもあります."
+        }
+      },
+      "test": [
+        {
+          "q": "シャツを買う前に、お金を借りました. What happened first?",
+          "options": ["The speaker bought a shirt", "The speaker borrowed money", "Both happened at the same time"],
+          "answer": 1,
+          "why": "買う前に is \"before buying\". So the borrowing came first."
+        },
+        { "q": "Which one is right for \"after I arrived\"?", "options": ["着く後で", "着いて後で", "着いたの後で", "着いた後で"], "answer": 3, "why": "後で follows the た-form directly. の is only for nouns." }
+      ],
+      "culture": "いただきます comes from a humble word for \"receive\". You thank the people who cooked and the plants and animals on your plate, often with your hands together. Many people also say ごちそうさまでした to the staff when they leave a restaurant."
+    }
+  ]
+}

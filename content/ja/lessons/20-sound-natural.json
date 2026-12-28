@@ -1,0 +1,602 @@
+{
+  "slug": "sound-natural",
+  "title": "Sound natural",
+  "goal": "Explain, react and tell your own story in Japanese.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "let-me-explain",
+      "title": "The thing is …: んです",
+      "goal": "Give an explanation, ask for one, and choose between ね and よ.",
+      "description": "Sound natural in Japanese with んです: explain why you have to leave, ask what is going on, and learn when to end a sentence with ね or よ. With audio.",
+      "intro": "You have to leave a dinner early. 用事があります is correct, but it sounds as if you were reading out a list. People say 用事があるんです, \"the thing is, I have something to do\". This small んです is everywhere in spoken Japanese, and it makes you sound far more natural.",
+      "sentence": {
+        "text": "すみません、{急|きゅう} な {用事|ようじ} が ある ん です。",
+        "translation": "I'm sorry, the thing is, something urgent has come up.",
+        "parts": [
+          { "t": "すみません", "means": "I'm sorry" },
+          { "t": "{急|きゅう} な", "means": "urgent, sudden", "note": "急 takes な before a noun." },
+          { "t": "{用事|ようじ}", "means": "something to do" },
+          { "t": "が", "means": "marks what there is" },
+          { "t": "ある", "means": "there is", "note": "The dictionary form, because んです follows." },
+          { "t": "ん です", "means": "the thing is …", "note": "It turns a fact into an explanation.", "grammar": true }
+        ]
+      },
+      "words": ["doushite", "kyuu-1227", "youji", "hen-857", "riyuu", "saikin", "naruhodo", "hisashiburi"],
+      "grammar": {
+        "title": "んです: explaining and asking why",
+        "body": [
+          "んです says that your sentence explains something: why you are leaving, why you look tired, why you didn't call. English does it with \"the thing is\", \"you see\" or \"it's just that\".",
+          "It follows the short forms: 行くんです, 行かないんです, 行ったんです, 忙しいんです. After a noun or a な word you need な: 病気なんです, 変なんです. In the past it is 病気だったんです.",
+          "As a question it asks for the story behind what you see: どうしたんですか, \"what happened?\", どうして行かないんですか, \"why aren't you going?\". When there is nothing to explain, leave it out. A simple \"I'm a student\" is 学生です.",
+          "Two more endings make you sound natural. ね looks for agreement: いい天気ですね. よ tells the other person something new: この店はおいしいですよ."
+        ],
+        "pattern": "short form + んです; noun / な word + なんです",
+        "table": {
+          "head": ["Kind", "A fact", "An explanation"],
+          "rows": [
+            ["verb", "{行|い}きます", "{行|い}く ん です"],
+            ["verb, not", "{行|い}きません", "{行|い}かない ん です"],
+            ["verb, past", "{行|い}きました", "{行|い}った ん です"],
+            ["い word", "{忙|いそが}しい です", "{忙|いそが}しい ん です"],
+            ["な word", "{変|へん} です", "{変|へん} な ん です"],
+            ["noun", "{病気|びょうき} です", "{病気|びょうき} な ん です"],
+            ["noun, past", "{病気|びょうき} でした", "{病気|びょうき} だった ん です"]
+          ]
+        },
+        "examples": [
+          { "text": "{昨日|きのう} は {病気|びょうき} だった ん です。", "translation": "I was sick yesterday, you see." },
+          { "text": "どうして {泣|な}いて いる ん です か。", "translation": "Why are you crying?" },
+          { "text": "{最近|さいきん}、スマホ が {変|へん} な ん です。", "translation": "Lately my phone has been acting strange." }
+        ],
+        "tip": "Try starting your English sentence with \"The thing is\". If that fits, んです fits.",
+        "check": {
+          "q": "Your friend comes in soaking wet. You want to know the story. What do you ask?",
+          "options": ["どうですか", "どうしたんですか", "どうしましょうか"],
+          "answer": 1,
+          "why": "You see something and want an explanation, so it is んですか. どうですか only asks how something is."
+        }
+      },
+      "fill": [
+        { "text": "{今日|きょう} は {娘|むすめ} の {誕生日|たんじょうび} __ ん です。", "translation": "It's my daughter's birthday today, you see.", "options": ["な", "だ", "の"], "answer": 0, "why": "誕生日 is a noun. Before んです it needs な." },
+        {
+          "text": "どうして {昨日|きのう} {来|こ}なかった __ か。",
+          "translation": "Why didn't you come yesterday?",
+          "options": ["な ん です", "だ です", "ん です"],
+          "answer": 2,
+          "why": "来なかった is a verb in its short form, so んです follows directly. な is only for nouns and な words."
+        },
+        {
+          "text": "この ケーキ、とても おいしい です __。{食|た}べて みて ください。",
+          "translation": "This cake is really good, you know. Try it.",
+          "options": ["ね", "よ", "か"],
+          "answer": 1,
+          "why": "The other person hasn't tried the cake yet. You tell them something new, so it is よ. With ね they would have to know it already."
+        }
+      ],
+      "build": [
+        { "en": "The thing is, my head hurts.", "tiles": ["{頭|あたま}", "が", "{痛|いた}い", "ん です。"] },
+        { "en": "Why aren't you eating?", "tiles": ["どうして", "{食|た}べない", "ん です", "か。"] },
+        { "en": "It's just that I've been busy with work lately.", "tiles": ["{最近|さいきん}、", "{仕事|しごと}", "が", "{忙|いそが}しい", "ん です。"] }
+      ],
+      "grow": [
+        { "text": "{帰|かえ}ります か。", "translation": "Are you going home?", "note": "A neutral question. You just want to know." },
+        { "text": "{帰|かえ}る ん です か。", "translation": "Oh, are you going home?", "note": "You see the coat and the bag, and you ask about them." },
+        { "text": "もう {帰|かえ}る ん です か。", "translation": "Are you going home already?", "note": "もう, \"already\", shows that you are surprised." },
+        { "text": "{山田|やまだ} さん、もう {帰|かえ}る ん です か。", "translation": "Yamada, are you going home already?", "note": "The name first, as always when you speak to someone." },
+        { "text": "{山田|やまだ} さん、もう {帰|かえ}る ん です か。どうした ん です か。", "translation": "Yamada, are you going home already? What's the matter?", "note": "どうしたんですか asks for the story behind it." }
+      ],
+      "mistakes": [
+        { "en": "I'm sick, you see.", "wrong": "{病気|びょうき} ん です。", "right": "{病気|びょうき} な ん です。", "why": "Nouns and な words need な before んです." },
+        { "en": "Nice to meet you. I'm Mark.", "wrong": "はじめまして。マーク な ん です。", "right": "はじめまして。マーク です。", "why": "Nobody asked for an explanation. With んです it sounds like \"The thing is, I'm Mark\"." }
+      ],
+      "dialogue": {
+        "scene": "Naoki runs into Sakura on the street. Sakura is wearing a big hat.",
+        "lines": [
+          { "who": "Naoki", "text": "さくら さん、お{久|ひさ}しぶり です！", "translation": "Sakura, long time no see!" },
+          { "who": "Sakura", "text": "あ、{直樹|なおき} さん…。お{久|ひさ}しぶり です。", "translation": "Oh, Naoki … Long time no see." },
+          { "who": "Naoki", "text": "その {帽子|ぼうし}、どうした ん です か。", "translation": "What's with the hat?" },
+          { "who": "Sakura", "text": "{昨日|きのう}、{髪|かみ} を {切|き}った ん です。でも、{変|へん} な ん です。", "translation": "I cut my hair yesterday. But it looks strange." },
+          { "who": "Naoki", "text": "{誰|だれ} が {切|き}った ん です か。", "translation": "Who cut it?" },
+          { "who": "Sakura", "text": "{私|わたし} です。{動画|どうが} を {見|み}ながら {切|き}りました。", "translation": "I did. While watching a video." },
+          { "who": "Naoki", "text": "なるほど。", "translation": "I see. That explains it." },
+          { "who": "Sakura", "text": "「なるほど」 じゃ ありません よ！", "translation": "Don't you \"I see\" me!" }
+        ],
+        "check": { "q": "Why is Sakura wearing a hat?", "options": ["It is cold outside", "The hat is new", "The haircut went wrong"], "answer": 2, "why": "髪を切ったんです。でも、変なんです explains the hat." }
+      },
+      "test": [
+        {
+          "q": "Your friend asks why you didn't come yesterday. You were sick. What do you say?",
+          "options": ["病気だんです", "病気なんでした", "病気だったんです", "病気だったです"],
+          "answer": 2,
+          "why": "It is an explanation about the past: 病気だった + んです."
+        },
+        {
+          "q": "You and a friend look up at a beautiful sky together. What do you say?",
+          "options": ["きれいですね", "きれいですよ", "きれいですか"],
+          "answer": 0,
+          "why": "You both see it, so you look for agreement with ね. よ would tell your friend something they don't know."
+        }
+      ],
+      "culture": "用事があるんです is usually excuse enough in Japan. It is polite not to ask what the 用事 is, and you don't have to say. The same goes the other way: if someone tells you this, just answer そうですか."
+    },
+    {
+      "slug": "and-whats-more",
+      "title": "Cheap, and tasty too: し",
+      "goal": "Give several reasons in a row and add one more point.",
+      "description": "Pile up reasons in Japanese with し and それに: say why a restaurant is good, why you are going home, and why an apartment is a bit too cheap. With audio.",
+      "intro": "One reason is good, two are better. When you recommend a restaurant or explain a decision, you want to say \"it's cheap, it's tasty, and what's more, it's close\". Japanese has a small ending that stacks points like this: し.",
+      "sentence": {
+        "text": "この {店|みせ} は {安|やす}い し、おいしい です。",
+        "translation": "This place is cheap, and the food is good too.",
+        "parts": [
+          { "t": "この {店|みせ}", "means": "this place, this shop" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{安|やす}い", "means": "cheap" },
+          { "t": "し", "means": "and what's more", "note": "It says that there is more than one point.", "grammar": true },
+          { "t": "おいしい", "means": "tasty" },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["nedan", "basho", "tenin", "soreni", "majime", "anzen", "kakkoii", "subarashii"],
+      "grammar": {
+        "title": "し: one more reason",
+        "body": [
+          "し links points that go in the same direction. 安くて、おいしいです simply lists two things. 安いし、おいしいです says \"it has this going for it, and also that\".",
+          "Before し you use the short form: 安いし, あるし, 来ないし. Nouns and な words need だ: 便利だし, 雨だし.",
+          "Very often the points lead to a conclusion: 安いし、おいしいし、よく来ます, \"it's cheap and tasty, so I come here often\". A single し works too, and it hints that you have more reasons: 雨だし、帰りましょう.",
+          "も likes to go with し: 値段も安いし、店員も親切です. それに starts a new sentence and adds one last point: \"besides\"."
+        ],
+        "pattern": "short form + し、 short form + し、 …; noun / な word + だし",
+        "table": {
+          "head": ["Kind", "Short form", "With し"],
+          "rows": [
+            ["い word", "{安|やす}い", "{安|やす}い し"],
+            ["い word, not", "{高|たか}くない", "{高|たか}くない し"],
+            ["な word", "{便利|べんり} だ", "{便利|べんり} だ し"],
+            ["noun", "{雨|あめ} だ", "{雨|あめ} だ し"],
+            ["verb", "ある", "ある し"],
+            ["verb, not", "{来|こ}ない", "{来|こ}ない し"],
+            ["verb, past", "{食|た}べた", "{食|た}べた し"]
+          ]
+        },
+        "examples": [
+          { "text": "{健太|けんた} さん は {真面目|まじめ} だ し、{優|やさ}しい です。", "translation": "Kenta is hard-working, and kind too." },
+          { "text": "{値段|ねだん} も {安|やす}い し、{店員|てんいん} さん も {親切|しんせつ} です。", "translation": "The prices are low, and the staff are friendly too." },
+          { "text": "この {場所|ばしょ} は {安全|あんぜん} です。それに、{景色|けしき} も {素晴|すば}らしい です。", "translation": "This place is safe. What's more, the view is wonderful." }
+        ],
+        "tip": "し stacks. Every し puts one more point on the pile, and all of them say the same thing: good or bad.",
+        "check": { "q": "この店は狭いし、高いし、… How does the sentence go on?", "options": ["よく来ます", "もう来ません", "とても好きです"], "answer": 1, "why": "Narrow and expensive are both bad points, so they lead to a bad conclusion." }
+      },
+      "fill": [
+        { "text": "この {公園|こうえん} は {静|しず}か __、{安全|あんぜん} です。", "translation": "This park is quiet, and safe too.", "options": ["な し", "だ し", "い し"], "answer": 1, "why": "静か is a な word, and before し it takes だ." },
+        {
+          "text": "この {店|みせ} は おいしい です。__、とても {安|やす}い です。",
+          "translation": "The food here is good. What's more, it's very cheap.",
+          "options": ["それに", "でも", "だから"],
+          "answer": 0,
+          "why": "Cheap is one more good point. でも would turn around, and だから would make it a result."
+        },
+        {
+          "text": "{昨日|きのう} は {雨|あめ} __ し、{寒|さむ}かった です。",
+          "translation": "Yesterday it was rainy, and cold too.",
+          "options": ["の", "な", "だった"],
+          "answer": 2,
+          "why": "雨 is a noun, and the sentence is about yesterday: 雨だったし."
+        }
+      ],
+      "build": [
+        { "en": "This room is big, and bright too.", "tiles": ["この {部屋|へや} は", "{広|ひろ}い", "し、", "{明|あか}るい です。"] },
+        { "en": "It's raining and all, so let's go by taxi.", "tiles": ["{雨|あめ}", "だ し、", "タクシー", "で", "{行|い}きましょう。"] },
+        { "en": "The staff are friendly, and the prices are low too.", "tiles": ["{店員|てんいん} さん も", "{親切|しんせつ}", "だ し、", "{値段|ねだん} も", "{安|やす}い です。"] }
+      ],
+      "grow": [
+        { "text": "この {店|みせ} は {安|やす}い です。", "translation": "This place is cheap.", "note": "One point." },
+        { "text": "この {店|みせ} は {安|やす}い し、おいしい です。", "translation": "This place is cheap, and the food is good too.", "note": "し adds a second one. です stays at the very end." },
+        { "text": "この {店|みせ} は {安|やす}い し、おいしい し、{駅|えき} から {近|ちか}い です。", "translation": "This place is cheap, the food is good, and it's close to the station.", "note": "You can go on like this for a while." },
+        {
+          "text": "この {店|みせ} は {安|やす}い し、おいしい し、{駅|えき} から {近|ちか}い です。それに、{店員|てんいん} さん も {親切|しんせつ} です。",
+          "translation": "This place is cheap, the food is good, and it's close to the station. What's more, the staff are friendly.",
+          "note": "A new sentence with それに for the last point."
+        }
+      ],
+      "mistakes": [
+        { "en": "It's quiet, and clean too.", "wrong": "{静|しず}か し、きれい です。", "right": "{静|しず}か だ し、きれい です。", "why": "Nouns and な words need だ before し." },
+        { "en": "It's small but cheap.", "wrong": "{狭|せま}い し、{安|やす}い です。", "right": "{狭|せま}い です が、{安|やす}い です。", "why": "Small is a bad point and cheap a good one. し only links points that go the same way." }
+      ],
+      "dialogue": {
+        "scene": "Minji shows Yumi an apartment on the internet.",
+        "lines": [
+          { "who": "Minji", "text": "この アパート、どう {思|おも}います か。", "translation": "What do you think of this apartment?" },
+          { "who": "Yumi", "text": "いい です ね。{駅|えき} から {近|ちか}い し、{部屋|へや} も {明|あか}るい です。", "translation": "It's nice. It's close to the station, and the rooms are bright too." },
+          { "who": "Minji", "text": "それに、とても {安|やす}い ん です。", "translation": "And what's more, it's very cheap." },
+          { "who": "Yumi", "text": "{本当|ほんとう} だ。{安|やす}すぎます ね。どうして でしょう。", "translation": "You're right. It's too cheap. I wonder why." },
+          { "who": "Minji", "text": "{隣|となり} は お{寺|てら} だ し、{静|しず}か だ と {思|おも}います よ。", "translation": "There's a temple next door, so I think it's quiet, too." },
+          { "who": "Yumi", "text": "でも、{毎朝|まいあさ} {5時|ごじ} に お{寺|てら} の {鐘|かね} が {聞|き}こえます よ。", "translation": "But you'll hear the temple bell at five every morning." },
+          { "who": "Minji", "text": "じゃあ、{早|はや}く {起|お}きられる し、{時計|とけい} も いりません ね！", "translation": "Then I can get up early, and I won't need a clock either!" }
+        ],
+        "check": {
+          "q": "Why might the apartment be so cheap?",
+          "options": ["A temple bell rings early in the morning", "The rooms are dark and small", "It is far away from the station"],
+          "answer": 0,
+          "why": "Yumi says 毎朝5時にお寺の鐘が聞こえますよ. The rooms are bright, and the station is near."
+        }
+      },
+      "test": [
+        { "q": "Which form is right?", "options": ["真面目し", "真面目なし", "真面目いし", "真面目だし"], "answer": 3, "why": "真面目 is a な word, so it takes だ before し." },
+        {
+          "q": "この仕事は面白いです。それに、… What fits best?",
+          "options": ["つまらないです", "難しすぎます", "給料もいいです"],
+          "answer": 2,
+          "why": "それに adds one more point in the same direction. 給料, \"pay\", is good too. The other two go against 面白い."
+        }
+      ],
+      "culture": "In Japanese cities you often see children of six or seven on the train without their parents, on the way to school. Many wear bright yellow hats so that drivers see them. It is a common picture of how 安全 daily life can be."
+    },
+    {
+      "slug": "just-now",
+      "title": "Just about to, just did",
+      "goal": "Say exactly where you are in an action: before, in the middle or right after.",
+      "description": "Say \"already\", \"not yet\", \"just about to\" and \"just did\" in Japanese with もう, まだ, ところです and ばかりです, and hear the oldest excuse for being late.",
+      "intro": "\"Are you coming?\" \"I'm just leaving the house!\" On the phone we often say exactly where we are in an action. Japanese does it with one word, ところ, and three verb forms you know. You also learn how to say \"already\" and \"not yet\" without the mistake that almost everyone makes.",
+      "sentence": {
+        "text": "{特急|とっきゅう} は {今|いま} {出|で}た ところ です。",
+        "translation": "The limited express has just left.",
+        "parts": [
+          { "t": "{特急|とっきゅう}", "means": "limited express", "note": "A fast train that skips many stations." },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{今|いま}", "means": "now" },
+          { "t": "{出|で}た", "means": "left", "note": "The た form of 出る.", "grammar": true },
+          { "t": "ところ", "means": "at the point", "note": "It means \"place\". Here it is a place in time.", "grammar": true },
+          { "t": "です", "means": "is" }
+        ]
+      },
+      "words": ["mou", "mada", "tokkyuu", "yatto", "saisho", "saigo", "tochuu", "norikaeru"],
+      "grammar": {
+        "title": "もう, まだ and ところです",
+        "body": [
+          "もう + past says \"already\": もう食べました. まだ + ていません says \"not yet\": まだ食べていません. English speakers often say まだ食べませんでした here. That is wrong, because \"not yet\" is a state that still goes on.",
+          "ところ shows the point you are at. Dictionary form: you are about to start. ている: you are in the middle. た form: you have just finished.",
+          "たばかりです is \"just\", too, but it is about how it feels. 先月来たばかりです, \"I came only last month\", is fine, because a month feels short to you. たところです only works for a moment ago."
+        ],
+        "pattern": "dictionary form / ている / た form + ところです; た form + ばかりです",
+        "table": {
+          "head": ["Verb", "About to", "In the middle", "Just did"],
+          "rows": [
+            ["{食|た}べる", "{食|た}べる ところ", "{食|た}べて いる ところ", "{食|た}べた ところ"],
+            ["{書|か}く", "{書|か}く ところ", "{書|か}いて いる ところ", "{書|か}いた ところ"],
+            ["{飲|の}む", "{飲|の}む ところ", "{飲|の}んで いる ところ", "{飲|の}んだ ところ"],
+            ["{作|つく}る", "{作|つく}る ところ", "{作|つく}って いる ところ", "{作|つく}った ところ"],
+            ["{調|しら}べる", "{調|しら}べる ところ", "{調|しら}べて いる ところ", "{調|しら}べた ところ"],
+            ["{掃除|そうじ} する", "{掃除|そうじ} する ところ", "{掃除|そうじ} して いる ところ", "{掃除|そうじ} した ところ"]
+          ]
+        },
+        "examples": [
+          { "text": "{今|いま} {出|で}かける ところ です。", "translation": "I'm just about to go out." },
+          { "text": "{宿題|しゅくだい} は まだ {終|お}わって いません。", "translation": "My homework isn't finished yet." },
+          { "text": "{先月|せんげつ} {日本|にほん} に {来|き}た ばかり です。", "translation": "I came to Japan only last month." }
+        ],
+        "tip": "ところ means \"place\". Picture the action as a road. Are you standing before it, on it, or at its end?",
+        "check": {
+          "q": "A friend calls while you are at the stove, stirring the curry. What do you say?",
+          "options": ["今カレーを作ったところです", "もうカレーを作りました", "今カレーを作っているところです"],
+          "answer": 2,
+          "why": "You are in the middle of it: ているところです."
+        }
+      },
+      "fill": [
+        { "text": "{朝|あさ}ご{飯|はん} は まだ {食|た}べて __。", "translation": "I haven't had breakfast yet.", "options": ["いました", "いません", "ありません"], "answer": 1, "why": "\"Not yet\" is a state that still goes on: まだ … ていません." },
+        {
+          "text": "{今|いま} {駅|えき} に {着|つ}__ ところ です。",
+          "translation": "I've just arrived at the station.",
+          "options": ["いた", "く", "いて"],
+          "answer": 0,
+          "why": "It has just happened, so the た form stands before ところです. 着くところです would be \"about to arrive\"."
+        },
+        { "text": "__ {試験|しけん} が {終|お}わりました。", "translation": "The exams are finally over.", "options": ["まだ", "{途中|とちゅう}", "やっと"], "answer": 2, "why": "やっと says that you waited a long time for it." }
+      ],
+      "build": [
+        { "en": "I'm just about to go home.", "tiles": ["{今|いま}", "{帰|かえ}る", "ところ", "です。"] },
+        {
+          "en": "I haven't bought the tickets yet.",
+          "tiles": ["{切符|きっぷ}", "は", "まだ", "{買|か}って", "いません。"],
+          "also": [["まだ", "{切符|きっぷ}", "は", "{買|か}って", "いません。"]]
+        },
+        {
+          "en": "I'll change to a limited express on the way.",
+          "tiles": ["{途中|とちゅう} で", "{特急|とっきゅう}", "に", "{乗|の}り{換|か}えます。"],
+          "also": [["{特急|とっきゅう}", "に", "{途中|とちゅう} で", "{乗|の}り{換|か}えます。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{着|つ}きました。", "translation": "I've arrived.", "note": "The plain past." },
+        { "text": "{着|つ}いた ところ です。", "translation": "I've just arrived.", "note": "た form + ところ: it happened a moment ago." },
+        { "text": "{駅|えき} に {着|つ}いた ところ です。", "translation": "I've just arrived at the station.", "note": "に marks the place you reach." },
+        { "text": "{今|いま} やっと {駅|えき} に {着|つ}いた ところ です。", "translation": "I've finally just arrived at the station.", "note": "今 and やっと go in front, and everybody hears how long it took." }
+      ],
+      "mistakes": [
+        { "en": "I haven't eaten yet.", "wrong": "まだ {食|た}べません でした。", "right": "まだ {食|た}べて いません。", "why": "食べませんでした closes the matter: you didn't eat. With まだ it is still open, so you need ていません." },
+        {
+          "en": "I came to Japan only last month.",
+          "wrong": "{先月|せんげつ} {日本|にほん} に {来|き}た ところ です。",
+          "right": "{先月|せんげつ} {日本|にほん} に {来|き}た ばかり です。",
+          "why": "ところ is only for a moment ago. ばかり also works for a longer time that feels short."
+        }
+      ],
+      "dialogue": {
+        "scene": "Kenta is waiting in front of the cinema and calls Naoki, who is late.",
+        "lines": [
+          { "who": "Kenta", "text": "{直樹|なおき} さん、{今|いま} どこ です か。{映画|えいが} は もうすぐ {始|はじ}まります よ。", "translation": "Naoki, where are you? The movie is starting soon." },
+          { "who": "Naoki", "text": "{今|いま} {特急|とっきゅう} に {乗|の}った ところ です！", "translation": "I've just got on the express!" },
+          { "who": "Kenta", "text": "{特急|とっきゅう} です か。テレビ の {音|おと} が {聞|き}こえます よ。", "translation": "The express? I can hear a TV." },
+          { "who": "Naoki", "text": "えっと…、{今|いま} {家|うち} を {出|で}る ところ です。", "translation": "Um … I'm just about to leave home." },
+          { "who": "Kenta", "text": "まだ {家|うち} に いる ん です か！", "translation": "You're still at home?!" },
+          { "who": "Naoki", "text": "すみません。さっき {起|お}きた ばかり な ん です。", "translation": "I'm sorry. I only just got up, you see." },
+          { "who": "Kenta", "text": "じゃあ、{映画|えいが} の {最後|さいご} は {見|み}られます ね。", "translation": "Well, at least you can see the end of the movie." }
+        ],
+        "check": {
+          "q": "Where is Naoki when Kenta calls?",
+          "options": ["On the express train", "At home", "In front of the cinema"],
+          "answer": 1,
+          "why": "First Naoki says 特急に乗ったところです, but the TV gives it away. Then: 今家を出るところです."
+        }
+      },
+      "test": [
+        { "q": "映画は今始まるところです。 When does the movie start?", "options": ["It started a while ago", "It is over", "Any moment now"], "answer": 2, "why": "The dictionary form + ところ means \"about to\"." },
+        {
+          "q": "Everyone is waiting for Anna. How do you say that Anna isn't here yet?",
+          "options": ["アンナさんはまだ来ていません", "アンナさんはもう来ません", "アンナさんは来たばかりです", "アンナさんはまだ来ませんでした"],
+          "answer": 0,
+          "why": "\"Not yet\" is まだ + ていません. もう来ません means that Anna won't come any more."
+        }
+      ],
+      "culture": "When you called a noodle shop to ask where your order was, the answer was always \"it just left\", even if nobody had started cooking. At least that is the old joke. So そば屋の出前, \"the noodle shop's delivery\", is still the name for this kind of excuse. Naoki uses it, too."
+    },
+    {
+      "slug": "how-to-do-it",
+      "title": "How to use chopsticks",
+      "goal": "Ask how things are done, talk about doing things, and explain what something is called.",
+      "description": "Ask how to use, read or make things in Japanese with 方, turn actions into topics with の, and explain customs with という. With a dialogue at an inn and audio.",
+      "intro": "How do you hold chopsticks? How do you read this kanji? What do you call this custom? With three small tools you can ask about everything you see in Japan. And you can say what you think about doing it.",
+      "sentence": {
+        "text": "{箸|はし} の {使|つか}い{方|かた} を {教|おし}えて ください。",
+        "translation": "Please show me how to use chopsticks.",
+        "parts": [
+          { "t": "{箸|はし}", "means": "chopsticks" },
+          { "t": "の", "means": "of", "note": "The way of using is a noun, so 箸 is linked with の, not with を.", "grammar": true },
+          { "t": "{使|つか}い", "means": "use", "note": "使います without ます.", "grammar": true },
+          { "t": "{方|かた}", "means": "way of doing", "note": "It turns the verb into \"how to\".", "grammar": true },
+          { "t": "を", "means": "marks what you want to be taught" },
+          { "t": "{教|おし}えて ください", "means": "please teach me" }
+        ]
+      },
+      "words": ["hashi", "aisatsu", "futon", "bunka", "tadashii", "teinei", "shuukan-1137", "tatami"],
+      "grammar": {
+        "title": "方, の and という",
+        "body": [
+          "Take ます off a verb and add 方, \"way\": 使います, 使い方, \"how to use\". This is a noun now, so the thing before it takes の: 漢字の読み方, \"how to read the kanji\". For nouns with する, say のしかた: 挨拶のしかた.",
+          "の turns a whole action into a noun: 布団で寝るのが好きです, \"I like sleeping on a futon\". You know こと from 趣味は…ことです. With 好き, 楽しい or 難しい, people mostly say の. In fixed patterns like ことができます, こと has to stay.",
+          "という gives the name of something: 「花見」という習慣, \"the custom called 花見\". It helps when the other person may not know the word."
+        ],
+        "pattern": "verb without ます + 方 / dictionary form + の は, の が / name + という + noun",
+        "table": {
+          "head": ["Verb", "How to …", "With a noun"],
+          "rows": [
+            ["{使|つか}う", "{使|つか}い{方|かた}", "{箸|はし} の {使|つか}い{方|かた}"],
+            ["{読|よ}む", "{読|よ}み{方|かた}", "{漢字|かんじ} の {読|よ}み{方|かた}"],
+            ["{書|か}く", "{書|か}き{方|かた}", "{手紙|てがみ} の {書|か}き{方|かた}"],
+            ["{作|つく}る", "{作|つく}り{方|かた}", "カレー の {作|つく}り{方|かた}"],
+            ["{行|い}く", "{行|い}き{方|かた}", "{駅|えき} へ の {行|い}き{方|かた}"],
+            ["{食|た}べる", "{食|た}べ{方|かた}", "{納豆|なっとう} の {食|た}べ{方|かた}"],
+            ["{挨拶|あいさつ} する", "しかた", "{挨拶|あいさつ} の しかた"]
+          ]
+        },
+        "examples": [
+          { "text": "この {漢字|かんじ} の {読|よ}み{方|かた} が わかりません。", "translation": "I don't know how to read this kanji." },
+          { "text": "{畳|たたみ} の {部屋|へや} で {寝|ね}る の が {好|す}き です。", "translation": "I like sleeping in a room with tatami." },
+          { "text": "「{花見|はなみ}」 と いう {習慣|しゅうかん} を {知|し}って います か。", "translation": "Do you know the custom called hanami?" }
+        ],
+        "tip": "Think of 方 as \"the way\". 使い方 is the way you use it, 行き方 the way you go.",
+        "check": { "q": "You can't read a kanji on the menu. What do you ask for?", "options": ["漢字の読み方", "漢字を読む方", "漢字の読む方"], "answer": 0, "why": "読みます loses ます before 方, and 漢字 is linked with の." }
+      },
+      "fill": [
+        { "text": "{駅|えき} へ の {行|い}__ を {教|おし}えて ください。", "translation": "Please tell me how to get to the station.", "options": ["く{方|かた}", "き{方|かた}", "って {方|かた}"], "answer": 1, "why": "行きます loses ます: 行き方." },
+        { "text": "{日本語|にほんご} で {話|はな}す __ は {楽|たの}しい です。", "translation": "Speaking in Japanese is fun.", "options": ["を", "に", "の"], "answer": 2, "why": "の turns \"speak in Japanese\" into a noun, so は can follow." },
+        { "text": "「さくら」 __ {映画|えいが} を {見|み}ました。", "translation": "I saw a movie called \"Sakura\".", "options": ["と いう", "と {言|い}って", "の よう に"], "answer": 0, "why": "という puts a name to the noun that follows." }
+      ],
+      "build": [
+        { "en": "Please teach me how to write this character.", "tiles": ["この {字|じ}", "の", "{書|か}き{方|かた} を", "{教|おし}えて", "ください。"] },
+        { "en": "It's my first time sleeping on a futon.", "tiles": ["{布団|ふとん} で", "{寝|ね}る", "の は", "{初|はじ}めて", "です。"] },
+        { "en": "I learned a polite way of greeting.", "tiles": ["{丁寧|ていねい} な", "{挨拶|あいさつ}", "の", "しかた を", "{習|なら}いました。"] }
+      ],
+      "grow": [
+        { "text": "{使|つか}い{方|かた} が わかりません。", "translation": "I don't know how to use it.", "note": "使い方 is a noun and takes が before わかりません." },
+        { "text": "{箸|はし} の {使|つか}い{方|かた} が わかりません。", "translation": "I don't know how to use chopsticks.", "note": "の links the thing to the way of using it." },
+        { "text": "{箸|はし} の {正|ただ}しい {使|つか}い{方|かた} が わかりません。", "translation": "I don't know the correct way to use chopsticks.", "note": "A describing word goes right before the noun it describes." },
+        {
+          "text": "{箸|はし} の {正|ただ}しい {使|つか}い{方|かた} が わからない ん です。{教|おし}えて ください。",
+          "translation": "The thing is, I don't know the correct way to use chopsticks. Please show me.",
+          "note": "んです explains why you are asking."
+        }
+      ],
+      "mistakes": [
+        { "en": "Please teach me how to make curry.", "wrong": "カレー を {作|つく}り{方|かた} を {教|おし}えて ください。", "right": "カレー の {作|つく}り{方|かた} を {教|おし}えて ください。", "why": "作り方 is a noun. A noun is linked to another noun with の." },
+        { "en": "I like singing.", "wrong": "{歌|うた}う が {好|す}き です。", "right": "{歌|うた}う の が {好|す}き です。", "why": "が can't follow a verb. の turns 歌う into a noun first." }
+      ],
+      "dialogue": {
+        "scene": "Mark is staying at a traditional inn and finds a yukata, a light cotton robe, in the room.",
+        "lines": [
+          { "who": "Mark", "text": "すみません、この {浴衣|ゆかた} の {着|き}{方|かた} が わからない ん です。", "translation": "Excuse me, I don't know how to put on this yukata." },
+          { "who": "Staff", "text": "お{客様|きゃくさま}、{左|ひだり} を {上|うえ} に して {着|き}て ください。", "translation": "Please wear it with the left side on top." },
+          { "who": "Mark", "text": "{右|みぎ} が {上|うえ} だ と、だめ です か。", "translation": "Is it wrong if the right side is on top?" },
+          { "who": "Staff", "text": "はい、それ は {亡|な}くなった {人|ひと} の {着|き}{方|かた} な ん です。", "translation": "Yes. That is how we dress people who have died, you see." },
+          { "who": "Mark", "text": "えっ！ さっき {家族|かぞく} に {写真|しゃしん} を {送|おく}って しまいました。", "translation": "What! I just sent my family a photo." },
+          { "who": "Staff", "text": "どんな {写真|しゃしん} です か。", "translation": "What kind of photo?" },
+          { "who": "Mark", "text": "「{元気|げんき} です」 と いう {写真|しゃしん} です…。", "translation": "One that says \"I'm fine\" …" }
+        ],
+        "check": {
+          "q": "What was wrong in Mark's photo?",
+          "options": ["The yukata belonged to someone else", "The right side was on top", "Mark looked tired and sick"],
+          "answer": 1,
+          "why": "The left side has to be on top. The other way round is only for people who have died."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you ask someone to tell you how to eat natto?",
+          "options": ["納豆を食べ方を教えてください", "納豆の食べる方を教えてください", "納豆の食べて方を教えてください", "納豆の食べ方を教えてください"],
+          "answer": 3,
+          "why": "食べます loses ます before 方, and の links 納豆 to it."
+        },
+        { "q": "絵をかく__が好きです。 What goes in the gap?", "options": ["を", "の", "と"], "answer": 1, "why": "かく is a verb. の makes a noun of it, and then が can follow." }
+      ],
+      "culture": "Two things are never done with 箸 at the table: standing them upright in a bowl of rice, and passing food from one pair to another. Both belong to funerals. If you put your chopsticks down side by side in front of you, you are always right."
+    },
+    {
+      "slug": "glad-i-came",
+      "title": "I'm glad I came to Japan",
+      "goal": "Say what you are glad about, thank people for what they did, and tell your story.",
+      "description": "The last lesson of the Japanese course: say what you are glad about with てよかった, thank people from the heart, and follow Anna's story from day one.",
+      "intro": "Do you remember 学生です? That was one of your first sentences. Since then you have learned to ask, to plan, to explain and to be polite. In this last lesson you look back. You say what you are glad about and thank the people who helped you. In the story, Anna opens a speech with the very words from the party in lesson 3.5. See how far you both have come.",
+      "sentence": {
+        "text": "{日本|にほん} に {来|き}て {本当|ほんとう} に よかった です。",
+        "translation": "I'm really glad I came to Japan.",
+        "parts": [
+          { "t": "{日本|にほん}", "means": "Japan" },
+          { "t": "に", "means": "to" },
+          { "t": "{来|き}て", "means": "come", "note": "The て form. It names what you are glad about.", "grammar": true },
+          { "t": "{本当|ほんとう} に", "means": "really" },
+          { "t": "よかった です", "means": "I'm glad, it was good", "note": "The past of いいです.", "grammar": true }
+        ]
+      },
+      "words": ["kimochi", "yorokobu", "osewa-ni-narimashita", "wakareru", "kokoro", "ki-o-tsukete", "tanoshimi-ni-shite-imasu", "ganbatte-kudasai"],
+      "grammar": {
+        "title": "てよかった and てくれてありがとう",
+        "body": [
+          "て form + よかったです says that you are glad about something that has happened: 来てよかったです, \"I'm glad I came\". For something you didn't do, use なくて: 買わなくてよかったです, \"I'm glad I didn't buy it\".",
+          "To thank someone for what they did, use the て form + くれてありがとう: 手伝ってくれてありがとう, \"thanks for helping me\". To a teacher or a boss, say 教えてくださってありがとうございました.",
+          "The table looks back at the whole course. Each line was a lesson once. Read the examples aloud, and notice how much you can say."
+        ],
+        "pattern": "て form + よかったです / て form + くれて + ありがとう",
+        "table": {
+          "head": ["What you mean", "Form", "Example"],
+          "rows": [
+            ["I'm glad", "て よかった です", "{来|き}て よかった です"],
+            ["thanks for", "て くれて ありがとう", "{手伝|てつだ}って くれて ありがとう"],
+            ["I want to", "たい です", "{日本|にほん} に {行|い}きたい です"],
+            ["I have done it before", "た こと が あります", "{富士山|ふじさん} に {登|のぼ}った こと が あります"],
+            ["because", "ので", "{好|す}き な ので {勉強|べんきょう} します"],
+            ["if, when", "たら", "{春|はる} に なったら {行|い}きます"],
+            ["even if", "て も", "{難|むずか}しくて も やめません"],
+            ["can", "can form", "{漢字|かんじ} が {読|よ}めます"],
+            ["while", "ながら", "{歌|うた}いながら {歩|ある}きます"],
+            ["so that", "よう に", "{忘|わす}れない よう に {書|か}きます"],
+            ["the thing is", "ん です", "{日本|にほん} が {好|す}き な ん です"]
+          ]
+        },
+        "examples": [
+          { "text": "みなさん と {友達|ともだち} に なれて よかった です。", "translation": "I'm glad I was able to become friends with all of you." },
+          { "text": "{友達|ともだち} に {気持|きも}ち を {伝|つた}えられて よかった です。", "translation": "I'm glad I could tell my friend how I feel." },
+          { "text": "{丁寧|ていねい} に {教|おし}えて くださって、ありがとう ございました。", "translation": "Thank you for teaching me so carefully. (To a teacher.)" }
+        ],
+        "tip": "よかった looks back at one good moment. Put the moment in the て form, and よかった smiles at it.",
+        "check": {
+          "q": "A friend helped you move house. How do you thank them?",
+          "options": ["手伝われてありがとう", "手伝ってあげてありがとう", "手伝ってくれてありがとう"],
+          "answer": 2,
+          "why": "Your friend did something for you, so it is くれて. あげて would be help that you gave, and the passive 手伝われて makes the help sound like a nuisance."
+        }
+      },
+      "fill": [
+        { "text": "この {本|ほん} を {読|よ}__ よかった です。", "translation": "I'm glad I read this book.", "options": ["んで", "む", "んだ"], "answer": 0, "why": "The て form stands before よかったです: 読む, 読んで." },
+        {
+          "text": "{駅|えき} まで {迎|むか}え に {来|き}て __ ありがとう。",
+          "translation": "Thank you for picking me up at the station.",
+          "options": ["あげて", "くれて", "しまって"],
+          "answer": 1,
+          "why": "The other person did it for you: てくれてありがとう."
+        },
+        {
+          "text": "{一年間|いちねんかん}、お{世話|せわ} に __。",
+          "translation": "Thank you for everything you've done for me this past year.",
+          "options": ["しました", "いたしました", "なりました"],
+          "answer": 2,
+          "why": "お世話になりました is a fixed phrase with なる. You say it to people who have looked after you. する would be the one who does the looking after."
+        }
+      ],
+      "build": [
+        { "en": "I'm glad I was able to meet all of you.", "tiles": ["みなさん", "に", "{会|あ}えて", "よかった です。"] },
+        { "en": "Thank you for teaching me Japanese.", "tiles": ["{日本語|にほんご}", "を", "{教|おし}えて", "くれて", "ありがとう。"] },
+        { "en": "Please take care on your way home.", "tiles": ["{気|き}", "を", "つけて", "{帰|かえ}って", "ください。"] }
+      ],
+      "grow": [
+        { "text": "よかった です。", "translation": "I'm glad.", "note": "The past of いいです. On its own it means \"that's good\" or \"what a relief\"." },
+        { "text": "{来|き}て よかった です。", "translation": "I'm glad I came.", "note": "The て form says what was good." },
+        { "text": "{日本|にほん} に {来|き}て よかった です。", "translation": "I'm glad I came to Japan.", "note": "Where to? に." },
+        { "text": "{友達|ともだち} も できた し、{日本|にほん} に {来|き}て よかった です。", "translation": "I've made friends, too, and I'm glad I came to Japan.", "note": "One reason with し. 友達ができる is \"to make friends\"." },
+        {
+          "text": "{友達|ともだち} も できた し、{日本語|にほんご} も {話|はな}せる よう に なった し、{日本|にほん} に {来|き}て よかった です。",
+          "translation": "I've made friends, I've learned to speak Japanese, and I'm glad I came to Japan.",
+          "note": "Compare this with 学生です, one of your first sentences."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm glad my mother was pleased.",
+          "wrong": "{母|はは} が {喜|よろこ}んで くれた よかった です。",
+          "right": "{母|はは} が {喜|よろこ}んで くれて よかった です。",
+          "why": "The た form can't stand before よかったです. よかった already says that it is past."
+        },
+        { "en": "Thank you for helping me.", "wrong": "{手伝|てつだ}って ありがとう。", "right": "{手伝|てつだ}って くれて ありがとう。", "why": "くれて shows that it was done for you. Without it, the thanks hang in the air." }
+      ],
+      "dialogue": {
+        "scene": "At the airport. Anna is flying home after a year in Japan, and Yumi has come along.",
+        "lines": [
+          { "who": "Yumi", "text": "もう お{別|わか}れ の {時間|じかん} です ね。{寂|さび}しく なります。", "translation": "It's time to say goodbye already. I'm going to miss you." },
+          { "who": "Anna", "text": "{私|わたし} も {別|わか}れる の は {寂|さび}しい です。{一年間|いちねんかん} お{世話|せわ} に なりました。", "translation": "I'm sad to part, too. Thank you for everything this past year." },
+          { "who": "Yumi", "text": "{初|はじ}めて {会|あ}った とき、アンナ さん は 「{学生|がくせい} です」 と {言|い}いました ね。", "translation": "When we first met, you said \"I'm a student\", didn't you?" },
+          { "who": "Anna", "text": "はい。とても {短|みじか}い {会話|かいわ} でした。でも、{毎週|まいしゅう} {話|はな}して くれて ありがとう。", "translation": "Yes. It was a very short conversation. But thank you for talking with me every week." },
+          { "who": "Yumi", "text": "{今|いま} は {電話|でんわ} で {2時間|にじかん} {話|はな}せます ね。", "translation": "Now we can talk on the phone for two hours." },
+          { "who": "Anna", "text": "はい。{来年|らいねん} の {春|はる}、また {来|く}る つもり です。", "translation": "Yes. I'm planning to come again next spring." },
+          { "who": "Yumi", "text": "{楽|たの}しみ に して います。{気|き} を つけて。", "translation": "I'm looking forward to it. Take care." },
+          { "who": "Anna", "text": "{日本|にほん} に {来|き}て、{由美|ゆみ} さん に {会|あ}えて、{本当|ほんとう} に よかった です。", "translation": "I'm really glad I came to Japan and met you." }
+        ],
+        "check": { "q": "What does Anna plan to do?", "options": ["Come back next spring", "Move to Yumi's town", "Study for two more years"], "answer": 0, "why": "来年の春、また来るつもりです. つもり tells you about a plan." }
+      },
+      "story": {
+        "title": "One year after the party",
+        "lines": [
+          { "text": "こんばん は。{私|わたし} は アンナ です。アメリカ{人|じん} です。{留学生|りゅうがくせい} です。", "translation": "Good evening. I'm Anna. I'm American. I'm an international student." },
+          { "text": "{一年|いちねん} {前|まえ} の パーティー で {私|わたし} が {言|い}えた の は、これ だけ でした。", "translation": "At the party a year ago, this was all I could say." },
+          { "text": "{漢字|かんじ} が {読|よ}めなくて、{電車|でんしゃ} を {間違|まちが}えて しまった こと も あります。", "translation": "I couldn't read kanji, and once I even took the wrong train." },
+          { "text": "{雨|あめ} に {降|ふ}られた {日|ひ} に、{知|し}らない {人|ひと} が {傘|かさ} を {貸|か}して くれました。", "translation": "On a day when I got caught in the rain, a stranger lent me an umbrella." },
+          {
+            "text": "「{難|むずか}しい から、もう やめたい」 と {思|おも}った とき、{由美|ゆみ} さん に 「{間違|まちが}えて も いい ん です よ」 と {言|い}われました。",
+            "translation": "When I thought, \"It's hard, I want to give up\", Yumi told me, \"It's all right to make mistakes.\""
+          },
+          { "text": "だから、{毎日|まいにち} {音楽|おんがく} を {聞|き}きながら、{少|すこ}し ずつ {覚|おぼ}えました。", "translation": "So every day I learned a little more, while listening to music." },
+          { "text": "{今|いま} は {友達|ともだち} と {日本語|にほんご} で {笑|わら}える し、{夢|ゆめ} も {日本語|にほんご} で {見|み}ます。", "translation": "Now I can laugh with my friends in Japanese, and I even dream in Japanese." },
+          { "text": "みなさん が {助|たす}けて くださった ので、ここ まで {来|く}る こと が できました。{心|こころ} から お{礼|れい} を {申|もう}し{上|あ}げます。", "translation": "I was able to come this far because you all helped me. I thank you from the heart." },
+          { "text": "これ から {日本語|にほんご} を {始|はじ}める みなさん、{頑張|がんば}って ください。", "translation": "To everyone who is about to start learning Japanese: do your best." },
+          { "text": "{最初|さいしょ} は 「{学生|がくせい} です」 だけ で いい ん です。", "translation": "At the start, just \"I'm a student\" is enough." }
+        ],
+        "check": {
+          "q": "What helped Anna when it got hard?",
+          "options": ["A stranger's lesson on the train", "A dream about Japan", "Yumi's words about mistakes"],
+          "answer": 2,
+          "why": "由美さんに「間違えてもいいんですよ」と言われました. And with that, Anna went on."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"I'm glad I didn't buy it\"?", "options": ["買ってよかったです", "買わなくてよかったです", "買わないよかったです", "買えてよかったです"], "answer": 1, "why": "For something you didn't do, use the ない form with なくて." },
+        {
+          "q": "Your year at a Japanese company ends. What do you say to your colleagues?",
+          "options": ["お世話になりました", "お待たせしました", "どういたしまして"],
+          "answer": 0,
+          "why": "お世話になりました thanks people for all they have done for you. It is the classic phrase for the last day."
+        }
+      ],
+      "culture": "一期一会 (ichi-go ichi-e) comes from the tea ceremony: every meeting happens only once, so give it your whole heart. You have finished 100 lessons. Now go and find your own meetings. Take Anna's story, put in your own name, your country and your adventures, and tell it to someone."
+    }
+  ]
+}

@@ -3,11 +3,12 @@
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { decompose, joinLetters } from "../src/lib/hangul.ts";
+import { isKanaText, kanaText, plainText } from "../src/lib/ruby.ts";
 
 const ROMAN = new Set(["ko", "ja", "zh"]);
 const SCRIPT = { ko: /\p{Script=Hangul}/u, ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u, zh: /\p{Script=Han}/u };
 /** How many lessons a language has. Languages with units follow docs/lesson-standard.md. */
-export const LESSON_COUNT = { ko: 100 };
+export const LESSON_COUNT = { ko: 100, ja: 100 };
 const SHORT_COURSE = 10;
 export const UNIT_SIZE = 5;
 
@@ -40,7 +41,41 @@ export function unitProblems(units) {
   return out;
 }
 
-const bare = (s) => (s ?? "").replace(/[\s.,!?~…"'“”‘’·:]/g, "");
+const bare = (s) => plainText(s ?? "").replace(/[\s.,!?~…"'“”‘’·:。、！？「」]/g, "");
+
+/** What is wrong with a piece of Japanese: a kanji or number without its reading, or a particle that isn't a word of its own. */
+export function japaneseProblems(text) {
+  if (!isKanaText(text) && !/\p{Script=Han}|[{}|]/u.test(text)) return [];
+  const out = [];
+  const left = text.replace(/\{[^{}|]+\|[ぁ-ゖー]+\}/g, "");
+  if (/[{}|]/.test(left)) out.push("a reading must look like {漢字|かんじ}, in hiragana");
+  const unread = left.match(/[\p{Script=Han}々0-9０-９]+/gu);
+  if (unread) out.push(`no reading for ${unread.join(" ")}`);
+  for (const word of text.replace(/[。、！？「」『』（）…〜_.,!?()/→=+-]/g, " ").trim().split(/\s+/)) {
+    const kana = kanaText(word);
+    if ((/を/.test(kana) && kana !== "を") || (/\}[はがをへもにでとの]$/.test(word) && kana !== "もっとも") || /^(?:では|には|とは|へは|からは|までは|こんにちは|こんばんは|それでは|ては|これは|それは|あれは|わたしは)$/.test(kana)) out.push(`"${word}" needs a space before its particle`);
+  }
+  return out;
+}
+
+const HAN = /\p{Script=Han}/u;
+/** The fields of a lesson that hold Japanese with readings. All others are English texts, and the site adds the readings there. */
+const WITH_READINGS = new Set(["text", "t", "tiles", "also", "wrong", "right", "table"]);
+function strayReadings(value, key = "", inFill = false) {
+  if (WITH_READINGS.has(key) || (inFill && key === "options")) return [];
+  if (typeof value === "string") return value.includes("{") ? [value] : [];
+  if (!value || typeof value !== "object") return [];
+  return Object.entries(value).flatMap(([k, v]) => strayReadings(v, Array.isArray(value) ? key : k, inFill || k === "fill"));
+}
+/** Every piece of Japanese in a lesson that says how it is read. */
+export function japaneseTexts(value, key = "", inFill = false) {
+  if (typeof value === "string") return WITH_READINGS.has(key) || (inFill && key === "options") ? [value].filter(isKanaText) : [];
+  if (!value || typeof value !== "object") return [];
+  return Object.entries(value).flatMap(([k, v]) => japaneseTexts(v, Array.isArray(value) || key === "table" ? key : k, inFill || k === "fill"));
+}
+
+/** Every kana of a text. ガ and パ follow from カ and ハ once the marks are known from hiragana. */
+const kanaOf = (text) => [...kanaText(text)].filter((c) => /[ぁ-ゖァ-ヺー]/.test(c)).map((c) => (/[ァ-ヺ]/.test(c) ? c.normalize("NFD")[0] : c));
 /** Basic letters of a text, so that a word can be checked against the letters taught so far. */
 const lettersOf = (text) => new Set([...text].flatMap((ch) => { const s = decompose(ch); return s ? [s.initial, s.medial, ...(s.final ? [s.final] : [])] : []; }));
 
@@ -64,11 +99,20 @@ export function lessonProblems(lang, lessons, cards) {
     if (l.title?.length > 45) e(`title is ${l.title.length} characters, at most 45`);
     if (l.description?.length < 100 || l.description?.length > 160) e(`description is ${l.description.length} characters, needs 100–160`);
 
+    /** Until the katakana lessons are done, katakana has a reading too. */
+    const read = (text, where) => {
+      if (lang !== "ja" || !full) return;
+      for (const p of japaneseProblems(text)) e(`${where}: ${p}`);
+      const early = !l.letters && [...new Set(kanaOf(text))].filter((c) => /[ァ-ヺ]/.test(c) && !letters.has(c));
+      if (early?.length) e(`${where}: ${early.join(" ")} isn't taught yet, so it needs a reading`);
+    };
+
     const sentence = (s, where) => {
       if (!s?.text?.trim() || !s.translation?.trim()) return e(`${where}: needs text and translation`);
-      if (lang === "ko" && !s.roman) {
+      if ((lang === "ko" || (lang === "ja" && full)) && !s.roman) {
         // Worked out by the site.
-        if (!SCRIPT.ko.test(s.text)) e(`${where}: text is not in the language's script`);
+        if (!SCRIPT[lang].test(s.text)) e(`${where}: text is not in the language's script`);
+        if (lang === "ja") read(s.text, where);
       } else if (ROMAN.has(lang)) {
         if (!s.roman?.trim()) e(`${where}: needs roman`);
         else if (SCRIPT[lang].test(s.roman)) e(`${where}: roman is not in Latin letters`);
@@ -121,14 +165,20 @@ export function lessonProblems(lang, lessons, cards) {
     question(l.dialogue?.check, "dialogue check");
     }
 
+    if (lang === "ja" && full) {
+      for (const text of strayReadings(l)) e(`no readings in English texts: "${text}"`);
+      for (const cell of [...(g.table?.head ?? []), ...(g.table?.rows ?? []).flat()]) read(cell, "grammar.table");
+    }
+
     const builds = full ? 3 : 2;
     if (l.build?.length !== builds) e(`needs ${builds} sentences to build`);
     l.build?.forEach((b, i) => {
       const where = `build ${i + 1}`;
       if (!b.en?.trim()) e(`${where}: needs en`);
       if (!(b.tiles?.length >= 3 && b.tiles.length <= (b.spell ? 9 : 7))) e(`${where}: needs 3 to 7 tiles`);
+      if (lang === "ja" && !b.spell) for (const t of b.tiles ?? []) read(t, where);
       if (b.spell && lang === "ko" && !/^[\uac00-\ud7a3]+$/.test(joinLetters(b.tiles ?? []))) e(`${where}: ${joinLetters(b.tiles ?? [])} isn't made of whole blocks`);
-      if (!(lang === "ko" && !b.roman) && (ROMAN.has(lang) ? b.roman?.length !== b.tiles?.length : b.roman)) e(`${where}: roman must match the tiles`);
+      if (!((lang === "ko" || (lang === "ja" && full)) && !b.roman) && (ROMAN.has(lang) ? b.roman?.length !== b.tiles?.length : b.roman)) e(`${where}: roman must match the tiles`);
       for (const a of b.also ?? []) if ([...a].sort().join("|") !== [...b.tiles].sort().join("|")) e(`${where}: "also" uses other tiles`);
     });
     if (l.test?.length !== 2) e("needs 2 test questions");
@@ -137,11 +187,22 @@ export function lessonProblems(lang, lessons, cards) {
 
     // ── What makes a lesson a full one ──
     if (l.letters) {
-      if (!(l.letters.length >= 2 && l.letters.length <= 9)) e(`has ${l.letters.length} letters, needs 2 to 9`);
+      const kanji = l.letters.some((x) => HAN.test(x.char));
+      const mostLetters = lang === "ja" ? 12 : 9;
+      if (!(l.letters.length >= 2 && l.letters.length <= mostLetters)) e(`has ${l.letters.length} letters, needs 2 to ${mostLetters}`);
       for (const x of l.letters) if (!x.char || !x.sound?.trim() || !x.hint?.trim()) e(`letter ${x.char}: needs char, sound and hint`);
-      if (!(l.sounds?.length >= 8 && l.sounds.length <= 16)) e("needs 8 to 16 sounds");
-      if (new Set(l.sounds).size !== l.sounds?.length) e("a sound is there twice");
+      // One kanji has several readings, so there is no single sound to tap.
+      if (kanji ? l.sounds : !(l.sounds?.length >= 8 && l.sounds.length <= 16)) e(kanji ? "a kanji lesson has no sounds" : "needs 8 to 16 sounds");
+      if (new Set(l.sounds).size !== (l.sounds?.length ?? 0)) e("a sound is there twice");
       if (!l.build?.every((b) => b.spell)) e("a lesson about letters builds words from letters (spell)");
+      if (lang === "ja" && !kanji) {
+        for (const x of l.letters) for (const c of kanaOf(x.char)) letters.add(c);
+        const read = [...(l.words ?? []).map((k) => byKey.get(k)?.pronunciation ?? byKey.get(k)?.term ?? ""), ...(l.sounds ?? []), ...(l.build ?? []).map((b) => b.tiles.join("")), ...(g.examples ?? []).map((x) => x.text)];
+        for (const text of read) {
+          const unknown = [...new Set(kanaOf(text))].filter((x) => !letters.has(x));
+          if (unknown.length) e(`"${text}" uses ${unknown.join(" ")}, not taught yet`);
+        }
+      }
       if (lang === "ko") {
         for (const x of l.letters) letters.add(x.char);
         const read = [...(l.words ?? []).map((k) => byKey.get(k)?.term ?? ""), ...(l.sounds ?? []), ...(l.build ?? []).map((b) => joinLetters(b.tiles)), ...(g.examples ?? []).map((x) => x.text)];
@@ -155,7 +216,10 @@ export function lessonProblems(lang, lessons, cards) {
     const s = l.sentence;
     sentence(s, "sentence");
     if (!(s?.parts?.length >= 2 && s.parts.length <= 12)) e("sentence needs 2 to 12 parts");
-    for (const p of s?.parts ?? []) if (!p.t?.trim() || !p.means?.trim()) e(`sentence part "${p.t}": needs t and means`);
+    for (const p of s?.parts ?? []) {
+      if (!p.t?.trim() || !p.means?.trim()) e(`sentence part "${p.t}": needs t and means`);
+      else read(p.t, `sentence part "${p.t}"`);
+    }
     if (bare(s?.parts?.map((p) => p.t).join("")) !== bare(s?.text)) e(`sentence parts "${s?.parts?.map((p) => p.t).join("")}" don't add up to "${s?.text}"`);
     if (!s?.parts?.some((p) => p.grammar)) e("sentence marks no part as the grammar of the lesson");
 
@@ -171,11 +235,13 @@ export function lessonProblems(lang, lessons, cards) {
       question({ ...f, q: f.text }, `fill ${i + 1}`);
       if (!f.translation?.trim()) e(`fill ${i + 1}: needs translation`);
       if (f.text?.split("__").length !== 2) e(`fill ${i + 1}: needs one gap, written as __`);
+      for (const t of [f.text, ...(f.options ?? [])]) if (t) read(t, `fill ${i + 1}`);
     });
 
     if (l.mistakes?.length !== 2) e("needs 2 common mistakes");
     l.mistakes?.forEach((m, i) => {
       for (const f of ["en", "wrong", "right", "why"]) if (!m[f]?.trim()) e(`mistake ${i + 1}: needs "${f}"`);
+      for (const t of [m.wrong, m.right]) if (t) read(t, `mistake ${i + 1}`);
       if (bare(m.wrong) === bare(m.right) && m.wrong?.trim() === m.right?.trim()) e(`mistake ${i + 1}: wrong and right are the same`);
     });
 

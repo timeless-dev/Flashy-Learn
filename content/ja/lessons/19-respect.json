@@ -1,0 +1,713 @@
+{
+  "slug": "respect",
+  "title": "Others act, and polite Japanese",
+  "goal": "Say what was done to you and understand very polite speech.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "passive",
+      "title": "My foot got stepped on",
+      "goal": "Say what was done to you, and by whom.",
+      "description": "Tell people what happened to you in Japanese: make the passive with れます and られます, mark who did it with に, and get rained on. With audio.",
+      "intro": "Someone stepped on your foot, the teacher praised you, it rained and you had no umbrella. All of this happened to you, and you didn't do anything. Japanese has a verb form for being on the receiving end. It works a little like \"was stepped on\", but you can use it far more often.",
+      "sentence": {
+        "text": "{知|し}らない {人|ひと} に {足|あし} を {踏|ふ}まれました。",
+        "translation": "A stranger stepped on my foot.",
+        "parts": [
+          { "t": "{知|し}らない {人|ひと}", "means": "a stranger", "note": "Word for word: a person I don't know." },
+          { "t": "に", "means": "by", "note": "It marks who did it.", "grammar": true },
+          { "t": "{足|あし}", "means": "foot" },
+          { "t": "を", "means": "marks what was stepped on", "note": "The foot keeps its を. The one who suffers is you." },
+          { "t": "{踏|ふ}まれました", "means": "got stepped on", "note": "踏む, 踏まない, 踏まれる.", "grammar": true }
+        ]
+      },
+      "words": ["fumu", "homeru", "shikaru", "yobu", "kamu", "tateru", "senpai", "musuko"],
+      "grammar": {
+        "title": "れます, られます: it was done to you",
+        "body": [
+          "Start from the person it happened to, and mark the one who did it with に. 先生は健太さんを褒めました is \"The teacher praised Kenta\". From Kenta's side it is 健太さんは先生に褒められました, \"Kenta was praised by the teacher\".",
+          "To make the form, take the ない form and put れる in place of ない: 踏まない, 踏まれる. Verbs of the 食べる group take られる: 褒められる. する becomes される, and 来る becomes 来られる. The new verbs all behave like 食べる.",
+          "English says \"my foot was stepped on\". Japanese talks about you and leaves the foot with を: 足を踏まれました. It even works for things that only bother you: 雨に降られました, \"I got rained on\".",
+          "For buildings and other things people make, nobody asks who did it. There it is simply \"was built\": このお寺は600年前に建てられました."
+        ],
+        "pattern": "person は + who did it に + (thing を) + れます / られます",
+        "table": {
+          "head": ["Verb", "Not", "Passive", "Passive, polite past"],
+          "rows": [
+            ["{踏|ふ}む", "{踏|ふ}まない", "{踏|ふ}まれる", "{踏|ふ}まれました"],
+            ["{呼|よ}ぶ", "{呼|よ}ばない", "{呼|よ}ばれる", "{呼|よ}ばれました"],
+            ["{言|い}う", "{言|い}わない", "{言|い}われる", "{言|い}われました"],
+            ["{盗|ぬす}む", "{盗|ぬす}まない", "{盗|ぬす}まれる", "{盗|ぬす}まれました"],
+            ["しかる", "しからない", "しかられる", "しかられました"],
+            ["{褒|ほ}める", "{褒|ほ}めない", "{褒|ほ}められる", "{褒|ほ}められました"],
+            ["{見|み}る", "{見|み}ない", "{見|み}られる", "{見|み}られました"],
+            ["する", "しない", "される", "されました"],
+            ["{来|く}る", "{来|こ}ない", "{来|こ}られる", "{来|こ}られました"]
+          ]
+        },
+        "examples": [
+          { "text": "{健太|けんた} さん は {先生|せんせい} に {褒|ほ}められました。", "translation": "Kenta was praised by the teacher." },
+          { "text": "{昨日|きのう} {雨|あめ} に {降|ふ}られて しまいました。", "translation": "I got caught in the rain yesterday." },
+          { "text": "この お{寺|てら} は {600年|ろっぴゃくねん} {前|まえ} に {建|た}てられました。", "translation": "This temple was built 600 years ago." }
+        ],
+        "tip": "Look for に. It points back to the one who did it: 先生に, \"by the teacher\".",
+        "check": { "q": "直樹さんは犬に噛まれました。 What happened?", "options": ["Naoki bit a dog", "A dog bit Naoki", "Naoki's dog bit someone"], "answer": 1, "why": "に marks who did it: the dog. Naoki is the one it happened to." }
+      },
+      "fill": [
+        {
+          "text": "{先輩|せんぱい} __ {食事|しょくじ} に {呼|よ}ばれました。",
+          "translation": "I was invited to a meal by an older colleague.",
+          "options": ["を", "が", "に"],
+          "answer": 2,
+          "why": "The colleague did the inviting, so に marks them. The other に says what you were invited to."
+        },
+        {
+          "text": "{息子|むすこ} は {先生|せんせい} に しか__ました。",
+          "translation": "My son was told off by the teacher.",
+          "options": ["られ", "りられ", "れ"],
+          "answer": 0,
+          "why": "しかる, しからない, しかられる. ら belongs to the verb, and れ makes the passive."
+        },
+        {
+          "text": "この {病院|びょういん} は {去年|きょねん} __。",
+          "translation": "This hospital was built last year.",
+          "options": ["{建|た}てました", "{建|た}てられました", "{建|た}てます"],
+          "answer": 1,
+          "why": "The hospital didn't build anything. It was built: 建てられました."
+        }
+      ],
+      "build": [
+        { "en": "I was praised by the teacher.", "tiles": ["{先生|せんせい}", "に", "{褒|ほ}められました。"] },
+        {
+          "en": "The dog bit my foot.",
+          "tiles": ["{犬|いぬ} に", "{足|あし}", "を", "{噛|か}まれました。"],
+          "also": [["{足|あし}", "を", "{犬|いぬ} に", "{噛|か}まれました。"]]
+        },
+        { "en": "This school was built a hundred years ago.", "tiles": ["この", "{学校|がっこう} は", "{100年|ひゃくねん}", "{前|まえ} に", "{建|た}てられました。"] }
+      ],
+      "grow": [
+        { "text": "{褒|ほ}められました。", "translation": "I was praised.", "note": "One word tells that something nice happened to you." },
+        { "text": "{先生|せんせい} に {褒|ほ}められました。", "translation": "I was praised by the teacher.", "note": "に says who did it." },
+        { "text": "{先生|せんせい} に {発音|はつおん} を {褒|ほ}められました。", "translation": "The teacher praised my pronunciation.", "note": "What was praised takes を, like the foot in the key sentence." },
+        { "text": "{昨日|きのう} {先生|せんせい} に {発音|はつおん} を {褒|ほ}められました。", "translation": "Yesterday the teacher praised my pronunciation.", "note": "The time goes to the front." },
+        {
+          "text": "{昨日|きのう} {先生|せんせい} に {発音|はつおん} を {褒|ほ}められて、とても {嬉|うれ}しかった です。",
+          "translation": "Yesterday the teacher praised my pronunciation, and I was very happy.",
+          "note": "The passive has a て form as well. It links to how you felt."
+        }
+      ],
+      "mistakes": [
+        { "en": "My wallet was stolen.", "wrong": "{私|わたし} の {財布|さいふ} を {盗|ぬす}みました。", "right": "{財布|さいふ} を {盗|ぬす}まれました。", "why": "盗みました says that you are the thief. The theft happened to you, so use 盗まれました." },
+        {
+          "en": "My friend helped me.",
+          "wrong": "{友達|ともだち} に {手伝|てつだ}われました。",
+          "right": "{友達|ともだち} に {手伝|てつだ}って もらいました。",
+          "why": "In the passive, the help sounds like a nuisance. For a favour you are glad about, use てもらいました."
+        }
+      ],
+      "dialogue": {
+        "scene": "After work, Misaki meets Naoki in front of the station. Naoki is soaking wet.",
+        "lines": [
+          { "who": "Misaki", "text": "{直樹|なおき} さん、{大丈夫|だいじょうぶ} です か。", "translation": "Naoki, are you all right?" },
+          { "who": "Naoki", "text": "{今日|きょう} は {大変|たいへん} でした。{朝|あさ}、{電車|でんしゃ} で {足|あし} を {踏|ふ}まれました。", "translation": "It was a tough day. In the morning someone stepped on my foot on the train." },
+          { "who": "Misaki", "text": "それ は {痛|いた}かった でしょう ね。", "translation": "Ouch, that must have hurt." },
+          {
+            "who": "Naoki",
+            "text": "それから、{会議|かいぎ} に {遅|おく}れて、{課長|かちょう} に しかられました。{帰|かえ}り は {雨|あめ} に {降|ふ}られました。",
+            "translation": "Then I was late for a meeting and got told off by the section manager. And on my way home I got rained on."
+          },
+          { "who": "Misaki", "text": "いい こと は ありません でした か。", "translation": "Didn't anything good happen?" },
+          { "who": "Naoki", "text": "{一|ひと}つ ありました。{小|ちい}さい {子供|こども} に 「お{兄|にい}さん」 と {呼|よ}ばれました。", "translation": "One thing did. A small child called me \"young man\"." },
+          { "who": "Misaki", "text": "それ が いい こと です か。", "translation": "And that's a good thing?" },
+          { "who": "Naoki", "text": "はい。{昨日|きのう} は 「おじさん」 と {呼|よ}ばれました から。", "translation": "Yes. Because yesterday I was called \"mister\"." }
+        ],
+        "check": {
+          "q": "What made Naoki a little happier today?",
+          "options": ["Being called お兄さん", "A kind word from the manager", "A seat on the train"],
+          "answer": 0,
+          "why": "お兄さん sounds young. おじさん is for middle-aged people, and that was yesterday."
+        }
+      },
+      "test": [
+        {
+          "q": "Kenta called Yumi over. How do you say it from Yumi's side?",
+          "options": ["由美さんは健太さんを呼ばれました", "由美さんは健太さんに呼ばれました", "由美さんは健太さんに呼びました"],
+          "answer": 1,
+          "why": "Yumi is the topic, Kenta did it and takes に, and the verb is passive: 呼ばれました."
+        },
+        {
+          "q": "Why would you say 雨に降られました and not just 雨が降りました?",
+          "options": ["The rain has stopped", "It rained very little", "It will rain again soon", "The rain gave you trouble"],
+          "answer": 3,
+          "why": "雨が降りました is a weather report. 雨に降られました says that it happened to you, and that you didn't like it."
+        }
+      ],
+      "culture": "Children in Japan call adults they don't know お兄さん or お姉さん, \"big brother\" and \"big sister\", and later おじさん or おばさん, \"uncle\" and \"aunt\". Many adults remember the first day they were called the second one."
+    },
+    {
+      "slug": "make-someone-do",
+      "title": "Make them eat vegetables, let them play",
+      "goal": "Say what you make or let others do, and ask politely to be allowed.",
+      "description": "Say \"make\" and \"let\" in Japanese with one verb form, せます and させます, and offer help politely with させてください. With a family dialogue and audio.",
+      "intro": "Parents make their children eat vegetables, and they let them play outside. English needs two words here, \"make\" and \"let\". Japanese uses one verb form for both. It also gives you a very polite way to offer something: \"please let me do it\".",
+      "sentence": {
+        "text": "{娘|むすめ} に {野菜|やさい} を {食|た}べさせます。",
+        "translation": "I make my daughter eat vegetables.",
+        "parts": [
+          { "t": "{娘|むすめ}", "means": "my daughter" },
+          { "t": "に", "means": "marks who has to do it", "note": "She is the one who eats.", "grammar": true },
+          { "t": "{野菜|やさい}", "means": "vegetables" },
+          { "t": "を", "means": "marks what is eaten" },
+          { "t": "{食|た}べさせます", "means": "make eat, let eat", "note": "食べる with させる in place of る.", "grammar": true }
+        ]
+      },
+      "words": ["yasai", "musume", "seito", "sakubun", "kotaeru", "sewa", "jiyuu", "kibishii"],
+      "grammar": {
+        "title": "せます, させます: make and let",
+        "body": [
+          "In this form one person decides and another one acts. 食べます is \"I eat\". 食べさせます is \"I make someone eat\" or \"I let someone eat\". The situation tells which: vegetables usually mean \"make\", ice cream \"let\". It fits parents, teachers and bosses, people who may decide.",
+          "Start from the ない form again and put せる in place of ない: 読まない, 読ませる. Verbs of the 食べる group take させる. する becomes させる, and 来る becomes 来させる, with the kanji said ko.",
+          "Who has to act? If the sentence already has を, that person takes に: 生徒に作文を書かせます. If there is no other を, the person usually takes を: 娘を遊ばせます.",
+          "させてください means \"please let me do it\". It is a polite way to offer or ask: 私に払わせてください, \"please let me pay\"."
+        ],
+        "pattern": "person に + thing を + せます / させます; させてください = please let me",
+        "table": {
+          "head": ["Verb", "Not", "Make / let", "Please let me"],
+          "rows": [
+            ["{読|よ}む", "{読|よ}まない", "{読|よ}ませる", "{読|よ}ませて ください"],
+            ["{書|か}く", "{書|か}かない", "{書|か}かせる", "{書|か}かせて ください"],
+            ["{待|ま}つ", "{待|ま}たない", "{待|ま}たせる", "{待|ま}たせて ください"],
+            ["{払|はら}う", "{払|はら}わない", "{払|はら}わせる", "{払|はら}わせて ください"],
+            ["{食|た}べる", "{食|た}べない", "{食|た}べさせる", "{食|た}べさせて ください"],
+            ["{答|こた}える", "{答|こた}えない", "{答|こた}えさせる", "{答|こた}えさせて ください"],
+            ["する", "しない", "させる", "させて ください"],
+            ["{来|く}る", "{来|こ}ない", "{来|こ}させる", "{来|こ}させて ください"]
+          ]
+        },
+        "examples": [
+          { "text": "{先生|せんせい} は {生徒|せいと} に {作文|さくぶん} を {書|か}かせました。", "translation": "The teacher made the pupils write an essay." },
+          { "text": "{週末|しゅうまつ} は {娘|むすめ} を {自由|じゆう} に {遊|あそ}ばせます。", "translation": "At weekends I let my daughter play as she likes." },
+          { "text": "{犬|いぬ} の {世話|せわ} は {私|わたし} に させて ください。", "translation": "Please let me look after the dog." }
+        ],
+        "tip": "Compare the two forms: れる comes to you, せる goes out from you.",
+        "check": {
+          "q": "The teacher makes the pupils read. Which sentence says that?",
+          "options": ["先生は生徒に読ませます", "先生は生徒に読まれます", "先生は生徒と読みます"],
+          "answer": 0,
+          "why": "読ませます is \"make read\". 読まれます is passive, and と読みます means that they read together."
+        }
+      },
+      "fill": [
+        {
+          "text": "{息子|むすこ} に {部屋|へや} を {掃除|そうじ} __。",
+          "translation": "I had my son clean his room.",
+          "options": ["されました", "しました", "させました"],
+          "answer": 2,
+          "why": "You decided, and your son did the cleaning. する becomes させる."
+        },
+        {
+          "text": "{弟|おとうと} __ {買|か}い{物|もの} に {行|い}かせました。",
+          "translation": "I sent my younger brother to do the shopping.",
+          "options": ["が", "を", "で"],
+          "answer": 1,
+          "why": "The sentence has no other を, so the person who has to go takes it."
+        },
+        {
+          "text": "{今日|きょう} は {私|わたし} に {払|はら}__ ください。",
+          "translation": "Please let me pay today.",
+          "options": ["わせて", "って", "わないで"],
+          "answer": 0,
+          "why": "わせて means \"let me\". 払ってください would ask the other person to pay you."
+        }
+      ],
+      "build": [
+        { "en": "Please let me explain.", "tiles": ["{私|わたし} に", "{説明|せつめい}", "させて", "ください。"] },
+        {
+          "en": "I make my daughter eat vegetables every day.",
+          "tiles": ["{毎日|まいにち}", "{娘|むすめ} に", "{野菜|やさい} を", "{食|た}べさせます。"],
+          "also": [
+            ["{娘|むすめ} に", "{毎日|まいにち}", "{野菜|やさい} を", "{食|た}べさせます。"],
+            ["{毎日|まいにち}", "{野菜|やさい} を", "{娘|むすめ} に", "{食|た}べさせます。"],
+            ["{娘|むすめ} に", "{野菜|やさい} を", "{毎日|まいにち}", "{食|た}べさせます。"],
+            ["{野菜|やさい} を", "{毎日|まいにち}", "{娘|むすめ} に", "{食|た}べさせます。"],
+            ["{野菜|やさい} を", "{娘|むすめ} に", "{毎日|まいにち}", "{食|た}べさせます。"]
+          ]
+        },
+        { "en": "The teacher kept the pupils waiting.", "tiles": ["{先生|せんせい} は", "{生徒|せいと}", "を", "{待|ま}たせました。"] }
+      ],
+      "grow": [
+        { "text": "{読|よ}ませます。", "translation": "I make them read.", "note": "読まない, 読ませる: someone else does the reading." },
+        { "text": "{本|ほん} を {読|よ}ませます。", "translation": "I make them read a book.", "note": "What is read takes を." },
+        { "text": "{生徒|せいと} に {本|ほん} を {読|よ}ませます。", "translation": "I make my pupils read a book.", "note": "を is taken, so the person gets に." },
+        { "text": "{先生|せんせい} は {生徒|せいと} に {本|ほん} を {読|よ}ませます。", "translation": "The teacher makes the pupils read a book.", "note": "The one who decides stands in front with は." },
+        {
+          "text": "{厳|きび}しい {先生|せんせい} は {毎日|まいにち} {生徒|せいと} に {難|むずか}しい {本|ほん} を {読|よ}ませます。",
+          "translation": "The strict teacher makes the pupils read a difficult book every day.",
+          "note": "Now describe the teacher and the book, and say how often."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I made my son do his homework.",
+          "wrong": "{息子|むすこ} を {宿題|しゅくだい} を させました。",
+          "right": "{息子|むすこ} に {宿題|しゅくだい} を させました。",
+          "why": "Two を don't fit next to each other. The homework keeps を, and the person takes に."
+        },
+        {
+          "en": "My manager explained it to me.",
+          "wrong": "{部長|ぶちょう} に {説明|せつめい} させました。",
+          "right": "{部長|ぶちょう} に {説明|せつめい} して もらいました。",
+          "why": "させました sounds as if you gave your manager an order. For a favour, use てもらいました."
+        }
+      ],
+      "dialogue": {
+        "scene": "Yamada's daughter never eats vegetables. Last week Misaki had an idea: let her help in the kitchen.",
+        "lines": [
+          { "who": "Misaki", "text": "{山田|やまだ} さん、{娘|むすめ} さん に {料理|りょうり} を {手伝|てつだ}わせて みました か。", "translation": "Yamada, did you try letting your daughter help with the cooking?" },
+          { "who": "Yamada", "text": "はい。{野菜|やさい} を {洗|あら}わせて、カレー を {一緒|いっしょ} に {作|つく}りました。", "translation": "Yes. I had her wash the vegetables, and we made curry together." },
+          { "who": "Misaki", "text": "{食|た}べました か。", "translation": "Did she eat it?" },
+          { "who": "Yamada", "text": "はい、{野菜|やさい} も {全部|ぜんぶ} {食|た}べました。", "translation": "Yes, she ate everything, even the vegetables." },
+          { "who": "Misaki", "text": "よかった です ね！", "translation": "That's great!" },
+          { "who": "Yamada", "text": "でも、{今|いま} は {毎日|まいにち} 「カレー を {作|つく}らせて」 と {言|い}います。", "translation": "But now she says \"let me make curry\" every day." },
+          { "who": "Misaki", "text": "それ は いい こと です よ。", "translation": "But that's a good thing." },
+          { "who": "Yamada", "text": "カレー は {今日|きょう} で {六日目|むいかめ} です。", "translation": "Today is our sixth day of curry." }
+        ],
+        "check": {
+          "q": "What is Yamada's new problem?",
+          "options": ["The daughter doesn't want to help", "There is curry every day", "The vegetables are too expensive"],
+          "answer": 1,
+          "why": "The daughter now wants to cook, but only curry: 毎日「カレーを作らせて」と言います."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 私に行かせてください mean?",
+          "options": ["Please go for me", "Please don't make me go", "Please let me go"],
+          "answer": 2,
+          "why": "行かせて is \"let go\", and 私に says who wants to go. 行ってください would send the other person."
+        },
+        { "q": "What is the \"make\" or \"let\" form of 待つ?", "options": ["待たれる", "待たせる", "待てる", "待させる"], "answer": 1, "why": "待たない, 待たせる. 待たれる is passive, and 待てる means \"can wait\"." }
+      ],
+      "culture": "There is a proverb with this form: かわいい子には旅をさせよ, \"let the child you love go on a journey\". It means that children grow when they have to manage by themselves. させよ is the old way to give an order with させる."
+    },
+    {
+      "slug": "polite-you",
+      "title": "Honouring others: いらっしゃいます",
+      "goal": "Understand and use respectful verbs for customers, teachers and bosses.",
+      "description": "Understand very polite Japanese in shops, hotels and offices: いらっしゃいます, 召し上がります and お待ちになります, and why you never use them for yourself.",
+      "intro": "In a Japanese shop or hotel, people speak to you with verbs that aren't in your first textbook. They say the same things as 来ます or 食べます, but they lift you up. In this lesson you learn to understand these verbs, and to use them for people you respect.",
+      "sentence": {
+        "text": "{社長|しゃちょう} は {何時|なんじ} に いらっしゃいます か。",
+        "translation": "What time is the president coming?",
+        "parts": [
+          { "t": "{社長|しゃちょう}", "means": "president of the company" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{何時|なんじ}", "means": "what time" },
+          { "t": "に", "means": "at" },
+          { "t": "いらっしゃいます", "means": "come (respectful)", "note": "It stands for 来ます, 行きます and います.", "grammar": true },
+          { "t": "か", "means": "makes it a question" }
+        ]
+      },
+      "words": ["irassharu", "meshiagaru", "goranninaru", "ossharu", "nasaru", "kudasaru", "sama", "otaku"],
+      "grammar": {
+        "title": "Verbs that lift the other person",
+        "body": [
+          "For the most common actions there is a special respectful verb. いらっしゃいます stands for 来ます, 行きます and います. 召し上がります stands for 食べます and 飲みます. You use them for customers, teachers, bosses and other people you look up to.",
+          "For other verbs, put お in front, take ます off and add になります: 待ちます, お待ちになります. This doesn't work with very short verbs like 見ます or します. They have their own: ご覧になります, なさいます.",
+          "Four of the verbs end in ります in theory, but the り has become い: いらっしゃいます, おっしゃいます, なさいます, くださいます.",
+          "These verbs are only for others. If someone asks you 召し上がりますか, you answer 食べます or いただきます, never 召し上がります."
+        ],
+        "pattern": "respected person は + special verb / お + verb without ます + になります",
+        "table": {
+          "head": ["Everyday", "Respectful", "Respectful, ます form"],
+          "rows": [
+            ["{来|く}る、 {行|い}く、 いる", "いらっしゃる", "いらっしゃいます"],
+            ["{食|た}べる、 {飲|の}む", "{召|め}し{上|あ}がる", "{召|め}し{上|あ}がります"],
+            ["{見|み}る", "ご{覧|らん} に なる", "ご{覧|らん} に なります"],
+            ["{言|い}う", "おっしゃる", "おっしゃいます"],
+            ["する", "なさる", "なさいます"],
+            ["くれる", "くださる", "くださいます"],
+            ["{待|ま}つ", "お{待|ま}ち に なる", "お{待|ま}ち に なります"],
+            ["{帰|かえ}る", "お{帰|かえ}り に なる", "お{帰|かえ}り に なります"]
+          ]
+        },
+        "examples": [
+          { "text": "{先生|せんせい} は {何|なん} と おっしゃいました か。", "translation": "What did the teacher say?" },
+          { "text": "どうぞ、{召|め}し{上|あ}がって ください。", "translation": "Please, help yourself. (Food or drink.)" },
+          { "text": "{社長|しゃちょう} は もう お{帰|かえ}り に なりました。", "translation": "The president has already gone home." }
+        ],
+        "tip": "Think of these verbs as a step you offer to someone else. You never stand on it yourself.",
+        "check": {
+          "q": "Your boss asks if you are coming to the party. What do you answer?",
+          "options": ["はい、いらっしゃいます", "はい、行きます", "はい、お行きになります"],
+          "answer": 1,
+          "why": "You are talking about yourself, so the normal 行きます is right."
+        }
+      },
+      "fill": [
+        {
+          "text": "{先生|せんせい}、{何|なに} を __ か。",
+          "translation": "What would you like to eat, Professor?",
+          "options": ["おっしゃいます", "ご{覧|らん} に なります", "{召|め}し{上|あ}がります"],
+          "answer": 2,
+          "why": "召し上がります is the respectful verb for eating and drinking."
+        },
+        {
+          "text": "{山田|やまだ} {様|さま} は もう {写真|しゃしん} を ご{覧|らん} に __ か。",
+          "translation": "Yamada, have you seen the photos yet? (To a customer.)",
+          "options": ["なりました", "しました", "ありました"],
+          "answer": 0,
+          "why": "The respectful \"to see\" is ご覧になる. Its last part is なる."
+        },
+        {
+          "text": "この {辞書|じしょ} は {先生|せんせい} が __。",
+          "translation": "My teacher gave me this dictionary.",
+          "options": ["もらいました", "くださいました", "あげました"],
+          "answer": 1,
+          "why": "The teacher gives to you, so it is くれる, and くださる is its respectful form."
+        }
+      ],
+      "build": [
+        { "en": "What did you say, Professor?", "tiles": ["{先生|せんせい}、", "{何|なん}", "と", "おっしゃいました か。"] },
+        { "en": "The president has seen the photos.", "tiles": ["{社長|しゃちょう} は", "{写真|しゃしん}", "を", "ご{覧|らん} に", "なりました。"] },
+        { "en": "Is Tanaka at home? (Respectful)", "tiles": ["{田中|たなか} {様|さま} は", "お{宅|たく}", "に", "いらっしゃいます か。"] }
+      ],
+      "grow": [
+        { "text": "いらっしゃいます。", "translation": "They are coming. (Respectful)", "note": "One verb, and everyone knows that you mean someone important." },
+        { "text": "{社長|しゃちょう} が いらっしゃいます。", "translation": "The president is coming.", "note": "が brings in the person." },
+        { "text": "{社長|しゃちょう} が {3時|さんじ} に いらっしゃいます。", "translation": "The president is coming at three.", "note": "The time takes に, as always." },
+        { "text": "{社長|しゃちょう} が {3時|さんじ} に お{客様|きゃくさま} と いらっしゃいます。", "translation": "The president is coming at three with a guest.", "note": "客 becomes お客様, with お in front and 様 behind." }
+      ],
+      "mistakes": [
+        { "en": "I'm at the office.", "wrong": "{私|わたし} は {会社|かいしゃ} に いらっしゃいます。", "right": "{私|わたし} は {会社|かいしゃ} に います。", "why": "Respectful verbs lift others. For yourself, います is right." },
+        { "en": "Did you see it, Professor?", "wrong": "{先生|せんせい}、お{見|み} に なりました か。", "right": "{先生|せんせい}、ご{覧|らん} に なりました か。", "why": "見ます is too short for お…になります. It has its own respectful verb." }
+      ],
+      "dialogue": {
+        "scene": "Anna has started a new job. The president comes by with a box of cakes.",
+        "lines": [
+          { "who": "President", "text": "アンナ さん、ケーキ を どうぞ。", "translation": "Anna, have some cake." },
+          { "who": "Anna", "text": "ありがとう ございます。{社長|しゃちょう} も {召|め}し{上|あ}がります か。", "translation": "Thank you. Will you have some, too?" },
+          { "who": "President", "text": "いいえ、{私|わたし} は もう {食|た}べました。", "translation": "No, I've already had some." },
+          { "who": "Anna", "text": "じゃあ、{私|わたし} が {召|め}し{上|あ}がります。", "translation": "Then I shall kindly partake of it." },
+          { "who": "President", "text": "アンナ さん、「{召|め}し{上|あ}がります」 は {自分|じぶん} に は {使|つか}いません よ。", "translation": "Anna, you don't use 召し上がります for yourself." },
+          { "who": "Anna", "text": "あ、すみません。{今|いま} {社長|しゃちょう} が おっしゃった こと は {忘|わす}れません。", "translation": "Oh, sorry. I won't forget what you just said." },
+          { "who": "President", "text": "はい。「おっしゃった」 は {正|ただ}しい です よ！", "translation": "Good. And おっしゃった was correct!" }
+        ],
+        "check": {
+          "q": "What was wrong with 私が召し上がります?",
+          "options": ["The verb was about Anna, the speaker", "It only means drinking, and this is a cake", "The president had not offered Anna any cake"],
+          "answer": 0,
+          "why": "召し上がります is only for others. The president used the plain 食べました about themselves, and Anna could do the same."
+        }
+      },
+      "test": [
+        { "q": "Which verb stands for 来る, 行く and いる?", "options": ["なさる", "おっしゃる", "くださる", "いらっしゃる"], "answer": 3, "why": "いらっしゃる covers all three. The situation tells you which one is meant." },
+        {
+          "q": "A customer is waiting in the lobby. How do you tell your colleague politely?",
+          "options": ["お客様がお待ちになっています", "お客様がお待たせしました", "お客様が待たせています"],
+          "answer": 0,
+          "why": "お待ちになる is the respectful form of 待つ. The other two say that the customer keeps someone waiting."
+        }
+      ],
+      "culture": "The いらっしゃいませ you hear in every shop comes from いらっしゃる. It means something like \"please come in\", and the staff say it to everyone. You don't have to answer. A small nod is plenty."
+    },
+    {
+      "slug": "polite-me",
+      "title": "Being humble: まいります",
+      "goal": "Speak about yourself politely at work, on the phone and with customers.",
+      "description": "Speak politely about yourself in Japanese at work and on the phone: 申します, 参ります and お持ちします, side by side with the respectful verbs. With audio.",
+      "intro": "In the last lesson you lifted others up. There is a second way to be polite: you make yourself a little smaller. Staff in shops, hotels and offices do it all day. The most useful one is 申します, because with it you introduce yourself in a formal setting.",
+      "sentence": {
+        "text": "{田中|たなか} と {申|もう}します。{東京|とうきょう} から {参|まい}りました。",
+        "translation": "My name is Tanaka. I've come from Tokyo.",
+        "parts": [
+          { "t": "{田中|たなか}", "means": "Tanaka", "note": "Your own name, without さん." },
+          { "t": "と", "means": "marks what you are called" },
+          { "t": "{申|もう}します", "means": "am called, say (humble)", "note": "The humble verb for 言います.", "grammar": true },
+          { "t": "{東京|とうきょう}", "means": "Tokyo" },
+          { "t": "から", "means": "from" },
+          { "t": "{参|まい}りました", "means": "came (humble)", "note": "The humble verb for 来ます and 行きます.", "grammar": true }
+        ]
+      },
+      "words": ["mousu", "mairu", "itasu", "ukagau", "oru", "haiken", "sashiageru", "omatase-shimashita"],
+      "grammar": {
+        "title": "Verbs that make you smaller",
+        "body": [
+          "Humble verbs are for your own actions when you speak to someone you respect: a customer, a teacher, someone in another company. 参ります stands for 行きます and 来ます, おります for います, and いたします for します.",
+          "For many other verbs, put お in front, take ます off and add します: 持ちます, お持ちします, \"I'll carry it for you\". Nouns with する mostly take ご: ご案内します, ご説明します. Use it when you do something for the other person, not for things like 食べます that only concern you.",
+          "Compare the two polite ways. お待ちになります lifts the other person, who waits. お待ちします is what you do. なります for them, します for me.",
+          "When you talk to a customer, your colleagues and even your boss belong to your side. So you say 山田はおりません, \"Yamada isn't in\", without さん and with the humble verb."
+        ],
+        "pattern": "humble verb / お + verb without ます + します = I (politely)",
+        "table": {
+          "head": ["Everyday", "Others (respectful)", "Me (humble)"],
+          "rows": [
+            ["{行|い}きます、 {来|き}ます", "いらっしゃいます", "{参|まい}ります"],
+            ["います", "いらっしゃいます", "おります"],
+            ["します", "なさいます", "いたします"],
+            ["{言|い}います", "おっしゃいます", "{申|もう}します"],
+            ["{見|み}ます", "ご{覧|らん} に なります", "{拝見|はいけん} します"],
+            ["{聞|き}きます", "お{聞|き}き に なります", "{伺|うかが}います"],
+            ["{待|ま}ちます", "お{待|ま}ち に なります", "お{待|ま}ち します"]
+          ]
+        },
+        "examples": [
+          { "text": "{明日|あした} {3時|さんじ} に {伺|うかが}います。", "translation": "I'll visit you tomorrow at three." },
+          { "text": "お{荷物|にもつ} を お{持|も}ち します。", "translation": "Let me carry your luggage." },
+          { "text": "{今|いま} {東京|とうきょう} に {住|す}んで おります。", "translation": "I live in Tokyo at the moment. (Formal.)" }
+        ],
+        "tip": "Two stairs lead in different directions. The others go up with いらっしゃいます, and you go down with 参ります.",
+        "check": {
+          "q": "A customer on the phone asks for your boss, Yamada, who is out. What do you say?",
+          "options": ["山田さんはいらっしゃいません", "山田はおりません", "山田はいらっしゃいません"],
+          "answer": 1,
+          "why": "To a customer, your boss is on your side. So there is no さん, and the verb is the humble おります."
+        }
+      },
+      "fill": [
+        {
+          "text": "はじめまして。マーク と __。",
+          "translation": "Nice to meet you. My name is Mark. (Formal.)",
+          "options": ["{申|もう}します", "おっしゃいます", "いたします"],
+          "answer": 0,
+          "why": "申します is the humble 言います. おっしゃいます is only for others."
+        },
+        {
+          "text": "お{手紙|てがみ} を {拝見|はいけん} __。",
+          "translation": "I have read your letter. (Humble.)",
+          "options": ["なさいました", "くださいました", "しました"],
+          "answer": 2,
+          "why": "拝見 is already humble. Your own action takes します, not the respectful なさいます."
+        },
+        {
+          "text": "{私|わたし} が {駅|えき} まで ご{案内|あんない} __。",
+          "translation": "I'll show you the way to the station.",
+          "options": ["に なります", "いたします", "なさいます"],
+          "answer": 1,
+          "why": "You do it for the other person. ご案内いたします is even a little more polite than ご案内します."
+        }
+      ],
+      "build": [
+        { "en": "My name is Tanaka. (Humble)", "tiles": ["{田中|たなか}", "と", "{申|もう}します。"] },
+        {
+          "en": "I will visit your home tomorrow. (Humble)",
+          "tiles": ["{明日|あした}", "お{宅|たく}", "に", "{伺|うかが}います。"],
+          "also": [["お{宅|たく}", "に", "{明日|あした}", "{伺|うかが}います。"]]
+        },
+        {
+          "en": "I'll carry your luggage. (Humble)",
+          "tiles": ["{私|わたし} が", "お{荷物|にもつ}", "を", "お{持|も}ち します。"],
+          "also": [["お{荷物|にもつ}", "を", "{私|わたし} が", "お{持|も}ち します。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{伺|うかが}います。", "translation": "I'll visit you.", "note": "The humble verb already says that you go to someone you respect." },
+        { "text": "{3時|さんじ} に {伺|うかが}います。", "translation": "I'll visit you at three.", "note": "The time with に." },
+        { "text": "{明日|あした} の {3時|さんじ} に {伺|うかが}います。", "translation": "I'll visit you tomorrow at three.", "note": "の links the day to the hour." },
+        {
+          "text": "{明日|あした} の {3時|さんじ} に {部長|ぶちょう} と {伺|うかが}います。",
+          "translation": "I'll visit you tomorrow at three with my manager.",
+          "note": "To people outside, your manager is on your side. So the humble verb covers you both."
+        }
+      ],
+      "mistakes": [
+        { "en": "What is your name? (To a customer.)", "wrong": "お{名前|なまえ} は {何|なん} と {申|もう}します か。", "right": "お{名前|なまえ} は {何|なん} と おっしゃいます か。", "why": "申します is for yourself. With it, you push the customer down." },
+        {
+          "en": "My manager isn't in. (To a customer.)",
+          "wrong": "{部長|ぶちょう} は いらっしゃいません。",
+          "right": "{部長|ぶちょう} は おりません。",
+          "why": "Inside the company you lift your manager. To a customer, your manager is part of \"us\"."
+        }
+      ],
+      "dialogue": {
+        "scene": "The phone rings at a travel agency. Tanaka picks up.",
+        "lines": [
+          { "who": "Tanaka", "text": "はい、さくら {旅行|りょこう} の {田中|たなか} です。", "translation": "Sakura Travel, Tanaka speaking." },
+          { "who": "Yamada", "text": "{山田|やまだ} と {申|もう}します。{佐藤|さとう} さん は いらっしゃいます か。", "translation": "My name is Yamada. Is Sato there?" },
+          { "who": "Tanaka", "text": "すみません、{佐藤|さとう} は {今|いま} {出|で}かけて おります。", "translation": "I'm sorry, Sato is out at the moment." },
+          { "who": "Yamada", "text": "そう です か。じゃあ、{明日|あした} の {3時|さんじ} に {伺|うかが}います。", "translation": "I see. Then I'll come by tomorrow at three." },
+          { "who": "Tanaka", "text": "はい、{佐藤|さとう} に {伝|つた}えて おきます。", "translation": "Certainly, I'll let Sato know." },
+          { "who": "Yamada", "text": "{実|じつ} は、お{礼|れい} に ケーキ を {差|さ}し{上|あ}げたい と {思|おも}って います。", "translation": "Actually, I'd like to give Sato a cake to say thank you." },
+          { "who": "Tanaka", "text": "ケーキ です か！ それ で は、{皆|みな} で お{待|ま}ち して おります！", "translation": "A cake! Then we'll all be waiting for you!" }
+        ],
+        "check": {
+          "q": "Why does Tanaka say 佐藤 without さん?",
+          "options": ["Tanaka is angry with Sato today", "Sato is much younger than Tanaka", "To a caller, Sato is on Tanaka's side"],
+          "answer": 2,
+          "why": "Yamada calls from outside. So Tanaka speaks humbly about everyone in the company: 佐藤は出かけております."
+        }
+      },
+      "test": [
+        {
+          "q": "Which verb do you use when you look at your professor's photos?",
+          "options": ["ご覧になります", "召し上がります", "拝見します"],
+          "answer": 2,
+          "why": "It is your own action, so you need the humble verb. ご覧になります is for the professor."
+        },
+        {
+          "q": "You are a waiter, and the food took a while. What do you say when you bring it?",
+          "options": ["お待ちください", "お待たせしました", "お待ちになりました", "お世話になりました"],
+          "answer": 1,
+          "why": "お待たせしました, \"sorry to have kept you waiting\". 待たせる is the \"make\" form from lesson 19.2: I made you wait."
+        }
+      ],
+      "culture": "On station platforms you hear a humble verb many times a day: まもなく、電車が参ります, \"the train will arrive shortly\". The railway company lowers its own train out of respect for the passengers."
+    },
+    {
+      "slug": "in-order-to",
+      "title": "To become a doctor: say what for",
+      "goal": "Say what you do something for, and what you want to make possible.",
+      "description": "Explain your goals in Japanese: ために for what you aim at, ように for what you hope to make possible, and a story about becoming a doctor. With audio.",
+      "intro": "Why are you learning Japanese? To work in Japan, for your family, so that you can read manga? You can now answer all three. In this lesson you learn two ways to name a goal. One is for what you decide to do, the other for what you hope will work out.",
+      "sentence": {
+        "text": "{医者|いしゃ} に なる ため に {勉強|べんきょう} して います。",
+        "translation": "I'm studying to become a doctor.",
+        "parts": [
+          { "t": "{医者|いしゃ}", "means": "doctor" },
+          { "t": "に", "means": "marks what you turn into" },
+          { "t": "なる", "means": "become", "note": "The dictionary form." },
+          { "t": "ため に", "means": "in order to", "note": "It follows the goal.", "grammar": true },
+          { "t": "{勉強|べんきょう} して います", "means": "am studying" }
+        ]
+      },
+      "words": ["tame", "yakunitatsu", "hitsuyou", "kenkyuu", "igaku", "senmon", "gijutsu", "rekishi"],
+      "grammar": {
+        "title": "ために and ように: what for",
+        "body": [
+          "When you can decide on your goal yourself, use the dictionary form + ために: 車を買うために働いています, \"I'm working to buy a car\". The same person wants the goal and does the work.",
+          "After a noun it is のために, \"for\": 家族のために, \"for my family\".",
+          "Some goals are not a decision. You can't simply decide to be able to swim, or not to forget. For these, use ように, \"so that\". It goes with can forms and with ない: 泳げるように, 忘れないように. It also fits things that just happen: 間に合うように, \"so that I make it in time\".",
+          "When you go somewhere to do something, you don't need any of this. 買いに行きます from lesson 10.2 is still the easiest way."
+        ],
+        "pattern": "dictionary form + ために / noun + のために / can form or ない form + ように",
+        "table": {
+          "head": ["Kind of goal", "Word", "In order to / so that"],
+          "rows": [
+            ["you decide", "{買|か}う", "{車|くるま} を {買|か}う ため に"],
+            ["you decide", "する", "{研究|けんきゅう} する ため に"],
+            ["a noun", "{家族|かぞく}", "{家族|かぞく} の ため に"],
+            ["can", "{話|はな}せる", "{話|はな}せる よう に"],
+            ["can", "{食|た}べられる", "{食|た}べられる よう に"],
+            ["not", "{忘|わす}れない", "{忘|わす}れない よう に"],
+            ["it happens", "{間|ま} に {合|あ}う", "{間|ま} に {合|あ}う よう に"]
+          ]
+        },
+        "examples": [
+          { "text": "{歴史|れきし} を {研究|けんきゅう} する ため に {日本|にほん} へ {来|き}ました。", "translation": "I came to Japan to do research on history." },
+          { "text": "{娘|むすめ} の ため に {人形|にんぎょう} を {作|つく}りました。", "translation": "I made a doll for my daughter." },
+          { "text": "{忘|わす}れない よう に、ノート に {書|か}いて おきます。", "translation": "I'll write it in my notebook so that I don't forget." }
+        ],
+        "tip": "ために aims at a goal. ように hopes that it works.",
+        "check": {
+          "q": "You practise so that you can speak well. Which sentence is right?",
+          "options": ["話せるように練習します", "話せるために練習します", "話せるのために練習します"],
+          "answer": 0,
+          "why": "話せる is a can form, and you can't simply decide to be able to. That takes ように."
+        }
+      },
+      "fill": [
+        {
+          "text": "{家|いえ} を {建|た}てる __ {働|はたら}いて います。",
+          "translation": "I'm working in order to build a house.",
+          "options": ["の ため に", "ため に", "こと に"],
+          "answer": 1,
+          "why": "Building a house is a goal you decide on. After a verb, ために follows directly, without の."
+        },
+        {
+          "text": "{電車|でんしゃ} に {遅|おく}れない __、{早|はや}く {家|うち} を {出|で}ます。",
+          "translation": "I leave home early so that I don't miss the train.",
+          "options": ["の ため に", "よう な", "よう に"],
+          "answer": 2,
+          "why": "ように goes with the ない form: \"so that … not\"."
+        },
+        {
+          "text": "{健康|けんこう} __ {野菜|やさい} を {食|た}べて います。",
+          "translation": "I eat vegetables for my health.",
+          "options": ["の ため に", "ため に", "よう に"],
+          "answer": 0,
+          "why": "健康, \"health\", is a noun, so it needs の before ために."
+        }
+      ],
+      "build": [
+        { "en": "I'm working in order to buy a car.", "tiles": ["{車|くるま}", "を", "{買|か}う", "ため に", "{働|はたら}いて います。"] },
+        {
+          "en": "I practise every day so that I can speak Japanese.",
+          "tiles": ["{日本語|にほんご} が", "{話|はな}せる", "よう に、", "{毎日|まいにち}", "{練習|れんしゅう} します。"],
+          "also": [["{毎日|まいにち}", "{日本語|にほんご} が", "{話|はな}せる", "よう に、", "{練習|れんしゅう} します。"]]
+        },
+        { "en": "This technology is useful for medicine.", "tiles": ["この", "{技術|ぎじゅつ} は", "{医学|いがく}", "の", "{役|やく} に {立|た}ちます。"] }
+      ],
+      "grow": [
+        { "text": "{日本語|にほんご} を {勉強|べんきょう} して います。", "translation": "I'm studying Japanese.", "note": "What you do." },
+        { "text": "{毎日|まいにち} {日本語|にほんご} を {勉強|べんきょう} して います。", "translation": "I study Japanese every day.", "note": "How often you do it." },
+        { "text": "{日本|にほん} で {働|はたら}く ため に、{毎日|まいにち} {日本語|にほんご} を {勉強|べんきょう} して います。", "translation": "I study Japanese every day in order to work in Japan.", "note": "The goal goes in front, with ために." },
+        {
+          "text": "{将来|しょうらい} {日本|にほん} で {働|はたら}く ため に、{毎日|まいにち} {日本語|にほんご} を {勉強|べんきょう} して います。",
+          "translation": "I study Japanese every day in order to work in Japan in the future.",
+          "note": "将来 says when the goal should come true."
+        }
+      ],
+      "mistakes": [
+        { "en": "I practise so that I can swim.", "wrong": "{泳|およ}げる ため に {練習|れんしゅう} します。", "right": "{泳|およ}げる よう に {練習|れんしゅう} します。", "why": "泳げる is a can form. It hopes for a result, so it takes ように." },
+        {
+          "en": "I'm working to buy a car.",
+          "wrong": "{車|くるま} を {買|か}う の ため に {働|はたら}いて います。",
+          "right": "{車|くるま} を {買|か}う ため に {働|はたら}いて います。",
+          "why": "の stands only after a noun: 家族のために. A verb needs nothing in between."
+        }
+      ],
+      "dialogue": {
+        "scene": "Kenta meets Anna in the university library. Anna's table is full of old books.",
+        "lines": [
+          { "who": "Kenta", "text": "これ、{全部|ぜんぶ} アンナ さん の {本|ほん} です か。{専門|せんもん} は {何|なん} です か。", "translation": "Are all of these your books, Anna? What's your field?" },
+          { "who": "Anna", "text": "{日本|にほん} の {歴史|れきし} です。{古|ふる}い お{寺|てら} を {研究|けんきゅう} して います。", "translation": "Japanese history. I'm doing research on old temples." },
+          { "who": "Kenta", "text": "{研究|けんきゅう} に は {何|なに} が {必要|ひつよう} です か。", "translation": "What do you need for your research?" },
+          {
+            "who": "Anna",
+            "text": "{昔|むかし} の {文章|ぶんしょう} が {読|よ}める よう に、{毎日|まいにち} {漢字|かんじ} を {覚|おぼ}えて います。{健太|けんた} さん は どうして {医者|いしゃ} に なりました か。",
+            "translation": "I learn kanji every day so that I can read texts from long ago. Why did you become a doctor, Kenta?"
+          },
+          { "who": "Kenta", "text": "{人|ひと} の {役|やく} に {立|た}つ ため です。", "translation": "To be useful to people." },
+          { "who": "Anna", "text": "{素晴|すば}らしい です ね！", "translation": "That's wonderful!" },
+          { "who": "Kenta", "text": "それから、{母|はは} に {褒|ほ}められる ため です。", "translation": "And to be praised by my mother." }
+        ],
+        "check": {
+          "q": "Why does Anna learn kanji every day?",
+          "options": ["To pass an exam at the end of the year", "To be able to read old texts", "To write a letter to a temple"],
+          "answer": 1,
+          "why": "昔の文章が読めるように: so that Anna can read texts from long ago."
+        }
+      },
+      "story": {
+        "title": "Why I became a doctor",
+        "lines": [
+          { "text": "{健太|けんた} と {申|もう}します。{病院|びょういん} で {働|はたら}いて おります。", "translation": "My name is Kenta. I work at a hospital." },
+          { "text": "{子供|こども} の とき、{犬|いぬ} に {足|あし} を {噛|か}まれました。", "translation": "When I was a child, a dog bit my foot." },
+          { "text": "{私|わたし} は {泣|な}きました が、{病院|びょういん} の {先生|せんせい} に 「{強|つよ}い ね」 と {褒|ほ}められました。", "translation": "I cried, but the doctor at the hospital praised me and said, \"You're strong.\"" },
+          { "text": "{嬉|うれ}しくて、「{私|わたし} も {医者|いしゃ} に なりたい」 と {思|おも}いました。", "translation": "I was so happy that I thought, \"I want to be a doctor, too.\"" },
+          { "text": "{親|おや} は {私|わたし} に {好|す}き な こと を {自由|じゆう} に {勉強|べんきょう} させて くれました。", "translation": "My parents let me freely study what I liked." },
+          { "text": "{医学|いがく} の {先生|せんせい} は とても {厳|きび}しくて、よく しかられました。", "translation": "My professor of medicine was very strict, and I often got told off." },
+          { "text": "でも、{卒業|そつぎょう} の {日|ひ} に 「{人|ひと} の {役|やく} に {立|た}って ください」 と おっしゃいました。", "translation": "But on graduation day the professor said, \"Please be useful to people.\"" },
+          { "text": "{今|いま} は、{子供|こども} が {泣|な}かない よう に、{動物|どうぶつ} の {声|こえ} を {出|だ}しながら {注射|ちゅうしゃ} を します。", "translation": "Now I give injections while making animal noises, so that the children don't cry." },
+          { "text": "{一番|いちばん} {褒|ほ}められる {声|こえ} は、{犬|いぬ} の {声|こえ} です。", "translation": "The noise I get praised for most is the dog." }
+        ],
+        "check": {
+          "q": "What gave Kenta the idea to become a doctor?",
+          "options": ["A wish of Kenta's parents", "A strict professor", "A kind word from a doctor"],
+          "answer": 2,
+          "why": "The doctor said 強いね, and Kenta was so happy that the wish was born."
+        }
+      },
+      "test": [
+        {
+          "q": "Which sentence says \"I practise so that I can read kanji\"?",
+          "options": ["漢字を読めるのために練習します", "漢字が読めるように練習します", "漢字が読むように練習します", "漢字が読めるために練習します"],
+          "answer": 1,
+          "why": "読める is a can form, and can forms take ように."
+        },
+        { "q": "家族__ために働いています。 What goes in the gap?", "options": ["な", "だ", "の"], "answer": 2, "why": "家族 is a noun, and nouns need の before ために." }
+      ],
+      "culture": "At Shinto shrines you see small wooden boards with wishes on them, called 絵馬 (ema). Many of the wishes end in ように, such as 病気が治りますように, \"may the illness get better\". So this small word is also the word for hoping and praying."
+    }
+  ]
+}

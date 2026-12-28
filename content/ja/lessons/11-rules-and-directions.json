@@ -1,0 +1,584 @@
+{
+  "slug": "rules-and-directions",
+  "title": "Permission, rules and directions",
+  "goal": "Ask if you may, understand rules and find your way.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "i-live-in",
+      "title": "I live in Osaka, I'm married",
+      "goal": "Say where you live and work, and what you have and know.",
+      "description": "Learn the second use of ています in Japanese: 住んでいます, 働いています, 結婚しています, 持っています and 知っています, plus the odd one out, 知りません.",
+      "intro": "You know ています for things that are going on right now. The same form has a second job. It tells people about your life: where you live, where you work, whether you are married, what you own and what you know.",
+      "sentence": {
+        "text": "{私|わたし} は {大阪|おおさか} に {住|す}んで います。",
+        "translation": "I live in Osaka.",
+        "parts": [
+          { "t": "{私|わたし}", "means": "I" },
+          { "t": "は", "means": "marks the topic" },
+          { "t": "{大阪|おおさか}", "means": "Osaka" },
+          { "t": "に", "means": "in", "note": "住んでいます takes に: you are there." },
+          { "t": "{住|す}んで", "means": "live", "note": "て-form of 住みます. み becomes んで.", "grammar": true },
+          { "t": "います", "means": "and still do", "note": "It started some time ago, and it is still true.", "grammar": true }
+        ]
+      },
+      "words": ["sumu", "hataraku", "motsu", "shiru", "kekkon", "daigaku", "apaato", "oya"],
+      "grammar": {
+        "title": "ています for a state that goes on",
+        "body": [
+          "Some verbs name one short moment: you move in, you get married, you pick something up, you learn a fact. After that moment the result stays. ています describes that result: 結婚しています is \"I'm married\".",
+          "English says \"I live\", \"I have\", \"I know\". Japanese needs ています for all of them: 住んでいます, 持っています, 知っています. For your job, say 働いています.",
+          "Watch the particles. 住んでいます takes に, because you simply are there. 働いています takes で, because you do something there.",
+          "One verb steps out of line. \"I don't know\" is 知りません, not 知っていません."
+        ],
+        "pattern": "て-form + います = it started, and it is still true",
+        "table": {
+          "head": ["On the card", "It is true now", "It is not", "Meaning"],
+          "rows": [
+            ["{住|す}む", "{住|す}んで います", "{住|す}んで いません", "live somewhere"],
+            ["{働|はたら}く", "{働|はたら}いて います", "{働|はたら}いて いません", "have a job"],
+            ["{持|も}つ", "{持|も}って います", "{持|も}って いません", "have, own"],
+            ["{知|し}る", "{知|し}って います", "{知|し}りません", "know"],
+            ["{着|き}る", "{着|き}て います", "{着|き}て いません", "wear"],
+            ["{結婚|けっこん} する", "{結婚|けっこん} して います", "{結婚|けっこん} して いません", "be married"],
+            ["{来|く}る", "{来|き}て います", "{来|き}て いません", "have come, be here"]
+          ]
+        },
+        "examples": [
+          { "text": "{姉|あね} は {銀行|ぎんこう} で {働|はたら}いて います。", "translation": "My older sister works at a bank." },
+          { "text": "{田中|たなか} さん は {結婚|けっこん} して います。", "translation": "Tanaka is married." },
+          { "text": "この {歌|うた} を {知|し}って います か。", "translation": "Do you know this song?" }
+        ],
+        "tip": "Ask yourself: did it start before, and is it still true? Then it is ています. Only 知りません goes its own way.",
+        "check": { "q": "Someone asks 山田さんを知っていますか. You have never heard the name. What do you say?", "options": ["知っていません", "知りません", "知りました"], "answer": 1, "why": "\"I don't know\" is 知りません, although \"I know\" is 知っています." }
+      },
+      "fill": [
+        { "text": "{親|おや} は {東京|とうきょう} __ {住|す}んで います。", "translation": "My parents live in Tokyo.", "options": ["で", "に", "を"], "answer": 1, "why": "住んでいます tells where somebody is, like います. So the place takes に." },
+        { "text": "{大学|だいがく} __ {働|はたら}いて います。", "translation": "I work at a university.", "options": ["で", "に", "を"], "answer": 0, "why": "Working is something you do at a place, so it takes で." },
+        { "text": "{私|わたし} は {車|くるま} を {持|も}って __。", "translation": "I don't have a car.", "options": ["います", "ありません", "いません"], "answer": 2, "why": "Only います changes: 持っています, 持っていません." }
+      ],
+      "build": [
+        { "en": "My younger brother is married.", "tiles": ["{弟|おとうと}", "は", "{結婚|けっこん} して", "います。"] },
+        {
+          "en": "I live in an old apartment with a friend.",
+          "tiles": ["{友達|ともだち} と", "{古|ふる}い", "アパート", "に", "{住|す}んで", "います。"],
+          "also": [["{古|ふる}い", "アパート", "に", "{友達|ともだち} と", "{住|す}んで", "います。"]]
+        },
+        { "en": "Do you know that person's name?", "tiles": ["あの {人|ひと} の", "{名前|なまえ}", "を", "{知|し}って", "います か。"] }
+      ],
+      "grow": [
+        { "text": "{働|はたら}いて います。", "translation": "I work.", "note": "It says that you have a job." },
+        { "text": "{病院|びょういん} で {働|はたら}いて います。", "translation": "I work at a hospital.", "note": "The place of work takes で." },
+        { "text": "{母|はは} は {病院|びょういん} で {働|はたら}いて います。", "translation": "My mother works at a hospital.", "note": "は shows who you are talking about." },
+        { "text": "{母|はは} は {大阪|おおさか} の {病院|びょういん} で {働|はたら}いて います。", "translation": "My mother works at a hospital in Osaka.", "note": "の ties the two places together, the bigger one first." }
+      ],
+      "mistakes": [
+        { "en": "I live in Tokyo.", "wrong": "{東京|とうきょう} に {住|す}みます。", "right": "{東京|とうきょう} に {住|す}んで います。", "why": "住みます says that you will live there in the future. If you live there now, it is 住んでいます." },
+        {
+          "en": "Yamada is married to a doctor.",
+          "wrong": "{山田|やまだ} さん は {医者|いしゃ} に {結婚|けっこん} して います。",
+          "right": "{山田|やまだ} さん は {医者|いしゃ} と {結婚|けっこん} して います。",
+          "why": "In Japanese you are married \"with\" somebody, so the partner takes と."
+        }
+      ],
+      "dialogue": {
+        "scene": "Yamada and Mark talk for the first time at a party.",
+        "lines": [
+          { "who": "Yamada", "text": "マーク さん は どこ に {住|す}んで います か。", "translation": "Where do you live, Mark?" },
+          { "who": "Mark", "text": "{駅|えき} の {隣|となり} の さくら アパート に {住|す}んで います。", "translation": "I live in the Sakura Apartments next to the station." },
+          { "who": "Yamada", "text": "{私|わたし} も さくら アパート に {住|す}んで います。 {部屋|へや} は どこ です か。", "translation": "I live in the Sakura Apartments too. Where is your room?" },
+          { "who": "Mark", "text": "{入口|いりぐち} の {隣|となり} です。 {山田|やまだ} さん の {部屋|へや} は どこ です か。", "translation": "Next to the entrance. Where is yours?" },
+          { "who": "Yamada", "text": "マーク さん の {部屋|へや} の {上|うえ} です。 {犬|いぬ} と {一緒|いっしょ} に {住|す}んで います。", "translation": "Above your room. I live there with my dog." },
+          { "who": "Mark", "text": "あ、 その {犬|いぬ} を {知|し}って います。", "translation": "Oh, I know that dog." },
+          { "who": "Yamada", "text": "そう です か。", "translation": "Really?" },
+          { "who": "Mark", "text": "はい。 {毎朝|まいあさ} {5時|ごじ} に {歌|うた}います。", "translation": "Yes. It sings every morning at five." }
+        ],
+        "check": {
+          "q": "How does Mark know Yamada's dog?",
+          "options": ["They met at the entrance", "Mark hears it every morning", "Mark takes it for walks"],
+          "answer": 1,
+          "why": "毎朝5時に歌います. The dog lives right above Mark's room, and its song starts at five."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 結婚しています tell you about somebody?",
+          "options": ["They are married", "They are at their wedding right now", "They will get married soon"],
+          "answer": 0,
+          "why": "The wedding was one moment in the past. ています describes what stayed: being married."
+        },
+        { "q": "大阪__住んでいます。大阪__働いています. Which particles go in the two gaps?", "options": ["で, then に", "に, then に", "に, then で"], "answer": 2, "why": "You are somewhere with に, and you do something somewhere with で." }
+      ],
+      "culture": "An アパート is usually a small building with two or three floors and simple flats. A big concrete building is called マンション. The word comes from the English \"mansion\", but it only means a flat in a modern block. So don't be jealous when a colleague says they live in one."
+    },
+    {
+      "slug": "may-i",
+      "title": "May I sit here?",
+      "goal": "Ask for permission, and say yes or no politely.",
+      "description": "Learn to ask for permission in Japanese with てもいいですか, answer with はい、どうぞ or a soft no, and use verbs for doors, lights and machines.",
+      "intro": "May I sit here? May I open the window? Japanese has one pattern for all of these questions, and it is built on the て-form. You also learn what to answer, and which verbs go with doors, lights and machines.",
+      "sentence": {
+        "text": "ここ に {座|すわ}って も いい です か。",
+        "translation": "May I sit here?",
+        "parts": [
+          { "t": "ここ", "means": "here" },
+          { "t": "に", "means": "on, at", "note": "The spot where you sit down takes に." },
+          { "t": "{座|すわ}って", "means": "sit", "note": "て-form of 座ります.", "grammar": true },
+          { "t": "も", "means": "even if", "note": "The same も as in 私も. Here it follows a verb.", "grammar": true },
+          { "t": "いい", "means": "good, all right", "grammar": true },
+          { "t": "です か", "means": "is it?" }
+        ]
+      },
+      "words": ["tsukau", "akeru", "oku", "kesu", "shimeru", "tsukeru", "denki", "eakon"],
+      "grammar": {
+        "title": "てもいいですか: may I …?",
+        "body": [
+          "To ask for permission, take the て-form and add もいいですか. Word for word: \"Is it good even if I sit here?\"",
+          "A friendly yes is はい、どうぞ. For a no, people say すみません、ちょっと… and often add the reason. The plain answer 座ってもいいです is correct too, but it sounds like a boss or a teacher giving permission.",
+          "Doors and lights have two verbs. 開けます is what you do, and the thing takes を: 窓を開けます. 開きます happens by itself, and the thing takes が: ドアが開きます. When you ask for permission, you are the one who does it, so use 開ける, 閉める, つける and 消す."
+        ],
+        "pattern": "て-form + も + いいですか = May I …?",
+        "table": {
+          "head": ["ます form", "て-form", "May I …?"],
+          "rows": [
+            ["{使|つか}います", "{使|つか}って", "{使|つか}って も いい です か"],
+            ["{入|はい}ります", "{入|はい}って", "{入|はい}って も いい です か"],
+            ["{置|お}きます", "{置|お}いて", "{置|お}いて も いい です か"],
+            ["{消|け}します", "{消|け}して", "{消|け}して も いい です か"],
+            ["{飲|の}みます", "{飲|の}んで", "{飲|の}んで も いい です か"],
+            ["{開|あ}けます", "{開|あ}けて", "{開|あ}けて も いい です か"],
+            ["つけます", "つけて", "つけて も いい です か"],
+            ["{電話|でんわ} します", "{電話|でんわ} して", "{電話|でんわ} して も いい です か"],
+            ["{来|き}ます", "{来|き}て", "{来|き}て も いい です か"]
+          ]
+        },
+        "examples": [
+          { "text": "{窓|まど} を {開|あ}けて も いい です か。", "translation": "May I open the window?" },
+          { "text": "この {辞書|じしょ} を {使|つか}って も いい です か。", "translation": "May I use this dictionary?" },
+          { "text": "エアコン を つけて も いい です か。", "translation": "May I turn on the air conditioner?" }
+        ],
+        "tip": "も is \"even\" and いい is \"good\". \"Even if I do it, is it good?\"",
+        "check": {
+          "q": "A colleague asks 電気を消してもいいですか. You don't mind. What is the best answer?",
+          "options": ["はい、どうぞ", "いいえ、消します", "どういたしまして"],
+          "answer": 0,
+          "why": "どうぞ is the friendly way to say \"go ahead\". どういたしまして answers a thank you."
+        }
+      },
+      "fill": [
+        { "text": "かばん を ここ に {置|お}__ も いい です か。", "translation": "May I put my bag here?", "options": ["って", "いて", "きて"], "answer": 1, "why": "き becomes いて: 置きます, 置いて." },
+        { "text": "パソコン を {使|つか}って __ いい です か。", "translation": "May I use the computer?", "options": ["も", "は", "を"], "answer": 0, "why": "The pattern is て-form + も + いいですか." },
+        {
+          "text": "{暑|あつ}い です ね。 {窓|まど} を __ も いい です か。",
+          "translation": "It's hot, isn't it? May I open the window?",
+          "options": ["{開|あ}いて", "{閉|し}めて", "{開|あ}けて"],
+          "answer": 2,
+          "why": "You open it yourself, so it is 開けます with を. 開いて is for a window that opens by itself."
+        }
+      ],
+      "build": [
+        { "en": "May I turn on the light?", "tiles": ["{電気|でんき}", "を", "つけて", "も", "いい です か。"] },
+        { "en": "May I go to the restroom?", "tiles": ["お{手洗|てあら}い", "に", "{行|い}って", "も", "いい です か。"] },
+        {
+          "en": "It's cold, isn't it? May I close the window?",
+          "tiles": ["{寒|さむ}い です ね。", "{窓|まど} を", "{閉|し}めて", "も", "いい です か。"],
+          "also": [["{窓|まど} を", "{閉|し}めて", "も", "いい です か。", "{寒|さむ}い です ね。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{使|つか}って も いい です か。", "translation": "May I use it?", "note": "If you point at the thing, this is enough." },
+        { "text": "{電話|でんわ} を {使|つか}って も いい です か。", "translation": "May I use the phone?", "note": "The thing you use takes を." },
+        { "text": "この {電話|でんわ} を {使|つか}って も いい です か。", "translation": "May I use this phone?", "note": "この shows which one." },
+        { "text": "すみません、 この {電話|でんわ} を {使|つか}って も いい です か。", "translation": "Excuse me, may I use this phone?", "note": "すみません gets the other person's attention first." }
+      ],
+      "mistakes": [
+        { "en": "May I come in?", "wrong": "{入|はい}ります も いい です か。", "right": "{入|はい}って も いい です か。", "why": "もいいですか can't follow ます. It needs the て-form." },
+        {
+          "en": "May I turn off the air conditioner?",
+          "wrong": "エアコン を {閉|し}めて も いい です か。",
+          "right": "エアコン を {消|け}して も いい です か。",
+          "why": "閉めます is for things that shut, like doors and windows. Lights and machines take 消します."
+        }
+      ],
+      "dialogue": {
+        "scene": "Anna finds a free chair next to Tanaka in the office kitchen.",
+        "lines": [
+          { "who": "Anna", "text": "すみません、 ここ に {座|すわ}って も いい です か。", "translation": "Excuse me, may I sit here?" },
+          { "who": "Tanaka", "text": "はい、 どうぞ。", "translation": "Yes, please do." },
+          { "who": "Anna", "text": "{暑|あつ}い です ね。 エアコン を つけて も いい です か。", "translation": "It's hot, isn't it? May I turn on the air conditioner?" },
+          { "who": "Tanaka", "text": "すみません、 エアコン は ちょっと…。 {私|わたし} は {少|すこ}し {寒|さむ}い です。", "translation": "Sorry, I'd rather not. I'm a little cold." },
+          { "who": "Anna", "text": "じゃあ、 {窓|まど} を {開|あ}けて も いい です か。", "translation": "Then may I open the window?" },
+          { "who": "Tanaka", "text": "すみません、 {窓|まど} も ちょっと…。", "translation": "Sorry, not the window either." },
+          { "who": "Anna", "text": "この コーラ を {飲|の}んで も いい です か。", "translation": "May I drink this cola?" },
+          { "who": "Tanaka", "text": "はい、 もちろん。 どうぞ。", "translation": "Yes, of course. Go ahead." }
+        ],
+        "check": {
+          "q": "What is all right with Tanaka?",
+          "options": ["The air conditioner", "The open window", "The cola"],
+          "answer": 2,
+          "why": "Tanaka is cold, so エアコン and 窓 both get a ちょっと…. Only the cola gets a clear はい、もちろん."
+        }
+      },
+      "test": [
+        { "q": "A stranger wants to use your phone, and you would rather not. What is a polite no?", "options": ["はい、どうぞ", "すみません、ちょっと…", "いいですね"], "answer": 1, "why": "すみません、ちょっと… says no without a hard いいえ." },
+        { "q": "What does ドアが開きます say?", "options": ["I open the door", "May I open the door?", "The door opens"], "answer": 2, "why": "が and 開きます: the door does it by itself. If somebody opens it, it is ドアを開けます." }
+      ],
+      "culture": "On Japanese trains you hear ドアが閉まります before the doors close. Somebody presses a button, of course, but the announcement uses the verb for things that happen by themselves. It sounds softer than \"we are closing the doors\", and Japanese often chooses this way of putting it."
+    },
+    {
+      "slug": "must-not",
+      "title": "You mustn't touch that",
+      "goal": "Understand rules and say what is not allowed.",
+      "description": "Learn to say what is not allowed in Japanese with てはいけません and てはだめです, understand rules in museums and parks, and answer a request with no.",
+      "intro": "You can ask if something is allowed. Now you learn the other side: what is not allowed. You will meet this pattern in museums, at school and in parks, and you will know when it is too strong to say to somebody yourself.",
+      "sentence": {
+        "text": "ここ で {泳|およ}いで は いけません。",
+        "translation": "You must not swim here.",
+        "parts": [
+          { "t": "ここ", "means": "here" },
+          { "t": "で", "means": "at" },
+          { "t": "{泳|およ}いで", "means": "swim", "note": "て-form of 泳ぎます.", "grammar": true },
+          { "t": "は", "means": "as for", "note": "The topic marker, so it is said wa.", "grammar": true },
+          { "t": "いけません", "means": "it won't do", "note": "A fixed word for things that are not allowed.", "grammar": true }
+        ]
+      },
+      "words": ["sawaru", "suteru", "sawagu", "dame", "gomi", "chuushajou", "abunai", "kisoku"],
+      "grammar": {
+        "title": "てはいけません, てはだめです",
+        "body": [
+          "Take the て-form and add はいけません: 泳いではいけません, \"you must not swim\". Word for word it says \"swimming won't do\".",
+          "It is a strong sentence. Rules, teachers and parents talk like this. If you say it to another adult, it can sound like a scolding.",
+          "In everyday talk people often say てはだめです. The meaning is the same, but it sounds less like a rule book. だめです alone is a clear \"No, you can't\".",
+          "Compare the pair: 入ってもいいです is \"you may go in\", 入ってはいけません is \"you mustn't go in\"."
+        ],
+        "pattern": "て-form + は + いけません / だめです = you mustn't …",
+        "table": {
+          "head": ["ます form", "You may", "You mustn't"],
+          "rows": [
+            ["{触|さわ}ります", "{触|さわ}って も いい です", "{触|さわ}って は いけません"],
+            ["{騒|さわ}ぎます", "{騒|さわ}いで も いい です", "{騒|さわ}いで は いけません"],
+            ["{飲|の}みます", "{飲|の}んで も いい です", "{飲|の}んで は いけません"],
+            ["{話|はな}します", "{話|はな}して も いい です", "{話|はな}して は いけません"],
+            ["{捨|す}てます", "{捨|す}てて も いい です", "{捨|す}てて は いけません"],
+            ["{見|み}ます", "{見|み}て も いい です", "{見|み}て は いけません"],
+            ["{電話|でんわ} します", "{電話|でんわ} して も いい です", "{電話|でんわ} して は いけません"],
+            ["{来|き}ます", "{来|き}て も いい です", "{来|き}て は いけません"]
+          ]
+        },
+        "examples": [
+          { "text": "{絵|え} に {触|さわ}って は いけません。", "translation": "You mustn't touch the pictures." },
+          { "text": "ここ に ごみ を {捨|す}てて は いけません。", "translation": "You mustn't throw away trash here." },
+          { "text": "{駐車場|ちゅうしゃじょう} で {遊|あそ}んで は だめ です。 {危|あぶ}ない です。", "translation": "You mustn't play in the parking lot. It's dangerous." }
+        ],
+        "tip": "も opens the gate, は closes it: 入ってもいいです, 入ってはいけません.",
+        "check": { "q": "What does ここで食べてはだめです tell you?", "options": ["You may eat here", "You have to eat here", "You can't eat here"], "answer": 2, "why": "て-form + はだめです says that something is not allowed." }
+      },
+      "fill": [
+        { "text": "{図書館|としょかん} で {騒|さわ}__ は いけません。", "translation": "You mustn't make noise in the library.", "options": ["んで", "いで", "って"], "answer": 1, "why": "ぎ becomes いで: 騒ぎます, 騒いで." },
+        { "text": "この {川|かわ} で {泳|およ}いで __ いけません。", "translation": "You mustn't swim in this river.", "options": ["は", "も", "を"], "answer": 0, "why": "いけません goes with は. も belongs to もいいです." },
+        {
+          "text": "{危|あぶ}ない です。 ガラス に {触|さわ}って は __ です。",
+          "translation": "It's dangerous. You mustn't touch the glass.",
+          "options": ["いい", "{大切|たいせつ}", "だめ"],
+          "answer": 2,
+          "why": "ては is followed by だめです or いけません. The thing you touch takes に."
+        }
+      ],
+      "build": [
+        { "en": "You mustn't play in the parking lot.", "tiles": ["{駐車場|ちゅうしゃじょう}", "で", "{遊|あそ}んで", "は", "いけません。"] },
+        {
+          "en": "You mustn't throw trash into the river.",
+          "tiles": ["{川|かわ} に", "ごみ を", "{捨|す}てて", "は", "いけません。"],
+          "also": [["ごみ を", "{川|かわ} に", "{捨|す}てて", "は", "いけません。"]]
+        },
+        {
+          "en": "You mustn't eat in the classroom. It's a rule.",
+          "tiles": ["{教室|きょうしつ} で", "{食|た}べて は", "だめ です。", "{規則|きそく} です。"],
+          "also": [["{規則|きそく} です。", "{教室|きょうしつ} で", "{食|た}べて は", "だめ です。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{触|さわ}って は いけません。", "translation": "You mustn't touch it.", "note": "The rule in its shortest form." },
+        { "text": "{絵|え} に {触|さわ}って は いけません。", "translation": "You mustn't touch the pictures.", "note": "The thing you touch takes に." },
+        { "text": "{美術館|びじゅつかん} の {絵|え} に {触|さわ}って は いけません。", "translation": "You mustn't touch the pictures in the art museum.", "note": "の says which pictures." },
+        { "text": "この {美術館|びじゅつかん} の {絵|え} に {触|さわ}って は いけません。", "translation": "You mustn't touch the pictures in this art museum.", "note": "この goes with 美術館, so it stands in front of it." }
+      ],
+      "mistakes": [
+        { "en": "You mustn't run here.", "wrong": "ここ で {走|はし}って も いけません。", "right": "ここ で {走|はし}って は いけません。", "why": "も goes with いいです, は goes with いけません and だめです. Don't mix the pairs." },
+        { "en": "You mustn't open the window.", "wrong": "{窓|まど} を {開|あ}けません。", "right": "{窓|まど} を {開|あ}けて は いけません。", "why": "開けません only says that you don't open it. To forbid it, you need てはいけません." }
+      ],
+      "dialogue": {
+        "scene": "Kenta is tired after two hours in the art museum.",
+        "lines": [
+          { "who": "Kenta", "text": "すみません、 ここ で コーヒー を {飲|の}んで も いい です か。", "translation": "Excuse me, may I drink coffee here?" },
+          { "who": "Staff", "text": "すみません、 ここ で は ちょっと…。", "translation": "I'm sorry, not here." },
+          { "who": "Kenta", "text": "そう です か。 この {椅子|いす} に {座|すわ}って も いい です か。", "translation": "I see. May I sit on this chair?" },
+          { "who": "Staff", "text": "あ、 だめ です。 {触|さわ}って は いけません。", "translation": "Oh, no. You mustn't touch it." },
+          { "who": "Kenta", "text": "{椅子|いす} です ね。", "translation": "It's a chair, isn't it?" },
+          { "who": "Staff", "text": "いいえ、 それ は アート です。 とても {高|たか}い です。", "translation": "No, that is art. It's very expensive." },
+          { "who": "Kenta", "text": "すみません。 {椅子|いす} は どこ に あります か。", "translation": "I'm sorry. Where can I find a chair?" },
+          { "who": "Staff", "text": "{食堂|しょくどう} に あります。 コーヒー も あります。", "translation": "There are some in the cafeteria. They have coffee too." }
+        ],
+        "check": { "q": "Why can't Kenta sit on the chair?", "options": ["It is for the staff", "It is a work of art", "It is broken"], "answer": 1, "why": "それはアートです. In a museum of modern art you never know." }
+      },
+      "test": [
+        { "q": "The sign at a garden gate says 入ってはいけません. What do you do?", "options": ["Stay outside", "Go in and look around", "Buy a ticket"], "answer": 0, "why": "入ってはいけません means \"you must not enter\"." },
+        {
+          "q": "Something is very hot. A child asks 触ってもいいですか. What do you answer?",
+          "options": ["はい、どうぞ", "もちろんです", "だめです。危ないです", "いいですね"],
+          "answer": 2,
+          "why": "だめです is a clear no, and 危ないです gives the reason. The other three all say yes."
+        }
+      ],
+      "culture": "There are few public trash cans in Japan, and the streets are clean all the same. People put their trash in their bag and take it home. There it is sorted by type, and each type is collected on its own day. New neighbours usually get a sheet with the local rules."
+    },
+    {
+      "slug": "directions",
+      "title": "Left, right, straight on: find your way",
+      "goal": "Ask for the way and follow directions step by step.",
+      "description": "Learn to give and follow directions in Japanese: go straight, turn right at the corner, cross the bridge. With を for the way and に for the direction.",
+      "intro": "You ask for the way, and the answer comes in one long sentence. Don't panic. It is only the て-form again, one step after the other. What is new is a small job of を: it marks the road you walk along, the bridge you cross and the corner where you turn.",
+      "sentence": {
+        "text": "まっすぐ {行|い}って、 {角|かど} を {右|みぎ} に {曲|ま}がって ください。",
+        "translation": "Go straight, and turn right at the corner.",
+        "parts": [
+          { "t": "まっすぐ", "means": "straight", "note": "It needs no particle." },
+          { "t": "{行|い}って", "means": "go and", "note": "て-form of 行きます. More is coming.", "grammar": true },
+          { "t": "{角|かど}", "means": "corner" },
+          { "t": "を", "means": "at, along", "note": "It marks the place you pass on your way.", "grammar": true },
+          { "t": "{右|みぎ}", "means": "right" },
+          { "t": "に", "means": "to the", "note": "It marks the direction.", "grammar": true },
+          { "t": "{曲|ま}がって", "means": "turn", "note": "て-form of 曲がります." },
+          { "t": "ください", "means": "please" }
+        ]
+      },
+      "words": ["magaru", "wataru", "massugu", "migi", "hidari", "kado", "hashi-472", "michi"],
+      "grammar": {
+        "title": "を for the way, に for the direction",
+        "body": [
+          "Directions are a chain. Each step is in the て-form, and the last one ends in ください or ます: まっすぐ行って、橋を渡ってください.",
+          "The place you move along or pass takes を: 道を渡ります, 橋を渡ります, 角を曲がります. You don't do anything to the bridge. You just use it to get on.",
+          "The direction takes に: 右に曲がります, 左に曲がります. Both fit into one sentence: 角を右に曲がります.",
+          "At the end you hear where the place is: 銀行は右にあります, \"the bank is on the right\"."
+        ],
+        "pattern": "place を + movement · 右 / 左 に + 曲がります · … て、 … てください",
+        "table": {
+          "head": ["The way", "ます form", "In a chain"],
+          "rows": [
+            ["この {道|みち} を", "まっすぐ {行|い}きます", "まっすぐ {行|い}って、 …"],
+            ["{橋|はし} を", "{渡|わた}ります", "{渡|わた}って、 …"],
+            ["{角|かど} を", "{曲|ま}がります", "{曲|ま}がって、 …"],
+            ["{公園|こうえん} を", "{歩|ある}きます", "{歩|ある}いて、 …"],
+            ["{川|かわ} を", "{泳|およ}ぎます", "{泳|およ}いで、 …"],
+            ["{駅|えき} を", "{出|で}ます", "{出|で}て、 …"],
+            ["{海岸|かいがん} を", "{散歩|さんぽ} します", "{散歩|さんぽ} して、 …"]
+          ]
+        },
+        "examples": [
+          { "text": "あの {角|かど} を {左|ひだり} に {曲|ま}がって ください。", "translation": "Please turn left at that corner." },
+          { "text": "{橋|はし} を {渡|わた}って、 まっすぐ {行|い}きます。", "translation": "You cross the bridge and go straight on." },
+          { "text": "{郵便局|ゆうびんきょく} は {銀行|ぎんこう} の {左|ひだり} に あります。", "translation": "The post office is to the left of the bank." }
+        ],
+        "tip": "を is the road under your feet. に is the arrow on the sign.",
+        "check": {
+          "q": "Which sentence means \"Please turn right at the corner\"?",
+          "options": ["角に右を曲がってください", "角を右に曲がってください", "角で右を曲がってください"],
+          "answer": 1,
+          "why": "The corner is what you pass, so it takes を. Right is the direction, so it takes に."
+        }
+      },
+      "fill": [
+        { "text": "あの {橋|はし} __ {渡|わた}って ください。", "translation": "Please cross that bridge.", "options": ["に", "で", "を"], "answer": 2, "why": "You move across the bridge, so it takes を." },
+        { "text": "{駅|えき} を {出|で}て、 {左|ひだり} __ {曲|ま}がって ください。", "translation": "Leave the station and turn left.", "options": ["に", "を", "で"], "answer": 0, "why": "左 is the direction you turn to, so it takes に." },
+        { "text": "まっすぐ {行|い}__、 {右|みぎ} に {曲|ま}がって ください。", "translation": "Go straight and turn right.", "options": ["いて", "って", "きて"], "answer": 1, "why": "行きます is the one exception: its て-form is 行って." }
+      ],
+      "build": [
+        { "en": "Please cross the road and turn left.", "tiles": ["{道|みち} を", "{渡|わた}って、", "{左|ひだり} に", "{曲|ま}がって", "ください。"] },
+        { "en": "The post office is to the right of the bridge.", "tiles": ["{郵便局|ゆうびんきょく} は", "{橋|はし} の", "{右|みぎ}", "に", "あります。"] },
+        {
+          "en": "Please go straight along this road.",
+          "tiles": ["この {道|みち} を", "まっすぐ", "{行|い}って", "ください。"],
+          "also": [["まっすぐ", "この {道|みち} を", "{行|い}って", "ください。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{曲|ま}がって ください。", "translation": "Please turn.", "note": "A request, but where to?" },
+        { "text": "{右|みぎ} に {曲|ま}がって ください。", "translation": "Please turn right.", "note": "The direction takes に." },
+        { "text": "{角|かど} を {右|みぎ} に {曲|ま}がって ください。", "translation": "Please turn right at the corner.", "note": "The corner takes を and comes before the direction." },
+        { "text": "まっすぐ {行|い}って、 {角|かど} を {右|みぎ} に {曲|ま}がって ください。", "translation": "Go straight and turn right at the corner.", "note": "An earlier step goes in front, in the て-form." },
+        { "text": "この {道|みち} を まっすぐ {行|い}って、 {角|かど} を {右|みぎ} に {曲|ま}がって ください。", "translation": "Go straight along this road and turn right at the corner.", "note": "The road you follow takes を as well." }
+      ],
+      "mistakes": [
+        { "en": "Please cross the road.", "wrong": "{道|みち} に {渡|わた}って ください。", "right": "{道|みち} を {渡|わた}って ください。", "why": "に would make the road your goal. You only move across it, so it takes を." },
+        { "en": "The bank is on the left.", "wrong": "{銀行|ぎんこう} は {左|ひだり} で あります。", "right": "{銀行|ぎんこう} は {左|ひだり} に あります。", "why": "Where something is takes に with あります. で is for places where you do something." }
+      ],
+      "dialogue": {
+        "scene": "Minji stops Yamada in front of the station.",
+        "lines": [
+          { "who": "Minji", "text": "すみません、 {美術館|びじゅつかん} は どこ です か。", "translation": "Excuse me, where is the art museum?" },
+          { "who": "Yamada", "text": "この {道|みち} を まっすぐ {行|い}って、 {角|かど} を {右|みぎ} に {曲|ま}がって ください。", "translation": "Go straight along this road and turn right at the corner." },
+          { "who": "Minji", "text": "まっすぐ {行|い}って、 {右|みぎ} です ね。", "translation": "Straight, and then right." },
+          { "who": "Yamada", "text": "はい。 それから {橋|はし} を {渡|わた}って ください。 {美術館|びじゅつかん} は {左|ひだり} に あります。", "translation": "Yes. After that, cross the bridge. The museum is on the left." },
+          { "who": "Minji", "text": "{遠|とお}い です か。", "translation": "Is it far?" },
+          { "who": "Yamada", "text": "いいえ、 {歩|ある}いて {10分|じゅっぷん} です。 あ、 {今日|きょう} は {月曜日|げつようび} です か。", "translation": "No, it's ten minutes on foot. Oh, is it Monday today?" },
+          { "who": "Minji", "text": "はい、 そう です。", "translation": "Yes, it is." },
+          { "who": "Yamada", "text": "すみません。 {美術館|びじゅつかん} は {火曜日|かようび} から {日曜日|にちようび} まで です。", "translation": "I'm sorry. The museum is open from Tuesday to Sunday." }
+        ],
+        "check": {
+          "q": "Why won't Minji see any pictures today?",
+          "options": ["The museum is too far away", "The bridge is closed", "The museum is closed on Mondays"],
+          "answer": 2,
+          "why": "火曜日から日曜日まで leaves out one day, and that is today."
+        }
+      },
+      "test": [
+        { "q": "橋を渡って、左に曲がってください. What do you do first?", "options": ["Turn left", "Cross the bridge", "Go straight on"], "answer": 1, "why": "The steps come in the order you hear them. 橋を渡って is the first one." },
+        {
+          "q": "You want to say that the bank is on the left. Which sentence is right?",
+          "options": ["銀行は左にあります", "銀行を左にあります", "銀行は左に曲がります"],
+          "answer": 0,
+          "why": "Place + にあります says where something is. 曲がります would mean that the bank turns left."
+        }
+      ],
+      "culture": "Most streets in Japan have no name. An address gives the area, the block and the number of the building, so people explain the way with stations, corners and shops. If you are lost, look for a 交番, a small police box. The officers there have maps and are used to the question."
+    },
+    {
+      "slug": "try-it",
+      "title": "Taste it! Try doing something",
+      "goal": "Say that you will try something, and invite others to try it.",
+      "description": "Learn to say you want to try something in Japanese: 食べてみます, 飲んでみたいです, 着てみてください. With food words and a story from Osaka.",
+      "intro": "Sticky beans, bitter tea, a pancake full of cabbage: Japan has a lot for you to try. With the て-form and one more verb you can say that you will give something a go, that you would like to, or that your friend really should.",
+      "sentence": {
+        "text": "{納豆|なっとう} を {食|た}べて みます。",
+        "translation": "I'll try some natto.",
+        "parts": [
+          { "t": "{納豆|なっとう}", "means": "natto", "note": "Fermented soybeans, sticky and with a strong smell." },
+          { "t": "を", "means": "marks what you eat" },
+          { "t": "{食|た}べて", "means": "eat", "note": "て-form of 食べます.", "grammar": true },
+          { "t": "みます", "means": "and see", "note": "It comes from 見ます, \"see\". In this use it is written in kana.", "grammar": true }
+        ]
+      },
+      "words": ["nattou", "okonomiyaki", "aji", "karai", "amai", "nigai", "matcha", "wasabi"],
+      "grammar": {
+        "title": "てみます: do it and see",
+        "body": [
+          "Add みます to the て-form and you say that you do something to find out what it is like: 食べてみます, \"I'll eat it and see\".",
+          "みます changes like any other verb. みました is past, みませんか invites, みてください asks someone to try, and みたいです says that you would like to try.",
+          "English \"try\" is wider. \"I tried to open the door\" can mean that it stayed shut. With てみます you really do the thing, and you see how it goes.",
+          "So you always need a verb. For food it is 食べてみます, for a drink 飲んでみます, for clothes 着てみます."
+        ],
+        "pattern": "て-form + みます = do … and see what it is like",
+        "table": {
+          "head": ["ます form", "I'll try", "I'd like to try", "Please try"],
+          "rows": [
+            ["{食|た}べます", "{食|た}べて みます", "{食|た}べて みたい です", "{食|た}べて みて ください"],
+            ["{着|き}ます", "{着|き}て みます", "{着|き}て みたい です", "{着|き}て みて ください"],
+            ["{飲|の}みます", "{飲|の}んで みます", "{飲|の}んで みたい です", "{飲|の}んで みて ください"],
+            ["{使|つか}います", "{使|つか}って みます", "{使|つか}って みたい です", "{使|つか}って みて ください"],
+            ["{行|い}きます", "{行|い}って みます", "{行|い}って みたい です", "{行|い}って みて ください"],
+            ["{聞|き}きます", "{聞|き}いて みます", "{聞|き}いて みたい です", "{聞|き}いて みて ください"],
+            ["します", "して みます", "して みたい です", "して みて ください"],
+            ["{来|き}ます", "{来|き}て みます", "{来|き}て みたい です", "{来|き}て みて ください"]
+          ]
+        },
+        "examples": [
+          { "text": "この お{菓子|かし} を {食|た}べて みて ください。 {甘|あま}い です。", "translation": "Please try these sweets. They're sweet." },
+          { "text": "{着物|きもの} を {着|き}て みたい です。", "translation": "I'd like to try on a kimono." },
+          { "text": "{抹茶|まっちゃ} を {飲|の}んで みました。 {少|すこ}し {苦|にが}かった です。", "translation": "I tried matcha. It was a little bitter." }
+        ],
+        "tip": "First you do it, て. Then you see, みます. Taste and see!",
+        "check": {
+          "q": "You are in a shop and hold up a jacket. How do you ask if you may try it on?",
+          "options": ["これを着てください", "これを着てみてもいいですか", "これを着てみましたか"],
+          "answer": 1,
+          "why": "着てみます is \"try on\". Its て-form みて goes with もいいですか from lesson 11.2."
+        }
+      },
+      "fill": [
+        { "text": "{昨日|きのう} わさび を {食|た}べて __。", "translation": "I tried wasabi yesterday.", "options": ["みます", "みました", "みたい です"], "answer": 1, "why": "昨日 is past, and only みます changes: みました." },
+        {
+          "text": "この お{好|この}み{焼|や}き を {食|た}べて __ ください。 おいしい です。",
+          "translation": "Please try this okonomiyaki. It's good.",
+          "options": ["みて", "みます", "みたい"],
+          "answer": 0,
+          "why": "ください needs a て-form, so みます becomes みて."
+        },
+        {
+          "text": "{日本|にほん} で お{好|この}み{焼|や}き を {作|つく}って __ です。",
+          "translation": "I'd like to try making okonomiyaki in Japan.",
+          "options": ["みます", "みて", "みたい"],
+          "answer": 2,
+          "why": "To say what you would like, change みます to みたいです."
+        }
+      ],
+      "build": [
+        { "en": "I'd like to try matcha.", "tiles": ["{抹茶|まっちゃ}", "を", "{飲|の}んで", "みたい", "です。"] },
+        {
+          "en": "Please try this curry. It isn't spicy.",
+          "tiles": ["この カレー を", "{食|た}べて", "みて", "ください。", "{辛|から}くない です。"],
+          "also": [["{辛|から}くない です。", "この カレー を", "{食|た}べて", "みて", "ください。"]]
+        },
+        {
+          "en": "Would you like to try going to that new restaurant together?",
+          "tiles": ["{一緒|いっしょ} に", "あの {新|あたら}しい {店|みせ} に", "{行|い}って", "みません", "か。"],
+          "also": [["あの {新|あたら}しい {店|みせ} に", "{一緒|いっしょ} に", "{行|い}って", "みません", "か。"]]
+        }
+      ],
+      "grow": [
+        { "text": "{食|た}べて みます。", "translation": "I'll try it.", "note": "With food in front of you, this says it all." },
+        { "text": "{納豆|なっとう} を {食|た}べて みます。", "translation": "I'll try natto.", "note": "What you eat takes を, as always." },
+        { "text": "{友達|ともだち} と {納豆|なっとう} を {食|た}べて みます。", "translation": "I'll try natto with a friend.", "note": "A friend makes it easier. The person takes と." },
+        { "text": "{今日|きょう} {友達|ともだち} と {納豆|なっとう} を {食|た}べて みます。", "translation": "Today I'll try natto with a friend.", "note": "The time comes first. Now there is no way back." }
+      ],
+      "mistakes": [
+        { "en": "I'd like to try natto.", "wrong": "{納豆|なっとう} を みたい です。", "right": "{納豆|なっとう} を {食|た}べて みたい です。", "why": "English leaves the verb out, Japanese doesn't. Say what you do with it: eat it and see." },
+        { "en": "I tried on a kimono.", "wrong": "{着物|きもの} を {着|き}ました みます。", "right": "{着物|きもの} を {着|き}て みました。", "why": "The first verb stays in the て-form. The past goes into みます: みました." }
+      ],
+      "dialogue": {
+        "scene": "Naoki has taken Anna out for sushi.",
+        "lines": [
+          { "who": "Naoki", "text": "アンナ さん、 すし の {味|あじ} は どう です か。", "translation": "Anna, how does the sushi taste?" },
+          { "who": "Anna", "text": "とても おいしい です。 これ は {抹茶|まっちゃ} です か。", "translation": "It's very good. Is this matcha?" },
+          { "who": "Naoki", "text": "いいえ、 わさび です。 {食|た}べて みます か。", "translation": "No, it's wasabi. Will you try it?" },
+          { "who": "Anna", "text": "はい、 {食|た}べて みたい です。 {甘|あま}い です か。", "translation": "Yes, I'd like to try it. Is it sweet?" },
+          { "who": "Naoki", "text": "{甘|あま}くない です。 {少|すこ}し {食|た}べて みて ください。", "translation": "It isn't sweet. Please try just a little." },
+          { "who": "Anna", "text": "あ、 {辛|から}い です。 {水|みず} を ください。", "translation": "Oh, that's hot. Water, please." },
+          { "who": "Naoki", "text": "はい、 どうぞ。 {今度|こんど} は {抹茶|まっちゃ} の ケーキ を {食|た}べて みません か。", "translation": "Here you are. Would you like to try some matcha cake this time?" },
+          { "who": "Anna", "text": "それ も {辛|から}い です か。", "translation": "Is that hot too?" }
+        ],
+        "check": { "q": "What did Anna take the wasabi for?", "options": ["Matcha", "A sweet", "Natto"], "answer": 0, "why": "Both are green, so Anna asks これは抹茶ですか. The taste is another story." }
+      },
+      "story": {
+        "title": "Okonomiyaki in Osaka",
+        "lines": [
+          { "text": "{美咲|みさき} さん は {大阪|おおさか} に {住|す}んで います。", "translation": "Misaki lives in Osaka." },
+          { "text": "{今日|きょう} は アンナ さん が {遊|あそ}び に {来|き}ました。", "translation": "Today Anna came to visit." },
+          { "text": "「お{好|この}み{焼|や}き を {食|た}べて みたい です。」", "translation": "\"I'd like to try okonomiyaki.\"" },
+          { "text": "{二人|ふたり} は {駅|えき} を {出|で}て、 まっすぐ {行|い}って、 {橋|はし} を {渡|わた}りました。", "translation": "The two left the station, went straight on and crossed the bridge." },
+          { "text": "{左|ひだり} に {小|ちい}さい {店|みせ} が ありました。", "translation": "There was a small restaurant on the left." },
+          { "text": "「この {店|みせ} で は {自分|じぶん} で {作|つく}ります。 アンナ さん、 {作|つく}って みて ください。」", "translation": "\"In this restaurant you make it yourself. Anna, please have a go.\"" },
+          { "text": "アンナ さん は {肉|にく} と {卵|たまご} と チョコレート を {使|つか}いました。", "translation": "Anna used meat, eggs and chocolate." },
+          { "text": "「アンナ さん、 チョコレート は だめ です。」", "translation": "\"Anna, not the chocolate!\"" },
+          { "text": "それから、 {二人|ふたり} は {食|た}べて みました。", "translation": "After that, the two of them tried it." },
+          { "text": "{少|すこ}し {甘|あま}かった です。 とても おいしかった です。", "translation": "It was a little sweet. It was very good." }
+        ],
+        "check": {
+          "q": "What was special about Anna's okonomiyaki?",
+          "options": ["It was much too hot", "There were no eggs in it", "There was chocolate in it"],
+          "answer": 2,
+          "why": "肉と卵とチョコレートを使いました. Misaki said だめです, but in the end it was おいしかったです."
+        }
+      },
+      "test": [
+        {
+          "q": "着物を着てみました. What does the speaker say?",
+          "options": ["They would like to own a kimono", "They are wearing a kimono right now", "They put on a kimono to see what it is like"],
+          "answer": 2,
+          "why": "着て + みました: they did it, and found out what it is like."
+        },
+        { "q": "How do you invite a friend to try natto?", "options": ["納豆を食べてみました", "納豆を食べてみませんか", "納豆を食べてはいけません"], "answer": 1, "why": "ませんか invites, and it works with みます as well: 食べてみませんか." }
+      ],
+      "culture": "Okonomiyaki comes in two famous styles. In Osaka everything is mixed into the batter before it goes on the hot plate. In Hiroshima it is built in layers, with noodles inside. Many restaurants have a hot plate in the table, so you can cook your own. If you don't dare, ask: the staff will often do it for you."
+    }
+  ]
+}
