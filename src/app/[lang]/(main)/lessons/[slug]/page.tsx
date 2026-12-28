@@ -13,6 +13,7 @@ import { ScriptText } from "@/components/script-text";
 import { buttonVariants } from "@/components/ui/button";
 import { getLanguage, getTopics } from "@/lib/content";
 import { getLesson, getLessons, getLessonWords } from "@/lib/lessons";
+import { areCharacters } from "@/lib/lessons/parts";
 import { type LessonExample, lessonMinutes } from "@/lib/lessons/types";
 import { breadcrumbs, ORGANIZATION, pageMeta } from "@/lib/seo";
 import { absolute } from "@/lib/site";
@@ -125,7 +126,7 @@ async function LessonArticle({ params }: Pick<Props, "params">) {
 
       {letters && (
         <section className="space-y-4">
-          <H2>New letters</H2>
+          <H2>{areCharacters(letters) ? "New characters" : "New letters"}</H2>
           <LetterList letters={letters} />
           {sounds && (
             <>

@@ -1,0 +1,475 @@
+{
+  "slug": "everyday-verbs",
+  "title": "Your day",
+  "goal": "Talk about your day, places and times.",
+  "stage": "Everyday life",
+  "oldCheckpoint": 2,
+  "lessons": [
+    {
+      "slug": "daily-verbs",
+      "title": "Do you watch TV? Everyday verbs",
+      "goal": "Say what you do and don't do, and ask others in two ways.",
+      "description": "Talk about everyday things in Chinese: cook, write, watch films, listen to music. Verbs never change, and 看不看 turns any verb into a yes or no question.",
+      "intro": "I watch, she watches, they watched: English verbs keep changing. Chinese verbs never do. That makes it easy to talk about your day. You also learn a second way to ask yes or no questions, and it is the one you will hear all the time.",
+      "sentence": {
+        "text": "你 看 不 看 电视？",
+        "translation": "Do you watch TV?",
+        "parts": [
+          { "t": "你", "means": "you" },
+          { "t": "看", "means": "to watch", "note": "The verb, just as it is in the dictionary.", "grammar": true },
+          { "t": "不 看", "means": "not watch", "note": "The same verb again with 不. Yes and no side by side make a question, without 吗.", "grammar": true },
+          { "t": "电视？", "means": "television" }
+        ]
+      },
+      "words": ["zuo", "zuo-fan", "dianshi", "yinyue", "dianying", "xie", "shuohua", "wan"],
+      "grammar": {
+        "title": "Verbs that never change, and 看不看",
+        "body": [
+          "The order is person, verb, thing, as in English: 他看电视. The verb is the same for I, you and she. There is no \"do\" or \"does\" either.",
+          "For \"don't\" and \"doesn't\", put 不 before the verb: 她不看电视. This is about habits and plans: she doesn't watch TV, or she isn't going to.",
+          "You know the question with 吗. You can also say the verb twice, once with 不 in the middle: 你看不看电视？ Then 吗 has to go. For 喜欢, people often say 喜不喜欢.",
+          "Some verbs bring their own thing along. 做饭 is \"make food\", so \"to cook\", and 说话 is \"say words\", so \"to talk\". If you name something else, it takes that place: 做鱼, 说汉语."
+        ],
+        "pattern": "person + verb + 不 + verb + thing？",
+        "table": {
+          "head": ["Yes", "No", "Question"],
+          "rows": [["他 看 电视。", "他 不 看 电视。", "他 看 不 看 电视？"], ["她 听 音乐。", "她 不 听 音乐。", "她 听 不 听 音乐？"], ["你 喝 咖啡。", "你 不 喝 咖啡。", "你 喝 不 喝 咖啡？"], ["他们 做饭。", "他们 不 做饭。", "他们 做 不 做 饭？"]]
+        },
+        "examples": [
+          { "text": "她 喜欢 听 音乐。", "translation": "She likes listening to music." },
+          { "text": "我 不 看 电视。", "translation": "I don't watch TV." },
+          { "text": "你 喝 不 喝 咖啡？", "translation": "Do you drink coffee?" }
+        ],
+        "tip": "吗 or 看不看, never both. One question mark is enough.",
+        "check": { "q": "How do you say \"He doesn't watch films\"?", "options": ["他看不电影。", "他不是看电影。", "他不看电影。"], "answer": 2, "why": "不 goes directly before the verb, and there is no word for \"does\"." }
+      },
+      "fill": [
+        { "text": "你 听 __ 听 音乐？", "translation": "Do you listen to music?", "options": ["吗", "不", "也"], "answer": 1, "why": "Verb, 不, verb: that is a question without 吗." },
+        { "text": "我 爸爸 __ 鱼，我 妈妈 做 米饭。", "translation": "My dad is making fish, and my mum is making rice.", "options": ["做", "写", "听"], "answer": 0, "why": "做 is \"to make\", also for food." },
+        { "text": "小雨 喜欢 __ 手机。", "translation": "Xiaoyu likes playing on the phone.", "options": ["说", "写", "玩"], "answer": 2, "why": "玩 is \"to play\" and works for phones, games and toys." }
+      ],
+      "build": [
+        { "en": "Do you watch films?", "tiles": ["你", "看", "不 看", "电影？"] },
+        { "en": "My dad doesn't cook.", "tiles": ["我", "爸爸", "不", "做饭。"] },
+        { "en": "What do you like doing?", "tiles": ["你", "喜欢", "做", "什么？"] }
+      ],
+      "grow": [
+        { "text": "她 听 音乐。", "translation": "She listens to music.", "note": "Person, verb, thing. No extra ending for \"she\"." },
+        { "text": "她 喜欢 听 音乐。", "translation": "She likes listening to music.", "note": "喜欢 goes before the other verb. Neither of them changes." },
+        { "text": "她 喜欢 听 音乐，不 喜欢 看 电视。", "translation": "She likes listening to music and doesn't like watching TV.", "note": "不 stands before 喜欢. You don't repeat 她." },
+        { "text": "她 喜欢 听 音乐，不 喜欢 看 电视，也 不 喜欢 看 电影。", "translation": "She likes listening to music and doesn't like watching TV or films.", "note": "也不 adds one more thing she doesn't like." }
+      ],
+      "mistakes": [
+        { "en": "Do you watch TV?", "wrong": "你 看 不 看 电视 吗？", "right": "你 看 不 看 电视？", "why": "看不看 is already a question. 吗 would be a second one." },
+        { "en": "I speak Chinese.", "wrong": "我 说话 汉语。", "right": "我 说 汉语。", "why": "说话 already contains its thing, 话, \"words\". When you name a language, use only 说." }
+      ],
+      "dialogue": {
+        "scene": "Wang Fang and Tom have just moved into the same flat.",
+        "lines": [
+          { "who": "Wang Fang", "text": "汤姆，你 看 不 看 电视？", "translation": "Tom, do you watch TV?" },
+          { "who": "Tom", "text": "不 看，我 喜欢 听 音乐。", "translation": "No, I like listening to music." },
+          { "who": "Wang Fang", "text": "你 做 不 做 饭？", "translation": "Do you cook?" },
+          { "who": "Tom", "text": "做！我 很 喜欢 做饭。", "translation": "Yes! I love cooking." },
+          { "who": "Wang Fang", "text": "很 好！你 做 什么 菜？", "translation": "Great! What dishes do you make?" },
+          { "who": "Tom", "text": "我 做 鸡蛋。", "translation": "I make eggs." },
+          { "who": "Wang Fang", "text": "鸡蛋 和 什么？", "translation": "Eggs and what?" },
+          { "who": "Tom", "text": "鸡蛋 和 鸡蛋！", "translation": "Eggs and eggs!" }
+        ],
+        "check": {
+          "q": "What do we find out about Tom?",
+          "options": ["Tom likes watching TV.", "Tom can make only one thing.", "Tom doesn't like cooking."],
+          "answer": 1,
+          "why": "Tom loves cooking, but the menu is short: 鸡蛋和鸡蛋."
+        }
+      },
+      "test": [
+        { "q": "Which question is correct?", "options": ["你吃不吃早饭？", "你吃不吃早饭吗？", "吃不你吃早饭？", "你不吃吃早饭？"], "answer": 0, "why": "The person comes first, then verb, 不, verb. There is no 吗 at the end." },
+        { "q": "\"I write\" is 我写. How do you say \"she writes\"?", "options": ["她是写", "她的写", "她写", "她写写"], "answer": 2, "why": "The verb stays the same for everybody. You only change the person." }
+      ],
+      "culture": "玩 is \"to play\", but adults use it too. When Chinese friends say 来我家玩, \"come to my home to play\", they mean: come over, we'll eat and chat. Nobody expects toys."
+    },
+    {
+      "slug": "where-is-it",
+      "title": "Where are you? 在 and 去",
+      "goal": "Say where you are, where you are going and where you do things.",
+      "description": "Ask \"where is it?\" in Chinese and understand the answer. Use 在 for where someone is and 去 for where they are going, with a phone call to practise.",
+      "intro": "Where are you? Where is the hospital? Where do you want to go? Two short words cover all of this: 在 for being in a place and 去 for going there. Both are followed directly by the place.",
+      "sentence": {
+        "text": "我 在 家 做饭，你 在 哪儿？",
+        "translation": "I'm cooking at home. Where are you?",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "在", "means": "at", "note": "\"At home\" comes before the action. English says it the other way round.", "grammar": true },
+          { "t": "家", "means": "home" },
+          { "t": "做饭，", "means": "to cook" },
+          { "t": "你", "means": "you" },
+          { "t": "在", "means": "to be at", "note": "Here 在 is the verb. You don't need 是.", "grammar": true },
+          { "t": "哪儿？", "means": "where", "note": "It stands where the place will go." }
+        ]
+      },
+      "words": ["zai", "qu", "nar", "jia", "xuexiao", "shangdian", "yiyuan", "nar-140"],
+      "grammar": {
+        "title": "在 for being there, 去 for going there",
+        "body": [
+          "在 means \"to be at\" or \"to be in\". It already contains the verb, so you don't add 是: 我在学校, \"I am at school\". English speakers often say 我是在学校 or 我是学校 because they are looking for \"am\". For a place, 在 is enough.",
+          "去 means \"to go to\". The \"to\" is included, so the place follows directly: 我去学校, \"I'm going to school\".",
+          "To ask, put 哪儿, \"where\", in the position of the place: 你在哪儿？ and 你去哪儿？ As with 什么, the question word stays where the answer goes.",
+          "在 also tells where something happens. Then 在 and the place come before the verb: 我在家吃饭, \"I at home eat\"."
+        ],
+        "pattern": "person + 在 / 去 + place; person + 在 + place + verb",
+        "table": {
+          "head": ["What you say", "Example"],
+          "rows": [["being there", "我 在 学校。"], ["going there", "我 去 学校。"], ["doing something there", "我 在 学校 学习。"], ["asking", "你 在 哪儿 学习？"], ["not there", "我 不 在 学校。"]]
+        },
+        "examples": [
+          { "text": "我 在 学校。", "translation": "I'm at school." },
+          { "text": "我 去 学校。", "translation": "I'm going to school." },
+          { "text": "我 在 家 吃 饭。", "translation": "I eat at home." }
+        ],
+        "tip": "在 stays, 去 moves. Neither needs 是 or a word for \"to\".",
+        "check": { "q": "How do you say \"I'm at school\"?", "options": ["我在学校。", "我是学校。", "我去学校。"], "answer": 0, "why": "在 means \"to be at\". 我是学校 says that you are a school, and 我去学校 says that you are going there." }
+      },
+      "fill": [
+        { "text": "我 想 __ 商店。", "translation": "I want to go to the shop.", "options": ["在", "是", "去"], "answer": 2, "why": "去 is \"to go to\". The place follows directly." },
+        { "text": "你 在 __ 吃 饭？", "translation": "Where do you eat?", "options": ["哪儿", "谁", "什么"], "answer": 0, "why": "哪儿 stands in the place of the place: 在哪儿." },
+        { "text": "他 __ 医院 学习。", "translation": "He is studying at the hospital.", "options": ["是", "在", "有"], "answer": 1, "why": "在 and the place come before the verb. You don't need 是." }
+      ],
+      "build": [
+        { "en": "I want to go to the shop.", "tiles": ["我", "想", "去", "商店。"] },
+        { "en": "I'm studying at home.", "tiles": ["我", "在", "家", "学习。"] },
+        { "en": "Is Li Ming at the hospital?", "tiles": ["李明", "在", "医院", "吗？"] }
+      ],
+      "grow": [
+        { "text": "我 在 家。", "translation": "I'm at home.", "note": "在 is the verb here." },
+        { "text": "我 在 家 吃 饭。", "translation": "I eat at home.", "note": "Now 在家 only says where, and the verb follows." },
+        { "text": "我 在 家 吃 早饭。", "translation": "I have breakfast at home.", "note": "早饭 takes the place of 饭." },
+        { "text": "我 在 家 吃 早饭，他 在 学校 吃。", "translation": "I have breakfast at home, and he has it at school.", "note": "The same order for him. You don't have to repeat 早饭." }
+      ],
+      "mistakes": [
+        { "en": "I'm at school.", "wrong": "我 是 在 学校。", "right": "我 在 学校。", "why": "在 already means \"to be at\". Together with 是 it sounds as if you were insisting on it." },
+        { "en": "I eat at home.", "wrong": "我 吃 饭 在 家。", "right": "我 在 家 吃 饭。", "why": "English puts the place at the end. In Chinese 在 and the place come before the verb." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming calls Anna.",
+        "lines": [
+          { "who": "Li Ming", "text": "你好，安娜！你 在 哪儿？", "translation": "Hi, Anna! Where are you?" },
+          { "who": "Anna", "text": "我 在 家。你 呢？", "translation": "I'm at home. And you?" },
+          { "who": "Li Ming", "text": "我 在 学校。我 想 去 商店，你 去 吗？", "translation": "I'm at school. I want to go to the shop. Are you coming?" },
+          { "who": "Anna", "text": "好！商店 在 哪儿？", "translation": "OK! Where is the shop?" },
+          { "who": "Li Ming", "text": "在 医院 那儿。", "translation": "It's over by the hospital." }
+        ],
+        "check": { "q": "Where is Anna during the call?", "options": ["At school", "At home", "At the hospital"], "answer": 1, "why": "Anna says 我在家. Li Ming is the one at school, and the shop is by the hospital." }
+      },
+      "test": [
+        {
+          "q": "You need the hospital. How do you ask where it is?",
+          "options": ["哪儿在医院？", "医院去哪儿？", "医院在哪儿？", "医院是在吗？"],
+          "answer": 2,
+          "why": "First the place you are looking for, then 在, then 哪儿. 医院去哪儿 would ask where the hospital is going."
+        },
+        { "q": "A friend asks: 你去哪儿？ Which answer fits?", "options": ["我去学校。", "我是学校。", "我有学校。", "我叫学校。"], "answer": 0, "why": "Keep 去 and replace 哪儿 with the place: 我去学校。" }
+      ],
+      "culture": "哪儿 and 那儿 differ only in tone: nǎr (low, \"where\") and nàr (falling, \"there\"). The r ending is typical of northern China, and elsewhere you often hear 哪里 and 那里. In a building, the most useful question is 洗手间在哪儿？, \"Where's the restroom?\"."
+    },
+    {
+      "slug": "time-and-days",
+      "title": "Tell the time",
+      "goal": "Ask the time and say when you do something today or tomorrow.",
+      "description": "Ask what time it is in Chinese, say when you work and sleep, and put today, tomorrow and eight o'clock in the right place: always before the verb.",
+      "intro": "You can already count, so telling the time is easy: number + 点. The new part is where the time goes in a sentence. English puts it at the end, as in \"I work tomorrow\". Chinese says when first and what second.",
+      "sentence": {
+        "text": "我 明天 早上 八 点 上班。",
+        "translation": "I start work at eight tomorrow morning.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "明天", "means": "tomorrow", "note": "The biggest piece of time comes first.", "grammar": true },
+          { "t": "早上", "means": "in the morning", "note": "Then the part of the day.", "grammar": true },
+          { "t": "八 点", "means": "at eight", "note": "Then the hour. No word for \"at\".", "grammar": true },
+          { "t": "上班。", "means": "to start work", "note": "The action comes last." }
+        ]
+      },
+      "words": ["xianzai", "dian", "jintian", "mingtian", "zaoshang", "wanshang", "shangban", "shuijiao"],
+      "grammar": {
+        "title": "Time comes before the verb",
+        "body": [
+          "The hour is number + 点: 八点 is eight o'clock. Two o'clock is 两点. For half past, add 半: 八点半. For minutes, add the number and 分: 八点十分.",
+          "In Chinese, the time stands before the action: 我明天上班, \"I work tomorrow\". It can come right after the person or at the very start: 明天我上班 is also correct.",
+          "It can't go at the end. 我上班明天 follows English order and is a common mistake. There is also no word for \"at\" or \"on\": 我八点上班, \"I start work at eight\".",
+          "If you give more than one time word, go from big to small: day, part of the day, hour. \"Tomorrow at eight in the morning\" is 明天早上八点."
+        ],
+        "pattern": "person + time + verb (or: time + person + verb)",
+        "table": {
+          "head": ["Clock", "Chinese"],
+          "rows": [["2:00", "两 点"], ["7:00", "七 点"], ["7:10", "七 点 十 分"], ["7:30", "七 点 半"], ["12:00", "十二 点"], ["What time is it?", "现在 几 点？"]]
+        },
+        "examples": [
+          { "text": "现在 八 点 半。", "translation": "It's half past eight." },
+          { "text": "明天 我 不 上班。", "translation": "I'm not working tomorrow." },
+          { "text": "我 明天 八 点 上班。", "translation": "I start work at eight tomorrow." }
+        ],
+        "tip": "First when, then what.",
+        "check": { "q": "How do you say \"I work tomorrow\"?", "options": ["我上班明天。", "我明天上班。", "上班我明天。"], "answer": 1, "why": "The time word comes before the verb: 我明天上班 or 明天我上班." }
+      },
+      "fill": [
+        { "text": "现在 __ 点？", "translation": "What time is it?", "options": ["什么", "谁", "几"], "answer": 2, "why": "The answer is a small number, so you ask with 几." },
+        { "text": "现在 九 点 __ 。", "translation": "It's half past nine.", "options": ["半", "两", "分"], "answer": 0, "why": "半 is \"half\" and comes after 点." },
+        { "text": "我 晚上 十 __ 睡觉。", "translation": "I go to bed at ten in the evening.", "options": ["个", "点", "岁"], "answer": 1, "why": "点 counts the hours on the clock." }
+      ],
+      "build": [
+        {
+          "en": "I'm not working today.",
+          "tiles": ["我", "今天", "不", "上班。"],
+          "also": [["今天", "我", "不", "上班。"]]
+        },
+        {
+          "en": "I go to bed at eleven in the evening.",
+          "tiles": ["我", "晚上", "十一 点", "睡觉。"],
+          "also": [["晚上", "我", "十一 点", "睡觉。"], ["晚上", "十一 点", "我", "睡觉。"]]
+        },
+        {
+          "en": "What time do you start work tomorrow?",
+          "tiles": ["你", "明天", "几 点", "上班？"],
+          "also": [["明天", "你", "几 点", "上班？"], ["明天", "几 点", "你", "上班？"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 上班。", "translation": "I work.", "note": "Person and action." },
+        { "text": "我 八 点 上班。", "translation": "I start work at eight.", "note": "The hour goes between them." },
+        { "text": "我 早上 八 点 上班。", "translation": "I start work at eight in the morning.", "note": "The part of the day is bigger than the hour, so it comes first." },
+        { "text": "我 明天 早上 八 点 上班。", "translation": "I start work at eight tomorrow morning.", "note": "The day is bigger still. The action stays at the end." }
+      ],
+      "mistakes": [
+        { "en": "I'm working tomorrow.", "wrong": "我 上班 明天。", "right": "我 明天 上班。", "why": "English puts \"tomorrow\" at the end. In Chinese the time comes before the action." },
+        { "en": "It's two o'clock.", "wrong": "现在 二 点。", "right": "现在 两 点。", "why": "点 counts the hours like a measure word, so \"two\" is 两. Twelve o'clock is still 十二点." }
+      ],
+      "dialogue": {
+        "scene": "Two friends, Wang Fang and Li Ming, are out late in the evening.",
+        "lines": [
+          { "who": "Wang Fang", "text": "现在 几 点？", "translation": "What time is it now?" },
+          { "who": "Li Ming", "text": "晚上 十 点。你 明天 上班 吗？", "translation": "Ten in the evening. Are you working tomorrow?" },
+          { "who": "Wang Fang", "text": "上班。我 早上 八 点 上班。你 呢？", "translation": "Yes. I start work at eight in the morning. And you?" },
+          { "who": "Li Ming", "text": "我 明天 不 上班。", "translation": "I'm not working tomorrow." },
+          { "who": "Wang Fang", "text": "你 今天 几 点 睡觉？", "translation": "What time are you going to bed today?" },
+          { "who": "Li Ming", "text": "十二 点！", "translation": "Twelve o'clock!" }
+        ],
+        "check": {
+          "q": "Why can Li Ming go to bed late?",
+          "options": ["Li Ming starts work at twelve.", "Li Ming is already at home.", "Li Ming isn't working tomorrow."],
+          "answer": 2,
+          "why": "Li Ming says 我明天不上班. Wang Fang is the one who starts at eight."
+        }
+      },
+      "test": [
+        { "q": "Which sentence says that you go to bed at ten?", "options": ["我睡觉十点。", "我睡觉在十点。", "十点睡觉我。", "我十点睡觉。"], "answer": 3, "why": "The time goes before the verb, without a word for \"at\": 我十点睡觉。" },
+        {
+          "q": "You make a plan for tomorrow at eight in the morning. How do you say the time?",
+          "options": ["明天早上八点", "八点早上明天", "早上八点明天", "八点明天早上"],
+          "answer": 0,
+          "why": "Chinese goes from big to small: the day, the part of the day, then the hour."
+        }
+      ],
+      "culture": "All of China uses one time zone, although the country is about as wide as the United States. In winter the sun rises at about half past seven in Beijing, but in the far west only around ten. In conversation people usually say the part of the day with a twelve-hour time, while train tickets use the 24-hour clock."
+    },
+    {
+      "slug": "days-and-dates",
+      "title": "Days, dates and birthdays",
+      "goal": "Say the day and the date, and ask when somebody's birthday is.",
+      "description": "Say the days of the week and any date in Chinese. If you can count to thirty-one, you know nearly all the words. With birthdays, a dialogue and a test.",
+      "intro": "Good news: you don't have to learn seven names for the days or twelve for the months. Chinese simply counts them. Monday is \"week one\", May is \"five month\". Only the order is new: the big pieces come first.",
+      "sentence": {
+        "text": "今天 五 月 八 号，星期五。",
+        "translation": "Today is Friday, 8 May.",
+        "parts": [
+          { "t": "今天", "means": "today", "note": "No word for \"is\" after it." },
+          { "t": "五 月", "means": "May", "note": "Number + 月: the fifth month.", "grammar": true },
+          { "t": "八 号，", "means": "the 8th", "note": "Number + 号: the day of the month.", "grammar": true },
+          { "t": "星期五。", "means": "Friday", "note": "星期 + 5. The week starts on Monday, so Friday is day five.", "grammar": true }
+        ]
+      },
+      "words": ["xingqi", "hao-76", "shengri", "nian", "xingqitian", "zhoumo", "jinnian", "mingnian"],
+      "grammar": {
+        "title": "Count the days and months",
+        "body": [
+          "Days are 星期 and a number: 星期一 is Monday, 星期二 Tuesday, up to 星期六, Saturday. Only Sunday has no number: 星期天.",
+          "Months are a number and 月, days of the month a number and 号: 十月二号 is 2 October. Go from big to small: year, month, day, then the day of the week. You read a year digit by digit: 二零二七年.",
+          "With days and dates you usually leave out 是: 今天星期三. For \"not\" you need it: 今天不是星期三.",
+          "Ask with 几, because the answers are small numbers: 今天星期几？ and 今天几月几号？"
+        ],
+        "pattern": "(year + 年) + month + 月 + day + 号 + 星期 + number",
+        "table": {
+          "head": ["Question", "Answer"],
+          "rows": [["今天 星期 几？", "今天 星期四。"], ["今天 几 月 几 号？", "今天 十 月 二 号。"], ["明天 是 不 是 星期天？", "不 是，明天 星期五。"], ["你 的 生日 是 几 月 几 号？", "六 月 二十 号。"]]
+        },
+        "examples": [
+          { "text": "今天 星期三。", "translation": "Today is Wednesday." },
+          { "text": "我 的 生日 是 九 月 二十 号。", "translation": "My birthday is on 20 September." },
+          { "text": "我 周末 不 上班。", "translation": "I don't work at the weekend." }
+        ],
+        "tip": "Count from Monday on your fingers: Thursday is finger four, 星期四.",
+        "check": { "q": "What is Thursday in Chinese?", "options": ["星期四", "星期五", "四星期"], "answer": 0, "why": "The week starts on Monday, so Thursday is day four, and the number comes after 星期." }
+      },
+      "fill": [
+        { "text": "明天 星期 __ ？", "translation": "What day is it tomorrow?", "options": ["什么", "几", "多少"], "answer": 1, "why": "The days are numbers from one to six, so you ask with 几." },
+        { "text": "今天 十 月 六 __ 。", "translation": "Today is 6 October.", "options": ["年", "点", "号"], "answer": 2, "why": "号 marks the day of the month. 点 would be an hour." },
+        { "text": "__ 我 二十 岁。", "translation": "Next year I'll be twenty.", "options": ["明年", "今年", "明天"], "answer": 0, "why": "明 is \"next\" and 年 is \"year\". You need no word for \"will\"." }
+      ],
+      "build": [
+        { "en": "Today is Tuesday, 6 October.", "tiles": ["今天", "十 月", "六 号，", "星期二。"] },
+        { "en": "My birthday is on 20 September.", "tiles": ["我", "的", "生日", "是", "九 月", "二十 号。"] },
+        {
+          "en": "What are you doing at the weekend?",
+          "tiles": ["你", "周末", "做", "什么？"],
+          "also": [["周末", "你", "做", "什么？"]]
+        }
+      ],
+      "grow": [
+        { "text": "七 月 五 号。", "translation": "5 July.", "note": "The month is bigger than the day, so it comes first." },
+        { "text": "今天 七 月 五 号。", "translation": "Today is 5 July.", "note": "No 是 is needed." },
+        { "text": "今天 七 月 五 号，星期六。", "translation": "Today is Saturday, 5 July.", "note": "The day of the week follows the date." },
+        { "text": "今天 七 月 五 号，星期六，是 我 的 生日！", "translation": "Today is Saturday, 5 July, and it's my birthday!", "note": "Now 是 is back, because 生日 isn't a date." }
+      ],
+      "mistakes": [
+        { "en": "6 October", "wrong": "六 号 十 月", "right": "十 月 六 号", "why": "From big to small: the month comes before the day, the other way round than in British English." },
+        { "en": "Tomorrow is Sunday.", "wrong": "明天 星期七。", "right": "明天 星期天。", "why": "The numbers stop at six, Saturday. Sunday is 星期天." }
+      ],
+      "dialogue": {
+        "scene": "David and Wang Fang are having coffee.",
+        "lines": [
+          { "who": "Wang Fang", "text": "大卫，今天 几 号？", "translation": "David, what's the date today?" },
+          { "who": "David", "text": "今天 六 号，星期四。", "translation": "It's the 6th today, Thursday." },
+          { "who": "Wang Fang", "text": "六 号？明天 是 我 妈妈 的 生日！", "translation": "The 6th? Tomorrow is my mum's birthday!" },
+          { "who": "David", "text": "她 喜欢 什么？", "translation": "What does she like?" },
+          { "who": "Wang Fang", "text": "她 喜欢 花，也 喜欢 音乐。", "translation": "She likes flowers, and music too." },
+          { "who": "David", "text": "你 明天 上班 吗？", "translation": "Are you working tomorrow?" },
+          { "who": "Wang Fang", "text": "上班。我 今天 去 买 花！", "translation": "Yes. I'll go and buy flowers today!" }
+        ],
+        "check": { "q": "When is the birthday of Wang Fang's mum?", "options": ["Thursday the 6th", "Friday the 7th", "At the weekend"], "answer": 1, "why": "Today is 六号, 星期四, and Wang Fang says 明天是我妈妈的生日." }
+      },
+      "test": [
+        { "q": "How do you say 2 October 2027?", "options": ["二号十月二零二七年", "十月二号二零二七年", "二零二七年十月二号"], "answer": 2, "why": "Chinese goes from big to small: year, month, day." },
+        { "q": "Somebody asks: 今天星期几？ Which answer fits?", "options": ["今天八号。", "今天星期一。", "现在三点。", "今年二十岁。"], "answer": 1, "why": "星期几 asks for the day of the week. 八号 is a date, and 三点 is a time." }
+      ],
+      "culture": "Many older people in China celebrate their birthday by the traditional calendar, which follows the moon, so the date moves every year. A classic birthday meal is a bowl of long noodles: the longer the noodles, the longer the life."
+    },
+    {
+      "slug": "question-words",
+      "title": "When, how, why: question words",
+      "goal": "Ask when, how, why, who and where, and understand the answers.",
+      "description": "Ask when, how and why in Chinese with 什么时候, 怎么 and 为什么. Learn where question words stand, why 吗 has to go, and read a story about a tired doctor.",
+      "intro": "With question words you can keep any conversation going. You know \"what\", \"who\" and \"where\". Now come \"when\", \"how\" and \"why\". They all follow one rule: the question word stays where the answer goes.",
+      "sentence": {
+        "text": "你 明天 什么 时候 下班？",
+        "translation": "When do you finish work tomorrow?",
+        "parts": [
+          { "t": "你", "means": "you" },
+          { "t": "明天", "means": "tomorrow" },
+          { "t": "什么 时候", "means": "when", "note": "Word for word \"what time\". It stands where the time will go, before the verb.", "grammar": true },
+          { "t": "下班？", "means": "to finish work", "note": "上 is up, 下 is down: 上班 starts the working day, 下班 ends it." }
+        ]
+      },
+      "words": ["shihou", "zenme", "wei-shenme", "qichuang", "xiaban", "shangwu", "zhongwu", "xiawu"],
+      "grammar": {
+        "title": "The question word stays where the answer goes",
+        "body": [
+          "Think of the answer first: 我七点起床, \"I get up at seven\". Now take out the time and put in the question word: 你什么时候起床？ Nothing else moves. For an exact hour you can ask 几点.",
+          "怎么, \"how\", stands directly before the verb: 怎么做 is \"how to make it\", 怎么写 is \"how to write it\".",
+          "为什么, \"why\", stands after the person or at the very start: 你为什么不吃？ or 为什么你不吃？ It doesn't go to the end.",
+          "A question word already makes the question, so you don't add 吗."
+        ],
+        "pattern": "person + question word + verb？",
+        "table": {
+          "head": ["Ask for", "Question", "Answer"],
+          "rows": [["who", "谁 做饭？", "我 爸爸 做饭。"], ["where", "你 在 哪儿 上班？", "我 在 医院 上班。"], ["when", "你 什么 时候 起床？", "我 七 点 起床。"], ["how", "你 怎么 学习 汉语？", "我 看 电影。"], ["why", "你 为什么 不 吃？", "我 不 饿。"]]
+        },
+        "examples": [
+          { "text": "你 什么 时候 起床？", "translation": "When do you get up?" },
+          { "text": "这个 菜 怎么 做？", "translation": "How do you make this dish?" },
+          { "text": "你 为什么 不 高兴？", "translation": "Why aren't you happy?" }
+        ],
+        "tip": "什么 is in two of them: 什么时候 is \"what time\", 为什么 is \"for what\".",
+        "check": { "q": "How do you ask \"When do you finish work?\"", "options": ["你下班什么时候？", "你什么时候下班吗？", "你什么时候下班？"], "answer": 2, "why": "The time stands before the verb, so the question word does too. 吗 isn't needed." }
+      },
+      "fill": [
+        { "text": "你 __ 不 吃 早饭？", "translation": "Why don't you have breakfast?", "options": ["哪儿", "为什么", "什么"], "answer": 1, "why": "为什么 asks for the reason." },
+        { "text": "这个 菜 __ 做？", "translation": "How do you make this dish?", "options": ["怎么", "什么", "多少"], "answer": 0, "why": "怎么 stands directly before the verb and asks how." },
+        { "text": "你 下午 在 __ ？", "translation": "Where will you be in the afternoon?", "options": ["什么", "怎么", "哪儿"], "answer": 2, "why": "After 在 comes a place, so you ask with 哪儿." }
+      ],
+      "build": [
+        {
+          "en": "When do you get up on Sundays?",
+          "tiles": ["你", "星期天", "什么 时候", "起床？"],
+          "also": [["星期天", "你", "什么 时候", "起床？"], ["星期天", "什么 时候", "你", "起床？"]]
+        },
+        {
+          "en": "Why aren't you going to school?",
+          "tiles": ["你", "为什么", "不", "去", "学校？"],
+          "also": [["为什么", "你", "不", "去", "学校？"]]
+        },
+        {
+          "en": "How do you say this in Chinese?",
+          "tiles": ["这个", "汉语", "怎么", "说？"],
+          "also": [["汉语", "这个", "怎么", "说？"]]
+        }
+      ],
+      "grow": [
+        { "text": "你 去 哪儿？", "translation": "Where are you going?", "note": "哪儿 stands where the place will be." },
+        { "text": "你 下午 去 哪儿？", "translation": "Where are you going in the afternoon?", "note": "The time goes before the verb." },
+        { "text": "你 明天 下午 去 哪儿？", "translation": "Where are you going tomorrow afternoon?", "note": "The day is bigger, so it comes before 下午." },
+        { "text": "你 明天 下午 去 哪儿？为什么 不 上班？", "translation": "Where are you going tomorrow afternoon? Why aren't you working?", "note": "In the second question you can leave out 你." }
+      ],
+      "mistakes": [
+        { "en": "When do you get up?", "wrong": "你 什么 时候 起床 吗？", "right": "你 什么 时候 起床？", "why": "什么时候 already makes the question. 吗 is only for yes or no." },
+        { "en": "Why aren't you going?", "wrong": "你 不 去 为什么？", "right": "你 为什么 不 去？", "why": "为什么 can't be put at the end like this. It stands before 不 and the verb." }
+      ],
+      "dialogue": {
+        "scene": "Xiaoyu is still in bed. Mum opens the door.",
+        "lines": [
+          { "who": "Mum", "text": "小雨，你 为什么 不 起床？", "translation": "Xiaoyu, why aren't you getting up?" },
+          { "who": "Xiaoyu", "text": "今天 星期天！", "translation": "It's Sunday!" },
+          { "who": "Mum", "text": "对，现在 是 中午！", "translation": "Yes, and it's noon!" },
+          { "who": "Xiaoyu", "text": "中午？我们 中午 吃 什么？", "translation": "Noon? What are we having for lunch?" },
+          { "who": "Mum", "text": "吃 饺子。", "translation": "Dumplings." },
+          { "who": "Xiaoyu", "text": "什么 时候 吃？", "translation": "When do we eat?" },
+          { "who": "Mum", "text": "现在！", "translation": "Now!" },
+          { "who": "Xiaoyu", "text": "好，我 起床！", "translation": "OK, I'm getting up!" }
+        ],
+        "check": {
+          "q": "Why does Xiaoyu get up in the end?",
+          "options": ["School starts in the afternoon", "There are dumplings", "It isn't Sunday"],
+          "answer": 1,
+          "why": "Mum says 吃饺子 and 现在. That works better than any alarm clock."
+        }
+      },
+      "story": {
+        "title": "David at the cinema",
+        "lines": [
+          { "text": "大卫 在 医院 上班，他 是 医生。", "translation": "David works at a hospital, he is a doctor." },
+          { "text": "他 早上 五 点 起床，六 点 上班。", "translation": "He gets up at five in the morning and starts work at six." },
+          { "text": "上午 他 很 忙，中午 也 很 忙。", "translation": "In the morning he is busy, and at noon he is busy too." },
+          { "text": "他 下午 六 点 下班。", "translation": "He finishes work at six in the afternoon." },
+          { "text": "“大卫，你 晚上 去 不 去 看 电影？”", "translation": "\"David, are you coming to see a film tonight?\"" },
+          { "text": "“去！我们 什么 时候 去？”", "translation": "\"Yes! When are we going?\"" },
+          { "text": "“八 点。”", "translation": "\"At eight.\"" },
+          { "text": "电影 很 好，安娜 很 喜欢。", "translation": "The film is good, and Anna really likes it." },
+          { "text": "“大卫，你 喜欢 吗？大卫？你 为什么 不 说话？”", "translation": "\"David, do you like it? David? Why aren't you saying anything?\"" }
+        ],
+        "check": {
+          "q": "Why does David probably say nothing?",
+          "options": ["David doesn't like the film", "David is still at work", "David has fallen asleep"],
+          "answer": 2,
+          "why": "David got up at five and worked for twelve hours. It is no wonder that the cinema makes him sleepy."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend isn't eating anything. You want to know the reason. What do you ask?",
+          "options": ["你为什么不吃？", "你什么时候吃？", "你怎么吃？", "你吃什么？"],
+          "answer": 0,
+          "why": "为什么 asks for the reason. The others ask when, how and what."
+        },
+        { "q": "Which question is correct?", "options": ["你为什么去吗？", "你下班什么时候？", "什么你吃？", "你在哪儿上班？"], "answer": 3, "why": "The question word stands where the answer goes, and there is no 吗: 你在哪儿上班？" }
+      ],
+      "culture": "The hour after lunch belongs to the nap. In many Chinese offices and schools the lights go out, and people sleep with their head on the desk or on a folding bed. If you call somebody at one o'clock, you may wake them up."
+    }
+  ]
+}

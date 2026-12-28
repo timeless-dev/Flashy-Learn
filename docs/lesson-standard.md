@@ -1,6 +1,6 @@
 # The lesson standard
 
-How a full course is built, so that every language teaches the same way. Korean and Japanese have one. `npm run content:check` enforces the
+How a full course is built, so that every language teaches the same way. Korean, Japanese and Chinese have one. `npm run content:check` enforces the
 numbers on this page (`scripts/lessons-lib.mjs`).
 
 ## The idea
@@ -55,6 +55,21 @@ Japanese has kanji and no spaces, so its lessons write both down. In every field
 
 The script comes in three steps: hiragana in units 1 and 2, katakana in unit 4, the idea of kanji in lesson 5.2. The words of the kana lessons
 are shown in kana. A kanji lesson has no `sounds`, because one kanji has several readings.
+
+## Chinese
+
+Chinese has no spaces, and its characters don't say how they are read. In every field the learner reads as Chinese (the same fields as in Japanese):
+
+- Words stand apart, little words too: `我 不 是 学生 吗？` The site leaves the spaces out on screen and makes the pinyin from the words.
+- `npm run readings` writes `content/zh/pinyin.json`, the pinyin of every word used. It comes from the cards, and `npm run readings -- --words` lists the
+  words that are on no card, to be checked by eye. Names and exceptions are in `scripts/chinese-lib.mjs`.
+- 不 and 一 change their tone by themselves, and 个, 里 and 上 get light after a number or noun. A character with another reading than usual gets it in braces: `{长|zhǎng}`, `{得|děi}`.
+- Numbers are written in characters.
+- All other fields are English texts with normal Chinese in them. `npm run readings` adds the pronunciation there.
+
+Units 1 and 2 teach pinyin, the tones and the first characters, lesson 5.1 how characters are built. A voice can't read pinyin, so letters and spelled words have
+`say`, a word in characters, and `sounds` look like `{妈|mā}`: the pinyin is shown and the character is said. A word in a pinyin lesson only uses first sounds
+and endings taught so far.
 
 ## Rules for writing
 

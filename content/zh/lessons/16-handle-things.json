@@ -1,0 +1,529 @@
+{
+  "slug": "handle-things",
+  "title": "Handle things",
+  "goal": "Say what you do with things and what happens to them.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "put-it-there",
+      "title": "Put it on the table: 把",
+      "goal": "Say where you put a thing, where you take it or who gets it.",
+      "description": "Learn the Chinese word 把. It moves a thing in front of the verb, so you can say where you put it, where you move it or who gets it. With many examples.",
+      "intro": "Put the book on the table. Move the chair outside. Give me back my card. You take a thing, do something with it, and it ends up in a new place. For exactly this Chinese has a word of its own, 把. It is famous for being hard, but the idea is simple.",
+      "sentence": {
+        "text": "请 把 书 放 在 桌子 上。",
+        "translation": "Please put the book on the table.",
+        "parts": [
+          { "t": "请", "means": "please" },
+          { "t": "把", "means": "takes the thing", "note": "It has no English translation. It announces the thing you will do something with.", "grammar": true },
+          { "t": "书", "means": "the book", "note": "It stands before the verb, not after it.", "grammar": true },
+          { "t": "放", "means": "to put" },
+          { "t": "在", "means": "at, on", "note": "It follows the verb and leads to the new place.", "grammar": true },
+          { "t": "桌子 上。", "means": "on the table", "note": "上 stands after the noun, as you know it." }
+        ]
+      },
+      "words": ["ba-506", "fang", "zhuozi", "di-589", "wuzi", "hua-359", "laji", "xinyongka"],
+      "grammar": {
+        "title": "把 + thing + verb + where it ends up",
+        "body": [
+          "Normally the thing comes after the verb: 我看书. But when you say where a thing ends up, the place follows the verb. So 把 brings the thing forward: 把书放在桌子上, word for word \"take book put on table\".",
+          "Three little words lead to the goal. 在 tells where the thing stays, 到 tells where it is moved to, and 给 tells who gets it. They stand right after the verb.",
+          "With 把 you talk about a thing both of you know: the book, my card, this picture. Something new stays behind the verb without 把: 我送给奶奶一个礼物.",
+          "Words such as 想, 能 and 可以 and times such as 明天 stand before 把: 我想把画送给你."
+        ],
+        "pattern": "person + 把 + thing + verb + 在 / 到 / 给 + place or person",
+        "table": {
+          "head": ["The thing", "The verb", "The goal"],
+          "rows": [["把 书", "放 在", "桌子 上"], ["把 名字", "写 在", "本子 上"], ["把 椅子", "搬 到", "外面"], ["把 信用卡", "{还|huán} 给", "我"]]
+        },
+        "examples": [
+          { "text": "他 把 书包 放 在 {地|dì} 上 了。", "translation": "He put his bag on the floor." },
+          { "text": "请 把 垃圾 拿 到 外面 去。", "translation": "Please take the rubbish outside." },
+          { "text": "我 想 把 这 张 画 送 给 你。", "translation": "I'd like to give you this picture." }
+        ],
+        "tip": "Think of a hand: 把 grabs the thing, the verb moves it, and the end says where it lands.",
+        "check": { "q": "How do you say \"Please put the cup on the table\"?", "options": ["请放杯子在桌子上。", "请把放杯子在桌子上。", "请把杯子放在桌子上。"], "answer": 2, "why": "First 把 and the thing, then the verb with 在 and the place." }
+      },
+      "fill": [
+        { "text": "请 __ 词典 {还|huán} 给 我。", "translation": "Please give me back the dictionary.", "options": ["把", "在", "到"], "answer": 0, "why": "The dictionary stands before the verb, so it needs 把 in front of it." },
+        { "text": "他 把 椅子 搬 __ 外面 去 了。", "translation": "He moved the chair outside.", "options": ["给", "到", "把"], "answer": 1, "why": "到 shows where the thing is moved to. 给 would need a person." },
+        { "text": "她 把 这 张 画 送 __ 老师 了。", "translation": "She gave this picture to the teacher.", "options": ["在", "把", "给"], "answer": 2, "why": "The teacher gets the picture. A person who gets something follows 给." }
+      ],
+      "build": [
+        { "en": "Please put the book on the table.", "tiles": ["请", "把", "书", "放 在", "桌子 上。"] },
+        { "en": "I put the key in the bag.", "tiles": ["我", "把", "钥匙", "放 在", "书包 里", "了。"] },
+        { "en": "He gave the picture to Grandma.", "tiles": ["他", "把", "画", "送 给", "奶奶", "了。"] }
+      ],
+      "grow": [
+        { "text": "把 书 放 在 桌子 上。", "translation": "Put the book on the table.", "note": "把, thing, verb, place. It sounds like an order." },
+        { "text": "请 把 书 放 在 桌子 上。", "translation": "Please put the book on the table.", "note": "请 makes it friendly and stands at the very start." },
+        { "text": "请 把 你 的 书 放 在 桌子 上。", "translation": "Please put your book on the table.", "note": "The thing can be longer. All of it stands between 把 and the verb." },
+        { "text": "请 把 你 的 书 放 在 屋子 里 的 桌子 上。", "translation": "Please put your book on the table in the room.", "note": "The place can be longer too. The bigger place comes first." }
+      ],
+      "mistakes": [
+        {
+          "en": "I put my phone on the table.",
+          "wrong": "我 放 手机 在 桌子 上 了。",
+          "right": "我 把 手机 放 在 桌子 上 了。",
+          "why": "In English the thing follows \"put\". In Chinese the place follows 放, so 把 has to bring the thing forward."
+        },
+        { "en": "I bought a book.", "wrong": "我 把 一 本 书 买 了。", "right": "我 买 了 一 本 书。", "why": "把 is for a thing you both know. Something new, \"a book\", simply follows the verb." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming has just moved house, and Anna is helping.",
+        "lines": [
+          { "who": "Anna", "text": "这 张 桌子 放 在 哪儿？", "translation": "Where does this table go?" },
+          { "who": "Li Ming", "text": "请 把 桌子 放 在 沙发 旁边。", "translation": "Please put the table next to the sofa." },
+          { "who": "Anna", "text": "这 张 画 呢？", "translation": "And this picture?" },
+          { "who": "Li Ming", "text": "把 画 放 在 沙发 后面 吧。", "translation": "Put the picture behind the sofa." },
+          { "who": "Anna", "text": "后面？那 就 没有 人 看得见 了！", "translation": "Behind it? Nobody can see it there!" },
+          { "who": "Li Ming", "text": "对，因为 那 是 我 自己 画 的。", "translation": "Right, because I painted it myself." },
+          { "who": "Anna", "text": "可是 我 很 喜欢！你 把 画 送 给 我 吧！", "translation": "But I like it a lot! Give me the picture!" }
+        ],
+        "check": {
+          "q": "Why does Li Ming want the picture behind the sofa?",
+          "options": ["There is no room on the table.", "Nobody is supposed to see it.", "It is a present for Anna."],
+          "answer": 1,
+          "why": "Li Ming painted it and seems to be shy about it. That nobody can see it there is the plan."
+        }
+      },
+      "test": [
+        {
+          "q": "妈妈把蛋糕放在冰箱里了。 What did Mum do?",
+          "options": ["She put the cake in the fridge.", "She took the cake out of the fridge.", "She gave the cake to somebody."],
+          "answer": 0,
+          "why": "The verb is 放, and after 在 comes where the cake is now: 冰箱里."
+        },
+        { "q": "Which sentence is correct?", "options": ["我把想这本书送给你。", "我想送给把这本书你。", "我想把这本书送给你。"], "answer": 2, "why": "想 stands before 把. Then come the thing, the verb with 给, and the person." }
+      ],
+      "culture": "If you want to throw something away in Shanghai, you have to think first. Since 2019 households there have had to sort their 垃圾 into four kinds, and many other cities have followed. For a while \"What kind of rubbish are you?\" was a popular joke."
+    },
+    {
+      "slug": "get-rid-of-it",
+      "title": "Fix it, clean it: 把 with a result",
+      "goal": "Say what you do to a thing and what comes of it.",
+      "description": "Use 把 in Chinese with a result: fix the bike, close the door, wash clothes clean. Learn why the verb never stands alone and where 没 and 别 belong.",
+      "intro": "With 把 you can do more than move things around. You can also change them: repair the bike, close the door, finish the milk. One rule matters here. The verb must not stand alone at the end, because 把 promises a result, and everybody waits for it.",
+      "sentence": {
+        "text": "我 把 自行车 修 好 了。",
+        "translation": "I've fixed the bike.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "把", "means": "takes the thing", "note": "It brings the bike in front of the verb.", "grammar": true },
+          { "t": "自行车", "means": "the bike" },
+          { "t": "修", "means": "to repair", "note": "What I do to it." },
+          { "t": "好", "means": "finished, good", "note": "The result: now the bike is fine.", "grammar": true },
+          { "t": "了。", "means": "done", "note": "The change has happened.", "grammar": true }
+        ]
+      },
+      "words": ["guan", "xiu", "dakai", "sao", "jiejue", "huan", "zang", "pingzi"],
+      "grammar": {
+        "title": "把 + thing + verb + result",
+        "body": [
+          "After 把 something happens to the thing, and you have to say what comes of it. Add a result to the verb: 修好, 洗干净, 吃完. For \"to close\" people say 关上. 打开 has its result built in.",
+          "If there is no special result, 了 is enough: 把牛奶喝了, \"drink up the milk\". A quick job can take 一下: 把地扫一下. But 请把门关 with nothing after 关 is wrong.",
+          "没, 别 and 不 stand before 把, not before the verb: 我没把作业做完. 别把钥匙丢了！",
+          "把 only works with verbs that do something to a thing. 喜欢, 知道 and 看见 change nothing, so they never go with 把."
+        ],
+        "pattern": "(没 / 别) 把 + thing + verb + result / 了 / 一下",
+        "table": {
+          "head": ["What follows the verb", "Example", "Meaning"],
+          "rows": [
+            ["好", "把 电脑 修 好", "fix the computer"],
+            ["干净", "把 衣服 洗 干净", "wash the clothes clean"],
+            ["上", "把 门 关 上", "close the door"],
+            ["了", "把 牛奶 喝 了", "drink up the milk"],
+            ["一下", "把 {地|dì} 扫 一下", "give the floor a sweep"]
+          ]
+        },
+        "examples": [
+          { "text": "请 把 门 关 上。", "translation": "Please close the door." },
+          { "text": "妈妈 把 脏 衣服 洗 干净 了。", "translation": "Mum washed the dirty clothes clean." },
+          { "text": "别 把 瓶子 打开，那 不 是 我们 的。", "translation": "Don't open the bottle, it isn't ours." }
+        ],
+        "tip": "把 is a promise of news. If nothing follows the verb, the listener asks: \"And then?\"",
+        "check": { "q": "How do you say \"I haven't finished my homework\"?", "options": ["我把作业没做完。", "我没把作业做完。", "我把作业做没完。"], "answer": 1, "why": "没 stands before 把. The result 完 follows the verb." }
+      },
+      "fill": [
+        { "text": "我 把 问题 解决 __ 。", "translation": "I've solved the problem.", "options": ["过", "在", "了"], "answer": 2, "why": "The verb can't stand alone after 把. 了 shows that the change is done." },
+        { "text": "__ 把 钥匙 丢 了！", "translation": "Don't lose the key!", "options": ["别", "不", "没"], "answer": 0, "why": "别 tells somebody not to do something, and it stands before 把." },
+        { "text": "妈妈 把 裙子 洗 __ 了。", "translation": "Mum washed the skirt clean.", "options": ["很 干净", "干净", "在 干净"], "answer": 1, "why": "The result follows the verb directly, without 很." }
+      ],
+      "build": [
+        { "en": "Please open the door.", "tiles": ["请", "把", "门", "打开。"] },
+        { "en": "I haven't fixed the computer yet.", "tiles": ["我", "还", "没", "把", "电脑", "修 好。"] },
+        { "en": "Don't eat up the cake!", "tiles": ["别", "把", "蛋糕", "吃 完", "了！"] }
+      ],
+      "grow": [
+        { "text": "我 修 自行车。", "translation": "I repair bikes.", "note": "This only tells what I do. We don't know if it works." },
+        { "text": "我 把 自行车 修 好 了。", "translation": "I've fixed the bike.", "note": "把 and a result: a certain bike, and now it is fine." },
+        { "text": "我 昨天 把 自行车 修 好 了。", "translation": "I fixed the bike yesterday.", "note": "The time stands before 把." },
+        { "text": "我 昨天 把 妹妹 的 自行车 修 好 了。", "translation": "I fixed my little sister's bike yesterday.", "note": "The whole thing, with its owner, stands between 把 and the verb." }
+      ],
+      "mistakes": [
+        { "en": "Please close the door.", "wrong": "请 把 门 关。", "right": "请 把 门 关 上。", "why": "After 把 the verb needs company: a result such as 上, or 了, or 一下." },
+        { "en": "I didn't finish washing the clothes.", "wrong": "我 把 衣服 没 洗 完。", "right": "我 没 把 衣服 洗 完。", "why": "没 stands before 把. Between the thing and the verb it would come too late." }
+      ],
+      "dialogue": {
+        "scene": "Wang Fang finds David on the kitchen floor in front of the fridge.",
+        "lines": [
+          { "who": "Wang Fang", "text": "大卫，你 在 做 什么？", "translation": "David, what are you doing?" },
+          { "who": "David", "text": "我 想 把 冰箱 修 好。", "translation": "I want to fix the fridge." },
+          { "who": "Wang Fang", "text": "你 会 修 冰箱 吗？", "translation": "Do you know how to fix a fridge?" },
+          { "who": "David", "text": "会！我 已经 把 冰箱 打开 了。", "translation": "I do! I've already opened it." },
+          { "who": "Wang Fang", "text": "冰箱 有 什么 问题？", "translation": "What's the problem with it?" },
+          { "who": "David", "text": "里面 没有 牛奶 了。", "translation": "There's no milk left in it." },
+          { "who": "Wang Fang", "text": "那 你 去 一下 超市，就 能 把 问题 解决 了！", "translation": "Then go to the supermarket and the problem is solved!" }
+        ],
+        "check": { "q": "What is wrong with the fridge?", "options": ["David can't open it.", "It isn't cold enough.", "It is just out of milk."], "answer": 2, "why": "David says 里面没有牛奶了. There is nothing to repair." }
+      },
+      "test": [
+        {
+          "q": "Somebody says to you: 请把灯关了。 What do you do?",
+          "options": ["Turn the light on", "Turn the light off", "Change the light"],
+          "answer": 1,
+          "why": "关 is \"to close\" or \"to turn off\", and the thing is 灯, the light."
+        },
+        {
+          "q": "Why can't you say 我把汉语喜欢？",
+          "options": ["喜欢 does nothing to the thing.", "汉语 has to stand before 我.", "把 only works in questions."],
+          "answer": 0,
+          "why": "把 needs a verb that changes or moves something. Liking a thing leaves it as it is: 我喜欢汉语."
+        }
+      ],
+      "culture": "On the first day of the Chinese New Year many families don't sweep the floor. The good luck has only just come in, and nobody wants to sweep it out again. So the big clean-up happens in the days before."
+    },
+    {
+      "slug": "it-was-stolen",
+      "title": "My bike was stolen: 被",
+      "goal": "Say what happened to somebody or something, and who did it.",
+      "description": "Say what was done to someone in Chinese with 被: stolen, cheated, praised. Learn the word order, when to name the doer and when 被 isn't needed at all.",
+      "intro": "My bike was stolen. The cake was eaten by my brother. Sometimes the thing that suffers matters more than the person who did it. Then it goes to the front, and 被 marks who did it. Often you don't even know who it was.",
+      "sentence": {
+        "text": "我 的 自行车 被 人 偷 了。",
+        "translation": "My bike was stolen.",
+        "parts": [
+          { "t": "我 的", "means": "my" },
+          { "t": "自行车", "means": "bike", "note": "The thing it happened to comes first." },
+          { "t": "被", "means": "by", "note": "It marks who did it.", "grammar": true },
+          { "t": "人", "means": "somebody", "note": "If you don't know who, say 人 or nothing at all.", "grammar": true },
+          { "t": "偷", "means": "to steal" },
+          { "t": "了。", "means": "done", "note": "As with 把, the verb can't stand alone.", "grammar": true }
+        ]
+      },
+      "words": ["bei-519", "tou-4916", "piping", "po", "biaoyang", "jingcha", "pian-2829", "zhuang-3564"],
+      "grammar": {
+        "title": "thing + 被 (+ who) + verb + result",
+        "body": [
+          "被 turns the view around. 弟弟把蛋糕吃完了 is about what my brother did. 蛋糕被弟弟吃完了 is about what happened to the cake. After the verb you need a result or at least 了.",
+          "You may leave out the doer: 我的手机被偷了. In everyday speech you also hear 让 or 叫 in place of 被, but then you have to name somebody: 蛋糕让弟弟吃完了.",
+          "没 stands before 被, and then the verb can stand without 了: 我没被骗, \"I wasn't cheated\".",
+          "被 often brings bad news, though praise works too: 被表扬. English uses this form far more than Chinese. If nobody suffers and the doer doesn't matter, leave 被 out: 饭做好了, \"the food is ready\"."
+        ],
+        "pattern": "thing or person + 被 (+ who) + verb + result / 了",
+        "table": {
+          "head": ["What or who", "被 + who", "What happened"],
+          "rows": [["我 的 钱", "被 人", "偷 了"], ["蛋糕", "被 弟弟", "吃 完 了"], ["那个 杯子", "被 猫", "打 破 了"], ["小雨", "被 老师", "表扬 了"], ["我", "没 被 经理", "批评"]]
+        },
+        "examples": [
+          { "text": "那个 瓶子 被 猫 打 破 了。", "translation": "That bottle was broken by the cat." },
+          { "text": "妹妹 今天 被 老师 表扬 了。", "translation": "My little sister was praised by the teacher today." },
+          { "text": "他 的 车 被 出租车 撞 了。", "translation": "His car was hit by a taxi." }
+        ],
+        "tip": "With 把 the doer comes first. With 被 the one it happens to comes first.",
+        "check": { "q": "How do you say \"My cup was broken by the dog\"?", "options": ["狗被我的杯子打破了。", "我的杯子打破了被狗。", "我的杯子被狗打破了。"], "answer": 2, "why": "The cup comes first, then 被 with the doer, then the verb with its result." }
+      },
+      "fill": [
+        { "text": "我 的 手机 __ 偷 了。", "translation": "My phone was stolen.", "options": ["把", "被", "让"], "answer": 1, "why": "The phone didn't steal, it was stolen. 让 can do this job only if you name the doer." },
+        {
+          "text": "他 开车 太 快， __ 警察 批评 了。",
+          "translation": "He drove too fast and was told off by the police.",
+          "options": ["被", "向", "对"],
+          "answer": 0,
+          "why": "The police are the ones who do it, and he is the one it happens to. So 被 stands before the police."
+        },
+        { "text": "放心，我 __ 被 骗。", "translation": "Don't worry, I wasn't cheated.", "options": ["不", "别", "没"], "answer": 2, "why": "It didn't happen, so 没, and it stands before 被." }
+      ],
+      "build": [
+        { "en": "My bike was stolen.", "tiles": ["我 的", "自行车", "被", "人", "偷 了。"] },
+        { "en": "The milk was drunk up by the cat.", "tiles": ["牛奶", "被", "猫", "喝 完", "了。"] },
+        {
+          "en": "My little sister was praised by the teacher today.",
+          "tiles": ["妹妹", "今天", "被", "老师", "表扬", "了。"],
+          "also": [["今天", "妹妹", "被", "老师", "表扬", "了。"]]
+        }
+      ],
+      "grow": [
+        { "text": "钱 被 偷 了。", "translation": "The money was stolen.", "note": "Thing, 被, verb, 了. Nobody is named." },
+        { "text": "我 的 钱 被 人 偷 了。", "translation": "My money was stolen.", "note": "人 stands for somebody you don't know." },
+        { "text": "我 的 钱 昨天 被 人 偷 了。", "translation": "My money was stolen yesterday.", "note": "The time stands before 被." },
+        { "text": "我 的 钱 昨天 在 火车 上 被 人 偷 了。", "translation": "My money was stolen on the train yesterday.", "note": "Time first, then the place, and both before 被." }
+      ],
+      "mistakes": [
+        { "en": "My car was hit.", "wrong": "我 的 车 被 撞。", "right": "我 的 车 被 撞 了。", "why": "After 被 the verb needs a result or 了, just as it does after 把." },
+        { "en": "Dinner is ready.", "wrong": "晚饭 被 做 好 了。", "right": "晚饭 做 好 了。", "why": "Nobody suffers and nobody asks who cooked. Then Chinese leaves 被 out." }
+      ],
+      "dialogue": {
+        "scene": "Tom runs into a police station.",
+        "lines": [
+          { "who": "Tom", "text": "您 好！我 的 自行车 被 人 偷 了！", "translation": "Hello! My bike has been stolen!" },
+          { "who": "Police officer", "text": "别 着急。你 昨天 骑 车 去 哪儿 了？", "translation": "Take it easy. Where did you ride it yesterday?" },
+          { "who": "Tom", "text": "我 骑 车 去 了 超市。", "translation": "I rode it to the supermarket." },
+          { "who": "Police officer", "text": "你 是 怎么 回家 的？", "translation": "How did you get home?" },
+          { "who": "Tom", "text": "我 买 了 很 多 东西，是 坐 出租车 回家 的。", "translation": "I bought a lot of things, so I took a taxi home." },
+          { "who": "Police officer", "text": "那 你 的 自行车 没 被 偷，还 在 超市 门口 呢！", "translation": "Then your bike hasn't been stolen, it's still in front of the supermarket!" },
+          { "who": "Tom", "text": "对不起！请 别 告诉 我 朋友。", "translation": "Sorry! Please don't tell my friends." }
+        ],
+        "check": {
+          "q": "What happened to Tom's bike?",
+          "options": ["A taxi crashed into it.", "Tom left it at the supermarket.", "Somebody at the supermarket stole it."],
+          "answer": 1,
+          "why": "Tom went there by bike and came home by taxi. The officer says 没被偷."
+        }
+      },
+      "test": [
+        {
+          "q": "小美被骗了。 What happened?",
+          "options": ["Xiaomei was cheated.", "Xiaomei cheated somebody.", "Xiaomei didn't let anybody cheat her."],
+          "answer": 0,
+          "why": "The person before 被 is the one it happens to. Who did it isn't said."
+        },
+        {
+          "q": "The cake comes out of the oven. How do you say that it's ready?",
+          "options": ["蛋糕被做好了。", "蛋糕把做好了。", "蛋糕做好了。"],
+          "answer": 2,
+          "why": "For normal things that nobody suffers from you don't need 被, even if English says \"is made\"."
+        }
+      ],
+      "culture": "The three emergency numbers in China are short and good to know: 110 for the police, 119 for a fire and 120 for an ambulance. On the phone the digit 1 is read yāo, so the police number sounds like \"yāo yāo líng\"."
+    },
+    {
+      "slug": "the-door-is-open",
+      "title": "The door is open: 着",
+      "goal": "Describe how things are: open, hanging on the wall, worn by somebody.",
+      "description": "Describe a scene in Chinese with 着: the window is open, a picture hangs on the wall, someone wears glasses. Learn how 着 differs from 正在, with audio.",
+      "intro": "Look around the room. The window is open, a picture hangs on the wall, and somebody is wearing a hat. Nothing is happening, things simply are that way. For this calm picture of the world Chinese puts one small word after the verb: 着.",
+      "sentence": {
+        "text": "墙 上 挂 着 一 张 画。",
+        "translation": "There's a picture hanging on the wall.",
+        "parts": [
+          { "t": "墙 上", "means": "on the wall", "note": "The place comes first, without 在." },
+          { "t": "挂", "means": "to hang", "note": "How the thing is there." },
+          { "t": "着", "means": "stays that way", "note": "Somebody hung it up, and it is still hanging.", "grammar": true },
+          { "t": "一 张", "means": "a", "note": "张 counts flat things." },
+          { "t": "画。", "means": "picture", "note": "The new thing comes last." }
+        ]
+      },
+      "words": ["zhe-490", "gua-1268", "dai-1133", "chuanghu", "yanjing-1849", "qiang-2873", "tang-1721", "maozi"],
+      "grammar": {
+        "title": "verb + 着: it stays that way",
+        "body": [
+          "着 follows the verb and says that a state goes on: 门开着, \"the door is open\". 她戴着眼镜, \"she's wearing glasses\". Somebody opened the door or put on the glasses at some point, and it has stayed that way.",
+          "To describe a place, start with it: place + verb + 着 + thing. It works like 有, but it also tells you how the thing is there: 桌子上放着一本书.",
+          "正在 is different. It shows an action that is happening right now. 他正在穿衬衫 means that he is putting on a shirt. 他穿着衬衫 means that he has one on.",
+          "着 can also show how you do something else: 躺着看书, \"to read lying down\". For \"not\" use 没: 窗户没开着."
+        ],
+        "pattern": "thing + verb + 着 · place + verb + 着 + thing",
+        "table": {
+          "head": ["It is happening now", "It stays that way"],
+          "rows": [["她 正在 开 门。", "门 开 着。"], ["他 正在 穿 鞋。", "他 穿 着 新 鞋。"], ["她 正在 挂 地图。", "墙 上 挂 着 地图。"], ["他 正在 关 窗户。", "窗户 关 着。"]]
+        },
+        "examples": [
+          { "text": "窗户 开 着，有点儿 冷。", "translation": "The window is open, it's a bit cold." },
+          { "text": "李 老师 戴 着 黑色 的 帽子。", "translation": "Teacher Li is wearing a black hat." },
+          { "text": "爷爷 喜欢 躺 着 看 电视。", "translation": "Grandpa likes to watch TV lying down." }
+        ],
+        "tip": "正在 is a film, 着 is a photo.",
+        "check": {
+          "q": "Anna put on a pair of glasses this morning and still has them on. What do you say?",
+          "options": ["安娜正在戴眼镜。", "安娜戴着眼镜。", "安娜戴眼镜着。"],
+          "answer": 1,
+          "why": "着 follows the verb directly and shows the state. 正在戴 would mean that Anna is just putting them on."
+        }
+      },
+      "fill": [
+        { "text": "门 开 __ ，请 进！", "translation": "The door is open, come in!", "options": ["着", "过", "得"], "answer": 0, "why": "The door stays open, that is a state: verb + 着." },
+        {
+          "text": "桌子 上 放 __ 一 本 词典。",
+          "translation": "There's a dictionary lying on the table.",
+          "options": ["得", "在", "着"],
+          "answer": 2,
+          "why": "Place + verb + 着 + thing describes what is there. 在 would need a place after it."
+        },
+        {
+          "text": "弟弟 __ 洗澡，不 能 接 电话。",
+          "translation": "My little brother is having a shower and can't come to the phone.",
+          "options": ["着", "正在", "已经"],
+          "answer": 1,
+          "why": "He is in the middle of an action, so you need 正在. 着 would have to follow a verb."
+        }
+      ],
+      "build": [
+        { "en": "There's a map hanging on the wall.", "tiles": ["墙 上", "挂 着", "一 张", "地图。"] },
+        {
+          "en": "That person wearing a hat is my uncle.",
+          "tiles": ["那个", "戴 着", "帽子 的", "人", "是", "我", "叔叔。"],
+          "also": [["戴 着", "帽子 的", "那个", "人", "是", "我", "叔叔。"]]
+        },
+        { "en": "Is the window open?", "tiles": ["窗户", "开", "着", "吗？"] }
+      ],
+      "grow": [
+        { "text": "墙 上 挂 着 画。", "translation": "There are pictures hanging on the wall.", "note": "Place, verb, 着, thing." },
+        { "text": "墙 上 挂 着 一 张 画。", "translation": "There's a picture hanging on the wall.", "note": "A number and a measure word stand before the thing." },
+        { "text": "墙 上 挂 着 一 张 漂亮 的 画。", "translation": "There's a beautiful picture hanging on the wall.", "note": "What the thing is like stands before it, with 的." },
+        { "text": "我 房间 的 墙 上 挂 着 一 张 漂亮 的 画。", "translation": "There's a beautiful picture hanging on the wall of my room.", "note": "The bigger place comes first: my room, then its wall." }
+      ],
+      "mistakes": [
+        { "en": "She is wearing glasses today.", "wrong": "她 今天 正在 戴 眼镜。", "right": "她 今天 戴 着 眼镜。", "why": "English says \"is wearing\", but nothing is happening. Having something on is a state, so use 着." },
+        {
+          "en": "There's a book lying on the table.",
+          "wrong": "一 本 书 放 着 在 桌子 上。",
+          "right": "桌子 上 放 着 一 本 书。",
+          "why": "English starts with the book. Chinese starts with the place, without 在, then says how the thing is there, and names the thing last."
+        }
+      ],
+      "dialogue": {
+        "scene": "Grandpa is walking through the flat and looking under every cushion.",
+        "lines": [
+          { "who": "Grandpa", "text": "小雨，你 看见 我 的 眼镜 了 吗？", "translation": "Xiaoyu, have you seen my glasses?" },
+          { "who": "Xiaoyu", "text": "没有。桌子 上 有 吗？", "translation": "No. Are they on the table?" },
+          { "who": "Grandpa", "text": "没有，桌子 上 只 放 着 我 的 帽子。", "translation": "No, there's only my hat on the table." },
+          { "who": "Xiaoyu", "text": "爷爷，墙 上 挂 着 什么？", "translation": "Grandpa, what's hanging on the wall?" },
+          { "who": "Grandpa", "text": "挂 着 一 张 地图。", "translation": "A map." },
+          { "who": "Xiaoyu", "text": "上面 的 字 你 看得见 吗？", "translation": "Can you see the writing on it?" },
+          { "who": "Grandpa", "text": "看得见，看 得 很 清楚！", "translation": "I can, very clearly!" },
+          { "who": "Xiaoyu", "text": "因为 你 戴 着 眼镜 呢！", "translation": "Because you're wearing your glasses!" }
+        ],
+        "check": { "q": "Where are Grandpa's glasses?", "options": ["On the table, under his hat", "Next to the map on the wall", "On his nose"], "answer": 2, "why": "He can read the map from far away, because 他戴着眼镜." }
+      },
+      "test": [
+        {
+          "q": "What does 外面站着一个人 mean?",
+          "options": ["Somebody is standing outside.", "Somebody is just standing up.", "Somebody has gone outside."],
+          "answer": 0,
+          "why": "Place + verb + 着 + who describes what you see there: a person, standing."
+        },
+        {
+          "q": "Li Ming is at the door and is just getting into a pair of shoes. What do you say?",
+          "options": ["李明穿着鞋。", "李明正在穿鞋。", "李明穿过鞋。"],
+          "answer": 1,
+          "why": "It is happening right now, so 正在. 穿着鞋 would mean that the shoes are already on."
+        }
+      ],
+      "culture": "Around Chinese New Year you see red squares with the character 福, \"good fortune\", on many doors. Some hang upside down, and on purpose. \"Upside down\", 倒, sounds just like 到, \"to arrive\", so the good fortune has arrived."
+    },
+    {
+      "slug": "something-went-wrong",
+      "title": "What happened? 坏了, 把 or 被",
+      "goal": "Tell what went wrong, and choose between three ways of saying it.",
+      "description": "Tell what went wrong in Chinese: a broken phone, a traffic jam, a missing cake. Choose between 把, 被 and a sentence without both, and read a story.",
+      "intro": "The phone is broken, the bus is stuck, and the cake is gone. When something goes wrong, people ask 怎么了？ and you want to explain. You know 把 and 被 now. This lesson shows how to choose between them, and when you need neither.",
+      "sentence": {
+        "text": "我 的 手机 坏 了，没 收到 你 的 消息。",
+        "translation": "My phone is broken, so I didn't get your message.",
+        "parts": [
+          { "t": "我 的 手机", "means": "my phone", "note": "What you talk about comes first." },
+          { "t": "坏", "means": "broken", "note": "No 被, because nobody did it. It just happened.", "grammar": true },
+          { "t": "了，", "means": "now", "note": "It worked before, now it doesn't.", "grammar": true },
+          { "t": "没", "means": "didn't" },
+          { "t": "收到", "means": "to receive" },
+          { "t": "你 的", "means": "your" },
+          { "t": "消息。", "means": "message" }
+        ]
+      },
+      "words": ["huai", "zenme-le", "fasheng", "shiqing", "qiguai", "duche", "yingxiang", "xiaoxi"],
+      "grammar": {
+        "title": "Three ways to tell what happened",
+        "body": [
+          "If something simply broke or changed, use neither 把 nor 被: 椅子坏了, \"the chair is broken\". 坏 describes the state, and 了 shows that it is new. The same goes for 门开了 or 杯子破了.",
+          "If you talk about the person and what they did to a thing, use 把: 弟弟把椅子坐坏了. If you talk about the thing and what happened to it, use 被: 椅子被弟弟坐坏了. The facts are the same, only the start is different.",
+          "To ask, say 怎么了？ or 你怎么了？ The longer question is 发生了什么事情？ 发生 goes with events. If you are asking a person who looks sad or ill, say 你怎么了？"
+        ],
+        "pattern": "thing + 坏了 · person + 把 + thing … · thing + 被 + person …",
+        "table": {
+          "head": ["You talk about", "Example"],
+          "rows": [["just the thing", "椅子 坏 了。"], ["the person who did it", "弟弟 把 椅子 坐 坏 了。"], ["the thing it happened to", "椅子 被 弟弟 坐 坏 了。"], ["nothing yet, you ask", "发生 了 什么 事情？"]]
+        },
+        "examples": [
+          { "text": "昨天 发生 了 一 件 奇怪 的 事情。", "translation": "A strange thing happened yesterday." },
+          { "text": "路上 堵车，所以 我 来 晚 了。", "translation": "There was a traffic jam, so I'm late." },
+          { "text": "空调 坏 了，影响 我们 休息。", "translation": "The air conditioner is broken, and that disturbs our rest." }
+        ],
+        "tip": "Ask yourself who the news is about. Start with that, and the rest falls into place.",
+        "check": { "q": "Nobody touched the fridge, it just stopped working. What do you say?", "options": ["冰箱坏了。", "冰箱被坏了。", "冰箱把坏了。"], "answer": 0, "why": "It simply broke, so you need neither 把 nor 被." }
+      },
+      "fill": [
+        { "text": "你 __ ？为什么 哭 了？", "translation": "What's wrong? Why are you crying?", "options": ["怎么办", "怎么了", "怎么走"], "answer": 1, "why": "怎么了 asks what is wrong. 怎么办 asks what to do about it." },
+        {
+          "text": "老师，狗 __ 我 的 作业 吃 了！",
+          "translation": "Teacher, the dog ate my homework!",
+          "options": ["把", "被", "让"],
+          "answer": 0,
+          "why": "The dog does it, and the homework stands before the verb. That is 把. With 被 the homework would eat the dog."
+        },
+        { "text": "瓶子 __ 猫 打 破 了。", "translation": "The bottle was broken by the cat.", "options": ["把", "了", "被"], "answer": 2, "why": "The bottle comes first and the cat did it, so 被 stands before the cat." }
+      ],
+      "build": [
+        { "en": "What happened yesterday?", "tiles": ["昨天", "发生 了", "什么", "事情？"] },
+        { "en": "My little brother sat on the chair and broke it. (Start with your brother.)", "tiles": ["弟弟", "把", "椅子", "坐 坏", "了。"] },
+        {
+          "en": "There was a traffic jam, so I was late.",
+          "tiles": ["路上", "堵车，", "所以", "我", "迟到", "了。"],
+          "also": [["我", "路上", "堵车，", "所以", "迟到", "了。"]]
+        }
+      ],
+      "grow": [
+        { "text": "电脑 坏 了。", "translation": "The computer is broken.", "note": "Thing + 坏了. Nobody is to blame." },
+        { "text": "我 的 电脑 坏 了。", "translation": "My computer is broken.", "note": "The owner stands before the thing, with 的." },
+        { "text": "我 的 电脑 昨天 坏 了。", "translation": "My computer broke yesterday.", "note": "The time stands before 坏." },
+        { "text": "我 的 电脑 昨天 坏 了，影响 了 我 的 工作。", "translation": "My computer broke yesterday, and that affected my work.", "note": "影响 takes what is affected directly after it." }
+      ],
+      "mistakes": [
+        { "en": "My phone is broken.", "wrong": "我 的 手机 被 坏 了。", "right": "我 的 手机 坏 了。", "why": "坏 isn't something you do to a phone, it is how the phone is. 被 needs an action such as 偷 or 打破." },
+        { "en": "What happened yesterday?", "wrong": "什么 发生 了 昨天？", "right": "昨天 发生 了 什么 事情？", "why": "English starts with \"what\". In Chinese the time comes first, and what happened stands after 发生了." }
+      ],
+      "dialogue": {
+        "scene": "It is ten o'clock. Li Ming hurries into the office and meets the manager, Chen.",
+        "lines": [
+          { "who": "Chen", "text": "李明，你 怎么 十 点 才 来？发生 了 什么 事情？", "translation": "Li Ming, why are you only coming in at ten? What happened?" },
+          { "who": "Li Ming", "text": "对不起，经理！路上 堵车 了。", "translation": "I'm sorry! There was a traffic jam." },
+          { "who": "Chen", "text": "可是 你 天天 骑 自行车 来 上班！", "translation": "But you come to work by bike every day!" },
+          { "who": "Li Ming", "text": "我 的 自行车 坏 了，今天 我 是 走路 来 的。", "translation": "My bike is broken, I walked today." },
+          { "who": "Chen", "text": "那 堵车 跟 你 有 什么 关系？", "translation": "Then what does the traffic jam have to do with you?" },
+          { "who": "Li Ming", "text": "没有 关系，但是 我 站 在 那儿 看 了 半 个 小时。", "translation": "Nothing, but I stood there and watched it for half an hour." }
+        ],
+        "check": {
+          "q": "Why is Li Ming really late?",
+          "options": ["The bus got stuck in traffic.", "The traffic jam was fun to watch.", "Repairing the bike took too long."],
+          "answer": 1,
+          "why": "Li Ming walked, so the jam was no problem. But then: 我站在那儿看了半个小时."
+        }
+      },
+      "story": {
+        "title": "Who took the cake?",
+        "lines": [
+          { "text": "昨天 我们 家 发生 了 一 件 奇怪 的 事情。", "translation": "A strange thing happened at our place yesterday." },
+          { "text": "早上，妈妈 把 蛋糕 放 在 桌子 上，就 去 上班 了。", "translation": "In the morning Mum put the cake on the table and went to work." },
+          { "text": "中午 我 回家 的 时候，蛋糕 没有 了！", "translation": "When I came home at noon, the cake was gone!" },
+          { "text": "门 关 着，窗户 也 关 着，家 里 没有 人。", "translation": "The door was closed, the window was closed too, and nobody was at home." },
+          { "text": "蛋糕 被 谁 吃 了？", "translation": "Who had eaten the cake?" },
+          { "text": "我 给 姐姐 发 消息：“你 把 蛋糕 吃 了 吗？”", "translation": "I sent my older sister a message: \"Did you eat the cake?\"" },
+          { "text": "她 说：“没有。你 去 看看 狗 吧。”", "translation": "She said: \"No. Go and have a look at the dog.\"" },
+          { "text": "狗 在 沙发 上 躺 着，嘴 上 都 是 蛋糕。", "translation": "The dog was lying on the sofa with cake all over its mouth." },
+          { "text": "晚上，妈妈 把 新 买 的 蛋糕 放 在 了 冰箱 里。", "translation": "In the evening Mum put the cake she had just bought in the fridge." }
+        ],
+        "check": { "q": "Who ate the first cake?", "options": ["Mum", "The older sister", "The dog"], "answer": 2, "why": "The dog was lying on the sofa, and 嘴上都是蛋糕 gives it away." }
+      },
+      "test": [
+        { "q": "Your friend looks very sad. What do you ask?", "options": ["你怎么走？", "你怎么办？", "你怎么了？"], "answer": 2, "why": "怎么了 asks what is wrong. The other two ask for the way and for a solution." },
+        {
+          "q": "Which sentence tells you who broke the cup?",
+          "options": ["猫把杯子打破了。", "杯子被打破了。", "杯子破了。"],
+          "answer": 0,
+          "why": "With 把 the doer comes first. After 被 you may leave the doer out, and 杯子破了 only describes the cup."
+        }
+      ],
+      "culture": "堵车 is part of daily life in China's big cities. In Beijing most private cars have to stay at home on one working day a week. Which day it is depends on the last digit of the number plate."
+    }
+  ]
+}

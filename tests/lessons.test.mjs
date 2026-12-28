@@ -9,8 +9,9 @@ import { fileURLToPath } from "node:url";
 import { joinLetters } from "../src/lib/hangul.ts";
 import { fillExercise, mistakeExercise, soundRound } from "../src/lib/lessons/exercises.ts";
 import { added, wordGroups } from "../src/lib/lessons/parts.ts";
-import { japaneseProblems, japaneseTexts, lessonProblems, readLessons, readUnits, unitProblems } from "../scripts/lessons-lib.mjs";
-import { plainText, romajiOf, rubyParts } from "../src/lib/ruby.ts";
+import { chineseProblems, chineseTexts, japaneseProblems, japaneseTexts, lessonProblems, readLessons, readUnits, unitProblems } from "../scripts/lessons-lib.mjs";
+import { markPinyin, markTiles } from "../src/lib/chinese.ts";
+import { pinyinOf, plainText, romajiOf, rubyParts } from "../src/lib/ruby.ts";
 
 const read = (lang, file) => JSON.parse(readFileSync(new URL(`../content/${lang}/${file}.json`, import.meta.url), "utf8"));
 const LANGS = ["ko", "ja", "zh", "es", "de"];
@@ -23,7 +24,8 @@ const data = Object.fromEntries(
 
 const unitsOf = (lang) => readUnits(fileURLToPath(new URL(`../content/${lang}`, import.meta.url)));
 const UNITS = unitsOf("ko");
-const COURSES = { ko: "korean", ja: "japanese" };
+const PINYIN = read("zh", "pinyin");
+const COURSES = { ko: "korean", ja: "japanese", zh: "chinese" };
 
 test("a full course has 100 lessons in 20 units, in the order the site imports them", () => {
   for (const [lang, file] of Object.entries(COURSES)) {
@@ -58,6 +60,45 @@ test("Japanese in lessons carries its reading: kana above the kanji, romaji from
   assert.match(japaneseProblems("私 は {学生|がくせい} です。").join(), /no reading for 私/);
   assert.match(japaneseProblems("{私|わたし}は {学生|がくせい} です。").join(), /needs a space/);
   for (const l of data.ja.lessons) for (const t of japaneseTexts(l)) assert.ok(!/[{}|]/.test(plainText(t)) && !/[{}|\u3041-\u9fff]/.test(romajiOf(t)), `${l.slug}: ${t}`);
+});
+
+test("the ten lessons Chinese started with are still there, and so are their checkpoints", () => {
+  const slugs = data.zh.lessons.map((l) => l.slug);
+  for (const s of ["say-hello", "introduce-yourself", "who-you-are", "yes-no-questions", "numbers-and-prices", "my-family", "order-food", "where-is-it", "time-and-days", "likes-and-descriptions"]) assert.ok(slugs.includes(s), s);
+  const passed = (mode) => unitsOf("zh").filter((u) => checkpointPassed(lessonResults([{ mode, total: 10, correct: 9 }]), { id: u.slug, oldCheckpoint: u.oldCheckpoint })).map((u) => u.slug);
+  assert.deepEqual(passed("checkpoint:1"), ["first-words"]);
+  assert.deepEqual(passed("checkpoint:2"), ["everyday-verbs"]);
+});
+
+test("Chinese in lessons gets the pinyin of its words, and 不 and 一 follow the word after them", () => {
+  const words = { 我: "wǒ", 是: "shì", 去: "qù", 来: "lái", 学生: "xuésheng", 个: "gè", 本: "běn", 书: "shū", 看: "kàn", 月: "yuè", 高: "gāo", 得: "de", 很: "hěn" };
+  const say = (t) => pinyinOf(markPinyin(t, words));
+  assert.equal(markPinyin("我 是 学生。", words), "{我|wǒ} {是|shì} {学生|xuésheng}。");
+  assert.equal(plainText(markPinyin("我 是 学生。", words)), "我是学生。");
+  assert.equal(say("我 不 是 学生，我 不 来。"), "wǒ bú shì xuésheng, wǒ bù lái");
+  assert.equal(say("去 不 去？"), "qù bu qù?");
+  assert.equal(say("一 个 学生 看 一 本 书。"), "yí ge xuésheng kàn yì běn shū");
+  assert.equal(say("看 一 看，一 月"), "kàn yi kàn, yī yuè");
+  const where = { ...words, 在: "zài", 桌子: "zhuōzi", 房间: "fángjiān", 里: "lǐ", 上: "shàng", 课: "kè" };
+  assert.equal(pinyinOf(markPinyin("书 在 桌子 上，我 在 房间 里 上 课。", where)), "shū zài zhuōzi shang, wǒ zài fángjiān li shàng kè");
+  // The lesson says it itself when a character has another reading.
+  assert.equal(say("我 {长|zhǎng} 得 很 高。"), "wǒ zhǎng de hěn gāo");
+  assert.deepEqual(markTiles(["我", "不", "去"], words), ["{我|wǒ}", "{不|bú}", "{去|qù}"]);
+  // A note in English keeps its spaces.
+  assert.equal(plainText(markPinyin("person + 是", words)), "person + 是");
+  assert.match(chineseProblems("我 是 医生。", words).join(), /no pinyin for 医生/);
+  assert.match(chineseProblems("我 有 3 本 书。", words).join(), /numbers are written in characters/);
+  assert.match(chineseProblems("{长|zhǎngdà} 得 高", words).join(), /must be/);
+  for (const l of data.zh.lessons) for (const t of chineseTexts(l)) assert.ok(!/[{}|]/.test(plainText(markPinyin(t, PINYIN))) && !/[{}|\u4e00-\u9fff]/.test(pinyinOf(markPinyin(t, PINYIN))), `${l.slug}: ${t}`);
+});
+
+test("a word spelled in pinyin and a sound to tap are said in characters", () => {
+  const [s] = soundRound(["{妈|mā}", "{麻|má}", "{马|mǎ}", "{骂|mà}"], 1);
+  assert.match(s.text, /^\{.\|m.\}$/);
+  assert.equal(s.options[s.answer].text, pinyinOf(s.text));
+  assert.equal(s.options[s.answer].after, `${plainText(s.text)} ${pinyinOf(s.text)}`);
+  const [c] = soundRound(["人", "大", "口"], 1, [{ char: "人", sound: "rén: person", say: "人" }, { char: "大", sound: "dà: big", say: "大" }, { char: "口", sound: "kǒu: mouth", say: "口" }]);
+  assert.match(c.options[c.answer].after, /: /);
 });
 
 test("the ten lessons Korean started with are still there, so nobody loses a result", () => {
@@ -108,6 +149,12 @@ test("the pieces of a sentence are grouped by its written words", () => {
   assert.deepEqual(wordGroups("저는 학생이에요.", parts), [[0, 1], [2, 3]]);
   assert.deepEqual(added("저는 학생이에요.", "학생이에요."), [{ word: "저는", fresh: true }, { word: "학생이에요.", fresh: false }]);
   assert.ok(added("저는 학생이에요.", undefined).every((w) => !w.fresh));
+  // Chinese has no space after a comma, and 不 with another tone is still the same word.
+  const zh = ["不", "是", "我"].map((t) => ({ t, means: "" }));
+  assert.deepEqual(wordGroups("不 是，我", zh), [[0], [1], [2]]);
+  assert.deepEqual(added("{不|bú} {去|qù}", "{不|bù}。").map((w) => w.fresh), [false, true]);
+  // A reading can have a space inside.
+  assert.deepEqual(added("{叫|jiào} {李明|Lǐ Míng}。", "{叫|jiào}。").map((w) => w.word), ["{叫|jiào}", "{李明|Lǐ Míng}。"]);
 });
 
 test("every key sentence splits into its written words", () => {

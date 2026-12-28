@@ -55,7 +55,7 @@ function lessonSteps(lesson: Lesson, cards: Card[], testOnly: boolean): Step[] {
       { kind: "letters" },
       { kind: "grammar" },
       practice(writtenExercise(lesson.grammar.check, "grammar")),
-      ...(sounds ? [{ kind: "sounds" as const }, ...soundRound(sounds).map(practice)] : []),
+      ...(sounds ? [{ kind: "sounds" as const }, ...soundRound(sounds, 3, letters).map(practice)] : []),
       ...first.map(word),
       ...practiceRound(first).map(practice),
       practice(buildExercise(build[0], "build-practice")),

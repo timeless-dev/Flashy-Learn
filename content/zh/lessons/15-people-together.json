@@ -1,0 +1,555 @@
+{
+  "slug": "people-together",
+  "title": "With other people",
+  "goal": "Do things for and with other people.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "for-someone",
+      "title": "For you: 给, 帮 and 为",
+      "goal": "Say who you do something for, and ask for help.",
+      "description": "Do things for other people in Chinese with 给, 帮 and 为. Learn where the person stands, how to ask for help and why 帮忙 never takes a person.",
+      "intro": "I baked Grandma a cake. Can you help me carry this? We do a lot of things for other people. English hangs the person on at the end with \"for\". Chinese says who it is for first, and then what you do.",
+      "sentence": {
+        "text": "我 给 奶奶 做 了 一 个 蛋糕。",
+        "translation": "I made a cake for Grandma.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "给", "means": "for", "note": "It stands before the person, and both stand before the verb.", "grammar": true },
+          { "t": "奶奶", "means": "grandma", "note": "The one who gets something out of it.", "grammar": true },
+          { "t": "做", "means": "to make" },
+          { "t": "了", "means": "did" },
+          { "t": "一 个", "means": "a" },
+          { "t": "蛋糕。", "means": "cake" }
+        ]
+      },
+      "words": ["gei", "bang", "song", "bangmang", "jie", "wei-876", "yeye", "nainai"],
+      "grammar": {
+        "title": "给 / 帮 + person + verb",
+        "body": [
+          "给 on its own means \"to give\". Before a person and another verb it means \"for\" or \"to\": 妈妈给我们做饭, \"Mum cooks for us\". The order is 给, person, verb.",
+          "帮 + person + verb means \"to help somebody do something\" or \"to do it in their place\": 你能帮我买牛奶吗？ 帮忙 means \"to help\" too, but it never takes a person after it. Use it on its own: 我来帮忙！",
+          "After 送, \"to give as a present\", 给 can stand behind the verb: 送给奶奶. 为 is a more formal \"for\". You meet it with feelings and big efforts: 我们都为你高兴。"
+        ],
+        "pattern": "给 / 帮 + person + verb",
+        "table": {
+          "head": ["Word", "Example", "Meaning"],
+          "rows": [["给", "给 奶奶 做饭", "to cook for Grandma"], ["帮", "帮 奶奶 拿 东西", "to help Grandma carry things"], ["送 给", "送 给 奶奶 一 个 礼物", "to give Grandma a present"], ["为", "为 奶奶 高兴", "to be happy for Grandma"]]
+        },
+        "examples": [
+          { "text": "妈妈 给 我 买 了 一 双 鞋。", "translation": "Mum bought me a pair of shoes." },
+          { "text": "你 能 帮 我 搬 一下 椅子 吗？", "translation": "Can you help me move the chair?" },
+          { "text": "我 去 机场 接 爷爷。", "translation": "I'm going to the airport to pick up Grandpa." }
+        ],
+        "tip": "In Chinese the person comes before the favour: first for whom, then what.",
+        "check": { "q": "How do you say \"Dad cooks for us\"?", "options": ["爸爸做饭我们。", "爸爸给我们做饭。", "给爸爸我们做饭。"], "answer": 1, "why": "给 and the person stand together, before the verb: 给我们做饭." }
+      },
+      "fill": [
+        { "text": "我 __ 爷爷 买 了 一 件 衬衫。", "translation": "I bought a shirt for Grandpa.", "options": ["帮忙", "为什么", "给"], "answer": 2, "why": "给 + person + verb says who the shirt is for." },
+        { "text": "你 能 __ 我 拿 一下 书包 吗？", "translation": "Can you hold my bag for me?", "options": ["帮", "帮忙", "送"], "answer": 0, "why": "Before a person you need 帮. 帮忙 can't take a person after it." },
+        {
+          "text": "我 去 车站 __ 奶奶。",
+          "translation": "I'm going to the station to pick up Grandma.",
+          "options": ["帮忙", "接", "为"],
+          "answer": 1,
+          "why": "接 is \"to pick somebody up\". 为 would need another verb after the person."
+        }
+      ],
+      "build": [
+        { "en": "Grandpa bought us iced tea.", "tiles": ["爷爷", "给", "我们", "买 了", "冰", "红茶。"] },
+        { "en": "Can you help me move the suitcase?", "tiles": ["你", "能", "帮", "我", "搬", "箱子", "吗？"] },
+        { "en": "This present is for Grandpa.", "tiles": ["这个", "礼物", "是", "送 给", "爷爷", "的。"] }
+      ],
+      "grow": [
+        { "text": "我 买 了 水果。", "translation": "I bought fruit.", "note": "Who, did what, and what." },
+        { "text": "我 给 奶奶 买 了 水果。", "translation": "I bought fruit for Grandma.", "note": "给 and the person go before the verb." },
+        { "text": "我 昨天 给 奶奶 买 了 很 多 水果。", "translation": "I bought a lot of fruit for Grandma yesterday.", "note": "The time stands even earlier, right after the person." },
+        {
+          "text": "我 昨天 去 超市 给 奶奶 买 了 很 多 水果。",
+          "translation": "Yesterday I went to the supermarket and bought a lot of fruit for Grandma.",
+          "note": "First you go there, then you buy it. Chinese keeps the order of events."
+        }
+      ],
+      "mistakes": [
+        { "en": "Can you help me?", "wrong": "你 能 帮忙 我 吗？", "right": "你 能 帮 我 吗？", "why": "帮忙 is finished in itself, like \"to lend a hand\". With a person use 帮." },
+        {
+          "en": "I cooked dinner for my friend.",
+          "wrong": "我 做 了 晚饭 为 我 朋友。",
+          "right": "我 给 我 朋友 做 了 晚饭。",
+          "why": "\"For my friend\" stands at the end in English. In Chinese it goes before the verb, and in daily life the word is 给."
+        }
+      ],
+      "dialogue": {
+        "scene": "Xiaoyu comes into the kitchen. It smells wonderful.",
+        "lines": [
+          { "who": "Xiaoyu", "text": "奶奶，我 来 帮忙！", "translation": "Grandma, I've come to help!" },
+          { "who": "Grandma", "text": "好，你 先 帮 我 洗 菜。", "translation": "Good, first help me wash the vegetables." },
+          { "who": "Xiaoyu", "text": "洗 完 了！还 要 做 什么？", "translation": "All washed! What else is there to do?" },
+          { "who": "Grandma", "text": "帮 我 尝 一下 饺子。", "translation": "Try the dumplings for me." },
+          { "who": "Xiaoyu", "text": "很 好吃！你 是 给 谁 做 的？", "translation": "Delicious! Who did you make them for?" },
+          { "who": "Grandma", "text": "给 你 爷爷 做 的，他 马上 就 回来。", "translation": "For your grandpa, he'll be back any minute." },
+          { "who": "Xiaoyu", "text": "可是，奶奶，我 已经 帮 他 吃 完 了！", "translation": "But, Grandma, I've already eaten them all for him!" }
+        ],
+        "check": {
+          "q": "What did Xiaoyu \"help\" Grandpa with?",
+          "options": ["Eating his dumplings", "Washing his vegetables", "Making his dinner"],
+          "answer": 0,
+          "why": "帮他 + verb can mean doing it in his place. 帮他吃完了: nothing is left for him."
+        }
+      },
+      "test": [
+        {
+          "q": "Your flatmate asks: 你能帮我买牛奶吗？ What do they want?",
+          "options": ["They want to buy milk for you.", "They want to know the price of milk.", "They want you to buy milk for them."],
+          "answer": 2,
+          "why": "帮我 + verb asks you to do something for them, or in their place."
+        },
+        { "q": "Your friend is moving house. What do you offer?", "options": ["我帮忙你搬家。", "我帮你搬家。", "我搬家帮你。"], "answer": 1, "why": "帮 + person + verb. 帮忙 takes no person, and the help comes before the verb." }
+      ],
+      "culture": "爷爷 and 奶奶 are the parents of your father. Your mother's parents have names of their own: 外公 and 外婆 in the south, 姥爷 and 姥姥 in much of the north. So one word already tells which side of the family you mean."
+    },
+    {
+      "slug": "talk-to-people",
+      "title": "With you, to you: 跟, 对 and 向",
+      "goal": "Say who you talk to, who you meet and how you treat people.",
+      "description": "Learn the Chinese words 跟, 对 and 向 for \"with\" and \"to\" a person. Say who you meet, who is kind to you and how to send greetings to a family.",
+      "intro": "You chat with a friend, somebody is good to you, you say hello to the family. Three small words connect you with other people: 跟, 对 and 向. They have one thing in common: they stand before the verb and bring the person with them.",
+      "sentence": {
+        "text": "李 阿姨 对 我 很 好，我 喜欢 跟 她 聊天儿。",
+        "translation": "Auntie Li is very good to me, and I like chatting with her.",
+        "parts": [
+          { "t": "李 阿姨", "means": "Auntie Li", "note": "The family name comes first. She doesn't have to be a relative." },
+          { "t": "对", "means": "to, towards", "note": "It shows who the kindness goes to.", "grammar": true },
+          { "t": "我", "means": "me" },
+          { "t": "很 好，", "means": "very good" },
+          { "t": "我", "means": "I" },
+          { "t": "喜欢", "means": "to like" },
+          { "t": "跟", "means": "with", "note": "You do it together, so it is 跟.", "grammar": true },
+          { "t": "她", "means": "her" },
+          { "t": "聊天儿。", "means": "to chat" }
+        ]
+      },
+      "words": ["liao", "guanxin", "ayi", "xiang-894", "shushu", "bieren", "guanxi", "jiang"],
+      "grammar": {
+        "title": "跟 / 对 / 向 + person, then the verb",
+        "body": [
+          "跟 is \"with\". Use it for things that need two people: 跟朋友聊天儿, 跟同学见面. Remember that 见面 can't take a person after it, so the person has to come first with 跟.",
+          "对 is \"to\" or \"towards\". It shows who your behaviour or feeling goes to: 对我很好, \"good to me\", or 对别人笑, \"to smile at others\". The other person doesn't have to do anything.",
+          "向 is also \"towards\", and it sounds a bit more formal. You need it for two useful phrases: 向奶奶问好, \"to say hello to Grandma\", and 向别人学习, \"to learn from others\"."
+        ],
+        "pattern": "跟 / 对 / 向 + person + what you do",
+        "table": {
+          "head": ["Word", "Example", "Meaning"],
+          "rows": [
+            ["跟", "跟 叔叔 聊天儿", "to chat with your uncle"],
+            ["跟", "跟 同学 见面", "to meet a classmate"],
+            ["对", "对 客人 很 热情", "warm towards guests"],
+            ["对", "对 孩子 笑", "to smile at the child"],
+            ["向", "向 阿姨 问好", "to say hello to your aunt"],
+            ["向", "向 别人 学习", "to learn from others"]
+          ]
+        },
+        "examples": [
+          { "text": "我 昨天 跟 叔叔 见面 了。", "translation": "I met my uncle yesterday." },
+          { "text": "王 老师 对 学生 很 关心。", "translation": "Teacher Wang cares a lot about the students." },
+          { "text": "请 向 你 爸爸 妈妈 问好。", "translation": "Please say hello to your parents." }
+        ],
+        "tip": "跟 is side by side, 对 is face to face, 向 is an arrow that points at somebody.",
+        "check": {
+          "q": "How do you say \"I want to meet you tomorrow\"?",
+          "options": ["我明天想见面你。", "我明天想对你见面。", "我明天想跟你见面。"],
+          "answer": 2,
+          "why": "见面 takes no person after it. You meet with somebody, so 跟 + person goes before it."
+        }
+      },
+      "fill": [
+        { "text": "经理 __ 客人 很 热情。", "translation": "The manager is very warm towards the guests.", "options": ["给", "对", "往"], "answer": 1, "why": "对 shows who the friendliness goes to." },
+        { "text": "我 想 __ 你 聊 一 聊。", "translation": "I'd like to have a chat with you.", "options": ["跟", "往", "离"], "answer": 0, "why": "A chat needs two people, so it is \"with\": 跟." },
+        {
+          "text": "请 __ 你 奶奶 问好。",
+          "translation": "Please say hello to your grandma.",
+          "options": ["离", "往", "向"],
+          "answer": 2,
+          "why": "向 + person + 问好 is a fixed phrase. 往 also means \"towards\", but only for directions such as 往左."
+        }
+      ],
+      "build": [
+        { "en": "The teacher is very good to us.", "tiles": ["老师", "对", "我们", "很", "好。"] },
+        { "en": "I chatted with my uncle for an hour.", "tiles": ["我 跟", "叔叔", "聊 了", "一 个", "小时。"] },
+        { "en": "We should learn from others.", "tiles": ["我们", "应该", "向", "别人", "学习。"] }
+      ],
+      "grow": [
+        { "text": "我 喜欢 聊天儿。", "translation": "I like chatting.", "note": "Person, 喜欢, what you like." },
+        { "text": "我 喜欢 跟 阿姨 聊天儿。", "translation": "I like chatting with Auntie.", "note": "跟 and the person go before 聊天儿." },
+        { "text": "我 喜欢 跟 李 阿姨 聊天儿。", "translation": "I like chatting with Auntie Li.", "note": "The name stands before 阿姨." },
+        { "text": "我 喜欢 跟 李 阿姨 聊天儿，因为 她 对 我 很 好。", "translation": "I like chatting with Auntie Li because she's very good to me.", "note": "对我 stands before 很好: first to whom, then how." }
+      ],
+      "mistakes": [
+        { "en": "I want to meet you.", "wrong": "我 想 见面 你。", "right": "我 想 跟 你 见面。", "why": "见面 already contains \"face\", so nothing fits behind it. Put the person before it, with 跟." },
+        { "en": "She is very good to me.", "wrong": "她 很 好 对 我。", "right": "她 对 我 很 好。", "why": "\"To me\" comes last in English. In Chinese 对我 stands before the describing word." }
+      ],
+      "dialogue": {
+        "scene": "Anna has just moved in and meets Wang Fang in front of the building.",
+        "lines": [
+          { "who": "Anna", "text": "昨天 有 一 个 阿姨 对 我 笑。她 是 谁？", "translation": "Yesterday a lady smiled at me. Who is she?" },
+          { "who": "Wang Fang", "text": "那 是 李 阿姨，她 对 大家 都 很 热情。", "translation": "That's Auntie Li, she's warm towards everybody." },
+          { "who": "Anna", "text": "她 跟 我 聊 了 半 个 小时！", "translation": "She chatted with me for half an hour!" },
+          { "who": "Wang Fang", "text": "你们 聊 了 什么？", "translation": "What did you talk about?" },
+          { "who": "Anna", "text": "不 知道，她 讲 得 太 快 了。", "translation": "No idea, she spoke too fast." },
+          { "who": "Wang Fang", "text": "那 你 说 了 什么？", "translation": "Then what did you say?" },
+          { "who": "Anna", "text": "我 一直 说：“好，好，好！”", "translation": "I kept saying: \"Good, good, good!\"" },
+          { "who": "Wang Fang", "text": "她 告诉 我，你 明天 要 去 她 家 做饭！", "translation": "She told me you're going to cook at her place tomorrow!" }
+        ],
+        "check": {
+          "q": "Why did Anna keep saying 好？",
+          "options": ["Anna couldn't follow Auntie Li.", "Anna wanted to cook with Auntie Li.", "Anna was asking how Auntie Li was."],
+          "answer": 0,
+          "why": "Anna says 她讲得太快了, and has agreed to something without knowing it."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend is going home to visit their parents. How do you send your greetings?",
+          "options": ["请问好你爸爸妈妈。", "请向你爸爸妈妈问好。", "请往你爸爸妈妈问好。"],
+          "answer": 1,
+          "why": "向 + person + 问好. 问好 takes no person after it, and 往 is only for directions."
+        },
+        { "q": "What does 他对我很关心 mean?", "options": ["I care about him.", "He asks me about his family.", "He cares about me."], "answer": 2, "why": "他 is the one who cares, and 对我 shows who it goes to." }
+      ],
+      "culture": "叔叔 and 阿姨 aren't only for relatives. Chinese children call nearly every adult of their parents' age that: neighbours, their parents' friends, even the bus driver. Parents remind them with 叫阿姨！, which means \"say hello to Auntie\"."
+    },
+    {
+      "slug": "let-and-ask",
+      "title": "Let me, ask them: 让, 请 and 叫",
+      "goal": "Say what somebody lets you do, tells you to do or invites you to do.",
+      "description": "Say \"let me\", \"make someone do it\" and \"not allowed to\" in Chinese with 让, 请 and 叫. Learn where 不 stands and how to treat a friend to dinner.",
+      "intro": "Mum doesn't let me. The doctor tells me to rest. A friend invites me to dinner. In all of these one person wants another person to do something. Chinese puts it in one line without any \"to\": 让, person, verb.",
+      "sentence": {
+        "text": "妈妈 不 让 我 喝 咖啡。",
+        "translation": "Mum doesn't let me drink coffee.",
+        "parts": [
+          { "t": "妈妈", "means": "Mum" },
+          { "t": "不", "means": "not", "note": "It stands before 让, not before the second verb." },
+          { "t": "让", "means": "to let", "note": "It needs a person and what this person does.", "grammar": true },
+          { "t": "我", "means": "me", "note": "I am the one who drinks or doesn't drink.", "grammar": true },
+          { "t": "喝", "means": "to drink" },
+          { "t": "咖啡。", "means": "coffee" }
+        ]
+      },
+      "words": ["rang", "tongyi", "qingke", "yaoqiu", "yuanyi", "zhuyi", "xiaohair", "ganjing"],
+      "grammar": {
+        "title": "让 / 请 / 叫 + person + verb",
+        "body": [
+          "The person in the middle has two jobs. In 医生让我休息 the doctor tells me, and I am the one who rests. Chinese needs no word for \"to\" before the second verb.",
+          "让 can mean \"let\" or \"tell somebody to\". The situation makes it clear: 让我看看, \"let me have a look\", but 老师让我们写汉字, \"the teacher has us write characters\". 请 asks politely or invites, and 叫 is a casual \"tell\" or \"call\".",
+          "For \"not allowed\" put 不 before 让: 他不让我走. If you put a \"don't\" after the person, the meaning changes: 他让我别走, \"he told me not to go\".",
+          "请 also means \"to treat\": 我请你吃饭 says that I pay. Without a person use 请客: 今天我请客！"
+        ],
+        "pattern": "person A + 让 / 请 / 叫 + person B + verb",
+        "table": {
+          "head": ["Word", "Example", "Meaning"],
+          "rows": [
+            ["让", "她 让 我 先 走。", "She let me go first."],
+            ["不 让", "她 不 让 我 走。", "She doesn't let me go."],
+            ["请", "她 请 我 吃 饭。", "She invites me to dinner."],
+            ["叫", "她 叫 我 过来。", "She calls me over."],
+            ["要求", "她 要求 我 学习 外语。", "She requires me to learn a foreign language."]
+          ]
+        },
+        "examples": [
+          { "text": "让 我 看看！", "translation": "Let me have a look!" },
+          { "text": "医生 让 爷爷 多 注意 身体。", "translation": "The doctor told Grandpa to take better care of his health." },
+          { "text": "小孩儿 太 累 了，不 愿意 走路。", "translation": "The little one is too tired and doesn't want to walk." }
+        ],
+        "tip": "Whoever stands after 让 is the one who does it.",
+        "check": { "q": "How do you say \"Dad doesn't let me drive\"?", "options": ["爸爸不让我开车。", "爸爸让不我开车。", "爸爸让我不开车。"], "answer": 0, "why": "不 stands before 让. That is what \"not allowed\" sounds like in Chinese." }
+      },
+      "fill": [
+        { "text": "老师 __ 我们 复习 课文。", "translation": "The teacher tells us to review the text.", "options": ["对", "让", "向"], "answer": 1, "why": "让 + person + verb: the teacher wants it, and we do it." },
+        {
+          "text": "今天 我 __ 你 吃 火锅。",
+          "translation": "Today I'm treating you to hot pot.",
+          "options": ["请客", "请问", "请"],
+          "answer": 2,
+          "why": "With a person you need 请. 请客 already contains the guest, so no person can follow."
+        },
+        {
+          "text": "妈妈 不 __ 弟弟 上网。",
+          "translation": "Mum doesn't let my little brother go online.",
+          "options": ["让", "对", "注意"],
+          "answer": 0,
+          "why": "让 can take a person who then does something. 对 only shows who a feeling or a way of behaving goes to."
+        }
+      ],
+      "build": [
+        { "en": "The doctor told me to rest more.", "tiles": ["医生", "让", "我", "多", "休息。"] },
+        { "en": "Dad doesn't let us eat in bed.", "tiles": ["爸爸", "不", "让", "我们", "在 床 上", "吃 东西。"] },
+        { "en": "Please let him come in.", "tiles": ["请", "让", "他", "进来。"] }
+      ],
+      "grow": [
+        { "text": "我 在 家 休息。", "translation": "I'm resting at home.", "note": "Only one person, only one verb." },
+        { "text": "医生 让 我 在 家 休息。", "translation": "The doctor told me to rest at home.", "note": "Somebody else wants it: put them and 让 in front. The rest doesn't change." },
+        { "text": "医生 让 我 在 家 休息 两 天。", "translation": "The doctor told me to rest at home for two days.", "note": "How long stands after the verb, as always." },
+        {
+          "text": "医生 让 我 在 家 休息 两 天，不 让 我 上班。",
+          "translation": "The doctor told me to rest at home for two days and doesn't let me go to work.",
+          "note": "让 and 不让 side by side: what you have to do and what you may not do."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'll treat you to dinner.", "wrong": "我 请客 你 吃 饭。", "right": "我 请 你 吃 饭。", "why": "客 in 请客 is already the guest. If you name the person, use only 请." },
+        { "en": "My mum doesn't let me go.", "wrong": "我 妈妈 让 不 我 去。", "right": "我 妈妈 不 让 我 去。", "why": "不 stands before the first verb, 让. Between 让 and the person there is room for nothing." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming is looking after the neighbours' child, Xiaoyu, who has discovered the cake.",
+        "lines": [
+          { "who": "Xiaoyu", "text": "叔叔，我 可以 吃 蛋糕 吗？", "translation": "Uncle, may I have some cake?" },
+          { "who": "Li Ming", "text": "你 妈妈 同意 吗？", "translation": "Is that OK with your mum?" },
+          { "who": "Xiaoyu", "text": "她 要求 我 先 吃 饭。", "translation": "She wants me to eat my meal first." },
+          { "who": "Li Ming", "text": "那 你 就 先 吃 饭 吧。", "translation": "Then eat your meal first." },
+          { "who": "Xiaoyu", "text": "可是 她 也 让 我 听 你 的！", "translation": "But she also told me to listen to you!" },
+          { "who": "Li Ming", "text": "好，那 我 让 你 先 洗 碗。", "translation": "Fine, then I'm telling you to do the dishes first." },
+          { "who": "Xiaoyu", "text": "叔叔，我 先 吃 饭！", "translation": "Uncle, I'll eat my meal first!" }
+        ],
+        "check": {
+          "q": "What does Xiaoyu's mum want?",
+          "options": ["Xiaoyu should do the dishes.", "Xiaoyu should eat proper food before any cake.", "Xiaoyu should give the cake to Li Ming."],
+          "answer": 1,
+          "why": "Xiaoyu says it: 她要求我先吃饭."
+        }
+      },
+      "test": [
+        {
+          "q": "Two friends are at the restaurant and the bill comes. One of them wants to pay for both. What do they say?",
+          "options": ["今天我同意！", "今天我让你！", "今天我请客！"],
+          "answer": 2,
+          "why": "请客 means to pay for the others. 让 would need a verb that says what the other person does."
+        },
+        {
+          "q": "What does 妈妈让我八点以前回家 mean?",
+          "options": ["Mum came home before eight.", "Mum told me to be home before eight.", "I asked Mum to be home before eight."],
+          "answer": 1,
+          "why": "Mum wants it, and 我 after 让 is the one who has to do it."
+        }
+      ],
+      "culture": "When a meal ends in a Chinese restaurant, you may see friends fight for the bill, and it can get quite loud. One person pays for everybody, and next time it is somebody else's turn. Among young people it is also common to split it, and they call that AA."
+    },
+    {
+      "slug": "teach-me",
+      "title": "Teach me, tell me, lend me",
+      "goal": "Give, ask, tell and return things with two objects in the right order.",
+      "description": "Some Chinese verbs take a person and a thing. Learn 教, 告诉, 问 and 借, find out when you need 给, and ask for a password, a book or a favour.",
+      "intro": "Teach me maths. Tell me the password. In English some verbs take a person and a thing, one right after the other. Chinese does the same, and in the same order. You only have to know which verbs can do it without any help.",
+      "sentence": {
+        "text": "王 老师 教 我们 数学。",
+        "translation": "Teacher Wang teaches us maths.",
+        "parts": [
+          { "t": "王 老师", "means": "Teacher Wang" },
+          { "t": "教", "means": "to teach", "note": "It can take a person and a thing.", "grammar": true },
+          { "t": "我们", "means": "us", "note": "The person comes first, without a word for \"to\".", "grammar": true },
+          { "t": "数学。", "means": "maths", "note": "The thing comes second.", "grammar": true }
+        ]
+      },
+      "words": ["jiao-367", "jie-715", "huan-678", "fa", "mima", "shuxue", "banfa", "youjian"],
+      "grammar": {
+        "title": "Verb + person + thing",
+        "body": [
+          "教, 告诉 and 问 take the person right after the verb and then the thing: 教我数学, 告诉我密码, 问老师一个问题. There is no 给 and no 对. The order is the same as in \"teach me maths\".",
+          "借 is tricky, because it means both \"to lend\" and \"to borrow\". Two patterns make it clear. 借给我 is \"lend to me\", so the thing comes to me. 跟你借 is \"borrow from you\", with the person before the verb.",
+          "With 发, \"to send\", the usual way is 给 + person before the verb: 我给你发邮件."
+        ],
+        "pattern": "教 / 告诉 / 问 + person + thing",
+        "table": {
+          "head": ["Verb", "Example", "Meaning"],
+          "rows": [
+            ["教", "她 教 我 汉语。", "She teaches me Chinese."],
+            ["告诉", "她 告诉 我 密码。", "She tells me the password."],
+            ["问", "我 问 她 一 个 问题。", "I ask her a question."],
+            ["{还|huán}", "我 {还|huán} 她 钱。", "I give her the money back."],
+            ["借 给", "她 借 给 我 一 本 书。", "She lends me a book."],
+            ["跟 … 借", "我 跟 她 借 一 本 书。", "I borrow a book from her."],
+            ["给 … 发", "我 给 她 发 邮件。", "I send her an email."]
+          ]
+        },
+        "examples": [
+          { "text": "你 能 告诉 我 你 的 电话 号码 吗？", "translation": "Can you tell me your phone number?" },
+          { "text": "我 明天 {还|huán} 你 钱。", "translation": "I'll give you the money back tomorrow." },
+          { "text": "叔叔 教 了 我 一 个 好 办法。", "translation": "Uncle taught me a good way to do it." }
+        ],
+        "tip": "First who, then what: teach me maths, 教我数学.",
+        "check": { "q": "How do you ask \"Can you teach me Chinese?\"", "options": ["你能教汉语我吗？", "你能教我汉语吗？", "你能对我教汉语吗？"], "answer": 1, "why": "After 教 comes the person and then what they learn. No other word is needed." }
+      },
+      "fill": [
+        { "text": "叔叔 教 __ 。", "translation": "Uncle is teaching me to swim.", "options": ["我 游泳", "游泳 我", "对 我 游泳"], "answer": 0, "why": "The person comes right after 教, then what you learn. That can also be a verb." },
+        { "text": "我 想 __ 你 一 个 问题。", "translation": "I'd like to ask you a question.", "options": ["说", "讲", "问"], "answer": 2, "why": "问 takes a person and a question. 说 can't take a person directly." },
+        {
+          "text": "我 忘记 带 钱 了，能 __ 你 借 一百 块 吗？",
+          "translation": "I forgot to bring money, can I borrow 100 yuan from you?",
+          "options": ["离", "跟", "往"],
+          "answer": 1,
+          "why": "跟 + person + 借 is \"to borrow from somebody\"."
+        }
+      ],
+      "build": [
+        { "en": "Please tell me your phone number.", "tiles": ["请", "告诉", "我", "你 的", "电话", "号码。"] },
+        { "en": "I'd like to ask the teacher a question.", "tiles": ["我", "想", "问", "老师", "一 个", "问题。"] },
+        {
+          "en": "I'll give you the money back tomorrow.",
+          "tiles": ["我", "明天", "{还|huán}", "你", "钱。"],
+          "also": [["明天", "我", "{还|huán}", "你", "钱。"]]
+        }
+      ],
+      "grow": [
+        { "text": "她 告诉 我 密码。", "translation": "She tells me the password.", "note": "Verb, person, thing." },
+        { "text": "她 没 告诉 我 密码。", "translation": "She didn't tell me the password.", "note": "没 stands before the verb, the rest stays the same." },
+        { "text": "她 没 告诉 我 电脑 的 密码。", "translation": "She didn't tell me the password of the computer.", "note": "The thing can be longer. It still comes after the person." },
+        { "text": "她 生气 了，没 告诉 我 电脑 的 密码。", "translation": "She got angry and didn't tell me the password of the computer.", "note": "What happened first stands first." }
+      ],
+      "mistakes": [
+        { "en": "I'd like to ask the teacher.", "wrong": "我 想 问 给 老师。", "right": "我 想 问 老师。", "why": "问 takes the person directly. You ask somebody, you don't ask \"to\" somebody." },
+        { "en": "Can I borrow a book from you?", "wrong": "我 可以 借 给 你 一 本 书 吗？", "right": "我 可以 跟 你 借 一 本 书 吗？", "why": "借给你 means that I lend something to you. If you want to borrow it, say 跟你借." }
+      ],
+      "dialogue": {
+        "scene": "Tom is visiting Wang Fang and wants to go online.",
+        "lines": [
+          { "who": "Tom", "text": "你 能 告诉 我 上网 的 密码 吗？", "translation": "Can you tell me the wifi password?" },
+          { "who": "Wang Fang", "text": "很 简单，密码 是 我 的 生日。", "translation": "It's easy, the password is my birthday." },
+          { "who": "Tom", "text": "你 的 生日 是 几 月 几 号？", "translation": "When is your birthday?" },
+          { "who": "Wang Fang", "text": "你 忘记 了？我 去年 告诉 过 你！", "translation": "You've forgotten? I told you last year!" },
+          { "who": "Tom", "text": "对不起！你 能 再 告诉 我 一 次 吗？", "translation": "Sorry! Can you tell me once more?" },
+          { "who": "Wang Fang", "text": "就 是 今天！", "translation": "It's today!" },
+          { "who": "Tom", "text": "今天？那 我 请 你 吃 饭 吧！", "translation": "Today? Then let me take you out to dinner!" }
+        ],
+        "check": {
+          "q": "Why does Tom suddenly want to invite Wang Fang to dinner?",
+          "options": ["It is Wang Fang's birthday.", "Tom owes Wang Fang money.", "There is no food at home."],
+          "answer": 0,
+          "why": "Wang Fang says 就是今天: the birthday is today, and Tom had forgotten it."
+        }
+      },
+      "test": [
+        { "q": "How do you ask somebody to tell you something?", "options": ["请告诉给我。", "请对我告诉。", "请告诉我。"], "answer": 2, "why": "告诉 takes the person directly, without 给 or 对." },
+        { "q": "Anna says: 我跟李明借了一百块。 Who has to give money back?", "options": ["Li Ming", "Anna", "Nobody"], "answer": 1, "why": "跟 + person + 借 is \"to borrow from\". Anna got the money from Li Ming." }
+      ],
+      "culture": "Few people in China write private emails. Messages go through the app WeChat, 微信, and it is used a lot at work too. Instead of asking for a phone number, new acquaintances often scan each other's code."
+    },
+    {
+      "slug": "at-the-same-time",
+      "title": "Two at once: 一边…一边 and 又…又",
+      "goal": "Say that two things happen together, or that something has two qualities.",
+      "description": "Do two things at once in Chinese with 一边…一边, and give a thing two qualities with 又…又: sweet and sour, cheap and tasty. With audio and a story.",
+      "intro": "Cooking and listening to music, walking and talking: people love to do two things at once. Chinese has a pattern for it that repeats one word: 一边 … 一边. For two qualities, such as sweet and sour, there is another one, just as neat: 又 … 又.",
+      "sentence": {
+        "text": "他们 一边 喝 饮料，一边 聊天儿。",
+        "translation": "They're having drinks and chatting.",
+        "parts": [
+          { "t": "他们", "means": "they", "note": "The people are named once, at the start." },
+          { "t": "一边", "means": "at the same time", "note": "It stands before the first verb.", "grammar": true },
+          { "t": "喝", "means": "to drink" },
+          { "t": "饮料，", "means": "drinks" },
+          { "t": "一边", "means": "at the same time", "note": "And once more before the second verb.", "grammar": true },
+          { "t": "聊天儿。", "means": "to chat" }
+        ]
+      },
+      "words": ["yibian", "tian-855", "suan-1706", "yinliao", "weidao", "ku-1441", "xigua", "bingjiling"],
+      "grammar": {
+        "title": "一边 for actions, 又 for qualities",
+        "body": [
+          "Put 一边 before each of the two verbs: 一边做饭，一边听音乐. The same person does both things, so you name them only once, at the start. You don't need a word for \"while\" or \"and\".",
+          "For two qualities use 又 before each describing word: 又酸又甜, \"sour and sweet\". Leave out 很 there. The two qualities should point in the same direction, both nice or both not so nice, or belong together like sweet and sour.",
+          "You know 又 as \"again\". Here it comes twice and means \"both … and\". Don't mix the two patterns: 一边 goes with things you do, not with qualities."
+        ],
+        "pattern": "一边 + verb，一边 + verb · 又 + quality + 又 + quality",
+        "table": {
+          "head": ["What", "Example", "Meaning"],
+          "rows": [
+            ["two actions", "一边 做饭，一边 听 音乐", "cooking while listening to music"],
+            ["two actions", "一边 走，一边 说", "walking and talking"],
+            ["two qualities", "又 酸 又 甜", "sour and sweet"],
+            ["two qualities", "又 便宜 又 好吃", "cheap and tasty"]
+          ]
+        },
+        "examples": [
+          { "text": "妈妈 一边 做饭，一边 听 音乐。", "translation": "Mum listens to music while she cooks." },
+          { "text": "这个 西瓜 又 大 又 甜。", "translation": "This watermelon is big and sweet." },
+          { "text": "这个 药 又 苦 又 酸，我 不 想 喝。", "translation": "This medicine is bitter and sour, I don't want to drink it." }
+        ],
+        "tip": "Both patterns come in twos. If you say 一边 or 又 once, the second one has to follow.",
+        "check": {
+          "q": "How do you say \"The steamed buns are cheap and tasty\"?",
+          "options": ["包子很便宜和很好吃。", "包子一边便宜，一边好吃。", "包子又便宜又好吃。"],
+          "answer": 2,
+          "why": "Two qualities take 又 … 又. 一边 is for actions, and 和 can't join two descriptions like these."
+        }
+      },
+      "fill": [
+        { "text": "别 一边 开车， __ 打电话！", "translation": "Don't drive and phone at the same time!", "options": ["一边", "又", "然后"], "answer": 0, "why": "The first half has 一边 with a verb, so the second half needs 一边 too." },
+        { "text": "这个 冰激凌 __ 冰 又 甜。", "translation": "This ice cream is cold and sweet.", "options": ["和", "一边", "又"], "answer": 2, "why": "又 stands before each of the two qualities." },
+        { "text": "这个 饮料 又 酸 又 __ 。", "translation": "This drink is sour and bitter.", "options": ["很 苦", "苦", "和 苦"], "answer": 1, "why": "After 又 comes the bare describing word, without 很." }
+      ],
+      "build": [
+        { "en": "She listens to music while doing her homework.", "tiles": ["她", "一边 听", "音乐，", "一边 做", "作业。"] },
+        { "en": "The watermelon is big and sweet.", "tiles": ["这个", "西瓜", "又 大", "又 甜。"] },
+        { "en": "Don't look at your phone while you walk!", "tiles": ["别", "一边 走路，", "一边", "看", "手机！"] }
+      ],
+      "grow": [
+        { "text": "我们 聊天儿。", "translation": "We chat.", "note": "One action." },
+        { "text": "我们 一边 喝 茶，一边 聊天儿。", "translation": "We chat over a cup of tea.", "note": "一边 stands before both verbs, 我们 only once." },
+        { "text": "周末 我们 一边 喝 茶，一边 聊天儿。", "translation": "At the weekend we chat over a cup of tea.", "note": "The time comes at the start." },
+        { "text": "周末 我们 在 公园 里 一边 喝 茶，一边 聊天儿。", "translation": "At the weekend we sit in the park, drink tea and chat.", "note": "The place stands before the first 一边, because it is true for both actions." }
+      ],
+      "mistakes": [
+        { "en": "This soup is sour and spicy.", "wrong": "这个 汤 很 酸 和 很 辣。", "right": "这个 汤 又 酸 又 辣。", "why": "和 can't join two qualities. 又 … 又 does that job, and it needs no 很." },
+        { "en": "I eat and watch TV at the same time.", "wrong": "我 一边 吃 饭 和 看 电视。", "right": "我 一边 吃 饭，一边 看 电视。", "why": "一边 has to come twice, once before each verb. Then there is nothing left for 和 to do." }
+      ],
+      "dialogue": {
+        "scene": "It is a hot day. Xiaomei proudly brings David a glass.",
+        "lines": [
+          { "who": "Xiaomei", "text": "这 是 我 自己 做 的 饮料，你 尝尝！", "translation": "I made this drink myself, try it!" },
+          { "who": "David", "text": "谢谢！味道 又 酸 又 苦。你 加 了 什么？", "translation": "Thanks! It tastes sour and bitter. What did you put in it?" },
+          { "who": "Xiaomei", "text": "西瓜 和 咖啡。", "translation": "Watermelon and coffee." },
+          { "who": "David", "text": "西瓜 和 咖啡？你 是 怎么 做 的？", "translation": "Watermelon and coffee? How did you make it?" },
+          { "who": "Xiaomei", "text": "我 一边 看 电视，一边 做 的。", "translation": "I watched TV while I was making it." },
+          { "who": "David", "text": "你 自己 尝 了 吗？", "translation": "Did you try it yourself?" },
+          { "who": "Xiaomei", "text": "还 没有，我 在 等 你 先 尝！", "translation": "Not yet, I'm waiting for you to try it first!" }
+        ],
+        "check": {
+          "q": "Why hasn't Xiaomei tried the drink?",
+          "options": ["Xiaomei doesn't like watermelon.", "David is supposed to test it.", "There was too little of it."],
+          "answer": 1,
+          "why": "Xiaomei says 我在等你先尝. David is the taster."
+        }
+      },
+      "story": {
+        "title": "Grandpa's ice cream",
+        "lines": [
+          { "text": "周末，爷爷 让 我 去 他 家 帮忙。", "translation": "At the weekend Grandpa asks me to come to his place and help." },
+          { "text": "他 想 教 我 做 冰激凌。", "translation": "He wants to teach me how to make ice cream." },
+          { "text": "我们 一边 洗 西瓜，一边 聊天儿。", "translation": "We chat while we wash the watermelon." },
+          { "text": "爷爷 给 我 讲 了 很 多 有意思 的 故事。", "translation": "Grandpa tells me a lot of interesting stories." },
+          { "text": "冰激凌 做 好 了，颜色 很 漂亮，可是 味道 又 酸 又 苦！", "translation": "The ice cream is ready. The colour is beautiful, but it tastes sour and bitter!" },
+          { "text": "爷爷 对 我 说：“别 告诉 奶奶！”", "translation": "Grandpa says to me: \"Don't tell Grandma!\"" },
+          { "text": "可是 奶奶 一 回家 就 看见 了 我们 的 冰激凌。", "translation": "But Grandma sees our ice cream as soon as she comes home." },
+          { "text": "她 尝 了 一 口，笑 了。", "translation": "She tries a mouthful and laughs." },
+          { "text": "她 说：“今天 我 请客，我们 去 外面 吃 冰激凌 吧！”", "translation": "She says: \"Today it's my treat, let's go out for ice cream!\"" }
+        ],
+        "check": {
+          "q": "What is wrong with the ice cream they made?",
+          "options": ["It has an ugly colour.", "It is too sweet.", "It tastes bad."],
+          "answer": 2,
+          "why": "The colour is fine, but the taste is 又酸又苦. That is why Grandma takes them out."
+        }
+      },
+      "test": [
+        { "q": "How do you say that you are tired and hungry?", "options": ["我一边累，一边饿。", "我又累又饿。", "我很累和很饿。"], "answer": 1, "why": "Tired and hungry are states, not actions, so 又 … 又. 和 can't join them." },
+        {
+          "q": "What does 他一边吃饭，一边看手机 mean?",
+          "options": ["He looks at his phone while he eats.", "He looks at his phone before he eats.", "He stops eating when the phone rings."],
+          "answer": 0,
+          "why": "一边 … 一边 says that the two actions happen at the same time."
+        }
+      ],
+      "culture": "酸甜苦辣, \"sour, sweet, bitter, spicy\", isn't only about food. People use these four flavours in one breath to talk about the ups and downs of life. If somebody has tasted 酸甜苦辣, they have been through a lot."
+    }
+  ]
+}

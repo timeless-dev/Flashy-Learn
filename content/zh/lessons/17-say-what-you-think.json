@@ -1,0 +1,537 @@
+{
+  "slug": "say-what-you-think",
+  "title": "Say what you think",
+  "goal": "Give opinions, guess and pass on news.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "i-think",
+      "title": "I think, I thought",
+      "goal": "Give your opinion, disagree politely and say what you got wrong.",
+      "description": "Give your opinion in Chinese with 觉得 and 认为, and admit a wrong guess with 以为. Clear examples, common mistakes and a dialogue about a photo.",
+      "intro": "You can describe things. Now say what you think of them. Chinese has three words where English has \"think\", and one of them is special: it tells everybody that you were wrong.",
+      "sentence": {
+        "text": "我 以为 汉语 很 难，现在 我 觉得 很 有意思。",
+        "translation": "I thought Chinese was hard. Now I think it's fun.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "以为", "means": "thought (wrongly)", "note": "It says that things turned out differently.", "grammar": true },
+          { "t": "汉语", "means": "Chinese" },
+          { "t": "很 难，", "means": "hard" },
+          { "t": "现在", "means": "now" },
+          { "t": "我", "means": "I" },
+          { "t": "觉得", "means": "think, feel", "note": "The everyday word for an opinion.", "grammar": true },
+          { "t": "很 有意思。", "means": "interesting, fun" }
+        ]
+      },
+      "words": ["juede", "jianyi", "xiangxin", "zhongyao", "yiwei", "renwei", "wenhua", "wo-ye-zheme-xiang"],
+      "grammar": {
+        "title": "觉得, 认为 and 以为",
+        "body": [
+          "觉得 is the everyday \"I think\". Put it in front of a whole sentence. You don't need a word for \"that\": 我觉得这个很好, \"I think this one is good\". It is also \"to feel\": 我觉得很累. You may hear 我想 for \"I think, I suppose\" too, but to say how you find something, take 觉得.",
+          "认为 says the same with more weight. People use it for opinions they have reasons for, in a meeting or in the newspaper. 以为 is for what you thought and got wrong. 我以为你是老师 tells the other person that they aren't a teacher after all.",
+          "English says \"I don't think it's expensive\". Chinese usually puts the 不 where it belongs: 我觉得不贵. 我不觉得贵 is right too, and it sounds a little stronger, as if you disagree with somebody."
+        ],
+        "pattern": "person + 觉得 / 认为 / 以为 + whole sentence",
+        "table": {
+          "head": ["Word", "When", "Example"],
+          "rows": [
+            ["觉得", "everyday opinion or feeling", "我 觉得 很 好吃。"],
+            ["认为", "opinion with reasons, more formal", "我们 认为 健康 最 重要。"],
+            ["以为", "I thought so, but I was wrong", "我 以为 今天 是 星期天。"],
+            ["不 觉得", "I disagree", "我 不 觉得 贵。"]
+          ]
+        },
+        "examples": [
+          { "text": "我 觉得 这 条 裙子 太 贵 了。", "translation": "I think this skirt is too expensive." },
+          { "text": "经理 认为 这 件 事情 很 重要。", "translation": "The manager considers this matter very important." },
+          { "text": "我 以为 你 不 喜欢 咖啡。", "translation": "I thought you didn't like coffee." }
+        ],
+        "tip": "以为 hides a \"but\". If you can add \"but I was wrong\", it is the right word.",
+        "check": { "q": "You took somebody for a student, but they are the teacher. What do you tell them?", "options": ["我认为你是学生。", "我以为你是学生。", "我觉得你是学生。"], "answer": 1, "why": "Your thought was wrong, and only 以为 says that." }
+      },
+      "fill": [
+        {
+          "text": "对不起，我 __ 这 是 我 的 伞。",
+          "translation": "Sorry, I thought this was my umbrella.",
+          "options": ["相信", "建议", "以为"],
+          "answer": 2,
+          "why": "The umbrella belongs to somebody else. The thought was wrong, so it is 以为."
+        },
+        {
+          "text": "我 __ 你 去 看 医生。",
+          "translation": "I suggest you see a doctor.",
+          "options": ["建议", "认为", "以为"],
+          "answer": 0,
+          "why": "建议 is followed by the person and then by what they should do. With 认为 you would need 应该 as well."
+        },
+        { "text": "我 觉得 这 个 菜 __ 辣。", "translation": "I don't think this dish is spicy.", "options": ["没", "不", "别"], "answer": 1, "why": "Chinese puts 不 right in front of the word that isn't true: 觉得不辣." }
+      ],
+      "build": [
+        {
+          "en": "I think health is the most important thing.",
+          "tiles": ["我", "觉得", "健康", "最", "重要。"],
+          "also": [["健康", "我", "觉得", "最", "重要。"]]
+        },
+        { "en": "I thought you were a doctor.", "tiles": ["我", "以为", "你", "是", "医生。"] },
+        { "en": "I suggest we go by subway.", "tiles": ["我", "建议", "我们", "坐 地铁", "去。"] }
+      ],
+      "grow": [
+        { "text": "很 有意思。", "translation": "It's interesting.", "note": "A short opinion. Nobody needs to hear \"it is\"." },
+        { "text": "中国 文化 很 有意思。", "translation": "Chinese culture is interesting.", "note": "Now we know what it is about." },
+        { "text": "我 觉得 中国 文化 很 有意思。", "translation": "I think Chinese culture is interesting.", "note": "我觉得 goes in front, and the rest stays as it was." },
+        { "text": "我 觉得 中国 文化 很 有意思，我 朋友 也 这么 想。", "translation": "I think Chinese culture is interesting, and my friend thinks so too.", "note": "这么想 means \"to think like this\". 也 stands before it." }
+      ],
+      "mistakes": [
+        { "en": "What do you think of this dish?", "wrong": "你 觉得 这 个 菜 什么？", "right": "你 觉得 这 个 菜 怎么样？", "why": "什么 asks for a thing. When you want an opinion, ask how something is: 怎么样." },
+        { "en": "I think Chinese is fun. (And I still do.)", "wrong": "我 以为 汉语 很 有意思。", "right": "我 觉得 汉语 很 有意思。", "why": "以为 would tell people that you have changed your mind." }
+      ],
+      "dialogue": {
+        "scene": "Tom visits Wang Fang at home for the first time and looks at a photo on the wall.",
+        "lines": [
+          { "who": "Tom", "text": "这 张 照片 很 漂亮。她 是 你 姐姐 吗？", "translation": "This photo is beautiful. Is she your older sister?" },
+          { "who": "Wang Fang", "text": "不 是，她 是 我 妈妈。", "translation": "No, she's my mother." },
+          { "who": "Tom", "text": "你 妈妈？我 以为 她 是 你 姐姐！", "translation": "Your mother? I thought she was your sister!" },
+          { "who": "Wang Fang", "text": "她 听见 了 会 很 高兴。", "translation": "She'll be happy to hear that." },
+          { "who": "Tom", "text": "我 觉得 你 跟 她 很 像。", "translation": "I think you look a lot like her." },
+          { "who": "Wang Fang", "text": "大家 都 这么 说，但是 爸爸 认为 我 更 像 他。", "translation": "Everybody says so, but Dad is convinced that I look more like him." },
+          { "who": "Tom", "text": "我 觉得 你 妈妈 不 会 同意！", "translation": "I don't think your mother would agree!" }
+        ],
+        "check": { "q": "Who is in the photo?", "options": ["Wang Fang's sister", "Wang Fang as a child", "Wang Fang's mother"], "answer": 2, "why": "我以为她是你姐姐 tells you that the first guess was wrong. She is 妈妈." }
+      },
+      "test": [
+        {
+          "q": "Somebody says what they think, and you see it the same way. What do you answer?",
+          "options": ["我建议你。", "我也这么想。", "我以为是。", "我不相信。"],
+          "answer": 1,
+          "why": "我也这么想 is \"I think so too\". With 我以为是 you would say that you were wrong."
+        },
+        {
+          "q": "A friend tells you: 我以为你会来。 What happened?",
+          "options": ["You didn't come.", "You came too early.", "You are on your way."],
+          "answer": 0,
+          "why": "以为 is for a thought that turned out wrong. Your friend expected you, but you stayed away."
+        }
+      ],
+      "culture": "文化 is more than art and customs. It also means education: somebody who 有文化 has learned a lot. To say that a person 没文化 is a real insult."
+    },
+    {
+      "slug": "it-looks-like",
+      "title": "It looks like rain",
+      "goal": "Guess, and show how sure you are.",
+      "description": "Say maybe, probably and it looks like in Chinese with 可能, 大概, 好像 and 看起来. Learn how sure each word sounds, with a table and a taxi dialogue.",
+      "intro": "You look at the sky, at a tired friend, at the traffic, and you make a guess. Chinese has a word for each step between \"maybe\" and \"surely\". They all stand in the same place, so you only need to choose.",
+      "sentence": {
+        "text": "天 阴 了，好像 要 下雨 了。",
+        "translation": "The sky has clouded over. It looks like it's going to rain.",
+        "parts": [
+          { "t": "天", "means": "sky", "note": "You know 天 as \"day\". Here it is the sky." },
+          { "t": "阴 了，", "means": "has become cloudy" },
+          { "t": "好像", "means": "it looks like, it seems", "note": "You see a sign, here the clouds.", "grammar": true },
+          { "t": "要", "means": "is about to" },
+          { "t": "下雨 了。", "means": "to rain", "note": "Together with 要, 了 says that it is about to happen." }
+        ]
+      },
+      "words": ["haoxiang", "keneng", "dagai", "kanlai", "chabuduo", "bu-yiding", "siji", "yueliang"],
+      "grammar": {
+        "title": "How sure are you?",
+        "body": [
+          "好像 says that there are signs: you see, hear or feel something. 他好像病了, \"he seems to be ill\". 看来 is a conclusion and opens the sentence: 看来我们要迟到了, \"it looks like we'll be late\".",
+          "可能 is a simple \"maybe\". 大概 is \"probably\", and in front of a number it means \"about\": 大概二十分钟. 应该, which you know as \"should\", also says what you expect: 他应该到家了, \"he should be home by now\".",
+          "All these words stand before the verb. Before the person is fine too for 可能, 大概 and 好像: 可能他不来了.",
+          "To say how somebody or something looks, use 看起来 and an adjective: 你看起来很累, \"you look tired\"."
+        ],
+        "pattern": "person + 可能 / 大概 / 应该 / 好像 + verb",
+        "table": {
+          "head": ["What you mean", "Word", "Example"],
+          "rows": [["maybe", "可能", "他 可能 在 家。"], ["probably", "大概", "他 大概 在 家。"], ["I expect so", "应该", "他 应该 在 家。"], ["there are signs of it", "好像", "他 好像 在 家。"], ["this is how it looks", "看 起来", "他 看 起来 很 累。"]]
+        },
+        "examples": [
+          { "text": "你 看 起来 很 累。", "translation": "You look tired." },
+          { "text": "她 可能 不 来 了。", "translation": "Maybe she isn't coming any more." },
+          { "text": "从 我 家 到 机场 大概 要 一 个 小时。", "translation": "From my home to the airport it takes about an hour." }
+        ],
+        "tip": "Do you see or hear a sign? Then it is 好像. Are you only guessing? Then it is 可能.",
+        "check": { "q": "There is light in his window. How do you say \"He seems to be at home\"?", "options": ["他在家好像。", "他好像在家。", "好像在他家。"], "answer": 1, "why": "好像 stands before the verb 在, not at the end." }
+      },
+      "fill": [
+        {
+          "text": "我 家 离 公司 不 远，走路 __ 二十 分钟。",
+          "translation": "My home isn't far from the office, about 20 minutes on foot.",
+          "options": ["不一定", "看来", "大概"],
+          "answer": 2,
+          "why": "In front of a number 大概 means \"about\"."
+        },
+        {
+          "text": "他 今天 没 来 上课， __ 生病 了。",
+          "translation": "He didn't come to class today. Maybe he's ill.",
+          "options": ["可能", "差不多", "不一定"],
+          "answer": 0,
+          "why": "可能 is a guess and stands before the verb. 差不多 means \"almost\"."
+        },
+        {
+          "text": "你 __ 很 高兴，有 什么 好 消息？",
+          "translation": "You look happy. Is there good news?",
+          "options": ["看见", "看 起来", "觉得"],
+          "answer": 1,
+          "why": "看起来 says how somebody looks to others. 看见 is what your own eyes see."
+        }
+      ],
+      "build": [
+        {
+          "en": "Maybe they aren't coming any more.",
+          "tiles": ["他们", "可能", "不", "来", "了。"],
+          "also": [["可能", "他们", "不", "来", "了。"]]
+        },
+        {
+          "en": "The driver seems to have taken the wrong road.",
+          "tiles": ["司机", "好像", "走", "错", "路", "了。"],
+          "also": [["好像", "司机", "走", "错", "路", "了。"]]
+        },
+        { "en": "Tonight's moon looks very big.", "tiles": ["今天 晚上 的", "月亮", "看 起来", "很", "大。"] }
+      ],
+      "grow": [
+        { "text": "他 生病 了。", "translation": "He's ill.", "note": "A fact, no doubt about it." },
+        { "text": "他 好像 生病 了。", "translation": "He seems to be ill.", "note": "好像 turns the fact into a guess." },
+        { "text": "他 好像 生病 了，看 起来 很 累。", "translation": "He seems to be ill. He looks very tired.", "note": "看起来 gives the sign you noticed." },
+        {
+          "text": "他 好像 生病 了，看 起来 很 累，可能 要 休息 几 天。",
+          "translation": "He seems to be ill. He looks very tired and may need to rest for a few days.",
+          "note": "可能 stands before 要. The person stays the same, so one 他 is enough."
+        }
+      ],
+      "mistakes": [
+        { "en": "You look tired.", "wrong": "你 看 很 累。", "right": "你 看 起来 很 累。", "why": "看 alone means that you look at something. How you look to others is 看起来." },
+        { "en": "Maybe he's at home.", "wrong": "他 在 家 可能。", "right": "他 可能 在 家。", "why": "可能 goes before the verb, not at the end of the sentence." }
+      ],
+      "dialogue": {
+        "scene": "Anna is in a taxi to the airport. Nothing is moving.",
+        "lines": [
+          { "who": "Anna", "text": "去 机场 大概 要 多 长 时间？", "translation": "About how long does it take to the airport?" },
+          { "who": "Driver", "text": "不 堵车 的话，差不多 半 个 小时。", "translation": "Without a traffic jam, about half an hour." },
+          { "who": "Anna", "text": "但是 现在 好像 堵车 了。", "translation": "But it looks like there's a traffic jam now." },
+          { "who": "Driver", "text": "对，前面 可能 发生 了 什么 事情。", "translation": "Right. Maybe something has happened up ahead." },
+          { "who": "Anna", "text": "看来 我 要 迟到 了。", "translation": "It looks like I'm going to be late." },
+          { "who": "Driver", "text": "不一定。您 看，前面 的 车 走 了！", "translation": "Not necessarily. Look, the one in front is moving!" },
+          { "who": "Anna", "text": "那 是 自行车！", "translation": "That's a bicycle!" }
+        ],
+        "check": { "q": "How long does the trip take without a traffic jam?", "options": ["Almost two hours", "About half an hour", "Nobody can say"], "answer": 1, "why": "The driver says 差不多半个小时, \"about half an hour\"." }
+      },
+      "test": [
+        {
+          "q": "You ask a friend whether they are coming tomorrow. The answer is 不一定。 What does it mean?",
+          "options": ["Certainly not.", "Of course!", "Maybe, maybe not."],
+          "answer": 2,
+          "why": "不一定 leaves it open. It is not a no."
+        },
+        { "q": "You see dark clouds. Which sentence fits?", "options": ["看来要下雨了。", "要看起来下雨。", "雨大概二十分钟。"], "answer": 0, "why": "看来 opens the sentence and draws a conclusion from what you see." }
+      ],
+      "culture": "The writer Hu Shi made up a famous Mr. 差不多, for whom everything is close enough. When Mr. 差不多 falls ill, a vet comes instead of the doctor. That is nearly the same too, thinks the patient, and dies."
+    },
+    {
+      "slug": "i-heard",
+      "title": "I heard that …",
+      "goal": "Pass on news and report what somebody asked.",
+      "description": "Pass on news in Chinese with 听说 and report questions the right way: 他问我去不去, without 吗. With a clear table, exercises and an office rumour.",
+      "intro": "\"I heard that …\" is how half of all conversations start. Chinese needs just two syllables for it. You also learn to pass on a question that somebody asked you, and there 吗 has to go.",
+      "sentence": {
+        "text": "听说 李明 要 搬家，他 问 我 能 不 能 帮忙。",
+        "translation": "I heard Li Ming is moving. He asked me whether I could help.",
+        "parts": [
+          { "t": "听说", "means": "I heard that", "note": "Made of \"hear\" and \"say\". You can leave out 我.", "grammar": true },
+          { "t": "李明", "means": "Li Ming" },
+          { "t": "要", "means": "is going to" },
+          { "t": "搬家，", "means": "to move house" },
+          { "t": "他 问 我", "means": "he asked me" },
+          { "t": "能 不 能", "means": "whether I can", "note": "Yes or no? The verb is there twice, so no word for \"whether\" is needed.", "grammar": true },
+          { "t": "帮忙。", "means": "to help" }
+        ]
+      },
+      "words": ["tingshuo", "xinwen", "jiemu", "baozhi", "wangzhan", "mingren", "guojia", "lishi"],
+      "grammar": {
+        "title": "Pass on what you heard",
+        "body": [
+          "听说 stands at the beginning, and the news follows directly: 听说她要结婚了, \"I hear she's getting married\". If you know who told you, put that person in the middle: 我听王芳说, \"I heard from Wang Fang that\".",
+          "With 他说 you repeat what somebody said. There is no word for \"that\" and no change of tense. Only the person changes: 我很忙 becomes 他说他很忙.",
+          "A reported question can't have 吗. Say the verb twice with 不 in the middle: 你去吗？ becomes 他问我去不去, \"he asked me whether I'm going\". If the question has a question word, nothing changes: 他问我什么时候去."
+        ],
+        "pattern": "person + 问 + person + verb + 不 + verb",
+        "table": {
+          "head": ["What was said", "How you pass it on"],
+          "rows": [["“我 很 忙。”", "他 说 他 很 忙。"], ["“你 去 吗？”", "他 问 我 去 不 去。"], ["“你 有 时间 吗？”", "他 问 我 有 没有 时间。"], ["“你 什么 时候 去？”", "他 问 我 什么 时候 去。"]]
+        },
+        "examples": [
+          { "text": "听说 那 个 节目 很 有意思。", "translation": "I hear that programme is interesting." },
+          { "text": "我 听 小雨 说 你 会 唱 中国 歌。", "translation": "I heard from Xiaoyu that you can sing Chinese songs." },
+          { "text": "报纸 上 有 一 条 新闻，说 那 个 名人 要 结婚 了。", "translation": "There's some news in the paper: that celebrity is getting married." }
+        ],
+        "tip": "No 吗 inside a reported question. The verb asks twice instead: 去不去, 是不是, 有没有.",
+        "check": { "q": "How do you say \"He asked me whether I'm busy\"?", "options": ["他问我忙不忙。", "他问我忙吗。", "他问我不忙。"], "answer": 0, "why": "The question is only reported, so 吗 goes and the word is there twice: 忙不忙." }
+      },
+      "fill": [
+        {
+          "text": "__ 那 个 名人 来 过 我们 学校。",
+          "translation": "I hear that celebrity has been to our school.",
+          "options": ["听见", "听说", "说话"],
+          "answer": 1,
+          "why": "听说 is for news that reached you. 听见 is a sound that your own ears hear."
+        },
+        { "text": "妈妈 问 我 饿 __ 饿。", "translation": "Mum asked me whether I'm hungry.", "options": ["吗", "也", "不"], "answer": 2, "why": "\"Whether\" is the word twice with 不 in the middle: 饿不饿." },
+        { "text": "我 __ 老师 说 明天 不 上课。", "translation": "I heard from the teacher that there's no class tomorrow.", "options": ["听", "问", "对"], "answer": 0, "why": "Name the person between 听 and 说: 听老师说." }
+      ],
+      "build": [
+        {
+          "en": "I hear this website is very good.",
+          "tiles": ["听说", "这 个", "网站", "很", "好。"],
+          "also": [["这 个", "网站", "听说", "很", "好。"]]
+        },
+        { "en": "He asked me whether I like history.", "tiles": ["他", "问", "我", "喜欢 不 喜欢", "历史。"] },
+        { "en": "Xiaoyu says she isn't coming after all.", "tiles": ["小雨", "说", "她", "不", "来", "了。"] }
+      ],
+      "grow": [
+        { "text": "她 要 结婚 了。", "translation": "She's getting married.", "note": "The news itself." },
+        { "text": "听说 她 要 结婚 了。", "translation": "I hear she's getting married.", "note": "听说 in front tells people that you only heard it." },
+        { "text": "我 听 同事 说 她 要 结婚 了。", "translation": "I heard from a colleague that she's getting married.", "note": "The person who told you stands between 听 and 说." },
+        { "text": "我 听 同事 说 她 要 结婚 了，你 知道 吗？", "translation": "I heard from a colleague that she's getting married. Did you know?", "note": "Now you ask a real question, so 吗 is back." }
+      ],
+      "mistakes": [
+        { "en": "I asked him whether he's coming.", "wrong": "我 问 他 来 吗。", "right": "我 问 他 来 不 来。", "why": "吗 is only for questions you ask right now. In a reported question the verb is there twice." },
+        { "en": "I heard you're moving.", "wrong": "我 听见 你 要 搬家 了。", "right": "听说 你 要 搬家 了。", "why": "听见 means that you heard a sound. For news, use 听说." }
+      ],
+      "dialogue": {
+        "scene": "Monday morning at the office. Xiaomei has big news about Manager Chen.",
+        "lines": [
+          { "who": "Xiaomei", "text": "听说 陈 经理 要 离开 公司 了！", "translation": "I hear Manager Chen is leaving the company!" },
+          { "who": "Li Ming", "text": "你 是 听 谁 说 的？", "translation": "Who did you hear that from?" },
+          { "who": "Xiaomei", "text": "小雨。她 看见 陈 经理 在 一 个 网站 上 看 机票。", "translation": "Xiaoyu. She saw Manager Chen looking at plane tickets on a website." },
+          { "who": "Li Ming", "text": "那 是 因为 陈 经理 要 去 旅游！", "translation": "That's because Manager Chen is going on a trip!" },
+          { "who": "Xiaomei", "text": "你 怎么 知道？", "translation": "How do you know?" },
+          { "who": "Li Ming", "text": "昨天 陈 经理 问 我 夏天 去 哪 个 国家 最 好。", "translation": "Yesterday Manager Chen asked me which country is best to visit in summer." },
+          { "who": "Xiaomei", "text": "怎么办？我 已经 告诉 大家 了！", "translation": "What do I do now? I've already told everybody!" },
+          { "who": "Li Ming", "text": "没关系，大家 也 已经 告诉 陈 经理 了。", "translation": "Never mind. Everybody has already told Manager Chen too." }
+        ],
+        "check": { "q": "What is Manager Chen really planning?", "options": ["A new job", "A new website", "A holiday"], "answer": 2, "why": "The plane tickets are for a trip: 要去旅游." }
+      },
+      "test": [
+        { "q": "A colleague asked you: 你会游泳吗？ How do you pass it on?", "options": ["他问我会游泳吗。", "他问我会不会游泳。", "他问我游泳会不会。", "他说我会不会游泳。"], "answer": 1, "why": "吗 goes, and the first verb is there twice: 会不会游泳." },
+        { "q": "How do you say \"I heard from Anna that the exam is difficult\"?", "options": ["我听说安娜考试很难。", "安娜听说考试很难。", "我听安娜说考试很难。"], "answer": 2, "why": "The person who told you stands between 听 and 说." }
+      ],
+      "culture": "Every evening at seven, TV stations all over China show the same programme: 新闻联播, the national news. It has been on air since 1978, and its opening tune is one of the best-known in the country."
+    },
+    {
+      "slug": "actually",
+      "title": "Actually, of course, really",
+      "goal": "Add feeling and honesty to what you say.",
+      "description": "Make your Chinese livelier with 其实, 当然, 一定 and 真. Learn where each word stands and why 真 is an exclamation, with examples and a dinner dialogue.",
+      "intro": "Actually, I'm not hungry. Of course you can! It's really cold! These little words say how you mean something. They have fixed places in a Chinese sentence, and 真 has one rule that surprises most learners.",
+      "sentence": {
+        "text": "今天 真 冷！其实 我 不 喜欢 冬天。",
+        "translation": "It's really cold today! Actually, I don't like winter.",
+        "parts": [
+          { "t": "今天", "means": "today" },
+          { "t": "真", "means": "really", "note": "It calls out what you feel. No 很 next to it.", "grammar": true },
+          { "t": "冷！", "means": "cold" },
+          { "t": "其实", "means": "actually", "note": "It opens the sentence and says how things really are.", "grammar": true },
+          { "t": "我", "means": "I" },
+          { "t": "不 喜欢", "means": "don't like" },
+          { "t": "冬天。", "means": "winter" }
+        ]
+      },
+      "words": ["qishi", "zhen", "dangran", "yiding", "feichang", "tebie", "zhishi", "zhen-de-ma"],
+      "grammar": {
+        "title": "Where 其实, 当然, 一定 and 真 stand",
+        "body": [
+          "其实, \"actually\", and 当然, \"of course\", comment on the whole sentence. They open it or stand right after the person: 其实我不饿 or 我其实不饿. 当然 is also an answer: 当然可以！",
+          "一定 says that you are sure, or that something must happen. It stands before the verb, often with 会 or 要: 他一定会来, \"he'll definitely come\", and 你一定要来, \"you really must come\".",
+          "真 with an adjective is an exclamation: 真漂亮！ You feel it right now. For a plain description take 很, 非常 or 特别. So \"a really good teacher\" is 一个非常好的老师. 真 can't stand there."
+        ],
+        "pattern": "真 + adjective！ · 非常 + adjective + 的 + noun",
+        "table": {
+          "head": ["Word", "Where it stands", "Example"],
+          "rows": [
+            ["其实", "first, or after the person", "其实 我 不 饿。"],
+            ["当然", "first, or after the person", "当然 可以！"],
+            ["一定", "before the verb", "你 一定 要 来！"],
+            ["真", "before an adjective, called out", "真 漂亮！"],
+            ["非常", "before an adjective", "他 是 一 个 非常 好 的 老师。"]
+          ]
+        },
+        "examples": [
+          { "text": "其实 我 不 会 做饭。", "translation": "Actually, I can't cook." },
+          { "text": "他 一定 会 喜欢 这 个 礼物。", "translation": "He'll definitely like this present." },
+          { "text": "这 个 故事 真 有意思！", "translation": "This story is really interesting!" }
+        ],
+        "tip": "真 calls out what you feel. 非常 describes how something is.",
+        "check": {
+          "q": "How do you say \"She is a really good doctor\"?",
+          "options": ["她是一个真好的医生。", "她是一个非常好的医生。", "她是一个好非常的医生。"],
+          "answer": 1,
+          "why": "Before 的 and a noun you describe, you don't exclaim. That takes 非常, not 真."
+        }
+      },
+      "fill": [
+        { "text": "你 __ 要 小心！", "translation": "You really must be careful!", "options": ["太", "非常", "一定"], "answer": 2, "why": "一定要 is a strong \"must\". 太 and 非常 stand before adjectives, not before 要." },
+        { "text": "我 可以 坐 在 这儿 吗？ __ 可以！", "translation": "May I sit here? Of course!", "options": ["当然", "特别", "只是"], "answer": 0, "why": "当然可以 is the friendly yes to a request." },
+        { "text": "我 没 生气， __ 有点儿 累。", "translation": "I'm not angry, I'm just a bit tired.", "options": ["当然", "只是", "一定"], "answer": 1, "why": "只是 makes something small: it is only that and nothing more." }
+      ],
+      "build": [
+        {
+          "en": "Actually, I don't like coffee.",
+          "tiles": ["其实", "我", "不", "喜欢", "咖啡。"],
+          "also": [["我", "其实", "不", "喜欢", "咖啡。"]]
+        },
+        { "en": "This present is really beautiful!", "tiles": ["这 个", "礼物", "真", "漂亮！"] },
+        { "en": "She will definitely be very happy.", "tiles": ["她", "一定", "会", "很", "高兴。"] }
+      ],
+      "grow": [
+        { "text": "我 不 饿。", "translation": "I'm not hungry.", "note": "A plain sentence." },
+        { "text": "其实 我 不 饿。", "translation": "Actually, I'm not hungry.", "note": "其实 says that others may have thought something else." },
+        { "text": "其实 我 不 饿，只是 有点儿 渴。", "translation": "Actually, I'm not hungry, just a bit thirsty.", "note": "只是 stands before what is true instead." },
+        { "text": "其实 我 不 饿，只是 有点儿 渴，想 喝 一点儿 水。", "translation": "Actually, I'm not hungry, just a bit thirsty, and I'd like some water.", "note": "The person is still 我, so you don't say it again." }
+      ],
+      "mistakes": [
+        { "en": "This is a really good present.", "wrong": "这 是 一 个 真 好 的 礼物。", "right": "这 是 一 个 非常 好 的 礼物。", "why": "真 doesn't stand in a description before 的 and a noun. Use 非常 or 很." },
+        { "en": "It's really cold today!", "wrong": "今天 真 很 冷！", "right": "今天 真 冷！", "why": "真 already does the job of 很. Take one of them, not both." }
+      ],
+      "dialogue": {
+        "scene": "David has cooked Chinese food for the first time. Xiaomei is the guest.",
+        "lines": [
+          { "who": "David", "text": "你 尝 一下，好吃 吗？", "translation": "Try it. Does it taste good?" },
+          { "who": "Xiaomei", "text": "当然 好吃！你 做 得 非常 好。", "translation": "Of course it does! You did very well." },
+          { "who": "David", "text": "真的吗？你 吃 得 很 慢。", "translation": "Really? You're eating very slowly." },
+          { "who": "Xiaomei", "text": "其实 我 只是 不 太 饿。", "translation": "Actually, I'm just not very hungry." },
+          { "who": "David", "text": "我 自己 尝尝。真 辣！", "translation": "Let me try it myself. That's really hot!" },
+          { "who": "Xiaomei", "text": "对，特别 辣。你 有 牛奶 吗？", "translation": "Yes, extremely hot. Do you have any milk?" },
+          { "who": "David", "text": "有，喝 完 牛奶，我们 出去 吃 吧！", "translation": "I do. After the milk, let's go out to eat!" }
+        ],
+        "check": {
+          "q": "Why does Xiaomei eat so slowly?",
+          "options": ["The food is too spicy", "The food is already cold", "There is too much milk in it"],
+          "answer": 0,
+          "why": "只是不太饿 was a polite excuse. The truth comes later: 特别辣."
+        }
+      },
+      "test": [
+        { "q": "A friend shows you a new dress. What do you call out?", "options": ["真很漂亮！", "真漂亮的！", "真漂亮！"], "answer": 2, "why": "真 goes directly before the adjective. No 很 and no 的." },
+        {
+          "q": "Somebody invites you and says: 你一定要来！ What do they mean?",
+          "options": ["You can come if you like.", "You really must come!", "You are probably coming."],
+          "answer": 1,
+          "why": "一定要 leaves no doubt: they really want you there."
+        }
+      ],
+      "culture": "Say two sentences in Chinese and you will hear 你的汉语真好！ The classic modest answer is 哪里哪里, word for word \"where, where?\", as if the compliment were meant for somebody else. Younger people often just say 谢谢."
+    },
+    {
+      "slug": "not-at-all",
+      "title": "Not at all, not even one",
+      "goal": "Say no with emphasis: not at all, not even one, even he.",
+      "description": "Say not at all and not even one in Chinese with 一点儿也不, 一个也没 and 连…都. With a pattern table, common mistakes, a dialogue and a short story.",
+      "intro": "\"Not tired\" is a fact. \"Not tired at all\" has feeling. Chinese gets there by putting the smallest thing it can find in front: not even a bit, not even one. The word 连 adds the surprise of \"even\".",
+      "sentence": {
+        "text": "他 连 一 个 汉字 也 不 认识。",
+        "translation": "He doesn't know even one Chinese character.",
+        "parts": [
+          { "t": "他", "means": "he" },
+          { "t": "连", "means": "even", "note": "It points at the surprising thing.", "grammar": true },
+          { "t": "一 个 汉字", "means": "one character", "note": "It stands before the verb here." },
+          { "t": "也", "means": "also", "note": "The partner of 连. 都 is fine as well.", "grammar": true },
+          { "t": "不 认识。", "means": "doesn't know, can't read" }
+        ]
+      },
+      "words": ["lian-1469", "wuliao", "mei-yisi", "pa", "kunnan", "wang-452", "jiu-720", "yan"],
+      "grammar": {
+        "title": "The smallest thing comes first",
+        "body": [
+          "For \"not at all\", put 一点儿 in front, then 也 or 都, then the no: 我一点儿也不累, \"I'm not tired at all\". 也 and 都 are both right.",
+          "For \"not a single one\", use 一, a measure word and the thing: 我一个人也不认识, \"I don't know a single person\". The thing moves in front of the verb. That is the part English speakers forget.",
+          "连 means \"even\". Put it before whatever is surprising and never forget its partner 都 or 也: 连孩子都知道, \"even children know that\". You can use it for a yes as well as for a no."
+        ],
+        "pattern": "连 + thing or person + 都 / 也 + verb",
+        "table": {
+          "head": ["Pattern", "Example", "Meaning"],
+          "rows": [
+            ["一点儿 也 不 …", "我 一点儿 也 不 累。", "I'm not tired at all."],
+            ["一 个 … 也 没 …", "我 一 个 人 也 没 看见。", "I didn't see a single person."],
+            ["连 … 都 …", "连 小孩儿 都 知道。", "Even children know it."],
+            ["连 … 也 不 …", "他 连 名字 也 不 会 写。", "He can't even write his name."]
+          ]
+        },
+        "examples": [
+          { "text": "这 个 节目 一点儿 也 不 无聊。", "translation": "This programme isn't boring at all." },
+          { "text": "他 连 我 的 名字 都 忘 了！", "translation": "He even forgot my name!" },
+          { "text": "她 一点儿 都 不 怕 困难。", "translation": "She isn't afraid of difficulties at all." }
+        ],
+        "tip": "Smallest thing, then 也 or 都, then no. The order never changes.",
+        "check": { "q": "How do you say \"I don't drink any alcohol at all\"?", "options": ["我不喝一点儿酒。", "我也不喝一点儿酒。", "我一点儿酒也不喝。"], "answer": 2, "why": "一点儿酒 moves in front, 也 follows, and 不喝 comes last." }
+      },
+      "fill": [
+        { "text": "我 __ 也 不 怕。", "translation": "I'm not afraid at all.", "options": ["有点儿", "一点儿", "特别"], "answer": 1, "why": "一点儿也不 is \"not at all\". 有点儿 means \"a bit\" and can't have 也不 after it." },
+        { "text": "他 太 忙 了， __ 饭 都 没 吃。", "translation": "He was so busy that he didn't even eat.", "options": ["连", "把", "跟"], "answer": 0, "why": "连 and 都 belong together: not even the meal." },
+        { "text": "教室 里 一 个 人 __ 没有。", "translation": "There isn't a single person in the classroom.", "options": ["不", "就", "也"], "answer": 2, "why": "After 一个人 comes 也 or 都, and then the no." }
+      ],
+      "build": [
+        { "en": "This exam isn't difficult at all.", "tiles": ["这 次", "考试", "一点儿", "也", "不", "难。"] },
+        { "en": "Even the teacher doesn't know.", "tiles": ["连", "老师", "也", "不", "知道。"] },
+        {
+          "en": "I didn't buy a single thing.",
+          "tiles": ["我", "一 件 东西", "也", "没", "买。"],
+          "also": [["一 件 东西", "我", "也", "没", "买。"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 不 累。", "translation": "I'm not tired.", "note": "The plain no." },
+        { "text": "我 一点儿 也 不 累。", "translation": "I'm not tired at all.", "note": "一点儿也 goes in front of 不." },
+        { "text": "我 走 了 三 个 小时，一点儿 也 不 累。", "translation": "I walked for three hours and I'm not tired at all.", "note": "What you did comes first, with the time after the verb." },
+        { "text": "我 走 了 三 个 小时，连 水 都 没 喝，一点儿 也 不 累。", "translation": "I walked for three hours, didn't even drink any water, and I'm not tired at all.", "note": "连水都没喝 adds the surprise. 水 stands before the verb." }
+      ],
+      "mistakes": [
+        { "en": "I have no money at all.", "wrong": "我 没有 钱 一点儿。", "right": "我 一点儿 钱 也 没有。", "why": "\"At all\" comes last in English. In Chinese 一点儿 and the thing come before the verb, with 也 or 都." },
+        { "en": "He didn't even say goodbye.", "wrong": "他 连 再见 没 说。", "right": "他 连 再见 都 没 说。", "why": "连 never works alone. It needs 都 or 也 before the verb." }
+      ],
+      "dialogue": {
+        "scene": "The day after a party. Xiaomei asks Li Ming how it was.",
+        "lines": [
+          { "who": "Xiaomei", "text": "昨天 的 晚会 怎么样？", "translation": "How was the party yesterday?" },
+          { "who": "Li Ming", "text": "没意思，我 一 个 人 也 不 认识。", "translation": "Boring. I didn't know a single person." },
+          { "who": "Xiaomei", "text": "你 没 跟 别人 聊天儿 吗？", "translation": "Didn't you chat with anybody?" },
+          { "who": "Li Ming", "text": "有 一 个 人 一直 跟 我 讲 他 的 猫。", "translation": "One man kept telling me about his cat." },
+          { "who": "Xiaomei", "text": "真 无聊！你 喝 酒 了 吗？", "translation": "How boring! Did you have a drink?" },
+          { "who": "Li Ming", "text": "没有，我 连 水 都 没 喝。", "translation": "No, I didn't even have water." },
+          { "who": "Xiaomei", "text": "那 你 为什么 不 回家？", "translation": "Then why didn't you go home?" },
+          { "who": "Li Ming", "text": "因为 蛋糕 特别 好吃！", "translation": "Because the cake was really delicious!" }
+        ],
+        "check": { "q": "Why did Li Ming stay?", "options": ["Because of the cat", "Because of the cake", "Because of an old friend"], "answer": 1, "why": "Li Ming knew nobody and didn't even drink water, but 蛋糕特别好吃." }
+      },
+      "story": {
+        "title": "Dad makes soup",
+        "lines": [
+          { "text": "爸爸 说 做饭 一点儿 也 不 难。", "translation": "Dad says cooking isn't difficult at all." },
+          { "text": "昨天 妈妈 不 在 家，他 第 一 次 自己 做 汤。", "translation": "Yesterday Mum wasn't at home, and he made soup by himself for the first time." },
+          { "text": "我 问 他 要 不 要 帮忙，他 说 不用。", "translation": "I asked him whether he wanted help. He said there was no need." },
+          { "text": "一 个 小时 以后，汤 做 好 了，看 起来 非常 不错。", "translation": "An hour later the soup was ready. It looked really good." },
+          { "text": "我 尝 了 一下，觉得 味道 很 奇怪。", "translation": "I tried it and thought it tasted strange." },
+          { "text": "“爸爸，汤 怎么 是 甜 的？”", "translation": "\"Dad, why is the soup sweet?\"" },
+          { "text": "爸爸 也 尝 了 一下，说：“我 以为 那 是 盐！”", "translation": "Dad tried it too and said: \"I thought that was salt!\"" },
+          { "text": "那 天 晚上，连 猫 都 不 想 喝 他 的 汤。", "translation": "That evening, not even the cat wanted his soup." }
+        ],
+        "check": {
+          "q": "What went wrong with the soup?",
+          "options": ["There was sugar in it instead of salt", "The cat had already tried it", "It wasn't ready in time"],
+          "answer": 0,
+          "why": "The soup is 甜, \"sweet\". 我以为那是盐 tells you that it wasn't salt."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"The film isn't boring at all\"?", "options": ["电影不无聊一点儿。", "电影一点儿也不无聊。", "电影也不一点儿无聊。"], "answer": 1, "why": "一点儿, then 也, then 不 and the word." },
+        {
+          "q": "Somebody says about a game: 连三岁的孩子都会。 What do they mean?",
+          "options": ["Only children may play.", "It takes three years.", "It is very easy."],
+          "answer": 2,
+          "why": "连…都 points at the surprising case: if even a three-year-old can do it, it is easy."
+        }
+      ],
+      "culture": "At a Chinese dinner people toast with 干杯, word for word \"dry the glass\". If you don't want alcohol, you can say 以茶代酒, \"tea instead of alcohol\", and raise your teacup. It is a well-known phrase and a polite way out."
+    }
+  ]
+}

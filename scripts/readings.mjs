@@ -5,10 +5,11 @@ import { existsSync, readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import path from "node:path";
 import { romanizeKorean } from "../src/lib/hangul.ts";
-import { isHan, splitPinyin, toneOf } from "../src/lib/chinese.ts";
+import { isHan, markPinyin } from "../src/lib/chinese.ts";
 import { furigana, kanaSound, kanaToRomaji, plainReading } from "../src/lib/japanese.ts";
-import { japaneseTexts, readLessons } from "./lessons-lib.mjs";
-import { kanaText, plainText, romajiOf } from "../src/lib/ruby.ts";
+import { chineseWords, dictionary, learnChinese } from "./chinese-lib.mjs";
+import { chineseTexts, japaneseTexts, readLessons } from "./lessons-lib.mjs";
+import { kanaText, pinyinOf, plainText, romajiOf } from "../src/lib/ruby.ts";
 import { textsWithReadings } from "./readings-lib.mjs";
 import { scriptRuns } from "../src/lib/readings.ts";
 
@@ -23,7 +24,11 @@ const FIXES = {
     静かくなかった: "shizukakunakatta", 静かくなかったです: "shizukakunakatta desu", 静かくなりました: "shizukaku narimashita", 買あない: "kaanai", 買いない: "kainai", 買られる: "kairareru", 帰ます: "kaemasu", 書ます: "kamasu",
     来おう: "koou", 来ば: "kuba", 来ろう: "korou", 行っじゃった: "ijjatta", 飲って: "notte", 飲よう: "noyou", 飲みる: "nomiru", 待させる: "masaseru",
   },
-  zh: {},
+  zh: { 可以放心地退出去: "kěyǐ fàngxīn de tuì chūqù", 用心地听: "yòngxīn de tīng", 在雪地上滑行: "zài xuědì shang huáxíng", 往后退: "wǎng hòu tuì", 他本能地往后退: "tā běnnéng de wǎng hòu tuì",
+    西北风: "xīběifēng", 西餐厅: "xīcāntīng", 中餐厅: "zhōngcāntīng", 被公认为: "bèi gōngrèn wéi", 被评选为: "bèi píngxuǎn wéi", 流行性感冒: "liúxíngxìng gǎnmào", 网球场: "wǎngqiúchǎng", 足球场: "zúqiúchǎng",
+    天空中: "tiānkōng zhōng", 医学生: "yīxuéshēng", 医学院: "yīxuéyuàn", 发动机: "fādòngjī", 热气球: "rèqìqiú", 书画展: "shūhuàzhǎn", 手工艺品: "shǒugōng yìpǐn", 零售价: "língshòujià", 眼看着车开走了: "yǎnkànzhe chē kāizǒu le",
+    接受不了: "jiēshòu buliǎo", 连上网: "liánshàng wǎng", 结果他真做到了: "jiéguǒ tā zhēn zuòdào le", 何以见得: "héyǐ jiàndé", 居住地: "jūzhùdì", 大写字母: "dàxiě zìmǔ", 小写字母: "xiǎoxiě zìmǔ", 一百一十: "yìbǎi yīshí",
+    来源于生活: "láiyuán yú shēnghuó", 提心吊胆地过日子: "tíxīn-diàodǎn de guò rìzi", 日子过得很滋润: "rìzi guò de hěn zīrùn", 转过身来: "zhuǎn guò shēn lái", 靠过道: "kào guòdào", "以前孩子们上学得走两个小时山路，现在十分钟就到了": "yǐqián háizimen shàngxué děi zǒu liǎng ge xiǎoshí shānlù, xiànzài shí fēnzhōng jiù dào le", "李明一五点起床。": "Lǐ Míng yī wǔ diǎn qǐchuáng." },
   ko: {},
 };
 
@@ -41,26 +46,6 @@ const halves = (cards) => {
 const SIGNS = { "，": ",", "、": ",", "。": ".", "？": "?", "！": "!", "：": ":", "「": '"', "」": '"', "『": '"', "』": '"', "（": "(", "）": ")", "＿": "_" };
 const tidy = (s) => s.replace(/[，、。？！：「」『』（）＿]/g, (c) => SIGNS[c]).replace(/\s+([,.?!:)])/g, "$1").replace(/([(])\s+/g, "$1").replace(/\s*([/_])\s*/g, "$1").replace(/~\s+/g, "~").replace(/…(\s*…)+/g, "…").replace(/\s+/g, " ").trim();
 const cardsOf = (lang) => read(lang, "cards").map((c) => ({ ...c, example: (c.example ?? "").replace(/[{}]/g, "") }));
-
-/** Counts how each word is read, and gives the reading it has nearly every time. */
-function dictionary() {
-  const all = new Map();
-  return {
-    has: (word) => all.has(word),
-    add(word, reading, weight = 1) {
-      const r = all.get(word) ?? all.set(word, new Map()).get(word);
-      r.set(reading, (r.get(reading) ?? 0) + weight);
-    },
-    /** `sure`: the share of cases the most common reading needs. */
-    get(word, sure = 0.75) {
-      const r = all.get(word);
-      if (!r) return null;
-      const total = [...r.values()].reduce((a, b) => a + b, 0);
-      const [best, n] = [...r].sort((a, b) => b[1] - a[1])[0];
-      return n / total >= sure ? best : null;
-    },
-  };
-}
 
 function report(lang, cards, say, want) {
   let right = 0;
@@ -119,61 +104,58 @@ const makers = {
 
   zh(cards, runs) {
     const { pinyin } = require("pinyin-pro");
-    const learn = (list) => {
-      const dict = dictionary();
-      for (const c of cards) if (c.romanization) dict.add(c.term, c.romanization.toLowerCase(), 3);
-      // The words of an example sentence, matched with their pinyin one character at a time.
-      for (const c of list) {
-        const chars = [...c.example].filter(isHan);
-        let i = 0;
-        const words = (c.example_romanization ?? "").toLowerCase().split(/[^\p{L}\p{M}'’]+/u).filter(Boolean);
-        const parts = splitPinyin(words.join(" "), chars.length);
-        if (!parts) continue;
-        for (const w of words) {
-          let n = 0;
-          for (let l = 0; i + n < parts.length && l < w.replace(/['’]/g, "").length; n++) l += parts[i + n].length;
-          dict.add(chars.slice(i, i + n).join(""), w);
-          i += n;
-        }
-      }
-      return dict;
-    };
-    const maker = (dict) => (text) => {
+    const learn = (list) => learnChinese(cards, list);
+    const maker = (dict, own = {}) => (text) => {
       const chars = [...text];
       const single = pinyin(text, { type: "array", toneSandhi: false, nonZh: "spaced" });
       const usual = single.length === chars.length ? single : chars.map((c) => pinyin(c));
-      const out = [];
-      for (let i = 0; i < chars.length; ) {
-        let n = Math.min(8, chars.length - i);
-        let r = null;
-        for (; n > 0; n--) {
-          const w = chars.slice(i, i + n).join("");
-          if ([...w].every(isHan) && (r = dict.get(w, n === 1 ? 0.9 : 0.6))) break;
+      // The cut with the fewest words, where a lone character that is no known word counts double: 有 时间, not 有时 间.
+      const best = [{ cost: 0 }];
+      chars.forEach((c, i) => {
+        for (let n = 1; n <= Math.min(8, chars.length - i); n++) {
+          const word = chars.slice(i, i + n).join("");
+          if (n > 1 && ![...word].every(isHan)) break;
+          const r = isHan(c) ? ((n > 1 && own[word]) || dict.get(word, n === 1 ? 0.9 : 0.6)) : null;
+          if (!r && n > 1) continue;
+          const cost = best[i].cost + (own[word] && r ? 1 : r ? 1.1 : own[word] ? 1.2 : 2);
+          if (!best[i + n] || cost <= best[i + n].cost) best[i + n] = { cost, from: i, word, r: r ?? usual[i] };
         }
-        if (!r) [n, r] = [1, usual[i]];
-        out.push({ word: chars.slice(i, i + n).join(""), r });
-        i += n;
-      }
-      // 一 and 不 change their tone with the next syllable, unless 一 is a number.
+      });
+      const out = [];
+      for (let i = chars.length; i > 0; i = best[i].from) out.unshift(best[i]);
       out.forEach((w, i) => {
-        const next = out[i + 1];
-        if (!next || !isHan(next.word[0])) return;
-        const tone = next.word[0] === "个" ? 4 : toneOf(splitPinyin(next.r, [...next.word].length)?.[0] ?? next.r);
         const before = out[i - 1]?.word ?? "";
         if (w.word === "得" && isHan(before.at(-1) ?? "")) w.r = /^(我|你|您|他|她|我们|你们|他们|她们|就|都|也|还|总|必|非|可)$/.test(before) ? "děi" : "de";
         if (w.word === "地" && [...before].length > 1) w.r = "de";
+        // 张医生 is Doctor Zhang.
+        if (/^[王李张陈刘杨赵黄周吴林高马]$/.test(w.word) && /^(?:老师|医生|经理|先生|小姐|女士|阿姨|叔叔|师傅)/.test(out[i + 1]?.word ?? "")) w.r = w.r[0].toUpperCase() + w.r.slice(1);
+        if (w.word === "过") w.r = !isHan(before.at(-1) ?? "") || /^(?:我|你|您|他|她|我们|你们|他们|她们|大家|怎么|一起|不|想|要|会|能|可以|都|也|在|给|别|今天|明天)$/.test(before) ? "guò" : "guo";
         if (w.word === "只") w.r = /[一二两三四五六七八九十几这那每]$/.test(before) ? "zhī" : "zhǐ";
-        if (w.word === "不") w.r = tone === 4 ? "bú" : "bù";
-        if (w.word === "一" && !/[第十百千零一二三四五六七八九]/.test(out[i - 1]?.word.at(-1) ?? "") && !/^[月二三四五六七八九十零]/.test(next.word)) w.r = tone === 4 ? "yí" : tone ? "yì" : "yī";
       });
-      return tidy(out.map((w) => w.r).join(" "));
+      // 不, 一, 里 and 上 depend on their neighbours, as in the lessons.
+      const marked = markPinyin(out.map((w) => (/^[不一里上]$/.test(w.word) || !isHan(w.word[0]) ? w.word : `{${w.word}|${w.r}}`)).join(" "), { 里: "lǐ", 上: "shàng" });
+      return tidy(marked.replace(/\{[^{}|]+\|([^{}|]+)\}/g, "$1"));
     };
     if (TEST) {
       const [a, b] = halves(cards);
       report("zh", b, maker(learn(a)), (c) => c.example_romanization);
     }
     const dict = learn(cards);
-    const say = maker(dict);
+    // Lessons write their words apart. What they explain is said the same way as in their sentences.
+    const written = [...new Set(chineseTexts(read("zh", "lessons")))];
+    const { words, guessed, unsure } = chineseWords(cards, written);
+    for (const w of unsure) console.log(`zh: ${w} has more than one reading. Write the right one in the lesson: {${w}|pinyin}`);
+    if (process.argv.includes("--words")) console.log("zh: not on a card:", guessed.map((w) => `${w} ${words[w]}`).join(" · "));
+    writeFileSync("content/zh/pinyin.json", `{\n${Object.keys(words).sort().map((w) => `${JSON.stringify(w)}:${JSON.stringify(words[w])}`).join(",\n")}\n}\n`);
+    for (const [w, r] of Object.entries(words)) if (!dict.get(w, 0.6)) dict.add(w, r, 3);
+    const known = new Map();
+    for (const t of written) {
+      const marked = markPinyin(t, words);
+      const [text, said] = [plainText(marked).replace(/。$/, ""), pinyinOf(marked)];
+      known.set(text, known.has(text) && known.get(text) !== said ? null : said);
+    }
+    const maySay = maker(dict, words);
+    const say = (run) => known.get(run.replace(/。$/, "")) ?? maySay(run);
     return Object.fromEntries(runs.map((r) => [r, say(r)]).filter(([, v]) => /[a-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü]/i.test(v) && !/[\u2e80-\u9fff]/.test(v)));
   },
 

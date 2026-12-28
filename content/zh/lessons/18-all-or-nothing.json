@@ -1,0 +1,507 @@
+{
+  "slug": "all-or-nothing",
+  "title": "Everyone, everything, only if",
+  "goal": "Talk about all, except, only if and whatever.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "everyone",
+      "title": "Every day, everyone, anything",
+      "goal": "Talk about every day, everybody and everything.",
+      "description": "Say every, everyone, everything and nobody in Chinese with 每…都, 谁都 and 什么都. A clear yes and no table, exercises and a dialogue about sport.",
+      "intro": "Everybody, everything, everywhere: English has a word for each. Chinese takes the question words you already know, adds 都, and is done. For \"every day\" and \"every person\" there is 每.",
+      "sentence": {
+        "text": "我们 每 天 都 打 羽毛球，谁 都 可以 来。",
+        "translation": "We play badminton every day. Anybody can come.",
+        "parts": [
+          { "t": "我们", "means": "we" },
+          { "t": "每 天", "means": "every day", "note": "每 is \"every\". 天 needs no measure word.", "grammar": true },
+          { "t": "都", "means": "all", "note": "The usual partner of 每. It stands before the verb.", "grammar": true },
+          { "t": "打 羽毛球，", "means": "to play badminton" },
+          { "t": "谁 都", "means": "anybody, everybody", "note": "\"Who\" plus \"all\" is no question any more.", "grammar": true },
+          { "t": "可以", "means": "can, may" },
+          { "t": "来。", "means": "to come" }
+        ]
+      },
+      "words": ["mei", "pingshi", "changchang", "biede", "daochu", "yumaoqiu", "wangqiu", "qiuchang"],
+      "grammar": {
+        "title": "每…都 and question word + 都",
+        "body": [
+          "每 is \"every\" and needs a measure word: 每个人, 每本书. 天 and 年 do without: 每天, 每年. Later in the sentence 都 stands before the verb: 他每天都来.",
+          "A question word followed by 都 means \"all of them\": 谁都 is \"everybody\", 什么都 \"everything\", 哪儿都 \"everywhere\". They always stand before the verb, even when they are the object: 我什么都吃, \"I eat everything\".",
+          "Add 不 or 没 and you get \"nobody\", \"nothing\" and \"nowhere\": 谁都不知道, \"nobody knows\". Here you can also say 也: 我什么也不想吃."
+        ],
+        "pattern": "谁 / 什么 / 哪儿 + 都 (+ 不 / 没) + verb",
+        "table": {
+          "head": ["Words", "Yes", "No"],
+          "rows": [["谁 都", "谁 都 知道。", "谁 都 不 知道。"], ["什么 都", "我 什么 都 吃。", "我 什么 都 不 吃。"], ["哪儿 都", "他 哪儿 都 去 过。", "他 哪儿 都 没 去 过。"], ["每 … 都", "每 个 人 都 来 了。", "不 是 每 个 人 都 来 了。"]]
+        },
+        "examples": [
+          { "text": "每 个 人 都 有 自己 的 爱好。", "translation": "Everybody has their own hobby." },
+          { "text": "春天 到 了，公园 里 到处 都 是 花。", "translation": "Spring is here, and there are flowers everywhere in the park." },
+          { "text": "她 什么 都 不 怕。", "translation": "She isn't afraid of anything." }
+        ],
+        "tip": "Question word, 都, verb. With 都 after it, a question word no longer asks.",
+        "check": { "q": "How do you say \"I eat everything\"?", "options": ["我吃都什么。", "我什么都吃。", "我都吃什么？"], "answer": 1, "why": "什么都 moves in front of the verb. 我都吃什么？ is a real question." }
+      },
+      "fill": [
+        { "text": "他 每 天 __ 去 球场。", "translation": "He goes to the sports field every day.", "options": ["和", "很", "都"], "answer": 2, "why": "After 每天 comes 都, right before the verb." },
+        { "text": "今天 太 热 了，我 __ 都 不 想 去。", "translation": "It's too hot today, I don't want to go anywhere.", "options": ["哪儿", "谁", "什么"], "answer": 0, "why": "A place takes 哪儿. With 都不 it means \"nowhere\"." },
+        { "text": "你 还 有 __ 问题 吗？", "translation": "Do you have any other questions?", "options": ["到处", "别的", "每"], "answer": 1, "why": "别的 is \"other\". It stands directly before the noun." }
+      ],
+      "build": [
+        { "en": "Every student has a dictionary.", "tiles": ["每 个", "学生", "都", "有", "词典。"] },
+        { "en": "Nobody knows his name.", "tiles": ["谁", "都", "不", "知道", "他 的", "名字。"] },
+        {
+          "en": "They often play tennis at the weekend.",
+          "tiles": ["他们", "周末", "常常", "打", "网球。"],
+          "also": [["周末", "他们", "常常", "打", "网球。"], ["他们", "常常", "周末", "打", "网球。"]]
+        }
+      ],
+      "grow": [
+        { "text": "他 打 网球。", "translation": "He plays tennis.", "note": "Person, verb, thing." },
+        { "text": "他 每 天 都 打 网球。", "translation": "He plays tennis every day.", "note": "每天 comes before the verb, and 都 joins in." },
+        { "text": "他 每 天 下午 都 打 网球。", "translation": "He plays tennis every afternoon.", "note": "每天下午, \"every day in the afternoon\". Big before small." },
+        { "text": "他 每 天 下午 都 在 学校 的 球场 打 网球。", "translation": "He plays tennis on the school court every afternoon.", "note": "The place with 在 also stands before the verb." }
+      ],
+      "mistakes": [
+        { "en": "I drink coffee every day.", "wrong": "我 每 个 天 都 喝 咖啡。", "right": "我 每 天 都 喝 咖啡。", "why": "天 is already a unit, so it takes no measure word. The same goes for 年." },
+        { "en": "I like everything.", "wrong": "我 喜欢 什么 都。", "right": "我 什么 都 喜欢。", "why": "\"Everything\" follows the verb in English. In Chinese 什么都 comes before it." }
+      ],
+      "dialogue": {
+        "scene": "David wants to do more sport and asks Anna for advice.",
+        "lines": [
+          { "who": "David", "text": "你 平时 做 什么 运动？", "translation": "What sport do you normally do?" },
+          { "who": "Anna", "text": "我 什么 都 喜欢！早上 跑步，晚上 常常 打 羽毛球。", "translation": "I like everything! I run in the morning, and in the evening I often play badminton." },
+          { "who": "David", "text": "每 天 都 跑步？下雨 的 时候 呢？", "translation": "You run every day? And when it rains?" },
+          { "who": "Anna", "text": "下雨 的 时候 我 去 游泳。", "translation": "When it rains I go swimming." },
+          { "who": "David", "text": "那 你 什么 时候 休息？", "translation": "Then when do you rest?" },
+          { "who": "Anna", "text": "星期天 我 哪儿 都 不 去，只 看 电视。", "translation": "On Sundays I don't go anywhere, I just watch TV." },
+          { "who": "David", "text": "太 好 了，这 个 运动 我 也 会！", "translation": "Great, that's a sport I can do too!" }
+        ],
+        "check": { "q": "What does Anna do on Sundays?", "options": ["Go for a swim", "Play badminton", "Stay at home"], "answer": 2, "why": "哪儿都不去 means Anna goes nowhere on that day." }
+      },
+      "test": [
+        { "q": "What does 谁都知道 mean?", "options": ["Who knows?", "Everybody knows.", "Nobody knows."], "answer": 1, "why": "谁 with 都 is \"everybody\". For \"nobody knows\" you need 不: 谁都不知道." },
+        { "q": "How do you say \"I go there every year\"?", "options": ["我每个年都去。", "我都每年去。", "我每年都去。"], "answer": 2, "why": "年 takes no measure word, and 都 stands after 每年, right before the verb." }
+      ],
+      "culture": "Badminton in China needs no hall and no net. On warm evenings people play it on pavements, squares and in front of their houses. At the Olympics, no country has won more medals in it than China."
+    },
+    {
+      "slug": "except",
+      "title": "Except for lamb",
+      "goal": "Say \"except\" and \"besides\", and never mix them up.",
+      "description": "Say except and besides in Chinese with one phrase: 除了…以外. Learn how 都, 还 and 也 decide the meaning, then order food with a very picky guest.",
+      "intro": "\"I eat everything except lamb\" and \"besides lamb I also eat beef\" start with the same words in Chinese: 除了…以外. The second half tells you which one is meant, so listen for one tiny word.",
+      "sentence": {
+        "text": "除了 羊肉 以外，我 什么 都 吃。",
+        "translation": "I eat everything except lamb.",
+        "parts": [
+          { "t": "除了", "means": "except, besides", "note": "It opens the frame.", "grammar": true },
+          { "t": "羊肉", "means": "lamb", "note": "羊 is the sheep, 肉 the meat." },
+          { "t": "以外，", "means": "apart from", "note": "It closes the frame. You can leave it out.", "grammar": true },
+          { "t": "我", "means": "I" },
+          { "t": "什么", "means": "everything", "note": "Together with 都." },
+          { "t": "都", "means": "all", "note": "It says that this one thing is left out.", "grammar": true },
+          { "t": "吃。", "means": "to eat" }
+        ]
+      },
+      "words": ["chule", "yiwai", "qita", "miantiaor", "yang-918", "niu", "ji-689", "beifang", "nanfang"],
+      "grammar": {
+        "title": "除了 … 以外: except or besides?",
+        "body": [
+          "Put 除了 before the special case and 以外 after it. 以外 is optional, 除了 is not. The whole frame usually stands at the beginning.",
+          "If 都 follows, the meaning is \"except\": the special case is left out. 除了他，大家都来了, \"everybody came except him\".",
+          "If 还 or 也 follows, the meaning is \"besides\": the special case counts, and there is more. 除了汉语，她还会说英语, \"besides Chinese, she also speaks English\"."
+        ],
+        "pattern": "除了 A (以外)，… 都 … · 除了 A (以外)，… 还 / 也 …",
+        "table": {
+          "head": ["Second half", "Meaning", "Example"],
+          "rows": [
+            ["… 都 …", "all but this one", "除了 他，大家 都 来 了。"],
+            ["… 都 没 …", "only this one", "除了 他，谁 都 没 来。"],
+            ["… 还 …", "this one, and more", "除了 汉语，她 还 会 说 英语。"],
+            ["… 也 …", "this one, and another one too", "除了 他，我 也 会 说 汉语。"]
+          ]
+        },
+        "examples": [
+          { "text": "除了 星期天，我 每 天 都 上班。", "translation": "I work every day except Sunday." },
+          { "text": "除了 南方，我 还 想 去 北方 看看。", "translation": "Besides the south, I'd also like to go and see the north." },
+          { "text": "除了 王芳 以外，其他 人 都 到 了。", "translation": "Everybody else is here except Wang Fang." }
+        ],
+        "tip": "Listen to the second half: 都 leaves A out, 还 and 也 take A in.",
+        "check": { "q": "A friend says: 除了茶，我还喝咖啡。 What do they drink?", "options": ["Only coffee", "Tea and coffee", "Only tea"], "answer": 1, "why": "还 means \"also\", so tea is included." }
+      },
+      "fill": [
+        { "text": "除了 鸡肉，他 什么 肉 __ 不 吃。", "translation": "He doesn't eat any meat except chicken.", "options": ["都", "还", "就"], "answer": 0, "why": "Everything else is a no, so it is 都: 什么肉都不吃." },
+        { "text": "__ 网球，我 还 喜欢 羽毛球。", "translation": "Besides tennis, I like badminton too.", "options": ["以外", "其他", "除了"], "answer": 2, "why": "除了 opens the frame. 以外 can only close it." },
+        {
+          "text": "除了 小雨 以外， __ 同学 都 会 游泳。",
+          "translation": "Except for Xiaoyu, all the other pupils can swim.",
+          "options": ["以外", "其他", "到处"],
+          "answer": 1,
+          "why": "其他 is \"the other, the rest\" and stands before the noun."
+        }
+      ],
+      "build": [
+        {
+          "en": "Everybody came except him.",
+          "tiles": ["除了", "他", "以外，", "大家", "都", "来 了。"],
+          "also": [["大家", "除了", "他", "以外，", "都", "来 了。"]]
+        },
+        {
+          "en": "Besides noodles, I'd also like to eat dumplings.",
+          "tiles": ["除了", "面条儿，", "我", "还", "想", "吃", "饺子。"],
+          "also": [["我", "除了", "面条儿，", "还", "想", "吃", "饺子。"]]
+        },
+        { "en": "The other guests have all left.", "tiles": ["其他", "客人", "都", "走 了。"] }
+      ],
+      "grow": [
+        { "text": "我 喜欢 吃 饺子。", "translation": "I like eating dumplings.", "note": "One thing you like." },
+        { "text": "我 还 喜欢 吃 饺子。", "translation": "I also like eating dumplings.", "note": "还 tells us that there is something else too." },
+        { "text": "除了 面条儿，我 还 喜欢 吃 饺子。", "translation": "Besides noodles, I also like eating dumplings.", "note": "The first thing goes in front, after 除了." },
+        { "text": "除了 面条儿 以外，我 还 喜欢 吃 饺子 和 包子。", "translation": "Besides noodles, I also like eating dumplings and steamed buns.", "note": "以外 closes the frame, and 和 joins two nouns." }
+      ],
+      "mistakes": [
+        { "en": "Everybody came except Tom.", "wrong": "大家 都 来 了 除了 汤姆。", "right": "除了 汤姆，大家 都 来 了。", "why": "\"Except\" often comes last in English. In Chinese the 除了 part comes before the verb, usually first." },
+        { "en": "Besides English, I also speak Chinese.", "wrong": "除了 英语，我 会 说 汉语。", "right": "除了 英语，我 还 会 说 汉语。", "why": "Without 还 or 也 nobody knows whether you mean \"except\" or \"besides\"." }
+      ],
+      "dialogue": {
+        "scene": "Anna and David sit in a small restaurant. Anna wants to order for both of them.",
+        "lines": [
+          { "who": "Anna", "text": "你 有 什么 不 吃 的 吗？", "translation": "Is there anything you don't eat?" },
+          { "who": "David", "text": "除了 鱼 以外，我 什么 都 吃。", "translation": "I eat everything except fish." },
+          { "who": "Anna", "text": "那 我们 来 一 个 羊肉 吧。", "translation": "Then let's get a lamb dish." },
+          { "who": "David", "text": "羊肉 的 味道 我 不 太 习惯。", "translation": "I'm not quite used to the taste of lamb." },
+          { "who": "Anna", "text": "牛肉 呢？鸡肉 呢？", "translation": "And beef? And chicken?" },
+          { "who": "David", "text": "今天 我 不 太 想 吃 肉。", "translation": "I don't really feel like meat today." },
+          { "who": "Anna", "text": "除了 肉 和 鱼，你 还 有 什么 不 吃 的？", "translation": "Besides meat and fish, is there anything else you don't eat?" },
+          { "who": "David", "text": "别的 我 都 吃！我们 吃 面条儿 吧。", "translation": "I eat everything else! Let's have noodles." }
+        ],
+        "check": { "q": "What will they probably order?", "options": ["Noodles", "Beef", "Fish"], "answer": 0, "why": "In the end David suggests 面条儿, because meat and fish are out." }
+      },
+      "test": [
+        { "q": "In which sentence did Li Ming not come?", "options": ["除了李明，王芳也来了。", "李明和大家都来了。", "除了李明，大家都来了。"], "answer": 2, "why": "都 in the second half means \"except\": everybody came, only Li Ming didn't." },
+        { "q": "除了北京，我还去过上海。 Where has the speaker been?", "options": ["Only in Shanghai", "In Beijing and Shanghai", "In neither city"], "answer": 1, "why": "还 takes the first city in: Beijing, and Shanghai as well." }
+      ],
+      "culture": "The line between 北方 and 南方 runs along the Qinling Mountains and the Huai River. Traditionally people north of it grow wheat and eat noodles, dumplings and steamed buns, while people south of it grow rice and eat it with nearly every meal."
+    },
+    {
+      "slug": "only-if",
+      "title": "As long as, only if",
+      "goal": "Say what is enough and what is absolutely necessary.",
+      "description": "Tell 只要…就 from 只有…才 in Chinese: one says that something is enough, the other that nothing else will do. With examples and a race to the finish.",
+      "intro": "One condition can be enough, or it can be the only one that works. Chinese has a pair of words for each: 只要 with 就, and 只有 with 才. You also learn what people shout at a race.",
+      "sentence": {
+        "text": "只要 你 努力，就 一定 会 成功。",
+        "translation": "As long as you work hard, you will definitely succeed.",
+        "parts": [
+          { "t": "只要", "means": "as long as", "note": "This one condition is enough.", "grammar": true },
+          { "t": "你", "means": "you" },
+          { "t": "努力，", "means": "to work hard, to try hard" },
+          { "t": "就", "means": "then", "note": "The partner of 只要.", "grammar": true },
+          { "t": "一定", "means": "definitely" },
+          { "t": "会", "means": "will" },
+          { "t": "成功。", "means": "to succeed" }
+        ]
+      },
+      "words": ["zhiyao", "zhiyou", "nuli", "chenggong", "jianchi", "jihui", "chengji", "jiayou"],
+      "grammar": {
+        "title": "只要…就 and 只有…才",
+        "body": [
+          "只要 A，就 B: A is enough for B. 只要有时间，我就去, \"as long as I have time, I'll go\". Maybe other things would do as well, but A is all it takes.",
+          "只有 A，才 B: only A leads to B. 只有周末，我才有时间, \"only at the weekend do I have time\". Without A there is no B.",
+          "The partners are fixed: 只要 goes with 就, 只有 with 才. If there is a person in the second half, 就 and 才 stand after the person and before the verb: 我就去, 我才去."
+        ],
+        "pattern": "只要 A，(person) 就 B · 只有 A，(person) 才 B",
+        "table": {
+          "head": ["Idea", "Pattern", "Example"],
+          "rows": [["A is enough", "只要 … 就 …", "只要 有 时间，我 就 去。"], ["only A works", "只有 … 才 …", "只有 周末，我 才 有 时间。"], ["maybe A, maybe not", "如果 … 就 …", "如果 有 时间，我 就 去。"]]
+        },
+        "examples": [
+          { "text": "只要 天气 好，我们 就 去 爬 山。", "translation": "As long as the weather is good, we'll go hiking." },
+          { "text": "只有 坚持 锻炼，身体 才 会 好。", "translation": "Only if you keep exercising will you be healthy." },
+          { "text": "只要 有 机会，她 就 说 汉语。", "translation": "Whenever she gets a chance, she speaks Chinese." }
+        ],
+        "tip": "With 只要 one key is enough. With 只有 there is only one key.",
+        "check": { "q": "只有周末他才在家。 When can you visit him?", "options": ["On any day", "Only at the weekend", "On any day but Sunday"], "answer": 1, "why": "只有…才 means that nothing else works. On other days he isn't there." }
+      },
+      "fill": [
+        { "text": "__ 你 喜欢，我 就 买。", "translation": "As long as you like it, I'll buy it.", "options": ["只有", "虽然", "只要"], "answer": 2, "why": "就 in the second half belongs to 只要." },
+        { "text": "只有 努力 学习， __ 能 有 好 成绩。", "translation": "Only if you study hard can you get good marks.", "options": ["才", "就", "也"], "answer": 0, "why": "只有 as \"only if\" calls for 才." },
+        { "text": "只要 不 下雨，我们 __ 去 公园。", "translation": "As long as it doesn't rain, we'll go to the park.", "options": ["才", "就", "但是"], "answer": 1, "why": "只要 is followed by 就, and it stands after the person." }
+      ],
+      "build": [
+        {
+          "en": "As long as you keep going, you will succeed.",
+          "tiles": ["只要", "你", "坚持，", "就", "会", "成功。"],
+          "also": [["你", "只要", "坚持，", "就", "会", "成功。"], ["只要", "坚持，", "你", "就", "会", "成功。"]]
+        },
+        { "en": "Only he can help me.", "tiles": ["只有", "他", "才", "能", "帮", "我。"] },
+        { "en": "This is a very good opportunity.", "tiles": ["这", "是", "一 个", "很 好 的", "机会。"] }
+      ],
+      "grow": [
+        { "text": "我 去 旅游。", "translation": "I go travelling.", "note": "The second half on its own." },
+        { "text": "有 时间，我 就 去 旅游。", "translation": "When I have time, I go travelling.", "note": "就 already links the two halves." },
+        { "text": "只要 有 时间，我 就 去 旅游。", "translation": "As long as I have time, I go travelling.", "note": "只要 says that time is all it takes." },
+        { "text": "只要 有 时间 和 机会，我 就 去 旅游。", "translation": "As long as I have the time and the chance, I go travelling.", "note": "Two nouns joined by 和, but only one 只要. 就 still opens the result." }
+      ],
+      "mistakes": [
+        { "en": "Only if you keep practising can you speak well.", "wrong": "只有 坚持 练习，你 就 能 说 得 好。", "right": "只有 坚持 练习，你 才 能 说 得 好。", "why": "只有 and 才 are a pair. 就 belongs to 只要." },
+        { "en": "As long as you like it, I'll buy it.", "wrong": "只要 你 喜欢，就 我 买。", "right": "只要 你 喜欢，我 就 买。", "why": "\"Then\" stands before the person in English. 就 stands after the person." }
+      ],
+      "dialogue": {
+        "scene": "The last kilometre of a long race. Wang Fang rides a bike next to Tom.",
+        "lines": [
+          { "who": "Wang Fang", "text": "加油！快要 到 了！", "translation": "Come on! You're nearly there!" },
+          { "who": "Tom", "text": "我 太 累 了，想 休息 一下。", "translation": "I'm too tired, I want to take a break." },
+          { "who": "Wang Fang", "text": "只要 再 坚持 十 分钟，你 就 成功 了！", "translation": "Just keep going for ten more minutes and you've done it!" },
+          { "who": "Tom", "text": "你 骑 自行车，当然 不 累！", "translation": "You're on a bike, of course you aren't tired!" },
+          { "who": "Wang Fang", "text": "前面 有 水 和 蛋糕。", "translation": "There's water and cake up ahead." },
+          { "who": "Tom", "text": "蛋糕？真的吗？", "translation": "Cake? Really?" },
+          { "who": "Wang Fang", "text": "对，但是 只有 跑 得 快，才 能 吃 到。", "translation": "Yes, but you only get some if you run fast." },
+          { "who": "Tom", "text": "那 我 先 走 了，再见！", "translation": "Then I'm off. Bye!" }
+        ],
+        "check": { "q": "What makes Tom run faster?", "options": ["The bike", "The cake", "The water"], "answer": 1, "why": "只有跑得快，才能吃到: slow runners get no cake." }
+      },
+      "test": [
+        {
+          "q": "Your parents tell you: 只要你高兴就好。 What matters to them?",
+          "options": ["That you are happy", "That you study hard", "That you earn money"],
+          "answer": 0,
+          "why": "只要…就好 means \"as long as …, everything is fine\"."
+        },
+        { "q": "Which two words belong together?", "options": ["只要 and 才", "虽然 and 就", "只有 and 才"], "answer": 2, "why": "只有 goes with 才, and 只要 with 就." }
+      ],
+      "culture": "加油 means \"add oil\", as in fuelling a car. People shout it at sports events and write it to friends before an exam. In 2018 the word-for-word translation \"add oil\" even made it into the Oxford English Dictionary, because so many people in Hong Kong used it in English."
+    },
+    {
+      "slug": "no-matter-what",
+      "title": "No matter what",
+      "goal": "Say that something is true whatever happens.",
+      "description": "Say no matter what, who or how in Chinese with 不管 and 无论 plus 都. Learn why an open question has to follow, and why 随便 drives friends mad.",
+      "intro": "Rain or shine, near or far, some things never change. To say \"no matter\", Chinese uses 不管 and then a question that stays open. The second half needs a small word you know well: 都.",
+      "sentence": {
+        "text": "不管 天气 怎么样，我们 都 去。",
+        "translation": "No matter what the weather is like, we're going.",
+        "parts": [
+          { "t": "不管", "means": "no matter", "note": "An open question has to follow.", "grammar": true },
+          { "t": "天气", "means": "weather" },
+          { "t": "怎么样，", "means": "how it is", "note": "The open question.", "grammar": true },
+          { "t": "我们", "means": "we" },
+          { "t": "都", "means": "in every case", "note": "Not \"all of us\", but \"in all these cases\".", "grammar": true },
+          { "t": "去。", "means": "to go" }
+        ]
+      },
+      "words": ["buguan", "wulun", "suibian", "yongyuan", "xuanze", "fangfa", "anquan"],
+      "grammar": {
+        "title": "不管 + open question, 都",
+        "body": [
+          "不管 and 无论 both mean \"no matter\". 不管 is what you hear in conversations, 无论 is a little more formal. The second half takes 都 before the verb: in every one of these cases, it is the same. You will also hear 也 there.",
+          "After 不管 something must stay open. That can be a question word (谁, 什么, 多), a verb with 不 (去不去) or a choice with 还是 (你去还是我去).",
+          "A plain statement doesn't work. 不管下雨 is wrong, because nothing is open. Say 不管下不下雨, \"whether it rains or not\"."
+        ],
+        "pattern": "不管 / 无论 + open question，(person) 都 + verb",
+        "table": {
+          "head": ["What stays open", "Example"],
+          "rows": [["who, what, where", "不管 你 去 哪儿，我 都 跟 你 去。"], ["how much", "不管 多 贵，他 都 买。"], ["yes or no", "不管 下 {不|bu} 下雨，我们 都 去。"], ["this or that", "无论 坐 火车 还是 坐 飞机，都 很 方便。"]]
+        },
+        "examples": [
+          { "text": "不管 多 忙，她 每 天 都 锻炼。", "translation": "However busy she is, she exercises every day." },
+          { "text": "无论 选择 哪 个 方法，都 要 注意 安全。", "translation": "Whichever method you choose, you have to think of safety." },
+          { "text": "不管 发生 什么 事情，你 永远 都 是 我 的 朋友。", "translation": "Whatever happens, you will always be my friend." }
+        ],
+        "tip": "Ask yourself: is there still a question after 不管? If not, something is missing.",
+        "check": { "q": "Which sentence is right?", "options": ["不管很冷，他都去游泳。", "不管冷，他都去游泳。", "不管多冷，他都去游泳。"], "answer": 2, "why": "多冷, \"how cold\", leaves the question open. 很冷 is a statement and can't follow 不管." }
+      },
+      "fill": [
+        { "text": "不管 你 说 __ ，我 都 不 相信。", "translation": "No matter what you say, I don't believe it.", "options": ["什么", "这个", "很 多"], "answer": 0, "why": "After 不管 comes something open, here the question word 什么." },
+        { "text": "无论 贵 __ 贵，我 都 想 买。", "translation": "Whether it's expensive or not, I want to buy it.", "options": ["没", "不", "很"], "answer": 1, "why": "贵不贵 keeps yes and no open." },
+        { "text": "不管 多 忙，他 __ 回家 吃 晚饭。", "translation": "However busy he is, he comes home for dinner.", "options": ["才", "就", "都"], "answer": 2, "why": "不管 and 都 are partners. 就 belongs to 只要 and 如果." }
+      ],
+      "build": [
+        {
+          "en": "No matter where you go, you have to be careful.",
+          "tiles": ["不管", "你", "去", "哪儿，", "都", "要", "小心。"],
+          "also": [["你", "不管", "去", "哪儿，", "都", "要", "小心。"], ["不管", "去", "哪儿，", "你", "都", "要", "小心。"]]
+        },
+        { "en": "This method is very safe.", "tiles": ["这 个", "方法", "非常", "安全。"] },
+        { "en": "I will never forget you.", "tiles": ["我", "永远", "不", "会", "忘记", "你。"] }
+      ],
+      "grow": [
+        { "text": "她 去 跑步。", "translation": "She goes running.", "note": "A simple sentence." },
+        { "text": "她 每 天 都 去 跑步。", "translation": "She goes running every day.", "note": "每天 with 都 before the verb." },
+        { "text": "不管 天气 怎么样，她 每 天 都 去 跑步。", "translation": "No matter what the weather is like, she goes running every day.", "note": "The open question comes first. One 都 is enough for both." },
+        {
+          "text": "不管 天气 怎么样，不管 累 不 累，她 每 天 都 去 跑步。",
+          "translation": "No matter what the weather is like, and whether she's tired or not, she goes running every day.",
+          "note": "累不累 is another open question, with yes and no."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm going whether it rains or not.", "wrong": "不管 下雨，我 都 去。", "right": "不管 下 {不|bu} 下雨，我 都 去。", "why": "下雨 alone is a statement. 不管 needs both possibilities." },
+        { "en": "No matter who comes, he is friendly.", "wrong": "不管 谁 来，他 很 热情。", "right": "不管 谁 来，他 都 很 热情。", "why": "English needs nothing in the second half. Chinese needs 都 before the verb or adjective." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming and Xiaomei want to go out for dinner. It could be so simple.",
+        "lines": [
+          { "who": "Li Ming", "text": "晚上 想 吃 什么？", "translation": "What would you like to eat tonight?" },
+          { "who": "Xiaomei", "text": "随便，什么 都 可以。", "translation": "Whatever, anything is fine." },
+          { "who": "Li Ming", "text": "那 吃 火锅 吧。", "translation": "Then let's have hotpot." },
+          { "who": "Xiaomei", "text": "火锅 太 辣 了。", "translation": "Hotpot is too spicy." },
+          { "who": "Li Ming", "text": "吃 面条儿 呢？", "translation": "How about noodles?" },
+          { "who": "Xiaomei", "text": "昨天 已经 吃 过 了。", "translation": "We already had them yesterday." },
+          { "who": "Li Ming", "text": "不管 我 说 什么，你 都 不 想 吃！", "translation": "No matter what I say, you don't want it!" },
+          { "who": "Xiaomei", "text": "不 是，我 真 的 吃 什么 都 可以！", "translation": "That's not true, I'm really happy to eat anything!" }
+        ],
+        "check": {
+          "q": "What is Li Ming's problem?",
+          "options": ["Xiaomei isn't hungry at all", "Xiaomei says no to everything", "The restaurants are closed"],
+          "answer": 1,
+          "why": "Xiaomei says 随便, but then finds something wrong with every idea."
+        }
+      },
+      "test": [
+        { "q": "How does the sentence go on? 不管多远，…", "options": ["我都去。", "我就去。", "我才去。"], "answer": 0, "why": "After 不管 the second half takes 都." },
+        {
+          "q": "In a shop somebody tells you 随便看看。 What do they mean?",
+          "options": ["Please choose quickly.", "Please don't touch anything.", "Look around as you like."],
+          "answer": 2,
+          "why": "随便 before a verb is \"as you like\". Nobody is in a hurry."
+        }
+      ],
+      "culture": "\"What would you like?\" \"随便.\" This answer is meant politely, but it leaves all the work to the other person. A well-known Chinese ice cream plays with it: it is called 随变, which sounds exactly the same, so you can ask for \"whatever\" and really get it."
+    },
+    {
+      "slug": "not-only",
+      "title": "Not only, but also",
+      "goal": "Add one good point to another and recommend a place.",
+      "description": "Say not only but also in Chinese with 不但…而且. Learn where the person or thing stands, review a hotel and a restaurant, and read a story from the library.",
+      "intro": "A good restaurant is cheap, and on top of that the service is great. With 不但…而且 you stack one point on the other. The only tricky thing is where the person or thing stands, and there is a simple rule for it.",
+      "sentence": {
+        "text": "这 家 饭店 不但 便宜，而且 服务 很 好。",
+        "translation": "This restaurant is not only cheap, the service is good too.",
+        "parts": [
+          { "t": "这 家", "means": "this", "note": "家 is the measure word for shops, restaurants and hotels." },
+          { "t": "饭店", "means": "restaurant" },
+          { "t": "不但", "means": "not only", "note": "It opens the first point.", "grammar": true },
+          { "t": "便宜，", "means": "cheap" },
+          { "t": "而且", "means": "but also", "note": "It opens the second point, often the stronger one.", "grammar": true },
+          { "t": "服务", "means": "service" },
+          { "t": "很 好。", "means": "good" }
+        ]
+      },
+      "words": ["budan", "erqie", "fuwu", "manyi", "xinxian", "fandian", "binguan", "tushuguan"],
+      "grammar": {
+        "title": "不但 A，而且 B",
+        "body": [
+          "不但 stands before the first point and 而且 before the second. 不仅 means the same as 不但 and is a little more formal. 还 or 也 can join in: 他不但会唱歌，还会跳舞, \"he can not only sing, he can dance too\".",
+          "If both points are about the same person or thing, it comes first, before 不但: 他不但聪明，而且很努力.",
+          "If there are two different people, 不但 comes first: 不但他去，而且她也去, \"not only is he going, she is going too\".",
+          "而且 also works alone, as \"and what's more\": 房间很大，而且很安静."
+        ],
+        "pattern": "A 不但 …，而且 … · 不但 A …，而且 B 也 …",
+        "table": {
+          "head": ["Who or what", "Order", "Example"],
+          "rows": [["the same person", "他 不但 …，而且 …", "他 不但 聪明，而且 很 努力。"], ["two people", "不但 他 …，而且 她 也 …", "不但 他 去，而且 她 也 去。"], ["with 还", "他 不但 …，还 …", "他 不但 会 唱 歌，还 会 跳舞。"]]
+        },
+        "examples": [
+          { "text": "这 家 宾馆 不但 干净，而且 很 安静。", "translation": "This hotel is not only clean but also quiet." },
+          { "text": "不但 学生 喜欢 她，而且 老师 也 喜欢 她。", "translation": "Not only the students like her, the teachers do too." },
+          { "text": "这儿 的 水果 很 新鲜，而且 不 贵。", "translation": "The fruit here is fresh, and what's more, it isn't expensive." }
+        ],
+        "tip": "One person: the person comes first. Two people: 不但 comes first.",
+        "check": {
+          "q": "How do you say \"Not only do I like it, Mum likes it too\"?",
+          "options": ["我不但喜欢，妈妈也喜欢。", "不但我喜欢，而且妈妈也喜欢。", "不但喜欢我，而且妈妈也喜欢。"],
+          "answer": 1,
+          "why": "Two different people, so 不但 stands before the first one."
+        }
+      },
+      "fill": [
+        { "text": "他 __ 会 说 汉语，而且 说 得 很 好。", "translation": "He not only speaks Chinese, he speaks it well.", "options": ["虽然", "因为", "不但"], "answer": 2, "why": "而且 in the second half belongs to 不但." },
+        {
+          "text": "图书馆 很 安静， __ 有 空调。",
+          "translation": "The library is quiet, and what's more, it has air conditioning.",
+          "options": ["而且", "但是", "所以"],
+          "answer": 0,
+          "why": "而且 adds a second good point. 但是 would turn against the first one."
+        },
+        { "text": "客人 对 我们 的 服务 很 __ 。", "translation": "The guests are very pleased with our service.", "options": ["新鲜", "满意", "随便"], "answer": 1, "why": "对…很满意 is \"to be pleased with\". 新鲜 is for food and air." }
+      ],
+      "build": [
+        { "en": "This fish is not only fresh but also cheap.", "tiles": ["这 条 鱼", "不但", "新鲜，", "而且", "很 便宜。"] },
+        { "en": "I'm very pleased with this hotel.", "tiles": ["我", "对", "这 家", "宾馆", "很", "满意。"] },
+        { "en": "She can not only sing, she can dance too.", "tiles": ["她", "不但", "会 唱 歌，", "还", "会 跳舞。"] }
+      ],
+      "grow": [
+        { "text": "这 家 宾馆 很 干净。", "translation": "This hotel is clean.", "note": "One good point." },
+        { "text": "这 家 宾馆 不但 干净，而且 便宜。", "translation": "This hotel is not only clean but also cheap.", "note": "The hotel stays in front, because both points are about it." },
+        { "text": "这 家 宾馆 不但 干净，而且 便宜，服务 也 很 好。", "translation": "This hotel is not only clean but also cheap, and the service is good too.", "note": "A third point comes easily with 也." },
+        {
+          "text": "这 家 宾馆 不但 干净，而且 便宜，服务 也 很 好，客人 都 很 满意。",
+          "translation": "This hotel is not only clean but also cheap, the service is good too, and the guests are all very pleased.",
+          "note": "And what does it lead to? All guests are 满意."
+        }
+      ],
+      "mistakes": [
+        { "en": "He is not only clever but also hard-working.", "wrong": "不但 他 很 聪明，而且 很 努力。", "right": "他 不但 很 聪明，而且 很 努力。", "why": "Both points are about him, so 他 comes before 不但." },
+        { "en": "The restaurant is cheap and the service is good.", "wrong": "饭店 很 便宜 和 服务 很 好。", "right": "饭店 很 便宜，而且 服务 很 好。", "why": "和 joins things, not sentences. Between sentences use 而且." }
+      ],
+      "dialogue": {
+        "scene": "David is on holiday and calls Anna from the hotel.",
+        "lines": [
+          { "who": "Anna", "text": "宾馆 怎么样？你 满意 吗？", "translation": "How's the hotel? Are you happy with it?" },
+          { "who": "David", "text": "非常 满意！房间 不但 大，而且 特别 干净。", "translation": "Very happy! The room is not only big, it's really clean too." },
+          { "who": "Anna", "text": "早饭 呢？", "translation": "And breakfast?" },
+          { "who": "David", "text": "早饭 也 不错，水果 都 很 新鲜。", "translation": "Breakfast is good too, all the fruit is fresh." },
+          { "who": "Anna", "text": "服务 怎么样？", "translation": "How's the service?" },
+          { "who": "David", "text": "非常 热情！每 天 早上 六 点 就 来 打扫 房间。", "translation": "Very eager! They come to clean the room at six every morning." },
+          { "who": "Anna", "text": "六 点？太 早 了 吧！", "translation": "At six? Isn't that too early?" },
+          { "who": "David", "text": "对，所以 吃 早饭 的 时候，我 永远 是 第 一 个！", "translation": "Yes, that's why I'm always the first one at breakfast!" }
+        ],
+        "check": {
+          "q": "Why is David always first at breakfast?",
+          "options": ["The cleaning starts very early", "The fruit runs out quickly", "The room is too small"],
+          "answer": 0,
+          "why": "They come at six in the morning, so nobody can sleep longer."
+        }
+      },
+      "story": {
+        "title": "The man by the window",
+        "lines": [
+          { "text": "小雨 工作 很 忙，只有 星期天 才 有 时间 看 书。", "translation": "Xiaoyu has a busy job and only has time to read on Sundays." },
+          { "text": "不管 天气 怎么样，她 每 个 星期天 都 去 图书馆。", "translation": "No matter what the weather is like, she goes to the library every Sunday." },
+          { "text": "图书馆 不但 安静，而且 夏天 很 舒服。", "translation": "The library is not only quiet, it's also pleasant in summer." },
+          { "text": "除了 小雨，还 有 一 个 老 爷爷 也 常常 来。", "translation": "Besides Xiaoyu, there is an old man who often comes too." },
+          { "text": "他 什么 书 都 不 借，只 坐 在 窗户 旁边 看 报纸。", "translation": "He never borrows a book, he just sits by the window and reads the newspaper." },
+          { "text": "有 一 天，小雨 问 他 为什么 不 在 家 看 报纸。", "translation": "One day Xiaoyu asked him why he didn't read the newspaper at home." },
+          { "text": "他 笑 了：“因为 星期天 我 妻子 在 家 练习 唱 歌。”", "translation": "He laughed: \"Because my wife practises singing at home on Sundays.\"" },
+          { "text": "“她 唱 得 不 好 吗？”", "translation": "\"Doesn't she sing well?\"" },
+          { "text": "“不但 唱 得 不 好，而且 声音 特别 大！”", "translation": "\"Not only does she not sing well, she's really loud too!\"" }
+        ],
+        "check": {
+          "q": "Why does the old man come to the library?",
+          "options": ["To borrow books", "To meet Xiaoyu", "To have some peace"],
+          "answer": 2,
+          "why": "His wife sings at home, not well and very loudly, and the library is quiet."
+        }
+      },
+      "test": [
+        {
+          "q": "You want to say \"Not only Anna, David came too\". Where does 不但 go?",
+          "options": ["After 安娜", "Before 安娜", "At the end"],
+          "answer": 1,
+          "why": "Two different people, so 不但 stands before the first one: 不但安娜来了，而且大卫也来了."
+        },
+        {
+          "q": "A friend says about a restaurant: 菜不新鲜，而且服务也不好。 What will you do?",
+          "options": ["Go somewhere else", "Try the fish there", "Book a table for tonight"],
+          "answer": 0,
+          "why": "Two bad points, joined by 而且: old food and bad service."
+        }
+      ],
+      "culture": "饭店 can be a restaurant or a hotel. Many grand old hotels have it in their names, such as the 北京饭店, the Beijing Hotel, whose history goes back to 1900. 酒店, word for word \"alcohol shop\", is usually a hotel as well."
+    }
+  ]
+}

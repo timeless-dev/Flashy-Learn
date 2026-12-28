@@ -28,6 +28,8 @@ export interface SentenceBuild {
   also?: string[][];
   /** The tiles are letters that make one word, not words that make a sentence. */
   spell?: boolean;
+  /** What to say for a word spelled in pinyin: the word in characters. */
+  say?: string;
 }
 
 /** One piece of a sentence: a word, or a small part joined to it. */
@@ -72,6 +74,8 @@ export interface Letter {
   char: string;
   sound: string;
   hint: string;
+  /** A word to hear it in, when a voice can't read the letter itself: 妈 for mā. */
+  say?: string;
 }
 
 export interface Story {
@@ -115,7 +119,7 @@ export interface Lesson {
   /** A short text that uses what the unit taught. */
   story?: Story;
   letters?: Letter[];
-  /** Blocks to tap, hear and tell apart. */
+  /** Blocks to tap, hear and tell apart. In a pinyin lesson {妈|mā}: the character is said, the pinyin is shown. */
   sounds?: string[];
 }
 

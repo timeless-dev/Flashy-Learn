@@ -3,9 +3,9 @@
 import type { Card } from "../types";
 import { hasHangul, joinLetters, romanizeKorean } from "../hangul.ts";
 import { kanaSound } from "../japanese.ts";
-import { isKanaText, romajiOf } from "../ruby.ts";
+import { isKanaText, isPinyinText, pinyinOf, plainText, romajiOf } from "../ruby.ts";
 import { sameAnswer, sample, shuffle } from "../utils.ts";
-import type { FillGap, Lesson, LessonQuestion, Mistake, SentenceBuild } from "./types";
+import type { FillGap, Lesson, LessonQuestion, Letter, Mistake, SentenceBuild } from "./types";
 
 export type WordQuestion = "meaning" | "reverse" | "listening";
 
@@ -68,7 +68,7 @@ export function writtenExercise(q: LessonQuestion, id: string): ChoiceExercise {
   return { kind: "choice", id, type: "written", q: q.q, options: order.map((i) => ({ text: q.options[i] })), answer: order.indexOf(q.answer), why: q.why };
 }
 
-const termOption = (text: string): ChoiceOption => (hasHangul(text) ? { text, roman: romanizeKorean(text) } : isKanaText(text) ? { text, roman: romajiOf(text) } : { text });
+const termOption = (text: string): ChoiceOption => (hasHangul(text) ? { text, roman: romanizeKorean(text) } : isKanaText(text) ? { text, roman: romajiOf(text) } : isPinyinText(text) ? { text, roman: pinyinOf(text) } : { text });
 
 /** A gap to fill. */
 export function fillExercise(f: FillGap, id: string): ChoiceExercise {
@@ -83,18 +83,22 @@ export function mistakeExercise(m: Mistake, id: string): ChoiceExercise {
 }
 
 /** How a Hangul block or a piece of kana sounds. */
-const soundOf = (block: string) => (hasHangul(block) ? romanizeKorean(block) : kanaSound(block));
+const soundOf = (block: string) => (hasHangul(block) ? romanizeKorean(block) : isPinyinText(block) ? pinyinOf(block) : kanaSound(block));
 
 /** Blocks that sound the same today (애 and 에, 왜 and 웨) can't be told apart by ear. Neither can お and を. */
 const heard = (block: string) => soundOf(block).replace(/wae|oe/g, "we").replace(/ae/g, "e");
 
-/** "Which one did you hear?" */
-export function soundRound(sounds: string[], count = 3): ChoiceExercise[] {
+/** What the learner sees on a sound: pinyin for a Chinese one, the block itself for all others. */
+export const shownSound = (block: string) => (isPinyinText(block) ? pinyinOf(block) : block);
+
+/** "Which one did you hear?" A Chinese character says what it is in the list of letters. */
+export function soundRound(sounds: string[], count = 3, letters: Letter[] = []): ChoiceExercise[] {
+  const after = (block: string) => (isPinyinText(block) ? `${plainText(block)} ${pinyinOf(block)}` : (letters.find((l) => l.say && l.char === block)?.sound ?? soundOf(block)));
   return sample(sounds, count).map((text, n) => {
     const wrong: string[] = [];
     for (const s of shuffle(sounds)) if (wrong.length < 3 && ![text, ...wrong].some((x) => heard(x) === heard(s))) wrong.push(s);
     const options = shuffle([text, ...wrong]);
-    return { kind: "choice", id: `sound-${n}`, type: "sound", text, options: options.map((o) => ({ text: o, after: soundOf(o) })), answer: options.indexOf(text), why: `${text} is said “${soundOf(text)}”.` };
+    return { kind: "choice", id: `sound-${n}`, type: "sound", text, options: options.map((o) => ({ text: shownSound(o), after: after(o) })), answer: options.indexOf(text), why: isPinyinText(text) ? `You heard ${pinyinOf(text)}, as in ${plainText(text)}.` : `${text} is said “${after(text)}”.` };
   });
 }
 

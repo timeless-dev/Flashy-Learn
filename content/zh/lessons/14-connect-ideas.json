@@ -1,0 +1,576 @@
+{
+  "slug": "connect-ideas",
+  "title": "Connect ideas",
+  "goal": "Give reasons, make conditions and tell things in order.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "because-so",
+      "title": "Because, so: 因为 and 所以",
+      "goal": "Give a reason and say what came of it.",
+      "description": "Learn to give reasons in Chinese with 因为 and 所以, \"because\" and \"so\". See why both words can stand in one sentence, then practise with a chat.",
+      "intro": "Why are you late? Why are you so happy? A good conversation is full of reasons. Chinese has a pair of words for them: 因为 opens the reason and 所以 opens the result. In English one of the two is enough. In Chinese they like to come together.",
+      "sentence": {
+        "text": "因为 下雨，所以 我 没 去 跑步。",
+        "translation": "Because it was raining, I didn't go running.",
+        "parts": [
+          { "t": "因为", "means": "because", "note": "It opens the reason.", "grammar": true },
+          { "t": "下雨，", "means": "to rain", "note": "Nobody is named. Chinese needs no word for \"it\" here." },
+          { "t": "所以", "means": "so", "note": "It opens the result. English leaves it out here, Chinese likes to keep it.", "grammar": true },
+          { "t": "我", "means": "I" },
+          { "t": "没", "means": "didn't" },
+          { "t": "去", "means": "to go" },
+          { "t": "跑步。", "means": "to run" }
+        ]
+      },
+      "words": ["yinwei", "suoyi", "fangjia", "kaixin", "nanguo", "lushang", "likai", "zhaogu"],
+      "grammar": {
+        "title": "因为 + reason, 所以 + result",
+        "body": [
+          "Chinese usually tells things in the order they happened: first the reason, then the result. 因为 stands in front of the reason and 所以 in front of the result.",
+          "In English you choose between \"because\" and \"so\". In Chinese both can stand in the same sentence, and that sounds complete, not double. In a relaxed chat people often drop one of them.",
+          "If you want to name the reason last, put 是因为 in front of it: 我没去，是因为下雨。 This stresses the reason. In relaxed speech 因为 alone is enough there. And if somebody asks you 为什么, you can start your answer with 因为."
+        ],
+        "pattern": "因为 + reason，所以 + result",
+        "table": {
+          "head": ["What you use", "Example"],
+          "rows": [["both words", "因为 下雨，所以 我 没 去。"], ["only 所以", "下雨 了，所以 我 没 去。"], ["only 因为", "因为 下雨，我 没 去。"], ["the reason last", "我 没 去，是 因为 下雨。"]]
+        },
+        "examples": [
+          { "text": "因为 明天 放假，所以 大家 都 很 开心。", "translation": "Because tomorrow is a day off, everybody is happy." },
+          { "text": "路上 车 很 多，所以 我 迟到 了。", "translation": "There were a lot of cars on the road, so I was late." },
+          { "text": "我 这么 难过，是 因为 我 的 狗 丢 了。", "translation": "I'm so sad because my dog is lost." }
+        ],
+        "tip": "因为 and 所以 are like two halves of a door. 因为 opens the sentence, 所以 closes it.",
+        "check": {
+          "q": "How do you say \"Because I was tired, I didn't go out\"?",
+          "options": ["因为我没出门，所以我很累。", "所以我很累，因为没出门。", "因为我很累，所以没出门。"],
+          "answer": 2,
+          "why": "The reason is being tired, so it follows 因为. What came of it follows 所以."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ 明天 放假，所以 我们 很 开心。",
+          "translation": "Because we're off tomorrow, we're happy.",
+          "options": ["所以", "因为", "为什么"],
+          "answer": 1,
+          "why": "The day off is the reason. 因为 opens the reason, 所以 opens the result."
+        },
+        { "text": "他 生病 了， __ 没 来 上班。", "translation": "He was ill, so he didn't come to work.", "options": ["因为", "和", "所以"], "answer": 2, "why": "Not coming to work is the result, so it needs 所以." },
+        {
+          "text": "我 没 去 游泳，是 __ 水 太 冷 了。",
+          "translation": "I didn't go swimming because the water was too cold.",
+          "options": ["因为", "所以", "还是"],
+          "answer": 0,
+          "why": "Here the reason comes last. Then 是因为 stands in front of it."
+        }
+      ],
+      "build": [
+        {
+          "en": "Because it's raining, we aren't going out.",
+          "tiles": ["因为", "下雨，", "所以", "我们", "不", "出门。"],
+          "also": [["我们", "因为", "下雨，", "所以", "不", "出门。"]]
+        },
+        { "en": "Because we're off tomorrow, I'm very happy.", "tiles": ["因为 明天", "放假，", "所以", "我 很", "开心。"] },
+        { "en": "She didn't come to class because she's ill.", "tiles": ["她", "没 来", "上课，", "是", "因为", "生病 了。"] }
+      ],
+      "grow": [
+        { "text": "我 没 去 公园。", "translation": "I didn't go to the park.", "note": "The result on its own." },
+        { "text": "因为 下雨，我 没 去 公园。", "translation": "Because it was raining, I didn't go to the park.", "note": "The reason comes first, with 因为." },
+        { "text": "因为 下雨，所以 我 没 去 公园。", "translation": "Because it was raining, I didn't go to the park.", "note": "所以 announces the result. The meaning is the same, but the sentence sounds rounder." },
+        { "text": "因为 昨天 下雨，所以 我 没 去 公园 跑步。", "translation": "Because it was raining yesterday, I didn't go running in the park.", "note": "The time goes into the reason, and the plan goes to the end." }
+      ],
+      "mistakes": [
+        {
+          "en": "Because I was tired, I didn't go running.",
+          "wrong": "因为 我 很 累，和 我 没 去 跑步。",
+          "right": "因为 我 很 累，所以 我 没 去 跑步。",
+          "why": "和 can't join two sentences. The result starts with 所以, even though English has no word there."
+        },
+        { "en": "We're at home because of the rain.", "wrong": "因为 的 下雨，我们 在 家。", "right": "因为 下雨，我们 在 家。", "why": "因为 means both \"because\" and \"because of\". Nothing stands between it and the reason." }
+      ],
+      "dialogue": {
+        "scene": "Xiaomei meets David on the stairs. David is in a very good mood.",
+        "lines": [
+          { "who": "Xiaomei", "text": "大卫，你 怎么 这么 开心？", "translation": "David, why are you so happy?" },
+          { "who": "David", "text": "因为 我 明天 开始 放假！", "translation": "Because my holiday starts tomorrow!" },
+          { "who": "Xiaomei", "text": "你 打算 去 旅游 吗？", "translation": "Are you planning to travel?" },
+          { "who": "David", "text": "不，我 不 离开 这个 城市。因为 哥哥 要 出国，所以 我 {得|děi} 照顾 他 的 孩子。", "translation": "No, I'm not leaving the city. My brother is going abroad, so I have to look after his children." },
+          { "who": "Xiaomei", "text": "他 有 几 个 孩子？", "translation": "How many children does he have?" },
+          { "who": "David", "text": "三 个，都 很 小。", "translation": "Three, and they're all little." },
+          { "who": "Xiaomei", "text": "那 不 是 放假，那 是 上班！", "translation": "That's not a holiday, that's work!" }
+        ],
+        "check": {
+          "q": "Why isn't David going to travel?",
+          "options": ["Work starts again tomorrow.", "There are three children to look after.", "The brother wants company abroad."],
+          "answer": 1,
+          "why": "After 所以 comes the result: 我得照顾他的孩子. The reason is that the brother goes abroad."
+        }
+      },
+      "test": [
+        { "q": "Your teacher asks: 你昨天为什么没来？ You were ill. What do you answer?", "options": ["所以我生病了。", "为什么我生病了。", "因为我生病了。"], "answer": 2, "why": "The question asks for a reason, and the reason starts with 因为." },
+        { "q": "Which sentence names the reason last?", "options": ["因为下雨，我没去。", "我没去，是因为下雨。", "下雨了，所以我没去。"], "answer": 1, "why": "是因为 introduces a reason that comes after the result." }
+      ],
+      "culture": "The two longest public holidays in China are Spring Festival and the week around National Day on 1 October. For so many days off in a row, one or two weekend days before or after often become normal working days."
+    },
+    {
+      "slug": "although-but",
+      "title": "Although, but: 虽然 and 但是",
+      "goal": "Admit one thing and say another that weighs more.",
+      "description": "Say \"although\" and \"but\" in Chinese with 虽然 and 但是. Learn why Chinese keeps both words, where each one stands, and talk about a new job.",
+      "intro": "The job is hard, but the people are great. Life has two sides, and this lesson gives you a sentence for both of them. 虽然 admits the one thing, 但是 turns to the other. As with 因为 and 所以, the two words work as a pair.",
+      "sentence": {
+        "text": "虽然 工作 很 忙，但是 我 很 开心。",
+        "translation": "Although work is busy, I'm happy.",
+        "parts": [
+          { "t": "虽然", "means": "although", "note": "It admits that something is true.", "grammar": true },
+          { "t": "工作", "means": "work, job" },
+          { "t": "很", "means": "very", "note": "It links the noun and the describing word." },
+          { "t": "忙，", "means": "busy" },
+          { "t": "但是", "means": "but", "note": "It turns to what weighs more. After 虽然 Chinese expects it.", "grammar": true },
+          { "t": "我", "means": "I" },
+          { "t": "很", "means": "very" },
+          { "t": "开心。", "means": "happy" }
+        ]
+      },
+      "words": ["suiran", "danshi", "gongzuo", "reqing", "tongshi", "jingli", "waiyu", "yuyan"],
+      "grammar": {
+        "title": "虽然 …, 但是 …: keep both words",
+        "body": [
+          "虽然 opens the first half and 但是 opens the second. In English you use \"although\" or \"but\", never both. In Chinese somebody who hears 虽然 is waiting for the \"but\".",
+          "可是 means the same as 但是 and sounds a little more spoken. You can also leave out 虽然 and use only 但是 or 可是, just like a simple \"but\".",
+          "Watch the places. 虽然 can stand before or after the person: 虽然我很累 or 我虽然很累. But 但是 always stands at the very start of the second half, before the person."
+        ],
+        "pattern": "虽然 + fact，但是 / 可是 + what matters more",
+        "table": {
+          "head": ["What you use", "Example"],
+          "rows": [["both words", "虽然 我 很 累，但是 很 开心。"], ["虽然 after the person", "我 虽然 很 累，但是 很 开心。"], ["with 可是", "虽然 我 很 累，可是 很 开心。"], ["only \"but\"", "我 很 累，但是 很 开心。"]]
+        },
+        "examples": [
+          { "text": "虽然 外语 很 难，但是 很 有意思。", "translation": "Although foreign languages are hard, they're interesting." },
+          { "text": "他 虽然 很 忙，可是 天天 锻炼 身体。", "translation": "Although he's busy, he exercises every day." },
+          { "text": "我 的 同事 都 很 热情，但是 经理 不 爱 说话。", "translation": "My colleagues are all friendly, but the manager doesn't like to talk." }
+        ],
+        "tip": "虽然 is a promise: \"there is a but coming\". Keep the promise with 但是.",
+        "check": {
+          "q": "How do you say \"Although it's expensive, I like it\"?",
+          "options": ["虽然很贵，我但是很喜欢。", "虽然很贵，但是我很喜欢。", "虽然很贵，所以我很喜欢。"],
+          "answer": 1,
+          "why": "但是 opens the second half and stands before the person. 所以 would make the price the reason."
+        }
+      },
+      "fill": [
+        { "text": "虽然 他 很 年轻， __ 他 已经 是 经理 了。", "translation": "Although he's young, he's already a manager.", "options": ["所以", "因为", "但是"], "answer": 2, "why": "虽然 needs a \"but\" in the second half: 但是 or 可是." },
+        {
+          "text": "__ 工作 很 累，但是 我 很 喜欢。",
+          "translation": "Although the work is tiring, I like it.",
+          "options": ["虽然", "因为", "所以"],
+          "answer": 0,
+          "why": "但是 in the second half tells you that the sentence starts with 虽然. 因为 would go with 所以."
+        },
+        {
+          "text": "这个 房间 很 贵， __ 不 太 舒服。",
+          "translation": "This room is expensive, but not very comfortable.",
+          "options": ["和", "可是", "因为"],
+          "answer": 1,
+          "why": "可是 is \"but\", the same as 但是. 和 can't join two sentences."
+        }
+      ],
+      "build": [
+        {
+          "en": "Although the manager is young, they're very clever.",
+          "tiles": ["虽然", "经理", "很 年轻，", "但是", "很 聪明。"],
+          "also": [["经理", "虽然", "很 年轻，", "但是", "很 聪明。"]]
+        },
+        {
+          "en": "Although foreign languages are hard, I like studying them.",
+          "tiles": ["虽然", "外语", "很 难，", "但是", "我", "喜欢 学习。"],
+          "also": [["外语", "虽然", "很 难，", "但是", "我", "喜欢 学习。"]]
+        },
+        { "en": "My colleagues are friendly, but the work is tiring.", "tiles": ["我 的", "同事", "很 热情，", "可是", "工作", "很 累。"] }
+      ],
+      "grow": [
+        { "text": "工作 很 累。", "translation": "The work is tiring.", "note": "Just a fact." },
+        { "text": "虽然 工作 很 累，但是 我 很 喜欢。", "translation": "Although the work is tiring, I like it.", "note": "虽然 admits the fact, 但是 brings what matters more." },
+        { "text": "虽然 工作 很 累，但是 我 很 喜欢 我 的 同事。", "translation": "Although the work is tiring, I like my colleagues.", "note": "Now we know what I like." },
+        {
+          "text": "虽然 工作 很 累，经理 也 不 热情，但是 我 很 喜欢 我 的 同事。",
+          "translation": "Although the work is tiring and the manager isn't friendly either, I like my colleagues.",
+          "note": "One 虽然 can hold two facts. The \"but\" waits until the end."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "Although Chinese is hard, I like it.",
+          "wrong": "虽然 汉语 很 难，我 喜欢。",
+          "right": "虽然 汉语 很 难，但是 我 喜欢。",
+          "why": "In English a second \"but\" would be wrong. In Chinese the sentence sounds unfinished without 但是 or 可是."
+        },
+        { "en": "I'm tired, but I want to go too.", "wrong": "我 很 累，我 但是 也 想 去。", "right": "我 很 累，但是 我 也 想 去。", "why": "但是 stands before the person, at the very start of the second half." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming has a new job. Wang Fang wants to know everything.",
+        "lines": [
+          { "who": "Wang Fang", "text": "你 的 新 工作 怎么样？", "translation": "How's your new job?" },
+          { "who": "Li Ming", "text": "虽然 很 忙，但是 很 有意思。", "translation": "Although it's busy, it's interesting." },
+          { "who": "Wang Fang", "text": "同事 热情 吗？", "translation": "Are your colleagues friendly?" },
+          { "who": "Li Ming", "text": "很 热情，可是 他们 都 说 外语。", "translation": "Very friendly, but they all speak a foreign language." },
+          { "who": "Wang Fang", "text": "什么 语言？你 听得懂 吗？", "translation": "What language? Do you understand it?" },
+          { "who": "Li Ming", "text": "法语。我 听不懂。", "translation": "French. I don't understand it." },
+          { "who": "Wang Fang", "text": "那 开会 的 时候，你 做 什么？", "translation": "Then what do you do in meetings?" },
+          { "who": "Li Ming", "text": "虽然 听不懂，但是 我 会 笑！", "translation": "Although I don't understand, I know how to smile!" }
+        ],
+        "check": { "q": "What is difficult for Li Ming at work?", "options": ["The language", "The colleagues", "The long meetings"], "answer": 0, "why": "The colleagues all speak French, and Li Ming says 我听不懂." }
+      },
+      "test": [
+        { "q": "How does this sentence go on? 虽然公司很远，…", "options": ["所以我很喜欢去上班。", "因为我很喜欢去上班。", "但是我很喜欢去上班。"], "answer": 2, "why": "After 虽然 comes a \"but\": 但是 or 可是." },
+        {
+          "q": "What does 同事很热情，可是工作很累 mean?",
+          "options": ["The work is tiring because of the colleagues.", "The colleagues are friendly, but the work is tiring.", "The colleagues are tired, but still friendly."],
+          "answer": 1,
+          "why": "可是 is \"but\". 热情 describes the colleagues and 累 describes the work."
+        }
+      ],
+      "culture": "At work in China people often use a title instead of \"Mr\" or \"Ms\". The manager Chen is 陈经理: family name first, then the job. It works for teachers and doctors too: 李老师, 张医生."
+    },
+    {
+      "slug": "if-then",
+      "title": "If it rains: 如果 and 就",
+      "goal": "Say what will happen if something else happens.",
+      "description": "Make \"if\" sentences in Chinese with 如果, 要是, 的话 and 就. Learn why 就 stands after the person, plan a party for any weather and practise.",
+      "intro": "What if it rains? What if I don't have time? Plans need a second plan. In this lesson you connect a condition with what follows from it. The verbs stay as they are, you only need 如果 at the start and the little word 就 in the second half.",
+      "sentence": {
+        "text": "如果 明天 下雨，我们 就 不 去 公园。",
+        "translation": "If it rains tomorrow, we won't go to the park.",
+        "parts": [
+          { "t": "如果", "means": "if", "note": "It opens the condition.", "grammar": true },
+          { "t": "明天", "means": "tomorrow" },
+          { "t": "下雨，", "means": "to rain" },
+          { "t": "我们", "means": "we" },
+          { "t": "就", "means": "then", "note": "It shows that this follows from the first half. It stands after the person.", "grammar": true },
+          { "t": "不", "means": "not" },
+          { "t": "去", "means": "to go" },
+          { "t": "公园。", "means": "park" }
+        ]
+      },
+      "words": ["ruguo", "jiu-376", "dehua", "shijian", "canjia", "wanhui", "zenme-ban", "fangxin"],
+      "grammar": {
+        "title": "如果 …, person + 就 …",
+        "body": [
+          "The condition comes first, with 如果 in front of it. The second half says what follows, and there you put 就 before the verb. If a person is named, 就 stands after the person: 我就不去, not 就我不去.",
+          "要是 means the same as 如果 and is more spoken. You can also close the condition with 的话: 如果下雨的话. Then you may even leave out 如果: 下雨的话，我就不去。",
+          "The verb never changes, so there is no \"would\" to worry about. If the second half is a question, you often don't need 就: 如果下雨，我们怎么办？"
+        ],
+        "pattern": "如果 + condition (+ 的话)，person + 就 + verb",
+        "table": {
+          "head": ["Style", "Example"],
+          "rows": [["everywhere", "如果 下雨，我 就 不 去。"], ["more spoken", "要是 下雨，我 就 不 去。"], ["with 的话 at the end", "如果 下雨 的话，我 就 不 去。"], ["only 的话", "下雨 的话，我 就 不 去。"]]
+        },
+        "examples": [
+          { "text": "要是 太 贵，我 就 不 买。", "translation": "If it's too expensive, I won't buy it." },
+          { "text": "如果 你 有 时间，就 来 参加 晚会 吧！", "translation": "If you have time, come to the party!" },
+          { "text": "有 问题 的话，你 就 来 找 我。", "translation": "If there's a problem, just come and find me." }
+        ],
+        "tip": "如果 asks \"what if?\", and 就 is the arrow that points to the answer.",
+        "check": { "q": "How do you say \"If I have a ticket, I'll go\"?", "options": ["如果我有票，我就去。", "如果我有票，就我去。", "如果我就有票，我去。"], "answer": 0, "why": "就 belongs in the second half, after the person and before the verb." }
+      },
+      "fill": [
+        { "text": "__ 你 累 了，就 休息 一会儿 吧。", "translation": "If you're tired, have a little rest.", "options": ["虽然", "如果", "但是"], "answer": 1, "why": "就 in the second half goes with 如果. 虽然 would need 但是." },
+        { "text": "如果 下雨，我 __ 坐 公交车 去。", "translation": "If it rains, I'll go by bus.", "options": ["和", "所以", "就"], "answer": 2, "why": "就 stands after the person and shows what follows from the condition." },
+        {
+          "text": "有 时间 __ ，我 就 去 参加 晚会。",
+          "translation": "If I have time, I'll go to the party.",
+          "options": ["的话", "如果", "因为"],
+          "answer": 0,
+          "why": "At the end of the condition you need 的话. 如果 would stand at its start."
+        }
+      ],
+      "build": [
+        { "en": "If it's too expensive, I won't buy it.", "tiles": ["如果", "太 贵，", "我", "就", "不", "买。"] },
+        { "en": "If you have time, come to the party.", "tiles": ["如果 你", "有 时间，", "就", "来", "参加", "晚会。"] },
+        {
+          "en": "What do we do if it rains tomorrow?",
+          "tiles": ["要是", "明天", "下雨，", "我们 怎么办？"],
+          "also": [["明天", "要是", "下雨，", "我们 怎么办？"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 去 你 家。", "translation": "I'm coming to your place.", "note": "A plan without any condition." },
+        { "text": "如果 有 时间，我 就 去 你 家。", "translation": "If I have time, I'll come to your place.", "note": "The condition comes first, and 就 goes before the verb." },
+        { "text": "如果 明天 有 时间，我 就 去 你 家 做客。", "translation": "If I have time tomorrow, I'll come and visit you.", "note": "明天 belongs to the condition, so it stands inside it." },
+        { "text": "如果 明天 有 时间 的话，我 就 去 你 家 做客。", "translation": "If I have time tomorrow, I'll come and visit you.", "note": "的话 closes the condition. It adds a little softness, not a new meaning." }
+      ],
+      "mistakes": [
+        {
+          "en": "If it rains, I won't go.",
+          "wrong": "如果 下雨，就 我 不 去。",
+          "right": "如果 下雨，我 就 不 去。",
+          "why": "就 looks like \"then\", but it can't stand before the person. It goes after the person and before the rest: before 不, before the place, before the verb."
+        },
+        { "en": "We'll stay at home if it rains.", "wrong": "我们 就 在 家 休息，如果 下雨。", "right": "如果 下雨，我们 就 在 家 休息。", "why": "English can put the \"if\" part last. In Chinese the condition normally comes first." }
+      ],
+      "dialogue": {
+        "scene": "Wang Fang is planning a party in the park and still needs a singer.",
+        "lines": [
+          { "who": "Wang Fang", "text": "汤姆，你 参加 明天 的 晚会 吗？", "translation": "Tom, are you coming to the party tomorrow?" },
+          { "who": "Tom", "text": "如果 有 时间，我 就 去。", "translation": "If I have time, I'll come." },
+          { "who": "Wang Fang", "text": "你 来 的话，我们 就 有 人 唱 歌 了！", "translation": "If you come, we'll have somebody to sing!" },
+          { "who": "Tom", "text": "可是 要是 我 唱 得 不 好，怎么办？", "translation": "But what if I sing badly?" },
+          { "who": "Wang Fang", "text": "放心，音乐 的 声音 很 大。", "translation": "Don't worry, the music is loud." },
+          { "who": "Tom", "text": "那 大家 就 听不见 我 唱 歌 了。", "translation": "Then nobody will hear me sing." },
+          { "who": "Wang Fang", "text": "对，所以 你 不用 担心！", "translation": "Right, so you don't need to worry!" }
+        ],
+        "check": {
+          "q": "Why shouldn't Tom worry about singing badly?",
+          "options": ["It is going to rain anyway.", "Somebody else is going to sing.", "The music is so loud that nobody will hear it."],
+          "answer": 2,
+          "why": "音乐的声音很大, so 大家就听不见: nobody can hear Tom."
+        }
+      },
+      "test": [
+        { "q": "How do you tell a tired friend to have a rest?", "options": ["就你累了，如果休息吧。", "如果就你累了，休息吧。", "如果你累了，就休息吧。"], "answer": 2, "why": "如果 opens the condition, and 就 stands before the verb in the second half." },
+        {
+          "q": "What does this question mean? 要是没有票，怎么办？",
+          "options": ["What do we do if there are no tickets?", "How do we buy the tickets?", "Why are there no tickets?"],
+          "answer": 0,
+          "why": "要是 is a spoken word for \"if\", and 怎么办 asks what to do."
+        }
+      ],
+      "culture": "The most famous 晚会 in China is on television. The Spring Festival show is on the evening before Chinese New Year. It has been on every year since 1983, lasts more than four hours and runs in the background while families eat."
+    },
+    {
+      "slug": "first-then",
+      "title": "First, then, finally: 先, 然后, 最后",
+      "goal": "Tell the steps of a plan or a recipe in order.",
+      "description": "Put events in order in Chinese with 先, 再, 然后 and 最后. Learn where each word stands in the sentence and cook a dish step by step, with audio.",
+      "intro": "First wash the vegetables, then cook, and in the end somebody has to do the dishes. Recipes, directions and stories about your day all need steps. Chinese has a small set of words for them, and each has its fixed place.",
+      "sentence": {
+        "text": "我们 先 吃 饭，然后 去 看 电影。",
+        "translation": "First we'll eat, then we'll go and see a film.",
+        "parts": [
+          { "t": "我们", "means": "we" },
+          { "t": "先", "means": "first", "note": "It stands after the person and right before the verb.", "grammar": true },
+          { "t": "吃 饭，", "means": "to eat" },
+          { "t": "然后", "means": "then, after that", "note": "It opens the next step.", "grammar": true },
+          { "t": "去", "means": "to go" },
+          { "t": "看", "means": "to watch" },
+          { "t": "电影。", "means": "film" }
+        ]
+      },
+      "words": ["xian", "ranhou", "zuihou", "jia-695", "rou", "wan-871", "panzi", "shaozi"],
+      "grammar": {
+        "title": "先 …, 再 / 然后 …, 最后 …",
+        "body": [
+          "先 marks the first step. English puts \"first\" at the start, but 先 stands after the person and before the verb: 我先洗手.",
+          "For the next step you have two words. 然后 opens the new part of the sentence. 再 stands directly before the verb, so a person comes before it: 我再做饭. You know 再 as \"again\", but after 先 it means \"and only then\".",
+          "最后 opens the last step. A plan with only two steps usually uses 先 and 再. With more steps you can mix all four words, so that you don't repeat yourself."
+        ],
+        "pattern": "person + 先 + verb，再 + verb，然后 …，最后 …",
+        "table": {
+          "head": ["Step", "Example", "Where it stands"],
+          "rows": [["first", "我 先 洗 菜，", "after the person"], ["then", "再 做饭，", "before the verb"], ["after that", "然后 我们 一起 吃，", "at the start"], ["in the end", "最后 你 洗 碗。", "at the start"]]
+        },
+        "examples": [
+          { "text": "你 先 洗 手，再 吃 饭。", "translation": "First wash your hands, then eat." },
+          { "text": "她 先 拿 了 碗 和 勺子，然后 拿 了 盘子。", "translation": "First she got bowls and spoons, then she got plates." },
+          { "text": "先 加 水，再 加 肉，最后 加 菜。", "translation": "First add water, then the meat, and the vegetables last." }
+        ],
+        "tip": "先 and 再 hug the verb. 然后 and 最后 open the door for a new step.",
+        "check": { "q": "How do you say \"I'll have a shower first\"?", "options": ["先我洗澡。", "我洗澡第一。", "我先洗澡。"], "answer": 2, "why": "先 stands between the person and the verb." }
+      },
+      "fill": [
+        {
+          "text": "你 __ 做 作业，再 玩。",
+          "translation": "First do your homework, then play.",
+          "options": ["先", "然后", "最后"],
+          "answer": 0,
+          "why": "再 in the second half shows that something comes before it. That first step has 先."
+        },
+        { "text": "我们 先 坐 地铁， __ 走路 去。", "translation": "First we take the underground, then we walk.", "options": ["以前", "然后", "先"], "answer": 1, "why": "然后 opens the next step after 先." },
+        {
+          "text": "先 洗 菜，再 做饭， __ 洗 碗。",
+          "translation": "First wash the vegetables, then cook, and wash the dishes at the end.",
+          "options": ["以前", "先", "最后"],
+          "answer": 2,
+          "why": "It is the last step of three, so it starts with 最后."
+        }
+      ],
+      "build": [
+        { "en": "First wash your hands, then eat.", "tiles": ["先", "洗", "手，", "再", "吃", "饭。"] },
+        {
+          "en": "First we'll go to the supermarket, then we'll go back and cook.",
+          "tiles": ["我们", "先", "去 超市，", "然后", "回去", "做饭。"],
+          "also": [["先", "去 超市，", "然后", "我们", "回去", "做饭。"]]
+        },
+        { "en": "In the end everybody ate a bowl of rice.", "tiles": ["最后，", "大家", "都", "吃 了", "一 碗", "米饭。"] }
+      ],
+      "grow": [
+        { "text": "我 先 洗 菜。", "translation": "First I wash the vegetables.", "note": "先 stands between the person and the verb." },
+        { "text": "我 先 洗 菜，再 做饭。", "translation": "First I wash the vegetables, then I cook.", "note": "再 stands before the second verb. The person is still the same, so you don't repeat it." },
+        { "text": "我 先 洗 菜，再 做饭，然后 吃 饭。", "translation": "First I wash the vegetables, then I cook, and after that I eat.", "note": "然后 for the third step, so that 再 doesn't come twice." },
+        { "text": "我 先 洗 菜，再 做饭，然后 吃 饭，最后 洗 碗。", "translation": "First I wash the vegetables, then I cook, after that I eat, and in the end I do the dishes.", "note": "最后 tells everybody that this is the last step." }
+      ],
+      "mistakes": [
+        { "en": "First I'll wash my hands.", "wrong": "先 我 洗 手。", "right": "我 先 洗 手。", "why": "先 isn't a word for the start of the sentence like \"first\". The person comes first." },
+        { "en": "We're going to eat and then see a film.", "wrong": "我们 吃 饭 和 看 电影。", "right": "我们 先 吃 饭，然后 看 电影。", "why": "和 joins things and people, not two actions. For one step after the other use 先 and 然后." }
+      ],
+      "dialogue": {
+        "scene": "David is cooking for the first time, with Wang Fang on the phone.",
+        "lines": [
+          { "who": "David", "text": "王芳，这个 菜 怎么 做？", "translation": "Wang Fang, how do you make this dish?" },
+          { "who": "Wang Fang", "text": "你 先 洗 菜，再 加 肉。", "translation": "First wash the vegetables, then add the meat." },
+          { "who": "David", "text": "好。然后 呢？", "translation": "OK. And then?" },
+          { "who": "Wang Fang", "text": "然后 加 一点儿 水，等 十 分钟。", "translation": "Then add a little water and wait ten minutes." },
+          { "who": "David", "text": "最后 呢？", "translation": "And at the end?" },
+          { "who": "Wang Fang", "text": "最后 拿 一 个 大 盘子。", "translation": "At the end you get a big plate." },
+          { "who": "David", "text": "盘子 有 了，可是 肉 没有 了！", "translation": "I've got the plate, but the meat is gone!" },
+          { "who": "Wang Fang", "text": "你 先 问问 你 的 狗 吧。", "translation": "Why don't you ask your dog first?" }
+        ],
+        "check": {
+          "q": "What does Wang Fang think has happened?",
+          "options": ["David forgot to buy meat.", "The dog has eaten the meat.", "The dish needs more water."],
+          "answer": 1,
+          "why": "The meat is gone, and Wang Fang says 你先问问你的狗吧. The dog is the suspect."
+        }
+      },
+      "test": [
+        { "q": "我先去银行，然后去超市，最后回家。 Where is the second stop?", "options": ["The bank", "The supermarket", "Home"], "answer": 1, "why": "先 marks the first stop, 然后 the next one and 最后 the last one." },
+        { "q": "A child runs to the table with dirty hands. What do you say?", "options": ["你先洗手，再吃饭。", "你先吃饭，再洗手。", "你再洗手，先吃饭。"], "answer": 0, "why": "Washing comes first, so it gets 先. The second step gets 再." }
+      ],
+      "culture": "When do you have the soup? In many parts of China it comes at the end of the meal. In the south, in Guangdong, people like to drink it before they eat. So whether you hear 先喝汤 or 最后喝汤 can depend on where you are."
+    },
+    {
+      "slug": "as-soon-as",
+      "title": "As soon as: 一…就, and 就 or 才",
+      "goal": "Say that one thing follows right after another, and that it is early or late.",
+      "description": "Learn the Chinese pattern 一…就 for \"as soon as\", and how 就 and 才 show that something is early or late. With audio, exercises and a short story.",
+      "intro": "The bell rings, and one second later the classroom is empty. For two things that follow right after each other Chinese has a neat pattern: 一 … 就 …. You also learn how one small word can show that you find something early or late: 就 or 才.",
+      "sentence": {
+        "text": "我 一 放学 就 回家。",
+        "translation": "I go home as soon as school finishes.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "一", "means": "as soon as", "note": "Here it isn't a number. It stands before the first verb.", "grammar": true },
+          { "t": "放学", "means": "to finish school" },
+          { "t": "就", "means": "right away", "note": "It stands before the second verb.", "grammar": true },
+          { "t": "回家。", "means": "to go home" }
+        ]
+      },
+      "words": ["fangxue", "hui-jia", "cai-544", "mashang", "zhidao", "gaosu", "jianmian", "zuijin"],
+      "grammar": {
+        "title": "一 … 就 …, and 就 or 才",
+        "body": [
+          "Put 一 before the first verb and 就 before the second one. The second thing happens right after the first: 我一到家就吃饭. If two people are involved, each stands before their own word: 我一说，他就懂了。",
+          "After a time, 就 shows that you find it early or quick: 他六点就起床了。 The opposite is 才. It shows that you find it late or slow: 他十点才起床。 The clock tells the time, 就 and 才 tell what you think about it.",
+          "With 就 you usually see 了 at the end when it has happened. With 才 you don't need this 了, even for the past."
+        ],
+        "pattern": "person + 一 + verb + 就 + verb",
+        "table": {
+          "head": ["Sooner than you think", "Later than you think"],
+          "rows": [["他 六 点 就 起床 了。", "他 十 点 才 起床。"], ["我 七 点 就 到 了。", "我 九 点 才 到。"], ["她 一 天 就 看 完 了。", "她 一 个 星期 才 看 完。"]]
+        },
+        "examples": [
+          { "text": "我 一 知道 就 告诉 你。", "translation": "I'll tell you as soon as I know." },
+          { "text": "爸爸 五 点 就 出门 了。", "translation": "Dad left the house as early as five." },
+          { "text": "她 昨天 十二 点 才 睡觉。", "translation": "She didn't go to bed until twelve yesterday." }
+        ],
+        "tip": "就 is in a hurry, 才 takes its time.",
+        "check": {
+          "q": "Li Ming got up at five, and you think that is very early. What do you say?",
+          "options": ["李明五点才起床。", "李明五点就起床了。", "李明一五点起床。"],
+          "answer": 1,
+          "why": "就 after the time shows that it is earlier than expected. 才 would mean you find it late."
+        }
+      },
+      "fill": [
+        {
+          "text": "弟弟 一 放学 __ 去 打 篮球。",
+          "translation": "My little brother goes to play basketball as soon as school finishes.",
+          "options": ["和", "才", "就"],
+          "answer": 2,
+          "why": "一 before the first verb goes with 就 before the second one."
+        },
+        {
+          "text": "我 昨天 晚上 十二 点 __ 回家。",
+          "translation": "I didn't get home until twelve last night.",
+          "options": ["才", "就", "一"],
+          "answer": 0,
+          "why": "The speaker finds it late, so 才. It already has the \"not until\" in it."
+        },
+        { "text": "她 __ 看见 狗 就 跑。", "translation": "She runs as soon as she sees a dog.", "options": ["很", "一", "和"], "answer": 1, "why": "就 in the second half needs 一 before the first verb." }
+      ],
+      "build": [
+        { "en": "I go home as soon as I finish work.", "tiles": ["我", "一", "下班", "就", "回家。"] },
+        {
+          "en": "My older brother didn't get up until ten today.",
+          "tiles": ["哥哥", "今天", "十 点", "才", "起床。"],
+          "also": [["今天", "哥哥", "十 点", "才", "起床。"]]
+        },
+        { "en": "I'll tell you as soon as I know.", "tiles": ["我", "一", "知道", "就", "告诉", "你。"] }
+      ],
+      "grow": [
+        { "text": "我 回家。", "translation": "I go home.", "note": "Person and verb." },
+        { "text": "我 一 放学 就 回家。", "translation": "I go home as soon as school finishes.", "note": "一 and 就 stand before the two verbs. There is no comma, it all happens quickly." },
+        { "text": "我 一 放学 就 回家 做 作业。", "translation": "As soon as school finishes, I go home and do my homework.", "note": "The purpose follows directly after 回家." },
+        { "text": "我 最近 一 放学 就 回家 做 作业。", "translation": "Lately, as soon as school finishes, I go home and do my homework.", "note": "The time word stands near the start, before 一." }
+      ],
+      "mistakes": [
+        { "en": "As soon as I got home, I ate.", "wrong": "一 我 到 家，就 我 吃 饭。", "right": "我 一 到 家 就 吃 饭。", "why": "一 and 就 stand before the verbs, not before the person. If it is one person, name them once." },
+        { "en": "He didn't come until nine.", "wrong": "他 没 来 到 九 点。", "right": "他 九 点 才 来。", "why": "For \"not … until\" Chinese says it without \"not\": time + 才 + verb." }
+      ],
+      "dialogue": {
+        "scene": "Xiaomei is waiting in front of the cinema. Li Ming finally arrives, out of breath.",
+        "lines": [
+          { "who": "Xiaomei", "text": "你 怎么 现在 才 来？我 七 点 就 到 了！", "translation": "Why are you only coming now? I got here at seven!" },
+          { "who": "Li Ming", "text": "对不起，我 一 下班 就 出发 了。", "translation": "Sorry, I set off as soon as I finished work." },
+          { "who": "Xiaomei", "text": "我们 七 点 半 见面，你 不 知道 吗？", "translation": "We're meeting at half past seven, didn't you know?" },
+          { "who": "Li Ming", "text": "知道，可是 最近 工作 太 忙 了。", "translation": "I did, but work has been too busy lately." },
+          { "who": "Xiaomei", "text": "没关系，电影 马上 就 开始 了。票 呢？", "translation": "Never mind, the film is about to start. Where are the tickets?" },
+          { "who": "Li Ming", "text": "票？票 在 我 的 办公室！", "translation": "The tickets? The tickets are in my office!" }
+        ],
+        "check": {
+          "q": "What is the problem now?",
+          "options": ["The film started at seven.", "Xiaomei doesn't want to see the film.", "The tickets aren't there."],
+          "answer": 2,
+          "why": "Li Ming remembers where they are: 票在我的办公室."
+        }
+      },
+      "story": {
+        "title": "Xiaoyu cooks dinner",
+        "lines": [
+          { "text": "小雨 今天 很 开心，因为 明天 放假。", "translation": "Xiaoyu is happy today because tomorrow is a day off." },
+          { "text": "她 一 到 家 就 告诉 妈妈：“今天 我 做 晚饭！”", "translation": "As soon as she gets home, she tells her mum: \"I'm making dinner today!\"" },
+          { "text": "虽然 小雨 没 做 过 饭，但是 妈妈 说：“好！”", "translation": "Although Xiaoyu has never cooked before, Mum says: \"OK!\"" },
+          { "text": "小雨 先 洗 菜，然后 加 肉，最后 加 了 很 多 水。", "translation": "First Xiaoyu washes the vegetables, then she adds the meat, and in the end she adds a lot of water." },
+          { "text": "爸爸 七 点 半 才 下班。", "translation": "Dad doesn't finish work until half past seven." },
+          { "text": "他 一 进 门 就 问：“这 是 什么？”", "translation": "As soon as he comes in, he asks: \"What's this?\"" },
+          { "text": "小雨 说：“这 是 汤。如果 你 饿 了，就 先 吃 吧！”", "translation": "Xiaoyu says: \"It's soup. If you're hungry, start eating!\"" },
+          { "text": "爸爸 尝 了 一 口，马上 站 了 起来。", "translation": "Dad tries a mouthful and stands up at once." },
+          { "text": "他 说：“我 去 拿 车 钥匙。我们 出去 吃 吧！”", "translation": "He says: \"I'll get the car keys. Let's eat out!\"" }
+        ],
+        "check": {
+          "q": "What does Dad think of the soup?",
+          "options": ["He would rather eat something else.", "He wants to eat it all himself.", "He finds it a bit too cold."],
+          "answer": 0,
+          "why": "He tries one mouthful and gets the car keys: 我们出去吃吧."
+        }
+      },
+      "test": [
+        {
+          "q": "小美八点才来。 What does the speaker think?",
+          "options": ["Eight o'clock is early.", "Eight o'clock is late.", "Xiaomei didn't come at all."],
+          "answer": 1,
+          "why": "才 after the time means \"later than expected\". Xiaomei did come, but late."
+        },
+        {
+          "q": "How do you promise to tell a friend as soon as you arrive?",
+          "options": ["一我到，就告诉你。", "我就到一告诉你。", "我一到就告诉你。"],
+          "answer": 2,
+          "why": "一 stands before the first verb and 就 before the second. The person comes before 一."
+        }
+      ],
+      "culture": "Stand in front of a Chinese primary school when lessons end and you will see a crowd of grandparents. In many families both parents work, so Grandma or Grandpa waits at the gate and carries the schoolbag home."
+    }
+  ]
+}

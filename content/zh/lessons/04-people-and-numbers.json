@@ -1,0 +1,466 @@
+{
+  "slug": "people-and-numbers",
+  "title": "People and numbers",
+  "goal": "Talk about people, things and prices.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "where-are-you-from",
+      "title": "Where are you from?",
+      "goal": "Ask people which country they are from, and talk about we, you and they.",
+      "description": "Ask \"Where are you from?\" in Chinese and answer with your country. Learn 哪, country names with 人, and how 们 turns I into we, with audio and practice.",
+      "intro": "\"Where are you from?\" is one of the first things people will ask you in China. The question has a fixed form, and the answer is just your country plus 人. You also learn 们, the small ending that turns \"I\" into \"we\".",
+      "sentence": {
+        "text": "你们 是 哪 国 人？",
+        "translation": "Which country are you from?",
+        "parts": [
+          { "t": "你们", "means": "you (more than one)", "note": "你 with 们. English has one \"you\" for both, Chinese has two.", "grammar": true },
+          { "t": "是", "means": "are" },
+          { "t": "哪", "means": "which", "note": "It stands where the name of the country will go.", "grammar": true },
+          { "t": "国", "means": "country", "note": "Short for \"country\". You see it in 中国." },
+          { "t": "人？", "means": "person", "note": "Together: \"you are which country person?\"" }
+        ]
+      },
+      "words": ["na-131", "women", "ni-shi-na-guo-ren", "wo-shi-ren", "nimen", "tamen", "tongxue", "waiguo"],
+      "grammar": {
+        "title": "Which country? And 们 for more than one",
+        "body": [
+          "For the question, take the answer and hide the country. 你是中国人 becomes 你是哪国人？, \"you are which country person?\". Like 什么, the question word 哪 stays where the answer goes.",
+          "You don't need a word for \"from\". You simply are a person of that country: 我是英国人. It works for cities too: 我是北京人.",
+          "们 makes a person into a group: 我 is \"I\", 我们 is \"we\". 他们 is \"they\" for men or a mixed group, 她们 only for women. Things don't take 们, and nouns can stay as they are: 学生 is \"student\" and \"students\"."
+        ],
+        "pattern": "person + 是 + 哪国人？ → person + 是 + country + 人",
+        "table": {
+          "head": ["One person", "A group", "Meaning"],
+          "rows": [["我", "我们", "I, we"], ["你", "你们", "you"], ["他", "他们", "he, they"], ["她", "她们", "she, they (only women)"]]
+        },
+        "examples": [
+          { "text": "你 是 哪 国 人？", "translation": "Which country are you from?" },
+          { "text": "我们 是 英国人。", "translation": "We are British." },
+          { "text": "他们 不 是 中国人。", "translation": "They are not Chinese." }
+        ],
+        "tip": "哪 (nǎ, dipping) asks, 那 (nà, falling) points. The question word also has a mouth, 口, on its left.",
+        "check": { "q": "How do you ask one person where they are from?", "options": ["哪国人是你？", "你是哪国人？", "你哪国是人？"], "answer": 1, "why": "Start with the person, then 是. 哪国 stands in the place of the country." }
+      },
+      "fill": [
+        { "text": "你 是 __ 国 人？", "translation": "Which country are you from?", "options": ["那", "呢", "哪"], "answer": 2, "why": "哪 is \"which\". 那 looks similar, but it means \"that\"." },
+        { "text": "我 是 学生，汤姆 也 是 学生。 __ 是 同学。", "translation": "I'm a student, and Tom is a student too. We are classmates.", "options": ["我们", "你们", "他们"], "answer": 0, "why": "You and Tom together are \"we\": 我 + 们." },
+        { "text": "他们 是 日本 __ 。", "translation": "They are Japanese.", "options": ["国", "人", "们"], "answer": 1, "why": "Country + 人 is a person from there. The word stays the same for one or many." }
+      ],
+      "build": [
+        { "en": "Are they Chinese too?", "tiles": ["他们", "也", "是", "中国人", "吗？"] },
+        { "en": "Which country are you from? (to a group)", "tiles": ["你们", "是", "哪", "国", "人？"] },
+        { "en": "We are not classmates.", "tiles": ["我们", "不", "是", "同学。"] }
+      ],
+      "grow": [
+        { "text": "我 是 英国人。", "translation": "I'm British.", "note": "Person, 是, country with 人." },
+        { "text": "我们 是 英国人。", "translation": "We are British.", "note": "们 makes it \"we\". 英国人 doesn't change." },
+        { "text": "我们 不 是 英国人。", "translation": "We are not British.", "note": "不 goes in front of 是, for a group too." },
+        { "text": "我们 不 是 英国人，是 美国人。", "translation": "We are not British, we are American.", "note": "The second part needs only 是." },
+        { "text": "我们 不 是 英国人，是 美国人，你们 呢？", "translation": "We are not British, we are American. And you?", "note": "你们呢 throws the question back to the whole group." }
+      ],
+      "mistakes": [
+        { "en": "I'm American.", "wrong": "我 是 美国。", "right": "我 是 美国人。", "why": "Without 人 you say that you are the country itself." },
+        { "en": "Which country are you from?", "wrong": "哪 国 人 你 是？", "right": "你 是 哪 国 人？", "why": "In English \"which country\" moves to the front. In Chinese the order stays the same as in the answer." }
+      ],
+      "dialogue": {
+        "scene": "Xiaomei runs a hostel in Beijing. Anna arrives with a friend.",
+        "lines": [
+          { "who": "Xiaomei", "text": "你们 好！你们 是 哪 国 人？", "translation": "Hello, you two! Which country are you from?" },
+          { "who": "Anna", "text": "我 是 德国人，他 是 英国人。", "translation": "I'm German, and he's British." },
+          { "who": "Xiaomei", "text": "他 是 你 同学 吗？", "translation": "Is he your classmate?" },
+          { "who": "Anna", "text": "对，我们 是 同学。你 呢？你 是 {北京人|Běijīngrén} 吗？", "translation": "That's right, we're classmates. And you? Are you from Beijing?" },
+          { "who": "Xiaomei", "text": "不 是，我 是 {上海人|Shànghǎirén}。", "translation": "No, I'm from Shanghai." },
+          { "who": "Anna", "text": "很 高兴 认识 你！", "translation": "Nice to meet you!" }
+        ],
+        "check": { "q": "Who is from Shanghai?", "options": ["Anna", "Anna's classmate", "Xiaomei"], "answer": 2, "why": "Anna asks 你是北京人吗？ and Xiaomei answers 不是，我是上海人." }
+      },
+      "test": [
+        {
+          "q": "You and your friend are both French. What do you say?",
+          "options": ["我们是法国。", "你们是法国人。", "我们法国人是。", "我们是法国人。"],
+          "answer": 3,
+          "why": "\"We\" is 我们, then 是, then the country with 人. Without 人 you would be France."
+        },
+        {
+          "q": "You are talking to two tourists and want to know where they are from. What do you ask them?",
+          "options": ["他们是哪国人？", "你们是哪国人？", "你们是什么名字？"],
+          "answer": 1,
+          "why": "You talk to more than one person, so it is 你们. 他们 would ask about other people."
+        }
+      ],
+      "culture": "Look at two country names: 美国 seems to say \"beautiful country\" and 英国 \"heroic country\". The characters were chosen because they sound like a part of \"America\" and \"England\", and nobody minded that they are flattering."
+    },
+    {
+      "slug": "whose-is-it",
+      "title": "Mine, yours, whose? 的",
+      "goal": "Say who something belongs to and ask whose it is.",
+      "description": "Say my, your and whose in Chinese with one little word: 的. Ask who a phone or a suitcase belongs to, and learn when people leave 的 out, with a dialogue.",
+      "intro": "My, your, his, her, Anna's: English needs a different word every time. Chinese needs only one, 的. Put it behind the owner and you are done. With 谁, \"who\", you can also ask whose something is.",
+      "sentence": {
+        "text": "这 是 谁 的 本子？",
+        "translation": "Whose notebook is this?",
+        "parts": [
+          { "t": "这", "means": "this" },
+          { "t": "是", "means": "is" },
+          { "t": "谁", "means": "who", "note": "It stands where the name of the owner will go." },
+          { "t": "的", "means": "'s", "note": "It links the owner to the thing. 谁的 is \"whose\".", "grammar": true },
+          { "t": "本子？", "means": "notebook" }
+        ]
+      },
+      "words": ["de", "shei", "benzi", "bi-310", "yifu", "zhaopian", "xiangzi", "ziji"],
+      "grammar": {
+        "title": "Owner + 的 + thing",
+        "body": [
+          "的 works like 's in \"Anna's phone\": owner first, then 的, then the thing. It does the same for \"my\" and \"your\": 我的手机, 你的手机.",
+          "To ask, put 谁 in the place of the owner: 谁的手机？, \"whose phone?\". If everybody knows what you mean, leave out the thing: 这是我的, \"this is mine\".",
+          "With family and friends people usually drop 的: 我妈妈, 我朋友. Things keep it. For \"my own\", put 自己 in between: 我自己的手机."
+        ],
+        "pattern": "owner + 的 + thing",
+        "table": {
+          "head": ["Owner", "With a thing", "Without it"],
+          "rows": [
+            ["我", "我 的 笔 (my pen)", "我 的 (mine)"],
+            ["你", "你 的 笔 (your pen)", "你 的 (yours)"],
+            ["她", "她 的 笔 (her pen)", "她 的 (hers)"],
+            ["安娜", "安娜 的 笔 (Anna's pen)", "安娜 的 (Anna's)"],
+            ["谁", "谁 的 笔 (whose pen)", "谁 的 (whose)"]
+          ]
+        },
+        "examples": [
+          { "text": "这 是 我 的 笔。", "translation": "This is my pen." },
+          { "text": "那 是 谁 的 箱子？", "translation": "Whose suitcase is that?" },
+          { "text": "这 不 是 我 的，是 安娜 的。", "translation": "This isn't mine, it's Anna's." }
+        ],
+        "tip": "Read 的 as 's and it fits nearly every time: 我的 is \"me's\", 你的 is \"you's\".",
+        "check": { "q": "How do you say \"Tom's photo\"?", "options": ["照片的汤姆", "汤姆照片的", "汤姆的照片"], "answer": 2, "why": "First the owner, then 的, then the thing." }
+      },
+      "fill": [
+        { "text": "这 是 __ 的 衣服？", "translation": "Whose clothes are these?", "options": ["谁", "什么", "自己"], "answer": 0, "why": "谁 is \"who\", and with 的 it becomes \"whose\"." },
+        { "text": "这 是 安娜 __ 手机。", "translation": "This is Anna's phone.", "options": ["是", "也", "的"], "answer": 2, "why": "的 links the owner to the thing." },
+        { "text": "那 不 是 我 的，是 他 __ 。", "translation": "That isn't mine, it's his.", "options": ["人", "的", "吗"], "answer": 1, "why": "的 stays even when you leave out the thing: 他的 is \"his\"." }
+      ],
+      "build": [
+        { "en": "Whose photo is that?", "tiles": ["那", "是", "谁", "的", "照片？"] },
+        { "en": "This is not my notebook.", "tiles": ["这", "不", "是", "我", "的", "本子。"] },
+        { "en": "These are my mum's clothes.", "tiles": ["这", "是", "我 妈妈", "的", "衣服。"] }
+      ],
+      "grow": [
+        { "text": "这 是 箱子。", "translation": "This is a suitcase.", "note": "这, 是, thing." },
+        { "text": "这 是 我 的 箱子。", "translation": "This is my suitcase.", "note": "The owner goes in front of the thing, with 的." },
+        { "text": "这 不 是 我 的 箱子。", "translation": "This is not my suitcase.", "note": "不 before 是. The rest stays." },
+        { "text": "这 不 是 我 的 箱子，是 她 的。", "translation": "This is not my suitcase, it's hers.", "note": "The second time you don't have to repeat 箱子. 她的 is enough." }
+      ],
+      "mistakes": [
+        { "en": "This is my pen.", "wrong": "这 是 我 笔。", "right": "这 是 我 的 笔。", "why": "People close to you can go without 的, as in 我妈妈. A thing like a pen needs it." },
+        { "en": "my mum's phone", "wrong": "手机 的 我 妈妈", "right": "我 妈妈 的 手机", "why": "Don't read 的 as \"of\" in English order. The owner always comes first." }
+      ],
+      "dialogue": {
+        "scene": "Tom is back from a trip. Wang Fang helps to unpack the suitcase.",
+        "lines": [
+          { "who": "Wang Fang", "text": "汤姆，这 是 谁 的 衣服？", "translation": "Tom, whose clothes are these?" },
+          { "who": "Tom", "text": "不 是 我 的！", "translation": "They aren't mine!" },
+          { "who": "Wang Fang", "text": "这 是 你 的 照片 吗？", "translation": "Is this your photo?" },
+          { "who": "Tom", "text": "不 是。这 是 谁？", "translation": "No. Who's this?" },
+          { "who": "Wang Fang", "text": "汤姆，这 是 你 的 箱子 吗？", "translation": "Tom, is this your suitcase?" },
+          { "who": "Tom", "text": "对不起，这 不 是 我 的 箱子！", "translation": "Sorry, this isn't my suitcase!" }
+        ],
+        "check": {
+          "q": "What went wrong?",
+          "options": ["Tom took somebody else's suitcase", "Tom lost a photo of Wang Fang", "Wang Fang took Tom's clothes"],
+          "answer": 0,
+          "why": "The clothes and the photo aren't Tom's, and in the end it is clear: 这不是我的箱子."
+        }
+      },
+      "test": [
+        {
+          "q": "You find a pen in the classroom. How do you ask who it belongs to?",
+          "options": ["谁是这的笔？", "这是谁的笔？", "这是谁笔的？", "这是什么笔？"],
+          "answer": 1,
+          "why": "The owner comes first and 的 links it to the thing. 这是什么笔 would ask what kind of pen it is."
+        },
+        {
+          "q": "Where do Chinese speakers usually leave out 的?",
+          "options": ["In \"my phone\"", "In \"my pen\"", "In \"my mum\"", "In \"whose suitcase\""],
+          "answer": 2,
+          "why": "Family and friends go without 的: 我妈妈. Phones, pens and suitcases keep it."
+        }
+      ],
+      "culture": "的 is the most common character in modern Chinese: about one character in 25 is a 的. Open any Chinese page and you can read a part of it already."
+    },
+    {
+      "slug": "count-to-99",
+      "title": "Numbers from 0 to 10,000",
+      "goal": "Say numbers up to 10,000, and ask for a phone number.",
+      "description": "Count in Chinese from 0 to 10,000: ten and one is eleven, two tens are twenty. Learn hundred, thousand and ten thousand, and ask for a phone number.",
+      "intro": "You know the numbers from one to ten, and that is most of the work. Chinese numbers fit together like building blocks: no \"eleven\", no \"twelve\", no \"thirty\". After this lesson you can read any number up to 10,000, and ask for a phone number.",
+      "sentence": {
+        "text": "我 的 号码 是 九十九，你 的 呢？",
+        "translation": "My number is 99. What's yours?",
+        "parts": [
+          { "t": "我 的", "means": "my" },
+          { "t": "号码", "means": "number", "note": "A number that stands on something: a phone, a room, a ticket." },
+          { "t": "是", "means": "is" },
+          { "t": "九十九，", "means": "99", "note": "Nine tens and nine.", "grammar": true },
+          { "t": "你 的", "means": "yours" },
+          { "t": "呢？", "means": "and …?" }
+        ]
+      },
+      "words": ["bai", "qian-162", "wan-449", "duoshao", "dianhua", "haoma", "ling", "di"],
+      "grammar": {
+        "title": "Build any number",
+        "body": [
+          "Put 十 in the middle and you have everything up to 99. After 十 you add: 十一 is ten and one, 11. In front of 十 you multiply: 九十 is nine tens, 90.",
+          "It goes on with 百, 千 and 万. 100, 1,000 and 10,000 start with 一: 一百, 一千, 一万. When a place in the middle is empty, say 零: 105 is 一百零五. After 百 or 千, ten needs its 一 too: 110 is 一百一十.",
+          "多少 asks for a number: 你的电话号码是多少？ Say phone numbers one digit at a time. In them, 1 is usually said yāo, because yī sounds too much like qī.",
+          "第 in front of a number gives you first, second, third: 第一, 第二, 第三."
+        ],
+        "pattern": "tens + 十 + ones · hundreds + 百 + tens + 十 + ones",
+        "table": {
+          "head": ["Number", "Chinese", "Word for word"],
+          "rows": [
+            ["11", "十一", "ten, one"],
+            ["20", "二十", "two tens"],
+            ["99", "九十九", "nine tens, nine"],
+            ["105", "一百零五", "one hundred, zero, five"],
+            ["340", "三百四十", "three hundreds, four tens"],
+            ["1,000", "一千", "one thousand"],
+            ["10,000", "一万", "one ten-thousand"]
+          ]
+        },
+        "examples": [
+          { "text": "我 的 号码 是 四十六。", "translation": "My number is 46." },
+          { "text": "你 的 电话 号码 是 多少？", "translation": "What's your phone number?" },
+          { "text": "我 是 第一，你 是 第二！", "translation": "I'm first, you're second!" }
+        ],
+        "tip": "Count the zeros of a big number in fours: 万 has four, one more than \"thousand\".",
+        "check": { "q": "How do you say 58?", "options": ["五八", "五十八", "十五八"], "answer": 1, "why": "Five tens and eight: 五十八." }
+      },
+      "fill": [
+        { "text": "我 的 号码 是 一百 __ 五。", "translation": "My number is 105.", "options": ["千", "零", "第"], "answer": 1, "why": "There are no tens in 105. 零 fills the empty place." },
+        { "text": "你 的 电话 号码 是 __ ？", "translation": "What's your phone number?", "options": ["多少", "谁", "呢"], "answer": 0, "why": "多少 asks for a number and stands where the number will go." },
+        { "text": "我 是 __ 一，他 是 第二。", "translation": "I'm first, and he's second.", "options": ["百", "零", "第"], "answer": 2, "why": "第 turns \"one\" into \"first\"." }
+      ],
+      "build": [
+        { "en": "Is your number 72?", "tiles": ["你", "的", "号码", "是", "七十二", "吗？"] },
+        { "en": "What is Anna's phone number?", "tiles": ["安娜", "的", "电话", "号码", "是", "多少？"] },
+        { "en": "My number is 365.", "tiles": ["我", "的", "号码", "是", "三百", "六十五。"] }
+      ],
+      "grow": [
+        { "text": "九十九。", "translation": "99.", "note": "Nine tens and nine." },
+        { "text": "一百 九十九。", "translation": "199.", "note": "One hundred goes in front." },
+        { "text": "我 的 号码 是 一百 九十九。", "translation": "My number is 199.", "note": "A number stands after 是 like a noun." },
+        { "text": "我 的 号码 是 一百 九十九，你 的 号码 是 多少？", "translation": "My number is 199. What's yours?", "note": "多少 takes the place of the number you want to know." }
+      ],
+      "mistakes": [
+        { "en": "one hundred and five", "wrong": "一百五", "right": "一百零五", "why": "一百五 is a short way to say 150. For 105 you need 零 in the middle." },
+        { "en": "ten thousand", "wrong": "十千", "right": "一万", "why": "English counts in thousands. Chinese has a word of its own for ten thousand, and 十千 isn't used." }
+      ],
+      "dialogue": {
+        "scene": "The restaurant is full, so guests take a number. David has been waiting for a long time.",
+        "lines": [
+          { "who": "Host", "text": "六十六！谁 是 六十六？", "translation": "Sixty-six! Who is number sixty-six?" },
+          { "who": "David", "text": "你好！我 的 号码 是 九十九。", "translation": "Hello! My number is ninety-nine." },
+          { "who": "Host", "text": "九十九？请问，这 是 您 的 票 吗？", "translation": "Ninety-nine? Excuse me, is this your ticket?" },
+          { "who": "David", "text": "对，这 是 我 的 票。", "translation": "Yes, this is my ticket." },
+          { "who": "Host", "text": "这 不 是 九十九，是 六十六！", "translation": "This isn't ninety-nine, it's sixty-six!" },
+          { "who": "David", "text": "对不起！谢谢！", "translation": "Sorry! Thank you!" }
+        ],
+        "check": {
+          "q": "Why did David think it wasn't his turn?",
+          "options": ["The ticket belonged to somebody else", "The host forgot to call the number", "He held the ticket upside down"],
+          "answer": 2,
+          "why": "Turn 66 upside down and you read 99. The host says 不是九十九, 是六十六."
+        }
+      },
+      "test": [
+        { "q": "Which number is 8,000?", "options": ["八百", "八十", "八千", "八万"], "answer": 2, "why": "千 is thousand. 八百 is 800, 八十 is 80 and 八万 is 80,000." },
+        { "q": "How do you say a phone number in Chinese?", "options": ["As one very big number", "Digit by digit", "Always in pairs"], "answer": 1, "why": "You read it digit by digit. The 1 is usually said yāo." }
+      ],
+      "culture": "Eight is a lucky number, because 八 sounds a bit like the word for getting rich. Four is avoided, because 四 sounds like \"death\", and some buildings have no fourth floor. The Beijing Olympics opened on 8 August 2008 at eight minutes past eight in the evening."
+    },
+    {
+      "slug": "numbers-and-prices",
+      "title": "Prices and age: count with 个",
+      "goal": "Count things, ask what something costs and say how old you are.",
+      "description": "Buy apples in Chinese, ask what they cost and how old somebody is. Learn the measure word 个 and when \"two\" is 两 and not 二, with audio and a test.",
+      "intro": "You know the numbers, so now you can shop and talk about age. To count things, Chinese needs one more small word between the number and the thing. And there is a second word for \"two\".",
+      "sentence": {
+        "text": "我 要 两 个 苹果。",
+        "translation": "I want two apples.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "要", "means": "want" },
+          { "t": "两", "means": "two", "note": "\"Two\" when you count things. 二 is only the number itself.", "grammar": true },
+          { "t": "个", "means": "(measure word)", "note": "It stands between the number and the thing. It is usually said lightly.", "grammar": true },
+          { "t": "苹果。", "means": "apple", "note": "No plural ending: one apple, two apple." }
+        ]
+      },
+      "words": ["ge", "liang", "pingguo", "yao", "ji", "duoshao-qian", "kuai", "sui"],
+      "grammar": {
+        "title": "Counting things with 个",
+        "body": [
+          "English says \"three apples\". Chinese says 三个苹果, a bit like \"three loaves of bread\" in English. The word in the middle is called a measure word. Different things have different ones, but 个 is the most common and the best one to start with.",
+          "English speakers often forget it and say 三苹果. The number needs its measure word. The same goes for 几, \"how many\": 几个苹果？ Use 几 when you expect a small number, about up to ten, and 多少 for more.",
+          "There are two words for \"two\". Use 二 when you count one, two, three or read out a number. Use 两 before a measure word, when there are two of something: 两个苹果.",
+          "Prices and ages work the same way: 三块 is three yuan, 十岁 is ten years old. 岁 and 块 stand directly after the number, without 个."
+        ],
+        "pattern": "number + 个 + thing (two of something: 两个)",
+        "table": {
+          "head": ["Question", "Answer"],
+          "rows": [["你 要 几 个？", "我 要 两 个。"], ["苹果 多少钱？", "一 个 三 块。"], ["你 几 岁？ (to a child)", "我 十 岁。"], ["你 多大？ (to an adult)", "我 二十五 岁。"]]
+        },
+        "examples": [
+          { "text": "一 个 苹果", "translation": "one apple" },
+          { "text": "两 个 苹果", "translation": "two apples" },
+          { "text": "几 个 苹果？", "translation": "How many apples?" }
+        ],
+        "tip": "二 is for the number, 两 is for two of something.",
+        "check": { "q": "How do you say \"two apples\"?", "options": ["二个苹果", "两苹果", "两个苹果"], "answer": 2, "why": "Two of something is 两, and the measure word 个 must stand between it and the noun." }
+      },
+      "fill": [
+        { "text": "我 要 三 __ 苹果。", "translation": "I want three apples.", "options": ["岁", "个", "几"], "answer": 1, "why": "Between a number and a thing you need a measure word, here 个." },
+        { "text": "我 要 __ 个 杯子。", "translation": "I want two cups.", "options": ["两", "二", "第"], "answer": 0, "why": "Before a measure word \"two\" is 两." },
+        { "text": "你 女儿 几 __ ？", "translation": "How old is your daughter?", "options": ["个", "块", "岁"], "answer": 2, "why": "几岁 asks for the years of a child. 几个 would ask \"how many\"." }
+      ],
+      "build": [
+        { "en": "I want two apples.", "tiles": ["我", "要", "两", "个", "苹果。"] },
+        { "en": "How many apples do you want?", "tiles": ["你", "要", "几", "个", "苹果？"] },
+        { "en": "My daughter is six years old.", "tiles": ["我", "女儿", "六", "岁。"] }
+      ],
+      "grow": [
+        { "text": "苹果。", "translation": "An apple.", "note": "One word can be apple or apples." },
+        { "text": "两 个 苹果。", "translation": "Two apples.", "note": "Number, measure word, thing." },
+        { "text": "我 要 两 个 苹果。", "translation": "I want two apples.", "note": "Person and verb go in front." },
+        { "text": "你好，我 要 两 个 苹果，多少钱？", "translation": "Hello, I'd like two apples. How much is it?", "note": "多少钱 can stand alone when it is clear what you want to buy." }
+      ],
+      "mistakes": [
+        { "en": "I want two cups.", "wrong": "我 要 二 个 杯子。", "right": "我 要 两 个 杯子。", "why": "二 is the number in 一, 二, 三. For two of something you need 两." },
+        { "en": "I'm twenty years old.", "wrong": "我 是 二十 岁。", "right": "我 二十 岁。", "why": "English says \"I am twenty\". With an age you leave out 是." }
+      ],
+      "dialogue": {
+        "scene": "Anna is at a fruit stall. Xiaoyu, the owner's child, is helping out.",
+        "lines": [
+          { "who": "Anna", "text": "你好！苹果 多少钱？", "translation": "Hello! How much are the apples?" },
+          { "who": "Xiaoyu", "text": "一 个 三 块。你 要 几 个？", "translation": "Three yuan each. How many do you want?" },
+          { "who": "Anna", "text": "我 要 两 个。你 几 岁？", "translation": "I want two. How old are you?" },
+          { "who": "Xiaoyu", "text": "我 十 岁。两 个 苹果，六 块。", "translation": "I'm ten. Two apples, six yuan." },
+          { "who": "Anna", "text": "谢谢！", "translation": "Thank you!" }
+        ],
+        "check": { "q": "What does 三块 tell Anna?", "options": ["The price of one apple", "The price of two apples", "The number of apples left"], "answer": 0, "why": "Xiaoyu says 一个三块: one costs three yuan. Two apples cost 六块." }
+      },
+      "test": [
+        {
+          "q": "You want to know how old a small child is. What do you ask?",
+          "options": ["你几个？", "你几岁？", "你多少钱？", "你要几个？"],
+          "answer": 1,
+          "why": "几岁 asks for the years of age. 几 is used because you expect a small number."
+        },
+        {
+          "q": "When do you use 二 and not 两?",
+          "options": ["When you buy two apples", "When you order two of something with 个", "When you count: one, two, three", "When you say that two people are coming"],
+          "answer": 2,
+          "why": "二 is the number itself, as in counting. In the other cases there are two of something, so it is 两个."
+        }
+      ],
+      "culture": "People say 块 for the Chinese currency, but price tags usually show 元 or the sign ¥. In shops hardly anyone pays with coins or notes any more: you scan a code with your phone, even at a small fruit stall."
+    },
+    {
+      "slug": "my-family",
+      "title": "Talk about your family: 有 and 没有",
+      "goal": "Say who is in your family and ask others about theirs.",
+      "description": "Say who is in your family in Chinese: brothers, sisters and children. Use 有 and 没有 for what you have and don't have, with a dialogue about a photo.",
+      "intro": "Family is a common topic when people get to know each other. You need the family words and one verb: 有, \"to have\". It is easy to use, but it has its own word for \"not\".",
+      "sentence": {
+        "text": "我 有 一 个 哥哥，没有 姐姐。",
+        "translation": "I have an older brother, but no older sister.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "有", "means": "have", "note": "The same for everybody.", "grammar": true },
+          { "t": "一 个", "means": "one", "note": "个 is the measure word for people too." },
+          { "t": "哥哥，", "means": "older brother" },
+          { "t": "没有", "means": "don't have", "note": "有 never takes 不. Its \"not\" is 没.", "grammar": true },
+          { "t": "姐姐。", "means": "older sister" }
+        ]
+      },
+      "words": ["you", "meiyou", "gege", "jiejie", "didi", "meimei", "haizi", "he-78"],
+      "grammar": {
+        "title": "有 and 没有: to have and not to have",
+        "body": [
+          "有 means \"to have\" and is the same for everyone: 我有, 你有, 他有. When you say how many, use the number and 个: 我有一个哥哥, \"I have an older brother\".",
+          "\"Not have\" is 没有. You learned 不 for \"not\", so it is tempting to say 不有, but that is always wrong. 有 always takes 没 instead.",
+          "For a question, add 吗: 你有孩子吗？ You can also put yes and no side by side and leave out 吗: 你有没有孩子？ Answer 有 for yes or 没有 for no.",
+          "After 没有 you normally don't need a number: 我没有孩子, \"I don't have any children\". 和 is \"and\" between people or things: 哥哥和妹妹."
+        ],
+        "pattern": "person + 有 / 没有 + person or thing",
+        "table": {
+          "head": ["What you say", "Chinese"],
+          "rows": [["yes", "我 有 弟弟。"], ["no", "我 没有 弟弟。"], ["question with 吗", "你 有 弟弟 吗？"], ["question with yes and no", "你 有 没有 弟弟？"]]
+        },
+        "examples": [
+          { "text": "我 有 一 个 哥哥。", "translation": "I have an older brother." },
+          { "text": "我 没有 孩子。", "translation": "I don't have any children." },
+          { "text": "你 有 没有 哥哥？", "translation": "Do you have an older brother?" }
+        ],
+        "tip": "不 goes with 是, 没 goes with 有: 不是, 没有.",
+        "check": { "q": "How do you say \"I don't have an older brother\"?", "options": ["我不有哥哥。", "我没有哥哥。", "我不是哥哥。"], "answer": 1, "why": "有 is made negative with 没, never with 不. 我不是哥哥 means \"I am not an older brother\"." }
+      },
+      "fill": [
+        { "text": "我 __ 孩子。", "translation": "I don't have any children.", "options": ["不 有", "不 是", "没有"], "answer": 2, "why": "The \"not\" of 有 is 没: 没有." },
+        { "text": "我 有 一 个 哥哥 __ 两 个 妹妹。", "translation": "I have an older brother and two younger sisters.", "options": ["和", "也", "的"], "answer": 0, "why": "和 joins people or things. 也 can only stand before a verb." },
+        { "text": "你 有 __ 弟弟？", "translation": "Do you have a younger brother?", "options": ["吗", "没有", "不"], "answer": 1, "why": "有没有 puts yes and no side by side. That makes a question without 吗." }
+      ],
+      "build": [
+        { "en": "I have two children.", "tiles": ["我", "有", "两", "个", "孩子。"] },
+        { "en": "Do you have an older sister?", "tiles": ["你", "有", "没有", "姐姐？"] },
+        { "en": "I have one younger brother and two younger sisters.", "tiles": ["我", "有", "一 个", "弟弟", "和", "两 个", "妹妹。"] }
+      ],
+      "grow": [
+        { "text": "我 有 弟弟。", "translation": "I have a younger brother.", "note": "Person, 有, person." },
+        { "text": "我 有 一 个 弟弟。", "translation": "I have one younger brother.", "note": "Number and 个 say how many." },
+        { "text": "我 有 一 个 弟弟 和 两 个 姐姐。", "translation": "I have a younger brother and two older sisters.", "note": "和 adds more people. Each one gets its own number." },
+        { "text": "我 有 一 个 弟弟 和 两 个 姐姐，没有 哥哥。", "translation": "I have a younger brother and two older sisters, but no older brother.", "note": "After 没有 there is no number." }
+      ],
+      "mistakes": [
+        { "en": "I don't have a phone.", "wrong": "我 不 有 手机。", "right": "我 没有 手机。", "why": "不有 doesn't exist. 有 takes 没." },
+        { "en": "I don't have any older brothers or sisters.", "wrong": "我 没有 哥哥 也 姐姐。", "right": "我 没有 哥哥，也 没有 姐姐。", "why": "也 needs a verb after it, so you repeat 没有: \"and also don't have\"." }
+      ],
+      "dialogue": {
+        "scene": "Wang Fang shows Tom a family photo on her phone.",
+        "lines": [
+          { "who": "Wang Fang", "text": "这 是 我 爸爸，这 是 我 妈妈。", "translation": "This is my dad, and this is my mum." },
+          { "who": "Tom", "text": "你 有 哥哥 吗？", "translation": "Do you have an older brother?" },
+          { "who": "Wang Fang", "text": "有，我 有 一 个 哥哥 和 一 个 妹妹。你 呢？", "translation": "Yes, I have an older brother and a younger sister. And you?" },
+          { "who": "Tom", "text": "我 没有 哥哥，我 有 两 个 妹妹。", "translation": "I don't have an older brother. I have two younger sisters." },
+          { "who": "Wang Fang", "text": "她们 多大？", "translation": "How old are they?" },
+          { "who": "Tom", "text": "一 个 六 岁，一 个 九 岁。", "translation": "One is six and one is nine." }
+        ],
+        "check": { "q": "Who has two younger sisters?", "options": ["Wang Fang", "Both of them", "Tom"], "answer": 2, "why": "Tom says 我有两个妹妹. Wang Fang has one older brother and one younger sister." }
+      },
+      "story": {
+        "title": "Xiaomei's family",
+        "lines": [
+          { "text": "我 叫 小美，我 二十八 岁。", "translation": "My name is Xiaomei, and I'm 28." },
+          { "text": "我 有 一 个 哥哥 和 一 个 弟弟，没有 姐姐。", "translation": "I have an older brother and a younger brother, but no older sister." },
+          { "text": "我 哥哥 是 医生，他 有 两 个 孩子。", "translation": "My older brother is a doctor, and he has two children." },
+          { "text": "我 弟弟 十九 岁，他 是 学生。", "translation": "My younger brother is 19, and he's a student." },
+          { "text": "“小美，你 有 没有 孩子？”", "translation": "\"Xiaomei, do you have any children?\"" },
+          { "text": "“没有，我 有 猫！”", "translation": "\"No, I have a cat!\"" },
+          { "text": "“你 的 猫 几 岁？”", "translation": "\"How old is your cat?\"" },
+          { "text": "“三 岁，也 是 我 的 孩子！”", "translation": "\"Three, and my child too!\"" }
+        ],
+        "check": { "q": "Who has two children?", "options": ["Xiaomei's older brother", "Xiaomei's younger brother", "Xiaomei"], "answer": 0, "why": "The story says 我哥哥是医生, 他有两个孩子. Xiaomei has a cat." }
+      },
+      "test": [
+        { "q": "Someone asks: 你有孩子吗？ You have none. What do you answer?", "options": ["不是。", "不有。", "不对。", "没有。"], "answer": 3, "why": "The question uses 有, so \"no\" is 没有. 不有 doesn't exist." },
+        {
+          "q": "Which sentence says that you have one older brother?",
+          "options": ["我有一个哥哥。", "我是一个哥哥。", "我没有一个哥哥。", "我一个有哥哥。"],
+          "answer": 0,
+          "why": "The order is 有 + number + 个 + person. With 是 you would say that you are an older brother."
+        }
+      ],
+      "culture": "Chinese has no everyday word for just \"brother\" or \"sister\": you always say whether they are older or younger. The word for brothers and sisters together, 兄弟姐妹, simply lists all four."
+    }
+  ]
+}

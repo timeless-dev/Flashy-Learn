@@ -1,0 +1,584 @@
+{
+  "slug": "can-and-want",
+  "title": "Can, may, must",
+  "goal": "Say what you can, plan and have to do, and invite people.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "can-do",
+      "title": "Can you? 会, 能, 可以",
+      "goal": "Say what you know how to do, what is possible today and what is allowed.",
+      "description": "English has one \"can\", Chinese has three. Learn when to use 会, 能 and 可以: for skills, for what is possible today and for permission, with a dialogue.",
+      "intro": "\"I can swim\", \"I can't come today\", \"Can I sit here?\" English uses the same word three times. Chinese looks more closely: have you learned it, is it possible now, or is it allowed? Each of them has its own word.",
+      "sentence": {
+        "text": "我 会 游泳，今天 感冒 了，不 能 去。",
+        "translation": "I can swim, but I've caught a cold today, so I can't go.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "会", "means": "can, know how to", "note": "You have learned it.", "grammar": true },
+          { "t": "游泳，", "means": "to swim" },
+          { "t": "今天", "means": "today" },
+          { "t": "感冒", "means": "to catch a cold" },
+          { "t": "了，", "means": "(new situation)" },
+          { "t": "不", "means": "not" },
+          { "t": "能", "means": "can, be able to", "note": "It isn't possible now, because of the cold.", "grammar": true },
+          { "t": "去。", "means": "to go" }
+        ]
+      },
+      "words": ["hui-82", "tiaowu", "chang", "lanqiu", "neng", "keyi", "zuqiu", "ti-442"],
+      "grammar": {
+        "title": "Three words for \"can\"",
+        "body": [
+          "会 is for skills, for what you have learned: 我会开车, \"I can drive\". Languages, sports, swimming and dancing all go with 会.",
+          "能 is for what is possible: whether you have the time, the health or the strength. 我今天不能来, \"I can't come today\".",
+          "可以 is for what is allowed: 我可以坐这儿吗？, \"May I sit here?\" In everyday talk people often say 能 here too, so 我能坐这儿吗？ is just as good.",
+          "All three stand before the verb, and 不 goes in front of them: 不会, 不能, 不可以. 会 has a second job: it says what is going to happen, as in 明天会下雨, \"it will rain tomorrow\"."
+        ],
+        "pattern": "person + 会 / 能 / 可以 + verb",
+        "table": {
+          "head": ["Word", "What it says", "Example"],
+          "rows": [["会", "you have learned it", "我 会 游泳。"], ["能", "whether it's possible", "我 今天 不 能 游泳。"], ["可以", "whether it's allowed", "这儿 可以 游泳。"], ["会", "it's going to happen", "明天 会 下雨。"]]
+        },
+        "examples": [
+          { "text": "你 会 跳舞 吗？", "translation": "Can you dance?" },
+          { "text": "我 明天 不 能 上班。", "translation": "I can't work tomorrow." },
+          { "text": "我 可以 坐 这儿 吗？", "translation": "May I sit here?" }
+        ],
+        "tip": "会 is in your head, 能 is in the situation, 可以 is in the rules.",
+        "check": {
+          "q": "Somebody asks you to play basketball. You have never learned it. What do you say?",
+          "options": ["我不可以打篮球。", "我不会打篮球。", "我没打篮球。"],
+          "answer": 1,
+          "why": "You haven't learned it, so it's 不会. 不可以 would mean that somebody doesn't allow it."
+        }
+      },
+      "fill": [
+        { "text": "你 好，我 __ 试 这 件 衬衫 吗？", "translation": "Hello, may I try on this shirt?", "options": ["会", "可以", "是"], "answer": 1, "why": "You ask if it's allowed: 可以." },
+        {
+          "text": "我 弟弟 五 岁，还 不 __ 骑 自行车。",
+          "translation": "My younger brother is five and doesn't know how to ride a bike yet.",
+          "options": ["是", "可以", "会"],
+          "answer": 2,
+          "why": "Riding a bike is something you learn, so it's 会."
+        },
+        {
+          "text": "我 生病 了，今天 不 __ 去 上课。",
+          "translation": "I'm ill, I can't go to class today.",
+          "options": ["能", "想", "要"],
+          "answer": 0,
+          "why": "The illness makes it impossible today: 不能. 不想 would mean that you don't feel like it."
+        }
+      ],
+      "build": [
+        {
+          "en": "Can you play basketball?",
+          "tiles": ["你", "会", "打", "篮球", "吗？"],
+          "also": [["篮球", "你", "会", "打", "吗？"]]
+        },
+        {
+          "en": "I can't go to class today.",
+          "tiles": ["我", "今天", "不", "能", "去", "上课。"],
+          "also": [["今天", "我", "不", "能", "去", "上课。"]]
+        },
+        {
+          "en": "May we swim here?",
+          "tiles": ["我们", "可以", "在 这儿", "游泳", "吗？"],
+          "also": [["我们", "在 这儿", "可以", "游泳", "吗？"], ["在 这儿", "我们", "可以", "游泳", "吗？"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 会 跳舞。", "translation": "I can dance.", "note": "会 stands before the verb." },
+        { "text": "我 会 跳舞，不 会 唱 歌。", "translation": "I can dance, but I can't sing.", "note": "For \"can't\", 不 goes in front of 会." },
+        { "text": "我 会 跳舞，不 会 唱 歌，也 不 会 打 篮球。", "translation": "I can dance, but I can't sing, and I can't play basketball either.", "note": "也 comes before 不会." },
+        {
+          "text": "我 会 跳舞，不 会 唱 歌，也 不 会 打 篮球、踢 足球。",
+          "translation": "I can dance, but I can't sing, and I can't play basketball or football either.",
+          "note": "Basketball is \"hit\" with 打, football is \"kicked\" with 踢."
+        }
+      ],
+      "mistakes": [
+        { "en": "I can't swim. (You never learned.)", "wrong": "我 不 能 游泳。", "right": "我 不 会 游泳。", "why": "不能 sounds as if something stops you today, for example a cold. For a skill you don't have, say 不会." },
+        { "en": "May I sit here?", "wrong": "可以 我 坐 这儿 吗？", "right": "我 可以 坐 这儿 吗？", "why": "\"May\" moves to the front in English. In Chinese the person stays first, and 吗 makes the question." }
+      ],
+      "dialogue": {
+        "scene": "Xiaomei is doing maths homework and calls Li Ming.",
+        "lines": [
+          { "who": "Xiaomei", "text": "李明，第三 题 你 会 做 吗？", "translation": "Li Ming, do you know how to do question three?" },
+          { "who": "Li Ming", "text": "会。是 三十六。", "translation": "Yes. It's thirty-six." },
+          { "who": "Xiaomei", "text": "太 好 了！你 今天 能 来 我 家 吗？", "translation": "Great! Can you come to my place today?" },
+          { "who": "Li Ming", "text": "今天 不 能，我 要 去 打 篮球。", "translation": "Not today, I'm going to play basketball." },
+          { "who": "Xiaomei", "text": "明天 呢？后面 还 有 二十 题！", "translation": "What about tomorrow? There are twenty more after that one!" },
+          { "who": "Li Ming", "text": "明天 会 下雨，我 不 出门。", "translation": "It's going to rain tomorrow, I'm not going out." },
+          { "who": "Xiaomei", "text": "没关系，我 可以 去 你 家！", "translation": "No problem, I can go to your place!" }
+        ],
+        "check": { "q": "Why can't Li Ming come today?", "options": ["It is raining.", "The question is too hard.", "There is a basketball game."], "answer": 2, "why": "Li Ming says 我要去打篮球. The rain is the excuse for tomorrow." }
+      },
+      "test": [
+        {
+          "q": "There is a free chair at somebody's table in a café. How do you ask if you may sit there?",
+          "options": ["我可以坐这儿吗？", "我会坐这儿吗？", "我坐可以这儿吗？"],
+          "answer": 0,
+          "why": "You ask for permission: 可以, right before the verb. 会 would ask if you know how to sit."
+        },
+        {
+          "q": "Wang Fang knows how to drive, but is far too tired today. What does Wang Fang say?",
+          "options": ["我不会开车。", "我没开车。", "我今天不能开车。"],
+          "answer": 2,
+          "why": "The skill is there, but it isn't possible today, so it's 不能."
+        }
+      ],
+      "culture": "In the evening, groups of people dance together in Chinese parks and squares, many of them older women. It's called 广场舞, \"square dancing\", after the public squares. You don't need to sign up: people stand in the back row and copy the steps."
+    },
+    {
+      "slug": "make-plans",
+      "title": "Make plans",
+      "goal": "Talk about wishes, plans and decisions for the next days.",
+      "description": "Make plans in Chinese with 想, 打算 and 要: say what you'd like to do, what you plan and what is certain, in the right order, with a holiday dialogue.",
+      "intro": "What are you doing in the holidays? Chinese verbs have no future form, and you don't need one. A time word such as 后天 and a small verb such as 打算, \"to plan to\", do the work. You choose how certain you want to sound.",
+      "sentence": {
+        "text": "假期 我 打算 去 上海 旅游。",
+        "translation": "I'm planning to travel to Shanghai in the holidays.",
+        "parts": [
+          { "t": "假期", "means": "holiday, holidays", "note": "The time comes early." },
+          { "t": "我", "means": "I" },
+          { "t": "打算", "means": "to plan to", "note": "The next verb follows directly. There is no word for \"to\".", "grammar": true },
+          { "t": "去", "means": "to go" },
+          { "t": "上海", "means": "Shanghai" },
+          { "t": "旅游。", "means": "to travel (for fun)", "note": "What you go there for comes last." }
+        ]
+      },
+      "words": ["dasuan", "jiaqi", "lvyou", "zhunbei", "houtian", "jueding", "xiwang", "jipiao"],
+      "grammar": {
+        "title": "想, 打算, 要: from wish to plan",
+        "body": [
+          "Three small verbs talk about the future, and each stands directly before the main verb. 想 is a wish, \"would like to\". 打算 is a plan. 要 is as good as certain, \"going to\".",
+          "准备 is \"to prepare\", as in 准备考试, \"to prepare for an exam\". Before a verb it means nearly the same as 打算: 我准备明天走, \"I'm planning to leave tomorrow\". 决定 is \"to decide\": 我决定去, \"I've decided to go\".",
+          "The order is: who, when, plan, how, where, what. 我后天打算坐火车去北京. The time can also stand at the very front, but never at the end.",
+          "希望 is \"to hope\". A whole sentence follows it: 我希望明天不下雨, \"I hope it doesn't rain tomorrow\"."
+        ],
+        "pattern": "person + time + 想 / 打算 / 要 + verb",
+        "table": {
+          "head": ["Word", "How certain", "Example"],
+          "rows": [["想", "a wish", "我 想 去 旅游。"], ["打算", "a plan", "我 打算 去 旅游。"], ["决定", "your mind is made up", "我 决定 去 旅游。"], ["要", "as good as certain", "我 后天 要 去 旅游。"]]
+        },
+        "examples": [
+          { "text": "你 假期 打算 做 什么？", "translation": "What are you planning to do in the holidays?" },
+          { "text": "后天 我 要 去 机场。", "translation": "I'm going to the airport the day after tomorrow." },
+          { "text": "我 希望 明天 不 下雨。", "translation": "I hope it doesn't rain tomorrow." }
+        ],
+        "tip": "想 lives in your dreams, 打算 is in your calendar, and with 要 the suitcase is packed.",
+        "check": { "q": "How do you ask \"What are you planning to do at the weekend?\"", "options": ["你周末打算什么？", "你周末打算做什么？", "你打算做什么周末？"], "answer": 1, "why": "打算 needs a verb after it, here 做. The time comes before 打算." }
+      },
+      "fill": [
+        {
+          "text": "我 __ 明天 天气 很 好。",
+          "translation": "I hope the weather is good tomorrow.",
+          "options": ["打算", "希望", "准备"],
+          "answer": 1,
+          "why": "You can't plan the weather, only hope for it: 希望 and then a whole sentence."
+        },
+        { "text": "你 假期 打算 去 __ ？", "translation": "Where are you planning to go in the holidays?", "options": ["哪儿", "什么", "怎么"], "answer": 0, "why": "哪儿 stands where the place will be in the answer." },
+        {
+          "text": "后天 考试，今天 我 要 在 家 __ 。",
+          "translation": "The exam is the day after tomorrow, so I'm going to prepare at home today.",
+          "options": ["决定", "希望", "准备"],
+          "answer": 2,
+          "why": "准备 is \"to get ready\". It can stand at the end without anything after it."
+        }
+      ],
+      "build": [
+        {
+          "en": "What are you planning to do in the holidays?",
+          "tiles": ["你", "假期", "打算", "做", "什么？"],
+          "also": [["假期", "你", "打算", "做", "什么？"], ["你", "打算", "假期", "做", "什么？"]]
+        },
+        {
+          "en": "I'm going to buy a plane ticket tomorrow.",
+          "tiles": ["我", "明天", "要", "买", "机票。"],
+          "also": [["明天", "我", "要", "买", "机票。"]]
+        },
+        {
+          "en": "We're planning to go to the park by bike the day after tomorrow.",
+          "tiles": ["后天", "我们", "打算", "骑 自行车", "去", "公园。"],
+          "also": [["我们", "后天", "打算", "骑 自行车", "去", "公园。"], ["我们", "打算", "后天", "骑 自行车", "去", "公园。"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 打算 去 北京。", "translation": "I'm planning to go to Beijing.", "note": "The plan, the verb, the place." },
+        { "text": "假期 我 打算 去 北京。", "translation": "I'm planning to go to Beijing in the holidays.", "note": "The time goes to the front." },
+        { "text": "假期 我 打算 去 北京 旅游。", "translation": "I'm planning to travel to Beijing in the holidays.", "note": "What you go for comes after the place." },
+        { "text": "假期 我 打算 坐 火车 去 北京 旅游。", "translation": "I'm planning to travel to Beijing by train in the holidays.", "note": "How you travel stands before where you go." },
+        { "text": "假期 我 打算 和 朋友 坐 火车 去 北京 旅游。", "translation": "I'm planning to travel to Beijing by train with a friend in the holidays.", "note": "Who comes along stands before the way of travelling." }
+      ],
+      "mistakes": [
+        { "en": "I'm going to Shanghai the day after tomorrow.", "wrong": "我 要 去 上海 后天。", "right": "我 后天 要 去 上海。", "why": "The time can come last in English. In Chinese it stands before the verb." },
+        { "en": "I'm planning to travel to China.", "wrong": "我 打算 旅游 中国。", "right": "我 打算 去 中国 旅游。", "why": "旅游 can't have a place behind it. Go to the place first: 去 + place + 旅游." }
+      ],
+      "dialogue": {
+        "scene": "David tells Wang Fang about the holidays.",
+        "lines": [
+          { "who": "Wang Fang", "text": "大卫，你 假期 打算 做 什么？", "translation": "David, what are you planning to do in the holidays?" },
+          { "who": "David", "text": "我 打算 去 上海 旅游。", "translation": "I'm planning to travel to Shanghai." },
+          { "who": "Wang Fang", "text": "太 好 了！什么 时候 去？", "translation": "Great! When are you going?" },
+          { "who": "David", "text": "后天。我 昨天 买 了 机票。", "translation": "The day after tomorrow. I bought the plane ticket yesterday." },
+          { "who": "Wang Fang", "text": "机票 贵 吗？", "translation": "Was the ticket expensive?" },
+          { "who": "David", "text": "很 便宜！一百 块！你 看。", "translation": "Very cheap! 100 kuai! Look." },
+          { "who": "Wang Fang", "text": "大卫，这 是 去年 的 机票！", "translation": "David, this is a ticket from last year!" }
+        ],
+        "check": {
+          "q": "What is wrong with David's ticket?",
+          "options": ["The date on it has passed.", "It was too expensive.", "It is for a different city."],
+          "answer": 0,
+          "why": "Wang Fang sees that it is 去年的机票, last year's ticket. No wonder it was cheap."
+        }
+      },
+      "test": [
+        {
+          "q": "You dream of seeing China one day, but you haven't planned or decided anything. What do you say?",
+          "options": ["我决定去中国。", "我想去中国。", "我准备去中国。"],
+          "answer": 1,
+          "why": "想 is only a wish. 决定 and 准备 say that you have made up your mind."
+        },
+        { "q": "Which sentence has the right order?", "options": ["我们去公园打算星期天。", "我们去打算星期天公园。", "星期天我们打算去公园。"], "answer": 2, "why": "When comes first, then who, then the plan, and the action at the end." }
+      ],
+      "culture": "Around the National Day on 1 October most people in China have about a week off, the 黄金周 or \"golden week\". Hundreds of millions travel at the same time. Train tickets go on sale about two weeks earlier, and popular ones can be gone within minutes."
+    },
+    {
+      "slug": "lets-and-please",
+      "title": "Let's, please and have a look",
+      "goal": "Invite people, make suggestions and sound friendly.",
+      "description": "Sound friendly in Chinese: suggest things with 吧, invite people with 请, and soften a request with 一下 or a doubled verb such as 看看 and 尝尝.",
+      "intro": "A bare verb can sound like an order in Chinese: 看！ 等！ Four small tricks make you sound friendly at once. You need them as soon as a guest is at the door, or when you are the guest yourself.",
+      "sentence": {
+        "text": "请 进！你 尝尝 这个 蛋糕 吧。",
+        "translation": "Please come in! Have a taste of this cake.",
+        "parts": [
+          { "t": "请", "means": "please", "note": "It stands at the start, before the verb.", "grammar": true },
+          { "t": "进！", "means": "to come in, to enter" },
+          { "t": "你", "means": "you" },
+          { "t": "尝尝", "means": "have a taste", "note": "The verb 尝 twice: just quickly, just to see.", "grammar": true },
+          { "t": "这个", "means": "this" },
+          { "t": "蛋糕", "means": "cake" },
+          { "t": "吧。", "means": "(suggestion)", "note": "It turns the sentence into a friendly suggestion.", "grammar": true }
+        ]
+      },
+      "words": ["ba-4", "qing", "yixia", "chang-553", "jin", "keren", "zuoke", "jieshao"],
+      "grammar": {
+        "title": "Four ways to be friendly",
+        "body": [
+          "吧 at the end makes a suggestion: 我们走吧, \"let's go\". 你休息吧, \"why don't you have a rest\". It can also show that you are guessing: 你是学生吧？, \"you're a student, aren't you?\"",
+          "请 at the start is a polite \"please\" when you invite somebody to do something: 请进, \"please come in\". 请坐, \"please sit down\". In English \"please\" can come last, but 请 can't.",
+          "一下 after a verb makes it short and light: 等一下, \"wait a moment\". 介绍一下, \"to introduce briefly\".",
+          "Saying the verb twice does the same: 看看, \"have a look\". 尝尝, \"have a taste\". Between two short ones you can put 一: 看一看. Verbs such as 休息 are doubled as a whole: 休息休息. Use 一下 or the double, not both."
+        ],
+        "pattern": "请 + verb · verb + 一下 · verb + verb · … + 吧",
+        "table": {
+          "head": ["Bare verb", "Doubled", "With 一下"],
+          "rows": [["看", "看看", "看 一下"], ["尝", "尝尝", "尝 一下"], ["试", "试试", "试 一下"], ["休息", "休息 休息", "休息 一下"], ["介绍", "介绍 介绍", "介绍 一下"]]
+        },
+        "examples": [
+          { "text": "我们 走 吧！", "translation": "Let's go!" },
+          { "text": "请 等 一下。", "translation": "Please wait a moment." },
+          { "text": "星期天 来 我 家 做客 吧。", "translation": "Come and visit me at home on Sunday." }
+        ],
+        "tip": "请 opens the door, 吧 leaves it open: the other person can still say no.",
+        "check": {
+          "q": "You want to say to your friends: \"Let's go to the park!\" Which one is right?",
+          "options": ["我们去公园吗？", "请我们去公园。", "我们去公园吧。"],
+          "answer": 2,
+          "why": "吧 turns \"we go to the park\" into \"let's go to the park\"."
+        }
+      },
+      "fill": [
+        { "text": "__ 坐！您 想 喝 什么？", "translation": "Please sit down! What would you like to drink?", "options": ["吧", "请", "很"], "answer": 1, "why": "请 stands before the verb when you invite somebody to do something." },
+        { "text": "我们 一起 去 游泳 __ ！", "translation": "Let's go swimming together!", "options": ["吧", "吗", "呢"], "answer": 0, "why": "吧 at the end makes the suggestion: \"let's\"." },
+        { "text": "你 等 __ ，我 穿 衣服。", "translation": "Wait a moment, I'm just getting dressed.", "options": ["一点儿", "一 个", "一下"], "answer": 2, "why": "一下 is \"for a moment\". 一点儿 is a small amount of something." }
+      ],
+      "build": [
+        {
+          "en": "Let's have dinner together.",
+          "tiles": ["我们", "一起", "吃", "晚饭", "吧。"],
+          "also": [["晚饭", "我们", "一起", "吃", "吧。"], ["我们", "晚饭", "一起", "吃", "吧。"]]
+        },
+        { "en": "Please introduce your friend.", "tiles": ["请", "介绍", "一下", "你", "的", "朋友。"] },
+        {
+          "en": "Have a taste of this black tea.",
+          "tiles": ["你", "尝尝", "这个", "红茶", "吧。"],
+          "also": [["这个", "红茶", "你", "尝尝", "吧。"]]
+        }
+      ],
+      "grow": [
+        { "text": "我们 去 看看。", "translation": "We'll go and have a look.", "note": "看看 sounds lighter than 看." },
+        { "text": "我们 去 看看 吧。", "translation": "Let's go and have a look.", "note": "With 吧 it's a suggestion." },
+        { "text": "我们 去 书店 看看 吧。", "translation": "Let's go and have a look in the bookshop.", "note": "The place stands between 去 and 看看." },
+        { "text": "下班 以后，我们 去 书店 看看 吧。", "translation": "Let's go and have a look in the bookshop after work.", "note": "The time part goes to the front." }
+      ],
+      "mistakes": [
+        { "en": "Please come in.", "wrong": "进 请。", "right": "请 进。", "why": "\"Come in, please\" is fine in English. 请 always stands before the verb." },
+        { "en": "Have a look at this photo.", "wrong": "你 看看 一下 这 张 照片。", "right": "你 看看 这 张 照片。", "why": "A doubled verb is already short and light. Take 看看 or 看一下, not both." }
+      ],
+      "dialogue": {
+        "scene": "Wang Fang has invited six people to dinner. Tom is the first at the door.",
+        "lines": [
+          { "who": "Wang Fang", "text": "请 进，请 进！", "translation": "Come in, come in!" },
+          { "who": "Tom", "text": "谢谢！我 买 了 一点儿 水果。", "translation": "Thank you! I bought some fruit." },
+          { "who": "Wang Fang", "text": "你 太 客气 了！请 坐，尝尝 饺子 吧。", "translation": "You're too kind! Sit down and try the dumplings." },
+          { "who": "Tom", "text": "太 好吃 了！我 吃 了 二十 个！", "translation": "They're so good! I've eaten twenty!" },
+          { "who": "Wang Fang", "text": "二十 个？五 个 客人 还 没 来 呢！", "translation": "Twenty? Five guests aren't even here yet!" },
+          { "who": "Tom", "text": "对不起！我们 一起 包 饺子 吧！", "translation": "Sorry! Let's make dumplings together!" }
+        ],
+        "check": {
+          "q": "Why does Tom want to make dumplings?",
+          "options": ["Tom doesn't like the fruit.", "There may not be enough for the others.", "Wang Fang has asked for a lesson."],
+          "answer": 1,
+          "why": "Tom has eaten twenty, and five guests are still on their way. 包 is \"to wrap\", and that is how you say it for making dumplings."
+        }
+      },
+      "test": [
+        { "q": "There is a knock at your door, and a visitor is standing outside. What do you say?", "options": ["进一下吗？", "进请！", "请进！"], "answer": 2, "why": "请 before the verb: 请进 is what you say to every visitor." },
+        {
+          "q": "Somebody asks you: 你是安娜吧？ What does 吧 tell you?",
+          "options": ["They are fairly sure already.", "They want to go out with Anna.", "They have no idea who you are."],
+          "answer": 0,
+          "why": "With a guess, 吧 means \"I suppose\". They think you are Anna and want to hear it from you."
+        }
+      ],
+      "culture": "When you visit somebody at home, bring a little something, for example fruit or tea. The host will often say 你太客气了, \"you're too polite\", and put it aside without opening it. That isn't a lack of interest: presents are often opened after the guests have left."
+    },
+    {
+      "slug": "please-dont",
+      "title": "Don't worry! 别 and 不用",
+      "goal": "Tell people not to do something, or that they don't have to.",
+      "description": "Say \"don't\" in Chinese with 别 and 不要, \"no need\" with 不用, and \"stop doing that\" with 别…了. With useful phrases such as 别担心 and 别着急.",
+      "intro": "\"Don't worry!\" \"Don't forget!\" \"You don't have to wait.\" In English all three have \"don't\". Chinese makes a clear difference between \"please don't\" and \"there's no need\". With the right word you can calm people down instead of stopping them.",
+      "sentence": {
+        "text": "别 担心，你 不用 等 我。",
+        "translation": "Don't worry, you don't have to wait for me.",
+        "parts": [
+          { "t": "别", "means": "don't", "note": "It tells somebody not to do something.", "grammar": true },
+          { "t": "担心，", "means": "to worry" },
+          { "t": "你", "means": "you" },
+          { "t": "不用", "means": "don't have to, no need to", "note": "It isn't necessary, but it isn't forbidden.", "grammar": true },
+          { "t": "等", "means": "to wait for" },
+          { "t": "我。", "means": "me" }
+        ]
+      },
+      "words": ["bie", "buyong", "buyao", "danxin", "wangji", "zhaoji", "shengqi", "xiaoxin"],
+      "grammar": {
+        "title": "别 stops, 不用 lets you off",
+        "body": [
+          "Put 别 before a verb to tell somebody not to do it: 别担心, \"don't worry\". 别忘记, \"don't forget\". 不要 means the same and sounds a bit firmer: 不要说话！, \"Don't talk!\"",
+          "不用 says that something isn't necessary: 你不用等我, \"you don't have to wait for me\". You may still do it. That's why 不用 is also a friendly answer to thanks: 不用谢.",
+          "To stop something that is already going on, or a plan that already exists, add 了 at the end: 别看手机了, \"stop looking at your phone\". It is the 了 of the last unit: now it should be different.",
+          "小心 is the other way round. It says what to look out for: 小心车！, \"mind the cars!\""
+        ],
+        "pattern": "别 / 不要 / 不用 + verb (+ 了)",
+        "table": {
+          "head": ["Chinese", "What it means"],
+          "rows": [["别 来。", "Don't come."], ["不要 来！", "Don't come! (firmer)"], ["别 来 了。", "Don't come after all."], ["不用 来。", "You don't have to come."]]
+        },
+        "examples": [
+          { "text": "别 生气！", "translation": "Don't be angry!" },
+          { "text": "明天 你 不用 上班。", "translation": "You don't have to work tomorrow." },
+          { "text": "别 说话 了！", "translation": "Stop talking!" }
+        ],
+        "tip": "别 is a red light. 不用 is a free day: you can, but you don't have to.",
+        "check": {
+          "q": "You are staying late. How do you tell a friend that there's no need to wait for you?",
+          "options": ["你不用等我。", "你没等我。", "你不等我。"],
+          "answer": 0,
+          "why": "不用 is \"no need to\". 不等 only says that they aren't waiting, and 没等 that they didn't wait."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ 忘记，明天 考试！",
+          "translation": "Don't forget, there's an exam tomorrow!",
+          "options": ["不用", "别", "没"],
+          "answer": 1,
+          "why": "别 tells somebody not to do something. 不用 would mean that there's no need to forget."
+        },
+        { "text": "今天 是 星期天，你 __ 上班。", "translation": "It's Sunday today, you don't have to work.", "options": ["别", "没有", "不用"], "answer": 2, "why": "It isn't necessary: 不用." },
+        { "text": "别 哭 __ ！", "translation": "Stop crying!", "options": ["呢", "了", "的"], "answer": 1, "why": "别…了 stops something that is already going on." }
+      ],
+      "build": [
+        { "en": "Don't forget to buy milk.", "tiles": ["别", "忘记", "买", "牛奶。"] },
+        { "en": "You don't have to worry, I can drive.", "tiles": ["你", "不用", "担心，", "我", "会", "开车。"] },
+        {
+          "en": "Stop looking at your phone!",
+          "tiles": ["别", "看", "手机", "了！"],
+          "also": [["手机", "别", "看", "了！"]]
+        }
+      ],
+      "grow": [
+        { "text": "别 着急。", "translation": "Don't rush.", "note": "别 and the verb. That is enough." },
+        { "text": "你 别 着急。", "translation": "Don't rush.", "note": "You can name the person too. It stands in front." },
+        { "text": "你 别 着急，现在 七 点。", "translation": "Don't rush, it's seven o'clock.", "note": "A reason calms people down." },
+        { "text": "你 别 着急，现在 七 点，我们 不用 坐 出租车。", "translation": "Don't rush, it's seven o'clock, we don't have to take a taxi.", "note": "And something that isn't necessary: 不用." }
+      ],
+      "mistakes": [
+        { "en": "Don't worry!", "wrong": "不 担心！", "right": "别 担心！", "why": "不 only says that somebody isn't worried. To tell somebody not to do something, you need 别 or 不要." },
+        { "en": "You don't have to come tomorrow. (But you can.)", "wrong": "你 明天 别 来。", "right": "你 明天 不用 来。", "why": "别来 tells them to stay away. \"Don't have to\" is 不用." }
+      ],
+      "dialogue": {
+        "scene": "Xiaoyu and Li Ming are on their way out to a birthday dinner.",
+        "lines": [
+          { "who": "Xiaoyu", "text": "李明，别 看 手机 了，八 点 了！", "translation": "Li Ming, stop looking at your phone, it's eight o'clock!" },
+          { "who": "Li Ming", "text": "别 着急，我 还 没 穿 鞋 呢。", "translation": "Don't rush me, I haven't put my shoes on yet." },
+          { "who": "Xiaoyu", "text": "别 忘记 礼物！", "translation": "Don't forget the present!" },
+          { "who": "Li Ming", "text": "不用 担心，礼物 在 我 的 包 里。", "translation": "No need to worry, the present is in my bag." },
+          { "who": "Xiaoyu", "text": "好。外面 下 雪 了，小心 一点儿。", "translation": "Good. It's snowing outside, be careful." },
+          { "who": "Li Ming", "text": "小雨，你 别 生气。", "translation": "Xiaoyu, don't be angry." },
+          { "who": "Xiaoyu", "text": "为什么？", "translation": "Why?" },
+          { "who": "Li Ming", "text": "我 的 包 在 公司。", "translation": "My bag is at the office." }
+        ],
+        "check": {
+          "q": "Why might Xiaoyu get angry?",
+          "options": ["Li Ming hasn't bought a present.", "The present isn't there.", "Li Ming can't find any shoes."],
+          "answer": 1,
+          "why": "The present is in the bag, and the bag is 在公司. So they have nothing to give."
+        }
+      },
+      "test": [
+        {
+          "q": "A stranger thanks you for your help. How do you say \"no need to thank me\"?",
+          "options": ["别谢了吗。", "不用谢。", "没谢。"],
+          "answer": 1,
+          "why": "不用谢 is word for word \"no need to thank\". It is as common as 不客气."
+        },
+        {
+          "q": "Your boss writes: 明天你不用来。 What does it mean for you?",
+          "options": ["You must not come.", "You did not come.", "You can stay at home if you like."],
+          "answer": 2,
+          "why": "不用 says that it isn't necessary. \"You must not come\" would be 别来 or 不要来."
+        }
+      ],
+      "culture": "You see 小心 on many signs, for example where the floor is wet. The Chinese on that sign means \"careful, slippery floor\". Read word by word it could also be \"slip carefully\", and that is exactly what some English translations on the signs used to say."
+    },
+    {
+      "slug": "have-to",
+      "title": "Should and must",
+      "goal": "Give advice, say what you have to do and what isn't necessary.",
+      "description": "Give advice in Chinese with 应该 and say \"have to\" with 得 and 必须. Learn how strong each word is, and why \"don't have to\" is 不用. With a short story.",
+      "intro": "You should get some rest. I have to go now. Everybody must have a ticket. This is about advice, duties and rules. Chinese has a word for each step, from a friendly tip to an order. One of them has a surprise: you know its character, but not this sound.",
+      "sentence": {
+        "text": "我 {得|děi} 上班，你 应该 休息 一下。",
+        "translation": "I have to work, but you should have a rest.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "{得|děi}", "means": "have to", "note": "Said děi here. In spoken Chinese it's the usual word for \"have to\".", "grammar": true },
+          { "t": "上班，", "means": "to work, to go to work" },
+          { "t": "你", "means": "you" },
+          { "t": "应该", "means": "should", "note": "Good advice. It stands before the verb.", "grammar": true },
+          { "t": "休息", "means": "to rest" },
+          { "t": "一下。", "means": "for a bit" }
+        ]
+      },
+      "words": ["yinggai", "dei", "bixu", "xuyao", "shenti", "duanlian", "jiankang", "jiancha"],
+      "grammar": {
+        "title": "From advice to order",
+        "body": [
+          "应该 is \"should\". It's good advice, or the right thing to do: 你应该休息. For \"shouldn't\", 不 goes in front: 你不应该迟到.",
+          "The word for \"have to\" in everyday speech is said děi here: 我得走了, \"I have to go\". It says that there's no way around it. 必须 is \"must\". It is the strongest, and it fits rules and orders.",
+          "\"Don't have to\" is 不用, never 不得 or 不必须. So the opposite of 你得去医院 is 你不用去医院.",
+          "需要 is \"to need\". A thing or a verb can follow: 我需要一张票, \"I need a ticket\". 你需要休息, \"you need to rest\"."
+        ],
+        "pattern": "person + 应该 / 得 / 必须 + verb",
+        "table": {
+          "head": ["Word", "How strong", "Example"],
+          "rows": [["不用", "no need", "你 不用 去 医院。"], ["应该", "good advice", "你 应该 去 医院。"], ["{得|děi}", "no way around it", "你 {得|děi} 去 医院。"], ["必须", "a rule or an order", "你 必须 去 医院。"]]
+        },
+        "examples": [
+          { "text": "你 应该 锻炼 身体。", "translation": "You should get some exercise." },
+          { "text": "我 {得|děi} 走 了。", "translation": "I have to go." },
+          { "text": "我们 必须 七 点 出门。", "translation": "We must leave the house at seven." }
+        ],
+        "tip": "应该 is a friend talking, 必须 is a sign on the wall.",
+        "check": { "q": "How do you say \"You don't have to come\"?", "options": ["你别来。", "你不用来。", "你不应该来。"], "answer": 1, "why": "\"Don't have to\" is 不用. 别来 tells them to stay away, and 不应该来 is \"you shouldn't come\"." }
+      },
+      "fill": [
+        { "text": "你 生病 了， __ 去 医院。", "translation": "You're ill, you should go to the hospital.", "options": ["应该", "会", "没"], "answer": 0, "why": "应该 gives advice." },
+        {
+          "text": "你 身体 很 健康，不 __ 吃 药。",
+          "translation": "You're in good health, you don't need to take any medicine.",
+          "options": ["应该", "{得|děi}", "需要"],
+          "answer": 2,
+          "why": "不需要 is \"don't need to\". 不应该 would be \"shouldn't\", and the spoken word for \"have to\" doesn't go with 不."
+        },
+        {
+          "text": "明天 我 六 点 起床，现在 __ 睡觉 了。",
+          "translation": "I get up at six tomorrow, I have to go to bed now.",
+          "options": ["不用", "{得|děi}", "没"],
+          "answer": 1,
+          "why": "In everyday speech this is \"have to\". 了 fits because it's time now."
+        }
+      ],
+      "build": [
+        { "en": "You should go to the hospital for a check-up.", "tiles": ["你", "应该", "去", "医院", "检查", "一下。"] },
+        {
+          "en": "I have to get up at six tomorrow.",
+          "tiles": ["我", "明天", "{得|děi}", "六 点", "起床。"],
+          "also": [["明天", "我", "{得|děi}", "六 点", "起床。"], ["我", "明天", "六 点", "{得|děi}", "起床。"], ["明天", "我", "六 点", "{得|děi}", "起床。"], ["明天", "六 点", "我", "{得|děi}", "起床。"]]
+        },
+        { "en": "You don't have to buy a ticket.", "tiles": ["你", "不用", "买", "票。"] }
+      ],
+      "grow": [
+        { "text": "你 应该 锻炼。", "translation": "You should exercise.", "note": "应该 stands before the verb." },
+        { "text": "你 应该 锻炼 身体。", "translation": "You should exercise.", "note": "锻炼身体, \"train the body\", is a very common pair." },
+        { "text": "你 应该 去 公园 锻炼 身体。", "translation": "You should go to the park to exercise.", "note": "First where you go, then what for." },
+        { "text": "你 应该 早上 去 公园 锻炼 身体。", "translation": "You should go to the park in the morning to exercise.", "note": "The time stands before the first verb." }
+      ],
+      "mistakes": [
+        { "en": "You don't have to wait.", "wrong": "你 不 {得|děi} 等。", "right": "你 不用 等。", "why": "The word for \"have to\" can't be made negative with 不. Say 不用, \"no need\"." },
+        { "en": "You shouldn't be late.", "wrong": "你 应该 不 迟到。", "right": "你 不 应该 迟到。", "why": "\"Not\" follows \"should\" in English. In Chinese 不 comes before 应该." }
+      ],
+      "dialogue": {
+        "scene": "Tom is out of breath after two flights of stairs. Wang Fang is not.",
+        "lines": [
+          { "who": "Wang Fang", "text": "汤姆，你 身体 怎么样？", "translation": "Tom, how is your health?" },
+          { "who": "Tom", "text": "不 太 好。医生 说，我 应该 锻炼。", "translation": "Not very good. The doctor says I should exercise." },
+          { "who": "Wang Fang", "text": "对，你 应该 去 跑步。", "translation": "That's right, you should go running." },
+          { "who": "Tom", "text": "必须 跑步 吗？", "translation": "Do I have to run?" },
+          { "who": "Wang Fang", "text": "不用。你 可以 走路 去 上班。", "translation": "No. You can walk to work." },
+          { "who": "Tom", "text": "走路？我 在 家 上班！", "translation": "Walk? I work at home!" }
+        ],
+        "check": { "q": "Why won't walking to work help Tom?", "options": ["Tom works at home.", "The office is too far away.", "Tom doesn't know the way."], "answer": 0, "why": "我在家上班: from bed to desk isn't much of a walk." }
+      },
+      "story": {
+        "title": "The doctor's advice",
+        "lines": [
+          { "text": "陈 经理 有点儿 累，去 医院 检查 身体。", "translation": "Manager Chen is a bit tired and goes to the hospital for a check-up." },
+          { "text": "{张|Zhāng} 医生 说：“您 必须 休息，不要 喝 咖啡 了。”", "translation": "Doctor Zhang says, \"You must rest, and stop drinking coffee.\"" },
+          { "text": "“好。我 需要 吃 药 吗？”", "translation": "\"All right. Do I need to take medicine?\"" },
+          { "text": "“不用。您 应该 锻炼。您 会 打 篮球 吗？”", "translation": "\"No need. You should exercise. Can you play basketball?\"" },
+          { "text": "“不 会。我 会 跳舞。”", "translation": "\"No. I can dance.\"" },
+          { "text": "“太 好 了！晚上 去 公园 跳舞 吧。”", "translation": "\"Great! Go dancing in the park in the evening.\"" },
+          { "text": "晚上，陈 经理 去 了 公园。{张|Zhāng} 医生 也 在 那儿！", "translation": "In the evening Manager Chen went to the park. Doctor Zhang was there too!" },
+          { "text": "“{张|Zhāng} 医生，您 也 来 跳舞 吗？”", "translation": "\"Doctor Zhang, are you here to dance too?\"" },
+          { "text": "“对！医生 也 {得|děi} 锻炼。”", "translation": "\"Yes! Doctors have to exercise too.\"" }
+        ],
+        "check": {
+          "q": "What does Manager Chen have to do?",
+          "options": ["Take medicine", "Play basketball", "Drink no more coffee"],
+          "answer": 2,
+          "why": "Doctor Zhang says 不要喝咖啡了. Medicine isn't necessary, and dancing is the better sport here."
+        }
+      },
+      "test": [
+        {
+          "q": "You are writing a rule for the wall of a swimming pool: \"Everybody … have a shower first.\" Which word fits?",
+          "options": ["想", "必须", "会"],
+          "answer": 1,
+          "why": "Rules are strict, and 必须 is the strongest word for \"must\"."
+        },
+        {
+          "q": "You ask: 我必须去吗？ Your friend wants to say \"No, you don't have to.\" What is the answer?",
+          "options": ["不应该。", "没必须。", "不用。"],
+          "answer": 2,
+          "why": "The answer to 必须 is 不用, \"no, you don't have to\". 不应该 would mean \"you shouldn't\"."
+        }
+      ],
+      "culture": "身体 is \"body\", but it is also the usual word for \"health\". 你身体怎么样？ asks how your health is, and people like to put it to older relatives. The matching wish is 身体健康, \"good health\". You hear it at New Year, on birthdays and whenever glasses are raised."
+    }
+  ]
+}

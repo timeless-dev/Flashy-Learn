@@ -1,0 +1,530 @@
+{
+  "slug": "done-and-changed",
+  "title": "It happened",
+  "goal": "Say what happened, what didn't and what has changed.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "did-it",
+      "title": "I bought a cake: 了",
+      "goal": "Say what you did and how much of it, and know when to leave 了 out.",
+      "description": "Learn how 了 after a verb shows a finished action in Chinese: 我买了一个蛋糕. Find out why 了 is no past tense, and when \"was\" needs no 了 at all.",
+      "intro": "What did you do yesterday? To answer, you need the smallest and most famous word in Chinese grammar: 了. It is easy to use once you know what it says. It doesn't say \"past\". It says \"done\".",
+      "sentence": {
+        "text": "昨天 我 买 了 一 个 蛋糕。",
+        "translation": "I bought a cake yesterday.",
+        "parts": [
+          { "t": "昨天", "means": "yesterday", "note": "This word tells you when." },
+          { "t": "我", "means": "I" },
+          { "t": "买", "means": "to buy", "note": "The verb itself never changes." },
+          { "t": "了", "means": "(done)", "note": "Right after the verb: the buying is finished.", "grammar": true },
+          { "t": "一", "means": "one, a" },
+          { "t": "个", "means": "(measure word)" },
+          { "t": "蛋糕。", "means": "cake" }
+        ]
+      },
+      "words": ["le", "zuotian", "dangao", "liwu", "shudian", "dasao", "wufan", "wanfan"],
+      "grammar": {
+        "title": "Verb + 了: the action is done",
+        "body": [
+          "Put 了 right after a verb to say that the action is finished: 买 is \"buy\", 买了 is \"bought\" or \"have bought\". It is at its best when you say how many or how much: 买了两本书, 吃了三个包子.",
+          "If you only name the thing or the place, with no number, 了 usually goes to the end: 我吃午饭了, \"I've had lunch\". 我去书店了, \"I went to the bookshop\".",
+          "了 is not a past tense. If you only describe how things were, there is nothing to finish, so there is no 了: 昨天我在家, \"I was at home yesterday\". 昨天很冷, \"it was cold yesterday\". That goes for 是, 在, 喜欢 and describing words. 昨天 already says when."
+        ],
+        "pattern": "person + verb + 了 + number + measure word + thing",
+        "table": {
+          "head": ["English", "Chinese", "Why"],
+          "rows": [
+            ["I bought two books.", "我 买 了 两 本 书。", "an action, done"],
+            ["I ate three buns.", "我 吃 了 三 个 包子。", "an action, done"],
+            ["I was at home yesterday.", "昨天 我 在 家。", "no action"],
+            ["It was cold yesterday.", "昨天 很 冷。", "a description"]
+          ]
+        },
+        "examples": [
+          { "text": "我 买 了 两 本 书。", "translation": "I bought two books." },
+          { "text": "昨天 晚上 她 打扫 了 三 个 房间。", "translation": "She cleaned three rooms last night." },
+          { "text": "昨天 我 很 忙。", "translation": "I was very busy yesterday." }
+        ],
+        "tip": "Think of 了 as a tick on a list: this one is done. The tick doesn't say when.",
+        "check": {
+          "q": "Which sentence is right?",
+          "options": ["昨天我在了家。", "昨天我吃了两个苹果。", "昨天天气是了很好。"],
+          "answer": 1,
+          "why": "Eating is an action you can finish, so 了 follows 吃. Being somewhere and the weather are not actions, so they have no 了."
+        }
+      },
+      "fill": [
+        { "text": "安娜 买 __ 三 个 蛋糕。", "translation": "Anna bought three cakes.", "options": ["了", "的", "在"], "answer": 0, "why": "The buying is done, so 了 stands right after the verb." },
+        { "text": "昨天 晚上 我 __ 家。", "translation": "I was at home last night.", "options": ["在 了", "是 了", "在"], "answer": 2, "why": "Being somewhere is not a finished action. 昨天晚上 already says when." },
+        { "text": "__ 她 打扫 了 三 个 房间。", "translation": "She cleaned three rooms yesterday.", "options": ["明天", "昨天", "什么 时候"], "answer": 1, "why": "打扫了 says that the cleaning is done, and yesterday is 昨天." }
+      ],
+      "build": [
+        { "en": "I bought two books.", "tiles": ["我", "买", "了", "两 本", "书。"] },
+        {
+          "en": "Dad made four dishes yesterday.",
+          "tiles": ["昨天", "爸爸", "做", "了", "四 个", "菜。"],
+          "also": [["爸爸", "昨天", "做", "了", "四 个", "菜。"]]
+        },
+        {
+          "en": "I cleaned two rooms this morning.",
+          "tiles": ["今天 上午", "我", "打扫", "了", "两 个", "房间。"],
+          "also": [["我", "今天 上午", "打扫", "了", "两 个", "房间。"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 买 蛋糕 了。", "translation": "I've bought cake.", "note": "No number, so 了 waits until the end." },
+        { "text": "我 买 了 一 个 蛋糕。", "translation": "I bought a cake.", "note": "With a number, 了 moves right behind the verb." },
+        { "text": "昨天 我 买 了 一 个 蛋糕。", "translation": "I bought a cake yesterday.", "note": "The time comes first, as always." },
+        { "text": "昨天 我 买 了 一 个 很 大 的 蛋糕。", "translation": "I bought a very big cake yesterday.", "note": "The description goes between the measure word and the thing." }
+      ],
+      "mistakes": [
+        { "en": "I was very busy yesterday.", "wrong": "昨天 我 很 忙 了。", "right": "昨天 我 很 忙。", "why": "\"Was\" is past, but being busy is no action. 昨天 is enough." },
+        {
+          "en": "I bought two shirts yesterday.",
+          "wrong": "昨天 我 买 两 件 衬衫。",
+          "right": "昨天 我 买 了 两 件 衬衫。",
+          "why": "昨天 only says when. The buying is an action that is done, and you say how many, so 了 has to follow the verb."
+        }
+      ],
+      "dialogue": {
+        "scene": "Xiaoyu and Li Ming meet at work on Monday.",
+        "lines": [
+          { "who": "Xiaoyu", "text": "你 昨天 做 了 什么？", "translation": "What did you do yesterday?" },
+          { "who": "Li Ming", "text": "我 去 书店 买 了 五 本 书。", "translation": "I went to the bookshop and bought five books." },
+          { "who": "Xiaoyu", "text": "晚上 呢？", "translation": "And in the evening?" },
+          { "who": "Li Ming", "text": "晚上 我 在 家。我 的 朋友 来 了，我们 吃 了 一 个 大 蛋糕。", "translation": "In the evening I was at home. My friends came, and we ate a big cake." },
+          { "who": "Xiaoyu", "text": "蛋糕？昨天 是 你 的 生日 吗？", "translation": "A cake? Was it your birthday yesterday?" },
+          { "who": "Li Ming", "text": "对！", "translation": "That's right!" },
+          { "who": "Xiaoyu", "text": "对不起！你 喜欢 什么 礼物？", "translation": "Sorry! What kind of present would you like?" },
+          { "who": "Li Ming", "text": "蛋糕！", "translation": "Cake!" }
+        ],
+        "check": { "q": "What did Li Ming do yesterday?", "options": ["Cleaned the flat", "Forgot a birthday", "Bought five books"], "answer": 2, "why": "买了五本书: 了 shows that the buying is done, and 五本 says how many." }
+      },
+      "test": [
+        { "q": "How do you say \"Wang Fang bought two presents\"?", "options": ["王芳买两了个礼物。", "王芳买了两个礼物。", "王芳了买两个礼物。"], "answer": 1, "why": "The order is verb, 了, number, measure word, thing." },
+        { "q": "You were at home yesterday. How do you say it?", "options": ["昨天我在家。", "昨天我在了家。", "昨天我了在家。"], "answer": 0, "why": "在 only says where you were. There is no finished action, so there is no 了." }
+      ],
+      "culture": "On a birthday many Chinese families eat 长寿面, \"long-life noodles\". The noodles are long because they stand for a long life, and some people try not to bite them through. A cake is just as normal today, often one with fruit on top."
+    },
+    {
+      "slug": "did-not",
+      "title": "I didn't, not yet: 没",
+      "goal": "Say what you didn't do or haven't done yet, and ask if something is done.",
+      "description": "Say \"I didn't\" and \"not yet\" in Chinese with 没 and 还没, ask \"have you …?\" with 了吗, and learn the difference between 不 and 没 in a school dialogue.",
+      "intro": "Have you done your homework? Not yet! In the last lesson 了 said that something is done. Now comes the other side: it didn't happen, or it hasn't happened yet. You also learn how to ask about it.",
+      "sentence": {
+        "text": "我 还 没 做 作业 呢。",
+        "translation": "I haven't done my homework yet.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "还", "means": "still, yet", "note": "With 没 it means \"not yet\".", "grammar": true },
+          { "t": "没", "means": "didn't, haven't", "note": "Short for 没有. It stands before the verb, and there is no 了.", "grammar": true },
+          { "t": "做", "means": "to do" },
+          { "t": "作业", "means": "homework" },
+          { "t": "呢。", "means": "(as of now)", "note": "Goes well with 还没. It makes the sentence softer, and you can leave it out." }
+        ]
+      },
+      "words": ["hai", "zuoye", "fuxi", "kaoshi", "shangke", "xiake", "chidao", "jiaoshi"],
+      "grammar": {
+        "title": "没 says it didn't happen",
+        "body": [
+          "To say that something didn't happen, put 没 or 没有 before the verb and drop 了: 我做作业了 becomes 我没做作业. English does something similar: it's \"I didn't do\", not \"I didn't did\".",
+          "With 还 in front you get \"not yet\": 我还没吃饭呢.",
+          "To ask if something is done, add 吗 after 了, or put 没有 there: 你复习了吗？ 你复习了没有？ Both mean the same. Answer 复习了 for yes, 没有 for no, and 还没呢 for \"not yet\".",
+          "不 and 没 both mean \"not\", but look at the difference: 我不去 is \"I'm not going\", because I don't want to or don't plan to. 我没去 is \"I didn't go\"."
+        ],
+        "pattern": "person + (还) 没 + verb",
+        "table": {
+          "head": ["Done?", "Yes", "No", "Not yet"],
+          "rows": [["你 吃 饭 了 吗？", "吃 了。", "没 吃。", "还 没 吃 呢。"], ["你 复习 了 没有？", "复习 了。", "没 复习。", "还 没 复习 呢。"], ["老师 来 了 吗？", "来 了。", "没 来。", "还 没 来 呢。"]]
+        },
+        "examples": [
+          { "text": "昨天 我 没 去 上课。", "translation": "I didn't go to class yesterday." },
+          { "text": "你 做 作业 了 吗？", "translation": "Have you done your homework?" },
+          { "text": "他们 还 没 下课 呢。", "translation": "Their class isn't over yet." }
+        ],
+        "tip": "了 says done, 没 says not done. Where one comes in, the other goes out.",
+        "check": { "q": "How do you say \"I didn't go yesterday\"?", "options": ["昨天我不去了。", "昨天我没去了。", "昨天我没去。"], "answer": 2, "why": "It didn't happen, so you need 没, and 了 has to go." }
+      },
+      "fill": [
+        {
+          "text": "昨天 他 __ 来 上课。",
+          "translation": "He didn't come to class yesterday.",
+          "options": ["不", "没", "了"],
+          "answer": 1,
+          "why": "Something that didn't happen has 没. 不 is for what somebody doesn't do or won't do."
+        },
+        { "text": "明天 考试，你 复习 了 __ ？", "translation": "There's an exam tomorrow. Have you revised?", "options": ["没有", "呢", "还"], "answer": 0, "why": "…了没有？ asks if something is done, just like …了吗？" },
+        { "text": "教室 里 没有 人，老师 __ 没 来 呢。", "translation": "There's nobody in the classroom, the teacher hasn't come yet.", "options": ["很", "不", "还"], "answer": 2, "why": "还没…呢 is \"not yet\"." }
+      ],
+      "build": [
+        {
+          "en": "I didn't do my homework yesterday.",
+          "tiles": ["昨天", "我", "没", "做", "作业。"],
+          "also": [["我", "昨天", "没", "做", "作业。"]]
+        },
+        { "en": "He hasn't got up yet.", "tiles": ["他", "还", "没", "起床", "呢。"] },
+        {
+          "en": "Have you had breakfast?",
+          "tiles": ["你", "吃", "早饭", "了", "吗？"],
+          "also": [["你", "吃", "了", "早饭", "吗？"], ["早饭", "你", "吃", "了", "吗？"], ["你", "早饭", "吃", "了", "吗？"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 没 复习。", "translation": "I didn't revise.", "note": "没 stands before the verb. No 了." },
+        { "text": "我 还 没 复习。", "translation": "I haven't revised yet.", "note": "还 turns \"didn't\" into \"not yet\"." },
+        { "text": "我 还 没 复习 呢。", "translation": "I haven't revised yet.", "note": "呢 at the end makes it sound more like talking." },
+        { "text": "明天 考试，我 还 没 复习 呢！", "translation": "The exam is tomorrow, and I haven't revised yet!", "note": "And here is why it matters." }
+      ],
+      "mistakes": [
+        { "en": "I didn't eat breakfast.", "wrong": "我 没 吃 早饭 了。", "right": "我 没 吃 早饭。", "why": "了 says done, 没 says not done. Choose one." },
+        { "en": "I didn't go to school yesterday.", "wrong": "昨天 我 不 去 学校。", "right": "昨天 我 没 去 学校。", "why": "不 is \"don't\" or \"won't\". For \"didn't\" you need 没." }
+      ],
+      "dialogue": {
+        "scene": "Tom runs into the classroom. Anna is already there.",
+        "lines": [
+          { "who": "Tom", "text": "对不起，我 迟到 了！上课 了 吗？", "translation": "Sorry, I'm late! Has the class started?" },
+          { "who": "Anna", "text": "还 没 呢。老师 还 没 来。", "translation": "Not yet. The teacher hasn't come yet." },
+          { "who": "Tom", "text": "太 好 了！", "translation": "Great!" },
+          { "who": "Anna", "text": "你 复习 了 没有？今天 考试。", "translation": "Have you revised? There's an exam today." },
+          { "who": "Tom", "text": "考试？我 没 复习！昨天 晚上 我 看 了 两 个 电影。", "translation": "An exam? I didn't revise! I watched two films last night." },
+          { "who": "Anna", "text": "你 看，老师 来 了。", "translation": "Look, here comes the teacher." },
+          { "who": "Tom", "text": "老师 好！汤姆 今天 没 来！", "translation": "Hello, teacher! Tom didn't come today!" }
+        ],
+        "check": {
+          "q": "Why would Tom rather not be there?",
+          "options": ["Tom hasn't revised for the exam.", "The teacher is angry with Anna.", "Tom wants to see a film now."],
+          "answer": 0,
+          "why": "Tom says 我没复习, and the exam is today. So Tom pretends that \"Tom didn't come\"."
+        }
+      },
+      "test": [
+        { "q": "A friend asks: 你吃饭了吗？ You haven't eaten, but you will. What do you answer?", "options": ["不吃。", "还没呢。", "没吃了。"], "answer": 1, "why": "还没呢 is \"not yet\". 不吃 would mean that you don't want to eat." },
+        {
+          "q": "Li Ming says: 我不去。 What does it tell you?",
+          "options": ["Li Ming didn't go.", "Li Ming hasn't gone yet.", "Li Ming isn't going."],
+          "answer": 2,
+          "why": "不 is about what somebody doesn't want or plan to do. \"Didn't go\" would be 没去."
+        }
+      ],
+      "culture": "Among neighbours, and especially with older people, 吃了吗？ can be a simple greeting. Nobody is inviting you to a meal. Just answer 吃了 and ask back: 你呢？"
+    },
+    {
+      "slug": "now-its-different",
+      "title": "It's different now: 了 at the end",
+      "goal": "Say that something has changed, or that you've changed your mind.",
+      "description": "See how 了 at the end of a Chinese sentence says that something has changed: I'm tired now, it's raining, I'm not going any more. With a visit to the doctor.",
+      "intro": "A moment ago you were fine, now you're tired. A moment ago you wanted to go, now you don't. When something is different from before, Chinese puts 了 at the end of the sentence. It is the same small word as before, with a new job.",
+      "sentence": {
+        "text": "我 累 了，不 去 公园 了。",
+        "translation": "I'm tired, I'm not going to the park after all.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "累", "means": "tired" },
+          { "t": "了，", "means": "(new situation)", "note": "You weren't tired before. Now you are.", "grammar": true },
+          { "t": "不", "means": "not" },
+          { "t": "去", "means": "to go" },
+          { "t": "公园", "means": "park" },
+          { "t": "了。", "means": "(new situation)", "note": "The plan was to go. That has changed.", "grammar": true }
+        ]
+      },
+      "words": ["lei", "ke-734", "shengbing", "xiuxi", "ganmao", "fashao", "yao-468", "shufu"],
+      "grammar": {
+        "title": "Sentence + 了: this is new",
+        "body": [
+          "了 at the end of a sentence says that something is new or has changed: 我累了, \"I'm tired now\". 下雨了, \"it has started to rain\". 他五岁了, \"he's five now\". English often says nothing about the change, or it uses \"now\" or \"already\".",
+          "不…了 is \"not any more\" or \"not after all\": 我不去了 means that you wanted to go, and now you don't. 没有了 is \"there's none left\".",
+          "Falling ill is a change too, so you say 我感冒了, 他发烧了, 她生病了. When it's over, you say 我好了, \"I'm well again\".",
+          "So where does 了 stand? Right after the verb and before a number, it says that an action is done: 我喝了两杯水. At the end of the sentence, it says that this is the situation now: 我不渴了."
+        ],
+        "pattern": "sentence + 了",
+        "table": {
+          "head": ["Before", "Now"],
+          "rows": [["天气 很 好。", "下雨 了。"], ["我 不 累。", "我 累 了。"], ["我 想 去。", "我 不 想 去 了。"], ["他 四 岁。", "他 五 岁 了。"], ["还 有 蛋糕。", "没有 蛋糕 了。"]]
+        },
+        "examples": [
+          { "text": "我 渴 了。", "translation": "I'm thirsty." },
+          { "text": "十二 点 了！", "translation": "It's twelve o'clock already!" },
+          { "text": "我 好 了，不 发烧 了。", "translation": "I'm well again, I don't have a fever any more." }
+        ],
+        "tip": "When you hear 了 at the end, think: \"and that's new\".",
+        "check": { "q": "It was dry all morning. Now you feel the first drops. What do you say?", "options": ["昨天下雨。", "下雨了！", "不下雨。"], "answer": 1, "why": "The rain is new, so 了 comes at the end." }
+      },
+      "fill": [
+        { "text": "我 吃 了 三 个 包子，不 饿 __ 。", "translation": "I've eaten three buns, I'm not hungry any more.", "options": ["了", "吗", "的"], "answer": 0, "why": "不…了 is \"not any more\". You were hungry before." },
+        { "text": "对不起，药 __ 了。", "translation": "Sorry, there's no medicine left.", "options": ["不 有", "不 是", "没有"], "answer": 2, "why": "没有了 is \"there's none left\". 有 never goes with 不." },
+        {
+          "text": "他 生病 了，今天 __ 上班 了。",
+          "translation": "He's ill and isn't going to work today after all.",
+          "options": ["没", "不", "很"],
+          "answer": 1,
+          "why": "The plan has changed: 不…了. 没 would say that it didn't happen, and it doesn't go with this 了."
+        }
+      ],
+      "build": [
+        { "en": "It's eleven o'clock, I'm tired.", "tiles": ["十一 点", "了，", "我", "累", "了。"] },
+        { "en": "The child doesn't have a fever any more.", "tiles": ["孩子", "不", "发烧", "了。"] },
+        { "en": "I've caught a cold, I'm not going to work.", "tiles": ["我", "感冒", "了，", "不", "去", "上班", "了。"] }
+      ],
+      "grow": [
+        { "text": "我 累 了。", "translation": "I'm tired.", "note": "You weren't before, so 了." },
+        { "text": "我 累 了，不 去 了。", "translation": "I'm tired, I'm not going after all.", "note": "A second change: the plan." },
+        { "text": "我 有点儿 累 了，不 去 公园 了。", "translation": "I'm a bit tired, I'm not going to the park after all.", "note": "The 了 stays at the very end, after the place." },
+        { "text": "我 有点儿 累 了，不 去 公园 了，在 家 休息。", "translation": "I'm a bit tired, I'm not going to the park after all, I'm resting at home.", "note": "The new plan needs no 了. It just says what you do now." }
+      ],
+      "mistakes": [
+        { "en": "I'm tired. (You weren't an hour ago.)", "wrong": "我 是 累。", "right": "我 累 了。", "why": "There is no 是 before a describing word, and the change is shown by 了." },
+        { "en": "I don't want to go any more.", "wrong": "我 没 想 去 了。", "right": "我 不 想 去 了。", "why": "A change of mind is 不…了. 没 is for things that didn't happen." }
+      ],
+      "dialogue": {
+        "scene": "David isn't feeling well and goes to see Doctor Zhang.",
+        "lines": [
+          { "who": "Doctor Zhang", "text": "你 哪儿 不 舒服？", "translation": "What's bothering you?" },
+          { "who": "David", "text": "{张|Zhāng} 医生，我 感冒 了，头疼。", "translation": "Doctor Zhang, I've caught a cold and I have a headache." },
+          { "who": "Doctor Zhang", "text": "发烧 吗？", "translation": "Do you have a fever?" },
+          { "who": "David", "text": "昨天 发烧 了，今天 不 发烧 了。", "translation": "I had one yesterday. Today it's gone." },
+          { "who": "Doctor Zhang", "text": "你 吃 药 了 吗？", "translation": "Have you taken any medicine?" },
+          { "who": "David", "text": "没有。我 不 喜欢 吃 药。", "translation": "No. I don't like taking medicine." },
+          { "who": "Doctor Zhang", "text": "好，不 吃 药。今天 不 上班，在 家 休息。", "translation": "All right, no medicine. No work today, rest at home." },
+          { "who": "David", "text": "不 上班？太 好 了！我 好 了！", "translation": "No work? Great! I'm well again!" }
+        ],
+        "check": {
+          "q": "What is true about David today?",
+          "options": ["David has taken some medicine.", "David is going to work.", "David's fever is gone."],
+          "answer": 2,
+          "why": "今天不发烧了: yesterday there was a fever, today there isn't. 了 marks the change."
+        }
+      },
+      "test": [
+        {
+          "q": "You ordered a coffee, but now you don't want it any more. What do you say?",
+          "options": ["我没喝了。", "我不喝了。", "我喝了。"],
+          "answer": 1,
+          "why": "You have changed your mind: 不…了. 我喝了 would mean that you drank it."
+        },
+        {
+          "q": "Wang Fang's son was ill last week. Now you hear: 他好了。 What does it mean?",
+          "options": ["He is a good boy.", "He was fine last week.", "He is well again."],
+          "answer": 2,
+          "why": "了 at the end marks a change: he was ill, and now he is well."
+        }
+      ],
+      "culture": "Tell a Chinese friend that you have a cold, and you will very likely hear 多喝热水, \"drink more hot water\". Warm water is thought to be good for nearly everything. The advice is so common that people make jokes about it."
+    },
+    {
+      "slug": "how-long",
+      "title": "For how long?",
+      "goal": "Say how long something took or how long you've been doing it.",
+      "description": "Say how long in Chinese: 我学了两年汉语. Learn why the length of time comes after the verb, how to ask 多长时间, and what a second 了 changes.",
+      "intro": "\"How long have you been learning Chinese?\" You will hear this question a lot. Up to now, time words stood before the verb: 我八点起床. But a length of time, such as eight hours or two years, has its place after the verb.",
+      "sentence": {
+        "text": "我 学 了 两 年 汉语。",
+        "translation": "I studied Chinese for two years.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "学", "means": "to study", "note": "Short for 学习." },
+          { "t": "了", "means": "(done)", "note": "It stands right after the verb.", "grammar": true },
+          { "t": "两", "means": "two" },
+          { "t": "年", "means": "years", "note": "How long. It comes after the verb, and there is no word for \"for\".", "grammar": true },
+          { "t": "汉语。", "means": "Chinese", "note": "What you studied comes last." }
+        ]
+      },
+      "words": ["xiaoshi", "tian", "jiu-719", "zhu", "youyong", "paobu", "kaiche", "yihuir"],
+      "grammar": {
+        "title": "Verb + 了 + how long",
+        "body": [
+          "Two kinds of time have two places. When something happens stands before the verb: 我八点睡觉. How long it takes stands after the verb: 我睡了八个小时, \"I slept for eight hours\".",
+          "If there is a thing as well, the time goes in the middle: 看了一个小时电视. Verbs such as 跑步, 游泳 and 睡觉 are already made of a verb and a thing, so the time cuts them in two, and people usually drop the second half: 跑了一个小时.",
+          "星期, 月 and 小时 go with 个: 两个月, 三个小时. (小时 can also do without it.) 分钟, 天 and 年 never have it: 十分钟, 三天, 两年. Ask with 多长时间 or 多久.",
+          "A second 了 at the end says that it's still going on: 我学了两年了 is \"I've been studying for two years\", and you aren't finished. That is the 了 for the situation now."
+        ],
+        "pattern": "verb + 了 + length of time (+ thing)",
+        "table": {
+          "head": ["Over", "Still going on"],
+          "rows": [["我 学 了 两 年。", "我 学 了 两 年 了。"], ["她 在 北京 住 了 三 个 月。", "她 在 北京 住 了 三 个 月 了。"], ["我们 等 了 十 分钟。", "我们 等 了 十 分钟 了。"]]
+        },
+        "examples": [
+          { "text": "昨天 我 睡 了 八 个 小时。", "translation": "I slept for eight hours yesterday." },
+          { "text": "你 游 了 多 长 时间？", "translation": "How long did you swim?" },
+          { "text": "我们 休息 一会儿，好 吗？", "translation": "Let's rest for a little while, OK?" }
+        ],
+        "tip": "When: before the verb. How long: after it. First look at the clock, then start, then count the hours.",
+        "check": { "q": "How do you say \"I waited for an hour\"?", "options": ["我一个小时等了。", "我等了一个小时。", "我了等一个小时。"], "answer": 1, "why": "How long stands after the verb and its 了." }
+      },
+      "fill": [
+        { "text": "昨天 晚上 我 睡 了 七 __ 小时。", "translation": "I slept for seven hours last night.", "options": ["个", "点", "本"], "answer": 0, "why": "小时 is counted with 个. 七点 would be \"seven o'clock\"." },
+        { "text": "她 在 上海 __ 了 三 年。", "translation": "She lived in Shanghai for three years.", "options": ["坐", "住", "开车"], "answer": 1, "why": "住 is \"to live somewhere\". The place comes before it with 在." },
+        { "text": "我 学 了 两 年 汉语 __ 。", "translation": "I've been learning Chinese for two years, and I still am.", "options": ["吗", "的", "了"], "answer": 2, "why": "The second 了 says that it's still going on." }
+      ],
+      "build": [
+        { "en": "I slept for eight hours.", "tiles": ["我", "睡", "了", "八 个", "小时。"] },
+        { "en": "How long did you swim?", "tiles": ["你", "游", "了", "多 长", "时间？"] },
+        { "en": "Dad drove for three hours.", "tiles": ["爸爸", "开", "了", "三 个", "小时", "车。"] }
+      ],
+      "grow": [
+        { "text": "我 看 了 一 个 小时。", "translation": "I watched for an hour.", "note": "Verb, 了, how long." },
+        { "text": "我 看 了 一 个 小时 电视。", "translation": "I watched TV for an hour.", "note": "What you watched comes after the time." },
+        { "text": "昨天 我 看 了 一 个 小时 电视。", "translation": "Yesterday I watched TV for an hour.", "note": "When it was stands at the start." },
+        { "text": "昨天 我 在 家 看 了 一 个 小时 电视。", "translation": "Yesterday I watched TV at home for an hour.", "note": "The place goes before the verb, as always." }
+      ],
+      "mistakes": [
+        { "en": "I waited for two hours.", "wrong": "我 两 个 小时 等 了。", "right": "我 等 了 两 个 小时。", "why": "Only \"when\" stands before the verb. \"How long\" comes after it." },
+        { "en": "I ran for an hour.", "wrong": "我 跑步 了 一 个 小时。", "right": "我 跑 了 一 个 小时。", "why": "跑步 is a verb plus its thing. 了 and the time go straight after 跑." }
+      ],
+      "dialogue": {
+        "scene": "Anna is in a taxi on the way to the airport. The driver likes to talk.",
+        "lines": [
+          { "who": "Driver", "text": "您 学 了 几 年 汉语 了？", "translation": "How many years have you been learning Chinese?" },
+          { "who": "Anna", "text": "两 年 了。您 开 了 几 年 车 了？", "translation": "Two years. How many years have you been driving?" },
+          { "who": "Driver", "text": "二十 年 了！您 在 北京 住 了 多 长 时间 了？", "translation": "Twenty years! How long have you been living in Beijing?" },
+          { "who": "Anna", "text": "三 个 月 了。机场 还 远 吗？我们 坐 了 一 个 小时 了！", "translation": "Three months. Is the airport still far? We've been in this car for an hour!" },
+          { "who": "Driver", "text": "机场？不 是 车站 吗？", "translation": "The airport? Not the station?" },
+          { "who": "Anna", "text": "不 是！我 去 机场！", "translation": "No! I'm going to the airport!" }
+        ],
+        "check": {
+          "q": "What has gone wrong?",
+          "options": ["Anna has missed the train.", "The car has broken down.", "They are driving to the wrong place."],
+          "answer": 2,
+          "why": "The driver thinks Anna is going to the 车站. But Anna wants to go to the 机场."
+        }
+      },
+      "test": [
+        {
+          "q": "Xiaomei says: 我学了三年英语了。 What do you know?",
+          "options": ["Xiaomei is still learning English.", "Xiaomei stopped three years ago.", "Xiaomei starts in three years."],
+          "answer": 0,
+          "why": "With the second 了 it's still going on. Without it, the three years would be over."
+        },
+        {
+          "q": "The hotel asks: 您住几天？ You want to stay for three days. What do you say?",
+          "options": ["三点。", "三天。", "第三天。"],
+          "answer": 1,
+          "why": "三天 is a length of time, \"three days\". 三点 is \"three o'clock\" and 第三天 is \"the third day\"."
+        }
+      ],
+      "culture": "小时 means \"small hour\". In old China a day was divided into twelve long hours, 时辰, and each lasted two of ours. When clocks with 24 hours arrived, the new hour was only half as long, so it was the small one."
+    },
+    {
+      "slug": "when-and-after",
+      "title": "When, before, after",
+      "goal": "Say what you do before, after and while something else happens.",
+      "description": "Learn 以前, 以后 and 的时候 in Chinese: before going out, after getting up, when I was little. See why they come last, with a daily routine and a story.",
+      "intro": "After getting up, before going out, when I was little: with these you can join two actions and tell somebody about your day. In English the little word comes first. In Chinese it comes last, and that takes a bit of practice.",
+      "sentence": {
+        "text": "起床 以后，我 刷牙、洗澡。",
+        "translation": "After getting up, I brush my teeth and have a shower.",
+        "parts": [
+          { "t": "起床", "means": "to get up", "note": "What happens first." },
+          { "t": "以后，", "means": "after", "note": "It stands after the words it belongs to.", "grammar": true },
+          { "t": "我", "means": "I" },
+          { "t": "刷牙、", "means": "to brush one's teeth", "note": "The small sign 、 is a comma for lists." },
+          { "t": "洗澡。", "means": "to have a shower" }
+        ]
+      },
+      "words": ["yihou", "yiqian", "xiaoshihou", "huilai", "shuaya", "xizao", "chumen", "qunian"],
+      "grammar": {
+        "title": "起床以后: the time word comes last",
+        "body": [
+          "English says \"after getting up\". Chinese says 起床以后, \"getting up, after\". 以前, \"before\", and 的时候, \"when\", work in the same way: 睡觉以前, 吃饭的时候.",
+          "This part says when, so it stands before the main action, just like 昨天 or 去年, and usually at the very front: 睡觉以前，我刷牙. English can also put it at the end. Chinese doesn't.",
+          "以前 and 以后 also follow a length of time: 两年以前 is \"two years ago\", 三天以后 is \"three days later\" or \"in three days\". On their own, they mean \"in the past\" and \"later on\".",
+          "小时候, \"when I was little\", is a fixed word without 的."
+        ],
+        "pattern": "action + 以前 / 以后 / 的时候，+ main sentence",
+        "table": {
+          "head": ["English", "Chinese"],
+          "rows": [["before going to bed", "睡觉 以前"], ["after getting up", "起床 以后"], ["when I eat, while eating", "吃 饭 的 时候"], ["two days ago", "两 天 以前"], ["in two days, two days later", "两 天 以后"]]
+        },
+        "examples": [
+          { "text": "出门 以前，我 吃 早饭。", "translation": "I have breakfast before I go out." },
+          { "text": "我 洗澡 的 时候，他 来 了。", "translation": "He came when I was in the shower." },
+          { "text": "小时候，我 住 在 上海。", "translation": "I lived in Shanghai when I was little." }
+        ],
+        "tip": "First the action, then the time word, then a comma. The comma is a good place to breathe.",
+        "check": {
+          "q": "How do you say \"After class I go to the park\"?",
+          "options": ["以后下课，我去公园。", "下课以后，我去公园。", "我去公园以后下课。"],
+          "answer": 1,
+          "why": "以后 stands after the words it belongs to, and the whole part comes first in the sentence."
+        }
+      },
+      "fill": [
+        { "text": "睡觉 __ ，我 刷牙。", "translation": "Before going to bed, I brush my teeth.", "options": ["以后", "的 时候", "以前"], "answer": 2, "why": "First you brush your teeth, then you sleep. So it's 睡觉以前." },
+        {
+          "text": "我 吃 饭 __ ，不 看 手机。",
+          "translation": "When I'm eating, I don't look at my phone.",
+          "options": ["的 时候", "以前", "以后"],
+          "answer": 0,
+          "why": "Two things at the same time: …的时候. 以前 and 以后 would mean before or after the meal."
+        },
+        { "text": "__ ，我 很 喜欢 吃 糖。", "translation": "When I was little, I loved sweets.", "options": ["以后", "小时候", "明年"], "answer": 1, "why": "小时候 is \"in my childhood\". 喜欢 is no finished action, so there is no 了." }
+      ],
+      "build": [
+        {
+          "en": "After getting up, I have a shower.",
+          "tiles": ["起床", "以后，", "我", "洗澡。"],
+          "also": [["我", "起床", "以后，", "洗澡。"]]
+        },
+        { "en": "Dad came back when I was cooking.", "tiles": ["我", "做饭", "的", "时候，", "爸爸", "回来", "了。"] },
+        {
+          "en": "They went to China last summer.",
+          "tiles": ["去年", "夏天", "他们", "去", "了", "中国。"],
+          "also": [["他们", "去年", "夏天", "去", "了", "中国。"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 看 书。", "translation": "I read.", "note": "The main action." },
+        { "text": "睡觉 以前，我 看 书。", "translation": "I read before going to bed.", "note": "The time part goes in front." },
+        { "text": "睡觉 以前，我 看 一会儿 书。", "translation": "I read for a little while before going to bed.", "note": "How long stands between the verb and the book." },
+        { "text": "晚上 睡觉 以前，我 看 一会儿 书。", "translation": "In the evening, before going to bed, I read for a little while.", "note": "From big to small: first the evening, then the moment." }
+      ],
+      "mistakes": [
+        { "en": "Before I go to work, I have breakfast.", "wrong": "以前 上班，我 吃 早饭。", "right": "上班 以前，我 吃 早饭。", "why": "\"Before\" comes first in English. 以前 comes after the action." },
+        { "en": "I go running after work.", "wrong": "我 去 跑步 下班 以后。", "right": "下班 以后，我 去 跑步。", "why": "The time part can stand at the end in English. In Chinese it comes before the main action." }
+      ],
+      "dialogue": {
+        "scene": "It's nine in the evening. Xiaoyu is still in the kitchen.",
+        "lines": [
+          { "who": "Mum", "text": "小雨，你 刷牙 了 吗？", "translation": "Xiaoyu, have you brushed your teeth?" },
+          { "who": "Xiaoyu", "text": "还 没 呢。吃 蛋糕 以后，我 去 刷牙。", "translation": "Not yet. I'll go and brush them after eating some cake." },
+          { "who": "Mum", "text": "睡觉 以前 不 吃 蛋糕！", "translation": "No cake before bed!" },
+          { "who": "Xiaoyu", "text": "妈妈，你 小时候 晚上 不 吃 蛋糕 吗？", "translation": "Mum, when you were little, didn't you eat cake in the evening?" },
+          { "who": "Mum", "text": "不 吃。", "translation": "No." },
+          { "who": "Xiaoyu", "text": "爸爸 吃 了！洗澡 以前，他 吃 了 两 个！", "translation": "Dad had some! He ate two before his shower!" },
+          { "who": "Mum", "text": "什么？他 在 哪儿？", "translation": "What? Where is he?" }
+        ],
+        "check": { "q": "Who has already had cake this evening?", "options": ["Xiaoyu", "Mum", "Dad"], "answer": 2, "why": "爸爸吃了: Dad ate two of them, 洗澡以前, before his shower." }
+      },
+      "story": {
+        "title": "Who ate my cake?",
+        "lines": [
+          { "text": "昨天 是 星期天，我 没 上班。", "translation": "Yesterday was Sunday, and I didn't work." },
+          { "text": "起床 以后，我 洗澡、刷牙，吃 了 两 个 包子。", "translation": "After getting up I had a shower, brushed my teeth and ate two buns." },
+          { "text": "出门 的 时候，下雨 了。", "translation": "When I went out, it started to rain." },
+          { "text": "我 没有 伞，在 门口 等 了 一会儿。", "translation": "I had no umbrella, so I waited at the door for a little while." },
+          { "text": "我 去 书店 买 了 两 本 书，还 买 了 一 个 蛋糕。", "translation": "I went to the bookshop and bought two books, and I bought a cake too." },
+          { "text": "回来 以后，我 有点儿 累，睡 了 一 个 小时。", "translation": "After I came back, I was a bit tired and slept for an hour." },
+          { "text": "起床 的 时候，蛋糕 没有 了！", "translation": "When I got up, the cake was gone!" },
+          { "text": "我 的 猫 在 椅子 上，脸 上 有 蛋糕。", "translation": "My cat was on the chair, with cake on its face." }
+        ],
+        "check": {
+          "q": "What happened to the cake?",
+          "options": ["The cat ate it.", "It got wet in the rain.", "It is still in the shop."],
+          "answer": 0,
+          "why": "蛋糕没有了, \"the cake was gone\", and the cat has some of it on its face: 脸上有蛋糕."
+        }
+      },
+      "test": [
+        { "q": "How do you say \"three years ago\"?", "options": ["以前三年", "三年以前", "三年以后"], "answer": 1, "why": "以前 comes after the length of time. 三年以后 would be \"three years later\"." },
+        {
+          "q": "Li Ming says: 下班以后，我去超市。 What does Li Ming do first?",
+          "options": ["Go to the supermarket", "Go home", "Finish work"],
+          "answer": 2,
+          "why": "以后 belongs to 下班, the words before it. So work ends first, and then comes the supermarket."
+        }
+      ],
+      "culture": "Many people in China shower in the evening before bed, not in the morning. That is why 我去洗澡了, \"I'm off to have a shower\", is a well-known way to end a chat at night. People joke that it can also mean: this chat is getting boring."
+    }
+  ]
+}

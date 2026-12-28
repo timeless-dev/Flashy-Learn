@@ -1,0 +1,447 @@
+{
+  "slug": "things-you-like",
+  "title": "Food and things you like",
+  "goal": "Order food, count things and say what you like.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "character-parts",
+      "title": "How characters are built",
+      "goal": "Spot the part of a character that hints at its meaning.",
+      "description": "See how Chinese characters are built: one part hints at the meaning, another at the sound. Learn twelve common parts for water, speech, hand and more.",
+      "intro": "A new character looks less strange once you see that you know half of it. Most characters are put together from two parts: one hints at the meaning, the other at the sound. Here are twelve parts that turn up everywhere.",
+      "letters": [
+        { "char": "氵", "sound": "water", "hint": "Three drops on the left. The short form of 水." },
+        { "char": "讠", "sound": "speech", "hint": "On the left. The short form of 言, \"speech\"." },
+        { "char": "扌", "sound": "hand", "hint": "On the left. The short form of 手. Look for it in words for doing things." },
+        { "char": "亻", "sound": "person", "hint": "On the left. 人 made slim, as in 你 and 他." },
+        { "char": "饣", "sound": "food", "hint": "On the left. The short form of 食, \"food\"." },
+        { "char": "木", "sound": "tree, wood", "hint": "On the left or below. The word for tree itself is 树." },
+        { "char": "口", "sound": "mouth", "hint": "Often small and on the left, as in 吃 and 喝." },
+        { "char": "女", "sound": "woman", "hint": "On the left. You know it from 妈 and 她." },
+        { "char": "心", "sound": "heart, feelings", "hint": "At the bottom. On the left it becomes 忄, as in 忙." },
+        { "char": "艹", "sound": "grass, plants", "hint": "On top, like two small sprouts, as in 花 and 茶." },
+        { "char": "钅", "sound": "metal, money", "hint": "On the left. The short form of 金, \"gold\"." },
+        { "char": "门", "sound": "door, gate", "hint": "Around the other part, like a frame, as in 间. In 问 and 们 it only gives the sound." }
+      ],
+      "sounds": ["海", "河", "洗", "说", "读", "打", "你", "饭", "树", "妈", "花", "钱"],
+      "words": ["hai-661", "he-668", "xi", "da-327", "du", "wen", "yizi", "bao-515"],
+      "grammar": {
+        "title": "One part for the meaning, one for the sound",
+        "body": [
+          "Look at 海, 河 and 洗. All three have 氵 on the left, and all three have to do with water: sea, river, wash. The part tells you which world a character belongs to.",
+          "The rest often tells you the sound. 妈 is a woman, 女, that sounds like 马. The tone may be different, and after thousands of years the sound may be too. Take it as a hint, not as a rule.",
+          "More than eight out of ten characters are built this way. So don't learn each one as a new picture. Ask two questions: what is it about, and what does it sound like?"
+        ],
+        "pattern": "女 (woman) + 马 (sound) = 妈",
+        "table": {
+          "head": ["Character", "Meaning part", "Sound part", "Meaning"],
+          "rows": [["妈", "woman", "马", "mum"], ["吗", "mouth", "马", "makes a question"], ["问", "mouth", "门", "to ask"], ["们", "person", "门", "more than one person"], ["饱", "food", "包", "full"]]
+        },
+        "examples": [
+          { "text": "洗 手", "translation": "to wash your hands" },
+          { "text": "海水", "translation": "sea water" },
+          { "text": "打电话", "translation": "to make a phone call" }
+        ],
+        "tip": "The left side often says what it is about, the right side how it sounds.",
+        "check": {
+          "q": "A menu shows a character you don't know, and it begins with 饣. What is it about?",
+          "options": ["Something made of wood", "Something to do with food", "A person"],
+          "answer": 1,
+          "why": "饣 is the short form of \"food\". You see it in 饭, 饺子 and 饱."
+        }
+      },
+      "build": [
+        { "en": "to make a phone call: hit, electric, speech", "tiles": ["打", "电", "话"], "spell": true },
+        { "en": "mobile phone number: hand, machine, and two characters for \"number\"", "tiles": ["手", "机", "号", "码"], "spell": true },
+        { "en": "washing machine: wash, clothes, machine", "tiles": ["洗", "衣", "机"], "spell": true }
+      ],
+      "test": [
+        { "q": "Which of these characters has to do with water?", "options": ["说", "打", "树", "河"], "answer": 3, "why": "河 has the three drops, 氵. 说 has speech, 打 has a hand and 树 has a tree." },
+        {
+          "q": "问 means \"to ask\". Which part of it gives you a hint at the sound?",
+          "options": ["The door, 门", "The mouth, 口", "Neither of them"],
+          "answer": 0,
+          "why": "问 sounds like 门 with another tone. The mouth, 口, gives the meaning: you ask with it."
+        }
+      ],
+      "culture": "Around the year 100, a scholar called Xu Shen sorted more than 9,000 characters by their parts and found 540 groups. Paper dictionaries still have an index like this today, with about 200 groups: you look for the part first, then count the strokes that are left."
+    },
+    {
+      "slug": "measure-words",
+      "title": "One book, two cats: measure words",
+      "goal": "Count books, animals, clothes and tickets with the right small word.",
+      "description": "Three books, two cats, a pair of shoes: Chinese puts a measure word between number and thing. Learn 本, 张, 只, 件, 条 and 双, and how to say \"this book\".",
+      "intro": "You can count apples and people with 个. Many things have a measure word of their own, and it often depends on their shape: flat, long, or one of a pair. Six more words cover most of what you see around you.",
+      "sentence": {
+        "text": "我 有 三 本 书 和 两 {只|zhī} 猫。",
+        "translation": "I have three books and two cats.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "有", "means": "have" },
+          { "t": "三", "means": "three" },
+          { "t": "本", "means": "(for books)", "note": "The measure word for books and notebooks.", "grammar": true },
+          { "t": "书", "means": "book" },
+          { "t": "和", "means": "and" },
+          { "t": "两", "means": "two", "note": "Before a measure word \"two\" is 两." },
+          { "t": "{只|zhī}", "means": "(for animals)", "note": "The measure word for most animals.", "grammar": true },
+          { "t": "猫。", "means": "cat" }
+        ]
+      },
+      "words": ["ben", "zhi", "zhang", "tiao", "jian-89", "shuang", "niao", "kuzi"],
+      "grammar": {
+        "title": "Every thing has its measure word",
+        "body": [
+          "English does it sometimes: a sheet of paper, a pair of shoes. Chinese does it every time. Between a number and a thing you need a measure word.",
+          "The shape helps you to choose. 张 is for flat things such as tickets and photos, and also for beds and tables. 条 is for long, thin things such as trousers, fish and rivers. Two that belong together are 双.",
+          "这, 那, 哪 and 几 need the measure word too: 这本书 is \"this book\", 几本书 is \"how many books\". The order is always the same.",
+          "You don't remember the right one? Say 个. It isn't perfect, but everybody understands you."
+        ],
+        "pattern": "number / 这 / 那 / 几 + measure word + thing",
+        "table": {
+          "head": ["Word", "For", "Example"],
+          "rows": [
+            ["本", "books, notebooks", "一 本 书"],
+            ["张", "flat things: tickets, photos, beds", "两 张 票"],
+            ["{只|zhī}", "most animals", "三 {只|zhī} 鸟"],
+            ["件", "clothes for the upper body", "一 件 衣服"],
+            ["条", "long things: trousers, fish, rivers", "这 条 裤子"],
+            ["双", "pairs", "那 双 鞋"],
+            ["个", "people and many other things", "几 个 人"]
+          ]
+        },
+        "examples": [
+          { "text": "这 本 书 多少钱？", "translation": "How much is this book?" },
+          { "text": "我 要 两 张 票。", "translation": "I want two tickets." },
+          { "text": "那 条 裤子 是 谁 的？", "translation": "Whose trousers are those?" }
+        ],
+        "tip": "Learn the measure word with the thing, like a first name: 一本书, 一只猫, 一双鞋.",
+        "check": { "q": "How do you say \"three birds\"?", "options": ["三只鸟", "三鸟", "三本鸟"], "answer": 0, "why": "只 is for animals. 本 is only for books, and without a measure word the phrase is incomplete." }
+      },
+      "fill": [
+        { "text": "我 有 两 __ 本子。", "translation": "I have two notebooks.", "options": ["张", "条", "本"], "answer": 2, "why": "Notebooks are counted like books, with 本." },
+        { "text": "这 __ 裤子 是 我 的。", "translation": "These trousers are mine.", "options": ["双", "条", "本"], "answer": 1, "why": "Trousers are long, so they take 条. For Chinese they are one thing, not a pair." },
+        { "text": "我 要 一 __ 鞋。", "translation": "I want a pair of shoes.", "options": ["双", "张", "条"], "answer": 0, "why": "双 is for two things that belong together." }
+      ],
+      "build": [
+        { "en": "I want two tickets.", "tiles": ["我", "要", "两", "张", "票。"] },
+        { "en": "These trousers aren't mine.", "tiles": ["这", "条", "裤子", "不", "是", "我 的。"] },
+        { "en": "She has three cats.", "tiles": ["她", "有", "三", "{只|zhī}", "猫。"] }
+      ],
+      "grow": [
+        { "text": "两 {只|zhī} 鸟。", "translation": "Two birds.", "note": "Number, measure word, thing." },
+        { "text": "这 两 {只|zhī} 鸟。", "translation": "These two birds.", "note": "这 goes in front of the number." },
+        { "text": "这 两 {只|zhī} 鸟 是 谁 的？", "translation": "Whose are these two birds?", "note": "The whole group stands in front of 是." },
+        { "text": "这 两 {只|zhī} 鸟 和 那 {只|zhī} 猫 是 谁 的？", "translation": "Whose are these two birds and that cat?", "note": "With only one cat, the number can go: 那只猫." }
+      ],
+      "mistakes": [
+        { "en": "I have three books.", "wrong": "我 有 三 书。", "right": "我 有 三 本 书。", "why": "In English the number touches the noun. In Chinese a measure word stands in between." },
+        { "en": "I want a pair of trousers.", "wrong": "我 要 一 双 裤子。", "right": "我 要 一 条 裤子。", "why": "English calls trousers a pair. In Chinese they are one long thing. 双 is for two things, such as shoes." }
+      ],
+      "dialogue": {
+        "scene": "Anna looks around at a flea market.",
+        "lines": [
+          { "who": "Anna", "text": "你好！这 条 裤子 多少钱？", "translation": "Hello! How much are these trousers?" },
+          { "who": "Seller", "text": "六十 块。", "translation": "Sixty yuan." },
+          { "who": "Anna", "text": "那 双 鞋 呢？", "translation": "And those shoes?" },
+          { "who": "Seller", "text": "一百 块。你 要 吗？", "translation": "A hundred yuan. Do you want them?" },
+          { "who": "Anna", "text": "不 要，我 要 这 条 裤子。那 {只|zhī} 鸟 多少钱？", "translation": "No, I want these trousers. How much is that bird?" },
+          { "who": "Seller", "text": "对不起，那 {只|zhī} 鸟 是 我 的！", "translation": "Sorry, that bird is mine!" }
+        ],
+        "check": {
+          "q": "What does Anna buy?",
+          "options": ["A pair of shoes for a hundred yuan", "A pair of trousers for sixty yuan", "A bird"],
+          "answer": 1,
+          "why": "Anna says 我要这条裤子, and they cost 六十块. The bird isn't for sale."
+        }
+      },
+      "test": [
+        { "q": "Which measure word do you need for a photo?", "options": ["本", "张", "双", "条"], "answer": 1, "why": "A photo is flat, so it takes 张, like a ticket." },
+        {
+          "q": "You see nice shoes in a shop. How do you ask for the price of this pair?",
+          "options": ["这鞋双多少钱？", "这条鞋多少钱？", "这双鞋多少钱？"],
+          "answer": 2,
+          "why": "The order is 这 + measure word + thing, and a pair of shoes is 双."
+        }
+      ],
+      "culture": "Some things have more than one measure word. A dog can be 一只狗 like other animals, or 一条狗, because a dog is long. Both are correct, and people from different places prefer one or the other."
+    },
+    {
+      "slug": "order-food",
+      "title": "Order food and drink: 想 and 要",
+      "goal": "Say what you want to eat and drink, and order in a restaurant.",
+      "description": "Order dumplings and tea in Chinese. Use 想 and 要 to say what you want to eat or drink, understand the waiter's questions and ask if a dish is tasty.",
+      "intro": "You sit down in a restaurant and the waiter asks what you would like. With 想, \"would like to\", and the verbs for eat and drink you can answer in a full sentence. The same pattern works for anything else you want to do.",
+      "sentence": {
+        "text": "我 不 想 喝 水，我 想 喝 茶。",
+        "translation": "I don't want to drink water, I'd like to drink tea.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "不", "means": "not", "note": "It stands in front of 想." },
+          { "t": "想", "means": "would like to", "note": "A wish. An action has to follow.", "grammar": true },
+          { "t": "喝", "means": "to drink", "note": "The verb never changes.", "grammar": true },
+          { "t": "水，", "means": "water" },
+          { "t": "我", "means": "I" },
+          { "t": "想", "means": "would like to", "grammar": true },
+          { "t": "喝", "means": "to drink", "grammar": true },
+          { "t": "茶。", "means": "tea" }
+        ]
+      },
+      "words": ["xiang", "chi", "he", "cha", "shui", "jiaozi", "mifan", "haochi"],
+      "grammar": {
+        "title": "想 or 要 + verb + what you want",
+        "body": [
+          "Put 想 before the action: 我想喝茶, \"I'd like to drink tea\". The order is the same as in English, but there is no word for \"to\", and the verbs never change.",
+          "要 works the same way and sounds more decided: 我要喝茶, \"I want to drink tea\" or \"I'm going to drink tea\". 想 is softer, so it is a good choice when you talk about a wish.",
+          "Don't leave out the verb after 想. English says \"I'd like tea\", but 我想茶 sounds as if you miss tea. Say 我想喝茶. For \"don't want to\", put 不 before 想: 我不想喝茶. That is also the usual \"no\" to 你要喝茶吗？",
+          "When you order, you can also say 来, \"to come\", with a number: 来两个菜, \"bring us two dishes\"."
+        ],
+        "pattern": "person + 想 / 要 + verb + food or drink",
+        "table": {
+          "head": ["What you say", "Example"],
+          "rows": [["a wish", "我 想 吃 饺子。"], ["a decision", "我 要 吃 饺子。"], ["no", "我 不 想 吃 饺子。"], ["a question", "你 想 吃 什么？"], ["an order", "来 两 个 菜！"]]
+        },
+        "examples": [
+          { "text": "我 想 喝 茶。", "translation": "I'd like to drink tea." },
+          { "text": "你 想 吃 什么？", "translation": "What would you like to eat?" },
+          { "text": "我 要 喝 茶。", "translation": "I want to drink tea." }
+        ],
+        "tip": "想 needs an action after it: 想吃 for food, 想喝 for drinks.",
+        "check": { "q": "How do you say \"I'd like to drink tea\"?", "options": ["我想茶。", "我喝想茶。", "我想喝茶。"], "answer": 2, "why": "想 comes first, then the verb 喝, then the drink. Without 喝 the sentence sounds as if you miss tea." }
+      },
+      "fill": [
+        { "text": "我 想 __ 饺子。", "translation": "I'd like to eat dumplings.", "options": ["吃", "喝", "茶"], "answer": 0, "why": "After 想 comes the action. Dumplings are food, so it is 吃." },
+        { "text": "我 __ 喝 水，我 想 喝 茶。", "translation": "I don't want to drink water, I'd like to drink tea.", "options": ["不 有", "不 是", "不 想"], "answer": 2, "why": "The \"not\" goes in front of 想." },
+        { "text": "你 想 喝 __ ？", "translation": "What would you like to drink?", "options": ["呢", "什么", "谁"], "answer": 1, "why": "什么 stands in the place of the drink." }
+      ],
+      "build": [
+        { "en": "I'd like to drink water.", "tiles": ["我", "想", "喝", "水。"] },
+        { "en": "I don't want to eat rice.", "tiles": ["我", "不", "想", "吃", "米饭。"] },
+        { "en": "What would you like to eat?", "tiles": ["你", "想", "吃", "什么？"] }
+      ],
+      "grow": [
+        { "text": "喝 茶。", "translation": "To drink tea.", "note": "The action: verb and drink." },
+        { "text": "我 喝 茶。", "translation": "I drink tea.", "note": "Add a person and you have a sentence." },
+        { "text": "我 想 喝 茶。", "translation": "I'd like to drink tea.", "note": "想 goes between the person and the action." },
+        { "text": "我 不 想 喝 茶。", "translation": "I don't want to drink tea.", "note": "不 goes in front of 想." },
+        { "text": "我 不 想 喝 茶，我 想 喝 水。", "translation": "I don't want to drink tea, I'd like to drink water.", "note": "Say what you want instead, with the same pattern." }
+      ],
+      "mistakes": [
+        { "en": "I'd like tea.", "wrong": "我 想 茶。", "right": "我 想 喝 茶。", "why": "In English a thing can follow \"I'd like\". 想 needs an action, otherwise it means that you miss somebody or something." },
+        { "en": "I don't want to eat rice.", "wrong": "我 想 不 吃 米饭。", "right": "我 不 想 吃 米饭。", "why": "You don't have the wish, so 不 stands before 想, not before the second verb." }
+      ],
+      "dialogue": {
+        "scene": "Anna is in a small restaurant and the waiter comes to her table.",
+        "lines": [
+          { "who": "Waiter", "text": "您 好！您 想 吃 什么？", "translation": "Hello! What would you like to eat?" },
+          { "who": "Anna", "text": "饺子 好吃 吗？", "translation": "Are the dumplings good?" },
+          { "who": "Waiter", "text": "好吃！", "translation": "Yes, they're tasty!" },
+          { "who": "Anna", "text": "好，我 要 吃 饺子。", "translation": "OK, I'll have the dumplings." },
+          { "who": "Waiter", "text": "您 想 喝 什么？", "translation": "What would you like to drink?" },
+          { "who": "Anna", "text": "我 想 喝 茶，谢谢。", "translation": "I'd like to drink tea, thank you." }
+        ],
+        "check": { "q": "What does Anna order?", "options": ["Dumplings and tea", "Rice and tea", "Dumplings and water"], "answer": 0, "why": "Anna says 我要吃饺子 for the food and 我想喝茶 for the drink." }
+      },
+      "test": [
+        { "q": "The waiter asks: 您想喝什么？ Which answer fits?", "options": ["我想吃饺子。", "我想喝水。", "米饭好吃。", "我是茶。"], "answer": 1, "why": "喝 is about drinks, so you answer with 喝 and a drink. 我想吃饺子 would answer 您想吃什么？" },
+        {
+          "q": "You are not hungry and don't want dumplings. What do you say?",
+          "options": ["我想吃不饺子。", "我想吃饺子不。", "我没有饺子。", "我不想吃饺子。"],
+          "answer": 3,
+          "why": "不 stands before 想, and the rest keeps its order. 我没有饺子 means you don't have any dumplings."
+        }
+      ],
+      "culture": "In China people often order several dishes and share them, so food is put in the middle of the table. Cold water isn't always served: hot water or tea is very common with a meal."
+    },
+    {
+      "slug": "likes-and-descriptions",
+      "title": "Likes and descriptions: 喜欢 and 很",
+      "goal": "Say what you like, and describe people, animals and things.",
+      "description": "Say what you like with 喜欢 and describe a cat as big, small or pretty. Learn why Chinese uses 很 where English uses \"is\", with audio and examples.",
+      "intro": "Now you talk about what you like and give compliments. You need describing words such as big, clever and pretty. There is one surprise: when you use them, the word 是 disappears.",
+      "sentence": {
+        "text": "我 喜欢 你 的 猫，很 可爱！",
+        "translation": "I like your cat, it's so cute!",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "喜欢", "means": "to like", "note": "A thing or an action can follow.", "grammar": true },
+          { "t": "你 的", "means": "your" },
+          { "t": "猫，", "means": "cat" },
+          { "t": "很", "means": "very", "note": "It links 猫 to the describing word. No word for \"is\", and none for \"it\".", "grammar": true },
+          { "t": "可爱！", "means": "cute" }
+        ]
+      },
+      "words": ["hen", "xihuan", "gaoxing", "congming", "piaoliang", "keai", "nianqing", "ai"],
+      "grammar": {
+        "title": "Use 很, not 是, before a describing word",
+        "body": [
+          "是 links a person or thing to a noun: 她是医生. Before a describing word such as big or pretty you don't use it. You normally use 很 instead: 猫很大, \"the cat is big\".",
+          "很 is listed as \"very\", but here it is so weak that you often don't translate it. Without it, 猫大 sounds unfinished, as if you were comparing: the cat is big, but the dog is not.",
+          "With 不 you don't need 很: 猫不大, \"the cat isn't big\". The same goes for questions with 吗: 猫大吗？",
+          "喜欢 is followed by a thing or by an action: 我喜欢猫, 我喜欢喝茶. Put 很 in front if you like it a lot. 爱 is stronger: 我爱你, and for food and hobbies 我爱吃饺子."
+        ],
+        "pattern": "person or thing + 很 + describing word; not: 不 + describing word",
+        "table": {
+          "head": ["Question", "Yes", "No"],
+          "rows": [["猫 大 吗？", "猫 很 大。", "猫 不 大。"], ["她 高兴 吗？", "她 很 高兴。", "她 不 高兴。"], ["他 年轻 吗？", "他 很 年轻。", "他 不 年轻。"], ["你 喜欢 猫 吗？", "我 很 喜欢 猫。", "我 不 喜欢 猫。"]]
+        },
+        "examples": [
+          { "text": "猫 很 大。", "translation": "The cat is big." },
+          { "text": "猫 不 大。", "translation": "The cat isn't big." },
+          { "text": "我 喜欢 喝 茶。", "translation": "I like drinking tea." }
+        ],
+        "tip": "是 + noun, 很 + describing word.",
+        "check": { "q": "How do you say \"The dog is big\"?", "options": ["狗是大。", "狗很大。", "狗大是。"], "answer": 1, "why": "大 is a describing word, so 很 links it to 狗. 是 is for nouns." }
+      },
+      "fill": [
+        { "text": "安娜 的 女儿 __ 聪明。", "translation": "Anna's daughter is clever.", "options": ["是", "有", "很"], "answer": 2, "why": "聪明 describes somebody, so it takes 很, not 是." },
+        { "text": "这 本 书 __ 好。", "translation": "This book isn't good.", "options": ["不", "没有", "是"], "answer": 0, "why": "Describing words take 不 for \"not\". 没有 belongs to things you don't have." },
+        { "text": "我 很 __ 喝 茶。", "translation": "I really like drinking tea.", "options": ["漂亮", "喜欢", "可爱"], "answer": 1, "why": "喜欢 can have an action after it. The other two only describe." }
+      ],
+      "build": [
+        { "en": "Your cat is pretty.", "tiles": ["你", "的", "猫", "很", "漂亮。"] },
+        { "en": "My dog isn't big.", "tiles": ["我", "的", "狗", "不", "大。"] },
+        { "en": "Do you like drinking tea?", "tiles": ["你", "喜欢", "喝", "茶", "吗？"] }
+      ],
+      "grow": [
+        { "text": "狗 很 大。", "translation": "The dog is big.", "note": "Thing, 很, describing word." },
+        { "text": "你 的 狗 很 大。", "translation": "Your dog is big.", "note": "Now we know whose dog." },
+        { "text": "你 的 狗 很 大，也 很 可爱。", "translation": "Your dog is big, and cute too.", "note": "也 goes in front of the second 很. You don't repeat the dog." },
+        { "text": "你 的 狗 很 大，也 很 可爱，我 很 喜欢！", "translation": "Your dog is big, and cute too, I really like it!", "note": "很 in front of 喜欢 means \"a lot\". \"It\" stays out." }
+      ],
+      "mistakes": [
+        { "en": "The dog is big.", "wrong": "狗 是 大。", "right": "狗 很 大。", "why": "English needs \"is\". Before a describing word Chinese uses 很 instead of 是." },
+        { "en": "I like cats a lot.", "wrong": "我 喜欢 猫 很。", "right": "我 很 喜欢 猫。", "why": "\"A lot\" comes at the end in English. 很 always stands before the word it makes stronger." }
+      ],
+      "dialogue": {
+        "scene": "Anna visits Wang Fang at home and sees her cat.",
+        "lines": [
+          { "who": "Anna", "text": "你 的 猫 很 漂亮！", "translation": "Your cat is beautiful!" },
+          { "who": "Wang Fang", "text": "谢谢！你 喜欢 猫 吗？", "translation": "Thank you! Do you like cats?" },
+          { "who": "Anna", "text": "喜欢。我 也 喜欢 狗。", "translation": "Yes. I like dogs too." },
+          { "who": "Wang Fang", "text": "你 有 狗 吗？", "translation": "Do you have a dog?" },
+          { "who": "Anna", "text": "有。我 的 狗 很 大。", "translation": "Yes. My dog is big." },
+          { "who": "Wang Fang", "text": "我 的 猫 不 大，很 小。", "translation": "My cat isn't big, it's small." }
+        ],
+        "check": {
+          "q": "What do we learn about Anna?",
+          "options": ["Anna has a big dog.", "Anna has a small cat.", "Anna doesn't like cats."],
+          "answer": 0,
+          "why": "Anna says 我的狗很大. The small cat is Wang Fang's, and Anna likes cats and dogs."
+        }
+      },
+      "test": [
+        { "q": "Which sentence is correct?", "options": ["杯子是很。", "杯子是大。", "杯子很大。", "杯子大是。"], "answer": 2, "why": "大 describes the cup, so you use 很 and leave out 是: 杯子很大。" },
+        {
+          "q": "In which sentence do you need 是?",
+          "options": ["The cat is small.", "Anna is a teacher.", "The dog is big.", "Tom is happy."],
+          "answer": 1,
+          "why": "\"Teacher\" is a noun, so it is 安娜是老师. The others use describing words, which take 很."
+        }
+      ],
+      "culture": "谢谢 is a perfectly good answer to a compliment. You may also hear the modest answer 哪里哪里, word for word \"where, where?\", which plays the compliment down. It is less common among young people."
+    },
+    {
+      "slug": "all-of-us",
+      "title": "All of us, me too: 都 and 也",
+      "goal": "Say what everybody, both of you or none of you like.",
+      "description": "Say \"all of us\", \"both\" and \"none of us\" in Chinese with 都, add \"too\" with 也, and order breakfast for your friends, with a short story and a test.",
+      "intro": "Who wants coffee? Everybody! The word for this is 都, \"all\" or \"both\". It looks back at the people you have just named, and it always stands in front of the verb. Together with 也, \"too\", it lets you speak for the whole table.",
+      "sentence": {
+        "text": "我们 都 喜欢 喝 咖啡。",
+        "translation": "We all like drinking coffee.",
+        "parts": [
+          { "t": "我们", "means": "we" },
+          { "t": "都", "means": "all, both", "note": "It adds up the people in front of it. The place is always after them and before the verb.", "grammar": true },
+          { "t": "喜欢", "means": "to like" },
+          { "t": "喝", "means": "to drink" },
+          { "t": "咖啡。", "means": "coffee" }
+        ]
+      },
+      "words": ["dou", "dajia", "kafei", "mianbao", "niunai", "jidan", "baozi", "zaofan"],
+      "grammar": {
+        "title": "都 stands before the verb",
+        "body": [
+          "都 looks back and adds up: 我们都 is \"all of us\", 我和安娜都 is \"both Anna and I\". First name the people or things, then say 都, then the verb. English can start with \"all\", but 都 never stands in front of the people it counts.",
+          "也 has the same place. When you need both, 也 comes first: 他们也都是学生, \"they are all students too\".",
+          "With 不 the order changes the meaning. 都不 means nobody: 我们都不喝咖啡. 不都 means not everybody: 我们不都喝咖啡.",
+          "和 also puts people and things together: 面包和鸡蛋. Between two sentences you don't use 和. A comma is enough, often with 也: 我喝茶，他也喝茶."
+        ],
+        "pattern": "people or things + 也 + 都 + (不) + verb",
+        "table": {
+          "head": ["Chinese", "Meaning"],
+          "rows": [["我们 都 喝 咖啡。", "We all drink coffee."], ["他们 也 都 喝 咖啡。", "They all drink coffee too."], ["我们 都 不 喝 咖啡。", "None of us drink coffee."], ["我们 不 都 喝 咖啡。", "Not all of us drink coffee."]]
+        },
+        "examples": [
+          { "text": "大家 都 喜欢 吃 包子。", "translation": "Everybody likes steamed buns." },
+          { "text": "我 和 安娜 都 不 喝 牛奶。", "translation": "Neither Anna nor I drink milk." },
+          { "text": "他们 也 都 是 学生。", "translation": "They are all students too." }
+        ],
+        "tip": "都 looks to the left. Whoever stands there is counted.",
+        "check": { "q": "How do you say \"None of us drink coffee\"?", "options": ["我们不都喝咖啡。", "我们都不喝咖啡。", "都我们不喝咖啡。"], "answer": 1, "why": "都不 is \"all don't\", so nobody does. 不都 is \"not all\", so some people do." }
+      },
+      "fill": [
+        { "text": "大家 __ 想 吃 早饭。", "translation": "Everybody wants to have breakfast.", "options": ["和", "的", "都"], "answer": 2, "why": "都 follows 大家 and stands before the verb." },
+        { "text": "我 要 面包 __ 鸡蛋。", "translation": "I want bread and eggs.", "options": ["和", "也", "都"], "answer": 0, "why": "和 joins two things. 也 and 都 need a verb after them." },
+        {
+          "text": "我 喝 牛奶，他 __ 喝 牛奶。",
+          "translation": "I drink milk, and he drinks milk too.",
+          "options": ["和", "也", "都"],
+          "answer": 1,
+          "why": "One person does the same as another: 也. 都 would need more than one person in front of it."
+        }
+      ],
+      "build": [
+        { "en": "We all like coffee.", "tiles": ["我们", "都", "喜欢", "咖啡。"] },
+        { "en": "None of us eat eggs.", "tiles": ["我们", "都", "不", "吃", "鸡蛋。"] },
+        {
+          "en": "Tom and Anna are both students.",
+          "tiles": ["汤姆", "和", "安娜", "都", "是", "学生。"],
+          "also": [["安娜", "和", "汤姆", "都", "是", "学生。"]]
+        }
+      ],
+      "grow": [
+        { "text": "我们 喝 咖啡。", "translation": "We drink coffee.", "note": "People, verb, drink." },
+        { "text": "我们 都 喝 咖啡。", "translation": "We all drink coffee.", "note": "都 goes between the people and the verb." },
+        { "text": "我们 都 喜欢 喝 咖啡。", "translation": "We all like drinking coffee.", "note": "喜欢 is the first verb now, so 都 stands before it." },
+        { "text": "我们 都 喜欢 喝 咖啡，也 都 喜欢 吃 面包。", "translation": "We all like drinking coffee, and we all like bread too.", "note": "也 comes before 都." }
+      ],
+      "mistakes": [
+        { "en": "All of us are students.", "wrong": "都 我们 是 学生。", "right": "我们 都 是 学生。", "why": "\"All\" can come first in English. 都 needs the people in front of it." },
+        { "en": "I eat bread, and she eats eggs.", "wrong": "我 吃 面包 和 她 吃 鸡蛋。", "right": "我 吃 面包，她 吃 鸡蛋。", "why": "和 joins nouns, not sentences. Here a comma does the job." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming is going to get breakfast for everybody and asks Xiaomei.",
+        "lines": [
+          { "who": "Li Ming", "text": "早饭 大家 想 吃 什么？", "translation": "What does everybody want for breakfast?" },
+          { "who": "Xiaomei", "text": "我们 都 想 吃 包子。", "translation": "We all want steamed buns." },
+          { "who": "Li Ming", "text": "汤姆 也 喜欢 吃 包子 吗？", "translation": "Does Tom like steamed buns too?" },
+          { "who": "Xiaomei", "text": "对，他 很 喜欢。他 要 五 个！", "translation": "Yes, he really likes them. He wants five!" },
+          { "who": "Li Ming", "text": "五 个？你们 想 喝 什么？都 喝 咖啡 吗？", "translation": "Five? What would you like to drink? Coffee for everyone?" },
+          { "who": "Xiaomei", "text": "不 是，我 和 安娜 喝 牛奶。", "translation": "No, Anna and I drink milk." }
+        ],
+        "check": { "q": "Who wants steamed buns?", "options": ["Only Tom", "Xiaomei and Anna, but not Tom", "Everybody"], "answer": 2, "why": "Xiaomei says 我们都想吃包子, and Tom even wants five." }
+      },
+      "story": {
+        "title": "Whose bun is it?",
+        "lines": [
+          { "text": "我 和 大卫 是 朋友，小美 也 是 我们 的 朋友。", "translation": "David and I are friends, and Xiaomei is our friend too." },
+          { "text": "我们 三 个 人 一起 吃 早饭。", "translation": "The three of us have breakfast together." },
+          { "text": "大卫 要 面包 和 咖啡，小美 要 包子 和 牛奶。", "translation": "David wants bread and coffee, Xiaomei wants steamed buns and milk." },
+          { "text": "小美 的 包子 很 好吃，大卫 也 想 吃。", "translation": "Xiaomei's buns are tasty, and David would like some too." },
+          { "text": "“小美，我 的 面包 也 很 好吃。你 想 吃 吗？”", "translation": "\"Xiaomei, my bread is tasty too. Would you like some?\"" },
+          { "text": "“谢谢，我 不 喜欢 吃 面包。”", "translation": "\"Thanks, I don't like bread.\"" },
+          { "text": "“咖啡 呢？你 想 喝 吗？”", "translation": "\"What about coffee? Would you like to drink some?\"" },
+          { "text": "“大卫，我 不 喝 咖啡。这 两 个 包子 是 你 的！”", "translation": "\"David, I don't drink coffee. These two buns are yours!\"" },
+          { "text": "大家 都 很 高兴。", "translation": "Everybody is happy." }
+        ],
+        "check": { "q": "What does David really want?", "options": ["Xiaomei's buns", "A cup of milk", "More bread"], "answer": 0, "why": "The story says 大卫也想吃, right after the tasty buns. In the end two of them are David's." }
+      },
+      "test": [
+        { "q": "Which sentence says that nobody in the group is a doctor?", "options": ["我们不都是医生。", "我们都不是医生。", "都我们不是医生。", "我们都是医生。"], "answer": 1, "why": "都不 leaves nobody. 不都是 means that some of you are doctors." },
+        { "q": "In which sentence is 和 right?", "options": ["我吃包子和他吃面包。", "我很饿和不高兴。", "我要咖啡和面包。"], "answer": 2, "why": "和 joins two things you can touch or name. Sentences and describing words need a comma or 也." }
+      ],
+      "culture": "Many people in China buy breakfast on the way to work: steamed buns, soy milk or 油条, long sticks of fried dough that you dip into the soy milk. Small stalls near stations often open before six."
+    }
+  ]
+}

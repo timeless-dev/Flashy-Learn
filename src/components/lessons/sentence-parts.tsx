@@ -16,6 +16,7 @@ export function SentenceParts({ sentence }: { sentence: KeySentence }) {
   const { parts } = sentence;
   const [open, setOpen] = useState(() => Math.max(0, parts.findIndex((p) => p.grammar)));
   const part = parts[open];
+  const roman = has_romanization && settings.romanization !== "never";
   return (
     <div className="rounded-[2rem] bg-card p-4 sm:p-6">
       <div className="flex flex-wrap items-stretch justify-center gap-x-3 gap-y-3">
@@ -34,7 +35,7 @@ export function SentenceParts({ sentence }: { sentence: KeySentence }) {
                 )}
               >
                 <span className="max-w-24 text-balance text-xs font-semibold leading-tight">{parts[i].means}</span>
-                <span lang={code} className="font-kr whitespace-nowrap text-2xl font-black leading-tight sm:text-3xl"><ScriptText text={parts[i].t} /></span>
+                <span lang={code} className="font-kr whitespace-nowrap text-2xl font-black leading-tight sm:text-3xl"><ScriptText text={parts[i].t} pinyin={roman} /></span>
               </button>
             ))}
           </span>
@@ -47,7 +48,7 @@ export function SentenceParts({ sentence }: { sentence: KeySentence }) {
       <div className="mt-4 flex items-center gap-3">
         <div className="min-w-0 flex-1">
           <p lang={code} className="font-kr text-lg font-bold leading-snug text-ink"><ScriptText text={sentence.text} /></p>
-          {has_romanization && settings.romanization !== "never" && sentence.roman && <p className="mt-0.5 text-sm italic text-slate-600">{sentence.roman}</p>}
+          {roman && sentence.roman && <p className="mt-0.5 text-sm italic text-slate-600">{sentence.roman}</p>}
           <p className="mt-0.5 text-sm text-slate-700">{sentence.translation}</p>
         </div>
         <AudioButton text={sentence.text} />

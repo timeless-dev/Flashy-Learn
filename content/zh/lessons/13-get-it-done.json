@@ -1,0 +1,506 @@
+{
+  "slug": "get-it-done",
+  "title": "Get it done",
+  "goal": "Say how things turn out and where they move.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "find-and-finish",
+      "title": "Finished! Found it! Verbs with a result",
+      "goal": "Say how an action turned out: finished, found, seen or done wrong.",
+      "description": "Say finished, found it and I saw it in Chinese with result endings like 完, 到 and 见. Learn why looking isn't seeing, and help Li Ming find a key.",
+      "intro": "You can look for your key for an hour and not find it. In Chinese, looking and finding share one verb: 找 is the attempt, and 找到 is the success. A small word after the verb tells how things turned out.",
+      "sentence": {
+        "text": "我 找 到 钥匙 了！",
+        "translation": "I've found my key!",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "找", "means": "look for", "note": "The action. It doesn't say if you were lucky." },
+          { "t": "到", "means": "reach, get", "note": "The result: you got to it. 找到 is \"to find\".", "grammar": true },
+          { "t": "钥匙", "means": "the key", "note": "No word for \"my\" is needed when it's clear." },
+          { "t": "了！", "means": "it has happened" }
+        ]
+      },
+      "words": ["wan-448", "kanjian", "tingjian", "shoudao", "yaoshi", "diu", "faxian", "wancheng"],
+      "grammar": {
+        "title": "Verb + result",
+        "body": [
+          "The first word says what you do, the second how it ends. 看 is \"to look\", 看见 is \"to see\". 听 is \"to listen\", 听见 is \"to hear\". English often has two different verbs for this.",
+          "Useful results are 完 \"finished\", 到 \"got it\", 见 \"noticed\", 好 \"done and ready\", 错 \"wrong\" and 懂 \"understood\".",
+          "Verb and result stick together, so the thing comes after both: 我写完作业了, \"I've finished my homework\".",
+          "If the result didn't come, use 没 and drop 了: 我没找到钥匙, \"I didn't find the key\". You did look, but without success."
+        ],
+        "pattern": "verb + result (+ thing) + 了 · 没 + verb + result",
+        "table": {
+          "head": ["Action", "With its result", "Meaning"],
+          "rows": [["找", "找 到", "to find"], ["看", "看见", "to see"], ["听", "听 懂", "to understand by listening"], ["吃", "吃 完", "to finish eating"], ["做", "做 好", "to get done, to have ready"], ["写", "写 错", "to write wrongly"]]
+        },
+        "examples": [
+          { "text": "你 看见 我 的 手机 了 吗？", "translation": "Have you seen my phone?" },
+          { "text": "我 没 听见 你 说 什么。", "translation": "I didn't hear what you said." },
+          { "text": "对不起，我 打 错 了。", "translation": "Sorry, I've dialled the wrong number." }
+        ],
+        "tip": "看 is opening your eyes. 看见 is when something arrives in them.",
+        "check": {
+          "q": "You looked everywhere. How do you say \"I didn't find my phone\"?",
+          "options": ["我没找手机。", "我不找到手机。", "我没找到手机。"],
+          "answer": 2,
+          "why": "没 goes before the verb, and the result 到 stays. 我没找手机 would mean that you didn't even look."
+        }
+      },
+      "fill": [
+        { "text": "我 吃 __ 了，我们 走 吧。", "translation": "I've finished eating, let's go.", "options": ["见", "完", "错"], "answer": 1, "why": "完 says that an action is finished." },
+        { "text": "外面 下雨 了，你 听 __ 了 吗？", "translation": "It's raining outside, did you hear it?", "options": ["见", "错", "完"], "answer": 0, "why": "听 is only \"to listen\". With 见 the sound reaches you: 听见." },
+        { "text": "我 没 __ 钥匙。", "translation": "I didn't find the key.", "options": ["找", "找 完", "找 到"], "answer": 2, "why": "\"To find\" is 找到. Without 到 you only say that you didn't look for it." }
+      ],
+      "build": [
+        {
+          "en": "I've finished reading this book.",
+          "tiles": ["我", "看", "完", "这 本 书", "了。"],
+          "also": [["这 本 书", "我", "看", "完", "了。"]]
+        },
+        {
+          "en": "I got your present.",
+          "tiles": ["我", "收到", "你 的 礼物", "了。"],
+          "also": [["你 的 礼物", "我", "收到", "了。"]]
+        },
+        { "en": "Dinner is ready.", "tiles": ["晚饭", "做", "好", "了。"] }
+      ],
+      "grow": [
+        { "text": "我 在 找 手机。", "translation": "I'm looking for my phone.", "note": "Only the action. Nobody knows yet how it ends." },
+        { "text": "我 找 到 手机 了。", "translation": "I've found my phone.", "note": "到 brings the result, and 了 says that it has happened." },
+        { "text": "我 找 到 你 的 手机 了。", "translation": "I've found your phone.", "note": "The thing follows 找到, with all its words." },
+        { "text": "我 在 沙发 下面 找 到 你 的 手机 了。", "translation": "I've found your phone under the sofa.", "note": "The place goes before the verb, as usual." }
+      ],
+      "mistakes": [
+        { "en": "I've finished my homework.", "wrong": "我 写 作业 完 了。", "right": "我 写 完 作业 了。", "why": "The result sticks to the verb. The thing you do comes after both." },
+        { "en": "I didn't see Anna.", "wrong": "我 没 看见 安娜 了。", "right": "我 没 看见 安娜。", "why": "没 says that it didn't happen, so 了 has to go." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming is standing in the flat and looking for something. Xiaomei has just come home.",
+        "lines": [
+          { "who": "Li Ming", "text": "小美，你 看见 我 的 钥匙 了 吗？", "translation": "Xiaomei, have you seen my key?" },
+          { "who": "Xiaomei", "text": "没 看见。你 的 钥匙 丢 了 吗？", "translation": "No, I haven't. Did you lose it?" },
+          { "who": "Li Ming", "text": "我 找 了 半 个 小时，还 没 找 到。", "translation": "I've been looking for half an hour and still haven't found it." },
+          { "who": "Xiaomei", "text": "书包 里 有 吗？", "translation": "Is it in your schoolbag?" },
+          { "who": "Li Ming", "text": "没有，沙发 下面 也 没有。", "translation": "No, and it isn't under the sofa either." },
+          { "who": "Xiaomei", "text": "你 看 一下，门 上 那个 是 什么？", "translation": "Have a look, what's that in the door?" },
+          { "who": "Li Ming", "text": "找 到 了！我 没 发现 钥匙 在 门 上！", "translation": "Found it! I didn't notice that the key was in the door!" }
+        ],
+        "check": { "q": "Where was the key?", "options": ["In the door", "Under the sofa", "In the schoolbag"], "answer": 0, "why": "Xiaomei points at the door: 门上那个是什么？ It wasn't in the bag or under the sofa." }
+      },
+      "test": [
+        { "q": "Your teacher asks 作业完成了吗？ You aren't finished yet. What do you say?", "options": ["还没完成了。", "还不完成。", "还没完成。", "已经完成了。"], "answer": 2, "why": "\"Not yet\" is 还没, and it never comes with 了." },
+        {
+          "q": "What does 我看了，没看见 mean?",
+          "options": ["I looked, but I didn't see it.", "I saw it, but I didn't look closely.", "I didn't look, so I didn't see it."],
+          "answer": 0,
+          "why": "看 is the attempt and 看见 the success. The attempt happened, the success didn't."
+        }
+      ],
+      "culture": "收到 is one of the most common replies in Chinese work chats. When the boss writes something to the group, one person after another answers 收到, \"received\". It shows that you have read the message."
+    },
+    {
+      "slug": "can-you-hear-me",
+      "title": "I can't hear you: 听不见",
+      "goal": "Say what you can and can't manage to hear, see, find or understand.",
+      "description": "Say I can't hear you, I can't find it and I don't understand in Chinese. Put 得 or 不 between verb and result, with a table, audio and practice.",
+      "intro": "The line is bad, the text is hard, the person in front of you is too tall. In moments like these you try, but the result won't come. Chinese says this with one small 不 in the middle of the verb: 听不见, 看不懂.",
+      "sentence": {
+        "text": "我 听不懂 这个 句子。",
+        "translation": "I can't understand this sentence.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "听不懂", "means": "listen and not understand", "note": "听 is the action, 懂 the result, and 不 in the middle blocks the way.", "grammar": true },
+          { "t": "这个", "means": "this" },
+          { "t": "句子。", "means": "sentence" }
+        ]
+      },
+      "words": ["wo-ting-bu-dong", "shengyin", "juzi", "ci", "mingbai", "heiban", "kewen", "cidian"],
+      "grammar": {
+        "title": "得 opens the way, 不 blocks it",
+        "body": [
+          "Take a verb with its result: 听懂, \"to understand by listening\". Put 得 in the middle and you can do it: 听得懂. Put 不 in the middle and you can't: 听不懂.",
+          "This is the normal way to say that you try but don't manage. 我不能听懂 sounds strange. Keep 不能 for things that aren't possible or allowed: 我今天不能来.",
+          "没听懂 and 听不懂 are different. 没听懂 is about one time: you didn't get it. 听不懂 means that you can't.",
+          "Ask with 吗, or put both forms side by side: 听得懂吗？ or 听得懂听不懂？ Answer with the form that fits."
+        ],
+        "pattern": "verb + 得 / 不 + result",
+        "table": {
+          "head": ["Can", "Can't", "What it means"],
+          "rows": [["听得懂", "听不懂", "understand by listening"], ["看得懂", "看不懂", "understand by reading"], ["听得见", "听不见", "hear"], ["看得见", "看不见", "see"], ["找得到", "找不到", "find"], ["吃得完", "吃不完", "finish eating"]]
+        },
+        "examples": [
+          { "text": "你 听得见 我 的 声音 吗？", "translation": "Can you hear my voice?" },
+          { "text": "我 看不见 黑板。", "translation": "I can't see the blackboard." },
+          { "text": "这个 词 词典 里 找不到。", "translation": "You can't find this word in the dictionary." }
+        ],
+        "tip": "The middle of the verb is a door. 得 opens it, 不 keeps it shut.",
+        "check": { "q": "There are thirty dumplings in front of you. How do you say \"I can't finish them\"?", "options": ["我吃不完。", "我不吃完。", "我吃得完。"], "answer": 0, "why": "不 stands between the verb and its result: 吃不完." }
+      },
+      "fill": [
+        { "text": "老师，我 __ 黑板。", "translation": "Teacher, I can't see the blackboard.", "options": ["不 看见", "没 看", "看不见"], "answer": 2, "why": "You try, but it doesn't work, so 不 goes between 看 and 见." },
+        { "text": "课文 太 难 了，我 __ 。", "translation": "The text is too hard, I can't understand it.", "options": ["看得懂", "看不懂", "听得懂"], "answer": 1, "why": "The text is hard, so you can't do it: 不, not 得." },
+        { "text": "你 听 __ 见 吗？", "translation": "Can you hear me?", "options": ["得", "的", "了"], "answer": 0, "why": "\"Can\" is 得 between the verb and its result." }
+      ],
+      "build": [
+        { "en": "I can't hear your voice.", "tiles": ["我", "听不见", "你 的", "声音。"] },
+        {
+          "en": "Can you understand today's text?",
+          "tiles": ["你", "看得懂", "今天 的", "课文", "吗？"],
+          "also": [["今天 的", "课文", "你", "看得懂", "吗？"]]
+        },
+        { "en": "There are too many dumplings, I can't finish them.", "tiles": ["饺子", "太 多 了，", "我", "吃不完。"] }
+      ],
+      "grow": [
+        { "text": "我 听不懂。", "translation": "I don't understand.", "note": "A whole sentence, and one you will need often." },
+        { "text": "我 听不懂 这个 词。", "translation": "I don't understand this word.", "note": "What you don't understand comes after the verb." },
+        { "text": "老师，我 听不懂 这个 词。", "translation": "Teacher, I don't understand this word.", "note": "First you call the person." },
+        { "text": "老师，对不起，我 听不懂 这个 词。", "translation": "Sorry, teacher, I don't understand this word.", "note": "A small apology makes it polite." },
+        {
+          "text": "老师，对不起，我 听不懂 这个 词，您 能 说 得 慢 一点儿 吗？",
+          "translation": "Sorry, teacher, I don't understand this word. Could you speak a bit more slowly?",
+          "note": "Then ask for help. 慢 follows 得, because it says how to speak."
+        }
+      ],
+      "mistakes": [
+        { "en": "I can't find my phone.", "wrong": "我 不 能 找 到 手机。", "right": "我 找不到 手机。", "why": "English says \"can't\" before the verb. For something you try without success, 不 goes inside: 找不到." },
+        { "en": "Can you understand it?", "wrong": "你 听得懂 不 听得懂？", "right": "你 听得懂 听不懂？", "why": "For this kind of question put the \"can\" form and the \"can't\" form side by side." }
+      ],
+      "dialogue": {
+        "scene": "Tom is sitting in the last row. Teacher Li has written something on the board.",
+        "lines": [
+          { "who": "Teacher Li", "text": "汤姆，请 读 一下 黑板 上 的 句子。", "translation": "Tom, please read the sentence on the blackboard." },
+          { "who": "Tom", "text": "对不起，老师，我 看不见。", "translation": "Sorry, teacher, I can't see it." },
+          { "who": "Teacher Li", "text": "你 听得见 我 的 声音 吗？", "translation": "Can you hear my voice?" },
+          { "who": "Tom", "text": "听得见。是 前面 的 同学 太 高 了！", "translation": "Yes, I can. It's just that the person in front is too tall!" },
+          { "who": "Teacher Li", "text": "那 你 来 前面 坐 吧。", "translation": "Then come and sit at the front." },
+          { "who": "Tom", "text": "好，现在 看得见 了。", "translation": "OK, now I can see it." },
+          { "who": "Teacher Li", "text": "你 读 吧。", "translation": "Go ahead, read it." },
+          { "who": "Tom", "text": "老师，这个 句子 我 看不懂！", "translation": "Teacher, I don't understand this sentence!" }
+        ],
+        "check": {
+          "q": "What is Tom's problem at the end?",
+          "options": ["The person in front is too tall.", "The teacher's voice is too quiet.", "The sentence is too difficult."],
+          "answer": 2,
+          "why": "看不见 was the first problem. At the front it is solved, but then Tom says 看不懂."
+        }
+      },
+      "test": [
+        {
+          "q": "The phone line is bad and nothing reaches your ear. What do you say?",
+          "options": ["我不听见！", "我听不见！", "我看不见！", "我听得见！"],
+          "answer": 1,
+          "why": "听不见: you listen, but no sound arrives. 不 stands in the middle."
+        },
+        {
+          "q": "The teacher asks 明白了吗？, and everything is clear to you. What do you answer?",
+          "options": ["听不懂。", "没明白。", "明白了。"],
+          "answer": 2,
+          "why": "明白了 says that you understand now. The other two mean that you don't."
+        }
+      ],
+      "culture": "Not even all Chinese people understand each other when they speak. Somebody from Beijing usually 听不懂 Cantonese or Shanghainese. The characters are shared, though, and that's one reason why most TV shows have subtitles."
+    },
+    {
+      "slug": "come-and-go",
+      "title": "Come in, go out: 来 and 去",
+      "goal": "Say where somebody is moving, towards you or away from you.",
+      "description": "Say come in, go out and go back home in Chinese. Learn when to use 来 and when 去, and where the place goes, as in 回家去, with audio and practice.",
+      "intro": "In English you can say \"come in\" or \"go in\", and it depends on where you stand. Chinese does the same with every direction: in, out, up, down, back, over. The ending 来 comes towards you, 去 goes away from you.",
+      "sentence": {
+        "text": "外面 很 冷，快 进来 吧！",
+        "translation": "It's cold outside, come in quickly!",
+        "parts": [
+          { "t": "外面", "means": "outside" },
+          { "t": "很 冷，", "means": "cold" },
+          { "t": "快", "means": "quickly", "note": "Before a verb 快 tells somebody to hurry." },
+          { "t": "进", "means": "go in", "note": "The direction.", "grammar": true },
+          { "t": "来", "means": "towards me", "note": "The speaker is inside, so it's 来 and not 去.", "grammar": true },
+          { "t": "吧！", "means": "makes it friendly" }
+        ]
+      },
+      "words": ["jinlai", "chuqu", "huiqu", "guolai", "jinqu", "chulai", "lou", "louti"],
+      "grammar": {
+        "title": "Direction + 来 or 去",
+        "body": [
+          "The first word gives the direction: 进 in, 出 out, 上 up, 下 down, 回 back, 过 over. The second one gives your point of view: 来 is towards the speaker, 去 is away from the speaker.",
+          "So a single door has two words. If you are in the room, you call 进来！ If you both stand in front of it, you say 我们进去吧.",
+          "A place goes in the middle, between the direction and 来 or 去: 回家去, \"go back home\", 上楼来, \"come upstairs\". It can't stand at the end.",
+          "The words 来 and 去 are often said lightly here, almost without a tone."
+        ],
+        "pattern": "进 / 出 / 上 / 下 / 回 / 过 (+ place) + 来 / 去",
+        "table": {
+          "head": ["Direction", "Towards the speaker", "Away from the speaker"],
+          "rows": [["in", "进来", "进去"], ["out", "出来", "出去"], ["up", "上来", "上去"], ["down", "下来", "下去"], ["back", "回来", "回去"], ["over", "过来", "{过去|guòqù}"]]
+        },
+        "examples": [
+          { "text": "你 过来 一下！", "translation": "Come over here for a moment!" },
+          { "text": "他 已经 回 家 去 了。", "translation": "He has already gone home." },
+          { "text": "我 在 楼 上，你 上来 吧。", "translation": "I'm upstairs, come on up." }
+        ],
+        "tip": "Ask yourself where the speaker is. 来 comes to them, 去 goes away from them.",
+        "check": { "q": "You are in your room and somebody knocks. What do you say?", "options": ["请进去！", "请进来！", "请出来！"], "answer": 1, "why": "You are inside, so the person moves towards you: 来." }
+      },
+      "fill": [
+        { "text": "我 在 楼 上，你 上 __ 吧！", "translation": "I'm upstairs, come on up!", "options": ["来", "去", "到"], "answer": 0, "why": "The other person moves towards the speaker, so 来." },
+        { "text": "房间 里 太 热 了，我们 出 __ 吧。", "translation": "It's too hot in this room, let's go out.", "options": ["来", "进", "去"], "answer": 2, "why": "You leave the place where you are now, so 去." },
+        { "text": "安娜 __ 了。", "translation": "Anna has gone back home.", "options": ["回去 家", "回 家 去", "家 回去"], "answer": 1, "why": "The place stands in the middle: 回, then 家, then 去." }
+      ],
+      "build": [
+        { "en": "I have to go back home now.", "tiles": ["我", "现在 {得|děi}", "回", "家", "去", "了。"] },
+        { "en": "Mum has come back from the supermarket.", "tiles": ["妈妈", "从", "超市", "回来", "了。"] },
+        { "en": "Everybody, please come over here!", "tiles": ["请 大家", "都", "过来！"] }
+      ],
+      "grow": [
+        { "text": "进来！", "translation": "Come in!", "note": "Direction and point of view. That's enough for a call." },
+        { "text": "快 进来！", "translation": "Come in, quickly!", "note": "快 before the verb makes it more urgent." },
+        { "text": "快 进 房间 来！", "translation": "Come into the room, quickly!", "note": "The room goes in the middle, between 进 and 来." },
+        { "text": "外面 太 冷 了，快 进 房间 来！", "translation": "It's too cold outside, come into the room, quickly!", "note": "The reason comes first." }
+      ],
+      "mistakes": [
+        { "en": "I want to go back home.", "wrong": "我 想 回去 家。", "right": "我 想 回 家 去。", "why": "A place never follows 去 in this pattern. It stands between 回 and 去." },
+        { "en": "Come in, please! (You are inside.)", "wrong": "请 进去！", "right": "请 进来！", "why": "进去 sends somebody away from you, into another room. Towards you it's 来." }
+      ],
+      "dialogue": {
+        "scene": "David is visiting Xiaomei and calls from the street.",
+        "lines": [
+          { "who": "David", "text": "小美，我 到 了！你 下来 吧。", "translation": "Xiaomei, I'm here! Come down." },
+          { "who": "Xiaomei", "text": "外面 太 冷 了，你 上来 吧！我 家 在 五 楼。", "translation": "It's too cold outside, you come up! My flat is on floor five." },
+          { "who": "David", "text": "好，我 进来 了。电梯 在 哪儿？", "translation": "OK, I'm inside. Where's the lift?" },
+          { "who": "Xiaomei", "text": "没有 电梯，走 楼梯 吧！", "translation": "There's no lift, take the stairs!" },
+          { "who": "David", "text": "太 累 了！我 到 五 楼 了，你 出来 吧。", "translation": "I'm exhausted! I'm on floor five now, come out." },
+          { "who": "Xiaomei", "text": "我 出来 了。你 在 哪儿？", "translation": "I'm outside my door. Where are you?" },
+          { "who": "David", "text": "我 在 你 家 门口。门 是 红色 的。", "translation": "I'm at your door. The door is red." },
+          { "who": "Xiaomei", "text": "我 家 的 门 是 白色 的。你 走 错 楼 了！", "translation": "My door is white. You're in the wrong building!" }
+        ],
+        "check": {
+          "q": "What went wrong?",
+          "options": ["David is in another building.", "The lift isn't working.", "Xiaomei isn't at home."],
+          "answer": 0,
+          "why": "走错楼了: David went to the wrong building. That's why the doors have different colours."
+        }
+      },
+      "test": [
+        {
+          "q": "You and a friend are standing outside the cinema. What do you say?",
+          "options": ["我们进来吧。", "我们回来吧。", "我们出来吧。", "我们进去吧。"],
+          "answer": 3,
+          "why": "You both move away from the place where you are now, into the cinema: 进去."
+        },
+        { "q": "You are downstairs. How do you say that Dad has gone upstairs?", "options": ["爸爸上去楼了。", "爸爸上楼来了。", "爸爸上楼去了。"], "answer": 2, "why": "The place 楼 goes in the middle, and Dad moved away from you, so 去." }
+      ],
+      "culture": "In China the ground floor is already 一楼, the first floor. So the British first floor is 二楼. In some buildings the fourth floor is missing from the lift, because 四 sounds almost like 死, \"to die\"."
+    },
+    {
+      "slug": "pick-it-up",
+      "title": "Stand up, take it out",
+      "goal": "Say how things and people move: up, down, in, out and back.",
+      "description": "Say stand up, take it out and bring it back in Chinese. Join verbs like 拿, 站 and 搬 with 起来 or 出来, and help a new neighbour move house.",
+      "intro": "You know 出来 and 上去. Now put them behind another verb, and it tells you how: 走出来 is to walk out, 拿出来 to take out, 搬上去 to carry up. It's like English \"take out\" and \"carry up\", with one more piece for the point of view.",
+      "sentence": {
+        "text": "她 从 书包 里 拿 出 一 本 书 来。",
+        "translation": "She takes a book out of her schoolbag.",
+        "parts": [
+          { "t": "她", "means": "she" },
+          { "t": "从 书包 里", "means": "from the schoolbag", "note": "Where it comes from stands before the verb." },
+          { "t": "拿", "means": "take", "note": "What the hand does." },
+          { "t": "出", "means": "out", "note": "The direction.", "grammar": true },
+          { "t": "一 本 书", "means": "a book", "note": "The thing sits in the middle." },
+          { "t": "来。", "means": "towards here", "note": "The book ends up where you can see it.", "grammar": true }
+        ]
+      },
+      "words": ["na-405", "qilai", "zhan-966", "xialai", "dai", "ban-508", "banjia", "linju"],
+      "grammar": {
+        "title": "Verb + direction + 来 or 去",
+        "body": [
+          "Three pieces, always in this order: what you do, which way, and from whose point of view. 搬上去 is \"carry, up, away from me\".",
+          "起来 is \"up\" from where you sit or lie: 站起来, \"to stand up\". After other verbs it can also mean that something begins: 笑起来, \"to start laughing\".",
+          "A thing can stand in the middle: 拿出一本书来. It can also follow at the end when it has already happened: 他带回来一个蛋糕.",
+          "A place is stricter. It always stands before 来 or 去: 走进教室来, never at the end."
+        ],
+        "pattern": "verb + 上 / 下 / 进 / 出 / 回 / 起 (+ thing or place) + 来 / 去",
+        "table": {
+          "head": ["Direction", "Example", "Meaning"],
+          "rows": [["up", "站 起来", "to stand up"], ["up, away", "搬 上去", "to carry up"], ["down", "拿 下来", "to take down"], ["in", "走 进去", "to walk in"], ["out", "拿 出来", "to take out"], ["back", "带 回来", "to bring back"]]
+        },
+        "examples": [
+          { "text": "请 大家 站 起来。", "translation": "Everybody stand up, please." },
+          { "text": "我们 一起 搬 上去 吧。", "translation": "Let's carry it up together." },
+          { "text": "爸爸 带 回来 一 个 蛋糕。", "translation": "Dad brought back a cake." }
+        ],
+        "tip": "Three questions, three pieces: What do you do? Which way? Towards me or away?",
+        "check": { "q": "How do you say \"Please take out your phones\"?", "options": ["请拿来出手机。", "请拿出手机来。", "请出来拿手机。"], "answer": 1, "why": "First the verb 拿, then the direction 出, then the thing, and 来 at the end." }
+      },
+      "fill": [
+        { "text": "老师 进来 了，大家 都 站 __ 了。", "translation": "The teacher came in, and everybody stood up.", "options": ["下来", "回来", "起来"], "answer": 2, "why": "From sitting to standing you move up: 起来." },
+        {
+          "text": "她 从 箱子 里 拿 __ 一 条 裙子 来。",
+          "translation": "She takes a skirt out of the suitcase.",
+          "options": ["出", "进", "上"],
+          "answer": 0,
+          "why": "从箱子里 tells you that the skirt comes from inside, so it goes out: 出."
+        },
+        {
+          "text": "书 在 冰箱 上，请 你 拿 __ 。",
+          "translation": "The book is on top of the fridge, please take it down for me.",
+          "options": ["上去", "下来", "进去"],
+          "answer": 1,
+          "why": "From up there to you: down is 下, towards you is 来."
+        }
+      ],
+      "build": [
+        { "en": "Tom takes a ticket out of the bag.", "tiles": ["汤姆", "从 书包 里", "拿", "出", "一 张 票", "来。"] },
+        {
+          "en": "The new neighbours moved in yesterday.",
+          "tiles": ["新 邻居", "昨天", "搬", "进来", "了。"],
+          "also": [["昨天", "新 邻居", "搬", "进来", "了。"]]
+        },
+        { "en": "The child ran out.", "tiles": ["孩子", "跑", "出去", "了。"] }
+      ],
+      "grow": [
+        { "text": "她 站 起来。", "translation": "She stands up.", "note": "The verb 站 and the direction 起来." },
+        { "text": "她 站 起来，拿 出 一 本 书。", "translation": "She stands up and takes out a book.", "note": "A second action. 出 alone can already say \"out\"." },
+        { "text": "她 站 起来，拿 出 一 本 书 来。", "translation": "She stands up and takes out a book.", "note": "来 at the end shows the book coming into view." },
+        { "text": "她 站 起来，从 书包 里 拿 出 一 本 书 来。", "translation": "She stands up and takes a book out of her schoolbag.", "note": "Where it comes from goes before the verb." }
+      ],
+      "mistakes": [
+        { "en": "He walked into the classroom.", "wrong": "他 走 进去 教室 了。", "right": "他 走 进 教室 去 了。", "why": "A place can't come after 去. It stands between 进 and 去." },
+        { "en": "Please stand up.", "wrong": "请 站 上。", "right": "请 站 起来。", "why": "\"Up\" from a chair is 起来. 上 is for going up to a higher place." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming is carrying boxes up the stairs and meets Xiaoyu.",
+        "lines": [
+          { "who": "Xiaoyu", "text": "你好！你 是 新 邻居 吗？", "translation": "Hello! Are you the new neighbour?" },
+          { "who": "Li Ming", "text": "对，我 今天 搬家。我 叫 李明。", "translation": "Yes, I'm moving in today. My name is Li Ming." },
+          { "who": "Xiaoyu", "text": "我 叫 小雨。我们 一起 搬 上去 吧！", "translation": "I'm Xiaoyu. Let's carry this up together!" },
+          { "who": "Li Ming", "text": "太 谢谢 你 了！", "translation": "Thank you so much!" },
+          { "who": "Xiaoyu", "text": "这个 箱子 里 是 什么？", "translation": "What's in this box?" },
+          { "who": "Li Ming", "text": "都 是 书。", "translation": "Just books." },
+          { "who": "Xiaoyu", "text": "你 看，有 一 {只|zhī} 猫 跑 出来 了！", "translation": "Look, a cat has just run out!" },
+          { "who": "Li Ming", "text": "那 是 我 的 猫。它 也 喜欢 看 书！", "translation": "That's my cat. It likes reading too!" }
+        ],
+        "check": { "q": "What was in the box, apart from the books?", "options": ["Clothes", "Fruit", "A cat"], "answer": 2, "why": "Li Ming says 都是书, but then 有一只猫跑出来了: a cat runs out of the box." }
+      },
+      "test": [
+        { "q": "A teacher wants the class to stand up. What does the teacher say?", "options": ["请站出去。", "请站起来。", "请搬起来。", "请站下来。"], "answer": 1, "why": "站 is \"to stand\", and 起来 brings you up from your chair." },
+        {
+          "q": "他带回来很多礼物。 What did he do?",
+          "options": ["He brought many presents back here.", "He took many presents to a friend.", "He sent many presents home."],
+          "answer": 0,
+          "why": "带 is to have something with you, 回 is back, and 来 is to where the speaker is."
+        }
+      ],
+      "culture": "\"A close neighbour is better than a relative far away\": 远亲不如近邻 is an old saying that almost everybody in China knows. If you 搬家, it's a nice idea to say hello next door with some fruit."
+    },
+    {
+      "slug": "again-and-again",
+      "title": "Again and again: 再, 又, 次, 遍",
+      "goal": "Say that something happens again and how many times.",
+      "description": "Say again in Chinese with 再 and 又, and count with 次 and 遍: once more, three times, from start to end. With a story about a singing neighbour.",
+      "intro": "\"Please say that again\" and \"You're late again\" share one word in English. Chinese has two: 再 for what is still to come, and 又 for what has already happened. You also learn to count how many times.",
+      "sentence": {
+        "text": "请 您 再 说 一 遍。",
+        "translation": "Please say it once more.",
+        "parts": [
+          { "t": "请", "means": "please" },
+          { "t": "您", "means": "you (polite)" },
+          { "t": "再", "means": "again", "note": "It hasn't happened yet. You're asking for it.", "grammar": true },
+          { "t": "说", "means": "say" },
+          { "t": "一 遍。", "means": "one time through", "note": "The number of times stands after the verb.", "grammar": true }
+        ]
+      },
+      "words": ["zai-270", "you-949", "ci-323", "bian-529", "wenti", "huida", "gushi", "ge-59"],
+      "grammar": {
+        "title": "再 looks ahead, 又 looks back",
+        "body": [
+          "Both stand before the verb. 再 is for a repeat that is still to come: 我明天再来, \"I'll come again tomorrow\". 又 is for a repeat that is already a fact, and it often comes with 了: 他又迟到了, \"he's late again\".",
+          "To count how many times, put a number and 次 after the verb: 我去过两次, \"I've been there twice\".",
+          "遍 counts too, but only for things that go from beginning to end, such as a text, a film, a story or a song: 我看了三遍, \"I read it three times from start to finish\".",
+          "A thing comes after the count: 唱一遍歌. A place can stand on either side of it: 去过两次北京 or 去过北京两次."
+        ],
+        "pattern": "再 + verb · 又 + verb + 了 · verb + number + 次 / 遍",
+        "table": {
+          "head": ["Word", "Example", "Meaning"],
+          "rows": [
+            ["再", "我 明天 再 来。", "I'll come again tomorrow."],
+            ["又", "他 昨天 又 来 了。", "He came again yesterday."],
+            ["次", "我 去 过 两 次 北京。", "I've been to Beijing twice."],
+            ["遍", "这 本 书 我 看 了 三 遍。", "I've read this book three times."]
+          ]
+        },
+        "examples": [
+          { "text": "你 又 迟到 了！", "translation": "You're late again!" },
+          { "text": "我们 再 唱 一 遍 吧！", "translation": "Let's sing it once more!" },
+          { "text": "这个 问题 他 回答 了 三 次。", "translation": "He answered this question three times." }
+        ],
+        "tip": "再见 is \"see you again\", and that's still to come. So 再 looks ahead.",
+        "check": { "q": "How do you say \"I'm ill again\"?", "options": ["我再生病了。", "我生病又了。", "我又生病了。"], "answer": 2, "why": "It has already happened, so 又. It stands before the verb." }
+      },
+      "fill": [
+        { "text": "我 没 听 懂，请 您 __ 说 一 遍。", "translation": "I didn't understand, please say it again.", "options": ["又", "再", "次"], "answer": 1, "why": "The repeat is still to come, so 再." },
+        { "text": "我 的 手机 __ 丢 了！", "translation": "I've lost my phone again!", "options": ["又", "遍", "再"], "answer": 0, "why": "It has already happened, and not for the first time: 又…了." },
+        { "text": "上海 我 去 过 两 __ 。", "translation": "I've been to Shanghai twice.", "options": ["遍", "个", "次"], "answer": 2, "why": "次 counts how often. 遍 is only for things with a beginning and an end, like a text." }
+      ],
+      "build": [
+        { "en": "Please read it once more.", "tiles": ["请", "再", "读", "一 遍。"] },
+        { "en": "He asked this question again.", "tiles": ["他", "又", "问 了", "这个 问题。"] },
+        { "en": "I've had hot pot twice before.", "tiles": ["我 以前", "吃 过", "两 次", "火锅。"] }
+      ],
+      "grow": [
+        { "text": "再 说 一 遍。", "translation": "Say it again.", "note": "再 before the verb, the count after it." },
+        { "text": "请 再 说 一 遍。", "translation": "Please say it again.", "note": "请 makes it a polite request." },
+        { "text": "请 您 再 说 一 遍。", "translation": "Please say it again. (polite)", "note": "您 stands between 请 and 再." },
+        { "text": "对不起，请 您 再 说 一 遍。", "translation": "Sorry, please say it again.", "note": "Now you can ask a stranger too." },
+        { "text": "对不起，我 没 听 懂，请 您 再 说 一 遍。", "translation": "Sorry, I didn't understand. Please say it again.", "note": "The reason stands before the request." }
+      ],
+      "mistakes": [
+        { "en": "He came again yesterday.", "wrong": "他 昨天 再 来 了。", "right": "他 昨天 又 来 了。", "why": "Yesterday is over, so the repeat is a fact. That needs 又, not 再." },
+        { "en": "I've been to Beijing twice.", "wrong": "我 两 次 去 过 北京。", "right": "我 去 过 两 次 北京。", "why": "The number of times follows the verb. It doesn't go before it." }
+      ],
+      "dialogue": {
+        "scene": "It is late. A child doesn't want to sleep yet.",
+        "lines": [
+          { "who": "Child", "text": "妈妈，我 想 听 那个 故事。", "translation": "Mum, I want to hear that story." },
+          { "who": "Mum", "text": "又 是 那个 故事？今天 已经 听 了 两 遍 了。", "translation": "That story again? You've already heard it twice today." },
+          { "who": "Child", "text": "再 听 一 遍 吧！", "translation": "Just once more!" },
+          { "who": "Mum", "text": "好，听 完 以后 你 {得|děi} 睡觉。", "translation": "All right, but when it's over you have to sleep." },
+          { "who": "Child", "text": "妈妈，我 有 一 个 问题。", "translation": "Mum, I have a question." },
+          { "who": "Mum", "text": "什么 问题？", "translation": "What question?" },
+          { "who": "Child", "text": "明天 可以 再 听 三 遍 吗？", "translation": "Can I hear it three more times tomorrow?" }
+        ],
+        "check": { "q": "How many times has the child already heard the story today?", "options": ["Once", "Twice", "Three times"], "answer": 1, "why": "Mum says 已经听了两遍了. Three times is the plan for tomorrow." }
+      },
+      "story": {
+        "title": "The same song again",
+        "lines": [
+          { "text": "我 的 新 邻居 很 喜欢 唱 歌。", "translation": "My new neighbour loves singing." },
+          { "text": "星期一 晚上，他 唱 了 一 首 歌，唱 得 不 太 好。", "translation": "On Monday evening he sang a song, and not very well." },
+          { "text": "星期二，他 又 唱 了 五 遍！", "translation": "On Tuesday he sang it again, five times!" },
+          { "text": "我 去 问 他：“你 为什么 又 唱 这 首 歌？”", "translation": "I went and asked him: \"Why are you singing this song again?\"" },
+          { "text": "他 回答：“星期天 是 我 妈妈 的 生日，我 在 练习。”", "translation": "He answered: \"Sunday is my mum's birthday, I'm practising.\"" },
+          { "text": "他 问 我：“你 听 了 几 遍？我 唱 得 怎么样？”", "translation": "He asked me: \"How many times did you hear it? How do I sing?\"" },
+          { "text": "我 说：“一 遍 比 一 遍 好！请 再 唱 一 遍 吧。”", "translation": "I said: \"Better every time! Please sing it once more.\"" },
+          { "text": "星期天，我 又 听见 他 唱 歌 了。", "translation": "On Sunday I heard him singing again." },
+          { "text": "这 次，他 是 和 妈妈 一起 唱 的。", "translation": "This time he sang together with his mum." }
+        ],
+        "check": {
+          "q": "Why does the neighbour sing the same song so often?",
+          "options": ["He is practising for his mum's birthday.", "He knows only one song.", "He wants to annoy the writer."],
+          "answer": 0,
+          "why": "He says 星期天是我妈妈的生日，我在练习."
+        }
+      },
+      "test": [
+        {
+          "q": "You didn't catch what somebody said. How do you ask them to repeat it?",
+          "options": ["请又说一遍。", "请说再一遍。", "请再说一遍。", "请一遍再说。"],
+          "answer": 2,
+          "why": "The repeat is still to come, so 再, and it stands before the verb."
+        },
+        { "q": "Your friend is late for the third time this week. What do you say?", "options": ["你又迟到了！", "你再迟到了！", "你迟到又了！"], "answer": 0, "why": "It has happened, so 又…了. 再 would be about the future." }
+      ],
+      "culture": "Singing with friends usually happens at a KTV. That's not one big bar, but a building full of private rooms with a screen and sofas. Only your own friends hear you, so you can sing the same song as often as you like."
+    }
+  ]
+}

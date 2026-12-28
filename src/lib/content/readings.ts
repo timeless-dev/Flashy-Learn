@@ -1,12 +1,14 @@
 import "server-only";
 import ja from "../../../content/ja/readings.json";
 import ko from "../../../content/ko/readings.json";
+import zhWords from "../../../content/zh/pinyin.json";
 import zh from "../../../content/zh/readings.json";
+import { markPinyin, markTiles } from "../chinese";
 import { romanizeKorean } from "../hangul";
 import type { Lesson, LessonQuestion, SentenceBuild } from "../lessons/types";
 import { kanaToRomaji } from "../japanese";
 import { addReadings, showReadings } from "../readings";
-import { isKanaText, romajiOf } from "../ruby";
+import { isKanaText, isPinyinText, pinyinOf, romajiOf } from "../ruby";
 import type { Card, Question } from "../types";
 
 // Adds the pronunciation to Korean, Japanese and Chinese words in our English texts, when they are read. The texts
@@ -53,20 +55,42 @@ export const asksSound = (q: string) => /\b(?:is|are) \S+ said\b|\baloud\b|how d
 /** How a Korean sentence is said. Lessons don't write it down: it follows from the spelling. */
 const koreanSound = (text: string) => romanizeKorean(text.replace(/[\uac00-\ud7a3]+/g, (w) => MAPS.ko[w] ?? w)).replace(/\.$/, "");
 
-/** Japanese lessons give the reading in the sentence itself. */
-const sound = (text: string, lang: string) => (lang === "ko" ? koreanSound(text) : lang === "ja" && isKanaText(text) ? romajiOf(text) : undefined);
+/** Japanese lessons give the reading in the sentence itself, and Chinese ones get it from `markedLesson`. */
+const sound = (text: string, lang: string) => (lang === "ko" ? koreanSound(text) : lang === "ja" && isKanaText(text) ? romajiOf(text) : lang === "zh" && isPinyinText(text) ? pinyinOf(text) : undefined);
 
 function withRoman<T extends { text: string; roman?: string }>(e: T, lang: string): T {
   return e.roman ? e : { ...e, roman: sound(e.text, lang) };
 }
 
 function buildWithRoman(b: SentenceBuild, lang: string): SentenceBuild {
-  if (b.roman || b.spell || (lang !== "ko" && lang !== "ja")) return b;
+  if (b.roman || b.spell || !MAPS[lang]) return b;
   return { ...b, roman: b.tiles.map((t) => (sound(t, lang) ?? t).replace(/[.,!?]+$/, "")) };
 }
 
-export function readableLesson(l: Lesson, lang: string): Lesson {
-  if (!MAPS[lang]) return l;
+/** A Chinese lesson with the pinyin of every word next to it. The words come from `npm run readings`. */
+function markedLesson(l: Lesson): Lesson {
+  const m = (text: string) => markPinyin(text, zhWords);
+  const example = <T extends { text: string }>(e: T): T => ({ ...e, text: m(e.text) });
+  return {
+    ...l,
+    grammar: { ...l.grammar, examples: l.grammar.examples.map(example), table: l.grammar.table && { head: l.grammar.table.head.map(m), rows: l.grammar.table.rows.map((r) => r.map(m)) } },
+    dialogue: l.dialogue && { ...l.dialogue, lines: l.dialogue.lines.map(example) },
+    build: l.build.map((b) => {
+      if (b.spell) return b;
+      const tiles = markTiles(b.tiles, zhWords);
+      return { ...b, tiles, also: b.also?.map((order) => order.map((t) => tiles[b.tiles.indexOf(t)])) };
+    }),
+    sentence: l.sentence && { ...example(l.sentence), parts: markTiles(l.sentence.parts.map((p) => p.t), zhWords).map((t, i) => ({ ...l.sentence!.parts[i], t })) },
+    grow: l.grow?.map(example),
+    fill: l.fill?.map((f) => ({ ...example(f), options: f.options.map(m) })),
+    mistakes: l.mistakes?.map((x) => ({ ...x, wrong: m(x.wrong), right: m(x.right) })),
+    story: l.story && { ...l.story, lines: l.story.lines.map(example) },
+  };
+}
+
+export function readableLesson(lesson: Lesson, lang: string): Lesson {
+  if (!MAPS[lang]) return lesson;
+  const l = lang === "zh" ? markedLesson(lesson) : lesson;
   const r = (text: string) => withReadings(text, lang, !!l.letters);
   // Who learns the letters has to read them without help.
   const question = (q: LessonQuestion): LessonQuestion => (l.letters || asksSound(q.q) ? { ...q, why: r(q.why) } : { ...q, q: r(q.q), options: q.options.map(r), why: r(q.why) });

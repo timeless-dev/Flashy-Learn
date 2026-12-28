@@ -2,7 +2,7 @@
 
 import { Eye, EyeOff, Lightbulb, Volume2 } from "lucide-react";
 import { useEffect, useState } from "react";
-import { added } from "@/lib/lessons/parts";
+import { added, areCharacters } from "@/lib/lessons/parts";
 import type { GrowStep as Grown, KeySentence, Lesson, LessonExample, Letter, Story } from "@/lib/lessons/types";
 import { useProgress } from "@/lib/progress/provider";
 import { showsRomanization, termSize } from "@/lib/study-text";
@@ -112,7 +112,11 @@ export function SentenceStep({ sentence }: { sentence: KeySentence }) {
 export function LettersStep({ letters }: { letters: Letter[] }) {
   return (
     <div>
-      <Heading title="New letters">Look at the shape and say the sound aloud.</Heading>
+      {areCharacters(letters) ? (
+        <Heading title="New characters">Look at the shape and what it stands for.</Heading>
+      ) : (
+        <Heading title="New letters">Look at the shape and say the sound aloud.</Heading>
+      )}
       <LetterList letters={letters} />
     </div>
   );
@@ -133,6 +137,8 @@ export function GrowStep({ steps, shown }: { steps: Grown[]; shown: number }) {
   const { settings } = useProgress();
   const say = useSay();
   const roman = has_romanization && settings.romanization !== "never";
+  // Written without spaces.
+  const joined = code === "ja" || code === "zh";
 
   useEffect(() => {
     const t = window.setTimeout(() => {
@@ -152,10 +158,10 @@ export function GrowStep({ steps, shown }: { steps: Grown[]; shown: number }) {
           <li key={s.text} className="animate-fade-up rounded-3xl bg-card p-4">
             <div className="flex items-start gap-3">
               <div className="min-w-0 flex-1">
-                <p lang={code} className={cn("font-kr text-xl font-bold leading-relaxed text-ink", code === "ja" && "break-keep")}>
+                <p lang={code} className={cn("font-kr text-xl font-bold leading-relaxed text-ink", joined && "break-keep")}>
                   {added(s.text, steps[n - 1]?.text).map(({ word, fresh }, i) => (
                     <span key={i}>
-                      {i > 0 && (code !== "ja" ? " " : breaksBefore(word) && <wbr />)}
+                      {i > 0 && (!joined ? " " : breaksBefore(word) && <wbr />)}
                       {fresh ? <mark className="rounded-lg bg-lemon px-1 text-ink"><ScriptText text={word} /></mark> : <ScriptText text={word} />}
                     </span>
                   ))}

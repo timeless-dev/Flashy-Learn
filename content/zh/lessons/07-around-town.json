@@ -1,0 +1,479 @@
+{
+  "slug": "around-town",
+  "title": "Around town",
+  "goal": "Find places and get where you want to go.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "there-is",
+      "title": "There is a bank nearby: 有",
+      "goal": "Ask what there is nearby, and say what is in or on something.",
+      "description": "Ask if there is a bank or a supermarket nearby in Chinese. Learn place + 有 + thing, and how 里 and 上 say in and on, with a hotel dialogue and a test.",
+      "intro": "You arrive in a new city and need a supermarket, a bank and, quite soon, a toilet. All of these questions use a verb you know: 有. With a place in front of it, \"to have\" becomes \"there is\".",
+      "sentence": {
+        "text": "请问，附近 有 银行 吗？",
+        "translation": "Excuse me, is there a bank nearby?",
+        "parts": [
+          { "t": "请问，", "means": "excuse me" },
+          { "t": "附近", "means": "nearby", "note": "The place comes first. No 在 in front of it.", "grammar": true },
+          { "t": "有", "means": "there is", "note": "Word for word \"nearby has a bank\".", "grammar": true },
+          { "t": "银行", "means": "bank" },
+          { "t": "吗？", "means": "makes it a question" }
+        ]
+      },
+      "words": ["li", "shang", "fujin", "yinhang", "fangjian", "chaoshi", "gongyuan", "weishengjian"],
+      "grammar": {
+        "title": "Place + 有 + thing",
+        "body": [
+          "For \"there is\" and \"there are\", Chinese says that a place has something: 附近有一个超市, \"nearby has a supermarket\". Start with the place. You don't need 在 there.",
+          "\"In\" and \"on\" come after the thing, not before it: 房间里 is \"in the room\", 床上 is \"on the bed\". Countries and cities don't take 里: 中国有, \"in China there is\".",
+          "For \"there is no\", use 没有, and drop the number: 房间里没有电视. Questions work as you know them: 附近有银行吗？ or 附近有没有银行？"
+        ],
+        "pattern": "place (+ 里 / 上) + 有 + number + measure word + thing",
+        "table": {
+          "head": ["Place", "有", "Thing", "Meaning"],
+          "rows": [
+            ["附近", "有", "一 个 公园", "There is a park nearby."],
+            ["床 上", "有", "一 {只|zhī} 猫", "There is a cat on the bed."],
+            ["房间 里", "没有", "电视", "There is no TV in the room."],
+            ["学校 里", "有 没有", "超市", "Is there a supermarket in the school?"]
+          ]
+        },
+        "examples": [
+          { "text": "附近 有 一 个 公园。", "translation": "There is a park nearby." },
+          { "text": "房间 里 没有 卫生间。", "translation": "There is no bathroom in the room." },
+          { "text": "床 上 有 两 本 书。", "translation": "There are two books on the bed." }
+        ],
+        "tip": "Walk there in your mind: first you are at the place, then you see what it has.",
+        "check": { "q": "How do you say \"There is a cat on the bed\"?", "options": ["上床有一只猫。", "床上有一只猫。", "一只猫有床上。"], "answer": 1, "why": "Place first, and 上 comes after 床. Then 有 and the cat." }
+      },
+      "fill": [
+        { "text": "请问，附近 __ 超市 吗？", "translation": "Excuse me, is there a supermarket nearby?", "options": ["有", "在", "去"], "answer": 0, "why": "\"There is\" is 有. The place stands in front of it." },
+        { "text": "房间 里 __ 电视。", "translation": "There is no TV in the room.", "options": ["不", "不 是", "没有"], "answer": 2, "why": "The \"no\" of 有 is always 没有." },
+        { "text": "书包 __ 有 三 本 书。", "translation": "There are three books in the schoolbag.", "options": ["附近", "里", "在"], "answer": 1, "why": "里 is \"in\" and stands after the thing." }
+      ],
+      "build": [
+        { "en": "There is a bank nearby.", "tiles": ["附近", "有", "一", "个", "银行。"] },
+        { "en": "There are two beds in the room.", "tiles": ["房间", "里", "有", "两", "张", "床。"] },
+        { "en": "Is there a toilet in the supermarket?", "tiles": ["超市", "里", "有", "卫生间", "吗？"] }
+      ],
+      "grow": [
+        { "text": "有 一 个 公园。", "translation": "There is a park.", "note": "有, number, measure word, thing." },
+        { "text": "附近 有 一 个 公园。", "translation": "There is a park nearby.", "note": "The place goes in front of 有." },
+        { "text": "我 家 附近 有 一 个 公园。", "translation": "There is a park near my home.", "note": "附近 can follow another place: \"near my home\"." },
+        { "text": "我 家 附近 有 一 个 公园，公园 里 有 一 条 河。", "translation": "There is a park near my home, and in the park there is a river.", "note": "The thing you have just named becomes the next place." }
+      ],
+      "mistakes": [
+        { "en": "There is a bank nearby.", "wrong": "有 一 个 银行 附近。", "right": "附近 有 一 个 银行。", "why": "English names the place last. In Chinese it comes first." },
+        { "en": "There is a phone in the schoolbag.", "wrong": "里 书包 有 手机。", "right": "书包 里 有 手机。", "why": "\"In\" stands before the bag in English. 里 always stands after it." }
+      ],
+      "dialogue": {
+        "scene": "Tom is looking at a room in a small guesthouse. The owner shows it.",
+        "lines": [
+          { "who": "Tom", "text": "你好！房间 里 有 卫生间 吗？", "translation": "Hello! Is there a bathroom in the room?" },
+          { "who": "Owner", "text": "有，房间 里 也 有 电视。", "translation": "Yes, and there's a TV in the room too." },
+          { "who": "Tom", "text": "附近 有 没有 超市？", "translation": "Is there a supermarket nearby?" },
+          { "who": "Owner", "text": "有，附近 有 一 个 超市 和 一 个 公园。", "translation": "Yes, there's a supermarket and a park nearby." },
+          { "who": "Tom", "text": "很 好！请问，床 上 有 什么？", "translation": "Great! Excuse me, what's on the bed?" },
+          { "who": "Owner", "text": "对不起，那 是 我 的 猫！", "translation": "Sorry, that's my cat!" }
+        ],
+        "check": { "q": "What does Tom find in the room?", "options": ["A supermarket bag", "No bathroom", "A cat"], "answer": 2, "why": "Tom asks 床上有什么？, and the owner answers 那是我的猫." }
+      },
+      "test": [
+        { "q": "You need cash. What do you ask somebody in the street?", "options": ["有银行附近吗？", "附近有银行吗？", "附近在银行吗？", "银行有附近吗？"], "answer": 1, "why": "Place first, then 有, then what you are looking for." },
+        { "q": "Which sentence says that the bag has no phone in it?", "options": ["书包里没有手机。", "书包里不有手机。", "里书包没有手机。", "手机没有书包里。"], "answer": 0, "why": "里 follows the bag, and the \"not\" of 有 is 没有." }
+      ],
+      "culture": "卫生间, 洗手间 and 厕所 all mean toilet. The first two sound more polite, the last one is common on street signs. Public toilets are easy to find in Chinese cities, but bring your own tissues: some have none."
+    },
+    {
+      "slug": "where-exactly",
+      "title": "In front, behind, next to",
+      "goal": "Say exactly where something is, and find lost things.",
+      "description": "Say where things are in Chinese: in front of, behind, next to, under, between. Learn why the order is the reverse of English, and when to use 在 or 有.",
+      "intro": "\"It's next to the bank.\" \"Your phone is under the sofa.\" To say exactly where something is, you name the landmark first and the position second. That is the reverse of English, but it is always the same.",
+      "sentence": {
+        "text": "超市 在 银行 旁边。",
+        "translation": "The supermarket is next to the bank.",
+        "parts": [
+          { "t": "超市", "means": "supermarket", "note": "What you are looking for." },
+          { "t": "在", "means": "to be at", "note": "The verb. You don't need 是.", "grammar": true },
+          { "t": "银行", "means": "bank", "note": "The landmark comes first …", "grammar": true },
+          { "t": "旁边。", "means": "next to", "note": "… and the position follows it.", "grammar": true }
+        ]
+      },
+      "words": ["pangbian", "qianmian", "houmian", "xiamian", "limian", "waimian", "zhongjian", "shafa", "bingxiang"],
+      "grammar": {
+        "title": "Landmark first, then the position",
+        "body": [
+          "English says \"next to the bank\", Chinese says \"the bank's side\": 银行旁边. So 学校前面 is \"in front of the school\" and 沙发下面 is \"under the sofa\". You may add 的 in between, 学校的前面, but you don't have to.",
+          "\"Between\" needs two landmarks: 学校和医院中间, \"between the school and the hospital\". 里面 after a thing means the same as 里.",
+          "在 or 有? Use 在 when you both know the thing and only the place is new: 手机在沙发下面, \"the phone is under the sofa\". Use 有 when the thing itself is new: 沙发下面有一只猫, \"there is a cat under the sofa\"."
+        ],
+        "pattern": "thing + 在 + landmark + position · landmark + position + 有 + thing",
+        "table": {
+          "head": ["Position", "Example", "Meaning"],
+          "rows": [
+            ["前面", "学校 前面", "in front of the school"],
+            ["后面", "学校 后面", "behind the school"],
+            ["旁边", "银行 旁边", "next to the bank"],
+            ["下面", "沙发 下面", "under the sofa"],
+            ["里面", "冰箱 里面", "in the fridge"],
+            ["外面", "房间 外面", "outside the room"],
+            ["中间", "学校 和 医院 中间", "between the school and the hospital"]
+          ]
+        },
+        "examples": [
+          { "text": "公园 在 学校 后面。", "translation": "The park is behind the school." },
+          { "text": "牛奶 在 冰箱 里面。", "translation": "The milk is in the fridge." },
+          { "text": "沙发 下面 有 一 {只|zhī} 猫。", "translation": "There is a cat under the sofa." }
+        ],
+        "tip": "Read it from the back: 银行旁边 is \"the bank's side\".",
+        "check": {
+          "q": "How do you say \"The park is behind the school\"?",
+          "options": ["公园在后面学校。", "学校在公园后面。", "公园在学校后面。"],
+          "answer": 2,
+          "why": "The park is what you talk about, so it comes first. Then 在, the landmark and the position."
+        }
+      },
+      "fill": [
+        { "text": "超市 旁边 __ 一 个 公园。", "translation": "There is a park next to the supermarket.", "options": ["在", "有", "去"], "answer": 1, "why": "The park is new information, so the place comes first and 有 follows." },
+        { "text": "手机 在 沙发 __ 。", "translation": "The phone is under the sofa.", "options": ["外面", "中间", "下面"], "answer": 2, "why": "下 is \"down\". The position comes after the sofa." },
+        { "text": "银行 在 学校 和 医院 __ 。", "translation": "The bank is between the school and the hospital.", "options": ["中间", "前面", "里面"], "answer": 0, "why": "Two landmarks with 和 and then 中间: between them." }
+      ],
+      "build": [
+        { "en": "The shop is in front of the hospital.", "tiles": ["商店", "在", "医院", "前面。"] },
+        { "en": "There is a supermarket next to the bank.", "tiles": ["银行", "旁边", "有", "一", "个", "超市。"] },
+        { "en": "The milk isn't in the fridge.", "tiles": ["牛奶", "不", "在", "冰箱", "里面。"] }
+      ],
+      "grow": [
+        { "text": "猫 在 外面。", "translation": "The cat is outside.", "note": "外面 can stand alone when it is clear outside of what." },
+        { "text": "猫 不 在 外面。", "translation": "The cat is not outside.", "note": "不 goes in front of 在." },
+        { "text": "猫 不 在 外面，在 沙发 下面。", "translation": "The cat isn't outside, it's under the sofa.", "note": "Landmark, then position. You don't repeat the cat." },
+        { "text": "猫 和 狗 都 不 在 外面，都 在 沙发 下面。", "translation": "The cat and the dog aren't outside, they are both under the sofa.", "note": "都不 for \"neither\", then 都 for \"both\"." }
+      ],
+      "mistakes": [
+        { "en": "The bank is next to the supermarket.", "wrong": "银行 在 旁边 超市。", "right": "银行 在 超市 旁边。", "why": "In English \"next to\" comes first. In Chinese the landmark comes first and the position follows." },
+        { "en": "There is a bird on the sofa.", "wrong": "一 {只|zhī} 鸟 在 沙发 上。", "right": "沙发 上 有 一 {只|zhī} 鸟。", "why": "With \"there is\" the thing is new. Then Chinese starts with the place and uses 有." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming is turning the flat upside down. Wang Fang tries to help.",
+        "lines": [
+          { "who": "Li Ming", "text": "我 的 手机 在 哪儿？", "translation": "Where's my phone?" },
+          { "who": "Wang Fang", "text": "在 不 在 沙发 上？", "translation": "Is it on the sofa?" },
+          { "who": "Li Ming", "text": "不 在，沙发 上 有 一 本 书。", "translation": "No, there's a book on the sofa." },
+          { "who": "Wang Fang", "text": "沙发 下面 呢？", "translation": "What about under the sofa?" },
+          { "who": "Li Ming", "text": "也 不 在，下面 有 一 双 鞋。", "translation": "It's not there either, there's a pair of shoes under it." },
+          { "who": "Wang Fang", "text": "冰箱 里面 呢？", "translation": "And in the fridge?" },
+          { "who": "Li Ming", "text": "冰箱？手机 在 牛奶 后面！", "translation": "The fridge? My phone is behind the milk!" }
+        ],
+        "check": { "q": "Where is the phone?", "options": ["Under the sofa, in a shoe", "In the fridge, behind the milk", "On the sofa, next to a book"], "answer": 1, "why": "Wang Fang asks 冰箱里面呢？, and there it is: 在牛奶后面." }
+      },
+      "test": [
+        {
+          "q": "What does 学校后面有一个公园 mean?",
+          "options": ["There is a park behind the school.", "The school is in the park.", "There is a school behind the park."],
+          "answer": 0,
+          "why": "学校后面 is \"behind the school\". That is the place, and what it has is the park."
+        },
+        {
+          "q": "Somebody is looking for the bank. It is between the shop and the park. What do you say?",
+          "options": ["银行在中间商店和公园。", "商店在银行和公园中间。", "银行在商店和公园中间。", "银行有商店和公园中间。"],
+          "answer": 2,
+          "why": "The bank comes first, then 在, the two landmarks and 中间 at the end."
+        }
+      ],
+      "culture": "You will also hear 前边, 后边 and 里边, or simply 前头 and 后头 in the north. They mean the same as the words with 面. 旁边 is the exception: nobody says 旁面."
+    },
+    {
+      "slug": "how-to-get-there",
+      "title": "By subway, by bike, on foot",
+      "goal": "Say how you get somewhere, and ask others how they go.",
+      "description": "Say how you get around in Chinese: by subway, train, bus, taxi, bike or on foot. Learn why the \"how\" comes before the \"where\", with a dialogue and a test.",
+      "intro": "How do you get to school? How do we get to Shanghai? There is no word for \"by\" in Chinese. You say what you do: sit in the subway, ride the bike or walk. And you say it before you say where you are going.",
+      "sentence": {
+        "text": "我 坐 地铁 去 学校。",
+        "translation": "I go to school by subway.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "坐", "means": "to sit, to go by", "note": "For everything where you take a seat: subway, bus, train, taxi, plane.", "grammar": true },
+          { "t": "地铁", "means": "subway" },
+          { "t": "去", "means": "to go to", "note": "The trip comes second: first how, then where.", "grammar": true },
+          { "t": "学校。", "means": "school" }
+        ]
+      },
+      "words": ["zuo-298", "qi-800", "zoulu", "ditie", "zixingche", "gongjiaoche", "chuzuche", "huoche", "feiji"],
+      "grammar": {
+        "title": "First how, then where",
+        "body": [
+          "Put two actions in a row, in the order in which they happen: 我坐地铁, \"I sit in the subway\", and 去学校, \"go to school\". Together: 我坐地铁去学校. English says where first and how second.",
+          "坐 is for vehicles you sit in: 坐火车, 坐飞机, 坐出租车. 骑 is for things you sit on with one leg on each side: 骑自行车. For \"on foot\", 走路 is enough.",
+          "To ask, put 怎么 in the place of the vehicle: 你怎么去？ The time still stands before all of this: 我明天坐火车去北京."
+        ],
+        "pattern": "person + 坐 / 骑 + vehicle + 去 + place",
+        "table": {
+          "head": ["How", "Example"],
+          "rows": [["坐", "我 坐 公交车 去 医院。"], ["骑", "我 骑 自行车 去 医院。"], ["走路", "我 走路 去 医院。"], ["怎么", "你 怎么 去 医院？"]]
+        },
+        "examples": [
+          { "text": "我 坐 公交车 去 学校。", "translation": "I go to school by bus." },
+          { "text": "他 骑 自行车 去 公园。", "translation": "He goes to the park by bike." },
+          { "text": "你 怎么 去 上海？", "translation": "How are you getting to Shanghai?" }
+        ],
+        "tip": "First you get on, then you get there. The words follow the same order.",
+        "check": { "q": "How do you say \"I go to Beijing by train\"?", "options": ["我坐火车去北京。", "我火车坐去北京。", "我去北京火车。"], "answer": 0, "why": "First how, 坐火车, then where, 去北京." }
+      },
+      "fill": [
+        { "text": "她 __ 自行车 去 学校。", "translation": "She rides her bike to school.", "options": ["坐", "走路", "骑"], "answer": 2, "why": "You ride a bike with one leg on each side, so it is 骑." },
+        { "text": "你们 __ 去 公园？", "translation": "How are you getting to the park?", "options": ["怎么", "哪儿", "什么"], "answer": 0, "why": "怎么 stands where the vehicle will go, before 去." },
+        { "text": "我们 坐 __ 去 上海。", "translation": "We are going to Shanghai by plane.", "options": ["自行车", "飞机", "走路"], "answer": 1, "why": "坐 needs something you can sit in. 走路 is an action of its own." }
+      ],
+      "build": [
+        { "en": "We are walking to the park.", "tiles": ["我们", "走路", "去", "公园。"] },
+        { "en": "He goes to school by bus.", "tiles": ["他", "坐", "公交车", "去", "学校。"] },
+        {
+          "en": "How are you getting to the hospital tomorrow?",
+          "tiles": ["你", "明天", "怎么", "去", "医院？"],
+          "also": [["明天", "你", "怎么", "去", "医院？"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 去 北京。", "translation": "I'm going to Beijing.", "note": "Person, 去, place." },
+        { "text": "我 坐 火车 去 北京。", "translation": "I'm going to Beijing by train.", "note": "The \"how\" goes in front of 去." },
+        { "text": "我 明天 坐 火车 去 北京。", "translation": "I'm going to Beijing by train tomorrow.", "note": "The time stands even further in front." },
+        { "text": "我 明天 上午 九 点 坐 火车 去 北京。", "translation": "I'm going to Beijing by train at nine tomorrow morning.", "note": "When, how, where: that is the usual order." }
+      ],
+      "mistakes": [
+        { "en": "I go to the park by bike.", "wrong": "我 去 公园 骑 自行车。", "right": "我 骑 自行车 去 公园。", "why": "The first sentence says that you go to the park to ride your bike there. How you travel comes before 去." },
+        { "en": "She takes the subway to school.", "wrong": "她 骑 地铁 去 学校。", "right": "她 坐 地铁 去 学校。", "why": "English can ride a bus or a train. In Chinese 骑 is only for bikes, motorbikes and horses." }
+      ],
+      "dialogue": {
+        "scene": "Xiaomei and David want to have a picnic tomorrow.",
+        "lines": [
+          { "who": "Xiaomei", "text": "我们 明天 怎么 去 公园？", "translation": "How are we getting to the park tomorrow?" },
+          { "who": "David", "text": "坐 出租车 去。", "translation": "By taxi." },
+          { "who": "Xiaomei", "text": "我 不 喜欢 坐 出租车。", "translation": "I don't like taking taxis." },
+          { "who": "David", "text": "骑 自行车 呢？", "translation": "What about cycling?" },
+          { "who": "Xiaomei", "text": "我 没有 自行车。", "translation": "I don't have a bike." },
+          { "who": "David", "text": "好，我们 走路 去！", "translation": "OK, we'll walk!" },
+          { "who": "Xiaomei", "text": "走路？公园 在 哪儿？", "translation": "Walk? Where is the park?" },
+          { "who": "David", "text": "在 你 家 后面！", "translation": "Behind your home!" }
+        ],
+        "check": {
+          "q": "Why is walking a good idea?",
+          "options": ["The park is behind Xiaomei's home", "David doesn't have a bike", "There are no taxis tomorrow"],
+          "answer": 0,
+          "why": "The last line gives it away: 在你家后面. They didn't need a taxi at all."
+        }
+      },
+      "test": [
+        { "q": "Which verb goes with 飞机?", "options": ["骑", "坐", "走路", "打"], "answer": 1, "why": "You sit in a plane, so it is 坐飞机, as with trains, buses and taxis." },
+        { "q": "You go to the supermarket on foot. How do you say it?", "options": ["我去超市在走路。", "我坐走路去超市。", "我走路去超市。"], "answer": 2, "why": "走路 is a verb of its own and needs no 坐. It comes before 去超市." }
+      ],
+      "culture": "China has the longest high-speed rail network in the world, with more than 45,000 kilometres of track. The fastest trains cover the 1,300 kilometres from Beijing to Shanghai in less than four and a half hours."
+    },
+    {
+      "slug": "near-and-far",
+      "title": "Near, far, from, to: 离 and 从",
+      "goal": "Say how far away a place is and how long it takes to get there.",
+      "description": "Say in Chinese if a place is near or far with 离, name a start and an end with 从 and 到, and tell how many minutes it takes, with a dialogue about work.",
+      "intro": "\"Is it far?\" is the question that comes before every trip. For the distance between two places Chinese has a word of its own, 离. For a way with a start and an end you use 从 and 到. The two are easy to mix up, so here they are side by side.",
+      "sentence": {
+        "text": "我 家 离 公司 很 近。",
+        "translation": "My home is close to the office.",
+        "parts": [
+          { "t": "我 家", "means": "my home", "note": "A place that is close to you, so no 的." },
+          { "t": "离", "means": "away from", "note": "It stands between the two places.", "grammar": true },
+          { "t": "公司", "means": "company", "note": "The Chinese word for where you work, often \"the office\" in English." },
+          { "t": "很", "means": "very", "note": "It links to the describing word, as in 猫很大.", "grammar": true },
+          { "t": "近。", "means": "near", "note": "How far it is comes last.", "grammar": true }
+        ]
+      },
+      "words": ["li-389", "jin-373", "cong", "dao", "fenzhong", "gongsi", "chezhan", "jichang"],
+      "grammar": {
+        "title": "离 for distance, 从…到… for the way",
+        "body": [
+          "离 needs two places and a describing word: A 离 B 很近, \"A is near B\", or A 离 B 很远, \"A is far from B\". Don't use 是. For \"not far\", say 不远.",
+          "从 is \"from\" and 到 is \"to\": 从车站到公司. They mark the start and the end, also for time: 从九点到五点, 从星期一到星期五.",
+          "How long it takes is said with 要: 从我家到公司要十分钟, \"it takes ten minutes\". You can add how you go: 走路要十分钟, 坐地铁要二十分钟.",
+          "分钟 is a length of time, 分 is a point on the clock: 八点十分 is ten past eight, 十分钟 is ten minutes long."
+        ],
+        "pattern": "A + 离 + B + 很 + 近 / 远 · 从 + A + 到 + B + 要 + time",
+        "table": {
+          "head": ["What you say", "Example"],
+          "rows": [["near", "车站 离 我 家 很 近。"], ["not far", "车站 离 我 家 不 远。"], ["a question", "车站 离 你 家 远 吗？"], ["from … to …", "从 我 家 到 车站"], ["how long", "从 我 家 到 车站 要 十 分钟。"]]
+        },
+        "examples": [
+          { "text": "机场 离 我 家 很 远。", "translation": "The airport is far from my home." },
+          { "text": "公司 离 车站 不 远。", "translation": "The office isn't far from the station." },
+          { "text": "从 车站 到 公司 要 十 分钟。", "translation": "It takes ten minutes from the station to the office." }
+        ],
+        "tip": "离 measures, 从 travels.",
+        "check": { "q": "How do you say \"The station is near my home\"?", "options": ["车站是近从我家。", "车站离我家很近。", "车站从我家很近。"], "answer": 1, "why": "For distance you need 离 between the two places, and 很近 at the end." }
+      },
+      "fill": [
+        { "text": "超市 __ 我 家 很 远。", "translation": "The supermarket is far from my home.", "options": ["离", "从", "在"], "answer": 0, "why": "How far two places are apart is said with 离." },
+        { "text": "__ 学校 到 车站 要 十五 分钟。", "translation": "It takes 15 minutes from the school to the station.", "options": ["离", "在", "从"], "answer": 2, "why": "从 marks the start and goes together with 到." },
+        { "text": "坐 地铁 要 二十 __ 。", "translation": "It takes twenty minutes by subway.", "options": ["点", "分钟", "号"], "answer": 1, "why": "分钟 is for how long something takes. 点 is for an hour on the clock." }
+      ],
+      "build": [
+        {
+          "en": "Is the airport far from your home?",
+          "tiles": ["机场", "离", "你 家", "远", "吗？"],
+          "also": [["你 家", "离", "机场", "远", "吗？"]]
+        },
+        { "en": "It takes thirty minutes from the station to the airport.", "tiles": ["从", "车站", "到", "机场", "要", "三十", "分钟。"] },
+        {
+          "en": "The company isn't far from the station.",
+          "tiles": ["公司", "离", "车站", "不", "远。"],
+          "also": [["车站", "离", "公司", "不", "远。"]]
+        }
+      ],
+      "grow": [
+        { "text": "公司 很 远。", "translation": "The office is far away.", "note": "Place, 很, describing word." },
+        { "text": "公司 离 我 家 很 远。", "translation": "The office is far from my home.", "note": "离 and the second place go in front of 很远." },
+        { "text": "公司 离 我 家 很 远，坐 地铁 要 五十 分钟。", "translation": "The office is far from my home, it takes fifty minutes by subway.", "note": "First how you go, then 要 and the time." },
+        { "text": "公司 离 我 家 很 远，坐 地铁 要 五十 分钟，坐 公交车 要 九十 分钟！", "translation": "The office is far from my home. It takes fifty minutes by subway and ninety by bus!", "note": "The same pattern again for the bus." }
+      ],
+      "mistakes": [
+        { "en": "My home is near the station.", "wrong": "我 家 是 近 车站。", "right": "我 家 离 车站 很 近。", "why": "English says \"is near\". Chinese needs 离 between the two places, and near or far comes last." },
+        { "en": "It takes ten minutes on foot.", "wrong": "走路 要 十 分。", "right": "走路 要 十 分钟。", "why": "分 is a point on the clock. For how long, you need 分钟." }
+      ],
+      "dialogue": {
+        "scene": "It is Anna's first day at a new company. Manager Chen meets her at the door.",
+        "lines": [
+          { "who": "Manager Chen", "text": "安娜，你好！你 家 离 公司 远 吗？", "translation": "Hello, Anna! Do you live far from the office?" },
+          { "who": "Anna", "text": "不 远，很 近。", "translation": "No, it's very close." },
+          { "who": "Manager Chen", "text": "从 你 家 到 公司 要 多少 分钟？", "translation": "How many minutes does it take from your home to the office?" },
+          { "who": "Anna", "text": "走路 要 五 分钟。", "translation": "Five minutes on foot." },
+          { "who": "Manager Chen", "text": "很 好！我们 八 点 上班。现在 几 点？", "translation": "Very good! We start at eight. What time is it now?" },
+          { "who": "Anna", "text": "现在 八 点 半。对不起！", "translation": "It's half past eight. Sorry!" }
+        ],
+        "check": {
+          "q": "What does the manager want to say?",
+          "options": ["Anna lives too far away", "Anna can go home now", "Anna is late"],
+          "answer": 2,
+          "why": "Work starts at 八点, and it is already 八点半. A five-minute walk is no excuse."
+        }
+      },
+      "test": [
+        {
+          "q": "What does 车站离医院不远 tell you?",
+          "options": ["The station is close to the hospital.", "The hospital has no station.", "The station is inside the hospital."],
+          "answer": 0,
+          "why": "离…不远 means that the two places are not far apart."
+        },
+        {
+          "q": "How do you say \"from Monday to Friday\"?",
+          "options": ["离星期一到星期五", "从星期一到星期五", "到星期一从星期五", "星期一从星期五到"],
+          "answer": 1,
+          "why": "从 marks the start and 到 the end, also for days and hours. 离 is only for the distance between two points."
+        }
+      ],
+      "culture": "An old Chinese measure of distance is the 里, half a kilometre. You find it in a famous line from the philosopher Laozi: a journey of a thousand 里 begins under your feet. Today distances are given in 公里, kilometres."
+    },
+    {
+      "slug": "directions",
+      "title": "Turn left, go straight",
+      "goal": "Ask for the way and understand the directions.",
+      "description": "Ask for directions in Chinese with 怎么走 and understand the answer: go straight, turn left at the traffic light, cross the road. With a story about a visit.",
+      "intro": "Maps on your phone are fine, but sooner or later you will ask a person. The question is short, and the answer is made of only a few pieces: straight ahead, left, right, crossing, traffic light. Learn the pieces and you can follow any directions.",
+      "sentence": {
+        "text": "一直 走，到 路口 往 左 拐。",
+        "translation": "Go straight, and turn left at the crossing.",
+        "parts": [
+          { "t": "一直", "means": "straight", "note": "Word for word \"all along\": keep going without turning." },
+          { "t": "走，", "means": "to walk, to go" },
+          { "t": "到", "means": "when you get to", "note": "It says how far you go." },
+          { "t": "路口", "means": "crossing" },
+          { "t": "往", "means": "towards", "note": "The direction follows it, then the verb.", "grammar": true },
+          { "t": "左", "means": "left", "grammar": true },
+          { "t": "拐。", "means": "to turn" }
+        ]
+      },
+      "words": ["zenme-zou", "yizhi", "wang", "lukou", "zuobian", "youbian", "honglvdeng", "malu", "guo-347"],
+      "grammar": {
+        "title": "往 + direction + verb",
+        "body": [
+          "To ask for the way, name the place first and add 怎么走: 车站怎么走？ A 请问 in front makes it polite. 怎么走 asks which way to go. 怎么去 asks how you travel, by bus or by train.",
+          "往 is \"towards\". After it come the direction and then the verb: 往左拐, \"turn left\", 往右拐, \"turn right\", 往前走, \"go ahead\". English says the verb first.",
+          "Directions come in the order in which you walk. 到 says where something happens: 到红绿灯往右拐, \"at the traffic light, turn right\". And 过马路 is \"cross the road\".",
+          "To say where the place is, use 在: 银行在左边, \"the bank is on the left\"."
+        ],
+        "pattern": "到 + place + 往 + direction + verb",
+        "table": {
+          "head": ["Directions", "Meaning"],
+          "rows": [["一直 走", "go straight"], ["往 前 走", "go ahead"], ["往 左 拐", "turn left"], ["往 右 拐", "turn right"], ["{过|guò} 马路", "cross the road"], ["到 路口", "at the crossing"], ["在 右边", "on the right"]]
+        },
+        "examples": [
+          { "text": "请问，车站 怎么走？", "translation": "Excuse me, how do I get to the station?" },
+          { "text": "到 红绿灯 往 右 拐。", "translation": "Turn right at the traffic light." },
+          { "text": "{过|guò} 马路，银行 在 左边。", "translation": "Cross the road, and the bank is on the left." }
+        ],
+        "tip": "The character 左 has 工 in it, 右 has 口: right is where the mouth is, and most people eat with that hand.",
+        "check": { "q": "How do you say \"Turn right\"?", "options": ["拐往右。", "右往拐。", "往右拐。"], "answer": 2, "why": "往, then the direction, then the verb." }
+      },
+      "fill": [
+        { "text": "请问，公园 __ ？", "translation": "Excuse me, how do I get to the park?", "options": ["哪儿", "怎么走", "什么"], "answer": 1, "why": "怎么走 asks for the way. With 哪儿 you would need 在: 公园在哪儿？" },
+        { "text": "到 红绿灯 __ 右 拐。", "translation": "Turn right at the traffic light.", "options": ["往", "离", "在"], "answer": 0, "why": "往 shows the direction: towards the right." },
+        { "text": "__ 走，超市 在 前面。", "translation": "Go straight, the supermarket is ahead.", "options": ["旁边", "中间", "一直"], "answer": 2, "why": "一直 means that you keep going and don't turn." }
+      ],
+      "build": [
+        { "en": "Turn left at the crossing.", "tiles": ["到", "路口", "往", "左", "拐。"] },
+        { "en": "Cross the road, the hospital is on the right.", "tiles": ["{过|guò}", "马路，", "医院", "在", "右边。"] },
+        { "en": "Excuse me, how do I get to your company?", "tiles": ["请问，", "你们", "公司", "怎么走？"] }
+      ],
+      "grow": [
+        { "text": "往 左 拐。", "translation": "Turn left.", "note": "Direction first, then the verb." },
+        { "text": "到 路口 往 左 拐。", "translation": "Turn left at the crossing.", "note": "Where you do it comes in front." },
+        { "text": "一直 走，到 路口 往 左 拐。", "translation": "Go straight, and turn left at the crossing.", "note": "What you do first is said first." },
+        { "text": "一直 走，到 路口 往 左 拐，银行 在 右边。", "translation": "Go straight, turn left at the crossing, and the bank is on the right.", "note": "The end of the way: what you see and on which side." }
+      ],
+      "mistakes": [
+        { "en": "Turn left.", "wrong": "拐 往 左。", "right": "往 左 拐。", "why": "In English the verb comes first. In Chinese 往 and the direction stand before it." },
+        { "en": "How do I get to the station?", "wrong": "怎么走 车站？", "right": "车站 怎么走？", "why": "Name the place first, then ask about the way." }
+      ],
+      "dialogue": {
+        "scene": "Tom is lost and asks a woman at a bus stop.",
+        "lines": [
+          { "who": "Tom", "text": "您 好！请问，银行 怎么走？", "translation": "Hello! Excuse me, how do I get to the bank?" },
+          { "who": "Woman", "text": "一直 走，到 红绿灯 往 右 拐。", "translation": "Go straight, and turn right at the traffic light." },
+          { "who": "Tom", "text": "远 吗？", "translation": "Is it far?" },
+          { "who": "Woman", "text": "不 远，走路 要 五 分钟。银行 在 超市 旁边。", "translation": "No, it's five minutes on foot. The bank is next to the supermarket." },
+          { "who": "Tom", "text": "好，到 红绿灯 往 左 拐。谢谢 您！", "translation": "OK, turn left at the traffic light. Thank you!" },
+          { "who": "Woman", "text": "不 是 左边，是 右边！", "translation": "Not left, right!" }
+        ],
+        "check": { "q": "What does Tom get wrong?", "options": ["The side", "The traffic light", "The bank"], "answer": 0, "why": "The woman said 往右拐, but Tom repeats 往左拐." }
+      },
+      "story": {
+        "title": "Where is Anna's home?",
+        "lines": [
+          { "text": "今天 星期六，小美 去 安娜 家 玩。", "translation": "It's Saturday, and Xiaomei is going over to Anna's home." },
+          { "text": "“安娜，从 车站 到 你 家 怎么走？”", "translation": "\"Anna, how do I get from the station to your home?\"" },
+          { "text": "“一直 走，到 红绿灯 往 左 拐，我 家 在 公园 旁边。”", "translation": "\"Go straight, turn left at the traffic light. My home is next to the park.\"" },
+          { "text": "小美 一直 走，到 红绿灯 往 左 拐。", "translation": "Xiaomei goes straight and turns left at the traffic light." },
+          { "text": "“安娜，这儿 没有 公园，有 一 个 医院。”", "translation": "\"Anna, there's no park here, there's a hospital.\"" },
+          { "text": "“医院 前面 有 什么？”", "translation": "\"What is in front of the hospital?\"" },
+          { "text": "“有 一 条 马路，马路 旁边 有 一 个 人。”", "translation": "\"There's a road, and next to the road there's a person.\"" },
+          { "text": "“那个 人 漂亮 吗？”", "translation": "\"Is that person pretty?\"" },
+          { "text": "“很 漂亮！安娜，那 是 你！”", "translation": "\"Very pretty! Anna, it's you!\"" }
+        ],
+        "check": {
+          "q": "Where does Xiaomei find Anna?",
+          "options": ["At the station", "In the park", "By the road in front of the hospital"],
+          "answer": 2,
+          "why": "In front of the hospital there is a road, and next to it stands a person: 安娜，那是你！"
+        }
+      },
+      "test": [
+        {
+          "q": "Somebody tells you 往左拐. What do you do?",
+          "options": ["You cross the road.", "You turn left.", "You go straight on.", "You turn right."],
+          "answer": 1,
+          "why": "左 is left and 拐 is to turn. 一直走 would be straight on."
+        },
+        { "q": "You want to know the way to the park. What do you ask?", "options": ["公园怎么走？", "怎么走公园？", "公园走怎么？", "公园离怎么走？"], "answer": 0, "why": "The place comes first, then 怎么走. A 请问 in front makes it polite." }
+      ],
+      "culture": "In Beijing the streets run straight from north to south and from east to west, so people often give directions with a compass: 往北走, \"go north\". Even inside a flat you may hear that something is on the east side."
+    }
+  ]
+}

@@ -2,13 +2,14 @@
 // What a full lesson needs, and why: docs/lesson-standard.md
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { markPinyin, splitPinyin } from "../src/lib/chinese.ts";
 import { decompose, joinLetters } from "../src/lib/hangul.ts";
 import { isKanaText, kanaText, plainText } from "../src/lib/ruby.ts";
 
 const ROMAN = new Set(["ko", "ja", "zh"]);
 const SCRIPT = { ko: /\p{Script=Hangul}/u, ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u, zh: /\p{Script=Han}/u };
 /** How many lessons a language has. Languages with units follow docs/lesson-standard.md. */
-export const LESSON_COUNT = { ko: 100, ja: 100 };
+export const LESSON_COUNT = { ko: 100, ja: 100, zh: 100 };
 const SHORT_COURSE = 10;
 export const UNIT_SIZE = 5;
 
@@ -58,6 +59,33 @@ export function japaneseProblems(text) {
   return out;
 }
 
+const PINYIN_FILE = "content/zh/pinyin.json";
+/** How the words of the Chinese lessons are said. `npm run readings` writes it. */
+const chineseWords = existsSync(PINYIN_FILE) ? json(PINYIN_FILE) : {};
+
+/** What is wrong with a piece of Chinese: a word without its pinyin, words that stick together, or a mark that doesn't fit. */
+export function chineseProblems(text, words = chineseWords) {
+  const out = [];
+  if (!/[\p{Script=Han}{}|]/u.test(text)) return out;
+  for (const [, word, pinyin] of text.matchAll(/\{([^{}|]+)\|([^{}|]+)\}/g)) if (!/^\p{Script=Han}+$/u.test(word) || !splitPinyin(pinyin, [...word].length)) out.push(`{${word}|${pinyin}} must be {汉字|pinyin}`);
+  if (/[{}|]/.test(text.replace(/\{[^{}|]+\|[^{}|]+\}/g, ""))) out.push("a reading must look like {长|zhǎng}");
+  if (/[0-9０-９,?!]/.test(text.replace(/[A-Za-z][^\p{Script=Han}]*/gu, ""))) out.push("numbers are written in characters, and signs are ，。？！");
+  const unread = markPinyin(text, words).replace(/\{[^{}|]+\|[^{}|]+\}/g, "").match(/\p{Script=Han}+/gu);
+  if (unread) out.push(`no pinyin for ${unread.join(" ")}: run npm run readings`);
+  return out;
+}
+
+/** The parts of a syllable as pinyin writes them, for a check against the letters taught so far: xuě is x and üe. */
+export function pinyinLetters(syllable) {
+  const plain = syllable.normalize("NFD").replace(/[\u0300\u0301\u0304\u030c]/g, "").normalize("NFC").toLowerCase();
+  const [, first, rest] = /^(zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw]?)(.*)$/.exec(plain);
+  if (!rest || plain === "r") return ["-r"];
+  if (plain === "er") return ["er"];
+  if (/^(zh|ch|sh|[rzcs])$/.test(first) && rest === "i") return [first, plain];
+  const final = /^[jqxy]$/.test(first) ? rest.replace(/^u/, "ü") : rest;
+  return first ? [first, final] : [final];
+}
+
 const HAN = /\p{Script=Han}/u;
 /** The fields of a lesson that hold Japanese with readings. All others are English texts, and the site adds the readings there. */
 const WITH_READINGS = new Set(["text", "t", "tiles", "also", "wrong", "right", "table"]);
@@ -67,12 +95,16 @@ function strayReadings(value, key = "", inFill = false) {
   if (!value || typeof value !== "object") return [];
   return Object.entries(value).flatMap(([k, v]) => strayReadings(v, Array.isArray(value) ? key : k, inFill || k === "fill"));
 }
-/** Every piece of Japanese in a lesson that says how it is read. */
-export function japaneseTexts(value, key = "", inFill = false) {
-  if (typeof value === "string") return WITH_READINGS.has(key) || (inFill && key === "options") ? [value].filter(isKanaText) : [];
+/** Every piece of a lesson that is written in the language itself. */
+function ownTexts(value, spelled, key = "", inFill = false) {
+  if (typeof value === "string") return WITH_READINGS.has(key) || (inFill && key === "options") ? [value] : [];
   if (!value || typeof value !== "object") return [];
-  return Object.entries(value).flatMap(([k, v]) => japaneseTexts(v, Array.isArray(value) || key === "table" ? key : k, inFill || k === "fill"));
+  return Object.entries(value).flatMap(([k, v]) => (value.spell && !spelled ? [] : ownTexts(v, spelled, Array.isArray(value) || key === "table" ? key : k, inFill || k === "fill")));
 }
+/** Every piece of Japanese in a lesson that says how it is read. */
+export const japaneseTexts = (lesson) => ownTexts(lesson, true).filter(isKanaText);
+/** Every piece of Chinese in a lesson, with its words apart. */
+export const chineseTexts = (lesson) => ownTexts(lesson, false).filter((t) => HAN.test(t));
 
 /** Every kana of a text. ガ and パ follow from カ and ハ once the marks are known from hiragana. */
 const kanaOf = (text) => [...kanaText(text)].filter((c) => /[ぁ-ゖァ-ヺー]/.test(c)).map((c) => (/[ァ-ヺ]/.test(c) ? c.normalize("NFD")[0] : c));
@@ -101,6 +133,7 @@ export function lessonProblems(lang, lessons, cards) {
 
     /** Until the katakana lessons are done, katakana has a reading too. */
     const read = (text, where) => {
+      if (lang === "zh" && full) for (const p of chineseProblems(text)) e(`${where}: ${p}`);
       if (lang !== "ja" || !full) return;
       for (const p of japaneseProblems(text)) e(`${where}: ${p}`);
       const early = !l.letters && [...new Set(kanaOf(text))].filter((c) => /[ァ-ヺ]/.test(c) && !letters.has(c));
@@ -109,10 +142,10 @@ export function lessonProblems(lang, lessons, cards) {
 
     const sentence = (s, where) => {
       if (!s?.text?.trim() || !s.translation?.trim()) return e(`${where}: needs text and translation`);
-      if ((lang === "ko" || (lang === "ja" && full)) && !s.roman) {
+      if ((lang === "ko" || full) && !s.roman) {
         // Worked out by the site.
         if (!SCRIPT[lang].test(s.text)) e(`${where}: text is not in the language's script`);
-        if (lang === "ja") read(s.text, where);
+        if (lang !== "ko") read(s.text, where);
       } else if (ROMAN.has(lang)) {
         if (!s.roman?.trim()) e(`${where}: needs roman`);
         else if (SCRIPT[lang].test(s.roman)) e(`${where}: roman is not in Latin letters`);
@@ -165,8 +198,8 @@ export function lessonProblems(lang, lessons, cards) {
     question(l.dialogue?.check, "dialogue check");
     }
 
-    if (lang === "ja" && full) {
-      for (const text of strayReadings(l)) e(`no readings in English texts: "${text}"`);
+    if ((lang === "ja" || lang === "zh") && full) {
+      for (const text of strayReadings(l.letters && lang === "zh" ? { ...l, sounds: [] } : l)) e(`no readings in English texts: "${text}"`);
       for (const cell of [...(g.table?.head ?? []), ...(g.table?.rows ?? []).flat()]) read(cell, "grammar.table");
     }
 
@@ -176,9 +209,11 @@ export function lessonProblems(lang, lessons, cards) {
       const where = `build ${i + 1}`;
       if (!b.en?.trim()) e(`${where}: needs en`);
       if (!(b.tiles?.length >= 3 && b.tiles.length <= (b.spell ? 9 : 7))) e(`${where}: needs 3 to 7 tiles`);
-      if (lang === "ja" && !b.spell) for (const t of b.tiles ?? []) read(t, where);
+      if (lang !== "ko" && !b.spell) for (const t of b.tiles ?? []) read(t, where);
       if (b.spell && lang === "ko" && !/^[\uac00-\ud7a3]+$/.test(joinLetters(b.tiles ?? []))) e(`${where}: ${joinLetters(b.tiles ?? [])} isn't made of whole blocks`);
-      if (!((lang === "ko" || (lang === "ja" && full)) && !b.roman) && (ROMAN.has(lang) ? b.roman?.length !== b.tiles?.length : b.roman)) e(`${where}: roman must match the tiles`);
+      // A voice can't read pinyin, so the word is there in characters too.
+      if (b.spell && lang === "zh" && !HAN.test(b.tiles.join("")) && !HAN.test(b.say ?? "")) e(`${where}: needs "say", the word in characters`);
+      if (!((lang === "ko" || full) && !b.roman) && (ROMAN.has(lang) ? b.roman?.length !== b.tiles?.length : b.roman)) e(`${where}: roman must match the tiles`);
       for (const a of b.also ?? []) if ([...a].sort().join("|") !== [...b.tiles].sort().join("|")) e(`${where}: "also" uses other tiles`);
     });
     if (l.test?.length !== 2) e("needs 2 test questions");
@@ -188,11 +223,11 @@ export function lessonProblems(lang, lessons, cards) {
     // ── What makes a lesson a full one ──
     if (l.letters) {
       const kanji = l.letters.some((x) => HAN.test(x.char));
-      const mostLetters = lang === "ja" ? 12 : 9;
+      const mostLetters = lang === "ko" ? 9 : 12;
       if (!(l.letters.length >= 2 && l.letters.length <= mostLetters)) e(`has ${l.letters.length} letters, needs 2 to ${mostLetters}`);
       for (const x of l.letters) if (!x.char || !x.sound?.trim() || !x.hint?.trim()) e(`letter ${x.char}: needs char, sound and hint`);
       // One kanji has several readings, so there is no single sound to tap.
-      if (kanji ? l.sounds : !(l.sounds?.length >= 8 && l.sounds.length <= 16)) e(kanji ? "a kanji lesson has no sounds" : "needs 8 to 16 sounds");
+      if (kanji && lang === "ja" ? l.sounds : !(l.sounds?.length >= 8 && l.sounds.length <= 16)) e(kanji ? "a kanji lesson has no sounds" : "needs 8 to 16 sounds");
       if (new Set(l.sounds).size !== (l.sounds?.length ?? 0)) e("a sound is there twice");
       if (!l.build?.every((b) => b.spell)) e("a lesson about letters builds words from letters (spell)");
       if (lang === "ja" && !kanji) {
@@ -201,6 +236,17 @@ export function lessonProblems(lang, lessons, cards) {
         for (const text of read) {
           const unknown = [...new Set(kanaOf(text))].filter((x) => !letters.has(x));
           if (unknown.length) e(`"${text}" uses ${unknown.join(" ")}, not taught yet`);
+        }
+      }
+      if (lang === "zh" && !kanji) {
+        // mā teaches m and a, all others are initials and finals.
+        for (const x of l.letters) for (const c of /[\u0300\u0301\u0304\u030c]/.test(x.char.normalize("NFD")) ? pinyinLetters(x.char) : [x.char]) letters.add(c);
+        const said = [...(l.words ?? []).map((k) => [byKey.get(k)?.term, byKey.get(k)?.romanization]), ...(l.sounds ?? []).map((s) => /^\{(.+)\|(.+)\}$/.exec(s)?.slice(1) ?? [s, ""]), ...(l.build ?? []).map((b) => [b.say, b.tiles.join("")])];
+        for (const [term, pinyin] of said) {
+          const cut = splitPinyin(pinyin ?? "", [...(term ?? "")].filter((c) => HAN.test(c)).length);
+          if (!cut) e(`"${pinyin}" isn't the pinyin of ${term}`);
+          const unknown = [...new Set((cut ?? []).flatMap(pinyinLetters))].filter((x) => !letters.has(x));
+          if (unknown.length) e(`"${pinyin}" uses ${unknown.join(" ")}, not taught yet`);
         }
       }
       if (lang === "ko") {

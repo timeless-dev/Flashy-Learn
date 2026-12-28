@@ -42,3 +42,42 @@ export function splitPinyin(pinyin: string, count: number): string[] | null {
 }
 
 export const isHan = (ch: string) => /[\u3400-\u4dbf\u4e00-\u9fff]/.test(ch);
+
+const WORD = /\{([^{}|]+)\|([^{}|]+)\}|[\u3400-\u4dbf\u4e00-\u9fff]+/g;
+/** 一 before these is a number in a row (一月, January), so it keeps its own tone. */
+const COUNTED = /^(?:月|号|日|楼|班|路|年级)/;
+
+/** Things something can be on. After them 上 is light (桌子上 zhuōzi shang); elsewhere it is a verb or "last" (上课, 上个月). */
+const SURFACE = /(?:世界|桌子|椅子|箱子|盒子|本子|架子|柜子|墙|沙发|车|床|门|脸|嘴|网站|纸|冰箱|黑板|飞机|地铁|路|街|身|手|地|山|书|手机|地图|蛋糕|船|树|菜单|日历|衣服|头)$/;
+
+/**
+ * Puts the pinyin of every word of a lesson text in braces: 我 不 是 学生 → {我|wǒ} {不|bú} {是|shì} {学生|xuésheng}.
+ * A word that has it already keeps it. 不 and 一 change their tone with the word after them, 里 and 上 lose it after a noun, 个 after a number.
+ */
+export function markPinyin(text: string, words: Record<string, string>): string {
+  const found = [...text.matchAll(WORD)].map((m) => ({ at: m.index, end: m.index + m[0].length, word: m[1] ?? m[0], pinyin: m[2] ?? words[m[0]], given: !!m[2] }));
+  const near = (a: number, b: number) => found[a] && found[b] && !text.slice(found[a].end, found[b].at).trim();
+  let out = "";
+  let at = 0;
+  found.forEach((w, i) => {
+    const next = near(i, i + 1) ? found[i + 1] : undefined;
+    const before = near(i - 1, i) ? found[i - 1] : undefined;
+    let { pinyin } = w;
+    if (!w.given && (w.word === "不" || w.word === "一")) {
+      const first = next?.pinyin && (splitPinyin(next.pinyin, [...next.word].length)?.[0] ?? next.pinyin);
+      const falls = next?.word === "个" || (!!first && toneOf(first) === 4);
+      if (before && next && before.word === next.word) pinyin = w.word === "不" ? "bu" : "yi";
+      else if (w.word === "不") pinyin = falls ? "bú" : "bù";
+      else pinyin = !next || COUNTED.test(next.word) || before?.word === "第" ? "yī" : falls ? "yí" : "yì";
+    }
+    if (!w.given && before && w.word === "个") pinyin = "ge";
+    // "In" and "on" after a noun are light: 房间里 fángjiān li.
+    if (!w.given && before && (w.word === "里" || (w.word === "上" && SURFACE.test(before.word) && !/^(?:课|个|次|车|去)/.test(next?.word ?? "")))) pinyin = pinyin?.replace("ǐ", "i").replace("à", "a");
+    out += text.slice(at, w.at) + (pinyin ? `{${w.word}|${pinyin}}` : w.word);
+    at = w.end;
+  });
+  return out + text.slice(at);
+}
+
+/** The same for the tiles of one sentence: what comes after 不 can be on the next tile. */
+export const markTiles = (tiles: string[], words: Record<string, string>): string[] => markPinyin(tiles.join("\n"), words).split("\n");

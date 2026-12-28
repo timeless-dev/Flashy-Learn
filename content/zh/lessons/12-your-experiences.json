@@ -1,0 +1,489 @@
+{
+  "slug": "your-experiences",
+  "title": "Your experiences",
+  "goal": "Talk about what you're doing, have done and how well.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "right-now",
+      "title": "I'm cooking right now: 正在",
+      "goal": "Say what you or somebody else is doing at this moment.",
+      "description": "Say what is happening right now in Chinese with 在, 正在 and 呢. Learn where they stand, how to say not right now, and practise with a phone call.",
+      "intro": "The phone rings, and the first question is: \"What are you doing?\" For an action that is going on right now, Chinese puts 在 or 正在 in front of the verb. The verb itself stays as it is.",
+      "sentence": {
+        "text": "妈妈 正在 打电话 呢。",
+        "translation": "Mum is on the phone right now.",
+        "parts": [
+          { "t": "妈妈", "means": "Mum" },
+          { "t": "正在", "means": "in the middle of", "note": "It stands before the verb and does the job of \"is …ing\".", "grammar": true },
+          { "t": "打电话", "means": "to make a phone call" },
+          { "t": "呢。", "means": "it's going on", "note": "It makes the sentence sound lively. You can leave it out.", "grammar": true }
+        ]
+      },
+      "words": ["zhengzai", "da-dianhua", "liaotianr", "kaihui", "xi-yifu", "shangwang", "bangongshi", "kongtiao"],
+      "grammar": {
+        "title": "在 or 正在 before the verb",
+        "body": [
+          "Put 在 before the verb and the action is going on: 我在做饭, \"I'm cooking\". 正在 is a little stronger, \"right in the middle of it\". In everyday talk you hear 在 more often.",
+          "呢 at the end goes well with both: 她在开会呢. You don't need 是 for \"am\" or \"is\", and nothing is added to the verb.",
+          "For \"not right now\" say 没在: 我没在睡觉, \"I'm not sleeping\".",
+          "With a place, one 在 does both jobs: 他在办公室开会 can mean \"he's having a meeting in the office\" right now. 他正在办公室开会 makes that quite clear."
+        ],
+        "pattern": "正在 / 在 + verb (+ 呢)",
+        "table": {
+          "head": ["Pattern", "Example", "Meaning"],
+          "rows": [
+            ["在 + verb", "我 在 做饭。", "I'm cooking."],
+            ["正在 + verb", "我 正在 做饭。", "I'm in the middle of cooking."],
+            ["在 + verb + 呢", "我 在 做饭 呢。", "I'm cooking at the moment."],
+            ["没 在 + verb", "我 没 在 做饭。", "I'm not cooking."],
+            ["question", "你 在 做饭 吗？", "Are you cooking?"]
+          ]
+        },
+        "examples": [
+          { "text": "你 在 做 什么 呢？", "translation": "What are you doing?" },
+          { "text": "陈 经理 正在 办公室 开会。", "translation": "Manager Chen is having a meeting in the office." },
+          { "text": "我 没 在 睡觉，我 在 听 音乐。", "translation": "I'm not sleeping, I'm listening to music." }
+        ],
+        "tip": "在 tells you where somebody is. Before a verb, they are \"in\" the action.",
+        "check": { "q": "How do you say \"I'm watching a film\"?", "options": ["我是看电影。", "我看在电影。", "我在看电影。"], "answer": 2, "why": "在 stands directly before the verb. 是 can't be used for \"am …ing\"." }
+      },
+      "fill": [
+        { "text": "他 __ 洗衣服 呢。", "translation": "He's doing the laundry.", "options": ["在", "是", "的"], "answer": 0, "why": "An action that is going on needs 在 before the verb, not 是." },
+        { "text": "我 __ 在 上网，我 在 写 作业。", "translation": "I'm not online, I'm doing my homework.", "options": ["别", "没", "太"], "answer": 1, "why": "\"Not …ing right now\" is 没在." },
+        { "text": "小雨 正在 聊天儿 __ 。", "translation": "Xiaoyu is chatting right now.", "options": ["了", "的", "呢"], "answer": 2, "why": "呢 goes with 正在. 了 would say that something has happened or changed." }
+      ],
+      "build": [
+        { "en": "What are you doing?", "tiles": ["你", "在", "做", "什么", "呢？"] },
+        { "en": "Dad is on the phone in the office right now.", "tiles": ["爸爸", "正在", "办公室", "打电话。"] },
+        { "en": "They aren't having a meeting, they're chatting.", "tiles": ["他们", "没 在", "开会，", "在", "聊天儿。"] }
+      ],
+      "grow": [
+        { "text": "他们 在 聊天儿。", "translation": "They're chatting.", "note": "在 before the verb is enough." },
+        { "text": "他们 正在 聊天儿 呢。", "translation": "They're chatting right now.", "note": "正 and 呢 say that it's happening at this moment." },
+        { "text": "他们 正在 办公室 聊天儿 呢。", "translation": "They're chatting in the office right now.", "note": "The place goes between 正在 and the verb. No second 在." },
+        { "text": "陈 经理 来 的 时候，他们 正在 办公室 聊天儿 呢。", "translation": "When Manager Chen came, they were chatting in the office.", "note": "正在 works for the past too. The time tells you when." }
+      ],
+      "mistakes": [
+        { "en": "I'm eating.", "wrong": "我 是 吃 饭。", "right": "我 在 吃 饭。", "why": "English uses \"am\" for actions that are going on. Chinese uses 在, never 是." },
+        { "en": "Tom is reading at home.", "wrong": "汤姆 在 在 家 看 书。", "right": "汤姆 在 家 看 书。", "why": "在 for the place and 在 for the action melt into one." }
+      ],
+      "dialogue": {
+        "scene": "It is Sunday afternoon and very hot. Li Ming calls Xiaomei.",
+        "lines": [
+          { "who": "Li Ming", "text": "小美，你 在 做 什么 呢？", "translation": "Xiaomei, what are you doing?" },
+          { "who": "Xiaomei", "text": "我 在 洗衣服 呢。你 在 家 吗？", "translation": "I'm doing the laundry. Are you at home?" },
+          { "who": "Li Ming", "text": "不 在，我 在 办公室。", "translation": "No, I'm at the office." },
+          { "who": "Xiaomei", "text": "今天 是 星期天！你 在 开会 吗？", "translation": "It's Sunday! Are you in a meeting?" },
+          { "who": "Li Ming", "text": "没 在 开会，我 在 上网 呢。", "translation": "No, I'm surfing the internet." },
+          { "who": "Xiaomei", "text": "那 你 为什么 在 办公室？", "translation": "Then why are you at the office?" },
+          { "who": "Li Ming", "text": "太 热 了，我 家 没有 空调！", "translation": "It's too hot, and I've got no air conditioning at home!" }
+        ],
+        "check": {
+          "q": "Why is Li Ming at the office on a Sunday?",
+          "options": ["There is an important meeting.", "It is cooler there.", "The internet at home doesn't work."],
+          "answer": 1,
+          "why": "我家没有空调: there is no air conditioning at home. A meeting isn't going on: 没在开会."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend calls while you are having dinner. What do you say?",
+          "options": ["我是吃饭呢。", "我在吃饭呢。", "我没在吃饭。", "我吃饭在呢。"],
+          "answer": 1,
+          "why": "在 before the verb and 呢 at the end: the action is going on right now."
+        },
+        {
+          "q": "What does 他没在开会 mean?",
+          "options": ["He isn't in a meeting right now.", "He never has meetings.", "He doesn't want a meeting."],
+          "answer": 0,
+          "why": "没在 only speaks about this moment. It says nothing about habits or wishes."
+        }
+      ],
+      "culture": "Chinese summers can be very hot, and 空调 is everywhere. To save power, there has been a rule since 2007 that public buildings should not cool their rooms below 26 degrees in summer."
+    },
+    {
+      "slug": "have-you-ever",
+      "title": "Have you ever? 过",
+      "goal": "Talk about things you have done or never done in your life.",
+      "description": "Say have you ever and I've never in Chinese with 过. Learn the difference between 过 and 了, and talk about hot pot, travel and spicy food with audio.",
+      "intro": "Have you ever eaten hot pot? Have you ever been on a boat? For experiences like these you need only one small word after the verb: 过. When it happened doesn't matter, only that it has happened at least once.",
+      "sentence": {
+        "text": "你 吃 过 火锅 吗？",
+        "translation": "Have you ever eaten hot pot?",
+        "parts": [
+          { "t": "你", "means": "you" },
+          { "t": "吃", "means": "eat" },
+          { "t": "过", "means": "have ever done", "note": "It sticks to the verb. An extra word for \"ever\" isn't needed.", "grammar": true },
+          { "t": "火锅", "means": "hot pot" },
+          { "t": "吗？", "means": "makes it a question" }
+        ]
+      },
+      "words": ["guo-351", "chuguo", "huoguo", "la", "chuan-567", "pa-789", "kuaizi", "pijiu"],
+      "grammar": {
+        "title": "Verb + 过: it has happened before",
+        "body": [
+          "过 after a verb says that you have this experience: 我去过上海, \"I've been to Shanghai\". The thing or place comes after 过.",
+          "For \"never\", put 没 before the verb and keep 过: 我没去过上海, \"I've never been to Shanghai\". That is different from 了, which disappears after 没.",
+          "过 or 了? 他去了北京 tells you what he did: he went to Beijing, and may still be there. 他去过北京 tells you about his life: he has been there and is back.",
+          "出国 is made of a verb and a noun, so 过 goes in the middle: 出过国, \"to have been abroad\"."
+        ],
+        "pattern": "verb + 过 (+ object) · 没 + verb + 过 (+ object)",
+        "table": {
+          "head": ["Use", "Example", "Meaning"],
+          "rows": [
+            ["yes", "我 坐 过 船。", "I've been on a boat before."],
+            ["no", "我 没 坐 过 船。", "I've never been on a boat."],
+            ["question", "你 坐 过 船 吗？", "Have you ever been on a boat?"],
+            ["question", "你 坐 过 船 没有？", "Have you ever been on a boat?"]
+          ]
+        },
+        "examples": [
+          { "text": "我 去 过 上海，没 去 过 西安。", "translation": "I've been to Shanghai, but never to Xi'an." },
+          { "text": "你 出 过 国 吗？", "translation": "Have you ever been abroad?" },
+          { "text": "安娜 喝 过 中国 啤酒。", "translation": "Anna has tried Chinese beer." }
+        ],
+        "tip": "过 also means \"to cross\". You have crossed this experience and stand on the other side of it.",
+        "check": { "q": "How do you say \"I've never eaten hot pot\"?", "options": ["我不吃过火锅。", "我没吃过火锅。", "我没吃火锅过。"], "answer": 1, "why": "With 过 the \"not\" is always 没, and 过 stays right behind the verb." }
+      },
+      "fill": [
+        { "text": "你 爬 __ 长城 吗？", "translation": "Have you ever climbed the Great Wall?", "options": ["在", "的", "过"], "answer": 2, "why": "\"Have you ever\" is 过, right after the verb." },
+        { "text": "我 __ 喝 过 啤酒。", "translation": "I've never drunk beer.", "options": ["没", "不", "别"], "answer": 0, "why": "Before a verb with 过 only 没 is right." },
+        { "text": "安娜 没 __ 飞机。", "translation": "Anna has never been on a plane.", "options": ["过 坐", "坐 过", "坐 了"], "answer": 1, "why": "过 follows the verb. 了 can't stay after 没, but 过 does." }
+      ],
+      "build": [
+        { "en": "Have you ever eaten really spicy hot pot?", "tiles": ["你", "吃 过", "很 辣 的", "火锅", "吗？"] },
+        { "en": "I've never been on a boat.", "tiles": ["我", "没", "坐 过", "船。"] },
+        { "en": "Li Ming has never been abroad.", "tiles": ["李明", "没", "出 过", "国。"] }
+      ],
+      "grow": [
+        { "text": "我 吃 过 火锅。", "translation": "I've eaten hot pot before.", "note": "过 sticks to the verb." },
+        { "text": "我 没 吃 过 火锅。", "translation": "I've never eaten hot pot.", "note": "没 goes before the verb, and 过 stays." },
+        { "text": "我 没 吃 过 这么 辣 的 火锅。", "translation": "I've never eaten such a spicy hot pot.", "note": "The description goes before the noun, with 的." },
+        { "text": "我 以前 没 吃 过 这么 辣 的 火锅。", "translation": "I've never eaten such a spicy hot pot before.", "note": "以前 stands after 我 and before 没." }
+      ],
+      "mistakes": [
+        { "en": "I've never been to China.", "wrong": "我 不 去 过 中国。", "right": "我 没 去 过 中国。", "why": "过 is about what has happened, so \"not\" is 没." },
+        { "en": "I've been to Shanghai.", "wrong": "我 去 上海 过。", "right": "我 去 过 上海。", "why": "过 belongs to the verb and can't be separated from it by the place." }
+      ],
+      "dialogue": {
+        "scene": "Xiaoyu has taken David to a hot pot restaurant.",
+        "lines": [
+          { "who": "Xiaoyu", "text": "大卫，你 吃 过 火锅 吗？", "translation": "David, have you ever eaten hot pot?" },
+          { "who": "David", "text": "没 吃 过。辣 不 辣？", "translation": "No, never. Is it spicy?" },
+          { "who": "Xiaoyu", "text": "有点儿 辣。你 会 用 筷子 吗？", "translation": "A bit. Can you use chopsticks?" },
+          { "who": "David", "text": "会，我 在 英国 也 吃 过 中国 菜。", "translation": "Yes, I've eaten Chinese food in Britain too." },
+          { "who": "Xiaoyu", "text": "好，你 尝尝 这个。", "translation": "Great, try this." },
+          { "who": "David", "text": "太 辣 了！我 没 吃 过 这么 辣 的 东西！", "translation": "That's so spicy! I've never eaten anything this spicy!" },
+          { "who": "Xiaoyu", "text": "你 要 水 还是 啤酒？", "translation": "Do you want water or beer?" },
+          { "who": "David", "text": "都 要！", "translation": "Both!" }
+        ],
+        "check": { "q": "What has David done before?", "options": ["Eaten hot pot", "Been to this restaurant", "Eaten Chinese food"], "answer": 2, "why": "David says 我在英国也吃过中国菜. About hot pot the answer was 没吃过." }
+      },
+      "test": [
+        {
+          "q": "Tom spent a holiday in China years ago and lives in London now. What fits?",
+          "options": ["汤姆去中国过。", "汤姆去过中国。", "汤姆没去过中国。", "汤姆在去中国。"],
+          "answer": 1,
+          "why": "It is an experience in Tom's life, so 过, and it stands right after the verb."
+        },
+        { "q": "Somebody asks 你坐过船吗？ You never have. What do you answer?", "options": ["没坐过。", "不坐过。", "没坐船过。"], "answer": 0, "why": "A short \"no\" is 没 + verb + 过. 不 doesn't go with 过." }
+      ],
+      "culture": "\"If you haven't been to the Great Wall, you're no hero\": 不到长城非好汉 is a line from a poem that Mao Zedong wrote in 1935. Today you find it on T-shirts and certificates at the Wall, and visitors love to quote it."
+    },
+    {
+      "slug": "already-or-soon",
+      "title": "Already, not yet, any minute now",
+      "goal": "Say what has already happened, what hasn't yet and what is about to.",
+      "description": "Say already, not yet and about to in Chinese with 已经…了, 还没 and 快要…了. Learn it with planes, trains and luggage, then practise with audio.",
+      "intro": "At an airport everything is about time. Has it already left? Not yet? Any minute now? Chinese has a clear pattern for each of these three moments, and two of them end in 了.",
+      "sentence": {
+        "text": "飞机 快要 起飞 了。",
+        "translation": "The plane is about to take off.",
+        "parts": [
+          { "t": "飞机", "means": "the plane" },
+          { "t": "快要", "means": "about to", "note": "快 is \"fast\", 要 is \"going to\". Together: any minute now.", "grammar": true },
+          { "t": "起飞", "means": "to take off" },
+          { "t": "了。", "means": "shows a change", "note": "The change is nearly here. 快要 and 了 work as a pair.", "grammar": true }
+        ]
+      },
+      "words": ["yijing", "kuaiyao", "kaishi", "qifei", "jieshu", "chufa", "xingli", "wandian"],
+      "grammar": {
+        "title": "已经…了, 还没… and 快要…了",
+        "body": [
+          "已经 is \"already\". It stands before the verb, and 了 closes the sentence: 电影已经开始了, \"the film has already started\".",
+          "还没 is \"not yet\": 电影还没开始. There is no 了, because nothing has changed so far.",
+          "快要…了 says that something is about to happen. You can shorten it to 快…了: 快下雨了. It also works with times and ages: 快八点了, \"it's almost eight\".",
+          "If you give an exact time, use 就要…了 and not 快要: 飞机十点就要起飞了."
+        ],
+        "pattern": "已经 … 了 · 还没 … · 快要 / 就要 … 了",
+        "table": {
+          "head": ["Moment", "Example", "Meaning"],
+          "rows": [
+            ["not yet", "电影 还 没 开始。", "The film hasn't started yet."],
+            ["any minute now", "电影 快要 开始 了。", "The film is about to start."],
+            ["soon, at a set time", "电影 八 点 就要 开始 了。", "The film is starting soon, at eight."],
+            ["already", "电影 已经 开始 了。", "The film has already started."]
+          ]
+        },
+        "examples": [
+          { "text": "考试 已经 结束 了。", "translation": "The exam is already over." },
+          { "text": "快 十二 点 了，睡觉 吧。", "translation": "It's almost twelve, go to sleep." },
+          { "text": "我 的 行李 还 没 来。", "translation": "My luggage hasn't come yet." }
+        ],
+        "tip": "还没 is an open door, so 了 stays out. 已经 and 快要 both need 了.",
+        "check": { "q": "How do you say \"The exam isn't over yet\"?", "options": ["考试还没结束了。", "考试没已经结束。", "考试还没结束。"], "answer": 2, "why": "\"Not yet\" is 还没 before the verb, and there is no 了." }
+      },
+      "fill": [
+        { "text": "火车 快要 出发 __ 。", "translation": "The train is about to leave.", "options": ["了", "过", "的"], "answer": 0, "why": "快要 and 了 belong together: 快要…了." },
+        { "text": "我们 __ 没 出发。", "translation": "We haven't left yet.", "options": ["已经", "还", "快要"], "answer": 1, "why": "\"Not yet\" is 还没. 已经 means \"already\"." },
+        { "text": "飞机 十 点 __ 起飞 了。", "translation": "The plane is taking off soon, at ten.", "options": ["快要", "还 没", "就要"], "answer": 2, "why": "With an exact time like 十点 only 就要…了 is right." }
+      ],
+      "build": [
+        { "en": "The film has already started.", "tiles": ["电影", "已经", "开始", "了。"] },
+        { "en": "My birthday is coming up soon.", "tiles": ["我 的 生日", "快要", "到", "了。"] },
+        { "en": "The train is delayed, it hasn't come yet.", "tiles": ["火车", "晚点 了，", "还", "没", "来。"] }
+      ],
+      "grow": [
+        { "text": "飞机 起飞 了。", "translation": "The plane has taken off.", "note": "了 alone: it has happened." },
+        { "text": "飞机 快要 起飞 了。", "translation": "The plane is about to take off.", "note": "快要 before the verb moves it a few minutes ahead." },
+        { "text": "飞机 十 点 就要 起飞 了。", "translation": "The plane is taking off soon, at ten.", "note": "With an exact time 快要 turns into 就要." },
+        { "text": "去 上海 的 飞机 十 点 就要 起飞 了。", "translation": "The plane to Shanghai is taking off soon, at ten.", "note": "去上海 describes the plane, so it goes in front with 的." }
+      ],
+      "mistakes": [
+        { "en": "I haven't eaten yet.", "wrong": "我 还 没 吃 饭 了。", "right": "我 还 没 吃 饭。", "why": "了 says that something has changed. With 还没 everything is still as it was." },
+        { "en": "Tom is already here.", "wrong": "已经 汤姆 来 了。", "right": "汤姆 已经 来 了。", "why": "已经 can't open the sentence here. First who, then 已经, then the verb." }
+      ],
+      "dialogue": {
+        "scene": "Anna is waiting for Tom at the airport and calls.",
+        "lines": [
+          { "who": "Anna", "text": "汤姆，你 在 哪儿？飞机 快要 起飞 了！", "translation": "Tom, where are you? The plane is about to take off!" },
+          { "who": "Tom", "text": "我 已经 出发 了，在 出租车 上 呢。", "translation": "I've already left, I'm in a taxi." },
+          { "who": "Anna", "text": "你 还 没 到 机场 吗？", "translation": "You're not at the airport yet?" },
+          { "who": "Tom", "text": "还 没 呢，还 要 十 分钟。", "translation": "Not yet, it'll take ten more minutes." },
+          { "who": "Anna", "text": "等 一下，飞机 晚点 了，十二 点 起飞。", "translation": "Hold on, the plane is delayed. It leaves at twelve." },
+          { "who": "Tom", "text": "太 好 了！不用 着急 了。", "translation": "Great! No need to rush any more." },
+          { "who": "Anna", "text": "你 的 行李 和 机票 呢？", "translation": "And your luggage and your ticket?" },
+          { "who": "Tom", "text": "行李 在 车 上，机票… 还 在 家 里！", "translation": "The luggage is in the car, and the ticket… is still at home!" }
+        ],
+        "check": { "q": "Why does Tom say 不用着急了？", "options": ["Tom is at the airport already.", "The plane leaves later.", "Anna has the ticket."], "answer": 1, "why": "Anna says 飞机晚点了: the plane is delayed until twelve." }
+      },
+      "test": [
+        {
+          "q": "Your train leaves in two minutes and your friend is still buying coffee. What do you shout?",
+          "options": ["火车还没出发了！", "火车已经出发！", "火车快要出发了！", "火车快要出发！"],
+          "answer": 2,
+          "why": "快要…了 is \"about to\". Without 了 the pattern isn't complete."
+        },
+        { "q": "Somebody asks if you have eaten. You haven't. What do you say?", "options": ["我还没吃呢。", "我已经吃了。", "我还没吃了。"], "answer": 0, "why": "还没 is \"not yet\". It takes 呢 at the end if you like, but never 了." }
+      ],
+      "culture": "Chinese high-speed trains are known for leaving on time. The gates at the station close a few minutes before departure, so somebody who arrives at the very last second stays behind. Planes are 晚点 much more often."
+    },
+    {
+      "slug": "how-well",
+      "title": "How well do you do it? 得",
+      "goal": "Say how somebody does something: well, fast, clearly.",
+      "description": "Say you speak well or they run fast in Chinese with 得. Learn why the verb may come twice, where 不 goes, and how to give and take a compliment.",
+      "intro": "She speaks clearly. He runs fast. You slept badly. To say how well something is done, English puts a word behind the verb. Chinese does so too, but it needs a little link in between: 得.",
+      "sentence": {
+        "text": "她 说 汉语 说 得 很 清楚。",
+        "translation": "She speaks Chinese very clearly.",
+        "parts": [
+          { "t": "她", "means": "she" },
+          { "t": "说 汉语", "means": "speaks Chinese", "note": "First what she does." },
+          { "t": "说", "means": "speaks", "note": "The verb comes a second time, because 得 needs a verb right before it.", "grammar": true },
+          { "t": "得", "means": "links the verb to how it's done", "grammar": true },
+          { "t": "很 清楚。", "means": "very clearly", "note": "The judgement comes last." }
+        ]
+      },
+      "words": ["de-333", "qingchu", "renzhen", "haoting", "hanzi", "biaoyan", "xiao-463", "yundong"],
+      "grammar": {
+        "title": "Verb + 得 + how",
+        "body": [
+          "得 stands right behind the verb, and after it comes your judgement: 他跑得很快, \"he runs fast\". 很 is there as usual, and it isn't very strong.",
+          "If the verb has an object, say the verb twice: 她写汉字写得很漂亮. Or save yourself the first one: 她汉字写得很漂亮. You will hear both.",
+          "不 goes after 得, not before the verb: 他跑得不快, \"he doesn't run fast\". You judge how he runs, and he does run.",
+          "To ask, use 得怎么样 or 吗: 我唱得怎么样？, \"how do I sing?\""
+        ],
+        "pattern": "verb + 得 + 很 / 不 + adjective",
+        "table": {
+          "head": ["Use", "Example", "Meaning"],
+          "rows": [
+            ["plain", "他 跑 得 很 快。", "He runs fast."],
+            ["not", "他 跑 得 不 快。", "He doesn't run fast."],
+            ["question", "他 跑 得 快 吗？", "Does he run fast?"],
+            ["with an object", "她 写 汉字 写 得 很 漂亮。", "She writes beautiful characters."],
+            ["the short way", "她 汉字 写 得 很 漂亮。", "She writes beautiful characters."]
+          ]
+        },
+        "examples": [
+          { "text": "你 昨天 睡 得 好 吗？", "translation": "Did you sleep well last night?" },
+          { "text": "他 喜欢 运动，跑 得 很 快。", "translation": "He likes sport and runs fast." },
+          { "text": "李 老师 开车 开 得 不 快。", "translation": "Teacher Li doesn't drive fast." }
+        ],
+        "tip": "得 is a hook. The verb hangs in front of it and your judgement behind it.",
+        "check": { "q": "How do you say \"Anna runs fast\"?", "options": ["安娜跑得很快。", "安娜很快跑。", "安娜跑很快得。"], "answer": 0, "why": "得 follows the verb, and how it's done comes after it." }
+      },
+      "fill": [
+        { "text": "你 唱 __ 很 好听。", "translation": "You sing beautifully.", "options": ["的", "了", "得"], "answer": 2, "why": "Between a verb and how it's done stands 得. 的 links words to a noun." },
+        { "text": "他 写 汉字 __ 很 慢。", "translation": "He writes characters slowly.", "options": ["得", "写 得", "写 的"], "answer": 1, "why": "得 needs a verb right before it. 汉字 is a noun, so 写 comes a second time." },
+        { "text": "我 昨天 睡 得 __ 。", "translation": "I didn't sleep well last night.", "options": ["不 好", "没 好", "别 好"], "answer": 0, "why": "After 得 you judge how it was, and \"not good\" is 不好." }
+      ],
+      "build": [
+        { "en": "You speak very clearly.", "tiles": ["你", "说", "得", "很", "清楚。"] },
+        {
+          "en": "They performed really well today.",
+          "tiles": ["他们", "今天", "表演", "得", "很", "好。"],
+          "also": [["今天", "他们", "表演", "得", "很", "好。"]]
+        },
+        { "en": "Anna drives slowly.", "tiles": ["安娜", "开车", "开", "得", "很", "慢。"] }
+      ],
+      "grow": [
+        { "text": "她 学 得 很 认真。", "translation": "She studies hard.", "note": "Verb, 得, and how she does it." },
+        { "text": "她 汉语 学 得 很 认真。", "translation": "She studies Chinese hard.", "note": "The short way: what she studies stands before the verb." },
+        { "text": "她 学 汉语 学 得 很 认真。", "translation": "She studies Chinese hard.", "note": "The full way: the verb comes twice." },
+        { "text": "她 学 汉语 学 得 很 认真，说 得 也 很 清楚。", "translation": "She studies Chinese hard, and she speaks clearly too.", "note": "A second verb with its own 得. 也 goes before 很." }
+      ],
+      "mistakes": [
+        { "en": "He runs fast.", "wrong": "他 跑 很 快。", "right": "他 跑 得 很 快。", "why": "A verb and how it's done can't stand side by side. 得 has to link them." },
+        { "en": "I don't speak Chinese well.", "wrong": "我 说 汉语 得 不 好。", "right": "我 说 汉语 说 得 不 好。", "why": "得 can't follow a noun like 汉语. Say the verb again, or drop the first one: 我汉语说得不好." }
+      ],
+      "dialogue": {
+        "scene": "The school show is over. Wang Fang finds Xiaoyu behind the stage.",
+        "lines": [
+          { "who": "Wang Fang", "text": "小雨，你们 表演 得 很 好！", "translation": "Xiaoyu, you all performed really well!" },
+          { "who": "Xiaoyu", "text": "谢谢！我 唱 得 怎么样？", "translation": "Thanks! How was my singing?" },
+          { "who": "Wang Fang", "text": "唱 得 很 好听，跳 得 也 很 漂亮。", "translation": "You sang beautifully, and you danced beautifully too." },
+          { "who": "Xiaoyu", "text": "那 大家 为什么 笑 呢？", "translation": "Then why did everybody laugh?" },
+          { "who": "Wang Fang", "text": "你 看 你 的 鞋，一 {只|zhī} 是 红 的，一 {只|zhī} 是 白 的！", "translation": "Look at your shoes. One is red and one is white!" },
+          { "who": "Xiaoyu", "text": "我 早上 穿 鞋 穿 得 太 快 了！", "translation": "I put my shoes on too fast this morning!" }
+        ],
+        "check": { "q": "Why did the audience laugh?", "options": ["Xiaoyu's shoes didn't match.", "Xiaoyu sang badly.", "The dance was funny."], "answer": 0, "why": "一只是红的，一只是白的: one shoe is red, the other white." }
+      },
+      "test": [
+        { "q": "大卫很喜欢运动. How do you say that David runs very fast?", "options": ["他很快跑。", "他跑很得快。", "他跑得很快。", "他得跑很快。"], "answer": 2, "why": "The order is verb, 得, and then how: 跑得很快." },
+        { "q": "How do you say \"You don't write clearly\"?", "options": ["你不写得清楚。", "你写得不清楚。", "你写不得清楚。"], "answer": 1, "why": "You judge how it is written, so 不 goes after 得, before the adjective." }
+      ],
+      "culture": "When you say a few words of Chinese, people will often praise you: 你汉语说得很好！ The classic modest answer is 哪里哪里, literally \"where, where?\". Younger people more often just say 谢谢."
+    },
+    {
+      "slug": "how-it-happened",
+      "title": "When did you meet? 是…的",
+      "goal": "Ask and say when, where and how something happened.",
+      "description": "Ask when, where and how something happened in Chinese with 是…的. Learn how it differs from 了, and read a love story that starts on a train.",
+      "intro": "You know that something has happened, and now you want the details: when, where, how. For this Chinese puts a frame around the detail: 是 before it and 的 at the end. You need it every time you ask a couple how they met.",
+      "sentence": {
+        "text": "你们 是 什么 时候 认识 的？",
+        "translation": "When did you meet?",
+        "parts": [
+          { "t": "你们", "means": "you", "note": "Two people, so the plural." },
+          { "t": "是", "means": "opens the frame", "note": "It stands right before the detail you want to know.", "grammar": true },
+          { "t": "什么 时候", "means": "when" },
+          { "t": "认识", "means": "to get to know", "note": "It also means \"to know\" a person." },
+          { "t": "的？", "means": "closes the frame", "grammar": true }
+        ]
+      },
+      "words": ["renshi", "jiehun", "chusheng", "qiannian", "daxue", "liuxue", "zhangfu", "qizi"],
+      "grammar": {
+        "title": "是 … 的 around the detail",
+        "body": [
+          "了 brings news: 他来了, \"he has come\". Once we know that, we ask about the details, and then we use 是…的: 他是什么时候来的？, \"when did he come?\"",
+          "是 stands right before the detail: the time, the place or the way. The verb comes after it, and 的 closes the sentence: 我是坐火车来的, \"I came by train\".",
+          "For \"not\", put 不 before 是: 我不是坐飞机来的. That says you did come, but not by plane.",
+          "In quick speech 是 often disappears, but 的 stays: 你什么时候来的？"
+        ],
+        "pattern": "是 + when / where / how + verb + 的",
+        "table": {
+          "head": ["Detail", "Example", "Meaning"],
+          "rows": [
+            ["when", "我 是 前年 来 的。", "I came the year before last."],
+            ["where", "我们 是 在 大学 认识 的。", "We met at university."],
+            ["how", "她 是 坐 火车 来 的。", "She came by train."],
+            ["not", "她 不 是 坐 飞机 来 的。", "She didn't come by plane."],
+            ["question", "你 是 怎么 来 的？", "How did you get here?"]
+          ]
+        },
+        "examples": [
+          { "text": "我 是 在 上海 出生 的。", "translation": "I was born in Shanghai." },
+          { "text": "他们 是 去年 结婚 的。", "translation": "They got married last year." },
+          { "text": "你 的 汉语 是 在 哪儿 学 的？", "translation": "Where did you learn your Chinese?" }
+        ],
+        "tip": "是 and 的 are a picture frame. What you want to show goes inside.",
+        "check": {
+          "q": "Your friend can see that you are here. How do you say \"I came by bus\"?",
+          "options": ["我坐公交车来了的。", "我来是坐公交车的。", "我是坐公交车来的。"],
+          "answer": 2,
+          "why": "是 stands before the way you came, then the verb, and 的 closes the frame."
+        }
+      },
+      "fill": [
+        { "text": "我 是 在 北京 出生 __ 。", "translation": "I was born in Beijing.", "options": ["的", "了", "过"], "answer": 0, "why": "是 before the place needs 的 at the end." },
+        { "text": "他们 __ 是 在 中国 认识 的。", "translation": "They didn't meet in China.", "options": ["没", "不", "别"], "answer": 1, "why": "是 is always made negative with 不, also in this pattern." },
+        { "text": "你 __ 怎么 来 的？", "translation": "How did you get here?", "options": ["有", "在", "是"], "answer": 2, "why": "是 opens the frame, and 的 at the end closes it." }
+      ],
+      "build": [
+        { "en": "When did you get married?", "tiles": ["你们", "是", "什么 时候", "结婚", "的？"] },
+        { "en": "My husband and I met at university.", "tiles": ["我 和 丈夫", "是", "在 大学", "认识", "的。"] },
+        { "en": "I didn't come by train.", "tiles": ["我", "不 是", "坐 火车", "来", "的。"] }
+      ],
+      "grow": [
+        { "text": "他 来 了。", "translation": "He has come.", "note": "News, so 了." },
+        { "text": "他 是 昨天 来 的。", "translation": "He came yesterday.", "note": "Now it's about the detail \"when\", so 是…的." },
+        { "text": "他 是 昨天 坐 飞机 来 的。", "translation": "He came by plane yesterday.", "note": "How he came follows the time." },
+        { "text": "他 是 昨天 和 妻子 坐 飞机 来 的。", "translation": "He came by plane with his wife yesterday.", "note": "With whom goes before how." },
+        { "text": "他 是 昨天 和 妻子 从 上海 坐 飞机 来 的。", "translation": "He came by plane from Shanghai with his wife yesterday.", "note": "All the details fit between 是 and the verb." }
+      ],
+      "mistakes": [
+        { "en": "When did you get here? (The person is standing in front of you.)", "wrong": "你 什么 时候 来 了？", "right": "你 是 什么 时候 来 的？", "why": "You can see that they came. You ask about the detail, so 是…的 and not 了." },
+        { "en": "We didn't meet at university.", "wrong": "我们 没 是 在 大学 认识 的。", "right": "我们 不 是 在 大学 认识 的。", "why": "没 never goes with 是, not even when you talk about the past." }
+      ],
+      "dialogue": {
+        "scene": "Anna sees a wedding photo on Teacher Wang's desk.",
+        "lines": [
+          { "who": "Anna", "text": "王 老师，这 是 您 丈夫 吗？", "translation": "Teacher Wang, is this your husband?" },
+          { "who": "Teacher Wang", "text": "对，我们 是 前年 结婚 的。", "translation": "Yes, we got married the year before last." },
+          { "who": "Anna", "text": "你们 是 在 哪儿 认识 的？", "translation": "Where did you two meet?" },
+          { "who": "Teacher Wang", "text": "在 法国。我 在 那儿 留学，他 是 我 的 法语 老师。", "translation": "In France. I was studying there, and he was my French teacher." },
+          { "who": "Anna", "text": "他 会 说 汉语 吗？", "translation": "Can he speak Chinese?" },
+          { "who": "Teacher Wang", "text": "以前 不 会。现在 我 是 他 的 老师！", "translation": "He couldn't before. Now I'm his teacher!" }
+        ],
+        "check": {
+          "q": "How did the two of them meet?",
+          "options": ["He was a student in China.", "He taught Teacher Wang French.", "They both taught Chinese."],
+          "answer": 1,
+          "why": "Teacher Wang was studying in France: 他是我的法语老师, he was the French teacher."
+        }
+      },
+      "story": {
+        "title": "The man with the watch",
+        "lines": [
+          { "text": "我 爸爸 妈妈 是 在 火车 上 认识 的。", "translation": "My mum and dad met on a train." },
+          { "text": "那 年 爸爸 二十 岁，坐 火车 去 北京 上 大学。", "translation": "That year Dad was twenty and was taking the train to Beijing to go to university." },
+          { "text": "他 旁边 的 人 是 妈妈，她 正在 看 书。", "translation": "The person next to him was Mum. She was reading a book." },
+          { "text": "爸爸 很 想 和 她 聊天儿。", "translation": "Dad really wanted to chat with her." },
+          { "text": "他 问：“请问，现在 几 点 了？”", "translation": "He asked: \"Excuse me, what time is it now?\"" },
+          { "text": "妈妈 说：“你 有 手表，为什么 问 我？”", "translation": "Mum said: \"You've got a watch. Why are you asking me?\"" },
+          { "text": "爸爸 的 脸 红 了，妈妈 笑 了。", "translation": "Dad's face went red, and Mum laughed." },
+          { "text": "五 年 以后，他们 结婚 了。", "translation": "Five years later they got married." },
+          { "text": "爸爸 现在 还 有 那 块 手表。", "translation": "Dad still has that watch today." }
+        ],
+        "check": {
+          "q": "Why did Mum laugh on the train?",
+          "options": ["Dad's watch was wrong.", "Her book was very funny.", "Dad could see the time on his own watch."],
+          "answer": 2,
+          "why": "Mum says 你有手表，为什么问我？ He didn't need the time. He wanted to chat."
+        }
+      },
+      "test": [
+        {
+          "q": "Your guest is here, and you want to know if they came by subway or by taxi. What do you ask?",
+          "options": ["你怎么来了？", "你是怎么来的？", "你是怎么来了？", "你怎么是来的？"],
+          "answer": 1,
+          "why": "是…的 asks about the way. Careful: 你怎么来了？ means \"what brings you here?\""
+        },
+        { "q": "Which answer fits the question 你是什么时候来的？", "options": ["昨天来过。", "我来昨天的。", "昨天来的。"], "answer": 2, "why": "The answer keeps the 的. 是 can be left out in a short reply." }
+      ],
+      "culture": "School names in Chinese are easy to read: 小学 is primary school, 中学 is middle and high school, and 大学 is university. Word for word that's \"small learning\", \"middle learning\" and \"big learning\"."
+    }
+  ]
+}

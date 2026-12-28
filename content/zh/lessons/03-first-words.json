@@ -1,0 +1,475 @@
+{
+  "slug": "first-words",
+  "title": "Say who you are",
+  "goal": "Greet people, introduce yourself and ask simple questions.",
+  "stage": "Start from zero",
+  "oldCheckpoint": 1,
+  "lessons": [
+    {
+      "slug": "say-hello",
+      "title": "Say hello and thank you",
+      "goal": "Greet someone, thank them, say sorry and say goodbye.",
+      "description": "Learn 你好, 谢谢, 对不起 and 再见 in Chinese with audio and pinyin, find out when to say 您 instead of 你, and have your first short conversation.",
+      "intro": "You can read pinyin now, so let's talk. These few phrases carry you through a whole visit to a shop: hello, thank you, sorry, goodbye. You will also meet a small word that shows respect, 您.",
+      "sentence": {
+        "text": "老师，您 好！",
+        "translation": "Hello, teacher!",
+        "parts": [
+          { "t": "老师，", "means": "teacher", "note": "In Chinese you greet a teacher as \"teacher\", not by name." },
+          { "t": "您", "means": "you (polite)", "note": "Like 你, but with respect. You say it to customers, older people and teachers.", "grammar": true },
+          { "t": "好！", "means": "good", "note": "Together with 您 it makes a greeting. Word for word: \"you good\".", "grammar": true }
+        ]
+      },
+      "words": ["ni-hao", "nin", "zaoshang-hao", "xiexie", "bu-keqi", "duibuqi", "mei-guanxi", "zaijian"],
+      "grammar": {
+        "title": "Somebody + 好 is a greeting",
+        "body": [
+          "你好 is made of 你, \"you\", and 好, \"good\". It fits nearly everybody you meet. To show respect, swap 你 for 您: 您好. A shop assistant says it to a customer, and you say it to somebody much older.",
+          "You can put other words in front of 好 too. 老师好 greets a teacher, 大家好 greets a whole group, and 早上好 is \"good morning\". One pattern, many greetings.",
+          "Thanks and apologies have fixed answers. After 谢谢 comes 不客气. After 对不起 comes 没关系. Don't mix them up: 没关系 means \"it doesn't matter\", so it forgives somebody."
+        ],
+        "pattern": "person or time of day + 好",
+        "table": {
+          "head": ["Greeting", "For"],
+          "rows": [["你 好", "nearly everybody"], ["您 好", "somebody you show respect to"], ["老师 好", "a teacher"], ["大家 好", "a group"], ["早上 好", "everybody, in the morning"]]
+        },
+        "examples": [
+          { "text": "您 好！", "translation": "Hello! (polite)" },
+          { "text": "早上 好！", "translation": "Good morning!" },
+          { "text": "谢谢 您！", "translation": "Thank you! (polite)" }
+        ],
+        "tip": "您 is 你 with a heart (心) under it: the \"you\" that comes from the heart.",
+        "check": { "q": "You meet your friend's grandmother. How do you greet her politely?", "options": ["你好！", "谢谢！", "您好！"], "answer": 2, "why": "您 shows respect, so it is the better \"you\" for an older person." }
+      },
+      "fill": [
+        { "text": "__ 好！", "translation": "Good morning!", "options": ["早上", "谢谢", "再见"], "answer": 0, "why": "The time of day goes in front of 好: 早上好." },
+        { "text": "谢谢 您！ __ 。", "translation": "Thank you! You're welcome.", "options": ["没关系", "对不起", "不客气"], "answer": 2, "why": "不客气 is the answer to thanks. 没关系 answers an apology." },
+        { "text": "对不起！ __ 。", "translation": "Sorry! That's OK.", "options": ["不客气", "没关系", "早上 好"], "answer": 1, "why": "没关系, \"it doesn't matter\", accepts an apology." }
+      ],
+      "build": [
+        {
+          "en": "Thank you! Goodbye! (polite)",
+          "tiles": ["谢谢", "您！", "再见！"],
+          "also": [["再见！", "谢谢", "您！"]]
+        },
+        {
+          "en": "That's OK. Goodbye, Anna! (Say her name before \"goodbye\".)",
+          "tiles": ["没关系。", "安娜，", "再见！"],
+          "also": [["安娜，", "没关系。", "再见！"]]
+        },
+        { "en": "Good morning, teacher! (Say \"teacher\" first.)", "tiles": ["老师，", "早上", "好！"] }
+      ],
+      "grow": [
+        { "text": "您 好！", "translation": "Hello!", "note": "A polite hello." },
+        { "text": "老师，您 好！", "translation": "Hello, teacher!", "note": "The person you talk to comes first, then a comma." },
+        { "text": "老师，您 好！谢谢 您！", "translation": "Hello, teacher! Thank you!", "note": "您 also goes after 谢谢." },
+        { "text": "老师，您 好！谢谢 您！再见！", "translation": "Hello, teacher! Thank you! Goodbye!", "note": "And you are out of the door." }
+      ],
+      "mistakes": [
+        { "en": "You're welcome. (Somebody has just thanked you.)", "wrong": "没关系。", "right": "不客气。", "why": "没关系 forgives somebody who said sorry. After 谢谢 the usual answer is 不客气." },
+        { "en": "Good morning!", "wrong": "好 早上！", "right": "早上 好！", "why": "好 comes last in a greeting: 你好, 您好, 早上好." }
+      ],
+      "dialogue": {
+        "scene": "It is early. Anna is thirsty and walks into a small shop.",
+        "lines": [
+          { "who": "Shopkeeper", "text": "早上 好！", "translation": "Good morning!" },
+          { "who": "Anna", "text": "您 好！水，谢谢！", "translation": "Hello! Water, please." },
+          { "who": "Shopkeeper", "text": "对不起，没有 水。", "translation": "Sorry, there's no water." },
+          { "who": "Anna", "text": "没关系。谢谢 您！", "translation": "That's OK. Thank you!" },
+          { "who": "Shopkeeper", "text": "不客气。再见！", "translation": "You're welcome. Goodbye!" },
+          { "who": "Anna", "text": "再见！", "translation": "Goodbye!" }
+        ],
+        "check": {
+          "q": "Why does Anna say 没关系?",
+          "options": ["She wants to thank the shopkeeper", "She is leaving the shop", "She accepts the apology"],
+          "answer": 2,
+          "why": "The shopkeeper says 对不起 because there is no water. 没关系 is the usual answer to an apology."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone holds a door for you and you thank them. What will they probably answer?",
+          "options": ["没关系", "对不起", "不客气", "早上好"],
+          "answer": 2,
+          "why": "不客气 answers 谢谢. 没关系 answers an apology, so it belongs with 对不起."
+        },
+        {
+          "q": "Who would you rather greet with 您好 than with 你好?",
+          "options": ["Your best friend", "Your friend's grandfather", "A small child"],
+          "answer": 1,
+          "why": "您 shows respect, for example to older people. Between friends it would sound stiff."
+        }
+      ],
+      "culture": "Close friends and family say 谢谢 to each other less often than English speakers do, because it can sound a little distant. Don't be surprised if a Chinese friend answers your thanks with 谢什么, \"thanks for what?\"."
+    },
+    {
+      "slug": "introduce-yourself",
+      "title": "Introduce yourself",
+      "goal": "Say your name, ask for someone else's and say you are happy to meet them.",
+      "description": "Say your name in Chinese and ask \"What's your name?\" with 叫 and 什么. Learn why Chinese question words stay in place, then practise a first meeting.",
+      "intro": "Meeting someone new takes three steps: say your name, ask for theirs and say it is nice to meet them. The verb you need is 叫, \"to be called\". You also learn how Chinese asks \"what\" questions, and it is easier than in English.",
+      "sentence": {
+        "text": "你 叫 什么 名字？",
+        "translation": "What's your name?",
+        "parts": [
+          { "t": "你", "means": "you" },
+          { "t": "叫", "means": "to be called", "note": "The verb for names. It already contains the \"are\" of \"you are called\".", "grammar": true },
+          { "t": "什么", "means": "what", "note": "It stands exactly where the answer will go.", "grammar": true },
+          { "t": "名字？", "means": "name", "note": "什么名字 is \"what name\". You can also leave it out." }
+        ]
+      },
+      "words": ["wo", "ni", "jiao", "shenme", "mingzi", "ne", "qingwen", "hen-gaoxing-renshi-ni"],
+      "grammar": {
+        "title": "Question words stay in place",
+        "body": [
+          "To say your name, use 我叫 and then the name: 我叫安娜, \"I am called Anna\". You don't need a word for \"am\", because 叫 already means \"to be called\".",
+          "To ask, put 什么, \"what\", exactly where the answer will go. 你叫安娜 becomes 你叫什么？, word for word \"you are called what?\". Nothing else moves, and there is no extra word like \"do\" or \"are\".",
+          "To throw the same question back, you only need 你呢？, \"and you?\". The little word 呢 saves you the whole sentence."
+        ],
+        "pattern": "person + 叫 + name → person + 叫 + 什么？",
+        "table": {
+          "head": ["Question", "Answer"],
+          "rows": [["你 叫 什么？", "我 叫 安娜。"], ["你 叫 什么 名字？", "我 叫 李明。"], ["老师 叫 什么 名字？", "老师 叫 王芳。"], ["我 叫 汤姆，你 呢？", "我 叫 大卫。"]]
+        },
+        "examples": [
+          { "text": "我 叫 安娜。", "translation": "My name is Anna." },
+          { "text": "你 叫 什么 名字？", "translation": "What's your name?" },
+          { "text": "我 叫 汤姆，你 呢？", "translation": "My name is Tom, and you?" }
+        ],
+        "tip": "Say the answer first, then swap the name for 什么. That is your question.",
+        "check": { "q": "How do you ask \"What's your name?\"", "options": ["什么你叫名字？", "什么名字你叫？", "你叫什么名字？"], "answer": 2, "why": "什么 stays where the answer goes, after 叫: 你叫什么名字？" }
+      },
+      "fill": [
+        { "text": "我 __ 李明。", "translation": "My name is Li Ming.", "options": ["什么", "叫", "名字"], "answer": 1, "why": "叫 means \"to be called\", so the name follows directly." },
+        { "text": "你 叫 __ 名字？", "translation": "What's your name?", "options": ["什么", "呢", "叫"], "answer": 0, "why": "什么 is \"what\". It stands in front of 名字: what name." },
+        { "text": "我 叫 王芳，你 __ ？", "translation": "My name is Wang Fang, and you?", "options": ["叫", "什么", "呢"], "answer": 2, "why": "你呢 asks the same question back in two syllables." }
+      ],
+      "build": [
+        { "en": "What's your name?", "tiles": ["你", "叫", "什么", "名字？"] },
+        { "en": "My name is Li Ming. And you?", "tiles": ["我", "叫", "李明。", "你", "呢？"] },
+        { "en": "Excuse me, what are you called?", "tiles": ["请问，", "你", "叫", "什么？"] }
+      ],
+      "grow": [
+        { "text": "我 叫 安娜。", "translation": "My name is Anna.", "note": "Person, 叫, name. That is a whole sentence." },
+        { "text": "你好，我 叫 安娜。", "translation": "Hello, my name is Anna.", "note": "A greeting in front makes it friendly." },
+        { "text": "你好，我 叫 安娜，你 呢？", "translation": "Hello, my name is Anna, and you?", "note": "你呢 asks for the other name." },
+        { "text": "你好，我 叫 安娜，你 叫 什么 名字？", "translation": "Hello, my name is Anna. What's your name?", "note": "The full question instead of 你呢. 什么 stands where the name will be." }
+      ],
+      "mistakes": [
+        { "en": "What's your name?", "wrong": "什么 你 叫 名字？", "right": "你 叫 什么 名字？", "why": "In English \"what\" moves to the front. In Chinese 什么 stays where the answer goes." },
+        { "en": "My name is Tom.", "wrong": "我 是 叫 汤姆。", "right": "我 叫 汤姆。", "why": "叫 is a verb of its own, \"to be called\". It needs no word for \"am\" next to it." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming and Anna sit next to each other at a dinner and have never met.",
+        "lines": [
+          { "who": "Li Ming", "text": "你好！请问，你 叫 什么 名字？", "translation": "Hello! May I ask, what's your name?" },
+          { "who": "Anna", "text": "我 叫 安娜。你 呢？", "translation": "My name is Anna. And you?" },
+          { "who": "Li Ming", "text": "我 叫 李明。", "translation": "My name is Li Ming." },
+          { "who": "Anna", "text": "很 高兴 认识 你！", "translation": "Nice to meet you!" },
+          { "who": "Li Ming", "text": "我 也 很 高兴 认识 你！", "translation": "Nice to meet you too!" }
+        ],
+        "check": {
+          "q": "What does Anna want to know when she says 你呢？",
+          "options": ["Li Ming's name", "How Li Ming is feeling", "Where Li Ming is from"],
+          "answer": 0,
+          "why": "你呢？ throws the same question back. They were talking about names, so it asks for Li Ming's name."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks you: 你叫什么名字？ What do you answer?",
+          "options": ["你叫安娜。", "我叫安娜。", "我什么安娜。", "你好安娜。"],
+          "answer": 1,
+          "why": "Your answer keeps the order of the question. Only 你 changes to 我, and the name replaces 什么名字."
+        },
+        {
+          "q": "You have just said your name. What is the shortest way to ask for the other person's?",
+          "options": ["什么？", "你好？", "你呢？", "请问？"],
+          "answer": 2,
+          "why": "你呢？ means \"and you?\" and repeats the question. 什么？ alone sounds like you didn't hear something."
+        }
+      ],
+      "culture": "In Chinese names the family name comes first. 李明 (Lǐ Míng) is Mr. or Ms. Li, and 明 is the given name. In formal situations you may hear 您贵姓？ (nín guìxìng), a polite way to ask for someone's family name."
+    },
+    {
+      "slug": "who-you-are",
+      "title": "Say who you are with 是",
+      "goal": "Say what you do and where you are from, and say what you are not.",
+      "description": "Use 是 and 不是 to say who you are in Chinese: student, teacher, friend or Chinese. One verb form for everyone, clear examples and a short dialogue.",
+      "intro": "You can say your name. Now say who you are: a student, a teacher, somebody's friend. English has am, is and are. Chinese has one word for all of them, 是, and it never changes.",
+      "sentence": {
+        "text": "我 不 是 老师，我 是 学生。",
+        "translation": "I'm not a teacher, I'm a student.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "不", "means": "not", "note": "It stands in front of the verb. Before 是 it is said bú.", "grammar": true },
+          { "t": "是", "means": "am", "note": "The same word for am, is and are.", "grammar": true },
+          { "t": "老师，", "means": "teacher", "note": "No word for \"a\" is needed." },
+          { "t": "我", "means": "I" },
+          { "t": "是", "means": "am", "grammar": true },
+          { "t": "学生。", "means": "student" }
+        ]
+      },
+      "words": ["shi", "bu", "xuesheng", "laoshi", "ta", "zhongguo", "ren", "pengyou"],
+      "grammar": {
+        "title": "是 and 不是: to be and not to be",
+        "body": [
+          "是 links a person or thing to a noun: 我是学生, \"I am a student\". It is the same for I, you, he, she and they. You also don't need a word for \"a\" or \"an\".",
+          "To say \"not\", put 不 before 是: 我不是老师, \"I am not a teacher\". English speakers often want to put \"not\" after the verb, as in \"am not\". In Chinese 不 comes first.",
+          "For a nationality, add 人, \"person\", to the country: 中国 is China, 中国人 is a Chinese person. The next lessons bring more countries."
+        ],
+        "pattern": "person + 是 / 不是 + noun",
+        "table": {
+          "head": ["Who", "Yes", "No"],
+          "rows": [["I", "我 是 学生。", "我 不 是 学生。"], ["you", "你 是 老师。", "你 不 是 老师。"], ["he", "他 是 中国人。", "他 不 是 中国人。"], ["Anna", "安娜 是 我 朋友。", "安娜 不 是 我 朋友。"]]
+        },
+        "examples": [
+          { "text": "我 是 学生。", "translation": "I am a student." },
+          { "text": "安娜 是 老师。", "translation": "Anna is a teacher." },
+          { "text": "他 不 是 中国人。", "translation": "He is not Chinese." }
+        ],
+        "tip": "One 是 for am, is and are. For \"not\", 不 goes in front.",
+        "check": { "q": "How do you say \"I am not a student\"?", "options": ["我是不学生。", "我不是学生。", "不我是学生。"], "answer": 1, "why": "不 goes directly before 是: 我不是学生。" }
+      },
+      "fill": [
+        { "text": "他 __ 我 朋友。", "translation": "He is my friend.", "options": ["是", "叫", "不"], "answer": 0, "why": "是 links two nouns: he = my friend. 叫 is only for names." },
+        { "text": "我 __ 是 老师。", "translation": "I am not a teacher.", "options": ["是", "呢", "不"], "answer": 2, "why": "不 makes the sentence negative, and it stands before 是." },
+        { "text": "王芳 是 中国 __ 。", "translation": "Wang Fang is Chinese.", "options": ["老师", "人", "名字"], "answer": 1, "why": "Country + 人 is a person from there: 中国人." }
+      ],
+      "build": [
+        { "en": "I am not Chinese.", "tiles": ["我", "不", "是", "中国人。"] },
+        { "en": "He is my friend.", "tiles": ["他", "是", "我", "朋友。"] },
+        { "en": "My name is Tom, I'm a student.", "tiles": ["我", "叫", "汤姆，", "我", "是", "学生。"] }
+      ],
+      "grow": [
+        { "text": "他 是 老师。", "translation": "He is a teacher.", "note": "Person, 是, noun." },
+        { "text": "他 不 是 老师。", "translation": "He is not a teacher.", "note": "不 goes in front of 是." },
+        { "text": "他 不 是 老师，是 学生。", "translation": "He is not a teacher, he's a student.", "note": "The second time you can leave out 他, everybody knows who it is." },
+        { "text": "他 不 是 老师，是 学生，叫 李明。", "translation": "He is not a teacher, he's a student, and his name is Li Ming.", "note": "Another verb, still the same person. One 他 is enough for all three." }
+      ],
+      "mistakes": [
+        { "en": "I am not a student.", "wrong": "我 是 不 学生。", "right": "我 不 是 学生。", "why": "In English \"not\" follows \"am\". In Chinese 不 stands before the verb." },
+        { "en": "Li Ming is a teacher.", "wrong": "李明 老师。", "right": "李明 是 老师。", "why": "Between two nouns you need 是. Without it, 李明老师 is a way to address him: \"teacher Li Ming\"." }
+      ],
+      "dialogue": {
+        "scene": "Wang Fang meets Tom at a party. Li Ming is standing nearby.",
+        "lines": [
+          { "who": "Wang Fang", "text": "你好！我 叫 王芳，我 是 中国人。", "translation": "Hello! My name is Wang Fang and I'm Chinese." },
+          { "who": "Tom", "text": "你好！我 叫 汤姆，我 是 英国人。", "translation": "Hello! My name is Tom and I'm British." },
+          { "who": "Wang Fang", "text": "我 是 老师。你 呢？", "translation": "I'm a teacher. And you?" },
+          { "who": "Tom", "text": "我 不 是 老师，我 是 学生。他 叫 什么 名字？", "translation": "I'm not a teacher, I'm a student. What's his name?" },
+          { "who": "Wang Fang", "text": "他 叫 李明。他 是 我 朋友。", "translation": "His name is Li Ming. He's my friend." }
+        ],
+        "check": {
+          "q": "Which sentence is true?",
+          "options": ["Tom is a teacher.", "Li Ming is Tom's friend.", "Wang Fang is a teacher."],
+          "answer": 2,
+          "why": "Wang Fang says 我是老师. Tom says 我不是老师, and Li Ming is Wang Fang's friend."
+        }
+      },
+      "test": [
+        {
+          "q": "Your friend Li Ming is a student. How do you introduce him?",
+          "options": ["他学生是。", "他是学生。", "他叫学生。", "是他学生。"],
+          "answer": 1,
+          "why": "The order is person + 是 + noun. 叫 is for names, so 他叫学生 would mean he is called \"Student\"."
+        },
+        { "q": "Someone thinks you are a teacher, but you aren't. What do you say?", "options": ["我老师不是。", "我是不老师。", "我是老师。", "我不是老师。"], "answer": 3, "why": "不 comes before 是, and the noun comes last: 我不是老师。" }
+      ],
+      "culture": "老师 is also a way to address someone: pupils call their teacher by family name plus 老师, for example 王老师. In some fields, such as television and the arts, adults call each other 老师 too, just to be polite."
+    },
+    {
+      "slug": "yes-no-questions",
+      "title": "Ask yes or no questions with 吗",
+      "goal": "Turn any simple sentence into a question and answer it naturally.",
+      "description": "Add 吗 to the end of a Chinese sentence and it becomes a yes or no question. Learn how to ask, how to answer without a word for yes, and practise.",
+      "intro": "Do you study Chinese? Are you busy? In English you change the word order or add \"do\". In Chinese you add one small word at the end: 吗. You also learn how to answer, because Chinese has no single word that works like \"yes\".",
+      "sentence": {
+        "text": "你 也 学习 汉语 吗？",
+        "translation": "Do you study Chinese too?",
+        "parts": [
+          { "t": "你", "means": "you" },
+          { "t": "也", "means": "also, too", "note": "It stands before the verb, never at the end like \"too\"." },
+          { "t": "学习", "means": "to study", "note": "The verb stays the same for everybody." },
+          { "t": "汉语", "means": "Chinese" },
+          { "t": "吗？", "means": "makes it a question", "note": "A spoken question mark. The rest of the sentence doesn't change.", "grammar": true }
+        ]
+      },
+      "words": ["ma", "mang", "xuexi", "ye", "hanyu", "dui", "ta-204", "yisheng"],
+      "grammar": {
+        "title": "Add 吗 to make a question",
+        "body": [
+          "Take a normal sentence and put 吗 at the end. 她是医生, \"she is a doctor\", becomes 她是医生吗？, \"is she a doctor?\". The order stays the same. Don't move the verb to the front as in English.",
+          "To answer yes, repeat the verb or the describing word from the question. 你忙吗？ gets 忙, \"busy\". For no, put 不 in front: 不忙. After a question with 是, answer 是 or 不是. You can also say 对, \"right\", when someone has guessed correctly.",
+          "Use 吗 only for yes or no questions. If there is already a question word such as 什么, leave 吗 out: 你叫什么名字？"
+        ],
+        "pattern": "sentence + 吗？",
+        "table": {
+          "head": ["Question", "Yes", "No"],
+          "rows": [["你 忙 吗？", "忙。", "不 忙。"], ["她 是 医生 吗？", "是。", "不 是。"], ["你 学习 汉语 吗？", "学习。", "不 学习。"]]
+        },
+        "examples": [
+          { "text": "你 忙 吗？", "translation": "Are you busy?" },
+          { "text": "她 是 医生 吗？", "translation": "Is she a doctor?" },
+          { "text": "不 是，她 是 老师。", "translation": "No, she's a teacher." }
+        ],
+        "tip": "吗 works like a spoken question mark: it comes last and has no tone of its own.",
+        "check": { "q": "How do you ask \"Are you a doctor?\"", "options": ["你是医生吗？", "是你医生吗？", "吗你是医生？"], "answer": 0, "why": "Keep the normal order, 你是医生, and add 吗 at the end." }
+      },
+      "fill": [
+        { "text": "他 是 学生 __ ？", "translation": "Is he a student?", "options": ["呢", "吗", "也"], "answer": 1, "why": "吗 turns the whole sentence into a yes or no question." },
+        { "text": "我 学习 汉语，她 __ 学习 汉语。", "translation": "I study Chinese, and she studies Chinese too.", "options": ["不", "吗", "也"], "answer": 2, "why": "也, \"also\", stands between the person and the verb." },
+        { "text": "你 忙 吗？ __ 忙。", "translation": "Are you busy? No.", "options": ["不", "是", "对"], "answer": 0, "why": "Put 不 in front of the word from the question: 不忙." }
+      ],
+      "build": [
+        { "en": "Is she a teacher?", "tiles": ["她", "是", "老师", "吗？"] },
+        { "en": "Do you study Chinese too?", "tiles": ["你", "也", "学习", "汉语", "吗？"] },
+        { "en": "I'm not busy either.", "tiles": ["我", "也", "不", "忙。"] }
+      ],
+      "grow": [
+        { "text": "你 忙 吗？", "translation": "Are you busy?", "note": "A word like 忙 needs no \"are\" in front of it." },
+        { "text": "你 学习 汉语 吗？", "translation": "Do you study Chinese?", "note": "No word for \"do\" either. 吗 does all the work." },
+        { "text": "你 也 学习 汉语 吗？", "translation": "Do you study Chinese too?", "note": "也 goes before the verb." },
+        { "text": "你好，请问，你 也 学习 汉语 吗？", "translation": "Hello, excuse me, do you study Chinese too?", "note": "A polite start, and you can ask a stranger." }
+      ],
+      "mistakes": [
+        { "en": "What's your name?", "wrong": "你 叫 什么 名字 吗？", "right": "你 叫 什么 名字？", "why": "什么 already makes it a question. 吗 is only for yes or no questions." },
+        { "en": "I study Chinese too.", "wrong": "我 学习 汉语 也。", "right": "我 也 学习 汉语。", "why": "\"Too\" can stand at the end in English. 也 always stands before the verb." }
+      ],
+      "dialogue": {
+        "scene": "Tom and Anna wait outside a classroom at a language school.",
+        "lines": [
+          { "who": "Tom", "text": "你好！你 是 学生 吗？", "translation": "Hello! Are you a student?" },
+          { "who": "Anna", "text": "是。你 学习 汉语 吗？", "translation": "Yes. Do you study Chinese?" },
+          { "who": "Tom", "text": "对，我 学习 汉语。你 呢？", "translation": "That's right, I study Chinese. And you?" },
+          { "who": "Anna", "text": "我 也 学习 汉语。她 是 老师 吗？", "translation": "I study Chinese too. Is she the teacher?" },
+          { "who": "Tom", "text": "不 是，她 是 医生。她 也 学习 汉语。", "translation": "No, she's a doctor. She studies Chinese too." }
+        ],
+        "check": {
+          "q": "What do Tom, Anna and the other woman have in common?",
+          "options": ["They are all doctors.", "They all study Chinese.", "They are all teachers."],
+          "answer": 1,
+          "why": "Tom says 我学习汉语, and 也, \"also\", tells you that Anna and the doctor do the same."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend asks: 你忙吗？ You have lots of free time. What do you answer?",
+          "options": ["不是。", "忙。", "不忙。", "忙吗。"],
+          "answer": 2,
+          "why": "Answer with the word from the question. 忙 is the key word here, so \"no\" is 不忙. 不是 answers questions with 是."
+        },
+        { "q": "Which question is correct?", "options": ["你叫什么名字吗？", "他是学生吗？", "他是吗学生？", "吗他是学生？"], "answer": 1, "why": "吗 goes at the end of a normal sentence. It isn't added when 什么 already makes the question." }
+      ],
+      "culture": "他 (he) and 她 (she) are both said tā. You see the difference in writing, but when you listen, only the situation tells you who is meant. That is why Chinese speakers sometimes mix up \"he\" and \"she\" in English."
+    },
+    {
+      "slug": "what-is-this",
+      "title": "What is this? 这 and 那",
+      "goal": "Point at things, ask what they are and say what they are not.",
+      "description": "Point and ask in Chinese: 这是什么? Learn 这 and 那, the words for this and that, with everyday things like a phone, a cup and a computer, and a story.",
+      "intro": "Point at something, say three words, and every Chinese person becomes your teacher: 这是什么？, \"What is this?\". With 这 for things near you and 那 for things further away, you can ask your way through any room.",
+      "sentence": {
+        "text": "这 是 什么 东西？",
+        "translation": "What is this thing?",
+        "parts": [
+          { "t": "这", "means": "this", "note": "For something near you.", "grammar": true },
+          { "t": "是", "means": "is" },
+          { "t": "什么", "means": "what", "note": "It stands where the answer will go, as in 你叫什么." },
+          { "t": "东西？", "means": "thing", "note": "You can leave it out: 这是什么？" }
+        ]
+      },
+      "words": ["zhe", "na", "dongxi", "shouji", "beizi", "diannao", "shubao", "piao"],
+      "grammar": {
+        "title": "这是 and 那是",
+        "body": [
+          "这 is \"this\", for what is close to you. 那 is \"that\", for what is further away. Put 是 behind them and then the thing: 这是手机, \"this is a phone\".",
+          "To ask, use the trick you already know: 什么 goes where the answer will stand. 这是什么？ gets the answer 这是杯子. For a yes or no question add 吗: 这是茶吗？",
+          "To correct somebody, use 不是 and then 是: 这不是电脑，是手机, \"this isn't a computer, it's a phone\". The second time you don't need a word for \"it\"."
+        ],
+        "pattern": "这 / 那 + 是 + thing",
+        "table": {
+          "head": ["Near you", "Further away"],
+          "rows": [["这 是 什么？", "那 是 什么？"], ["这 是 手机。", "那 是 电脑。"], ["这 不 是 书包。", "那 不 是 票。"], ["这 是 杯子 吗？", "那 是 杯子 吗？"]]
+        },
+        "examples": [
+          { "text": "这 是 什么？", "translation": "What is this?" },
+          { "text": "那 是 我 老师。", "translation": "That is my teacher." },
+          { "text": "这 不 是 电脑，是 手机。", "translation": "This isn't a computer, it's a phone." }
+        ],
+        "tip": "那 (nà) is far away, like the \"ah\" in \"far\". 这 (zhè) is right here.",
+        "check": {
+          "q": "There is something on a shelf across the room. How do you ask what it is?",
+          "options": ["这是什么？", "那是什么？", "什么是那？"],
+          "answer": 1,
+          "why": "It is far from you, so you need 那, and 什么 stands where the answer goes."
+        }
+      },
+      "fill": [
+        { "text": "__ 是 我 朋友。", "translation": "That is my friend. (over there)", "options": ["这", "什么", "那"], "answer": 2, "why": "那 points at somebody or something further away." },
+        { "text": "这 是 __ ？", "translation": "What is this?", "options": ["什么", "吗", "呢"], "answer": 0, "why": "什么 takes the place of the thing you don't know." },
+        { "text": "这 不 是 手机， __ 电脑。", "translation": "This isn't a phone, it's a computer.", "options": ["不", "是", "那"], "answer": 1, "why": "After 不是 comes the right word with 是. No word for \"it\" is needed." }
+      ],
+      "build": [
+        { "en": "What is that?", "tiles": ["那", "是", "什么？"] },
+        { "en": "This is not a ticket.", "tiles": ["这", "不", "是", "票。"] },
+        { "en": "Is that a computer?", "tiles": ["那", "是", "电脑", "吗？"] }
+      ],
+      "grow": [
+        { "text": "这 是 杯子。", "translation": "This is a cup.", "note": "这, 是, thing." },
+        { "text": "这 不 是 杯子。", "translation": "This is not a cup.", "note": "不 before 是, as always." },
+        { "text": "这 不 是 杯子，是 手机。", "translation": "This is not a cup, it's a phone.", "note": "The second part needs only 是." },
+        { "text": "这 不 是 杯子，是 手机，那 是 电脑。", "translation": "This is not a cup, it's a phone, and that is a computer.", "note": "那 points at the next thing, a bit further away." }
+      ],
+      "mistakes": [
+        { "en": "What is this?", "wrong": "什么 是 这？", "right": "这 是 什么？", "why": "Start with what you see and end with what you want to know." },
+        { "en": "Is this a ticket?", "wrong": "是 这 票 吗？", "right": "这 是 票 吗？", "why": "English moves \"is\" to the front. In Chinese the order stays, and 吗 at the end makes the question." }
+      ],
+      "dialogue": {
+        "scene": "Tom has bought something at a market. Wang Fang looks into his bag.",
+        "lines": [
+          { "who": "Wang Fang", "text": "汤姆，这 是 什么？", "translation": "Tom, what's this?" },
+          { "who": "Tom", "text": "这 是 杯子。", "translation": "This is a cup." },
+          { "who": "Wang Fang", "text": "这 不 是 杯子！", "translation": "This isn't a cup!" },
+          { "who": "Tom", "text": "不 是 杯子？是 什么 东西？", "translation": "Not a cup? What is it?" },
+          { "who": "Wang Fang", "text": "是 茶壶！", "translation": "It's a teapot!" },
+          { "who": "Tom", "text": "对不起，老师！", "translation": "Sorry, teacher!" }
+        ],
+        "check": { "q": "What did Tom buy?", "options": ["A cup", "A teapot", "A computer"], "answer": 1, "why": "Tom thinks it is a 杯子, but Wang Fang corrects him: 不是杯子, 是茶壶." }
+      },
+      "story": {
+        "title": "What's in the bag?",
+        "lines": [
+          { "text": "安娜 是 学生，也 是 我 朋友。", "translation": "Anna is a student, and my friend too." },
+          { "text": "“安娜，这 是 书包 吗？”", "translation": "\"Anna, is this a schoolbag?\"" },
+          { "text": "“对，这 是 书包。”", "translation": "\"That's right, this is a schoolbag.\"" },
+          { "text": "“这 是 什么 东西？”", "translation": "\"What is this thing?\"" },
+          { "text": "“这 是 电脑。”", "translation": "\"This is a computer.\"" },
+          { "text": "“那 是 什么？也 是 电脑 吗？”", "translation": "\"What is that? A computer too?\"" },
+          { "text": "“不 是，那 是 票！”", "translation": "\"No, that's a ticket!\"" }
+        ],
+        "check": {
+          "q": "What does Anna have with her?",
+          "options": ["A phone and a cup", "A computer and a ticket", "Two computers"],
+          "answer": 1,
+          "why": "She says 这是电脑. Then comes 不是, 那是票: the other thing isn't a computer but a ticket."
+        }
+      },
+      "test": [
+        {
+          "q": "You hold something in your hand and don't know the word for it. What do you ask?",
+          "options": ["那是什么？", "这是吗？", "这是什么？", "什么这是？"],
+          "answer": 2,
+          "why": "It is close to you, so 这. And 什么 stands at the end, where the answer will go."
+        },
+        {
+          "q": "Somebody thinks your phone is a computer. How do you correct them?",
+          "options": ["这不是电脑，是手机。", "这是不电脑，是手机。", "这不电脑，手机。"],
+          "answer": 0,
+          "why": "不 stands before 是, and the right word follows with a second 是."
+        }
+      ],
+      "culture": "The word 东西, \"thing\", is written with the characters for \"east\" and \"west\". Nobody knows for sure why. One popular story says that people used to go shopping at the East Market and the West Market of the old capital."
+    }
+  ]
+}

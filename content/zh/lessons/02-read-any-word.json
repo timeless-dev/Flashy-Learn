@@ -1,0 +1,295 @@
+{
+  "slug": "read-any-word",
+  "title": "Read pinyin: every sound",
+  "goal": "Read any word written in pinyin, and see how characters work.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "zh-ch-sh-r",
+      "title": "zh, ch, sh, r: curl your tongue",
+      "goal": "Say the four sounds with the tongue curled back, and tell them from j, q and x.",
+      "description": "Learn to say zh, ch, sh and r in Chinese with your tongue curled back, hear how they differ from j, q and x, and read book, car, hand, hot and ten.",
+      "intro": "In the last lesson your tongue was down and you were smiling. Now do the opposite: curl the tip of your tongue up and back, and relax your lips. These four sounds are typical of Mandarin from the north, and they are in words like \"book\", \"to eat\" and \"Chinese\".",
+      "letters": [
+        { "char": "zh", "sound": "j, curled", "hint": "Like the j in \"jerk\" with the tip of your tongue curled up and back. No puff of air.", "say": "找" },
+        { "char": "ch", "sound": "ch, curled", "hint": "Like the ch in \"church\" with the tip curled back, plus a puff of air.", "say": "车" },
+        { "char": "sh", "sound": "sh, curled", "hint": "Like the sh in \"shirt\" with the tip curled back.", "say": "书" },
+        { "char": "r", "sound": "r with a buzz", "hint": "Between the r in \"run\" and the s in \"measure\". Keep your lips still.", "say": "热" },
+        { "char": "zhi", "sound": "jrr", "hint": "Say zh and hold it with your voice on. This i is not \"ee\", it only lets the sound go on.", "say": "纸" },
+        { "char": "chi", "sound": "chrr", "hint": "ch with a puff of air, then the same buzz.", "say": "吃" },
+        { "char": "shi", "sound": "shrr", "hint": "sh, then the buzz. Many very common words sound like this.", "say": "十" },
+        { "char": "ri", "sound": "rrr", "hint": "One long r with the tongue curled.", "say": "日" }
+      ],
+      "sounds": ["{纸|zhǐ}", "{吃|chī}", "{十|shí}", "{日|rì}", "{找|zhǎo}", "{车|chē}", "{手|shǒu}", "{山|shān}", "{热|rè}", "{人|rén}", "{小|xiǎo}", "{少|shǎo}", "{七|qī}", "{鸡|jī}"],
+      "words": ["shu", "che", "shou", "shi-184", "shan", "re", "zhao", "shu-842"],
+      "grammar": {
+        "title": "Tongue up or tongue down",
+        "body": [
+          "zh, ch and sh are the partners of j, q and x. The air is the same: zh has none, ch has a puff, sh flows on. What changes is your mouth: tongue up and lips relaxed for zh, ch, sh, tongue down and a smile for j, q, x.",
+          "The two groups never share an ending that starts with i. After j, q and x the i is a real \"ee\": 七. After zh, ch, sh and r it is only a buzz: 吃, 十, 日.",
+          "So when you read shi, don't say \"she\". Say \"sh\", keep your tongue where it is and turn on your voice."
+        ],
+        "pattern": "tongue up: zh ch sh r · tongue down and smile: j q x",
+        "table": {
+          "head": ["Tongue up", "Tongue down, smile"],
+          "rows": [["纸 paper", "鸡 chicken"], ["吃 to eat", "七 seven"], ["十 ten", "西 west"], ["少 few", "小 small"]]
+        },
+        "examples": [
+          { "text": "找 书", "translation": "to look for a book" },
+          { "text": "手", "translation": "hand" },
+          { "text": "吃 饭", "translation": "to eat, to have a meal" }
+        ],
+        "tip": "Say a long \"shhh\" and slowly curl the tip of your tongue back. When it gets darker and lower, you are there.",
+        "check": {
+          "q": "How do you read shí, \"ten\"?",
+          "options": ["Like \"she\"", "\"sh\" with a curled tongue, then a buzz", "Like \"shy\""],
+          "answer": 1,
+          "why": "After zh, ch, sh and r the letter i is not \"ee\". It only lets the sound go on."
+        }
+      },
+      "build": [
+        { "en": "teacher", "tiles": ["l", "ǎo", "sh", "ī"], "spell": true, "say": "老师" },
+        { "en": "to eat, to have a meal", "tiles": ["ch", "ī", "f", "àn"], "spell": true, "say": "吃饭" },
+        { "en": "supermarket", "tiles": ["ch", "āo", "sh", "ì"], "spell": true, "say": "超市" }
+      ],
+      "test": [
+        { "q": "Which of these has an i that sounds like \"ee\"?", "options": ["chī", "rì", "qī", "shí"], "answer": 2, "why": "After j, q and x the i is a real \"ee\". After zh, ch, sh and r it is a buzz." },
+        {
+          "q": "What do ch and q have in common?",
+          "options": ["Both have a puff of air", "Both need a wide smile", "Both need a curled tongue"],
+          "answer": 0,
+          "why": "ch and q have the same puff of air. Your tongue and your lips make the difference."
+        }
+      ],
+      "culture": "In the south of China and in Taiwan many people say zh, ch and sh with a flat tongue, so 十 (ten) sounds almost like 四 (four). To be sure, sellers often show the number with their fingers."
+    },
+    {
+      "slug": "z-c-s",
+      "title": "z, c, s, and four is not ten",
+      "goal": "Say z, c and s, and tell four from ten.",
+      "description": "Practise Chinese z, c and s with audio, learn why si and shi are not the same, and read words like three, four, dish, early, wrong, to speak and mouth.",
+      "intro": "Four is sì, ten is shí. Forty-four is sìshísì. If you can say that, you can say anything in this lesson. The three new sounds are the flat brothers of zh, ch and sh: the same air, but your tongue lies flat behind your teeth.",
+      "letters": [
+        { "char": "z", "sound": "ds", "hint": "Like \"ds\" in \"beds\", also at the start of a word. No puff of air.", "say": "早" },
+        { "char": "c", "sound": "ts with a puff", "hint": "Like \"ts\" in \"cats\" with a strong puff of air. It is never a k or an s.", "say": "菜" },
+        { "char": "s", "sound": "s", "hint": "Like \"s\" in \"sun\".", "say": "三" },
+        { "char": "zi", "sound": "dzz", "hint": "z, then a buzz with your teeth almost closed. Not \"zee\".", "say": "字" },
+        { "char": "ci", "sound": "tsz", "hint": "c with its puff of air, then the same buzz.", "say": "词" },
+        { "char": "si", "sound": "szz", "hint": "s, then the buzz. Not \"see\".", "say": "四" },
+        { "char": "uo", "sound": "waw", "hint": "Like \"war\" in British English, short and without the r.", "say": "说" },
+        { "char": "ui", "sound": "way", "hint": "Like \"way\". It is short for u + ei.", "say": "水" }
+      ],
+      "sounds": ["{四|sì}", "{十|shí}", "{字|zì}", "{词|cí}", "{三|sān}", "{山|shān}", "{早|zǎo}", "{找|zhǎo}", "{菜|cài}", "{错|cuò}", "{说|shuō}", "{最|zuì}", "{水|shuǐ}", "{岁|suì}"],
+      "words": ["si", "san", "cai", "shuo", "zao", "cuo", "zui-995", "san-820"],
+      "grammar": {
+        "title": "Flat or curled",
+        "body": [
+          "Put zh, ch, sh next to z, c, s and you hear the same three steps: no air, a puff of air, a flow. For z, c and s the tip of your tongue is right behind your teeth. For zh, ch and sh it curls back.",
+          "The i after z, c and s is a buzz again, this time a flat one. So there are three kinds of i: \"ee\" in 七, a curled buzz in 十 and a flat buzz in 四.",
+          "The letter c is the trap for English speakers. 菜, \"dish\", starts with the ts of \"cats\", and 错, \"wrong\", does too. If you hear a k in your own voice, start again."
+        ],
+        "pattern": "flat: z c s · curled: zh ch sh",
+        "table": {
+          "head": ["Flat", "Curled"],
+          "rows": [["四 four", "十 ten"], ["三 three", "山 mountain"], ["早 early", "找 to look for"], ["字 character", "纸 paper"]]
+        },
+        "examples": [
+          { "text": "四十四", "translation": "forty-four" },
+          { "text": "早", "translation": "early, and a short \"Good morning!\"" },
+          { "text": "做 菜", "translation": "to cook" }
+        ],
+        "tip": "Say \"cats\", then drop the \"ca\". What is left is the Chinese c.",
+        "check": { "q": "How does cài, \"dish\", start?", "options": ["Like \"kite\"", "Like \"sky\"", "Like the end of \"cats\""], "answer": 2, "why": "c is always ts with a puff of air." }
+      },
+      "build": [
+        { "en": "breakfast (the two parts mean \"early\" and \"meal\")", "tiles": ["z", "ǎo", "f", "àn"], "spell": true, "say": "早饭" },
+        { "en": "vegetables", "tiles": ["sh", "ū", "c", "ài"], "spell": true, "say": "蔬菜" },
+        { "en": "to cook", "tiles": ["z", "uò", "c", "ài"], "spell": true, "say": "做菜" }
+      ],
+      "test": [
+        {
+          "q": "You hear \"s\" and then a flat buzz, falling. Which number is it?",
+          "options": ["shí", "sān", "sì", "qī"],
+          "answer": 2,
+          "why": "sì is flat, with your tongue behind your teeth, and it falls. shí is curled and rises."
+        },
+        { "q": "What is ui, as in shuǐ, short for?", "options": ["u + ei", "u + ai", "u + i"], "answer": 0, "why": "That is why it sounds like \"way\". The mark goes on the last letter: uǐ." }
+      ],
+      "culture": "The number four, 四, sounds a lot like 死 (sǐ), \"to die\". Many buildings in China have no fourth floor, and phone numbers full of fours are cheaper. Eight sounds a bit like the word for getting rich, so everybody wants it."
+    },
+    {
+      "slug": "u-with-dots",
+      "title": "The ü sound, and u in the middle",
+      "goal": "Say ü, and know when a u is really an ü.",
+      "description": "Say the Chinese ü by rounding your lips, find out when u is really ü in pinyin, and read moon, snow, rain, fish, flower, bed, fast and far with audio.",
+      "intro": "Say \"ee\". Keep your tongue exactly where it is and round your lips as if you wanted to whistle. That is ü. Pinyin hides it: after j, q, x and y the two dots are left out. This lesson shows you how to see through that.",
+      "letters": [
+        { "char": "ü", "sound": "ee with round lips", "hint": "Say \"ee\" and round your lips without moving your tongue.", "say": "女" },
+        { "char": "üe", "sound": "ü + eh", "hint": "ü, then the \"e\" of \"yes\".", "say": "月" },
+        { "char": "üan", "sound": "ü + en", "hint": "ü, then the \"en\" of \"yen\".", "say": "远" },
+        { "char": "ün", "sound": "ü + n", "hint": "ü, then n.", "say": "云" },
+        { "char": "ua", "sound": "wa", "hint": "Like \"wa\" in \"Washington\".", "say": "花" },
+        { "char": "uai", "sound": "why", "hint": "Like \"why\".", "say": "快" },
+        { "char": "uan", "sound": "wan", "hint": "Like \"wan\" in \"wander\".", "say": "短" },
+        { "char": "uang", "sound": "wahng", "hint": "The \"wa\" of \"wander\", then \"ng\".", "say": "床" }
+      ],
+      "sounds": ["{女|nǚ}", "{路|lù}", "{绿|lǜ}", "{鱼|yú}", "{五|wǔ}", "{雨|yǔ}", "{月|yuè}", "{雪|xuě}", "{远|yuǎn}", "{晚|wǎn}", "{云|yún}", "{花|huā}", "{快|kuài}", "{床|chuáng}"],
+      "words": ["nv", "yu", "yu-483", "yue", "xue-251", "yuan-484", "hua-358", "kuai-384", "chuang"],
+      "grammar": {
+        "title": "Two sounds, one letter",
+        "body": [
+          "The letters n and l can stand before both sounds, so pinyin keeps the dots there: 绿, \"green\", is lǜ, and 路, \"road\", is lù.",
+          "After j, q, x and y there is never a plain oo sound. So people leave out the dots, and you have to know: 雪 is written xuě and said with ü. The same goes for 月, 鱼 and 远.",
+          "With any other first sound, u is simply \"oo\", and before another vowel it turns into a quick w: 花 is \"hwa\", 快 is \"kwhy\"."
+        ],
+        "pattern": "after j, q, x, y: u = ü · after n, l: ü keeps its dots",
+        "table": {
+          "head": ["Written", "Said", "Example"],
+          "rows": [["yu", "ü", "鱼 fish"], ["yue", "üe", "月 moon"], ["xue", "x + üe", "雪 snow"], ["yuan", "üan", "远 far"], ["nü", "n + ü", "女 woman"], ["lu", "l + oo", "路 road"]]
+        },
+        "examples": [
+          { "text": "下 雪", "translation": "to snow" },
+          { "text": "红 花", "translation": "a red flower" },
+          { "text": "雨", "translation": "rain" }
+        ],
+        "tip": "See a j, q, x or y before the u? Whistle. Round your lips for ü.",
+        "check": {
+          "q": "How is the u in yú, \"fish\", said?",
+          "options": ["Like \"oo\" in \"food\"", "Like ü: \"ee\" with round lips", "Like \"u\" in \"cup\""],
+          "answer": 1,
+          "why": "After j, q, x and y the letter u always stands for ü."
+        }
+      },
+      "build": [
+        { "en": "window", "tiles": ["ch", "uāng", "h", "u"], "spell": true, "say": "窗户" },
+        { "en": "snowflake", "tiles": ["x", "uě", "h", "uā"], "spell": true, "say": "雪花" },
+        { "en": "moonlight", "tiles": ["y", "uè", "g", "uāng"], "spell": true, "say": "月光" }
+      ],
+      "test": [
+        { "q": "In which word is the u an \"oo\"?", "options": ["yuè", "xuě", "lù", "yuǎn"], "answer": 2, "why": "After l, a plain u is \"oo\". With dots, lǜ, it would be the ü sound." },
+        {
+          "q": "How do you make the ü sound?",
+          "options": ["Say \"oo\" and smile", "Say \"ee\" and round your lips", "Say \"uh\" and close your teeth"],
+          "answer": 1,
+          "why": "The tongue stays where it is for \"ee\". Only the lips change."
+        }
+      ],
+      "culture": "Most Chinese keyboards have no ü key, so people type v instead: nv for 女 and lv for 绿. On passports the ü is written YU, so a family name like 吕 (Lǚ) becomes LYU."
+    },
+    {
+      "slug": "tones-in-words",
+      "title": "Tones that change in real speech",
+      "goal": "Say two low tones in a row, and use 不 and 一 with the right tone.",
+      "description": "Why nǐ hǎo is said ní hǎo: learn the three tone changes of spoken Chinese, the light tone and the r ending, with words like banana, watch and spring.",
+      "intro": "You know nearly every sound of pinyin now, and this lesson brings the last few. One thing is left: tones live next to each other, and a few of them change. Three rules cover most of it, and native speakers follow them without thinking. You will hear them in almost every sentence.",
+      "letters": [
+        { "char": "er", "sound": "ar", "hint": "Close to \"are\" in American English, with the tongue curled back.", "say": "二" },
+        { "char": "-r", "sound": "a curled r at the end", "hint": "People in the north like to add it: diǎn becomes diǎnr. The n is swallowed, so it sounds like \"dyar\".", "say": "一点儿" },
+        { "char": "un", "sound": "wun", "hint": "Like \"wen\" in \"Owen\". It is short for u + en.", "say": "春" },
+        { "char": "ia", "sound": "ya", "hint": "Like \"ya\" in \"yard\", without the r.", "say": "家" },
+        { "char": "iang", "sound": "yahng", "hint": "\"ee\" sliding into ahng.", "say": "想" },
+        { "char": "iong", "sound": "yoong", "hint": "\"ee\" sliding into oong.", "say": "熊" }
+      ],
+      "sounds": ["{二|èr}", "{耳|ěr}", "{春|chūn}", "{家|jiā}", "{想|xiǎng}", "{香|xiāng}", "{熊|xióng}", "{你好|nǐhǎo}", "{不去|búqù}", "{不好|bùhǎo}", "{一个|yíge}", "{一天|yìtiān}"],
+      "words": ["bucuo", "yiqi", "yidianr", "shoubiao", "er", "erduo", "nver", "shuiguo", "xiangjiao", "chuntian"],
+      "grammar": {
+        "title": "Three changes to know",
+        "body": [
+          "Two low tones in a row are hard to say, so the first one rises: 你好 is written nǐ hǎo and said ní hǎo. 手表, \"watch\", and 水果, \"fruit\", do the same. Pinyin doesn't show this change, so you have to make it yourself.",
+          "不, \"not\", is normally bù. Before another falling tone it rises: 不错, \"not bad\", is búcuò. 一, \"one\", is yī when you count. Before a falling tone it is yí, before all others yì: 一起, \"together\", is yìqǐ. For these two words the pinyin on this site shows the change.",
+          "The second half of many words is light: 耳朵, \"ear\", ends in a short, soft duo. These words have no mark there, so you can see it."
+        ],
+        "pattern": "low + low → rising + low · bù + falling → bú + falling",
+        "table": {
+          "head": ["Written", "Said", "Why"],
+          "rows": [["手表 shǒubiǎo", "shóubiǎo", "two low tones"], ["不错 bù + cuò", "búcuò", "不 before a falling tone"], ["一 个 yī + gè", "yí ge", "一 before a falling tone (个 itself gets light)"], ["一起 yī + qǐ", "yìqǐ", "一 before any other tone"]]
+        },
+        "examples": [
+          { "text": "不错", "translation": "not bad, pretty good" },
+          { "text": "一点儿", "translation": "a little" },
+          { "text": "水果", "translation": "fruit" }
+        ],
+        "tip": "不 doesn't like two falls in a row, so it climbs before the second one.",
+        "check": {
+          "q": "How do you say 手表 (shǒubiǎo) aloud?",
+          "options": ["Both parts low", "The first rises, the second is low", "The first falls, the second is low"],
+          "answer": 1,
+          "why": "Two low tones meet, so the first one turns into a rising tone."
+        }
+      },
+      "build": [
+        { "en": "ear", "tiles": ["ěr", "d", "uo"], "spell": true, "say": "耳朵" },
+        { "en": "panda", "tiles": ["x", "ióng", "m", "āo"], "spell": true, "say": "熊猫" },
+        { "en": "hometown", "tiles": ["j", "iā", "x", "iāng"], "spell": true, "say": "家乡" }
+      ],
+      "test": [
+        {
+          "q": "Which tone does 不 have in 不错, before the falling cuò?",
+          "options": ["It falls: bù", "It rises: bú", "It is low: bǔ"],
+          "answer": 1,
+          "why": "Before another falling tone, 不 is said bú. Before all other tones it falls."
+        },
+        { "q": "You are counting: one, two, three. How do you say 一?", "options": ["yí", "yì", "yī"], "answer": 2, "why": "On its own and in counting, 一 is high and flat. It only changes in front of another word." }
+      ],
+      "culture": "The r at the end of words is the sound of Beijing. A Beijinger says 一点儿, somebody from Shanghai or Taipei will rather say 一点. Both are right, and you can choose what suits you."
+    },
+    {
+      "slug": "first-characters",
+      "title": "Your first Chinese characters",
+      "goal": "Read twelve characters that began as pictures.",
+      "description": "Read your first twelve Chinese characters: person, big, mouth, sun, moon, mountain, water, fire, heart, woman, door and sea, and see how they work.",
+      "intro": "You can read every word in pinyin now. But menus, signs and messages are in characters. They are not 3,000 random drawings: they are built from a small set of parts, and many parts began as pictures. Here are twelve that you will see everywhere.",
+      "letters": [
+        { "char": "人", "sound": "rén: person", "hint": "Somebody walking, seen from the front: two long legs.", "say": "人" },
+        { "char": "大", "sound": "dà: big", "hint": "The same person with arms stretched out: this big!", "say": "大" },
+        { "char": "口", "sound": "kǒu: mouth", "hint": "An open mouth. In print it became square.", "say": "口" },
+        { "char": "日", "sound": "rì: sun, day", "hint": "The sun with a line in it. Old writing had a circle with a dot.", "say": "日" },
+        { "char": "月", "sound": "yuè: moon, month", "hint": "A crescent moon with two lines inside.", "say": "月" },
+        { "char": "山", "sound": "shān: mountain", "hint": "Three peaks, the highest one in the middle.", "say": "山" },
+        { "char": "水", "sound": "shuǐ: water", "hint": "A stream with splashes left and right.", "say": "水" },
+        { "char": "火", "sound": "huǒ: fire", "hint": "A flame with two sparks. You can also see a person waving for help.", "say": "火" },
+        { "char": "心", "sound": "xīn: heart", "hint": "The heart, with drops of blood around it.", "say": "心" },
+        { "char": "女", "sound": "nǚ: woman", "hint": "It began as a kneeling figure with crossed arms.", "say": "女" },
+        { "char": "门", "sound": "mén: door", "hint": "A door frame. The old form, 門, still shows both doors.", "say": "门" },
+        { "char": "海", "sound": "hǎi: sea", "hint": "Not a simple picture: the three drops on the left are water. You will meet them in many characters.", "say": "海" }
+      ],
+      "sounds": ["人", "大", "口", "日", "月", "山", "水", "火", "心", "女", "门", "海"],
+      "words": ["daren", "nvren", "nanren", "kou", "ri", "huo-1314", "xin-1819", "menkou"],
+      "grammar": {
+        "title": "One character, one syllable, one meaning",
+        "body": [
+          "A character is one syllable (the 儿 in 一点儿 is a rare exception), and nearly always it has a meaning. 女 is \"woman\" and 人 is \"person\". Put them together and you get 女人. There are no spaces between words, so you learn to see where one ends.",
+          "Many words explain themselves like this. 大人, \"big person\", is an adult. 门口, \"door mouth\", is the doorway. 火山, \"fire mountain\", is a volcano.",
+          "If you want to write them, two rules of thumb take you far: from top to bottom, and from left to right. Reading comes first, though. In this course every sentence has its pinyin until you no longer need it."
+        ],
+        "pattern": "女 + 人 = 女人 · 火 + 山 = 火山",
+        "table": {
+          "head": ["Word", "Its parts", "Meaning"],
+          "rows": [["大人", "big + person", "adult"], ["门口", "door + mouth", "doorway"], ["火山", "fire + mountain", "volcano"], ["人口", "person + mouth", "population"], ["山水", "mountain + water", "landscape"]]
+        },
+        "examples": [
+          { "text": "大海", "translation": "the big sea, the ocean" },
+          { "text": "火山", "translation": "volcano" },
+          { "text": "大门", "translation": "main gate" }
+        ],
+        "tip": "When a new word comes up, ask what each character means. The answer often gives you the word.",
+        "check": { "q": "人 is \"person\" and 大 is \"big\". What is 大人?", "options": ["a giant", "an adult", "a crowd"], "answer": 1, "why": "A \"big person\" is what children call a grown-up." }
+      },
+      "build": [
+        { "en": "the crater of a volcano: fire, mountain, mouth", "tiles": ["火", "山", "口"], "spell": true },
+        { "en": "at the main gate: big, door, mouth", "tiles": ["大", "门", "口"], "spell": true },
+        { "en": "huge crowds: people mountain, people sea", "tiles": ["人", "山", "人", "海"], "spell": true }
+      ],
+      "test": [
+        { "q": "Which character is \"mountain\"?", "options": ["水", "火", "山", "心"], "answer": 2, "why": "山 shows three peaks. 水 is water, 火 is fire and 心 is heart." },
+        {
+          "q": "The three drops on the left of 海 tell you something. What?",
+          "options": ["It has to do with water", "It is said three times", "It is a small thing"],
+          "answer": 0,
+          "why": "The drops are a short form of 水, water. You find them in the words for sea, river and washing."
+        }
+      ],
+      "culture": "The oldest Chinese characters we know are more than 3,000 years old. They were scratched into turtle shells and ox bones to ask about the future: will it rain, will the harvest be good? You would still recognise 日, 月 and 山."
+    }
+  ]
+}

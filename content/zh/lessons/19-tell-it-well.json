@@ -1,0 +1,501 @@
+{
+  "slug": "tell-it-well",
+  "title": "Tell it well",
+  "goal": "Tell stories with feeling, speed and purpose.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "in-what-way",
+      "title": "Slowly, politely, happily: 地",
+      "goal": "Say how somebody does something and keep the three \"de\" apart.",
+      "description": "Say slowly, politely or happily in Chinese with 地 before the verb. See 的, 地 and 得 side by side in one table, practise, and read a nervous first visit.",
+      "intro": "Somebody opens a door. Slowly? Politely? Happily? English adds -ly, Chinese adds 地. It sounds just like two other little words you know, 的 and 得, so this lesson puts all three next to each other.",
+      "sentence": {
+        "text": "他 仔细 地 看 了 每 一 张 照片。",
+        "translation": "He looked carefully at every single photo.",
+        "parts": [
+          { "t": "他", "means": "he" },
+          { "t": "仔细", "means": "careful" },
+          { "t": "地", "means": "-ly", "note": "It turns \"careful\" into \"carefully\" and points at the verb.", "grammar": true },
+          { "t": "看 了", "means": "looked at" },
+          { "t": "每 一 张", "means": "every single", "note": "With 一 it is stronger than 每张." },
+          { "t": "照片。", "means": "photo" }
+        ]
+      },
+      "words": ["de-332", "zixi", "limao", "gankuai", "haixiu", "huanying", "qingsong", "xingfu"],
+      "grammar": {
+        "title": "Describing word + 地 + verb",
+        "body": [
+          "Put the describing word first, then 地, then the verb: 礼貌地问, \"to ask politely\". In English the -ly word can come last. In Chinese it always comes before the verb.",
+          "Doubled words sound livelier: 慢慢地, \"slowly\", or 高高兴兴地, \"happily\". Words of two syllables double each half. A doubled word takes no 很. Short words such as 慢 are nearly always doubled before 地.",
+          "The three words are said the same, but they have different places: 的 stands before a noun, 地 before a verb, and 得 after a verb.",
+          "赶快, \"quickly, at once\", doesn't need 地: 赶快走！"
+        ],
+        "pattern": "describing word + 地 + verb",
+        "table": {
+          "head": ["Word", "Where it stands", "Example"],
+          "rows": [["的", "describing word + 的 + noun", "有 礼貌 的 孩子"], ["地", "describing word + 地 + verb", "礼貌 地 问"], ["得", "verb + 得 + how it is done", "问 得 很 礼貌"]]
+        },
+        "examples": [
+          { "text": "他 害羞 地 笑 了。", "translation": "He smiled shyly." },
+          { "text": "孩子们 高高兴兴 地 回家 了。", "translation": "The children went home happily." },
+          { "text": "爷爷 慢慢 地 站 了 起来。", "translation": "Grandpa slowly stood up." }
+        ],
+        "tip": "的 waits for a noun, 地 waits for a verb, and 得 comes after the verb.",
+        "check": { "q": "Which word is missing? 她仔细…看了地图。", "options": ["的", "得", "地"], "answer": 2, "why": "仔细 describes how she looks, and the verb 看 follows. So it is 地." }
+      },
+      "fill": [
+        { "text": "她 礼貌 __ 说：“谢谢！”", "translation": "She said politely: \"Thank you!\"", "options": ["得", "地", "的"], "answer": 1, "why": "A verb follows, so you need 地." },
+        { "text": "__ 进来，外面 很 冷！", "translation": "Come in quickly, it's cold outside!", "options": ["赶快", "幸福", "害羞"], "answer": 0, "why": "赶快 tells somebody to hurry. It stands right before the verb, without 地." },
+        { "text": "昨天 晚上 我 睡 __ 很 好。", "translation": "I slept very well last night.", "options": ["的", "地", "得"], "answer": 2, "why": "Here the verb 睡 comes first and the description after it: that is 得." }
+      ],
+      "build": [
+        { "en": "He politely opened the door.", "tiles": ["他", "礼貌 地", "打开", "了", "门。"] },
+        { "en": "Welcome to our home!", "tiles": ["欢迎", "你们", "来", "我们 家！"] },
+        { "en": "Grandpa slowly walked over.", "tiles": ["爷爷", "慢慢 地", "走", "了", "过来。"] }
+      ],
+      "grow": [
+        { "text": "她 说：“欢迎！”", "translation": "She said: \"Welcome!\"", "note": "Only the verb and what she says." },
+        { "text": "她 高兴 地 说：“欢迎！”", "translation": "She said happily: \"Welcome!\"", "note": "高兴地 stands before the verb 说." },
+        { "text": "她 打开 门，高兴 地 说：“欢迎！”", "translation": "She opened the door and said happily: \"Welcome!\"", "note": "Two things in a row need no word for \"and\"." },
+        { "text": "她 赶快 打开 门，高兴 地 说：“欢迎！”", "translation": "She quickly opened the door and said happily: \"Welcome!\"", "note": "赶快 works without 地." }
+      ],
+      "mistakes": [
+        { "en": "He read the email carefully.", "wrong": "他 看 了 邮件 仔细 地。", "right": "他 仔细 地 看 了 邮件。", "why": "\"Carefully\" can come last in English. A word with 地 always stands before the verb." },
+        { "en": "She sings really well.", "wrong": "她 唱 地 很 好听。", "right": "她 唱 得 很 好听。", "why": "Both words sound the same. 地 stands before a verb. After the verb, when you say how well it is done, you write 得." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming is about to meet Xiaomei's parents. They stand outside the door.",
+        "lines": [
+          { "who": "Li Ming", "text": "我 有点儿 害羞，应该 说 什么？", "translation": "I'm a bit shy. What should I say?" },
+          { "who": "Xiaomei", "text": "轻松 一点儿！先 礼貌 地 说 “叔叔 好，阿姨 好”。", "translation": "Relax! First say politely: \"Hello, Uncle. Hello, Auntie.\"" },
+          { "who": "Li Ming", "text": "然后 呢？", "translation": "And then?" },
+          { "who": "Xiaomei", "text": "然后 慢慢 地 吃 饭，别 吃 得 太 快。", "translation": "Then eat slowly, not too fast." },
+          { "who": "Li Ming", "text": "如果 他们 问 我 问题 呢？", "translation": "And if they ask me questions?" },
+          { "who": "Xiaomei", "text": "那 你 就 认真 地 回答。礼物 呢？", "translation": "Then answer them seriously. Where's the present?" },
+          { "who": "Li Ming", "text": "礼物？忘 在 出租车 上 了！", "translation": "The present? I left it in the taxi!" },
+          { "who": "Xiaomei", "text": "那 你 赶快 跑！", "translation": "Then run, quick!" }
+        ],
+        "check": { "q": "Why does Li Ming have to run?", "options": ["The present is still in the taxi", "The parents are leaving", "The food is getting cold"], "answer": 0, "why": "忘在出租车上了: the present was left behind." }
+      },
+      "test": [
+        { "q": "Which sentence says that the child asks politely?", "options": ["孩子问礼貌地。", "孩子礼貌地问。", "孩子礼貌的问。"], "answer": 1, "why": "Describing word, 地, verb. 的 would need a noun after it." },
+        { "q": "Which of the three stands before a noun?", "options": ["得", "地", "的"], "answer": 2, "why": "的 links a description to a noun: 有礼貌的孩子, \"a polite child\"." }
+      ],
+      "culture": "When you leave a shop or a friend's home, you often hear 慢走, word for word \"walk slowly\". Nobody thinks that you're in a hurry. It is a warm way to say \"take care\"."
+    },
+    {
+      "slug": "so-tired",
+      "title": "So tired that I can't talk",
+      "goal": "Exaggerate the way everybody does and say what it led to.",
+      "description": "Say extremely and so…that in Chinese: 累死了, 好极了 and 高兴得跳了起来. Learn how 得 leads to the result, with examples and a loud phone call.",
+      "intro": "Nobody is just hungry or just happy when they talk to friends. They are starving, or so happy that they jump up. Chinese has short endings for the first kind and 得 for the second.",
+      "sentence": {
+        "text": "他 高兴 得 跳 了 起来。",
+        "translation": "He was so happy that he jumped up.",
+        "parts": [
+          { "t": "他", "means": "he" },
+          { "t": "高兴", "means": "happy", "note": "No 很 in front, because the result says how happy." },
+          { "t": "得", "means": "so … that", "note": "It leads from the feeling to what happened.", "grammar": true },
+          { "t": "跳 了 起来。", "means": "jumped up", "note": "The result. It can be a whole sentence.", "grammar": true }
+        ]
+      },
+      "words": ["ji-690", "kun", "jidong", "tiao-856", "chao-2122", "xingfen", "shangxin", "xianmu"],
+      "grammar": {
+        "title": "极了, 死了, and 得 with a result",
+        "body": [
+          "极了 after an adjective means \"extremely\": 好极了, \"wonderful\". 死了, \"to death\", does the same in casual talk, most often for bad things: 累死了, \"dead tired\". Neither goes together with 很.",
+          "得很 is a strong \"very\" that stands after the word: 外面吵得很, \"it's very noisy outside\".",
+          "To say what it led to, put 得 after the adjective or verb and let the result follow: 她激动得哭了, \"she was so moved that she cried\". 得 does the work of \"so … that\". If somebody else is in the result, name them: 外面吵得我听不见."
+        ],
+        "pattern": "adjective + 得 + what happens",
+        "table": {
+          "head": ["Pattern", "Example", "Meaning"],
+          "rows": [["… 极 了", "好吃 极 了！", "Absolutely delicious!"], ["… 死 了", "我 困 死 了！", "I'm dead tired!"], ["… 得 很", "外面 吵 得 很。", "It's very noisy outside."], ["… 得 + result", "她 激动 得 哭 了。", "She was so moved that she cried."]]
+        },
+        "examples": [
+          { "text": "孩子们 兴奋 得 {睡不着|shuìbuzháo}。", "translation": "The children are so excited that they can't sleep." },
+          { "text": "外面 吵 得 我 听不见 你 说话。", "translation": "It's so noisy outside that I can't hear you." },
+          { "text": "今天 我 累 死 了！", "translation": "I'm dead tired today!" }
+        ],
+        "tip": "When you feel like saying \"so … that\", say the feeling, then 得, then the result. Three steps, no other words.",
+        "check": {
+          "q": "How do you say \"I'm so busy that I have no time to eat\"?",
+          "options": ["我很忙得没有时间吃饭。", "我忙极了得没有时间吃饭。", "我忙得没有时间吃饭。"],
+          "answer": 2,
+          "why": "得 follows the bare word 忙. 很 and 极了 don't go together with a result."
+        }
+      },
+      "fill": [
+        { "text": "今天 的 饺子 好吃 __ 了！", "translation": "Today's dumplings are absolutely delicious!", "options": ["很", "极", "太"], "answer": 1, "why": "极了 follows the word. 太 would stand in front: 太好吃了." },
+        { "text": "她 伤心 __ 不 想 吃 饭。", "translation": "She was so sad that she didn't want to eat.", "options": ["得", "的", "地"], "answer": 0, "why": "What follows is the result of the sadness, so it is 得." },
+        {
+          "text": "我 真 __ 你，每 年 都 能 去 旅游！",
+          "translation": "I really envy you, you can travel every year!",
+          "options": ["激动", "兴奋", "羡慕"],
+          "answer": 2,
+          "why": "羡慕 takes a person: 我羡慕你. The other two only describe a feeling."
+        }
+      ],
+      "build": [
+        { "en": "He was so moved that he cried.", "tiles": ["他", "激动", "得", "哭", "了。"] },
+        { "en": "The neighbours are so noisy that I can't sleep.", "tiles": ["邻居", "吵", "得", "我", "{睡不着|shuìbuzháo}。"] },
+        { "en": "The weather is wonderful today!", "tiles": ["今天 的", "天气", "好", "极", "了！"] }
+      ],
+      "grow": [
+        { "text": "我 很 累。", "translation": "I'm tired.", "note": "The calm version." },
+        { "text": "我 累 极 了。", "translation": "I'm extremely tired.", "note": "极了 follows the word, and 很 goes." },
+        { "text": "我 累 得 不 想 说话。", "translation": "I'm so tired that I don't want to talk.", "note": "得 leads to the result." },
+        { "text": "我 今天 累 得 连 饭 都 不 想 吃。", "translation": "I'm so tired today that I don't even want to eat.", "note": "The result can be a longer pattern, here 连…都." }
+      ],
+      "mistakes": [
+        { "en": "I'm extremely happy.", "wrong": "我 很 高兴 极 了。", "right": "我 高兴 极 了。", "why": "极了 already says how much. 很 has to go." },
+        { "en": "I was so happy that I jumped up.", "wrong": "我 很 高兴 我 跳 了 起来。", "right": "我 高兴 得 跳 了 起来。", "why": "English can leave out \"that\". Chinese can't leave out 得, and it doesn't say 我 twice." }
+      ],
+      "dialogue": {
+        "scene": "Xiaoyu calls David from a concert. It is almost midnight.",
+        "lines": [
+          { "who": "David", "text": "表演 怎么样？", "translation": "How was the show?" },
+          { "who": "Xiaoyu", "text": "好 极 了！我 激动 得 哭 了！", "translation": "Wonderful! I was so moved that I cried!" },
+          { "who": "David", "text": "你 说 什么？你 那儿 吵 死 了，我 听不见！", "translation": "What did you say? It's terribly noisy there, I can't hear you!" },
+          { "who": "Xiaoyu", "text": "大家 兴奋 得 不 想 回家，还 在 唱 歌！", "translation": "Everybody's so excited that they don't want to go home. They're still singing!" },
+          { "who": "David", "text": "真 羡慕 你！我 还 在 办公室，困 死 了。", "translation": "I envy you! I'm still at the office, dead tired." },
+          { "who": "Xiaoyu", "text": "那 你 听听！", "translation": "Then listen to this!" },
+          { "who": "David", "text": "太 吵 了！好，我 现在 一点儿 也 不 困 了！", "translation": "That's loud! OK, I'm not sleepy at all now!" }
+        ],
+        "check": { "q": "What woke David up?", "options": ["A cup of coffee", "The singing on the phone", "A colleague at the office"], "answer": 1, "why": "Xiaoyu lets David listen to the crowd, and it is 太吵了." }
+      },
+      "test": [
+        { "q": "A friend says: 我饿死了！ What do they want?", "options": ["Something to eat", "A doctor", "Some sleep"], "answer": 0, "why": "死了 only makes 饿 stronger: they are starving, in the everyday sense." },
+        { "q": "邻居吵得我不能学习。 Who can't study?", "options": ["The neighbour", "Everybody in the house", "The speaker"], "answer": 2, "why": "The noise comes from 邻居, but the result after 得 is about 我." }
+      ],
+      "culture": "The number 四 sounds almost like 死, \"to die\". That is why some buildings in China have no fourth floor. In everyday complaints like 累死了 the same word is quite harmless, but people avoid it at New Year."
+    },
+    {
+      "slug": "always-and-never",
+      "title": "Always, sometimes, never",
+      "goal": "Say how often you do things, from always to never.",
+      "description": "Say always, often, sometimes and never in Chinese: 总是, 经常, 有时, 从来不. Learn 从来不 or 从来没 with a scale from always to never and a doctor's visit.",
+      "intro": "Do you always come on time? Do you ever work late? This lesson gives you the whole scale from \"always\" to \"never\". The words all stand in the same place. Only \"never\" needs a partner.",
+      "sentence": {
+        "text": "他 总是 很 忙，但是 从来 不 加班。",
+        "translation": "He's always busy, but he never works overtime.",
+        "parts": [
+          { "t": "他", "means": "he" },
+          { "t": "总是", "means": "always", "note": "It stands after the person and before the verb or adjective.", "grammar": true },
+          { "t": "很 忙，", "means": "busy" },
+          { "t": "但是", "means": "but" },
+          { "t": "从来", "means": "ever, at all times", "note": "Alone it isn't \"never\" yet.", "grammar": true },
+          { "t": "不", "means": "not", "note": "Together with 从来 it makes \"never\".", "grammar": true },
+          { "t": "加班。", "means": "to work overtime" }
+        ]
+      },
+      "words": ["zongshi", "jingchang", "youshi", "conglai", "ouer", "jiaban", "anshi", "sanbu"],
+      "grammar": {
+        "title": "From 总是 to 从来不",
+        "body": [
+          "总是 and 经常 stand after the person and before the verb. So do 有时 and 偶尔, but these two can also open the sentence: 有时我走路去上班, \"sometimes I walk to work\".",
+          "\"Never\" has two parts. 从来不 is for habits and principles: 我从来不喝酒, \"I never drink alcohol\". 从来没…过 is for something that hasn't happened in your life so far: 我从来没坐过飞机, \"I've never been on a plane\".",
+          "\"Not often\" is 不经常, and \"not always\" is 不总是. The 不 stands in front, as usual."
+        ],
+        "pattern": "person + 总是 / 经常 / 有时 / 从来不 + verb",
+        "table": {
+          "head": ["How often", "Word", "Example"],
+          "rows": [["always", "总是", "他 总是 迟到。"], ["often", "经常", "他 经常 迟到。"], ["sometimes", "有时", "他 有时 迟到。"], ["once in a while", "偶尔", "他 偶尔 迟到。"], ["never", "从来 不", "他 从来 不 迟到。"], ["never so far", "从来 没 … 过", "他 从来 没 迟到 过。"]]
+        },
+        "examples": [
+          { "text": "爷爷 吃 完 饭 总是 去 散步。", "translation": "Grandpa always goes for a walk after his meal." },
+          { "text": "我 从来 没 坐 过 飞机。", "translation": "I've never been on a plane." },
+          { "text": "她 每 天 都 按时 下班。", "translation": "She leaves work on time every day." }
+        ],
+        "tip": "从来 never comes alone: 不 for a rule, 没…过 for your life so far.",
+        "check": { "q": "How do you say \"I've never eaten lamb\"?", "options": ["我从来不吃过羊肉。", "我从来没吃过羊肉。", "我没从来吃过羊肉。"], "answer": 1, "why": "An experience you don't have takes 没 and 过, and 从来 stands in front." }
+      },
+      "fill": [
+        { "text": "他 上班 从来 __ 迟到。", "translation": "He's never late for work.", "options": ["不", "别", "很"], "answer": 0, "why": "从来 with 不 is \"never\" for a habit." },
+        {
+          "text": "我 平时 坐 地铁， __ 也 走路 去。",
+          "translation": "I normally take the subway, and sometimes I walk.",
+          "options": ["总是", "从来", "有时"],
+          "answer": 2,
+          "why": "也 adds something that happens now and then, so it is 有时."
+        },
+        { "text": "你 要 __ 吃 药！", "translation": "You have to take your medicine on time!", "options": ["偶尔", "按时", "从来"], "answer": 1, "why": "按时 is \"at the fixed time\". It stands before the verb." }
+      ],
+      "build": [
+        { "en": "I've never been to Beijing.", "tiles": ["我", "从来", "没", "去", "过", "北京。"] },
+        { "en": "Mum and Dad often go for a walk in the park.", "tiles": ["爸爸 妈妈", "经常", "去 公园", "散步。"] },
+        { "en": "Do you often work overtime?", "tiles": ["你", "经常", "加班", "吗？"] }
+      ],
+      "grow": [
+        { "text": "我 走路 去 上班。", "translation": "I walk to work.", "note": "How you go comes before where you go." },
+        { "text": "我 有时 走路 去 上班。", "translation": "I sometimes walk to work.", "note": "有时 goes between the person and the verb." },
+        { "text": "我 有时 走路 去 上班，但是 总是 按时 到。", "translation": "I sometimes walk to work, but I'm always there on time.", "note": "总是 comes before 按时, and both before the verb." },
+        { "text": "我 有时 走路 去 上班，但是 总是 按时 到，从来 不 迟到。", "translation": "I sometimes walk to work, but I'm always there on time and never late.", "note": "从来不 closes the scale." }
+      ],
+      "mistakes": [
+        { "en": "I never drink alcohol.", "wrong": "我 从来 喝 酒。", "right": "我 从来 不 喝 酒。", "why": "从来 alone isn't \"never\". The no has to be there too." },
+        { "en": "I often play tennis.", "wrong": "我 打 网球 经常。", "right": "我 经常 打 网球。", "why": "How often goes before the verb, not to the end of the sentence." }
+      ],
+      "dialogue": {
+        "scene": "David is always tired and goes to see Doctor Zhang.",
+        "lines": [
+          { "who": "Doctor Zhang", "text": "你 经常 锻炼 吗？", "translation": "Do you exercise often?" },
+          { "who": "David", "text": "偶尔 锻炼。我 总是 没有 时间。", "translation": "Once in a while. I never seem to have time." },
+          { "who": "Doctor Zhang", "text": "晚上 几 点 睡觉？", "translation": "What time do you go to bed?" },
+          { "who": "David", "text": "有时 十二 点，有时 一 点，因为 我 经常 加班。", "translation": "Sometimes at twelve, sometimes at one, because I often work overtime." },
+          { "who": "Doctor Zhang", "text": "你 应该 按时 吃 饭，按时 睡觉，经常 去 散步。", "translation": "You should have your meals on time, go to bed on time and go for walks often." },
+          { "who": "David", "text": "散步？我 从来 不 散步！", "translation": "Walks? I never go for walks!" },
+          { "who": "Doctor Zhang", "text": "今天 就 可以 开始。你 是 怎么 来 的？", "translation": "You can start today. How did you get here?" },
+          { "who": "David", "text": "坐 出租车。好，我 走路 回家！", "translation": "By taxi. All right, I'll walk home!" }
+        ],
+        "check": { "q": "What does Doctor Zhang recommend?", "options": ["A new job", "Fixed times and walks", "More medicine"], "answer": 1, "why": "按时吃饭, 按时睡觉 and 经常去散步. There is no word about medicine." }
+      },
+      "test": [
+        {
+          "q": "他从来不吃早饭。 What does that tell you?",
+          "options": ["He hasn't had breakfast yet today.", "He sometimes skips breakfast.", "He never has breakfast."],
+          "answer": 2,
+          "why": "从来不 is about a habit, not only about today."
+        },
+        { "q": "Which line goes from most to least often?", "options": ["总是, 经常, 偶尔", "经常, 总是, 偶尔", "偶尔, 经常, 总是"], "answer": 0, "why": "总是 is always, 经常 often and 偶尔 once in a while." }
+      ],
+      "culture": "An old saying goes 饭后百步走，活到九十九: walk a hundred steps after your meal and you'll live to be ninety-nine. In the evening you can see how many people believe it, when parks and riversides fill up with walkers."
+    },
+    {
+      "slug": "suddenly",
+      "title": "Just now, suddenly, finally",
+      "goal": "Give your stories the right timing.",
+      "description": "Tell stories in Chinese with the right timing: 刚, 刚才, 突然 and 终于. Learn the difference between 刚 and 刚才, with a table and a mysterious evening.",
+      "intro": "A good story needs timing: I had only just left, suddenly it rained, and finally I was home. Four short words do all of that. Two of them look alike, 刚 and 刚才, and here you learn to tell them apart.",
+      "sentence": {
+        "text": "我 刚 出门，突然 下雨 了。",
+        "translation": "I had only just left home when it suddenly started to rain.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "刚", "means": "only just", "note": "Very little time has passed. It stands after the person.", "grammar": true },
+          { "t": "出门，", "means": "to leave home" },
+          { "t": "突然", "means": "suddenly", "note": "Nobody expected it.", "grammar": true },
+          { "t": "下雨 了。", "means": "it started to rain", "note": "了 says that something new has begun." }
+        ]
+      },
+      "words": ["gang", "gangcai", "turan", "zhongyu", "yudao", "dangshi", "haipa", "fenkai"],
+      "grammar": {
+        "title": "刚, 刚才, 突然 and 终于",
+        "body": [
+          "刚 means \"only just\". It stands after the person and says that very little time has passed: 我刚到, \"I've only just arrived\".",
+          "刚才 means \"a moment ago\". It is a time word like 今天, so it can open the sentence, and 的 can follow it: 刚才你在哪儿？ 刚才的电话, \"the call a moment ago\".",
+          "突然, \"suddenly\", and 终于, \"finally\", stand before the verb. 突然 can also open the sentence. 终于 is for something you have waited for, and there is usually a 了: 火车终于来了.",
+          "当时 looks back at a moment in a story: \"at that time\"."
+        ],
+        "pattern": "person + 刚 / 突然 / 终于 + verb",
+        "table": {
+          "head": ["Word", "What it says", "Example"],
+          "rows": [
+            ["刚", "it has only just happened", "我 刚 到。"],
+            ["刚才", "when: a moment ago", "刚才 你 在 哪儿？"],
+            ["突然", "nobody expected it", "他 突然 哭 了。"],
+            ["终于", "after a long wait", "火车 终于 来 了！"],
+            ["当时", "at that moment in the story", "当时 我 很 害怕。"]
+          ]
+        },
+        "examples": [
+          { "text": "他们 刚 结婚。", "translation": "They have only just got married." },
+          { "text": "刚才 有 人 给 你 打电话。", "translation": "Somebody called you a moment ago." },
+          { "text": "我们 在 路口 分开 了。", "translation": "We parted at the crossroads." }
+        ],
+        "tip": "Try \"five minutes ago\". If it fits, take 刚才. If you mean \"only just\", take 刚.",
+        "check": { "q": "Which word is missing? …的电话是谁打的？", "options": ["刚", "刚才", "终于"], "answer": 1, "why": "\"Who was that on the phone a moment ago?\" 刚才 is a time word, so 的 can follow it. 的 can never follow 刚 or 终于." }
+      },
+      "fill": [
+        { "text": "等 了 一 个 小时，公交车 __ 来 了！", "translation": "After an hour's wait the bus finally came!", "options": ["终于", "从来", "总是"], "answer": 0, "why": "You waited for it a long time, so it is 终于." },
+        {
+          "text": "他 __ 到 北京 两 天，还 不 认识 路。",
+          "translation": "He has only been in Beijing for two days and doesn't know his way around yet.",
+          "options": ["刚才", "终于", "刚"],
+          "answer": 2,
+          "why": "Two days are a very short time, so it is 刚. 刚才 would mean a few minutes ago."
+        },
+        { "text": "__ 我 很 年轻，什么 都 不 怕。", "translation": "I was young at the time and not afraid of anything.", "options": ["马上", "当时", "突然"], "answer": 1, "why": "当时 takes us back to that time in the past." }
+      ],
+      "build": [
+        {
+          "en": "He suddenly stood up.",
+          "tiles": ["他", "突然", "站", "了", "起来。"],
+          "also": [["突然", "他", "站", "了", "起来。"]]
+        },
+        {
+          "en": "We're finally home!",
+          "tiles": ["我们", "终于", "到", "家", "了！"],
+          "also": [["终于", "我们", "到", "家", "了！"]]
+        },
+        {
+          "en": "I ran into an old friend on the way.",
+          "tiles": ["我", "在 路上", "遇到", "了", "一 个", "老", "朋友。"],
+          "also": [["在 路上", "我", "遇到", "了", "一 个", "老", "朋友。"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 遇到 了 王芳。", "translation": "I ran into Wang Fang.", "note": "遇到 is meeting by chance." },
+        { "text": "我 刚才 遇到 了 王芳。", "translation": "I ran into Wang Fang just now.", "note": "刚才 says when, so it comes before the verb." },
+        { "text": "我 刚才 在 超市 遇到 了 王芳。", "translation": "I ran into Wang Fang at the supermarket just now.", "note": "Time first, then the place, then the verb." },
+        { "text": "我 刚才 在 超市 遇到 了 王芳，我们 聊 了 一会儿。", "translation": "I ran into Wang Fang at the supermarket just now, and we talked for a while.", "note": "What happened next needs no \"and\"." }
+      ],
+      "mistakes": [
+        { "en": "I've only been in China for a month.", "wrong": "我 刚才 来 中国 一 个 月。", "right": "我 刚 来 中国 一 个 月。", "why": "刚才 is a point in time, a few minutes ago. To say how little time has passed, use 刚." },
+        { "en": "Finally it's the weekend!", "wrong": "最后 到 周末 了！", "right": "终于 到 周末 了！", "why": "最后 is the last step after 先 and 然后. After a long wait, say 终于." }
+      ],
+      "dialogue": {
+        "scene": "Wang Fang comes home late and out of breath. Li Ming has been waiting.",
+        "lines": [
+          { "who": "Li Ming", "text": "你 终于 回来 了！我 刚才 给 你 打 了 三 次 电话。", "translation": "You're back at last! I called you three times just now." },
+          { "who": "Wang Fang", "text": "对不起，路上 发生 了 一 件 奇怪 的 事情。", "translation": "Sorry, something strange happened on the way." },
+          { "who": "Li Ming", "text": "怎么了？", "translation": "What happened?" },
+          { "who": "Wang Fang", "text": "我 刚 下 地铁，突然 有 一 个 人 叫 我。", "translation": "I had only just got off the subway when suddenly somebody called out to me." },
+          { "who": "Li Ming", "text": "你 害怕 吗？", "translation": "Were you scared?" },
+          { "who": "Wang Fang", "text": "当时 特别 害怕！我 赶快 跑，他 也 跑。", "translation": "I was really scared at the time! I ran off, and he ran too." },
+          { "who": "Li Ming", "text": "然后 呢？", "translation": "And then?" },
+          { "who": "Wang Fang", "text": "他 终于 跑 到 我 前面，把 手机 {还|huán} 给 了 我！", "translation": "He finally got ahead of me and gave me back my phone!" }
+        ],
+        "check": {
+          "q": "What did the man want?",
+          "options": ["To ask Wang Fang the way", "To steal Wang Fang's bag", "To give Wang Fang the phone back"],
+          "answer": 2,
+          "why": "The phone was lost, and he ran after Wang Fang to return it. That is also why nobody answered Li Ming's calls."
+        }
+      },
+      "test": [
+        {
+          "q": "You tell a friend that you have only just got up. What do you say?",
+          "options": ["我突然起床。", "我刚起床。", "我终于起床。"],
+          "answer": 1,
+          "why": "刚 says that hardly any time has passed. 突然 would be \"suddenly\", and 终于 \"at last\"."
+        },
+        { "q": "You have waited for a present for weeks. Now it is there. What do you call out?", "options": ["礼物终于到了！", "礼物最后到了！", "礼物当时到了！"], "answer": 0, "why": "终于 is for something you have waited for." }
+      ],
+      "culture": "When somebody turns up just as you're talking about them, say 说曹操，曹操到: \"speak of Cao Cao, and Cao Cao arrives\". Cao Cao was a powerful warlord about 1,800 years ago. In English it is the devil who turns up."
+    },
+    {
+      "slug": "what-for",
+      "title": "What for? 为了 and 用",
+      "goal": "Say what you do something for, and with what.",
+      "description": "Say in order to and with a tool in Chinese: 为了, 是为了 and 用. Learn why 为了 isn't 因为, practise with chopsticks and salaries, and read a cake story.",
+      "intro": "Why do people learn a language, get up early or work so much? Because they have a goal. 为了 names the goal, 用 names the tool, and with both of them you can explain almost everything you do.",
+      "sentence": {
+        "text": "为了 学 好 汉语，他 每 天 都 用 手机 练习。",
+        "translation": "To learn Chinese well, he practises with his phone every day.",
+        "parts": [
+          { "t": "为了", "means": "in order to, for", "note": "The goal follows.", "grammar": true },
+          { "t": "学 好", "means": "to learn well", "note": "好 is the result." },
+          { "t": "汉语，", "means": "Chinese" },
+          { "t": "他", "means": "he" },
+          { "t": "每 天 都", "means": "every day" },
+          { "t": "用", "means": "with, using", "note": "The tool follows, and then the verb.", "grammar": true },
+          { "t": "手机", "means": "phone" },
+          { "t": "练习。", "means": "to practise" }
+        ]
+      },
+      "words": ["weile", "yong", "mudi", "lixiang", "gongzi", "dao-1137", "zhi-980"],
+      "grammar": {
+        "title": "The goal with 为了, the tool with 用",
+        "body": [
+          "Start with 为了 and the goal, then say what you do for it: 为了健康，他每天跑步, \"for his health he runs every day\". A goal lies ahead of you. A reason lies behind you, and that is 因为.",
+          "You can also turn it around with 是为了: 他跑步是为了健康. Don't forget the 是.",
+          "用 means \"to use\". Put the tool after it, and then the verb: 用筷子吃饭, \"to eat with chopsticks\". This part always comes before the verb.",
+          "After 去 and 来 you need no extra word for the purpose: 她去书店买书, \"she's going to the bookshop to buy books\"."
+        ],
+        "pattern": "为了 + goal，person + 用 + tool + verb",
+        "table": {
+          "head": ["Question", "Pattern", "Example"],
+          "rows": [["What for?", "为了 …，…", "为了 健康，他 每 天 跑步。"], ["What for?", "… 是 为了 …", "他 跑步 是 为了 健康。"], ["With what?", "用 … + verb", "我们 用 筷子 吃 饭。"], ["Go to do what?", "去 … + verb", "她 去 书店 买 书。"]]
+        },
+        "examples": [
+          { "text": "为了 买 车，他 努力 工作。", "translation": "He works hard to buy a car." },
+          { "text": "请 用 汉字 写 你 的 名字。", "translation": "Please write your name in Chinese characters." },
+          { "text": "我 来 中国 是 为了 学习 汉语。", "translation": "I came to China to learn Chinese." }
+        ],
+        "tip": "为了 looks ahead to a goal, 因为 looks back to a reason.",
+        "check": { "q": "How do you say \"We eat with chopsticks\"?", "options": ["我们用筷子吃饭。", "我们吃饭和筷子。", "我们跟筷子吃饭。"], "answer": 0, "why": "\"With\" plus a tool is 用, before the verb. 和 and 跟 are for company, not for tools." }
+      },
+      "fill": [
+        {
+          "text": "__ 找 到 好 工作，她 在 学习 外语。",
+          "translation": "To find a good job, she's learning a foreign language.",
+          "options": ["对", "为了", "向"],
+          "answer": 1,
+          "why": "The good job still lies ahead. It is a goal, so 为了."
+        },
+        { "text": "别 __ 手 吃，有 筷子！", "translation": "Don't eat with your hands, there are chopsticks!", "options": ["把", "给", "用"], "answer": 2, "why": "The hands are the tool here, so 用." },
+        {
+          "text": "我 去 图书馆 __ 书。",
+          "translation": "I'm going to the library to borrow books.",
+          "options": ["借", "为", "跟"],
+          "answer": 0,
+          "why": "After 去 and the place, the next verb says what for. No extra word is needed."
+        }
+      ],
+      "build": [
+        { "en": "She opened the box with a knife.", "tiles": ["她", "用", "刀", "打开", "了", "箱子。"] },
+        { "en": "I'm going to the supermarket to buy milk.", "tiles": ["我", "去", "超市", "买", "牛奶。"] },
+        { "en": "What is your purpose in learning Chinese?", "tiles": ["你", "学习", "汉语 的", "目的", "是", "什么？"] }
+      ],
+      "grow": [
+        { "text": "他 努力 工作。", "translation": "He works hard.", "note": "What he does." },
+        { "text": "为了 孩子，他 努力 工作。", "translation": "He works hard for his child.", "note": "A person can be the goal too." },
+        { "text": "为了 孩子，他 每 天 都 努力 工作。", "translation": "He works hard every day for his child.", "note": "The time stands before the verb, as always." },
+        { "text": "为了 让 孩子 上 大学，他 每 天 都 努力 工作。", "translation": "He works hard every day so that his child can go to university.", "note": "After 为了 there can be a whole action: 让孩子上大学." }
+      ],
+      "mistakes": [
+        {
+          "en": "I came to China to learn Chinese.",
+          "wrong": "我 来 中国 因为 学习 汉语。",
+          "right": "我 来 中国 是 为了 学习 汉语。",
+          "why": "Learning Chinese is your goal, not a reason that lies behind you, so it is 为了. At the end of the sentence it needs 是 in front."
+        },
+        { "en": "I go to work by subway.", "wrong": "我 用 地铁 去 上班。", "right": "我 坐 地铁 去 上班。", "why": "用 is for tools. You don't use a subway, you sit in it: 坐." }
+      ],
+      "dialogue": {
+        "scene": "Xiaoyu has a job interview with Manager Chen.",
+        "lines": [
+          { "who": "Manager Chen", "text": "你 为什么 想 来 我们 公司？", "translation": "Why do you want to join our company?" },
+          { "who": "Xiaoyu", "text": "为了 我 的 理想！", "translation": "For my ideals!" },
+          { "who": "Manager Chen", "text": "很 好！那 你 对 工资 有 什么 要求？", "translation": "Very good! And what are your expectations for the salary?" },
+          { "who": "Xiaoyu", "text": "工资 不 重要，我 工作 不 是 为了 钱。", "translation": "The salary isn't important. I don't work for money." },
+          { "who": "Manager Chen", "text": "太 好 了！那 工资 少 一点儿 也 可以 吧？", "translation": "Great! So a lower salary would be fine too?" },
+          { "who": "Xiaoyu", "text": "经理，我 的 理想 有点儿 贵。", "translation": "Well, my ideals are a bit expensive." },
+          { "who": "Manager Chen", "text": "你 很 聪明！星期一 来 上班 吧。", "translation": "You're smart! Start on Monday." }
+        ],
+        "check": {
+          "q": "What does Xiaoyu mean by 我的理想有点儿贵？",
+          "options": ["The company is too expensive", "Some money is needed after all", "The job is too difficult"],
+          "answer": 1,
+          "why": "First 工资不重要, but expensive ideals cost money. It is a charming way to ask for a decent salary."
+        }
+      },
+      "story": {
+        "title": "A cake for Grandpa",
+        "lines": [
+          { "text": "为了 爷爷 的 生日，小美 想 自己 做 一 个 蛋糕。", "translation": "For Grandpa's birthday, Xiaomei wanted to make a cake herself." },
+          { "text": "她 从来 没 做 过，所以 把 方法 仔细 地 写 在 一 张 纸 上。", "translation": "She had never made one before, so she carefully wrote down the method on a piece of paper." },
+          { "text": "做 蛋糕 的 时候，那 张 纸 突然 找不到 了。", "translation": "While she was making the cake, she suddenly couldn't find the paper." },
+          { "text": "忙 了 三 个 小时，蛋糕 终于 做 好 了。", "translation": "After three busy hours, the cake was finally ready." },
+          { "text": "晚上，爷爷 高高兴兴 地 吃 了 一 口。", "translation": "In the evening, Grandpa happily took a bite." },
+          { "text": "他 突然 不 说话 了。", "translation": "Suddenly he stopped talking." },
+          { "text": "小美 担心 地 问：“不 好吃 吗？”", "translation": "Xiaomei asked anxiously: \"Isn't it good?\"" },
+          { "text": "“好吃 极 了！但是 蛋糕 里 为什么 有 一 张 纸？”", "translation": "\"Absolutely delicious! But why is there a piece of paper in the cake?\"" }
+        ],
+        "check": {
+          "q": "What did Grandpa find in his cake?",
+          "options": ["A birthday card", "A small present", "The lost instructions"],
+          "answer": 2,
+          "why": "Xiaomei wrote the method on 一张纸, and it disappeared while she was baking."
+        }
+      },
+      "test": [
+        { "q": "Which words are missing? 她努力工作…旅游。 (She works hard in order to travel.)", "options": ["是因为", "是为了", "是用"], "answer": 1, "why": "The trip is the goal, and it comes second. So it is 是为了." },
+        { "q": "How do you ask \"What do you write with?\"", "options": ["你用什么写？", "你写什么用？", "你和什么写？"], "answer": 0, "why": "The tool stands between 用 and the verb, and 什么 takes its place." }
+      ],
+      "culture": "China had paper money about a thousand years ago: in Sichuan, merchants were tired of carrying heavy iron coins and used paper notes called 交子. Today many people there hardly touch paper money any more, because they pay with their phones."
+    }
+  ]
+}

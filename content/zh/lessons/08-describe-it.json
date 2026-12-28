@@ -1,0 +1,523 @@
+{
+  "slug": "describe-it",
+  "title": "Describe it",
+  "goal": "Describe clothes, people and the weather, and choose.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "too-expensive",
+      "title": "Too expensive! 太 and 有点儿",
+      "goal": "Say that something is too expensive or a bit big, and ask for something better.",
+      "description": "Say \"too expensive\" and \"a bit big\" in Chinese with 太 and 有点儿, ask for a lower price with 便宜一点儿, and practise in a short market dialogue.",
+      "intro": "You are at a market, the skirt is lovely, but the price isn't. Now you need three things: \"too\", \"a bit\" and \"a bit cheaper\". Two of them look nearly the same in Chinese, so this lesson puts them side by side.",
+      "sentence": {
+        "text": "这 条 裙子 太 贵 了！便宜 一点儿，好 吗？",
+        "translation": "This skirt is too expensive! A bit cheaper, OK?",
+        "parts": [
+          { "t": "这", "means": "this" },
+          { "t": "条", "means": "(measure word)", "note": "For long things, and for skirts and trousers." },
+          { "t": "裙子", "means": "skirt" },
+          { "t": "太", "means": "too", "note": "It stands before the describing word.", "grammar": true },
+          { "t": "贵", "means": "expensive", "note": "No word for \"is\", as always with a describing word." },
+          { "t": "了！", "means": "goes with 太", "note": "太 opens the pair and 了 closes it.", "grammar": true },
+          { "t": "便宜", "means": "cheap" },
+          { "t": "一点儿，", "means": "a bit more", "note": "After a describing word it says what you would like: a bit cheaper.", "grammar": true },
+          { "t": "好", "means": "good, OK" },
+          { "t": "吗？", "means": "makes it a question" }
+        ]
+      },
+      "words": ["tai", "gui", "youdianr", "pianyi", "shi-834", "heshi", "jiu-721", "qunzi"],
+      "grammar": {
+        "title": "Before the word: a problem. After it: a wish.",
+        "body": [
+          "太 means \"too\". The describing word follows, and then 了: 太贵了, \"too expensive\". With something nice it's praise: 太好了, \"great!\". For \"not very\", use 不太, and this one has no 了: 不太贵.",
+          "有点儿 stands before the describing word and means \"a bit\": 有点儿贵, \"a bit expensive\". It has a small complaint in it. Use it when something isn't quite right, not for a compliment.",
+          "一点儿 stands after the describing word and means \"a bit more\": 便宜一点儿, \"a bit cheaper\". That is what you ask for. So 有点儿大 is the problem, and 小一点儿 is what you want."
+        ],
+        "pattern": "太 + word + 了 · 有点儿 + word · word + 一点儿",
+        "table": {
+          "head": ["Far too much", "A bit too much", "What you want"],
+          "rows": [["太 贵 了！", "有点儿 贵。", "便宜 一点儿。"], ["太 大 了！", "有点儿 大。", "小 一点儿。"], ["太 慢 了！", "有点儿 慢。", "快 一点儿。"], ["太 远 了！", "有点儿 远。", "近 一点儿。"]]
+        },
+        "examples": [
+          { "text": "太 贵 了！", "translation": "Too expensive!" },
+          { "text": "这 条 裤子 有点儿 大。", "translation": "These trousers are a bit big." },
+          { "text": "快 一点儿，好 吗？", "translation": "A bit faster, OK?" }
+        ],
+        "tip": "有点儿 goes first, because people complain first. 一点儿 comes after, with the wish.",
+        "check": {
+          "q": "You try on shoes and your toes hurt a little. What do you say about the shoes?",
+          "options": ["小一点儿。", "不太小。", "有点儿小。"],
+          "answer": 2,
+          "why": "The shoes have a small problem, so 有点儿 goes before 小. 小一点儿 would ask for a smaller pair."
+        }
+      },
+      "fill": [
+        { "text": "这 件 衣服 太 贵 __ ！", "translation": "This piece of clothing is too expensive!", "options": ["了", "吗", "很"], "answer": 0, "why": "太 and 了 are a pair. The describing word stands between them." },
+        {
+          "text": "这 条 裙子 __ 贵，我 不 买。",
+          "translation": "This skirt is a bit expensive, I'm not buying it.",
+          "options": ["一点儿", "有点儿", "不 太"],
+          "answer": 1,
+          "why": "Before a describing word you need 有点儿. It says that something isn't quite right."
+        },
+        { "text": "太 慢 了！快 __ ，好 吗？", "translation": "Too slow! A bit faster, OK?", "options": ["有点儿", "很", "一点儿"], "answer": 2, "why": "After the describing word comes 一点儿: 快一点儿, \"a bit faster\"." }
+      ],
+      "build": [
+        { "en": "This skirt is too expensive!", "tiles": ["这", "条", "裙子", "太", "贵", "了！"] },
+        { "en": "These trousers are a bit big.", "tiles": ["这", "条", "裤子", "有点儿", "大。"] },
+        { "en": "These shoes fit well, and they aren't expensive either.", "tiles": ["这", "双", "鞋", "很", "合适，", "也", "不 贵。"] }
+      ],
+      "grow": [
+        { "text": "太 贵 了！", "translation": "Too expensive!", "note": "Three syllables, and the seller knows what you think." },
+        { "text": "这 条 裙子 太 贵 了！", "translation": "This skirt is too expensive!", "note": "What you talk about goes in front." },
+        { "text": "这 条 裙子 太 贵 了，便宜 一点儿，好 吗？", "translation": "This skirt is too expensive. A bit cheaper, OK?", "note": "After the problem comes the wish." },
+        { "text": "这 条 裙子 太 贵 了，我 没有 五百 块，便宜 一点儿，好 吗？", "translation": "This skirt is too expensive, I don't have 500 kuai. A bit cheaper, OK?", "note": "A reason in the middle helps your case." }
+      ],
+      "mistakes": [
+        {
+          "en": "This skirt is a bit expensive.",
+          "wrong": "这 条 裙子 一点儿 贵。",
+          "right": "这 条 裙子 有点儿 贵。",
+          "why": "\"A bit\" stands before \"expensive\" in English, and you have to use 有点儿 there. 一点儿 only goes after the describing word."
+        },
+        { "en": "This is too expensive!", "wrong": "这 是 太 贵 了！", "right": "这 太 贵 了！", "why": "贵 is a describing word, so there is no 是. 太 follows directly." }
+      ],
+      "dialogue": {
+        "scene": "Anna stops at a market stall with skirts.",
+        "lines": [
+          { "who": "Anna", "text": "您 好，这 条 裙子 多少钱？", "translation": "Hello, how much is this skirt?" },
+          { "who": "Seller", "text": "三百 块。您 想 试 这 条 吗？", "translation": "300 kuai. Would you like to try this one on?" },
+          { "who": "Anna", "text": "太 贵 了！便宜 一点儿，好 吗？", "translation": "Too expensive! A bit cheaper, OK?" },
+          { "who": "Seller", "text": "二百八十 块。", "translation": "280 kuai." },
+          { "who": "Anna", "text": "那 条 呢？那 条 多少钱？", "translation": "What about that one? How much is that one?" },
+          { "who": "Seller", "text": "那 条 有点儿 旧，是 我 自己 的！", "translation": "That one is a bit old. It's my own!" },
+          { "who": "Anna", "text": "对不起！我 要 这 条。", "translation": "Sorry! I'll take this one." }
+        ],
+        "check": {
+          "q": "Why can't Anna buy the second skirt?",
+          "options": ["It belongs to the seller.", "It costs too much.", "It is too small."],
+          "answer": 0,
+          "why": "The seller says 是我自己的, \"it's my own\". The skirt isn't for sale."
+        }
+      },
+      "test": [
+        {
+          "q": "You are trying on a jacket and it is a little too big. What do you ask the assistant for?",
+          "options": ["有点儿小", "太小了", "小一点儿"],
+          "answer": 2,
+          "why": "A wish has 一点儿 after the describing word: 小一点儿, \"a bit smaller\". The other two complain that it is too small."
+        },
+        {
+          "q": "A friend shows you their new skirt. Which one is a real compliment?",
+          "options": ["有点儿漂亮。", "太漂亮了！", "漂亮一点儿。"],
+          "answer": 1,
+          "why": "太…了 can also praise: \"so pretty!\". 有点儿 sounds like a complaint, and 漂亮一点儿 asks for something prettier."
+        }
+      ],
+      "culture": "At street markets and small stalls you can bargain, and 便宜一点儿 is the usual way to start. In supermarkets and shops with price tags the price is fixed. On a tag you see 元 or ¥, but people say 块."
+    },
+    {
+      "slug": "colours-and-clothes",
+      "title": "Colours and clothes: the red one",
+      "goal": "Describe clothes and say which one you mean.",
+      "description": "Learn colours and clothes in Chinese, put 的 between a colour and a thing, and say \"the red one\" without a noun. With examples, a table and a dialogue.",
+      "intro": "In a shop you rarely want just any shirt. You want the white one, the cheap one, the new one. Chinese does all of this with the little word 的 that you know from 我的书. And it even saves you the word \"one\".",
+      "sentence": {
+        "text": "我 要 白色 的 衬衫，不 要 红色 的。",
+        "translation": "I want the white shirt, not the red one.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "要", "means": "want" },
+          { "t": "白色", "means": "white" },
+          { "t": "的", "means": "joins the colour to the thing", "note": "The same 的 as in 我的书. What stands before it tells you which one.", "grammar": true },
+          { "t": "衬衫，", "means": "shirt" },
+          { "t": "不", "means": "not" },
+          { "t": "要", "means": "want" },
+          { "t": "红色", "means": "red" },
+          { "t": "的。", "means": "the … one", "note": "The noun is left out, because everybody knows it's a shirt.", "grammar": true }
+        ]
+      },
+      "words": ["hongse", "baise", "chuan", "chenshan", "yanse", "heise", "lan", "lvse", "huangse"],
+      "grammar": {
+        "title": "Description + 的 + thing",
+        "body": [
+          "A description goes before the thing, with 的 in between: 白色的衬衫, \"white shirt\", 漂亮的裙子, \"pretty skirt\". If you count, the number and the measure word come first: 一件白色的衬衫.",
+          "When it's clear what you are talking about, leave the thing out and keep 的: 红色的, \"the red one\". It also works for more than one: 红色的 can be \"the red ones\".",
+          "Short descriptions with one syllable often need no 的: 新手机, \"new phone\", 大箱子, \"big suitcase\", 大衣, \"coat\". Add 很 and the 的 comes back: 很大的箱子."
+        ],
+        "pattern": "description + 的 (+ thing)",
+        "table": {
+          "head": ["English", "With the thing", "Without it"],
+          "rows": [["the red skirt / the red one", "红色 的 裙子", "红色 的"], ["the blue shirt / the blue one", "蓝色 的 衬衫", "蓝色 的"], ["the cheap trousers / the cheap ones", "便宜 的 裤子", "便宜 的"], ["my bag / mine", "我 的 包", "我 的"]]
+        },
+        "examples": [
+          { "text": "我 喜欢 绿色 的 衬衫。", "translation": "I like the green shirt." },
+          { "text": "红色 的 多少钱？", "translation": "How much is the red one?" },
+          { "text": "他 喜欢 穿 黑色 的 衣服。", "translation": "He likes wearing black clothes." }
+        ],
+        "tip": "When the thing disappears, 的 stays and keeps its place. That is your \"one\".",
+        "check": {
+          "q": "In a shop somebody says: 我买便宜的。 What are they buying?",
+          "options": ["Something, but for less money", "The cheap one", "Nothing, it is too expensive"],
+          "answer": 1,
+          "why": "便宜的 without a noun is \"the cheap one\". 便宜一点儿 would ask for a lower price."
+        }
+      },
+      "fill": [
+        { "text": "我 想 买 一 件 白色 __ 衬衫。", "translation": "I'd like to buy a white shirt.", "options": ["很", "的", "是"], "answer": 1, "why": "的 stands between the description and the thing." },
+        { "text": "你 的 手机 是 什么 __ ？", "translation": "What colour is your phone?", "options": ["颜色", "红色", "黑色"], "answer": 0, "why": "什么颜色 is \"what colour\". 红色 and 黑色 would be possible answers." },
+        { "text": "她 喜欢 __ 黑色 的 衣服。", "translation": "She likes wearing black clothes.", "options": ["做", "洗", "穿"], "answer": 2, "why": "穿 is \"to wear\" and also \"to put on\", for clothes and shoes." }
+      ],
+      "build": [
+        { "en": "I'd like to buy a white shirt.", "tiles": ["我", "想", "买", "一 件", "白色 的", "衬衫。"] },
+        { "en": "The red one is too expensive!", "tiles": ["红色", "的", "太", "贵", "了！"] },
+        { "en": "What colour is your phone?", "tiles": ["你", "的", "手机", "是", "什么", "颜色？"] }
+      ],
+      "grow": [
+        { "text": "我 想 买 衬衫。", "translation": "I'd like to buy a shirt.", "note": "Person, 想, verb, thing." },
+        { "text": "我 想 买 一 件 衬衫。", "translation": "I'd like to buy one shirt.", "note": "Clothes for the upper body are counted with 件." },
+        { "text": "我 想 买 一 件 白色 的 衬衫。", "translation": "I'd like to buy a white shirt.", "note": "The colour goes between the measure word and the thing, with 的." },
+        { "text": "我 想 买 一 件 白色 的 衬衫，不 要 太 贵 的。", "translation": "I'd like to buy a white shirt, but not one that's too expensive.", "note": "太贵的 has no noun: \"one that is too expensive\"." }
+      ],
+      "mistakes": [
+        { "en": "This is a very big suitcase.", "wrong": "这 是 一 个 很 大 箱子。", "right": "这 是 一 个 很 大 的 箱子。", "why": "大箱子 works without 的, but with 很 in front you need it." },
+        { "en": "I want the red one.", "wrong": "我 要 红色 一 个。", "right": "我 要 红色 的。", "why": "English needs the word \"one\". Chinese drops the noun and 的 does the job." }
+      ],
+      "dialogue": {
+        "scene": "Tom has just landed. Xiaomei helps to look for the suitcase.",
+        "lines": [
+          { "who": "Xiaomei", "text": "你 的 箱子 是 什么 颜色 的？", "translation": "What colour is your suitcase?" },
+          { "who": "Tom", "text": "黑色 的。", "translation": "Black." },
+          { "who": "Xiaomei", "text": "那个 黑色 的 是 你 的 吗？", "translation": "Is that black one yours?" },
+          { "who": "Tom", "text": "不 是，我 的 很 旧。", "translation": "No, mine is very old." },
+          { "who": "Xiaomei", "text": "这儿 的 箱子 都 是 黑色 的！", "translation": "All the suitcases here are black!" },
+          { "who": "Tom", "text": "我 的 箱子 上 有 一 {只|zhī} 黄色 的 鸟。", "translation": "There's a yellow bird on my suitcase." },
+          { "who": "Xiaomei", "text": "你 看，黄色 的 鸟！", "translation": "Look, a yellow bird!" }
+        ],
+        "check": { "q": "How do they find Tom's suitcase in the end?", "options": ["By its colour", "By the bird on it", "By Tom's name on it"], "answer": 1, "why": "All the suitcases are black. Only Tom's has 一只黄色的鸟 on it." }
+      },
+      "test": [
+        {
+          "q": "There are two bags on the table, a new one and an old one. Yours is the old one. What do you say?",
+          "options": ["旧的是我的。", "旧是我的。", "我的旧是。"],
+          "answer": 0,
+          "why": "旧的 is \"the old one\" and 我的 is \"mine\". Both leave out the word for bag, and both need 的."
+        },
+        {
+          "q": "How do you say \"a very pretty skirt\"?",
+          "options": ["一条很漂亮裙子", "一条的很漂亮裙子", "一条很漂亮的裙子"],
+          "answer": 2,
+          "why": "Number, measure word, description, 的, thing. With 很 in the description you can't leave out 的."
+        }
+      ],
+      "culture": "Red stands for good luck and joy: at New Year and at weddings, money is given in a red envelope, 红包. Never use a white envelope for it. White envelopes with money are for funerals."
+    },
+    {
+      "slug": "weather",
+      "title": "What's the weather like?",
+      "goal": "Ask about the weather and describe it.",
+      "description": "Talk about the weather in Chinese: ask 天气怎么样, say that it's raining without any word for \"it\", and describe summer and winter in simple sentences.",
+      "intro": "Before you leave the house or call a friend in another city, the weather is a safe topic. You learn to ask how something is with 怎么样. And you will see that Chinese weather needs neither \"it\" nor \"is\".",
+      "sentence": {
+        "text": "明天 天气 怎么样？下雨 吗？",
+        "translation": "What's the weather like tomorrow? Is it going to rain?",
+        "parts": [
+          { "t": "明天", "means": "tomorrow", "note": "Time comes early in the sentence." },
+          { "t": "天气", "means": "weather" },
+          { "t": "怎么样？", "means": "how is it?", "note": "It stands where the answer will go.", "grammar": true },
+          { "t": "下雨", "means": "to rain", "note": "Word for word \"fall rain\". There is no word for \"it\".", "grammar": true },
+          { "t": "吗？", "means": "makes it a question" }
+        ]
+      },
+      "words": ["tianqi", "zenmeyang", "xia-yu", "taiyang", "xiatian", "dongtian", "qiutian", "qing-420", "yin"],
+      "grammar": {
+        "title": "天气怎么样, and rain without \"it\"",
+        "body": [
+          "怎么样 asks what something is like. It goes to the end, where the description will stand: 天气怎么样？ gets 天气很好. It works for everything, not only the weather: 这件衬衫怎么样？",
+          "Describing words follow directly, without 是: 今天很冷. The sky can be 晴, \"clear\", or 阴, \"overcast\", as in 明天晴. For something pleasant in the middle, say 不冷也不热, \"neither cold nor hot\".",
+          "In \"it's raining\", nobody can say who \"it\" is, and Chinese doesn't try. You just say 下雨. If you look out and see that it has started, say 下雨了. For snow, put 雪 in the same place: 下雪."
+        ],
+        "pattern": "time or place + 天气 + 怎么样？",
+        "table": {
+          "head": ["Question", "Answer"],
+          "rows": [["今天 天气 怎么样？", "很 好，不 冷 也 不 热。"], ["明天 天气 怎么样？", "晴，有 太阳。"], ["外面 下雨 了 吗？", "下雨 了。"], ["北京 的 冬天 怎么样？", "很 冷，也 下 雪。"]]
+        },
+        "examples": [
+          { "text": "今天 天气 怎么样？", "translation": "What's the weather like today?" },
+          { "text": "外面 下雨 了。", "translation": "It's raining outside." },
+          { "text": "上海 的 夏天 很 热。", "translation": "Summer in Shanghai is very hot." }
+        ],
+        "tip": "Say what you see: rain falls, 下雨. Snow falls, 下雪. No \"it\", no \"is\".",
+        "check": { "q": "How do you say \"It's cold today\"?", "options": ["今天是它冷。", "今天很冷。", "冷今天。"], "answer": 1, "why": "The time comes first and the description follows with 很. No word for \"it\" and no 是." }
+      },
+      "fill": [
+        {
+          "text": "明天 天气 __ ？",
+          "translation": "What will the weather be like tomorrow?",
+          "options": ["什么", "怎么样", "吗"],
+          "answer": 1,
+          "why": "怎么样 asks for a description. 吗 only turns a complete sentence into a question."
+        },
+        { "text": "今天 不 冷 __ 不 热。", "translation": "Today it's neither cold nor hot.", "options": ["都", "和", "也"], "answer": 2, "why": "不…也不… is \"neither … nor\". 和 can't join two describing words here." },
+        { "text": "你 看，外面 __ 了！", "translation": "Look, it's raining outside!", "options": ["下雨", "太阳", "晴"], "answer": 0, "why": "下雨了 is all you need: rain is falling now. No word for \"it\"." }
+      ],
+      "build": [
+        {
+          "en": "What's the weather like in Beijing today?",
+          "tiles": ["北京", "今天", "的", "天气", "怎么样？"],
+          "also": [["今天", "北京", "的", "天气", "怎么样？"], ["今天", "的", "北京", "天气", "怎么样？"], ["北京", "的", "天气", "今天", "怎么样？"]]
+        },
+        { "en": "I really like autumn in Beijing.", "tiles": ["我", "很", "喜欢", "北京", "的", "秋天。"] },
+        { "en": "It isn't cold today, and it isn't hot either.", "tiles": ["今天", "不 冷", "也", "不 热。"] }
+      ],
+      "grow": [
+        { "text": "今天 很 热。", "translation": "It's very hot today.", "note": "Time and description. That is a whole sentence." },
+        { "text": "今天 天气 很 热。", "translation": "The weather is very hot today.", "note": "天气 says what is hot." },
+        { "text": "今天 北京 天气 很 热。", "translation": "The weather in Beijing is very hot today.", "note": "The place goes before the weather." },
+        { "text": "今天 北京 天气 很 热，太阳 很 大。", "translation": "The weather in Beijing is very hot today, and the sun is strong.", "note": "A strong sun is a \"big\" sun in Chinese." }
+      ],
+      "mistakes": [
+        { "en": "It's raining.", "wrong": "它 是 下雨 了。", "right": "下雨 了。", "why": "English needs \"it\" as a filler. Chinese starts right away with the rain." },
+        { "en": "The weather is good today.", "wrong": "今天 天气 是 好。", "right": "今天 天气 很 好。", "why": "Before a describing word there is no 是. A simple 很 stands there instead." }
+      ],
+      "dialogue": {
+        "scene": "David is in Shanghai and calls Xiaoyu in Beijing.",
+        "lines": [
+          { "who": "David", "text": "小雨，北京 天气 怎么样？", "translation": "Xiaoyu, what's the weather like in Beijing?" },
+          { "who": "Xiaoyu", "text": "很 好！有 太阳，不 冷 也 不 热。上海 呢？", "translation": "Very good! It's sunny, neither cold nor hot. How about Shanghai?" },
+          { "who": "David", "text": "有点儿 阴。你 看，下雨 了！", "translation": "A bit grey. Look, it's raining!" },
+          { "who": "Xiaoyu", "text": "你 有 伞 吗？", "translation": "Do you have an umbrella?" },
+          { "who": "David", "text": "有，在 北京，在 你 家！", "translation": "Yes, in Beijing, at your place!" },
+          { "who": "Xiaoyu", "text": "那 是 你 的 伞？太 漂亮 了，谢谢！", "translation": "That's your umbrella? It's so pretty, thank you!" }
+        ],
+        "check": {
+          "q": "What is David's problem?",
+          "options": ["It is too hot in Shanghai.", "Xiaoyu doesn't answer the phone.", "The umbrella is in another city."],
+          "answer": 2,
+          "why": "It has started to rain in Shanghai, and David's umbrella is 在北京, at Xiaoyu's place."
+        }
+      },
+      "test": [
+        {
+          "q": "You want to know what summer in Shanghai is like. How do you ask?",
+          "options": ["上海的夏天怎么样？", "上海的夏天什么？", "怎么样上海的夏天？"],
+          "answer": 0,
+          "why": "Name the thing first and put 怎么样 at the end, where the answer goes."
+        },
+        {
+          "q": "Somebody says about the weather: 不冷也不热。 What do they think of it?",
+          "options": ["Too hot", "Different every hour", "Just right"],
+          "answer": 2,
+          "why": "不…也不… is \"neither … nor\". Neither cold nor hot is what most people like best."
+        }
+      ],
+      "culture": "Northern cities such as Beijing have central heating that is switched on for a whole city in mid-November. South of the Huai River most homes don't have it. That is why many people say they feel colder indoors in a Shanghai winter than in Beijing."
+    },
+    {
+      "slug": "what-people-look-like",
+      "title": "What do they look like?",
+      "goal": "Describe people: height, hair, eyes and build.",
+      "description": "Describe people in Chinese: tall, short, slim, long hair, big eyes. Learn why Chinese says \"he hair very short\", and how to ask how tall somebody is.",
+      "intro": "You are picking somebody up at the station and have never met them. \"Tall, short hair, big eyes\" would help now. English says \"he has short hair\". Chinese goes another way: first the person, then the part, then what it's like.",
+      "sentence": {
+        "text": "他 个子 很 高，头发 很 短。",
+        "translation": "He is tall and has short hair.",
+        "parts": [
+          { "t": "他", "means": "he", "note": "The person comes first.", "grammar": true },
+          { "t": "个子", "means": "height", "note": "Then the part you describe.", "grammar": true },
+          { "t": "很", "means": "very", "note": "Often it only links, as in 我很好." },
+          { "t": "高，", "means": "tall" },
+          { "t": "头发", "means": "hair", "note": "The next part. 他 doesn't have to come again.", "grammar": true },
+          { "t": "很", "means": "very" },
+          { "t": "短。", "means": "short", "note": "For things: hair, trousers, a pencil." }
+        ]
+      },
+      "words": ["gezi", "toufa", "chang-314", "duan", "yanjing", "lian", "ai-502", "shou-840", "pang"],
+      "grammar": {
+        "title": "Person, then part, then description",
+        "body": [
+          "English says \"he has short hair\". Chinese says 他头发很短, word for word \"he, hair very short\". You name the person, then the part, then you describe it. There is no 有 and no 是.",
+          "Once you have named the person, you can go on with other parts: 她个子很高，头发很长，眼睛很大.",
+          "高 and 矮 are for tall and short people. 长 and 短 are for things, for example hair. If you don't want to hurt anybody, 不胖也不瘦 is a friendly way to describe a build.",
+          "To ask about height, put 多 before 高, as in 多大: 你多高？ The answer is a number of metres: 一米七, \"1.70 m\"."
+        ],
+        "pattern": "person + part + 很 + description",
+        "table": {
+          "head": ["Person", "Part", "What it's like"],
+          "rows": [["他", "个子", "很 高"], ["安娜", "头发", "很 长"], ["我 妹妹", "眼睛", "很 大"], ["我", "个子", "不 高 也 不 矮"]]
+        },
+        "examples": [
+          { "text": "我 妹妹 眼睛 很 大。", "translation": "My younger sister has big eyes." },
+          { "text": "他 不 胖 也 不 瘦。", "translation": "He is neither fat nor thin." },
+          { "text": "你 多 高？", "translation": "How tall are you?" }
+        ],
+        "tip": "Think of a camera: first the whole person, then it zooms in on the hair, then you see how long it is.",
+        "check": { "q": "How do you say \"Anna has long hair\"?", "options": ["安娜是很长头发。", "安娜头发很长。", "头发很长安娜。"], "answer": 1, "why": "Person, part, description: 安娜, 头发, 很长. Neither 有 nor 是 is needed." }
+      },
+      "fill": [
+        { "text": "他 __ 很 高，也 很 瘦。", "translation": "He is tall, and slim too.", "options": ["脸", "个子", "头发"], "answer": 1, "why": "个子 is a person's height or build. With 很高 it means \"tall\"." },
+        { "text": "她 头发 很 __ ，眼睛 很 大。", "translation": "She has short hair and big eyes.", "options": ["短", "矮", "瘦"], "answer": 0, "why": "Hair is 短. 矮 is the opposite of tall, for people." },
+        { "text": "你 哥哥 __ 高？", "translation": "How tall is your older brother?", "options": ["几", "什么", "多"], "answer": 2, "why": "多 before a describing word asks \"how …?\": 多高, 多大." }
+      ],
+      "build": [
+        { "en": "He is tall, and slim too.", "tiles": ["他", "个子", "很 高，", "也", "很 瘦。"] },
+        { "en": "My younger sister has big eyes.", "tiles": ["我", "妹妹", "眼睛", "很", "大。"] },
+        { "en": "How tall is your older brother?", "tiles": ["你", "哥哥", "多", "高？"] }
+      ],
+      "grow": [
+        { "text": "他 很 高。", "translation": "He is tall.", "note": "Person and description." },
+        { "text": "他 个子 很 高。", "translation": "He is tall.", "note": "个子 says that you mean body height. Both sentences are fine." },
+        { "text": "他 个子 很 高，头发 很 短。", "translation": "He is tall and has short hair.", "note": "The next part, without a second 他." },
+        { "text": "我 哥哥 个子 很 高，头发 很 短，眼睛 很 大。", "translation": "My older brother is tall, has short hair and big eyes.", "note": "And one more part. Now everybody can find him." }
+      ],
+      "mistakes": [
+        { "en": "She has long hair.", "wrong": "她 有 头发 很 长。", "right": "她 头发 很 长。", "why": "English uses \"has\". In Chinese you name the part and then describe it." },
+        { "en": "He is short.", "wrong": "他 很 短。", "right": "他 很 矮。", "why": "短 is for the length of things. A person who isn't tall is 矮." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming is at the station to pick up Anna's brother. He calls Anna.",
+        "lines": [
+          { "who": "Li Ming", "text": "安娜，我 在 车站。你 哥哥 个子 高 吗？", "translation": "Anna, I'm at the station. Is your brother tall?" },
+          { "who": "Anna", "text": "很 高，一 米 九。", "translation": "Very tall, 1.90." },
+          { "who": "Li Ming", "text": "头发 长 吗？", "translation": "Is his hair long?" },
+          { "who": "Anna", "text": "不 长，很 短。人 有点儿 瘦。", "translation": "Not long, very short. And he's a bit thin." },
+          { "who": "Li Ming", "text": "今天 穿 什么 衣服？", "translation": "What is he wearing today?" },
+          { "who": "Anna", "text": "红色 的 衬衫。", "translation": "A red shirt." },
+          { "who": "Li Ming", "text": "这儿 有 三 个 很 高 的 人，都 穿 红色 的 衬衫！", "translation": "There are three very tall people here, all in red shirts!" },
+          { "who": "Anna", "text": "对，他们 都 是 我 哥哥！", "translation": "That's right, they are all my brothers!" }
+        ],
+        "check": {
+          "q": "What did Li Ming not know?",
+          "options": ["Anna has three brothers.", "The train is late.", "Anna's brother has short hair."],
+          "answer": 0,
+          "why": "Li Ming asks about one brother. But 他们都是我哥哥: all three of them are Anna's brothers."
+        }
+      },
+      "test": [
+        {
+          "q": "Somebody asks you: 你多高？ What do they want to know?",
+          "options": ["How old you are", "How tall you are", "How far you live"],
+          "answer": 1,
+          "why": "多 before a describing word asks \"how\", and 高 is \"tall\". For your age they would say 你多大？"
+        },
+        {
+          "q": "How do you say \"He is short and has long hair\"?",
+          "options": ["他个子很短，头发很高。", "他是矮，有长头发很。", "他个子很矮，头发很长。"],
+          "answer": 2,
+          "why": "For height you need 矮, for hair 长. Name the part each time and then describe it."
+        }
+      ],
+      "culture": "Relatives and old friends may greet you with 你瘦了, \"you've got thinner\", or 你胖了, \"you've put on weight\". It sounds blunt, but it's usually meant as a sign that somebody has noticed how you're doing. To people you don't know well, better not say it."
+    },
+    {
+      "slug": "this-or-that",
+      "title": "Tea or coffee? 还是",
+      "goal": "Offer a choice, ask which one and answer such questions.",
+      "description": "Ask \"tea or coffee?\" in Chinese with 还是, say which one you want with 哪个, 这个 and 那个, and order a milk tea. With a dialogue and a short story.",
+      "intro": "Hot or iced? Black tea or green tea? Whoever orders a drink in China is asked one question after another. All of them have 还是 in the middle. You also learn to say \"which one\", \"this one\" and \"that one\", and what to answer when you don't mind.",
+      "sentence": {
+        "text": "你 想 喝 红茶 还是 绿茶？",
+        "translation": "Would you like black tea or green tea?",
+        "parts": [
+          { "t": "你", "means": "you" },
+          { "t": "想", "means": "would like" },
+          { "t": "喝", "means": "to drink" },
+          { "t": "红茶", "means": "black tea", "note": "Word for word \"red tea\"." },
+          { "t": "还是", "means": "or", "note": "It stands between the two choices and makes the sentence a question. No 吗 at the end.", "grammar": true },
+          { "t": "绿茶？", "means": "green tea" }
+        ]
+      },
+      "words": ["haishi", "nage-132", "zhege", "nage", "hongcha", "lvcha", "naicha", "bing-534"],
+      "grammar": {
+        "title": "A 还是 B? One of the two",
+        "body": [
+          "Put 还是 between two choices and you have a question: 你喝茶还是咖啡？ The rest keeps its normal order, and 吗 isn't needed. The choices can be things, descriptions or whole actions: 冰的还是热的？ 你今天去还是明天去？",
+          "To answer, say the one you want: 咖啡. If you don't mind, say 都可以, \"either is fine\".",
+          "哪个 asks \"which one?\". You answer with 这个, \"this one\", or 那个, \"that one\". The 个 in them is the measure word, so with clothes you say 哪件 and 这件.",
+          "还是 is the \"or\" of questions. In a plain statement such as \"in the morning I drink tea or coffee\", Chinese uses another word, 或者."
+        ],
+        "pattern": "A + 还是 + B？",
+        "table": {
+          "head": ["Question", "Answer"],
+          "rows": [["你 喝 茶 还是 咖啡？", "咖啡。"], ["你 要 冰 的 还是 热 的？", "冰 的。"], ["你 今天 去 还是 明天 去？", "明天 去。"], ["你 要 哪个？", "这个。"], ["这个 还是 那个？", "都 可以。"]]
+        },
+        "examples": [
+          { "text": "你 喝 奶茶 还是 咖啡？", "translation": "Do you want milk tea or coffee?" },
+          { "text": "你 喜欢 哪个？", "translation": "Which one do you like?" },
+          { "text": "都 可以。", "translation": "Either is fine." }
+        ],
+        "tip": "还是 is an \"or\" with the question mark built in.",
+        "check": {
+          "q": "How do you ask \"Would you like tea or coffee?\"",
+          "options": ["你喝茶还是咖啡吗？", "你喝茶和咖啡？", "你喝茶还是咖啡？"],
+          "answer": 2,
+          "why": "还是 stands between the choices and already makes the question, so 吗 has to go. 和 means \"and\"."
+        }
+      },
+      "fill": [
+        { "text": "你 要 冰 的 __ 热 的？", "translation": "Do you want it iced or hot?", "options": ["和", "还是", "也"], "answer": 1, "why": "还是 is the \"or\" between two choices in a question." },
+        { "text": "你 要 __ ？红茶 还是 绿茶？", "translation": "Which one do you want? Black tea or green tea?", "options": ["哪个", "这个", "那个"], "answer": 0, "why": "哪个 is \"which one\". 这个 and 那个 are the answers." },
+        { "text": "“你 喝 什么？” “ __ 可以。”", "translation": "\"What do you want to drink?\" \"Anything is fine.\"", "options": ["很", "不", "都"], "answer": 2, "why": "都可以 means that all the choices are fine with you." }
+      ],
+      "build": [
+        { "en": "Do you want milk tea or coffee?", "tiles": ["你", "喝", "奶茶", "还是", "咖啡？"] },
+        { "en": "Are you going today or tomorrow?", "tiles": ["你", "今天 去", "还是", "明天 去？"] },
+        { "en": "Which one is yours?", "tiles": ["哪个", "是", "你", "的？"] }
+      ],
+      "grow": [
+        { "text": "你 要 红茶 吗？", "translation": "Do you want black tea?", "note": "One drink, yes or no: 吗." },
+        { "text": "你 要 红茶 还是 绿茶？", "translation": "Do you want black tea or green tea?", "note": "Two drinks: 还是 comes in and 吗 goes out." },
+        { "text": "你 要 冰 红茶 还是 热 绿茶？", "translation": "Do you want iced black tea or hot green tea?", "note": "A short description stands right before the drink." },
+        { "text": "安娜，你 要 冰 红茶 还是 热 绿茶？", "translation": "Anna, do you want iced black tea or hot green tea?", "note": "A name in front, and it's clear who should answer." }
+      ],
+      "mistakes": [
+        { "en": "Do you want tea or coffee?", "wrong": "你 要 茶 还是 咖啡 吗？", "right": "你 要 茶 还是 咖啡？", "why": "吗 is for yes or no questions. A question with 还是 never has it." },
+        { "en": "Which shirt do you want?", "wrong": "你 要 哪个 件 衬衫？", "right": "你 要 哪 件 衬衫？", "why": "There is already a measure word in 哪个. For clothes, 件 takes the place of 个." }
+      ],
+      "dialogue": {
+        "scene": "Tom only wants something to drink. The assistant in the milk tea shop has a few questions.",
+        "lines": [
+          { "who": "Assistant", "text": "您 好！您 要 奶茶 还是 红茶？", "translation": "Hello! Would you like milk tea or black tea?" },
+          { "who": "Tom", "text": "奶茶。", "translation": "Milk tea." },
+          { "who": "Assistant", "text": "冰 的 还是 热 的？", "translation": "Iced or hot?" },
+          { "who": "Tom", "text": "冰 的。", "translation": "Iced." },
+          { "who": "Assistant", "text": "大 杯 还是 小 杯？", "translation": "A large cup or a small cup?" },
+          { "who": "Tom", "text": "都 可以。", "translation": "Either is fine." },
+          { "who": "Assistant", "text": "要 糖 还是 不 要 糖？", "translation": "With sugar or without?" },
+          { "who": "Tom", "text": "您 喜欢 哪个？我 要 那个！", "translation": "Which one do you like? I'll have that one!" }
+        ],
+        "check": { "q": "What do we know about Tom's drink?", "options": ["It is hot.", "It is iced.", "It has no milk in it."], "answer": 1, "why": "Tom answers 冰的. The size and the sugar are up to the assistant." }
+      },
+      "story": {
+        "title": "The blue skirt",
+        "lines": [
+          { "text": "今天 天气 很 好，不 冷 也 不 热。", "translation": "The weather is good today, neither cold nor hot." },
+          { "text": "小美 和 妈妈 在 商店 里 买 衣服。", "translation": "Xiaomei and her mother are in a shop buying clothes." },
+          { "text": "“妈妈，你 喜欢 红色 的 还是 绿色 的？”", "translation": "\"Mum, do you like the red one or the green one?\"" },
+          { "text": "“红色 的 太 贵 了，绿色 的 有点儿 短。”", "translation": "\"The red one is too expensive, and the green one is a bit short.\"" },
+          { "text": "“这 条 蓝色 的 怎么样？”", "translation": "\"What about this blue one?\"" },
+          { "text": "“这 条 很 漂亮，也 很 合适。我 要 这 条！”", "translation": "\"This one is very pretty, and it fits well too. I'll take it!\"" },
+          { "text": "“太 好 了！谢谢 妈妈！”", "translation": "\"Great! Thank you, Mum!\"" },
+          { "text": "“不 是 你 穿，是 我 穿。你 有 十 条 裙子！”", "translation": "\"It's not for you to wear, it's for me. You have ten skirts!\"" }
+        ],
+        "check": {
+          "q": "Who is going to wear the blue skirt?",
+          "options": ["Xiaomei", "Nobody, it is too short", "Xiaomei's mother"],
+          "answer": 2,
+          "why": "The mother says 是我穿, \"I'm the one who will wear it\". Xiaomei already has ten skirts."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend asks which of two films you want to see, and you really don't mind. What do you say?",
+          "options": ["都可以。", "哪个？", "还是。"],
+          "answer": 0,
+          "why": "都可以 says that both are fine. 哪个？ would ask the question back."
+        },
+        { "q": "How do you ask \"This one or that one?\"", "options": ["这个和那个？", "这个还是那个？", "哪个还是那个？"], "answer": 1, "why": "The choices are 这个 and 那个, and 还是 stands between them." }
+      ],
+      "culture": "What English calls black tea is 红茶, \"red tea\", in Chinese: the name comes from the colour of the drink, not of the leaves. There is also a 黑茶, \"black tea\", but that is a different, dark kind of tea. Its best-known relative is Pu'er from Yunnan."
+    }
+  ]
+}

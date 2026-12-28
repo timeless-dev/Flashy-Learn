@@ -1,0 +1,302 @@
+{
+  "slug": "first-sounds",
+  "title": "Read pinyin: tones and first sounds",
+  "goal": "Say your first Chinese words with the right tone.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "four-tones",
+      "title": "The four tones: mā, má, mǎ, mà",
+      "goal": "Hear and say the four tones, and your first eight words.",
+      "description": "Learn the four tones of Mandarin Chinese with one syllable, ma, and say your first eight words: mum, dad, cat, horse and more. For total beginners.",
+      "intro": "Chinese is written in characters, and a character doesn't tell you how to say it. So learners, and schoolchildren in China too, use pinyin: the sounds of Chinese in Latin letters. You already know most of the letters. The new part is the little mark on top, the tone.",
+      "letters": [
+        { "char": "mā", "sound": "1st tone: high and flat", "hint": "Like \"mma\" in \"mama\", held on one high note, as if you were singing. Don't let it drop.", "say": "妈" },
+        { "char": "má", "sound": "2nd tone: rising", "hint": "Your voice climbs, as when you ask \"What?\" because you didn't hear.", "say": "麻" },
+        { "char": "mǎ", "sound": "3rd tone: low", "hint": "Go down as low as you can and stay there. When nothing follows, it may rise a little at the end.", "say": "马" },
+        { "char": "mà", "sound": "4th tone: falling", "hint": "Start high and drop fast, like a firm \"No!\"", "say": "骂" },
+        { "char": "ma", "sound": "no mark: light", "hint": "Short and soft, with no melody of its own. It leans on the syllable before it. You hear it at the end of this word.", "say": "妈妈" },
+        { "char": "b", "sound": "b, without the buzz", "hint": "Like the p in \"spy\". No puff of air comes out.", "say": "八" },
+        { "char": "d", "sound": "d, without the buzz", "hint": "Like the t in \"stay\". No puff of air here either.", "say": "大" },
+        { "char": "i", "sound": "ee", "hint": "Like \"ee\" in \"see\". The mark takes the place of the dot: ī, í, ǐ, ì.", "say": "笔" },
+        { "char": "y", "sound": "y", "hint": "Like \"y\" in \"yes\". Before i you hardly hear it: yi sounds like \"ee\".", "say": "一" },
+        { "char": "ao", "sound": "ow", "hint": "Like \"ow\" in \"now\". The mark sits on the a: āo, áo, ǎo, ào.", "say": "猫" }
+      ],
+      "sounds": ["{妈|mā}", "{麻|má}", "{马|mǎ}", "{骂|mà}", "{八|bā}", "{爸|bà}", "{搭|dā}", "{答|dá}", "{打|dǎ}", "{大|dà}", "{包|bāo}", "{猫|māo}", "{毛|máo}", "{一|yī}"],
+      "words": ["mama", "baba", "ma-764", "da", "ba", "mao", "yi", "bao"],
+      "grammar": {
+        "title": "The melody is part of the word",
+        "body": [
+          "In English your voice goes up and down to show how you feel. In Chinese it is part of the word itself. Say ma high and flat, and it means \"mum\". Say it low, and it means \"horse\".",
+          "There are four tones, and a mark over the vowel draws each one: ā is flat, á climbs, ǎ dips and à falls. A syllable without a mark is light. You say it short and soft, like the second half of 妈妈.",
+          "Watch out for your English habits. When you are unsure, your voice goes up at the end, and in Chinese that makes a 2nd tone. Decide on the tone first, then say the word with confidence."
+        ],
+        "pattern": "mā flat · má up · mǎ low · mà down · ma light",
+        "table": {
+          "head": ["Tone", "Your voice", "Example"],
+          "rows": [["1st: ā", "high and flat", "妈 mum"], ["2nd: á", "rises", "麻 hemp"], ["3rd: ǎ", "low", "马 horse"], ["4th: à", "falls", "骂 to scold"], ["light: a", "short and soft", "妈妈 mum"]]
+        },
+        "examples": [
+          { "text": "妈妈", "translation": "mum (high and flat, then light)" },
+          { "text": "爸爸", "translation": "dad (falling, then light)" },
+          { "text": "大 马", "translation": "a big horse (falling, then low)" }
+        ],
+        "tip": "Draw the mark in the air with your finger while you say the word. Your voice follows your hand.",
+        "check": { "q": "Which one means \"horse\"?", "options": ["mā", "má", "mǎ", "mà"], "answer": 2, "why": "马 has the 3rd tone, the low one. The mark dips, and so does your voice." }
+      },
+      "build": [
+        { "en": "mum, mother", "tiles": ["m", "ā", "m", "a"], "spell": true, "say": "妈妈" },
+        { "en": "dad, father", "tiles": ["b", "à", "b", "a"], "spell": true, "say": "爸爸" },
+        { "en": "sweater (the two parts mean \"wool\" and \"clothes\")", "tiles": ["m", "áo", "y", "ī"], "spell": true, "say": "毛衣" }
+      ],
+      "test": [
+        {
+          "q": "Your voice starts high and drops fast. Which tone is that?",
+          "options": ["1st tone, as in mā", "2nd tone, as in má", "3rd tone, as in mǎ", "4th tone, as in mà"],
+          "answer": 3,
+          "why": "The mark on à falls from left to right, just like your voice. 大 and the first half of 爸爸 have it."
+        },
+        {
+          "q": "How do you say the second half of 妈妈 (māma)?",
+          "options": ["Short and soft", "High and flat again", "Low, with a dip"],
+          "answer": 0,
+          "why": "A syllable without a mark is light. Only the first ma is high and flat."
+        }
+      ],
+      "culture": "Chinese children practise tones with a tongue twister: 妈妈骑马，马慢，妈妈骂马. Mum rides a horse, the horse is slow, mum scolds the horse. Nearly every word in it is ma or something close to it."
+    },
+    {
+      "slug": "puff-of-air",
+      "title": "b or p, d or t, g or k",
+      "goal": "Hear the puff of air that tells b from p, d from t and g from k.",
+      "description": "In Chinese pinyin, b and p, d and t, g and k differ only by a puff of air. Hear the pairs, test yourself with a sheet of paper and learn eight words.",
+      "intro": "Hold your hand in front of your mouth and say \"spy\", then \"pie\". With \"pie\" you feel a puff of air, with \"spy\" you don't. English speakers never notice this. In Chinese it decides which word you say.",
+      "letters": [
+        { "char": "p", "sound": "p with a puff", "hint": "Like the p in \"pie\", with more air. A sheet of paper in front of your mouth has to move.", "say": "怕" },
+        { "char": "t", "sound": "t with a puff", "hint": "Like the t in \"tie\", with a strong puff of air.", "say": "他" },
+        { "char": "g", "sound": "g, without the buzz", "hint": "Like the k in \"sky\". No air comes out.", "say": "高" },
+        { "char": "k", "sound": "k with a puff", "hint": "Like the k in \"kite\", with a strong puff of air.", "say": "苦" },
+        { "char": "h", "sound": "h with some friction", "hint": "Rougher than an English h, a bit like breathing on a cold window.", "say": "好" },
+        { "char": "e", "sound": "uh", "hint": "Say \"uh\" with your tongue pulled back and your lips spread. On its own it is never the e of \"bed\".", "say": "饿" },
+        { "char": "o", "sound": "aw", "hint": "On its own it only follows b, p, m, f and w, and starts with a tiny w: po sounds like \"pwaw\".", "say": "破" },
+        { "char": "u", "sound": "oo", "hint": "Like \"oo\" in \"food\", with tight round lips, as if you were blowing out a candle.", "say": "古" },
+        { "char": "w", "sound": "w", "hint": "Like \"w\" in \"way\". Before u you hardly hear it: wu sounds like \"oo\".", "say": "五" }
+      ],
+      "sounds": ["{爸|bà}", "{怕|pà}", "{搭|dā}", "{他|tā}", "{读|dú}", "{图|tú}", "{哥|gē}", "{科|kē}", "{古|gǔ}", "{苦|kǔ}", "{喝|hē}", "{饿|è}", "{破|pò}", "{五|wǔ}"],
+      "words": ["hao", "gao", "pao", "ku", "wu", "e", "ya", "ditu"],
+      "grammar": {
+        "title": "Air or no air",
+        "body": [
+          "Pinyin b, d and g look like English letters, but your throat doesn't buzz when you say them. They sound close to the p, t and k in \"spy\", \"stay\" and \"sky\". What makes p, t and k different is a strong puff of air.",
+          "So listen for the air, not for a buzz. 爸 has none, 怕 (to be afraid) has a lot. Both have the falling tone, and everything else is the same.",
+          "One more letter to watch: e, when it is the whole ending. In 饿, \"hungry\", and 喝, \"to drink\", it is a sound from the back of your mouth, close to \"uh\". Never read it like the e in \"bed\"."
+        ],
+        "pattern": "no air: b, d, g · puff of air: p, t, k",
+        "table": {
+          "head": ["No air", "Puff of air"],
+          "rows": [["爸 bà", "怕 pà"], ["搭 dā", "他 tā"], ["哥 gē", "科 kē"], ["古 gǔ", "苦 kǔ"]]
+        },
+        "examples": [
+          { "text": "地图", "translation": "map (d without air, then t with a puff)" },
+          { "text": "好", "translation": "good" },
+          { "text": "五", "translation": "five" }
+        ],
+        "tip": "Hold a thin sheet of paper in front of your lips. It moves with pà, tā and kǔ, and hangs still with bà, dā and gǔ.",
+        "check": {
+          "q": "You say dú and tú. What is the only difference?",
+          "options": ["The tone", "A puff of air", "The vowel"],
+          "answer": 1,
+          "why": "Both rise, and both end in u. With t a puff of air comes out, with d it doesn't."
+        }
+      },
+      "build": [
+        { "en": "map", "tiles": ["d", "ì", "t", "ú"], "spell": true, "say": "地图" },
+        { "en": "to run, to jog", "tiles": ["p", "ǎo", "b", "ù"], "spell": true, "say": "跑步" },
+        { "en": "scary", "tiles": ["k", "ě", "p", "à"], "spell": true, "say": "可怕" }
+      ],
+      "test": [
+        { "q": "Which letter is said with a strong puff of air?", "options": ["b", "d", "g", "k"], "answer": 3, "why": "p, t and k have the puff. b, d and g are said without it." },
+        {
+          "q": "How do you read the e in hē, \"to drink\"?",
+          "options": ["Like the e in \"bed\"", "Like the ee in \"see\"", "Close to \"uh\", far back in the mouth"],
+          "answer": 2,
+          "why": "Alone at the end of a syllable, e is a sound from the back: hē, gē, è."
+        }
+      ],
+      "culture": "Pinyin became China's official spelling in 1958. A team led by the linguist Zhou Youguang worked it out over three years. He lived to be 111 and is often called the father of pinyin."
+    },
+    {
+      "slug": "simple-endings",
+      "title": "n, l, f and five easy endings",
+      "goal": "Read words that end in ai, ei, ou, an and en.",
+      "description": "Read more Chinese in pinyin: the first letters n, l and f, and the endings ai, ei, ou, an and en, with audio and eight everyday words like dog and door.",
+      "intro": "A Chinese syllable is built from two blocks: a first sound and an ending. Today you get three first sounds that you know from English and five endings that come up all the time. With them you can say \"come\", \"buy\", \"look\" and \"dog\".",
+      "letters": [
+        { "char": "n", "sound": "n", "hint": "Like \"n\" in \"no\".", "say": "南" },
+        { "char": "l", "sound": "l", "hint": "Like \"l\" in \"left\", light and clear.", "say": "来" },
+        { "char": "f", "sound": "f", "hint": "Like \"f\" in \"father\".", "say": "饭" },
+        { "char": "ai", "sound": "eye", "hint": "Like \"eye\". The mark sits on the a: ài.", "say": "爱" },
+        { "char": "ei", "sound": "ay", "hint": "Like \"ay\" in \"day\".", "say": "飞" },
+        { "char": "ou", "sound": "oh", "hint": "Like \"o\" in \"go\".", "say": "狗" },
+        { "char": "an", "sound": "ahn", "hint": "The \"a\" of \"father\", a little further forward, then n.", "say": "慢" },
+        { "char": "en", "sound": "un", "hint": "Like \"en\" in \"taken\": a short \"uh\", then n.", "say": "门" }
+      ],
+      "sounds": ["{来|lái}", "{爱|ài}", "{买|mǎi}", "{飞|fēi}", "{黑|hēi}", "{累|lèi}", "{狗|gǒu}", "{头|tóu}", "{饭|fàn}", "{慢|màn}", "{看|kàn}", "{门|mén}", "{笨|bèn}", "{男|nán}"],
+      "words": ["lai", "kan", "mai", "gou", "fan", "men-400", "fei", "man"],
+      "grammar": {
+        "title": "First sound + ending + tone",
+        "body": [
+          "Every syllable is an ending with a tone, and most have a first sound in front: m + én = mén. There is never a group like \"str\" at the start, and the only consonants at the end are n, ng and, in a few words, r.",
+          "ai and ei are easy to mix up when you read, because English spells them in so many ways. ai is \"eye\", ei is \"ay\": 买, \"to buy\", rhymes with \"my\", and 飞, \"to fly\", rhymes with \"day\".",
+          "Where does the tone mark go when there are two vowels? On a or e if there is one: lái, fēi. In ou it sits on the o: gǒu."
+        ],
+        "pattern": "m + én = mén · f + ēi = fēi · g + ǒu = gǒu",
+        "table": {
+          "head": ["Ending", "Sounds like", "Example"],
+          "rows": [["ai", "eye", "来 to come"], ["ei", "day", "飞 to fly"], ["ou", "go", "狗 dog"], ["an", "ahn", "看 to look"], ["en", "taken", "门 door"]]
+        },
+        "examples": [
+          { "text": "开 门", "translation": "open the door" },
+          { "text": "买 饭", "translation": "to buy a meal" },
+          { "text": "看 狗", "translation": "to look at the dog" }
+        ],
+        "tip": "Read the ending first, then put the first sound in front: ǒu, gǒu.",
+        "check": { "q": "Which word rhymes with English \"day\"?", "options": ["mǎi", "fēi", "gǒu"], "answer": 1, "why": "ei sounds like \"ay\" in \"day\". ai is \"eye\", and ou is \"oh\"." }
+      },
+      "build": [
+        { "en": "cooked rice", "tiles": ["m", "ǐ", "f", "àn"], "spell": true, "say": "米饭" },
+        { "en": "open the door", "tiles": ["k", "āi", "m", "én"], "spell": true, "say": "开门" },
+        { "en": "blackboard", "tiles": ["h", "ēi", "b", "ǎn"], "spell": true, "say": "黑板" }
+      ],
+      "test": [
+        {
+          "q": "How do you read lái, \"to come\"?",
+          "options": ["Like \"lay\"", "Like \"lee\"", "Like \"lie\", rising"],
+          "answer": 2,
+          "why": "ai is always \"eye\", so lai sounds like \"lie\". The mark tells you that your voice rises."
+        },
+        {
+          "q": "On which letter does the tone mark of the syllable gou go?",
+          "options": ["On the o", "On the u", "On the g"],
+          "answer": 0,
+          "why": "In ou the mark sits on the o: gǒu. If there is an a or an e, it gets the mark."
+        }
+      ],
+      "culture": "The word 饭 means cooked rice and also a whole meal. That is how important rice is, above all in the south of China. In the north people have traditionally eaten more wheat: noodles, dumplings and steamed buns."
+    },
+    {
+      "slug": "nose-endings",
+      "title": "an or ang, en or eng",
+      "goal": "Hear and say the endings with ng.",
+      "description": "Tell an from ang and en from eng in Chinese. Hear the pairs side by side, learn where your tongue goes, and pick up words like cold, soup and lamp.",
+      "intro": "Is it fàn or fàng, mén or mèng? One ending stops at your teeth, the other at the back of your mouth. You make both in English every day, in \"sun\" and \"sung\". Now you only have to do it on purpose.",
+      "letters": [
+        { "char": "ang", "sound": "ahng", "hint": "The \"a\" of \"father\", then \"ng\" as in \"song\". Your mouth stays open.", "say": "忙" },
+        { "char": "eng", "sound": "ung", "hint": "Close to \"ung\" in \"hungry\", with your tongue pulled back.", "say": "冷" },
+        { "char": "ong", "sound": "oong", "hint": "The \"oo\" of \"book\", then \"ng\". Keep your lips round.", "say": "东" }
+      ],
+      "sounds": ["{饭|fàn}", "{放|fàng}", "{蓝|lán}", "{狼|láng}", "{盆|pén}", "{朋|péng}", "{门|mén}", "{梦|mèng}", "{汤|tāng}", "{冷|lěng}", "{疼|téng}", "{东|dōng}", "{红|hóng}", "{龙|lóng}"],
+      "words": ["leng", "dong-597", "tang-1720", "deng-588", "dong", "deng", "feng", "teng"],
+      "grammar": {
+        "title": "Stop at the teeth or at the back",
+        "body": [
+          "For n, the tip of your tongue touches the ridge behind your upper teeth. For ng it stays down, and the back of your tongue closes instead. Say \"sun\" and \"sung\" slowly and feel the difference.",
+          "There is no hard g at the end. 冷 ends like \"sing\", not like \"finger\". Let the sound ring through your nose and stop.",
+          "The vowel helps you too. In an the a is a bit brighter, in ang it is dark and wide open. 饭 is \"a meal\", 放 is \"to put\"."
+        ],
+        "pattern": "tip of the tongue: an, en · back of the tongue: ang, eng, ong",
+        "table": {
+          "head": ["With n", "With ng"],
+          "rows": [["饭 meal", "放 to put"], ["蓝 blue", "狼 wolf"], ["盆 basin", "朋 friend"], ["门 door", "梦 dream"]]
+        },
+        "examples": [
+          { "text": "好 疼", "translation": "it really hurts" },
+          { "text": "灯", "translation": "lamp" },
+          { "text": "东门", "translation": "the east gate" }
+        ],
+        "tip": "After ng your mouth is still open. After n your tongue is up. Freeze at the end of the word and check.",
+        "check": {
+          "q": "Where is the tip of your tongue at the end of tāng, \"soup\"?",
+          "options": ["Behind the upper teeth", "Down, it touches nothing at the top", "Between the teeth"],
+          "answer": 1,
+          "why": "ng is made at the back of the mouth, so the tip stays down. It goes up only for n."
+        }
+      },
+      "build": [
+        { "en": "friend", "tiles": ["p", "éng", "y", "ou"], "spell": true, "say": "朋友" },
+        { "en": "to help, to give a hand", "tiles": ["b", "āng", "m", "áng"], "spell": true, "say": "帮忙" },
+        { "en": "lantern", "tiles": ["d", "ēng", "l", "ong"], "spell": true, "say": "灯笼" }
+      ],
+      "test": [
+        { "q": "Which word ends at the back of the mouth?", "options": ["fàn", "mén", "lán", "lěng"], "answer": 3, "why": "lěng ends in ng. All the others end in n, with the tip of the tongue up." },
+        {
+          "q": "How does the end of dōng, \"east\", sound?",
+          "options": ["Like the end of \"song\", without a hard g", "Like \"dog\", with a hard g", "Like the end of \"done\""],
+          "answer": 0,
+          "why": "ng is one sound that rings through the nose. You never hear a separate g after it."
+        }
+      ],
+      "culture": "Not everybody in China keeps an and ang, or en and eng, apart. In much of the south people often mix them up, so you will hear lěng said like lěn. They understand each other from the situation, and they will understand you."
+    },
+    {
+      "slug": "j-q-x",
+      "title": "j, q, x and the smiling i",
+      "goal": "Say j, q and x with a smile, and count six, seven and nine.",
+      "description": "Chinese j, q and x have no exact match in English. Learn where your tongue goes, hear them with audio, and read money, new, small, six, seven and nine.",
+      "intro": "Smile, put the tip of your tongue behind your lower teeth and leave it there. Now say \"cheese\". That is almost a Chinese q. The three sounds of this lesson are all made with this smile, and nearly every sentence has one.",
+      "letters": [
+        { "char": "j", "sound": "j with a smile", "hint": "Like the j in \"jeep\", with a wide smile, the tongue tip down and no puff of air.", "say": "鸡" },
+        { "char": "q", "sound": "ch with a smile", "hint": "Like the ch in \"cheese\", with a wide smile and a puff of air. It is never a k.", "say": "七" },
+        { "char": "x", "sound": "sh with a smile", "hint": "Like the sh in \"sheep\" with a wide smile, close to a hissed s.", "say": "西" },
+        { "char": "iao", "sound": "yow", "hint": "\"ee\" sliding into the \"ow\" of \"now\".", "say": "小" },
+        { "char": "ie", "sound": "yeh", "hint": "Like \"ye\" in \"yes\".", "say": "写" },
+        { "char": "iu", "sound": "yo", "hint": "Like \"yo\" in \"yo-yo\". It is short for i + ou.", "say": "六" },
+        { "char": "ian", "sound": "yen", "hint": "Like \"yen\". The a sounds like the e in \"bed\".", "say": "钱" },
+        { "char": "in", "sound": "een", "hint": "Like \"een\" in \"seen\", a little shorter.", "say": "新" },
+        { "char": "ing", "sound": "ing", "hint": "Like \"ing\" in \"sing\".", "say": "听" }
+      ],
+      "sounds": ["{鸡|jī}", "{七|qī}", "{西|xī}", "{姐|jiě}", "{写|xiě}", "{小|xiǎo}", "{桥|qiáo}", "{九|jiǔ}", "{六|liù}", "{钱|qián}", "{见|jiàn}", "{新|xīn}", "{请|qǐng}", "{星|xīng}"],
+      "words": ["xiao", "qian", "xin", "ting", "liu", "qi", "jiu", "xie-901"],
+      "grammar": {
+        "title": "Three sounds, one smile",
+        "body": [
+          "For j, q and x the tip of your tongue stays down behind your lower teeth, and your lips are wide. The middle of your tongue does the work. Only the air changes: j has none, q has a puff, x flows on.",
+          "Two endings don't sound the way they look. ian is \"yen\", not \"ee-an\": 钱, \"money\", sounds like \"chyen\". And iu hides an o: 六, \"six\", sounds like \"lyo\".",
+          "When i and u stand together, the tone mark sits on the second one: liù, jiǔ. You will see the same with ui."
+        ],
+        "pattern": "j no air · q puff of air · x flows on",
+        "table": {
+          "head": ["Ending", "Sounds like", "Example"],
+          "rows": [["iao", "yow", "小 small"], ["ie", "yeh", "鞋 shoes"], ["iu", "yo", "九 nine"], ["ian", "yen", "钱 money"], ["in", "een", "新 new"], ["ing", "ing", "听 to listen"]]
+        },
+        "examples": [
+          { "text": "新 鞋", "translation": "new shoes" },
+          { "text": "小 猫", "translation": "a small cat, a kitten" },
+          { "text": "七", "translation": "seven" }
+        ],
+        "tip": "No smile, no j, q or x. Check yourself in the mirror or in your phone's camera.",
+        "check": {
+          "q": "How do you say the word qián, \"money\"?",
+          "options": ["Like \"kee-ann\"", "Like \"chyen\", rising", "Like \"kwen\""],
+          "answer": 1,
+          "why": "q is a ch with a smile, never a k, and ian sounds like \"yen\"."
+        }
+      },
+      "build": [
+        { "en": "older sister", "tiles": ["j", "iě", "j", "ie"], "spell": true, "say": "姐姐" },
+        { "en": "tomorrow", "tiles": ["m", "íng", "t", "iān"], "spell": true, "say": "明天" },
+        { "en": "wallet (the two parts mean \"money\" and \"bag\")", "tiles": ["q", "ián", "b", "āo"], "spell": true, "say": "钱包" }
+      ],
+      "test": [
+        {
+          "q": "Where is the tip of your tongue when you say x?",
+          "options": ["Curled up and back", "Between your teeth", "Behind your lower teeth"],
+          "answer": 2,
+          "why": "j, q and x are all made with the tip down and a smile. The middle of the tongue comes up."
+        },
+        { "q": "Which word rhymes with \"yo-yo\"?", "options": ["liù", "xiě", "xīn", "xiǎo"], "answer": 0, "why": "iu is short for i + ou, so 六 sounds like \"lyo\" with a falling tone." }
+      ],
+      "culture": "You can show any number up to ten with one hand in China. For six, stretch out your thumb and little finger. Sellers at noisy markets use these signs all the time. Six is a lucky number, because it reminds people of things going smoothly."
+    }
+  ]
+}

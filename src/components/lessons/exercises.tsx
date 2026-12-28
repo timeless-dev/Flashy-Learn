@@ -98,7 +98,9 @@ export function ChoiceStep({ exercise, active, onAnswer }: { exercise: ChoiceExe
   }, [active, choose]);
 
   const optionIsTerm = type === "reverse" || type === "fill" || type === "sound" || type === "mistake";
-  const gap = type === "fill" ? exercise.text!.split("__") : null;
+  // Japanese and Chinese are written without spaces, also around the gap.
+  const joined = code === "ja" || code === "zh";
+  const gap = type === "fill" ? exercise.text!.split("__").map((s) => (joined ? s.trim() : s)) : null;
   return (
     <div>
       <Prompt>
@@ -225,7 +227,7 @@ export function BuildStep({ exercise, onAnswer }: { exercise: BuildExercise; onA
   const check = () => {
     const right = isRightOrder(build, placed);
     setResult(right);
-    if (settings.autoplayAudio) say.text(right ? made(placed) : sentence);
+    if (settings.autoplayAudio) say.text(build.say ?? (right ? made(placed) : sentence));
     onAnswer(right);
   };
 
@@ -270,6 +272,7 @@ export function BuildStep({ exercise, onAnswer }: { exercise: BuildExercise; onA
           <p>
             {!result && (build.spell ? "It is spelled: " : "The right order is: ")}
             <b lang={code} className="font-kr"><ScriptText text={result ? made(placed) : sentence} /></b>
+            {build.say && <span lang={code} className="font-kr">, {build.say}</span>}
             {build.spell && !result && <span lang={code} className="font-kr"> ({build.tiles.join(" + ")})</span>}
           </p>
         </Feedback>

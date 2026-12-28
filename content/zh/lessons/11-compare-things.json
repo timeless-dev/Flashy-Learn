@@ -1,0 +1,544 @@
+{
+  "slug": "compare-things",
+  "title": "Compare things",
+  "goal": "Compare people, places and things.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "bigger-than",
+      "title": "Bigger than: 比",
+      "goal": "Compare two people or things and say how big the difference is.",
+      "description": "Compare things in Chinese with 比: taller, cheaper, two years older. Learn the word order, how to say by how much, and why 很 has to go.",
+      "intro": "Which way is faster? Which apples are cheaper? English changes the word for that: fast, faster. Chinese leaves the word alone and uses 比 instead. You also learn to say how big the difference is.",
+      "sentence": {
+        "text": "地铁 比 公交车 快 一点儿。",
+        "translation": "The subway is a bit faster than the bus.",
+        "parts": [
+          { "t": "地铁", "means": "the subway", "note": "The winner of the comparison comes first." },
+          { "t": "比", "means": "than, compared with", "note": "It stands between the two things.", "grammar": true },
+          { "t": "公交车", "means": "the bus" },
+          { "t": "快", "means": "fast", "note": "It stays the same. There is no ending like \"-er\"." },
+          { "t": "一点儿。", "means": "a bit", "note": "How big the difference is comes last.", "grammar": true }
+        ]
+      },
+      "words": ["bi", "duo", "nan-778", "rongyi", "shao", "anjing", "fangbian", "gongjin"],
+      "grammar": {
+        "title": "A 比 B + adjective",
+        "body": [
+          "Start with the winner, then 比, then the other one, and only then the adjective: 地铁比公交车快. In English \"faster\" comes before \"than the bus\". In Chinese \"compared with the bus\" comes first.",
+          "How much more? Say it after the adjective: 一点儿 is \"a bit\", 得多 is \"much\", and a number says it exactly: 大两岁, \"two years older\", or 贵十块, \"ten yuan more expensive\".",
+          "Don't put 很 or 太 before the adjective here. 很 describes one thing. 比 already compares two.",
+          "For amounts use 多 and 少: 今天的人比昨天多, \"there are more people today than yesterday\"."
+        ],
+        "pattern": "A + 比 + B + adjective (+ how much)",
+        "table": {
+          "head": ["Difference", "Example", "Meaning"],
+          "rows": [
+            ["not said", "哥哥 比 我 高。", "My older brother is taller than me."],
+            ["a bit", "哥哥 比 我 高 一点儿。", "He's a bit taller than me."],
+            ["a lot", "哥哥 比 我 高 得 多。", "He's much taller than me."],
+            ["a number", "哥哥 比 我 大 两 岁。", "He's two years older than me."],
+            ["an amount", "哥哥 的 书 比 我 的 多。", "He has more books than me."]
+          ]
+        },
+        "examples": [
+          { "text": "今天 比 昨天 冷。", "translation": "Today is colder than yesterday." },
+          { "text": "这 件 衬衫 比 那 件 贵 二十 块。", "translation": "This shirt is twenty yuan more expensive than that one." },
+          { "text": "坐 地铁 比 开车 方便 得 多。", "translation": "Taking the subway is much more convenient than driving." }
+        ],
+        "tip": "The character 比 shows two people next to each other, as if somebody wanted to see who is taller.",
+        "check": {
+          "q": "How do you say \"Today is hotter than yesterday\"?",
+          "options": ["今天比昨天很热。", "今天热比昨天。", "今天比昨天热。"],
+          "answer": 2,
+          "why": "Both things come first, with 比 between them. Then comes the adjective, without 很."
+        }
+      },
+      "fill": [
+        { "text": "飞机 __ 火车 快。", "translation": "A plane is faster than a train.", "options": ["很", "比", "离"], "answer": 1, "why": "比 stands between the two things you compare. 离 is for distances." },
+        {
+          "text": "妹妹 比 我 小 __ 。",
+          "translation": "My younger sister is three years younger than me.",
+          "options": ["三 岁", "三 点", "第三"],
+          "answer": 0,
+          "why": "The difference in age is counted with 岁, and it stands after the adjective."
+        },
+        { "text": "第三 题 比 第二 题 __ 。", "translation": "Question three is harder than question two.", "options": ["很 难", "太 难", "难"], "answer": 2, "why": "After 比 the adjective stands without 很 or 太." }
+      ],
+      "build": [
+        { "en": "My room is quieter than yours.", "tiles": ["我 的 房间", "比", "你 的", "安静。"] },
+        { "en": "Apples are a bit more expensive than bananas.", "tiles": ["苹果", "比", "香蕉", "贵", "一点儿。"] },
+        { "en": "Reading is much easier than writing.", "tiles": ["读", "比", "写", "容易", "得 多。"] }
+      ],
+      "grow": [
+        { "text": "坐 火车 快。", "translation": "The train is faster.", "note": "An adjective alone, without 很, already sounds like a comparison." },
+        { "text": "坐 火车 比 开车 快。", "translation": "The train is faster than driving.", "note": "比 and the other way to travel go before the adjective." },
+        { "text": "坐 火车 比 开车 快 一点儿。", "translation": "The train is a bit faster than driving.", "note": "The difference stands after the adjective." },
+        { "text": "坐 火车 比 开车 快 一 个 小时。", "translation": "The train is one hour faster than driving.", "note": "An exact number takes the place of 一点儿." },
+        { "text": "坐 火车 去 上海 比 开车 快 一 个 小时。", "translation": "Going to Shanghai by train is one hour faster than driving.", "note": "Where you go follows how you go." }
+      ],
+      "mistakes": [
+        { "en": "Anna is taller than me.", "wrong": "安娜 比 我 很 高。", "right": "安娜 比 我 高。", "why": "很 can't stand in a sentence with 比. For \"much taller\" say 高得多." },
+        {
+          "en": "My phone is newer than yours.",
+          "wrong": "我 的 手机 新 比 你 的。",
+          "right": "我 的 手机 比 你 的 新。",
+          "why": "English says \"newer\" first and \"than yours\" after it. In Chinese the adjective waits until both things are named."
+        }
+      ],
+      "dialogue": {
+        "scene": "Anna stops at a fruit stall and looks at the apples.",
+        "lines": [
+          { "who": "Anna", "text": "您 好！苹果 多少钱 一 公斤？", "translation": "Hello! How much is a kilo of apples?" },
+          { "who": "Seller", "text": "红 的 十 块，绿 的 八 块。", "translation": "The red ones are ten yuan, the green ones eight." },
+          { "who": "Anna", "text": "红 的 比 绿 的 好吃 吗？", "translation": "Do the red ones taste better than the green ones?" },
+          { "who": "Seller", "text": "好吃 得 多！你 尝尝。", "translation": "Much better! Try one." },
+          { "who": "Anna", "text": "很 好吃！超市 的 比 您 的 便宜 两 块。", "translation": "Delicious! The ones in the supermarket are two yuan cheaper than yours." },
+          { "who": "Seller", "text": "我 的 比 超市 的 大！", "translation": "But mine are bigger than the supermarket's!" },
+          { "who": "Anna", "text": "好，我 要 两 公斤 红 的。", "translation": "OK, I'll take two kilos of the red ones." }
+        ],
+        "check": {
+          "q": "What is true about the red apples?",
+          "options": ["They are the cheapest at the stall.", "They taste better than the green ones.", "They are smaller than the ones in the supermarket."],
+          "answer": 1,
+          "why": "Anna asks 红的比绿的好吃吗？, and the answer is 好吃得多: much better."
+        }
+      },
+      "test": [
+        {
+          "q": "You are 25 and Li Ming is 28. What do you say?",
+          "options": ["我比李明大三岁。", "李明比我三岁大。", "李明大比我三岁。", "李明比我大三岁。"],
+          "answer": 3,
+          "why": "Li Ming is older, so Li Ming comes first. The number stands after the adjective: 大三岁."
+        },
+        { "q": "How do you say \"The park is much quieter than the school\"?", "options": ["公园比学校安静得多。", "公园比学校很安静。", "公园得多安静比学校。"], "answer": 0, "why": "得多, \"much\", follows the adjective. 很 can't be used with 比." }
+      ],
+      "culture": "At Chinese markets fruit and vegetables are usually sold by the 斤 (jīn), which is exactly half a kilo. So when a price looks surprisingly low, check whether it is for one 斤 or one 公斤."
+    },
+    {
+      "slug": "the-same-as",
+      "title": "The same as: 跟…一样",
+      "goal": "Say that two people or things are the same, different or alike.",
+      "description": "Say as tall as, the same as and different from in Chinese with 跟…一样 and 不一样, and use 像 for people who look alike. With audio and practice.",
+      "intro": "Same phone, same hobby, same nose as your dad? With 跟…一样 you say that two things are the same. You can also add an adjective and get \"as tall as\". And 像 tells you who somebody looks like.",
+      "sentence": {
+        "text": "弟弟 跟 爸爸 一样 高。",
+        "translation": "My younger brother is as tall as Dad.",
+        "parts": [
+          { "t": "弟弟", "means": "my younger brother" },
+          { "t": "跟", "means": "with", "note": "It links the two people you compare, like \"and\".", "grammar": true },
+          { "t": "爸爸", "means": "Dad" },
+          { "t": "一样", "means": "the same", "note": "It comes after both people.", "grammar": true },
+          { "t": "高。", "means": "tall", "note": "It says in what way they are the same. No 很 before it." }
+        ]
+      },
+      "words": ["gen", "yiyang", "xiang-896", "butong", "aihao", "xingqu", "shengao", "nianji"],
+      "grammar": {
+        "title": "A 跟 B 一样",
+        "body": [
+          "Word for word, A 跟 B 一样 is \"A with B the same\". First you name both, then you say that they are the same: 我的手机跟你的一样, \"my phone is the same as yours\".",
+          "Add an adjective after 一样 and you get \"as … as\": 我跟你一样高, \"I'm as tall as you\". The adjective needs no 很, because 一样 already says how much.",
+          "For \"not the same\", put 不 before 一样: 我的爱好跟你的不一样. 不同 also says \"different\", but sounds a little more formal.",
+          "像 is a verb, \"to be like, to look like\": 她很像她妈妈, \"she looks a lot like her mum\". It takes 很 and 不."
+        ],
+        "pattern": "A + 跟 + B + 一样 (+ adjective)",
+        "table": {
+          "head": ["Meaning", "Example", "In English"],
+          "rows": [
+            ["the same", "我 的 手机 跟 你 的 一样。", "My phone is the same as yours."],
+            ["as … as", "我 跟 哥哥 一样 高。", "I'm as tall as my older brother."],
+            ["different", "我 的 爱好 跟 你 的 不 一样。", "My hobby is different from yours."],
+            ["different, more formal", "我们 的 兴趣 不同。", "We have different interests."],
+            ["looks like", "她 很 像 她 妈妈。", "She looks a lot like her mum."]
+          ]
+        },
+        "examples": [
+          { "text": "我 的 身高 跟 姐姐 一样。", "translation": "My height is the same as my older sister's." },
+          { "text": "北京 跟 上海 很 不 一样。", "translation": "Beijing is very different from Shanghai." },
+          { "text": "你 很 像 你 爸爸。", "translation": "You look a lot like your dad." }
+        ],
+        "tip": "跟 opens and 一样 closes. The one you compare with sits in between.",
+        "check": { "q": "How do you say \"I'm as tall as my mum\"?", "options": ["我一样高跟妈妈。", "我跟妈妈一样高。", "我跟妈妈高一样。"], "answer": 1, "why": "First both people with 跟, then 一样, and the adjective last." }
+      },
+      "fill": [
+        { "text": "我 的 裙子 __ 你 的 一样。", "translation": "My skirt is the same as yours.", "options": ["比", "离", "跟"], "answer": 2, "why": "跟 and 一样 belong together. 比 is for differences." },
+        { "text": "这 两 张 照片 __ 一样。", "translation": "These two photos aren't the same.", "options": ["不", "没", "别"], "answer": 0, "why": "一样 describes something, so \"not\" is 不." },
+        { "text": "妹妹 很 __ 妈妈。", "translation": "My younger sister looks a lot like Mum.", "options": ["跟", "像", "一样"], "answer": 1, "why": "像 is a verb, so the person follows directly. 一样 would need 跟 before 妈妈." }
+      ],
+      "build": [
+        { "en": "My hobby is the same as yours.", "tiles": ["我 的 爱好", "跟", "你 的", "一样。"] },
+        { "en": "Today is as hot as yesterday.", "tiles": ["今天", "跟", "昨天", "一样", "热。"] },
+        { "en": "My older brother's interests are different from mine.", "tiles": ["哥哥 的 兴趣", "跟", "我 的", "不 一样。"] }
+      ],
+      "grow": [
+        { "text": "我们 一样。", "translation": "We are the same.", "note": "一样 can stand alone after \"we\" or \"they\"." },
+        { "text": "我们 一样 高。", "translation": "We are the same height.", "note": "The adjective says in what way." },
+        { "text": "我 跟 你 一样 高。", "translation": "I'm as tall as you.", "note": "Now both people are named, with 跟 between them." },
+        { "text": "我 跟 你 哥哥 一样 高。", "translation": "I'm as tall as your older brother.", "note": "你哥哥 needs no 的, because it's about family." },
+        { "text": "我 现在 跟 你 哥哥 一样 高 了。", "translation": "Now I'm as tall as your older brother.", "note": "现在 goes before 跟, and 了 shows that this is new." }
+      ],
+      "mistakes": [
+        {
+          "en": "My schoolbag is the same as yours.",
+          "wrong": "我 的 书包 是 一样 跟 你 的。",
+          "right": "我 的 书包 跟 你 的 一样。",
+          "why": "In English \"the same\" comes before \"as yours\". In Chinese 跟你的 comes first, and 是 isn't needed."
+        },
+        { "en": "I'm as busy as you.", "wrong": "我 跟 你 一样 很 忙。", "right": "我 跟 你 一样 忙。", "why": "一样 goes directly before the adjective. There is no room for 很." }
+      ],
+      "dialogue": {
+        "scene": "Xiaoyu shows Anna an old photo of two girls.",
+        "lines": [
+          { "who": "Anna", "text": "小雨，这 两 个 人 是 谁？", "translation": "Xiaoyu, who are these two?" },
+          { "who": "Xiaoyu", "text": "是 我 和 我 姐姐。", "translation": "It's me and my older sister." },
+          { "who": "Anna", "text": "你们 很 像！现在 你 跟 姐姐 一样 高 吗？", "translation": "You look so alike! Are you as tall as your sister now?" },
+          { "who": "Xiaoyu", "text": "对，我们 的 身高 一样。", "translation": "Yes, we're the same height." },
+          { "who": "Anna", "text": "你们 的 爱好 也 一样 吗？", "translation": "Are your hobbies the same too?" },
+          { "who": "Xiaoyu", "text": "不 一样。我 喜欢 跳舞，姐姐 喜欢 打 篮球。", "translation": "No. I like dancing, and my sister likes playing basketball." },
+          { "who": "Anna", "text": "这 是 你，对 吗？", "translation": "This is you, right?" },
+          { "who": "Xiaoyu", "text": "不 对，这 是 我 姐姐！", "translation": "Wrong, that's my sister!" }
+        ],
+        "check": {
+          "q": "In what way are the two sisters different?",
+          "options": ["In their hobbies", "In their height", "In their faces"],
+          "answer": 0,
+          "why": "Anna asks about 爱好, and Xiaoyu says 不一样: one dances, the other plays basketball."
+        }
+      },
+      "test": [
+        {
+          "q": "Xiaoyu is in year two and Xiaomei is in year three. What fits?",
+          "options": ["她们的年级一样。", "她们的年级没一样。", "她们的年级不一样。", "她们不的年级一样。"],
+          "answer": 2,
+          "why": "Two and three are different, and 不 goes directly before 一样."
+        },
+        { "q": "What does 他跟我一样大 mean?", "options": ["He is older than me.", "He is as old as me.", "He looks like me."], "answer": 1, "why": "跟…一样 makes \"as … as\". With people, 大 is about age." }
+      ],
+      "culture": "When someone asks about your 身高, the answer is in metres: 一米七 (yì mǐ qī) is one metre seventy. The last zero isn't said, so you hear the metre and just one more number."
+    },
+    {
+      "slug": "not-as-big",
+      "title": "Not as big as: 没有…那么",
+      "goal": "Say that something is not as big, cheap or good as something else.",
+      "description": "Say not as big as in Chinese with 没有…那么, learn how it mirrors 比, and soften your words with 比较, quite. Real examples, audio and practice.",
+      "intro": "Sometimes you want to compare from the other side: \"my city is not as big as Shanghai\". For this Chinese uses a word you know well, 没有. You also learn 比较, which makes a statement a little softer.",
+      "sentence": {
+        "text": "我们 的 城市 没有 上海 那么 大。",
+        "translation": "Our city isn't as big as Shanghai.",
+        "parts": [
+          { "t": "我们 的", "means": "our" },
+          { "t": "城市", "means": "city" },
+          { "t": "没有", "means": "is not as", "note": "Usually \"don't have\". Here: it doesn't reach the size of Shanghai.", "grammar": true },
+          { "t": "上海", "means": "Shanghai", "note": "The bigger one comes second." },
+          { "t": "那么", "means": "that, so", "note": "\"That big\". You can leave it out.", "grammar": true },
+          { "t": "大。", "means": "big" }
+        ]
+      },
+      "words": ["name", "zheme", "bijiao", "chengshi", "difang", "lao", "jiandan", "wan-215"],
+      "grammar": {
+        "title": "A 没有 B 那么 + adjective",
+        "body": [
+          "Think of 没有 as \"doesn't reach\": 弟弟没有我那么高, \"my younger brother doesn't reach my height\", so he isn't as tall as me. The second one is always ahead.",
+          "那么 points at something further away, 这么 at something near you or at yourself: 上海那么大, but 我这么高. In short sentences you can leave them out: 今天没有昨天冷.",
+          "This is how Chinese normally turns a 比 sentence around. You can't add how much, though. For \"two years\" or \"a bit\" you need 比.",
+          "比较 before an adjective means \"quite, fairly\": 今天比较冷. It doesn't need a second thing to compare with."
+        ],
+        "pattern": "A + 没有 + B (+ 那么 / 这么) + adjective",
+        "table": {
+          "head": ["With 比", "The other way round"],
+          "rows": [["上海 比 西安 大。", "西安 没有 上海 那么 大。"], ["飞机 比 火车 快。", "火车 没有 飞机 那么 快。"], ["夏天 比 春天 热。", "春天 没有 夏天 那么 热。"], ["我 比 你 忙。", "你 没有 我 这么 忙。"]]
+        },
+        "examples": [
+          { "text": "这个 地方 没有 公园 那么 安静。", "translation": "This place isn't as quiet as the park." },
+          { "text": "今天 没有 昨天 冷。", "translation": "It's not as cold today as yesterday." },
+          { "text": "今天 的 作业 比较 简单。", "translation": "Today's homework is fairly easy." }
+        ],
+        "tip": "没有 is \"doesn't have\": Xi'an doesn't have Shanghai's size.",
+        "check": { "q": "汤姆没有李明那么高。 Who is taller?", "options": ["Tom", "Li Ming", "They are the same height"], "answer": 1, "why": "没有 says that Tom doesn't reach Li Ming's height. The second one is ahead." }
+      },
+      "fill": [
+        { "text": "春天 __ 夏天 那么 热。", "translation": "Spring isn't as hot as summer.", "options": ["没有", "不", "比"], "answer": 0, "why": "\"Not as … as\" is 没有. 不 can't stand before a noun like 夏天." },
+        { "text": "你 没有 我 __ 忙。", "translation": "You're not as busy as me.", "options": ["很", "太", "这么"], "answer": 2, "why": "Before the adjective only 这么 or 那么 fits. 这么 points at the speaker." },
+        { "text": "第三 题 __ 简单。", "translation": "Question three is fairly easy.", "options": ["比", "比较", "没有"], "answer": 1, "why": "比较 means \"fairly\". 比 and 没有 would need a second thing." }
+      ],
+      "build": [
+        { "en": "My phone isn't as new as yours.", "tiles": ["我 的 手机", "没有", "你 的", "那么", "新。"] },
+        {
+          "en": "I got up quite late today.",
+          "tiles": ["我", "今天", "起床", "比较", "晚。"],
+          "also": [["今天", "我", "起床", "比较", "晚。"]]
+        },
+        { "en": "The train isn't as expensive as the plane.", "tiles": ["火车", "没有", "飞机", "那么", "贵。"] }
+      ],
+      "grow": [
+        { "text": "这个 地方 不 大。", "translation": "This place isn't big.", "note": "不 is enough when you don't compare." },
+        { "text": "这个 地方 没有 北京 大。", "translation": "This place isn't as big as Beijing.", "note": "With a second place 不 turns into 没有." },
+        { "text": "这个 地方 没有 北京 那么 大。", "translation": "This place isn't as big as Beijing.", "note": "那么 makes it clearer: not that big." },
+        { "text": "这个 地方 没有 北京 那么 大，也 比较 安静。", "translation": "This place isn't as big as Beijing, and it's quite quiet too.", "note": "比较 softens the second adjective. It stands after 也." }
+      ],
+      "mistakes": [
+        { "en": "It's not as cold today as yesterday.", "wrong": "今天 没有 那么 冷 昨天。", "right": "今天 没有 昨天 那么 冷。", "why": "English puts \"as yesterday\" at the end. In Chinese 昨天 comes right after 没有." },
+        { "en": "I'm two years younger than my older sister.", "wrong": "我 没有 姐姐 大 两 岁。", "right": "我 比 姐姐 小 两 岁。", "why": "没有 can't take a number. When you say how much, use 比." }
+      ],
+      "dialogue": {
+        "scene": "David is visiting Wang Fang in Beijing. They are eating Wang Fang's homemade dumplings.",
+        "lines": [
+          { "who": "Wang Fang", "text": "大卫，你 家 在 哪儿？", "translation": "David, where's your home?" },
+          { "who": "David", "text": "在 英国，一 个 比较 老 的 城市。", "translation": "In Britain, in quite an old city." },
+          { "who": "Wang Fang", "text": "那儿 跟 北京 一样 大 吗？", "translation": "Is it as big as Beijing?" },
+          { "who": "David", "text": "没有 北京 这么 大，也 没有 这么 多 人。", "translation": "It's not as big as Beijing, and there aren't as many people." },
+          { "who": "Wang Fang", "text": "那儿 的 东西 贵 不 贵？", "translation": "Are things expensive there?" },
+          { "who": "David", "text": "很 贵。北京 没有 那儿 那么 贵。", "translation": "Very. Beijing isn't as expensive." },
+          { "who": "Wang Fang", "text": "那儿 的 饺子 好吃 吗？", "translation": "Are the dumplings there good?" },
+          { "who": "David", "text": "没有 你 的 饺子 这么 好吃！", "translation": "Not as good as your dumplings!" }
+        ],
+        "check": {
+          "q": "What does David say about the city back home?",
+          "options": ["It is as big as Beijing.", "It has more people than Beijing.", "It is more expensive than Beijing."],
+          "answer": 2,
+          "why": "北京没有那儿那么贵: Beijing doesn't reach the prices there, so David's city is ahead."
+        }
+      },
+      "test": [
+        {
+          "q": "Your suitcase is small, your friend's is big. What do you say?",
+          "options": ["你的箱子没有我的那么大。", "我的箱子没有那么大你的。", "我的箱子没有你的那么大。", "我的箱子不你的那么大。"],
+          "answer": 2,
+          "why": "The small one comes first, then 没有, the big one, 那么 and the adjective."
+        },
+        {
+          "q": "What does 今天的考试比较难 mean?",
+          "options": ["Today's exam is quite hard.", "Today's exam is harder than yesterday's exam.", "Today's exam isn't that hard."],
+          "answer": 0,
+          "why": "比较 before an adjective is \"quite\". Nothing is said about another exam."
+        }
+      ],
+      "culture": "老 also stands in front of family names. Colleagues who know each other well may call an older Mr. Wang 老王 and a younger one 小王. It sounds friendly, but wait until others do it, and don't use it for your boss."
+    },
+    {
+      "slug": "the-best",
+      "title": "Even better, the best: 更 and 最",
+      "goal": "Say that something is even better or the best, and name your favourites.",
+      "description": "Learn 更 and 最 in Chinese: even bigger, the biggest, my favourite animal. Clear word order with 的, a trip to the zoo and practice with audio.",
+      "intro": "Two small words take you up the ladder. 更 is \"even more\" and 最 is \"the most\". They go before the adjective, and the adjective never changes. With 最喜欢 you can finally talk about your favourites.",
+      "sentence": {
+        "text": "我 最 喜欢 的 动物 是 大熊猫。",
+        "translation": "My favourite animal is the giant panda.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "最", "means": "most", "note": "It stands before the word it makes stronger.", "grammar": true },
+          { "t": "喜欢", "means": "like" },
+          { "t": "的", "means": "links it to the noun", "note": "我最喜欢的 is \"the one I like most\", your favourite.", "grammar": true },
+          { "t": "动物", "means": "animal" },
+          { "t": "是", "means": "is" },
+          { "t": "大熊猫。", "means": "giant panda" }
+        ]
+      },
+      "words": ["zui", "geng", "dongwu", "daxiongmao", "dongwuyuan", "shijie", "you-yisi", "jijie"],
+      "grammar": {
+        "title": "更 is one step up, 最 is the top",
+        "body": [
+          "最 makes \"-est\" or \"most\": 最大, \"the biggest\", 最有意思, \"the most interesting\". It works the same way before verbs of feeling: 我最喜欢春天, \"I like spring best\".",
+          "Before a noun you need 的: 最大的城市, \"the biggest city\". If it's clear what you mean, leave the noun out: 我要最便宜的, \"I want the cheapest one\".",
+          "更 means \"even more\". It builds on something that is already so: 昨天很热，今天更热, \"yesterday was hot, today is even hotter\". You can use it with 比 too: 上海比北京更热.",
+          "The group you choose from comes first: 世界上最高的人, \"the tallest person in the world\"."
+        ],
+        "pattern": "更 / 最 + adjective or 喜欢 · 最 + adjective + 的 + noun",
+        "table": {
+          "head": ["Plain", "Even more", "The most"],
+          "rows": [["好", "更 好", "最 好"], ["贵", "更 贵", "最 贵"], ["有意思", "更 有意思", "最 有意思"], ["喜欢", "更 喜欢", "最 喜欢"]]
+        },
+        "examples": [
+          { "text": "春天 很 漂亮，秋天 更 漂亮。", "translation": "Spring is beautiful, and autumn is even more beautiful." },
+          { "text": "哪个 季节 最 冷？", "translation": "Which season is the coldest?" },
+          { "text": "这 是 北京 最 大 的 动物园。", "translation": "This is the biggest zoo in Beijing." }
+        ],
+        "tip": "更 is one step higher. 最 is the top, and there is no step above it.",
+        "check": { "q": "How do you say \"the most interesting book\"?", "options": ["有意思最的书", "最书有意思", "最有意思的书"], "answer": 2, "why": "最 goes before the adjective, and 的 links it to the noun." }
+      },
+      "fill": [
+        { "text": "昨天 很 冷，今天 __ 冷。", "translation": "Yesterday was cold, and today is even colder.", "options": ["更", "最", "太"], "answer": 0, "why": "更 builds on what you said before: cold, and one step more." },
+        { "text": "我们 家 妹妹 __ 高。", "translation": "In our family my younger sister is the tallest.", "options": ["比", "更", "最"], "answer": 2, "why": "Out of a whole group there is one at the top: 最." },
+        { "text": "这 是 最 便宜 __ 裙子。", "translation": "This is the cheapest skirt.", "options": ["是", "的", "很"], "answer": 1, "why": "Between 最便宜 and the noun you need 的." }
+      ],
+      "build": [
+        { "en": "Which animal do you like best?", "tiles": ["你", "最", "喜欢", "哪个", "动物？"] },
+        { "en": "Tom is taller than me, and Li Ming is even taller.", "tiles": ["汤姆", "比", "我", "高，", "李明", "更", "高。"] },
+        { "en": "This is the quietest place in the city.", "tiles": ["这", "是", "城市 里", "最", "安静 的", "地方。"] }
+      ],
+      "grow": [
+        { "text": "大熊猫 很 可爱。", "translation": "Giant pandas are cute.", "note": "A plain sentence with 很." },
+        { "text": "大熊猫 是 可爱 的 动物。", "translation": "Giant pandas are cute animals.", "note": "With a noun at the end you need 是 and 的." },
+        { "text": "大熊猫 是 最 可爱 的 动物。", "translation": "Giant pandas are the cutest animals.", "note": "最 stands before the adjective." },
+        { "text": "大熊猫 是 世界 上 最 可爱 的 动物。", "translation": "Giant pandas are the cutest animals in the world.", "note": "The group, 世界上, goes before 最." }
+      ],
+      "mistakes": [
+        { "en": "This is the most expensive phone.", "wrong": "这 是 最 贵 手机。", "right": "这 是 最 贵 的 手机。", "why": "最贵 describes the noun, so 的 has to link them." },
+        { "en": "I like tea best.", "wrong": "我 喜欢 茶 最。", "right": "我 最 喜欢 茶。", "why": "\"Best\" comes last in English. 最 stands before the verb it makes stronger." }
+      ],
+      "dialogue": {
+        "scene": "Xiaomei and Tom are at the zoo.",
+        "lines": [
+          { "who": "Xiaomei", "text": "汤姆，你 最 喜欢 什么 动物？", "translation": "Tom, what's your favourite animal?" },
+          { "who": "Tom", "text": "我 最 喜欢 猫。你 呢？", "translation": "I like cats best. And you?" },
+          { "who": "Xiaomei", "text": "大熊猫！你 看，那 {只|zhī} 很 胖。", "translation": "Giant pandas! Look, that one is fat." },
+          { "who": "Tom", "text": "旁边 那 {只|zhī} 更 胖！大熊猫 最 喜欢 做 什么？", "translation": "The one next to it is even fatter! What do pandas like doing best?" },
+          { "who": "Xiaomei", "text": "吃 和 睡觉。", "translation": "Eating and sleeping." },
+          { "who": "Tom", "text": "跟 我 一样！", "translation": "Just like me!" },
+          { "who": "Xiaomei", "text": "对！大熊猫 比 你 更 可爱！", "translation": "That's right! But pandas are even cuter than you!" }
+        ],
+        "check": {
+          "q": "What do Tom and the pandas have in common?",
+          "options": ["They are both fat.", "They both like eating and sleeping.", "They both like cats."],
+          "answer": 1,
+          "why": "Xiaomei says 吃和睡觉, and Tom answers 跟我一样, \"the same as me\"."
+        }
+      },
+      "test": [
+        {
+          "q": "Three shirts cost 100, 200 and 300 yuan. What do you say about the last one?",
+          "options": ["这件贵最。", "这件最贵。", "这件很更贵。", "这件比最贵。"],
+          "answer": 1,
+          "why": "It is the top of the group, so 最, directly before the adjective."
+        },
+        {
+          "q": "Somebody says 明天更冷. What does that tell you about today?",
+          "options": ["It is cold today too.", "Today is warm.", "Today is the coldest day."],
+          "answer": 0,
+          "why": "更 means \"even more\", so it is already cold and tomorrow goes one step further."
+        }
+      ],
+      "culture": "The name 大熊猫 is made of \"big\", \"bear\" and \"cat\". In the wild, giant pandas live only in the mountains of Sichuan, Shaanxi and Gansu, and they spend about half of the day eating bamboo."
+    },
+    {
+      "slug": "more-and-more",
+      "title": "More and more: 越来越",
+      "goal": "Say how things are changing, and how one change brings another.",
+      "description": "Say more and more in Chinese with 越来越, and the more the better with 越…越…. Talk about weather, progress and a new life, with a short story.",
+      "intro": "The days get colder, your Chinese gets better. When something changes step by step, Chinese uses 越来越. And with 越…越… you say that two things grow together: the more you practise, the better you get.",
+      "sentence": {
+        "text": "我 的 汉语 水平 越来越 高 了。",
+        "translation": "My Chinese is getting better and better.",
+        "parts": [
+          { "t": "我 的", "means": "my" },
+          { "t": "汉语", "means": "Chinese" },
+          { "t": "水平", "means": "level", "note": "A level is usually 高 or 低, high or low." },
+          { "t": "越来越", "means": "more and more", "note": "It stands directly before the word that grows, here the adjective.", "grammar": true },
+          { "t": "高", "means": "high" },
+          { "t": "了。", "means": "shows a change", "note": "Things weren't like this before.", "grammar": true }
+        ]
+      },
+      "words": ["yue-959", "shuiping", "tigao", "lianxi", "shenghuo", "xiguan", "huanjing", "bianhua"],
+      "grammar": {
+        "title": "越来越 and 越…越…",
+        "body": [
+          "越来越 + adjective means \"more and more\": 天气越来越热了, \"it's getting hotter and hotter\". Because this is a change, 了 usually stands at the end.",
+          "It also goes before verbs like 喜欢 and 习惯: 我越来越喜欢这个地方了. Don't add 很 or 更. 越来越 already says how much.",
+          "Two single 越 tie two things together: 越 A 越 B, \"the more A, the more B\". 孩子越跑越快, \"the child runs faster and faster\". If the two parts have different subjects, each one stands before its own 越: 天气越冷，人越少."
+        ],
+        "pattern": "越来越 + adjective + 了 · 越 + A + 越 + B",
+        "table": {
+          "head": ["Pattern", "Example", "Meaning"],
+          "rows": [
+            ["越来越 + adjective", "天气 越来越 热 了。", "It's getting hotter and hotter."],
+            ["越来越 + verb", "我 越来越 习惯 了。", "I'm getting more and more used to it."],
+            ["越 … 越 …", "他 越 说 越 快。", "The longer he talks, the faster he gets."],
+            ["two subjects", "天气 越 冷，水果 越 贵。", "The colder the weather, the more expensive the fruit."]
+          ]
+        },
+        "examples": [
+          { "text": "我们 的 生活 越来越 方便 了。", "translation": "Our life is getting more and more convenient." },
+          { "text": "孩子 越 跑 越 远。", "translation": "The child runs further and further away." },
+          { "text": "练习 越 多，水平 越 高。", "translation": "The more you practise, the better you get." }
+        ],
+        "tip": "Each 越 is a step on the stairs. One step here brings one step there.",
+        "check": {
+          "q": "How do you say \"My younger brother is getting taller and taller\"?",
+          "options": ["弟弟越来越很高了。", "弟弟越来越高了。", "弟弟越高越来了。"],
+          "answer": 1,
+          "why": "越来越 stands directly before the adjective, and 很 has no place there."
+        }
+      },
+      "fill": [
+        { "text": "你 的 汉语 __ 好 了。", "translation": "Your Chinese is getting better and better.", "options": ["越", "越来越", "很"], "answer": 1, "why": "One 越 alone needs a partner. For \"better and better\" you need 越来越." },
+        { "text": "他 越 跑 __ 快。", "translation": "He ran faster and faster.", "options": ["更", "很", "越"], "answer": 2, "why": "越 comes in pairs: 越跑越快, the more he ran, the faster he got." },
+        { "text": "这儿 的 环境 越来越 好 __ 。", "translation": "The environment here is getting better and better.", "options": ["了", "的", "很"], "answer": 0, "why": "越来越 describes a change, so 了 closes the sentence." }
+      ],
+      "build": [
+        { "en": "There are fewer and fewer people in the park.", "tiles": ["公园 里", "的 人", "越来越", "少", "了。"] },
+        { "en": "The colder it is, the more I want to sleep.", "tiles": ["天气", "越 冷，", "我", "越 想", "睡觉。"] },
+        {
+          "en": "I'm getting more and more used to life in Beijing.",
+          "tiles": ["我", "越来越", "习惯", "北京 的", "生活", "了。"],
+          "also": [["北京 的", "生活", "我", "越来越", "习惯", "了。"]]
+        }
+      ],
+      "grow": [
+        { "text": "天气 冷 了。", "translation": "It has got cold.", "note": "了 shows the change: before, it wasn't cold." },
+        { "text": "天气 越来越 冷 了。", "translation": "It's getting colder and colder.", "note": "越来越 shows that the change goes on step by step." },
+        { "text": "北京 的 天气 越来越 冷 了。", "translation": "The weather in Beijing is getting colder and colder.", "note": "The place describes the weather, so it goes in front with 的." },
+        {
+          "text": "北京 的 天气 越来越 冷，公园 里 的 人 越来越 少 了。",
+          "translation": "The weather in Beijing is getting colder and colder, and there are fewer and fewer people in the park.",
+          "note": "Two changes side by side. One 了 at the end is enough."
+        }
+      ],
+      "mistakes": [
+        { "en": "The homework is getting harder and harder.", "wrong": "作业 越来越 很 难 了。", "right": "作业 越来越 难 了。", "why": "越来越 already says how much, so 很 has to go." },
+        { "en": "The more I eat it, the more I like it.", "wrong": "我 更 吃 更 喜欢。", "right": "我 越 吃 越 喜欢。", "why": "更 is \"even more\" for one thing. For \"the more …, the more …\" you need 越 twice." }
+      ],
+      "dialogue": {
+        "scene": "Teacher Wang meets David in the hallway. David has been in China for a year.",
+        "lines": [
+          { "who": "Teacher Wang", "text": "大卫，你 的 汉语 水平 提高 了！", "translation": "David, your Chinese has improved!" },
+          { "who": "David", "text": "谢谢 老师！我 和 中国 朋友 一起 练习。", "translation": "Thank you! I practise together with Chinese friends." },
+          { "who": "Teacher Wang", "text": "很 好，练习 越 多，水平 越 高。", "translation": "Very good. The more you practise, the better you get." },
+          { "who": "David", "text": "对，我 越 学 越 喜欢 汉语。", "translation": "Yes, the more I learn, the more I like Chinese." },
+          { "who": "Teacher Wang", "text": "你 习惯 这儿 的 生活 了 吗？", "translation": "Have you got used to life here?" },
+          { "who": "David", "text": "习惯 了。这儿 的 饺子 太 好吃 了，我 越 吃 越 胖！", "translation": "I have. The dumplings here are so good, the more I eat, the fatter I get!" },
+          { "who": "Teacher Wang", "text": "这个 变化 也 很 大！", "translation": "That's a big change too!" }
+        ],
+        "check": {
+          "q": "Apart from David's Chinese, what else is changing?",
+          "options": ["David's job", "David's friends", "David's weight"],
+          "answer": 2,
+          "why": "我越吃越胖: the more David eats, the fatter David gets. Teacher Wang calls that a big 变化."
+        }
+      },
+      "story": {
+        "title": "My first year in Beijing",
+        "lines": [
+          { "text": "去年 我 来 北京 学习 汉语。", "translation": "Last year I came to Beijing to study Chinese." },
+          { "text": "那 时候 我 不 会 说 汉语，也 不 习惯 这儿 的 生活。", "translation": "At that time I couldn't speak Chinese, and I wasn't used to life here." },
+          { "text": "冬天 很 冷，我 很 想 家。", "translation": "The winter was cold, and I was very homesick." },
+          { "text": "春天 来 了，天气 越来越 好，我 的 朋友 也 越来越 多 了。", "translation": "Spring came, the weather got better and better, and I had more and more friends." },
+          { "text": "我 和 朋友 一起 练习，汉语 水平 提高 了。", "translation": "I practised with my friends, and my Chinese improved." },
+          { "text": "现在 我 越来越 喜欢 这儿 的 生活 了。", "translation": "Now I like life here more and more." },
+          { "text": "昨天 妈妈 问 我：“你 什么 时候 回来？”", "translation": "Yesterday my mum asked me: \"When are you coming back?\"" },
+          { "text": "我 说：“妈妈，这儿 很 有意思，你 也 来 吧！”", "translation": "I said: \"Mum, it's really interesting here, why don't you come too!\"" }
+        ],
+        "check": {
+          "q": "How does the writer feel about Beijing now?",
+          "options": ["They are homesick.", "They like it more and more.", "They find the winter too long."],
+          "answer": 1,
+          "why": "At the start it is 很想家. Now it is 越来越喜欢, and the writer even invites Mum."
+        }
+      },
+      "test": [
+        {
+          "q": "Every month you pay more in the shops. What do you say?",
+          "options": ["东西越贵越来了。", "东西很越来越贵。", "东西越来越贵了。", "东西越来越贵很。"],
+          "answer": 2,
+          "why": "越来越 goes directly before the adjective, and 了 marks the change."
+        },
+        {
+          "q": "What does 越忙越累 mean?",
+          "options": ["More busy than tired", "More and more busy", "The busier you are, the more tired you get"],
+          "answer": 2,
+          "why": "Two single 越 tie two things together: when one grows, the other grows too."
+        }
+      ],
+      "culture": "People you meet in China will probably ask you 习惯了吗？, \"have you got used to it?\". They mean the food, the weather and daily life. A friendly 习惯了 or 越来越习惯了 is the perfect answer."
+    }
+  ]
+}

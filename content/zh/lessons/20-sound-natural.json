@@ -1,0 +1,509 @@
+{
+  "slug": "sound-natural",
+  "title": "Sound natural",
+  "goal": "Be polite, chat freely and talk about your life.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "could-you",
+      "title": "Could you possibly …?",
+      "goal": "Ask for a favour politely and receive a guest.",
+      "description": "Make polite requests in Chinese with 能不能, 麻烦您 and 不好意思. See one request in four steps from direct to very polite, and welcome a guest at the office.",
+      "intro": "\"Close the door!\" works, but it won't make you friends. Chinese has no \"would\" or \"could\". It softens a request with a question, a small word at the end and a good start. Let's put these pieces together.",
+      "sentence": {
+        "text": "不好意思，能 不 能 帮 我 一下？",
+        "translation": "Excuse me, could you help me for a moment?",
+        "parts": [
+          { "t": "不好意思，", "means": "excuse me", "note": "Lighter than 对不起. It is the usual start when you want something from somebody.", "grammar": true },
+          { "t": "能 不 能", "means": "could you", "note": "A question leaves the other person a choice, and that is polite.", "grammar": true },
+          { "t": "帮", "means": "to help" },
+          { "t": "我", "means": "me" },
+          { "t": "一下？", "means": "a moment", "note": "It makes the favour sound small.", "grammar": true }
+        ]
+      },
+      "words": ["bu-haoyisi", "mafan-ni-le", "darao-yixia", "wei-454", "qing-shao-deng", "qing-jin", "qing-zuo"],
+      "grammar": {
+        "title": "Four ways to be softer",
+        "body": [
+          "Start softly. 不好意思 is \"excuse me\" and \"sorry\" for small things. 打扰一下 fits when somebody is busy. Keep 对不起 for real apologies.",
+          "Ask instead of telling: 能不能 or 可不可以 and then the verb. 能不能帮我？ sounds like \"could you help me?\".",
+          "Make it small: 一下 after the verb, 好吗 at the end. And with 麻烦您 in front of the verb you say \"may I trouble you to\": 麻烦您等一会儿. When it is done, say 麻烦你了.",
+          "For people you want to honour, use the measure word 位 instead of 个: 一位客人, \"a guest\"."
+        ],
+        "pattern": "不好意思，能不能 + verb + 一下？",
+        "table": {
+          "head": ["How it sounds", "Sentence"],
+          "rows": [["like an order", "关 门！"], ["friendly", "请 关 一下 门。"], ["polite", "能 不 能 关 一下 门？"], ["very polite", "不好意思，麻烦 您 关 一下 门，好 吗？"]]
+        },
+        "examples": [
+          { "text": "打扰一下，请问 车站 怎么走？", "translation": "Excuse me, how do I get to the station?" },
+          { "text": "可 {不|bu} 可以 再 说 一 遍？", "translation": "Could you say that again?" },
+          { "text": "请问，您 几 位？", "translation": "How many of you are there, please?" }
+        ],
+        "tip": "Soft at the start with 不好意思, small at the end with 一下. What stands between them sounds twice as nice.",
+        "check": {
+          "q": "You need help from a stranger. What is the politest way to ask?",
+          "options": ["你应该帮我。", "来，帮我！", "不好意思，能不能帮我一下？"],
+          "answer": 2,
+          "why": "It has a soft start, a question and 一下. The other two sound like orders."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ ，请问 银行 在 哪儿？",
+          "translation": "Excuse me, where is the bank?",
+          "options": ["请坐", "打扰一下", "请稍等"],
+          "answer": 1,
+          "why": "打扰一下 opens a question to a stranger. 请坐 offers a seat, and 请稍等 asks somebody to wait."
+        },
+        { "text": "这 __ 是 我们 的 新 经理。", "translation": "This is our new manager.", "options": ["位", "本", "条"], "answer": 0, "why": "位 is the polite measure word for people. 本 is for books and 条 for long, thin things." },
+        { "text": "能 不 __ 说 慢 一点儿？", "translation": "Could you speak a little more slowly?", "options": ["会", "要", "能"], "answer": 2, "why": "The pattern repeats the same word: 能不能." }
+      ],
+      "build": [
+        { "en": "Could I borrow your pen for a moment?", "tiles": ["能 不 能", "借", "一下", "你 的", "笔？"] },
+        { "en": "May I trouble you to say it once more? (polite)", "tiles": ["麻烦", "您", "再 说", "一 遍。"] },
+        { "en": "There are three guests at the door.", "tiles": ["门口", "有", "三 位", "客人。"] }
+      ],
+      "grow": [
+        { "text": "帮 我 一下。", "translation": "Help me for a moment.", "note": "一下 already softens the order." },
+        { "text": "能 不 能 帮 我 一下？", "translation": "Could you help me for a moment?", "note": "Now it is a question, and the other person can say no." },
+        { "text": "不好意思，能 不 能 帮 我 一下？", "translation": "Excuse me, could you help me for a moment?", "note": "A soft start gets the person's attention." },
+        { "text": "不好意思，能 不 能 帮 我 拿 一下 箱子？", "translation": "Excuse me, could you take the suitcase for me for a moment?", "note": "The verb goes after 帮我, and 一下 follows the verb." }
+      ],
+      "mistakes": [
+        { "en": "Could you close the door?", "wrong": "请 你 能 关 一下 门 吗？", "right": "你 能 关 一下 门 吗？", "why": "请 opens a request, 能…吗 asks a question. Take one of the two." },
+        { "en": "Excuse me, where is the station?", "wrong": "对不起 我，车站 在 哪儿？", "right": "不好意思，请问 车站 在 哪儿？", "why": "\"Excuse me\" can't be translated word by word. 不好意思 is complete without 我." }
+      ],
+      "dialogue": {
+        "scene": "Anna has a meeting with Manager Chen. Xiaoyu sits at the front desk.",
+        "lines": [
+          { "who": "Anna", "text": "打扰一下，请问 陈 经理 在 吗？", "translation": "Excuse me, is Manager Chen in?" },
+          { "who": "Xiaoyu", "text": "在，请进。请问，您 是 哪 位？", "translation": "Yes, please come in. May I ask who you are?" },
+          { "who": "Anna", "text": "我 叫 安娜，十 点 跟 陈 经理 见面。", "translation": "My name is Anna. I'm meeting Manager Chen at ten." },
+          { "who": "Xiaoyu", "text": "请坐，请稍等。您 喝 茶 还是 咖啡？", "translation": "Please have a seat and wait a moment. Would you like tea or coffee?" },
+          { "who": "Anna", "text": "茶 吧，麻烦你了。", "translation": "Tea, please. Thanks for your trouble." },
+          { "who": "Xiaoyu", "text": "不好意思，茶 喝 完 了，咖啡 也 喝 完 了。", "translation": "I'm sorry, we've run out of tea. And out of coffee too." },
+          { "who": "Anna", "text": "没关系，能 不 能 给 我 一点儿 水？", "translation": "Never mind, could I have some water?" },
+          { "who": "Xiaoyu", "text": "当然 可以，水 一定 有！", "translation": "Of course, we definitely have water!" }
+        ],
+        "check": { "q": "What will Anna drink?", "options": ["Tea", "Water", "Coffee"], "answer": 1, "why": "茶喝完了, and 咖啡也喝完了. Only water is left." }
+      },
+      "test": [
+        { "q": "A guest is standing at your door. What do you say?", "options": ["请进，请坐。", "打扰一下。", "麻烦你了。"], "answer": 0, "why": "请进 asks the guest in, and 请坐 offers a seat. 打扰一下 is what the guest would say." },
+        { "q": "When do you say 位 instead of 个?", "options": ["For small children", "For expensive things", "For people you show respect to"], "answer": 2, "why": "位 is only for people, and it is polite: 一位老师, 三位客人." }
+      ],
+      "culture": "The question 你是谁？ can sound rude at a door or on the phone. The polite version is 您是哪位？ In a restaurant the first question is often just 几位？, \"how many?\", and you simply answer with a number."
+    },
+    {
+      "slug": "little-words",
+      "title": "The little words: 啊, 吧, 呢, 嘛",
+      "goal": "Give your sentences warmth and feeling with one syllable.",
+      "description": "Sound natural in Chinese with the little words at the end: 啊, 吧, 呢, 嘛 and 哦. See what feeling each one adds, with a table and a daring snack.",
+      "intro": "Your sentences are correct by now. This lesson makes them sound alive. Chinese puts tiny words at the end of a sentence, and they do what English does with its voice: they add warmth, doubt, a push or a smile.",
+      "sentence": {
+        "text": "你 试试 嘛，真 好玩儿 {啊|a}！",
+        "translation": "Come on, try it, it's so much fun!",
+        "parts": [
+          { "t": "你", "means": "you" },
+          { "t": "试试", "means": "give it a try", "note": "Doubled verbs already sound light." },
+          { "t": "嘛，", "means": "come on", "note": "A friendly push.", "grammar": true },
+          { "t": "真", "means": "really" },
+          { "t": "好玩儿", "means": "fun" },
+          { "t": "{啊|a}！", "means": "!", "note": "It lets out your feeling, like the exclamation mark.", "grammar": true }
+        ]
+      },
+      "words": ["a", "ma-4486", "haowanr", "kexi", "o", "ya-3321", "zhen-haochi"],
+      "grammar": {
+        "title": "One syllable at the end",
+        "body": [
+          "啊 adds feeling: 真漂亮啊！ It also softens a question: 谁啊？ After some sounds people say 呀 instead of 啊. It means the same.",
+          "吧 makes a suggestion, 走吧, or a guess that wants a yes: 你是安娜吧？ 呢 asks back, 你呢, or wonders: 他在哪儿呢？",
+          "嘛 has two uses. It says \"that's obvious\": 他还小嘛, \"well, he's still little\". And it pushes in a friendly way: 来嘛, \"come on, come\".",
+          "哦 stands at the beginning, alone. It tells people that you have just understood something: 哦，我明白了. A 呀 at the beginning shows surprise."
+        ],
+        "pattern": "sentence + 啊 / 吧 / 呢 / 嘛",
+        "table": {
+          "head": ["Little word", "What it adds", "Example"],
+          "rows": [
+            ["{啊|a}", "strong feeling", "真 漂亮 {啊|a}！"],
+            ["吧", "a suggestion", "我们 走 吧！"],
+            ["吧", "a guess", "你 是 安娜 吧？"],
+            ["呢", "wondering", "他 在 哪儿 呢？"],
+            ["嘛", "that's obvious", "他 还 小 嘛。"],
+            ["哦", "now I see", "哦，我 明白 了。"]
+          ]
+        },
+        "examples": [
+          { "text": "今天 天气 真 好 {啊|a}！", "translation": "What lovely weather today!" },
+          { "text": "哦，你 是 小美 的 妹妹！", "translation": "Oh, you're Xiaomei's little sister!" },
+          { "text": "别 着急 嘛，还 有 时间。", "translation": "Don't be so impatient, there's still time." }
+        ],
+        "tip": "吗 doesn't know and asks. 嘛 knows and says it.",
+        "check": { "q": "You suggest going home. Which little word fits? 我们回家…", "options": ["吗", "吧", "呢"], "answer": 1, "why": "吧 makes a suggestion. With 吗 it would be a real question." }
+      },
+      "fill": [
+        { "text": "别 生气，他 还 是 个 小孩儿 __ 。", "translation": "Don't be angry, he's only a child, after all.", "options": ["吗", "了", "嘛"], "answer": 2, "why": "嘛 says that the reason is obvious to everybody." },
+        { "text": "__ ，我 现在 明白 了。", "translation": "Oh, now I see.", "options": ["哦", "吧", "嘛"], "answer": 0, "why": "Only 哦 stands at the beginning. The others come at the end." },
+        { "text": "你 不 能 来？真 __ ！", "translation": "You can't come? What a pity!", "options": ["好玩儿", "可惜", "好听"], "answer": 1, "why": "真可惜 is what you say when something is a shame." }
+      ],
+      "build": [
+        { "en": "The food you make is really delicious!", "tiles": ["你", "做 的", "菜", "真好吃", "{啊|a}！"] },
+        { "en": "I wonder where my phone is.", "tiles": ["我 的", "手机", "在", "哪儿", "呢？"] },
+        { "en": "You're Li Ming's younger brother, aren't you?", "tiles": ["你", "是", "李明 的", "弟弟", "吧？"] }
+      ],
+      "grow": [
+        { "text": "真 好玩儿！", "translation": "So much fun!", "note": "A short exclamation." },
+        { "text": "真 好玩儿 {啊|a}！", "translation": "It's so much fun!", "note": "啊 lets the feeling out." },
+        { "text": "这 个 动物园 真 好玩儿 {啊|a}！", "translation": "This zoo is so much fun!", "note": "Now we know what is fun." },
+        { "text": "这 个 动物园 真 好玩儿 {啊|a}，我们 明天 再 来 吧！", "translation": "This zoo is so much fun, let's come again tomorrow!", "note": "吧 at the end makes a suggestion." }
+      ],
+      "mistakes": [
+        { "en": "Are you coming? (You don't know.)", "wrong": "你 来 嘛？", "right": "你 来 吗？", "why": "They sound the same, but only 吗 asks. 你来嘛 would be \"come on, come!\"." },
+        { "en": "Let's go!", "wrong": "我们 走 吗！", "right": "我们 走 吧！", "why": "For a suggestion you need 吧. 吗 would ask whether you are going." }
+      ],
+      "dialogue": {
+        "scene": "At a night market, Xiaomei holds a small bag under David's nose.",
+        "lines": [
+          { "who": "Xiaomei", "text": "你 尝尝 这个 嘛！", "translation": "Come on, try this!" },
+          { "who": "David", "text": "这 是 什么 {呀|ya}？味道 真 奇怪 {啊|a}！", "translation": "What is that? It smells really strange!" },
+          { "who": "Xiaomei", "text": "臭豆腐 嘛！尝 一 口 吧。", "translation": "Stinky tofu, of course! Have a bite." },
+          { "who": "David", "text": "呀，真好吃！再 给 我 一点儿 吧。", "translation": "Oh, this is really delicious! Give me some more." },
+          { "who": "Xiaomei", "text": "真 可惜，这 是 最后 一 个。", "translation": "What a pity, that was the last one." },
+          { "who": "David", "text": "其他 的 呢？", "translation": "And the others?" },
+          { "who": "Xiaomei", "text": "其他 的 我 已经 吃 完 了 嘛！", "translation": "Well, I've already eaten the others!" }
+        ],
+        "check": { "q": "Why can't David have any more?", "options": ["Xiaomei has eaten the rest", "It is far too expensive", "The market is closing"], "answer": 0, "why": "其他的我已经吃完了嘛. The 嘛 says: isn't that obvious?" }
+      },
+      "test": [
+        { "q": "Which sentence means \"Well, he's a doctor, of course\"?", "options": ["他是医生吗？", "他是医生嘛。", "他是医生吧？"], "answer": 1, "why": "嘛 says that it is obvious. 吗 asks, and 吧 guesses." },
+        { "q": "Somebody explains something, and now you understand. What do you say?", "options": ["嘛。", "吧。", "哦。"], "answer": 2, "why": "哦 is the \"oh, I see\" of Chinese." }
+      ],
+      "culture": "In a chat, a single 哦 can feel cold, as if you had lost interest. Many people double it or write 好的 instead. It is a bit like answering a long, friendly message with \"OK.\" in English."
+    },
+    {
+      "slug": "of-course-not",
+      "title": "Isn't it obvious?",
+      "goal": "Use questions that don't ask anything.",
+      "description": "Understand Chinese questions that aren't questions: 不是…吗, 难道, 到底 and 谁知道. See what each one really says, with a table and a forgotten birthday.",
+      "intro": "\"Don't tell me you forgot!\" \"How would I know?\" \"Isn't today Sunday?\" Such questions don't want an answer. They tease, complain or remind. Chinese loves them, and most are made of words you already know.",
+      "sentence": {
+        "text": "今天 不 是 星期天 吗？难道 你 要 上班？",
+        "translation": "Isn't it Sunday today? Don't tell me you have to work!",
+        "parts": [
+          { "t": "今天", "means": "today" },
+          { "t": "不 是", "means": "isn't it", "note": "It opens the reminder.", "grammar": true },
+          { "t": "星期天", "means": "Sunday" },
+          { "t": "吗？", "means": "?", "note": "It closes it. The speaker is sure that it is Sunday.", "grammar": true },
+          { "t": "难道", "means": "don't tell me", "note": "It shows that you can hardly believe it.", "grammar": true },
+          { "t": "你", "means": "you" },
+          { "t": "要 上班？", "means": "have to work" }
+        ]
+      },
+      "words": ["nandao", "daodi", "jingran", "cai-1060", "liaojie", "kai-wanxiao", "youmo"],
+      "grammar": {
+        "title": "Questions that say something",
+        "body": [
+          "不是…吗 wraps around something that is clear to you: 你不是学生吗？, \"you're a student, aren't you?\". You expect a yes, or an explanation.",
+          "难道 shows disbelief: 难道你不知道？, \"don't tell me you don't know!\". It stands before or after the person, and 吗 at the end is optional.",
+          "A question word can mean a loud no: 我哪儿有时间啊！, \"as if I had time!\", and 谁知道？, \"who knows?\", which means that nobody does.",
+          "到底, \"on earth\", does want an answer, and right now: 你到底去不去？ It needs an open question, never 吗. 竟然 isn't a question at all: it says that you are surprised."
+        ],
+        "pattern": "不是 + what is clear + 吗？",
+        "table": {
+          "head": ["It looks like a question", "It really says"],
+          "rows": [["我 不 是 告诉 你 了 吗？", "I did tell you!"], ["难道 你 不 饿？", "You must be hungry!"], ["我 哪儿 有 钱 {啊|a}！", "I have no money!"], ["谁 知道？", "Nobody knows."], ["你 到底 去 不 去？", "Tell me now: yes or no?"]]
+        },
+        "examples": [
+          { "text": "你 不 是 很 了解 他 吗？", "translation": "But you know him well, don't you?" },
+          { "text": "他 竟然 忘 了 自己 的 生日！", "translation": "He actually forgot his own birthday!" },
+          { "text": "谁 说 他 不 幽默？", "translation": "Who says he isn't funny?" }
+        ],
+        "tip": "With 不是…吗 you already know the answer. With 到底 you have waited long enough for it.",
+        "check": {
+          "q": "Somebody asks you: 你不是学生吗？ What do they think?",
+          "options": ["You are a student", "You aren't a student", "You should be a student"],
+          "answer": 0,
+          "why": "不是…吗 is about something the speaker is sure of. They expect a yes."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ 你 没 看见 我 吗？我 一直 站 在 门口！",
+          "translation": "Don't tell me you didn't see me! I was standing at the door the whole time!",
+          "options": ["到底", "竟然", "难道"],
+          "answer": 2,
+          "why": "难道 shows disbelief and can go with 吗. 到底 can't."
+        },
+        { "text": "你 __ 想 吃 什么？", "translation": "What on earth do you want to eat?", "options": ["难道", "到底", "不 是"], "answer": 1, "why": "到底 pushes for an answer and goes with a question word such as 什么." },
+        { "text": "我 __ 有 时间 {啊|a}！我 在 上班！", "translation": "As if I had time! I'm at work!", "options": ["哪儿", "什么", "到底"], "answer": 0, "why": "哪儿 before the verb means a strong no: I have no time at all." }
+      ],
+      "build": [
+        { "en": "Isn't this your key?", "tiles": ["这", "不 是", "你 的", "钥匙", "吗？"] },
+        { "en": "He actually jokes with the manager!", "tiles": ["他", "竟然", "跟", "经理", "开玩笑！"] },
+        {
+          "en": "Guess who I ran into yesterday!",
+          "tiles": ["你", "猜", "我", "昨天", "遇到", "谁", "了！"],
+          "also": [["你", "猜", "昨天", "我", "遇到", "谁", "了！"]]
+        }
+      ],
+      "grow": [
+        { "text": "你 认识 他。", "translation": "You know him.", "note": "A plain statement." },
+        { "text": "你 不 是 认识 他 吗？", "translation": "But you know him, don't you?", "note": "不是…吗 wraps around it and turns it into a reminder." },
+        { "text": "你 不 是 认识 他 很 久 了 吗？", "translation": "Haven't you known him for a long time?", "note": "How long goes after the verb and the person." },
+        { "text": "你 不 是 认识 他 很 久 了 吗？他 到底 叫 什么 名字？", "translation": "Haven't you known him for a long time? So what on earth is his name?", "note": "到底 before the verb asks for the answer, now." }
+      ],
+      "mistakes": [
+        { "en": "Are you coming or not?", "wrong": "你 到底 来 吗？", "right": "你 到底 来 不 来？", "why": "到底 needs an open question: 来不来, or a question word. It doesn't go with 吗." },
+        { "en": "Isn't he your older brother?", "wrong": "不 是 他 你 哥哥 吗？", "right": "他 不 是 你 哥哥 吗？", "why": "English starts with \"isn't\". In Chinese the person stays in front of 不是." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming comes home from work. Xiaomei is waiting on the sofa.",
+        "lines": [
+          { "who": "Xiaomei", "text": "你 猜，今天 是 几 月 几 号？", "translation": "Guess what date it is today!" },
+          { "who": "Li Ming", "text": "今天 不 是 五 月 八 号 吗？怎么了？", "translation": "Isn't it the eighth of May? Why?" },
+          { "who": "Xiaomei", "text": "难道 你 忘 了？", "translation": "Don't tell me you forgot!" },
+          { "who": "Li Ming", "text": "忘 了 什么？你 的 生日 不 是 六 月 吗？", "translation": "Forgot what? Isn't your birthday in June?" },
+          { "who": "Xiaomei", "text": "你 到底 了解 不 了解 我？", "translation": "Do you know me at all?" },
+          { "who": "Li Ming", "text": "我 在 开玩笑！你 看，桌子 上 是 什么？", "translation": "I'm joking! Look, what's that on the table?" },
+          { "who": "Xiaomei", "text": "蛋糕！你 竟然 会 做 蛋糕！", "translation": "A cake! I had no idea you could bake!" },
+          { "who": "Li Ming", "text": "我 哪儿 会 {啊|a}！是 买 的。", "translation": "As if I could! I bought it." }
+        ],
+        "check": { "q": "What is true about Li Ming?", "options": ["Li Ming forgot the birthday", "Li Ming baked a cake", "Li Ming bought a cake"], "answer": 2, "why": "我哪儿会啊 is a loud no: Li Ming can't bake. 是买的." }
+      },
+      "test": [
+        {
+          "q": "Somebody shrugs and says 谁知道？ What do they mean?",
+          "options": ["Everybody knows.", "Nobody knows.", "They know it themselves."],
+          "answer": 1,
+          "why": "The question word stands for a no here: nobody knows."
+        },
+        {
+          "q": "Your friend has eaten thirty dumplings, and you are amazed. Which word fits? 他…吃了三十个饺子！",
+          "options": ["竟然", "难道", "到底"],
+          "answer": 0,
+          "why": "竟然 says that you didn't expect it. The other two belong in questions."
+        }
+      ],
+      "culture": "幽默 is an English word in Chinese clothes. Say it aloud and you hear \"humour\". The writer Lin Yutang chose these two characters for the English word in 1924, and they have stayed ever since."
+    },
+    {
+      "slug": "chat-like-a-local",
+      "title": "Chat like a local",
+      "goal": "React quickly and naturally with ready-made phrases.",
+      "description": "Chat in Chinese with ready-made phrases: 说实话, 看情况, 没办法, 慢慢来 and 让我想想. Learn when each one fits, and when \"maybe\" really means no.",
+      "intro": "In a real conversation there is no time to build every sentence. Native speakers answer with ready-made phrases, and so can you. This lesson gives you eight of them, for thinking, agreeing, comforting and a very polite no.",
+      "sentence": {
+        "text": "说实话，我 还 没 决定，看情况 吧。",
+        "translation": "To be honest, I haven't decided yet. Let's see how it goes.",
+        "parts": [
+          { "t": "说实话，", "means": "to be honest", "note": "It opens the sentence, and then you make a short pause.", "grammar": true },
+          { "t": "我", "means": "I" },
+          { "t": "还 没", "means": "not yet" },
+          { "t": "决定，", "means": "to decide" },
+          { "t": "看情况", "means": "it depends", "note": "A whole answer of its own.", "grammar": true },
+          { "t": "吧。", "means": "let's", "note": "It makes the answer softer." }
+        ]
+      },
+      "words": ["shuo-shihua", "kan-qingkuang", "rang-wo-xiangxiang", "mei-wenti", "mei-banfa", "manman-lai", "xinku-le", "wo-tongyi"],
+      "grammar": {
+        "title": "Ready-made answers",
+        "body": [
+          "These phrases work as a whole. Don't take them apart and don't translate them word by word. 说实话 opens a sentence. All the others can stand alone as a complete answer.",
+          "Some of them buy you time: 让我想想, \"let me think\", and 看情况, \"it depends\". Be careful when you hear them. Said with a smile and 吧, they can also mean \"rather not\".",
+          "Others are kind to people. 慢慢来 calms somebody who is in a hurry or still learning. 辛苦了 thanks somebody for hard work. 没办法 says that nobody is to blame."
+        ],
+        "pattern": "说实话，+ your opinion · 看情况吧。",
+        "table": {
+          "head": ["The situation", "You say"],
+          "rows": [
+            ["Somebody asks for a favour.", "没问题！"],
+            ["You need a moment.", "让我想想。"],
+            ["Nothing is decided yet.", "看情况 吧。"],
+            ["Nobody can change it.", "没办法。"],
+            ["Somebody is nervous or slow.", "慢慢来，别 着急。"],
+            ["Somebody has worked hard.", "辛苦了！"]
+          ]
+        },
+        "examples": [
+          { "text": "说实话，我 不 太 喜欢 这 个 电影。", "translation": "To be honest, I don't like this film very much." },
+          { "text": "别 着急，慢慢来。", "translation": "Don't worry, take your time." },
+          { "text": "我同意，这 个 方法 最 好。", "translation": "I agree, this method is the best." }
+        ],
+        "tip": "Choose one phrase a day and use it three times. While you say it, you have time to think of your next sentence.",
+        "check": { "q": "A colleague has carried all the boxes upstairs. What do you say?", "options": ["看情况吧。", "没办法。", "辛苦了！"], "answer": 2, "why": "辛苦了 sees the hard work and says thank you for it." }
+      },
+      "fill": [
+        { "text": "__ ，我 觉得 这 条 裙子 太 短 了。", "translation": "To be honest, I think this skirt is too short.", "options": ["说实话", "辛苦了", "没问题"], "answer": 0, "why": "说实话 prepares the other person for an honest opinion." },
+        { "text": "路上 堵车 了， __ 。", "translation": "There's a traffic jam, it can't be helped.", "options": ["我同意", "没办法", "没问题"], "answer": 1, "why": "Nobody can change it, so you say 没办法." },
+        { "text": "能 帮 我 一下 吗？ __ ！", "translation": "Can you help me for a moment? No problem!", "options": ["没办法", "慢慢来", "没问题"], "answer": 2, "why": "没问题 is a friendly yes to a favour. 没办法 would be a no." }
+      ],
+      "build": [
+        { "en": "To be honest, I don't know either.", "tiles": ["说实话，", "我", "也", "不", "知道。"] },
+        { "en": "Let me think, I'll tell you tomorrow.", "tiles": ["让我想想，", "明天", "告诉", "你。"] },
+        {
+          "en": "Never mind, don't worry, take your time.",
+          "tiles": ["没关系，", "别", "着急，", "慢慢来。"],
+          "also": [["别", "着急，", "没关系，", "慢慢来。"]]
+        }
+      ],
+      "grow": [
+        { "text": "我 不 想 去。", "translation": "I don't want to go.", "note": "Clear, but a little hard." },
+        { "text": "说实话，我 不 太 想 去。", "translation": "To be honest, I don't really want to go.", "note": "说实话 prepares the listener, and 不太 is softer than 不." },
+        { "text": "说实话，我 有点儿 累，不 太 想 去。", "translation": "To be honest, I'm a bit tired and don't really want to go.", "note": "The reason usually comes first in Chinese, then the result." },
+        { "text": "说实话，我 有点儿 累，不 太 想 去，看情况 吧。", "translation": "To be honest, I'm a bit tired and don't really want to go. Let's see.", "note": "看情况吧 leaves the door open a little." }
+      ],
+      "mistakes": [
+        { "en": "No problem!", "wrong": "不 问题！", "right": "没问题！", "why": "\"There is no\" is 没, not 不. The phrase is short for 没有问题." },
+        { "en": "It depends on the weather.", "wrong": "看情况 天气。", "right": "要 看 天气。", "why": "看情况 is complete. To name what it depends on, put that after 看 instead of 情况." }
+      ],
+      "dialogue": {
+        "scene": "Li Ming has a plan for the weekend and wants Anna to join.",
+        "lines": [
+          { "who": "Li Ming", "text": "周末 一起 去 爬 山 吧！", "translation": "Let's go hiking together this weekend!" },
+          { "who": "Anna", "text": "让我想想。几 点 出发？", "translation": "Let me think. When do we leave?" },
+          { "who": "Li Ming", "text": "早上 五 点。", "translation": "At five in the morning." },
+          { "who": "Anna", "text": "说实话，五 点 我 还 在 睡觉。", "translation": "To be honest, I'm still asleep at five." },
+          { "who": "Li Ming", "text": "没办法，晚 一点儿 会 堵车。", "translation": "It can't be helped, a bit later there will be traffic jams." },
+          { "who": "Anna", "text": "那 看情况 吧。", "translation": "Then let's see how it goes." },
+          { "who": "Li Ming", "text": "你 说 “看情况”，到底 是 去 还是 不 去？", "translation": "When you say \"let's see\", does that mean yes or no?" },
+          { "who": "Anna", "text": "就 是 礼貌 地 说 “不 去”！", "translation": "It's just a polite way to say no!" }
+        ],
+        "check": { "q": "What does Anna's 看情况吧 mean?", "options": ["Yes, with pleasure", "Rather not", "Ask me again tonight"], "answer": 1, "why": "Anna explains it: 礼貌地说不去." }
+      },
+      "test": [
+        {
+          "q": "A friend finds characters difficult and gets impatient. What do you say?",
+          "options": ["慢慢来。", "辛苦了！", "我同意！", "没办法。"],
+          "answer": 0,
+          "why": "慢慢来 is calm and kind: step by step. 没办法 would sound as if there were no hope."
+        },
+        { "q": "You are asked for your opinion and need a moment. What do you say?", "options": ["没问题！", "让我想想。", "我同意。"], "answer": 1, "why": "让我想想 buys you time. The other two are already answers." }
+      ],
+      "culture": "You can say 辛苦了 to a delivery rider in the rain, to a driver after a long trip or to a colleague who stayed late. 谢谢 thanks people for the result. 辛苦了 also shows that you have seen how much work it was."
+    },
+    {
+      "slug": "talk-about-your-life",
+      "title": "Talk about your life",
+      "goal": "Tell people where you come from and where you want to go.",
+      "description": "Tell your life story in Chinese from childhood to the future with 从小, 后来, 现在 and 将来. The last lesson of the course, with one more surprising story.",
+      "intro": "This is the last lesson, and there is nothing difficult left. You take the time words you know, add 从小, 后来 and 将来, and tell somebody about your life. Everything else you have learned joins in by itself.",
+      "sentence": {
+        "text": "我 从小 就 喜欢 汉语，后来 去 中国 留学 了。",
+        "translation": "I've loved Chinese since I was little, and later I went to study in China.",
+        "parts": [
+          { "t": "我", "means": "I" },
+          { "t": "从小", "means": "since childhood", "note": "From then until now.", "grammar": true },
+          { "t": "就", "means": "already", "note": "It often follows 从小 and says how early that was." },
+          { "t": "喜欢", "means": "to like, to love" },
+          { "t": "汉语，", "means": "Chinese" },
+          { "t": "后来", "means": "later", "note": "The next chapter, and it is already in the past.", "grammar": true },
+          { "t": "去 中国", "means": "to go to China" },
+          { "t": "留学 了。", "means": "studied abroad" }
+        ]
+      },
+      "words": ["congxiao", "houlai", "jianglai", "biye", "mengxiang", "liuxuesheng", "jingli-1397", "huiyi-1309"],
+      "grammar": {
+        "title": "Your life, step by step",
+        "body": [
+          "Chinese verbs have no tenses, so the time words carry your story: 小时候, then 后来, then 现在, then 将来. Put them at the beginning of the sentence or right after the person.",
+          "后来 is \"later\" in the past: 后来我们结婚了. It can't point to the future. For that, use 以后, which also follows an event: 毕业以后, \"after graduating\".",
+          "将来 is the more distant future, the time of plans and dreams. 想, 打算 and 会 go well with it: 将来我想开一家书店, \"one day I'd like to open a bookshop\".",
+          "You don't need a 了 in every sentence. Use it where something happened or changed, and leave it out for habits and feelings."
+        ],
+        "pattern": "从小 … → 后来 … → 现在 … → 将来 …",
+        "table": {
+          "head": ["Part of your life", "Word", "Example"],
+          "rows": [["as a child", "小时候", "小时候 我 很 害羞。"], ["since childhood", "从小", "我 从小 就 喜欢 音乐。"], ["later, in the past", "后来", "后来 我 搬 到 了 北京。"], ["now", "现在", "现在 我 是 医生。"], ["in the future", "将来", "将来 我 想 去 很 多 国家。"]]
+        },
+        "examples": [
+          { "text": "大学 毕业 以后，她 去 了 法国。", "translation": "After graduating from university, she went to France." },
+          { "text": "他 以前 是 留学生，后来 在 中国 找 到 了 工作。", "translation": "He used to be an international student, and later he found a job in China." },
+          { "text": "我 有 很 多 幸福 的 回忆。", "translation": "I have many happy memories." }
+        ],
+        "tip": "后来 is a closed door: it has already happened. 将来 is an open one.",
+        "check": { "q": "How do you say \"Later I moved to Shanghai\" about something ten years ago?", "options": ["将来我搬到了上海。", "以后我搬到了上海。", "后来我搬到了上海。"], "answer": 2, "why": "It lies in the past, so \"later\" is 后来." }
+      },
+      "fill": [
+        { "text": "他 __ 就 喜欢 动物。", "translation": "He has loved animals since he was a child.", "options": ["从小", "将来", "毕业"], "answer": 0, "why": "从小就 says that it started early and is still true." },
+        { "text": "我们 以前 是 同学， __ 结婚 了。", "translation": "We used to be classmates, and later we got married.", "options": ["将来", "后来", "从小"], "answer": 1, "why": "The wedding is in the past and came after school: 后来." },
+        { "text": "我 明年 大学 __ 。", "translation": "I'm graduating from university next year.", "options": ["经历", "回忆", "毕业"], "answer": 2, "why": "毕业 is to finish school or university. It takes no object after it." }
+      ],
+      "build": [
+        {
+          "en": "After graduating, she went to China to study.",
+          "tiles": ["毕业", "以后，", "她", "去", "中国", "留学 了。"],
+          "also": [["她", "毕业", "以后，", "去", "中国", "留学 了。"]]
+        },
+        { "en": "What is your dream?", "tiles": ["你 的", "梦想", "是", "什么？"] },
+        { "en": "This is a very special experience.", "tiles": ["这", "是", "一 次", "很 特别 的", "经历。"] }
+      ],
+      "grow": [
+        { "text": "我 从小 就 学习 汉语。", "translation": "I've been learning Chinese since I was a child.", "note": "The first chapter starts with 从小." },
+        { "text": "我 从小 就 学习 汉语，后来 去 中国 留学。", "translation": "I've been learning Chinese since I was a child, and later I studied in China.", "note": "后来 opens the next chapter in the past." },
+        {
+          "text": "我 从小 就 学习 汉语，后来 去 中国 留学，现在 在 北京 工作。",
+          "translation": "I've been learning Chinese since I was a child, later I studied in China, and now I work in Beijing.",
+          "note": "现在 brings us to today. One 我 is enough for all parts."
+        },
+        {
+          "text": "我 从小 就 学习 汉语，后来 去 中国 留学，现在 在 北京 工作，将来 想 开 一 家 书店。",
+          "translation": "I've been learning Chinese since I was a child, later I studied in China, now I work in Beijing, and one day I'd like to open a bookshop.",
+          "note": "将来 with 想 is your dream. That is a whole life in one sentence."
+        }
+      ],
+      "mistakes": [
+        { "en": "Later I went to China. (That was years ago.)", "wrong": "以后 我 去 了 中国。", "right": "后来 我 去 了 中国。", "why": "以后 alone looks into the future. For the next step in a story from the past, use 后来." },
+        { "en": "I graduated from this university.", "wrong": "我 毕业 了 这 个 大学。", "right": "我 是 从 这 个 大学 毕业 的。", "why": "毕业 can't have an object. The school comes before it, with 从." }
+      ],
+      "dialogue": {
+        "scene": "The last day of the course. Tom stays a little longer to talk to Teacher Wang.",
+        "lines": [
+          { "who": "Teacher Wang", "text": "汤姆，你 第 一 天 来 的 时候，只 会 说 “你好”。", "translation": "Tom, on your first day here you could only say \"hello\"." },
+          { "who": "Tom", "text": "对，当时 我 连 自己 的 名字 都 不 会 写。", "translation": "That's right, back then I couldn't even write my own name." },
+          { "who": "Teacher Wang", "text": "现在 你 什么 都 能 聊 了！", "translation": "And now you can chat about anything!" },
+          { "who": "Tom", "text": "谢谢 老师，您 辛苦了！", "translation": "Thank you, teacher, for all your hard work!" },
+          { "who": "Teacher Wang", "text": "你 将来 有 什么 打算？", "translation": "What are your plans for the future?" },
+          { "who": "Tom", "text": "毕业 以后，我 想 去 中国 留学。", "translation": "After I graduate, I'd like to study in China." },
+          { "who": "Teacher Wang", "text": "太 好 了！别 忘 了 用 汉字 给 我 写 邮件！", "translation": "Wonderful! Don't forget to write me emails in Chinese characters!" },
+          { "who": "Tom", "text": "没问题！但是 您 要 慢慢 地 看！", "translation": "No problem! But you'll have to read them slowly!" }
+        ],
+        "check": { "q": "What does Tom want to do after graduating?", "options": ["Study in China", "Become a teacher", "Find a job in an office"], "answer": 0, "why": "毕业以后，我想去中国留学. 留学 is to study abroad." }
+      },
+      "story": {
+        "title": "The first word",
+        "lines": [
+          { "text": "我 叫 安娜。小时候，我 的 邻居 是 一 位 中国 奶奶。", "translation": "My name is Anna. When I was little, my neighbour was a Chinese grandma." },
+          { "text": "她 教 我 的 第 一 个 词 是 “你好”。", "translation": "The first word she taught me was 你好." },
+          { "text": "后来 她 搬家 了，我们 没 再 见面。", "translation": "Later she moved away, and we didn't see each other again." },
+          { "text": "但是 我 从小 就 有 一 个 梦想：去 中国 看看。", "translation": "But since I was little I'd had a dream: to go and see China." },
+          { "text": "大学 毕业 以后，我 终于 去 北京 留学 了。", "translation": "After graduating from university, I finally went to study in Beijing." },
+          { "text": "当时 困难 很 多。每 次 不 开心，我 都 告诉 自己：“慢慢来。”", "translation": "There were many difficulties at the time. Whenever I was unhappy, I told myself: \"Step by step.\"" },
+          { "text": "去年 春天，我 在 公园 散步，突然 听见 有 人 叫 我。", "translation": "Last spring I was taking a walk in the park when I suddenly heard somebody calling me." },
+          { "text": "是 她！她 的 头发 都 白 了，但是 笑 得 跟 以前 一样。", "translation": "It was her! Her hair had all turned white, but she smiled just as she used to." },
+          { "text": "我 激动 得 只 说 了 一 个 词：“你好！”", "translation": "I was so moved that I said only one word: 你好!" }
+        ],
+        "check": {
+          "q": "Who called Anna in the park?",
+          "options": ["A student from Beijing", "The neighbour from childhood", "A teacher from university"],
+          "answer": 1,
+          "why": "她的头发都白了，但是笑得跟以前一样: Anna knew her from long ago. She was the 中国奶奶 next door."
+        }
+      },
+      "test": [
+        {
+          "q": "Three years ago something happened, and then something else. Which word opens the second part?",
+          "options": ["将来", "以后", "后来"],
+          "answer": 2,
+          "why": "The second part lies in the past too, so it is 后来. 将来 and 以后 alone look into the future."
+        },
+        {
+          "q": "我从小就会游泳。 What do you learn about the speaker?",
+          "options": ["The lessons start next year.", "Swimming was learned early.", "The speaker has stopped swimming."],
+          "answer": 1,
+          "why": "从小就 says that it began in childhood and is still true."
+        }
+      ],
+      "culture": "A Chinese proverb says 活到老，学到老: live until you're old, learn until you're old. A hundred lessons are behind you, and the best ones are still to come, in real conversations. So go and say 你好 to somebody."
+    }
+  ]
+}

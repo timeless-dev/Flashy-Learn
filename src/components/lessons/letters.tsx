@@ -1,8 +1,10 @@
 "use client";
 
 import { useState } from "react";
+import { shownSound } from "@/lib/lessons/exercises";
 import type { Letter } from "@/lib/lessons/types";
 import { cn } from "@/lib/utils";
+import { AudioButton } from "../audio-button";
 import { useLanguage } from "../language-context";
 import { useSay } from "./exercises";
 
@@ -12,11 +14,12 @@ export function LetterList({ letters }: { letters: Letter[] }) {
     <ul className="grid gap-2.5">
       {letters.map((l) => (
         <li key={l.char} className="flex items-center gap-4 rounded-3xl bg-card p-4">
-          <span lang={code} className="font-kr grid size-16 shrink-0 place-items-center rounded-2xl bg-lemon text-4xl font-black text-ink">{l.char}</span>
-          <span className="min-w-0">
+          <span lang={code} className={cn("font-kr grid size-16 shrink-0 place-items-center rounded-2xl bg-lemon font-black text-ink", l.char.length > 3 ? "text-2xl" : l.char.length > 2 ? "text-3xl" : "text-4xl")}>{l.char}</span>
+          <span className="min-w-0 flex-1">
             <b className="block text-lg leading-snug text-ink">{l.sound}</b>
             <span className="font-kr mt-0.5 block text-sm leading-relaxed text-slate-700">{l.hint}</span>
           </span>
+          {l.say && <AudioButton text={l.say} />}
         </li>
       ))}
     </ul>
@@ -35,14 +38,14 @@ export function SoundGrid({ sounds }: { sounds: string[] }) {
           <button
             type="button"
             lang={code}
-            aria-label={`Listen to ${s}`}
+            aria-label={`Listen to ${shownSound(s)}`}
             onClick={() => {
               say.text(s);
               if (!heard.includes(s)) setHeard([...heard, s]);
             }}
-            className={cn("font-kr h-16 w-full rounded-2xl border-2 text-3xl font-black text-ink transition hover:border-ink active:scale-95", heard.includes(s) ? "border-leaf bg-pop-emerald/25" : "border-transparent bg-card")}
+            className={cn("font-kr h-16 w-full rounded-2xl border-2 font-black text-ink transition hover:border-ink active:scale-95", shownSound(s).length > 5 ? "text-lg" : shownSound(s).length > 3 ? "text-xl" : "text-3xl", heard.includes(s) ? "border-leaf bg-pop-emerald/25" : "border-transparent bg-card")}
           >
-            {s}
+            {shownSound(s)}
           </button>
         </li>
       ))}
