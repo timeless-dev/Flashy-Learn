@@ -1,0 +1,632 @@
+{
+  "slug": "everyday-verbs",
+  "title": "Everyday verbs",
+  "goal": "Use the verbs you need every day and ask questions with them.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "daily-verbs",
+      "title": "Spanish verbs for everyday life",
+      "goal": "Say what you do every day and ask a friend about their life.",
+      "description": "Use everyday Spanish verbs such as hablar, comer and vivir. One set of endings lets you say what I do, what you do and what he or she does in the present.",
+      "intro": "Spanish verbs in the dictionary end in -ar, -er or -ir: hablar, comer, vivir. Swap that ending and you can say who is doing it. Learn a few endings now and you can use a very large number of verbs.",
+      "words": ["hablar", "comer", "vivir", "trabajar", "beber", "leer", "escuchar", "la-musica"],
+      "grammar": {
+        "title": "Regular verbs: I, you, he and she",
+        "body": [
+          "Take off -ar, -er or -ir and add a new ending. For \"I\" it is always -o: hablo, como, vivo. For \"you\" (tú), -ar verbs take -as and the others take -es: hablas, comes, vives. For \"he\", \"she\" and usted, it is the same without the s: habla, come, vive.",
+          "The ending tells you who it is, so you usually don't need yo or tú. English speakers often use the dictionary form and say \"yo hablar\", or add \"am\" and say \"soy hablo\". One word is enough: hablo.",
+          "This form covers both \"I work\" and, very often, \"I'm working\". Verbs that follow these endings are called regular. Some common verbs, such as ser and tener, have their own forms."
+        ],
+        "pattern": "-ar: -o, -as, -a / -er and -ir: -o, -es, -e",
+        "examples": [
+          { "text": "Hablo español.", "translation": "I speak Spanish." },
+          { "text": "¿Comes en casa?", "translation": "Do you eat at home?" },
+          { "text": "Pablo vive y trabaja en Madrid.", "translation": "Pablo lives and works in Madrid." }
+        ],
+        "tip": "Listen for the last sound: -o is I, -s is you, and a plain -a or -e is he or she.",
+        "check": {
+          "q": "The verb is beber. How do you ask a friend: \"Do you drink coffee?\"",
+          "options": ["¿Bebo café?", "¿Bebes café?", "¿Bebe café?"],
+          "answer": 1,
+          "why": "A friend is tú, so the ending is -es: bebes. Bebe is for he, she or usted."
+        },
+        "table": {
+          "head": ["Who", "hablar", "comer", "vivir"],
+          "rows": [["yo", "hablo", "como", "vivo"], ["tú", "hablas", "comes", "vives"], ["él, ella, usted", "habla", "come", "vive"]]
+        }
+      },
+      "dialogue": {
+        "scene": "Carla and Hugo meet at a friend's party in Valencia.",
+        "lines": [
+          { "who": "Hugo", "text": "¿Vives aquí, en Valencia?", "translation": "Do you live here, in Valencia?" },
+          { "who": "Carla", "text": "Sí, vivo y trabajo aquí. ¿Y tú?", "translation": "Yes, I live and work here. And you?" },
+          { "who": "Hugo", "text": "Yo vivo en Madrid. Trabajo en un hotel.", "translation": "I live in Madrid. I work in a hotel." },
+          { "who": "Carla", "text": "¿Y qué haces por la noche?", "translation": "And what do you do in the evening?" },
+          { "who": "Hugo", "text": "Leo o escucho música.", "translation": "I read or listen to music." },
+          { "who": "Carla", "text": "¡Yo también!", "translation": "Me too!" }
+        ],
+        "check": {
+          "q": "What do you learn about Hugo?",
+          "options": ["He lives and works in Valencia", "He works at night in Madrid", "He lives in Madrid and works in a hotel"],
+          "answer": 2,
+          "why": "He says vivo en Madrid and trabajo en un hotel. The -o ending shows he is talking about himself."
+        }
+      },
+      "build": [
+        {
+          "en": "My sister lives and works in Seville.",
+          "tiles": ["Mi", "hermana", "vive", "y", "trabaja", "en Sevilla."],
+          "also": [["Mi", "hermana", "trabaja", "y", "vive", "en Sevilla."]]
+        },
+        { "en": "I listen to music and I read at home.", "tiles": ["Escucho", "música", "y", "leo", "en", "casa."] },
+        { "en": "My mother reads, but she doesn't listen to music.", "tiles": ["Mi", "madre", "lee,", "pero", "no", "escucha", "música."] }
+      ],
+      "test": [
+        { "q": "Complete the sentence with vivir: Ana ___ en Bogotá.", "options": ["vivo", "vives", "viva", "vive"], "answer": 3, "why": "Vivir is an -ir verb, and Ana is \"she\", so the ending is -e: vive." },
+        {
+          "q": "How do you say \"I work in a school\"?",
+          "options": ["Trabajo en una escuela.", "Yo trabajar en una escuela.", "Soy trabajo en una escuela.", "Trabaja en una escuela."],
+          "answer": 0,
+          "why": "Trabajo already means \"I work\". You don't add soy, and trabajar is only the dictionary form."
+        }
+      ],
+      "culture": "In Spain, comer can also mean \"to have lunch\", which is often the biggest meal of the day and usually starts around two o'clock. For \"to drink\", many people in Latin America say tomar more often than beber.",
+      "sentence": {
+        "text": "Trabajo en casa y escucho música.",
+        "translation": "I work at home and listen to music.",
+        "parts": [
+          { "t": "Trabajo", "means": "I work", "note": "From trabajar. The -o says \"I\".", "grammar": true },
+          { "t": "en", "means": "in, at" },
+          { "t": "casa", "means": "home", "note": "\"At home\" is en casa, without la." },
+          { "t": "y", "means": "and" },
+          { "t": "escucho", "means": "I listen to", "note": "From escuchar. The \"to\" is already inside the verb.", "grammar": true },
+          { "t": "música.", "means": "music" }
+        ]
+      },
+      "fill": [
+        {
+          "text": "Javi __ español y alemán.",
+          "translation": "Javi speaks Spanish and German.",
+          "options": ["hablo", "habla", "hablas"],
+          "answer": 1,
+          "why": "Javi is \"he\", and hablar is an -ar verb, so the ending is -a."
+        },
+        {
+          "text": "¿Qué __, Nora?",
+          "translation": "What are you reading, Nora? (she is a friend)",
+          "options": ["lees", "lee", "leo"],
+          "answer": 0,
+          "why": "You talk to a friend, so you need the form for tú: lees, with an -s."
+        },
+        {
+          "text": "No __ café, gracias.",
+          "translation": "I don't drink coffee, thanks.",
+          "options": ["beber", "bebe", "bebo"],
+          "answer": 2,
+          "why": "For \"I\" the ending is -o. Beber is only the dictionary form, and bebe is he or she."
+        }
+      ],
+      "grow": [
+        { "text": "Trabajo.", "translation": "I work.", "note": "One word, and it is a whole sentence. The -o says who." },
+        { "text": "Trabajo en un hotel.", "translation": "I work in a hotel.", "note": "The place comes after the verb, with en." },
+        { "text": "Trabajo en un hotel y vivo en Sevilla.", "translation": "I work in a hotel and I live in Seville.", "note": "A second verb, again with -o, because it is still you." },
+        {
+          "text": "Trabajo en un hotel y vivo en Sevilla, pero no hablo español.",
+          "translation": "I work in a hotel and I live in Seville, but I don't speak Spanish.",
+          "note": "No goes right before the verb. Spanish has no word for \"don't\"."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm working at home.", "wrong": "Estoy trabajo en casa.", "right": "Trabajo en casa.", "why": "Trabajo already means \"I work\" and \"I'm working\". A second verb for \"am\" has no place here." },
+        { "en": "Ana lives in Madrid.", "wrong": "Ana vivir en Madrid.", "right": "Ana vive en Madrid.", "why": "Vivir is the dictionary form. In a sentence the ending has to show who it is: vive." }
+      ]
+    },
+    {
+      "slug": "we-and-they",
+      "title": "We, you all and they",
+      "goal": "Talk about several people and speak to several people at once.",
+      "description": "Learn the Spanish verb forms for we, you all and they: hablamos, habláis, hablan. With a full table, and when to say vosotros and when to say ustedes.",
+      "intro": "So far you can say what one person does. Now there are several: \"we study\", \"they work\". You need three new endings, and then your set of six is complete. You also find out why Spain and Latin America talk to a group in different ways.",
+      "sentence": {
+        "text": "Nosotros estudiamos y ellos trabajan.",
+        "translation": "We're studying and they're working.",
+        "parts": [
+          { "t": "Nosotros", "means": "we", "note": "Only women say nosotras. You need the word here because \"we\" and \"they\" are compared." },
+          { "t": "estudiamos", "means": "we study", "note": "The ending -mos means \"we\".", "grammar": true },
+          { "t": "y", "means": "and" },
+          { "t": "ellos", "means": "they", "note": "For a group of women it is ellas." },
+          { "t": "trabajan.", "means": "they work", "note": "The ending -n means \"they\".", "grammar": true }
+        ]
+      },
+      "words": ["nosotros-nosotras", "ellos-ellas", "estudiar", "escribir", "aprender", "vosotros-vosotras", "ustedes", "el-idioma"],
+      "grammar": {
+        "title": "Three endings for several people",
+        "body": [
+          "The \"we\" form ends in -mos: estudiamos, aprendemos, escribimos. The \"they\" form ends in -n: estudian, aprenden, escriben. The vowel before it comes from the verb: a for -ar and e for -er. Verbs in -ir have i for \"we\", but e for \"they\".",
+          "To talk to several friends, people in Spain use vosotros and the endings -áis, -éis and -ís: ¿Estudiáis español? To several people you would call usted, you say ustedes. It takes the same form as \"they\": ¿Hablan ustedes inglés?",
+          "In Latin America, ustedes is for everybody, friends too. So two friends in Madrid hear ¿Dónde vivís?, and two friends in Lima hear ¿Dónde viven?",
+          "The two verbs for \"to be\" have their own forms. Ser: somos (we are), sois (you all are), son (they are). Estar: estamos, estáis, están. You know son and están from talking about things."
+        ],
+        "pattern": "we: -mos / you all: -áis, -éis, -ís / they, ustedes: -n",
+        "table": {
+          "head": ["Who", "estudiar", "aprender", "escribir"],
+          "rows": [
+            ["yo", "estudio", "aprendo", "escribo"],
+            ["tú", "estudias", "aprendes", "escribes"],
+            ["él, ella, usted", "estudia", "aprende", "escribe"],
+            ["nosotros, nosotras", "estudiamos", "aprendemos", "escribimos"],
+            ["vosotros, vosotras", "estudiáis", "aprendéis", "escribís"],
+            ["ellos, ellas, ustedes", "estudian", "aprenden", "escriben"]
+          ]
+        },
+        "examples": [
+          { "text": "Somos de Londres.", "translation": "We're from London." },
+          { "text": "¿Qué escribís?", "translation": "What are you writing? (to friends in Spain)" },
+          { "text": "Ana y Leo aprenden alemán.", "translation": "Ana and Leo are learning German." }
+        ],
+        "tip": "Listen to the last letters: -mos is us, -is is you all, -n is them.",
+        "check": {
+          "q": "You ask two friends in Madrid where they live. What do you say?",
+          "options": ["¿Dónde vivimos?", "¿Dónde vives?", "¿Dónde vivís?"],
+          "answer": 2,
+          "why": "Two friends in Spain are vosotros, and vivir takes -ís: vivís. Vives is for one friend."
+        }
+      },
+      "fill": [
+        { "text": "Leo y yo __ español.", "translation": "Leo and I are studying Spanish.", "options": ["estudio", "estudiamos", "estudian"], "answer": 1, "why": "Leo and I are \"we\", so the ending is -mos." },
+        { "text": "Mis padres __ en Sevilla.", "translation": "My parents live in Seville.", "options": ["vive", "vivimos", "viven"], "answer": 2, "why": "Mis padres are \"they\". An -ir verb has e there: viven." },
+        {
+          "text": "Ana, Javi, ¿__ hermanos?",
+          "translation": "Ana, Javi, are you brother and sister? (to friends in Spain)",
+          "options": ["sois", "estáis", "somos"],
+          "answer": 0,
+          "why": "You say what they are to each other, so you need ser, and the form for vosotros is sois."
+        }
+      ],
+      "build": [
+        { "en": "We're from Mexico and we live in Barcelona.", "tiles": ["Somos", "de México", "y", "vivimos", "en Barcelona."] },
+        { "en": "My parents don't speak English.", "tiles": ["Mis", "padres", "no", "hablan", "inglés."] },
+        { "en": "Are you learning Spanish or German? (to friends in Spain)", "tiles": ["¿Aprendéis", "español", "o", "alemán?"] }
+      ],
+      "grow": [
+        { "text": "Estudiamos.", "translation": "We're studying.", "note": "The ending -mos says \"we\", so nosotros isn't needed." },
+        { "text": "Estudiamos español.", "translation": "We're studying Spanish.", "note": "Languages have a small letter and need no article here." },
+        { "text": "Nora y yo estudiamos español.", "translation": "Nora and I are studying Spanish.", "note": "Now it is clear who \"we\" are. As in English, name yourself last." },
+        {
+          "text": "Nora y yo estudiamos español, pero Leo y Eva estudian dos idiomas.",
+          "translation": "Nora and I are studying Spanish, but Leo and Eva are studying two languages.",
+          "note": "Leo and Eva are \"they\": estudian. Idioma ends in -a, but it is masculine: el idioma."
+        }
+      ],
+      "mistakes": [
+        { "en": "Ana and I live in Valencia.", "wrong": "Ana y yo viven en Valencia.", "right": "Ana y yo vivimos en Valencia.", "why": "Somebody and I are \"we\". The verb has to end in -mos." },
+        {
+          "en": "The people are nice.",
+          "wrong": "La gente son simpáticos.",
+          "right": "La gente es simpática.",
+          "why": "\"People\" is several in English. La gente is one group in Spanish, feminine, with the form for one: es."
+        }
+      ],
+      "dialogue": {
+        "scene": "Marcos meets Eva and her friend Tom at a party in Granada.",
+        "lines": [
+          { "who": "Marcos", "text": "¡Hola! ¿De dónde sois?", "translation": "Hi! Where are you from?" },
+          { "who": "Eva", "text": "Somos de Londres. Estudiamos español aquí.", "translation": "We're from London. We're studying Spanish here." },
+          { "who": "Marcos", "text": "¿Y dónde vivís?", "translation": "And where do you live?" },
+          { "who": "Eva", "text": "Vivimos en casa de Carmen y Luis. Son muy simpáticos.", "translation": "We live at Carmen and Luis's place. They're very nice." },
+          { "who": "Marcos", "text": "¿Hablan inglés?", "translation": "Do they speak English?" },
+          { "who": "Eva", "text": "No, pero hablan, hablan y hablan. ¡Aprendemos mucho!", "translation": "No, but they talk and talk and talk. We learn a lot!" }
+        ],
+        "check": {
+          "q": "Why do Eva and Tom learn so much?",
+          "options": ["Carmen and Luis talk a lot", "Carmen and Luis are teachers", "Carmen and Luis speak English"],
+          "answer": 0,
+          "why": "Hablan, hablan y hablan: they never stop, and it is all in Spanish."
+        }
+      },
+      "test": [
+        {
+          "q": "You work in an office in Spain. Two older visitors come in, and you want to be formal. What do you ask?",
+          "options": ["¿Habláis inglés?", "¿Hablan ustedes inglés?", "¿Habla ustedes inglés?"],
+          "answer": 1,
+          "why": "Several people in a formal situation are ustedes, and ustedes takes the form in -n: hablan."
+        },
+        { "q": "Complete the sentence: Elena y Marta ___ contentas.", "options": ["son", "estamos", "están", "está"], "answer": 2, "why": "How someone feels goes with estar, and Elena y Marta are \"they\": están." }
+      ],
+      "culture": "Spanish isn't the only idioma in Spain. Catalan, Galician and Basque are official too in the regions where they are spoken. Many people there grow up with two languages, and you will see both on signs."
+    },
+    {
+      "slug": "question-words",
+      "title": "Question words: who, where, why",
+      "goal": "Ask what, who, where, when, how and why, and answer with because.",
+      "description": "Ask real questions in Spanish with qué, quién, dónde, cuándo, cómo and por qué. Learn the word order, where de and con go, and how porque is different.",
+      "intro": "Yes or no questions are easy, but the interesting ones start with a question word. You know a few already from fixed phrases such as ¿Cómo te llamas? Now you learn how to build your own.",
+      "sentence": {
+        "text": "¿Dónde vives y con quién?",
+        "translation": "Where do you live, and who with?",
+        "parts": [
+          { "t": "¿Dónde", "means": "where", "note": "The question word comes first and has an accent mark.", "grammar": true },
+          { "t": "vives", "means": "you live", "note": "The verb comes right after it. There is no word like \"do\"." },
+          { "t": "y", "means": "and" },
+          { "t": "con", "means": "with", "note": "It stands in front of the question word, not at the end.", "grammar": true },
+          { "t": "quién?", "means": "who", "note": "With an accent mark too.", "grammar": true }
+        ]
+      },
+      "words": ["que", "quien", "donde", "por-que", "porque", "cuando", "como", "la-pregunta"],
+      "grammar": {
+        "title": "Question word, verb, person",
+        "body": [
+          "The question word comes first and the verb follows it. If you name the person, the name comes after the verb: ¿Dónde vive Ana? Spanish has no word for \"do\" or \"does\" in a question.",
+          "Little words such as de (from) and con (with) go in front of the question word. English often leaves them until the end: \"Where are you from?\" In Spanish you start with them: ¿De dónde eres? ¿Con quién vives?",
+          "Question words have an accent mark: qué, quién, dónde, cuándo, cómo. If you ask about several people, quién becomes quiénes: ¿Quiénes son?",
+          "\"Why\" is two words with a mark, por qué. \"Because\" is one word without a mark, porque. You ask with the long one and answer with the short one."
+        ],
+        "pattern": "(de, con) + question word + verb + person",
+        "table": {
+          "head": ["Word", "Meaning", "Example"],
+          "rows": [
+            ["qué", "what", "¿Qué lees?"],
+            ["quién", "who", "¿Quién es él?"],
+            ["dónde", "where", "¿Dónde trabajas?"],
+            ["cuándo", "when", "¿Cuándo estudias?"],
+            ["cómo", "how", "¿Cómo está Ana?"],
+            ["por qué", "why", "¿Por qué estás triste?"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Qué comes?", "translation": "What are you eating?" },
+          { "text": "¿Cuándo trabaja Marta?", "translation": "When does Marta work?" },
+          { "text": "Estudio español porque mi madre es mexicana.", "translation": "I'm studying Spanish because my mother is Mexican." }
+        ],
+        "tip": "Porque sticks together like your answer. Por qué has a gap, and the gap is what you don't know yet.",
+        "check": {
+          "q": "How do you ask \"Where does Leo live?\"",
+          "options": ["¿Dónde Leo vivir?", "¿Dónde vive Leo?", "¿Qué vive Leo?"],
+          "answer": 1,
+          "why": "Question word, verb, person. \"Does\" has no word of its own in Spanish."
+        }
+      },
+      "fill": [
+        { "text": "¿__ es ella? Es mi hermana.", "translation": "Who is she? She's my sister.", "options": ["Quién", "Qué", "Dónde"], "answer": 0, "why": "You ask about a person, so you need quién." },
+        {
+          "text": "¿__ estudias español? Porque es un idioma bonito.",
+          "translation": "Why are you studying Spanish? Because it's a beautiful language.",
+          "options": ["Porque", "Cómo", "Por qué"],
+          "answer": 2,
+          "why": "To ask for the reason you need two words and an accent mark. Porque starts the answer."
+        },
+        {
+          "text": "Javi no trabaja __ está muy cansado.",
+          "translation": "Javi isn't working because he's very tired.",
+          "options": ["por qué", "porque", "cuándo"],
+          "answer": 1,
+          "why": "Here you give the reason, so it is \"because\": porque, one word without a mark."
+        }
+      ],
+      "build": [
+        { "en": "Where does your sister work? (to a friend)", "tiles": ["¿Dónde", "trabaja", "tu", "hermana?"] },
+        { "en": "Who do you live with in Madrid? (to a friend)", "tiles": ["¿Con", "quién", "vives", "en", "Madrid?"] },
+        { "en": "I'm studying because I have an exam.", "tiles": ["Estudio", "porque", "tengo", "un", "examen."] }
+      ],
+      "grow": [
+        { "text": "Tengo una pregunta.", "translation": "I have a question.", "note": "A polite way to start." },
+        { "text": "Tengo una pregunta: ¿quién es él?", "translation": "I have a question: who is he?", "note": "The question mark opens where the question begins, not at the start of the sentence." },
+        { "text": "Tengo una pregunta: ¿quién es él y dónde vive?", "translation": "I have a question: who is he and where does he live?", "note": "A second question word, again right before its verb." },
+        {
+          "text": "Tengo una pregunta: ¿quién es él, dónde vive y por qué está en mi casa?",
+          "translation": "I have a question: who is he, where does he live and why is he in my house?",
+          "note": "Por qué asks for the reason. An answer would start with porque."
+        }
+      ],
+      "mistakes": [
+        { "en": "Where are you from?", "wrong": "¿Dónde eres de?", "right": "¿De dónde eres?", "why": "De can't stand at the end. It goes in front of the question word." },
+        {
+          "en": "I'm studying because I have an exam.",
+          "wrong": "Estudio por qué tengo un examen.",
+          "right": "Estudio porque tengo un examen.",
+          "why": "Por qué asks. To give a reason you need porque, one word without a mark."
+        }
+      ],
+      "dialogue": {
+        "scene": "Eva is on the phone with her mother, Carmen.",
+        "lines": [
+          { "who": "Carmen", "text": "¿Con quién comes hoy?", "translation": "Who are you having lunch with today?" },
+          { "who": "Eva", "text": "Con Marcos.", "translation": "With Marcos." },
+          { "who": "Carmen", "text": "¿Quién es Marcos? ¿De dónde es?", "translation": "Who is Marcos? Where is he from?" },
+          { "who": "Eva", "text": "Es de Toledo y es profesor.", "translation": "He's from Toledo and he's a teacher." },
+          { "who": "Carmen", "text": "¿Y dónde vive? ¿Cuántos años tiene? ¿Cómo es?", "translation": "And where does he live? How old is he? What's he like?" },
+          { "who": "Eva", "text": "Mamá, ¿por qué tantas preguntas?", "translation": "Mum, why so many questions?" },
+          { "who": "Carmen", "text": "¡Porque soy tu madre!", "translation": "Because I'm your mother!" }
+        ],
+        "check": {
+          "q": "What does Eva tell her mother about Marcos?",
+          "options": ["He is a teacher from Toledo", "He lives in Toledo", "He is her Spanish teacher"],
+          "answer": 0,
+          "why": "Es de Toledo says where he comes from. Where he lives now is still an open question."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend asks you: ¿Cuándo trabajas? What do they want to know?",
+          "options": ["Where you work", "When you work", "Who you work with"],
+          "answer": 1,
+          "why": "Cuándo means \"when\". Where would be dónde, and who with would be con quién."
+        },
+        {
+          "q": "How do you ask a friend \"Who do you work with?\"",
+          "options": ["¿Quién trabajas con?", "¿Con qué trabajas?", "¿Con quién trabajas?"],
+          "answer": 2,
+          "why": "Con goes in front, and a person is quién. ¿Con qué trabajas? asks which things you use."
+        }
+      ],
+      "culture": "If you didn't catch what someone said, ¿Cómo? is a short and friendly way to ask again. In Mexico many people say ¿Mande? instead, and it sounds polite there. A plain ¿Qué? is common between friends."
+    },
+    {
+      "slug": "this-and-that",
+      "title": "This and that: este, ese, esta, esa",
+      "goal": "Point at things and people and say which one you mean.",
+      "description": "Say this, that, these and those in Spanish: este, esta, estos, estas and ese, esa, esos, esas. Learn what esto and eso are for, and how to say here and there.",
+      "intro": "\"This one or that one?\" In a shop, at home or at a party you often point at things. Spanish has a word for \"this\" and one for \"that\", and like el and la, both of them follow the noun.",
+      "sentence": {
+        "text": "Esta chaqueta es nueva, pero esa es vieja.",
+        "translation": "This jacket is new, but that one is old.",
+        "parts": [
+          { "t": "Esta", "means": "this", "note": "Feminine, because chaqueta is feminine.", "grammar": true },
+          { "t": "chaqueta", "means": "jacket" },
+          { "t": "es", "means": "is" },
+          { "t": "nueva,", "means": "new" },
+          { "t": "pero", "means": "but" },
+          { "t": "esa", "means": "that one", "note": "It stands for esa chaqueta. Spanish needs no word for \"one\".", "grammar": true },
+          { "t": "es", "means": "is" },
+          { "t": "vieja.", "means": "old", "note": "Still about the jacket, so it ends in -a." }
+        ]
+      },
+      "words": ["este", "la-chaqueta", "ese", "el-reloj", "aqui", "alli", "el-bolso", "la-cosa"],
+      "grammar": {
+        "title": "Este is near me, ese is further away",
+        "body": [
+          "Use este for something close to you and ese for something further away or close to the other person. Both follow the noun: este reloj, esta chaqueta, estos relojes, estas chaquetas. Ese works in the same way.",
+          "The noun can stay away when it is clear: ¿Quieres este o ese? \"Do you want this one or that one?\" There is no word for \"one\".",
+          "Esto and eso are for something you can't name yet, or for a whole situation: ¿Qué es esto? ¿Qué es eso? They never stand right before a noun. \"This watch\" is este reloj, not \"esto reloj\".",
+          "The places that go with them are aquí (here), ahí (there, near you) and allí (over there). You may also hear aquel and aquella, \"that one over there\", for things far from both of you. Ese is often enough."
+        ],
+        "pattern": "este, esta, estos, estas / ese, esa, esos, esas + noun",
+        "table": {
+          "head": ["Noun", "this, these", "that, those"],
+          "rows": [
+            ["el reloj", "este reloj", "ese reloj"],
+            ["la chaqueta", "esta chaqueta", "esa chaqueta"],
+            ["los relojes", "estos relojes", "esos relojes"],
+            ["las chaquetas", "estas chaquetas", "esas chaquetas"],
+            ["no name yet", "esto", "eso"]
+          ]
+        },
+        "examples": [
+          { "text": "Este bolso es muy bonito.", "translation": "This handbag is very pretty." },
+          { "text": "¿Quién es esa profesora?", "translation": "Who is that teacher?" },
+          { "text": "Estas cosas son muy viejas.", "translation": "These things are very old." }
+        ],
+        "tip": "Think of t for touch. Este has a t: you can touch it. Ese has none: it is too far away.",
+        "check": {
+          "q": "Reloj is masculine. How do you say \"this watch\"?",
+          "options": ["esto reloj", "esta reloj", "este reloj"],
+          "answer": 2,
+          "why": "Before a masculine noun it is este. The form in -o, esto, only stands alone."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ chaquetas son nuevas.",
+          "translation": "These jackets are new.",
+          "options": ["Estos", "Estas", "Esas"],
+          "answer": 1,
+          "why": "Chaquetas is feminine and there are several, so \"these\" is estas. Esas would be \"those\"."
+        },
+        {
+          "text": "¿Qué es __? ¿Un reloj?",
+          "translation": "What's that? A clock?",
+          "options": ["eso", "ese", "esa"],
+          "answer": 0,
+          "why": "You don't know yet what it is, so there is no noun to follow. That is what eso is for."
+        },
+        {
+          "text": "Este bolso está aquí y __ está allí.",
+          "translation": "This handbag is here and that one is over there.",
+          "options": ["esa", "esta", "ese"],
+          "answer": 2,
+          "why": "You mean another bolso, a masculine noun, and it is further away: ese."
+        }
+      ],
+      "build": [
+        { "en": "This watch is very old.", "tiles": ["Este", "reloj", "es", "muy", "viejo."] },
+        { "en": "That handbag is pretty, but this one is new.", "tiles": ["Ese", "bolso", "es", "bonito,", "pero", "este", "es nuevo."] },
+        { "en": "These things aren't here.", "tiles": ["Estas", "cosas", "no", "están", "aquí."] }
+      ],
+      "grow": [
+        { "text": "¿Quieres este reloj?", "translation": "Do you want this watch?", "note": "The watch is close to you, so it is este." },
+        { "text": "¿Quieres este reloj o ese?", "translation": "Do you want this watch or that one?", "note": "Ese stands alone. You don't repeat reloj, and there is no word for \"one\"." },
+        { "text": "¿Quieres este reloj o ese de la mesa?", "translation": "Do you want this watch or that one on the table?", "note": "De la mesa says which one you mean." },
+        { "text": "¿Quieres este reloj, ese de la mesa o estos dos?", "translation": "Do you want this watch, that one on the table or these two?", "note": "For several things, este becomes estos." }
+      ],
+      "mistakes": [
+        {
+          "en": "This book is interesting.",
+          "wrong": "Esto libro es interesante.",
+          "right": "Este libro es interesante.",
+          "why": "The masculine form is este, although so many masculine words end in -o. Esto never goes before a noun."
+        },
+        { "en": "I want that one. (a jacket)", "wrong": "Quiero esa una.", "right": "Quiero esa.", "why": "\"One\" isn't translated. Esa alone means \"that one\"." }
+      ],
+      "dialogue": {
+        "scene": "Diego is looking for his jacket after a party at Irene's flat.",
+        "lines": [
+          { "who": "Irene", "text": "¿Es esta chaqueta?", "translation": "Is it this jacket?" },
+          { "who": "Diego", "text": "No, esa no. Es una chaqueta nueva.", "translation": "No, not that one. It's a new jacket." },
+          { "who": "Irene", "text": "¿Y esa de allí, en la silla?", "translation": "And that one over there, on the chair?" },
+          { "who": "Diego", "text": "No, esa es muy grande.", "translation": "No, that one is very big." },
+          { "who": "Irene", "text": "Diego… ¿qué es eso? En tu mochila.", "translation": "Diego… what's that? In your backpack." },
+          { "who": "Diego", "text": "¿Esto? Ah… ¡es mi chaqueta!", "translation": "This? Ah… it's my jacket!" }
+        ],
+        "check": {
+          "q": "Where is Diego's jacket?",
+          "options": ["In his backpack", "On the chair", "At his flat"],
+          "answer": 0,
+          "why": "Irene points at something en tu mochila. For Diego it is close, so he asks ¿Esto? and not ¿Eso?"
+        }
+      },
+      "test": [
+        {
+          "q": "You are in a shop. The watch you like is next to the shop assistant, not next to you. What do you say?",
+          "options": ["Quiero este reloj.", "Quiero ese reloj.", "Quiero eso reloj."],
+          "answer": 1,
+          "why": "It is close to the other person, so it is \"that\": ese. Eso can't stand before a noun."
+        },
+        {
+          "q": "How do you say \"These handbags are here\"?",
+          "options": ["Este bolsos están aquí.", "Estas bolsos están aquí.", "Esto bolsos están aquí.", "Estos bolsos están aquí."],
+          "answer": 3,
+          "why": "Bolsos is masculine and there are several, so you need estos."
+        }
+      ],
+      "culture": "El bolso is a handbag in Spain, and la bolsa is a bag from a shop. In Mexico a handbag is la bolsa, and in several countries of South America it is la cartera. In Spain, una cartera is a wallet."
+    },
+    {
+      "slug": "whose-is-it",
+      "title": "My, your, our: whose is it?",
+      "goal": "Say who things and people belong to, and ask whose something is.",
+      "description": "Say my, your, his, her and our in Spanish with mi, tu, su, nuestro and vuestro, and learn how de does the job of the English 's: el móvil de Ana.",
+      "intro": "\"Ana's phone\", \"our neighbours\", \"Whose is this?\" You know mi and mis from talking about your family. Now the other words follow, together with a way to say 's in a language that doesn't have it.",
+      "sentence": {
+        "text": "Este es el móvil de mi vecina.",
+        "translation": "This is my neighbour's phone.",
+        "parts": [
+          { "t": "Este", "means": "this, this one", "note": "It points at the phone: este móvil." },
+          { "t": "es", "means": "is" },
+          { "t": "el", "means": "the", "note": "English drops \"the\" in \"my neighbour's phone\". Spanish keeps it." },
+          { "t": "móvil", "means": "phone" },
+          { "t": "de", "means": "of", "note": "This little word does the job of the English 's.", "grammar": true },
+          { "t": "mi", "means": "my", "note": "The same for a man and a woman.", "grammar": true },
+          { "t": "vecina.", "means": "neighbour", "note": "A woman. A man is el vecino." }
+        ]
+      },
+      "words": ["de", "su", "nuestro", "el-movil", "tu-206", "vuestro", "el-amigo", "el-vecino", "la-habitacion"],
+      "grammar": {
+        "title": "De for 's, and words for \"my\" and \"your\"",
+        "body": [
+          "Spanish has no 's. Name the thing first, then de, then the person: el móvil de Ana, \"the phone of Ana\". To ask whose something is, put de in front of quién: ¿De quién es?",
+          "Mi, tu and su get an -s when you talk about several things: mi amigo, mis amigos. Look at the things, not at the owner: su hermano is one brother, sus hermanos are several, whoever they belong to.",
+          "Nuestro (our) and vuestro (your, for a group of friends in Spain) have four forms, like nuevo: nuestro vecino, nuestra casa, nuestros vecinos, nuestras casas. Where people don't use vosotros, they don't use vuestro either. They say su.",
+          "Su can mean his, her, its, their, and your with usted and ustedes. Usually it is clear who you mean. If not, use de: la casa de ella, la casa de Pablo."
+        ],
+        "pattern": "thing + de + person / mi, tu, su, nuestro, vuestro + thing",
+        "table": {
+          "head": ["Who", "One friend", "Several friends"],
+          "rows": [
+            ["yo", "mi amigo", "mis amigos"],
+            ["tú", "tu amigo", "tus amigos"],
+            ["él, ella, usted", "su amigo", "sus amigos"],
+            ["nosotros", "nuestro amigo, nuestra amiga", "nuestros amigos, nuestras amigas"],
+            ["vosotros", "vuestro amigo, vuestra amiga", "vuestros amigos, vuestras amigas"],
+            ["ellos, ellas, ustedes", "su amigo", "sus amigos"]
+          ]
+        },
+        "examples": [
+          { "text": "¿De quién es este móvil?", "translation": "Whose phone is this?" },
+          { "text": "Nuestra habitación es pequeña.", "translation": "Our room is small." },
+          { "text": "Eva está en casa de sus abuelos.", "translation": "Eva is at her grandparents' house." }
+        ],
+        "tip": "Tu without a mark is \"your\", tú with a mark is \"you\": tú y tu amigo, \"you and your friend\".",
+        "check": { "q": "How do you say \"Leo's room\"?", "options": ["Leo's habitación", "la habitación de Leo", "la Leo habitación"], "answer": 1, "why": "First the thing, then de, then the person. Spanish has no 's." }
+      },
+      "fill": [
+        {
+          "text": "__ vecinos son muy simpáticos.",
+          "translation": "Our neighbours are very nice.",
+          "options": ["Nuestro", "Nuestras", "Nuestros"],
+          "answer": 2,
+          "why": "Vecinos is masculine and there are several, so \"our\" is nuestros."
+        },
+        {
+          "text": "Marta y __ hermanos viven en Vigo.",
+          "translation": "Marta and her brothers live in Vigo.",
+          "options": ["su", "sus", "mis"],
+          "answer": 1,
+          "why": "There are several brothers, so su gets an -s. It doesn't matter that Marta is one person."
+        },
+        { "text": "Es el bolso __ mi madre.", "translation": "It's my mother's handbag.", "options": ["de", "en", "con"], "answer": 0, "why": "Where English has 's, Spanish puts de between the thing and the person." }
+      ],
+      "build": [
+        { "en": "Whose phone is this?", "tiles": ["¿De", "quién", "es", "este", "móvil?"] },
+        { "en": "My friend's house is big.", "tiles": ["La", "casa", "de", "mi", "amiga", "es", "grande."] },
+        { "en": "Where are your jackets? (to friends in Spain)", "tiles": ["¿Dónde", "están", "vuestras", "chaquetas?"] }
+      ],
+      "grow": [
+        { "text": "Es un móvil.", "translation": "It's a phone.", "note": "You only say what it is." },
+        { "text": "Es el móvil de Ana.", "translation": "It's Ana's phone.", "note": "With the owner, un becomes el: it is one particular phone." },
+        { "text": "Es el móvil de Ana, nuestra vecina.", "translation": "It's the phone of Ana, our neighbour.", "note": "Vecina is feminine, so it is nuestra." },
+        {
+          "text": "Es el móvil de Ana, nuestra vecina, y está en mi bolso.",
+          "translation": "It's the phone of Ana, our neighbour, and it's in my handbag.",
+          "note": "Where it is needs estar. Why it is there is another question."
+        }
+      ],
+      "mistakes": [
+        { "en": "Ana's phone is new.", "wrong": "Ana's móvil es nuevo.", "right": "El móvil de Ana es nuevo.", "why": "Spanish has no 's. Say \"the phone of Ana\", and don't forget el." },
+        {
+          "en": "Our room is small.",
+          "wrong": "Nuestro habitación es pequeña.",
+          "right": "Nuestra habitación es pequeña.",
+          "why": "Nuestro follows the thing. Habitación is feminine, so it has to be nuestra, also when two men say it."
+        }
+      ],
+      "dialogue": {
+        "scene": "Marta and Eva share a flat. Their friend Javi helps Marta tidy up after a party.",
+        "lines": [
+          { "who": "Marta", "text": "¿De quién es este móvil?", "translation": "Whose phone is this?" },
+          { "who": "Javi", "text": "¿Es de Luis?", "translation": "Is it Luis's?" },
+          { "who": "Marta", "text": "No, su móvil es muy viejo.", "translation": "No, his phone is very old." },
+          { "who": "Javi", "text": "¿Y de vuestra vecina?", "translation": "And your neighbour's?" },
+          { "who": "Marta", "text": "No. Mira, Javi: en la foto están tus hermanos.", "translation": "No. Look, Javi: your brothers are in the photo." },
+          { "who": "Javi", "text": "Ah… ¡Es mi móvil!", "translation": "Ah… It's my phone!" }
+        ],
+        "check": { "q": "Whose phone is it?", "options": ["Luis's", "The neighbour's", "Javi's"], "answer": 2, "why": "The photo on the phone shows tus hermanos, and Marta is talking to Javi." }
+      },
+      "story": {
+        "title": "The backpack in the kitchen",
+        "lines": [
+          { "text": "Somos cuatro amigos y vivimos en Granada.", "translation": "We're four friends and we live in Granada." },
+          { "text": "Nuestra casa es pequeña, pero la cocina es grande.", "translation": "Our house is small, but the kitchen is big." },
+          { "text": "Hoy, en la mesa de la cocina, está esta mochila. ¿De quién es?", "translation": "Today this backpack is on the kitchen table. Whose is it?" },
+          { "text": "¿De Eva? No, su mochila es nueva.", "translation": "Eva's? No, her backpack is new." },
+          { "text": "¿De Pablo? No, sus cosas están en su habitación.", "translation": "Pablo's? No, his things are in his room." },
+          { "text": "En la mochila están nuestros bolígrafos, nuestras llaves y mi reloj.", "translation": "In the backpack are our pens, our keys and my watch." },
+          { "text": "Ah, es la mochila de Luna, la hija de nuestros vecinos. Tiene cuatro años.", "translation": "Ah, it's the backpack of Luna, our neighbours' daughter. She's four." },
+          { "text": "¿Y por qué tiene nuestras cosas?", "translation": "And why does she have our things?" },
+          { "text": "Porque, para ella, nuestra casa también es su casa.", "translation": "Because, for her, our house is her house too." }
+        ],
+        "check": {
+          "q": "Whose backpack is it?",
+          "options": ["Eva's", "The neighbours' daughter's", "Pablo's"],
+          "answer": 1,
+          "why": "Es la mochila de Luna, la hija de nuestros vecinos. She has collected a few things from the four friends."
+        }
+      },
+      "test": [
+        {
+          "q": "Luis and Eva have a house in Cádiz. How do you say \"Their house is pretty\"?",
+          "options": ["Sus casa es bonita.", "Su casa es bonita.", "Nuestra casa es bonita."],
+          "answer": 1,
+          "why": "There is one house, so it is su, although it belongs to two people."
+        },
+        {
+          "q": "You find a watch and want to know whose it is. What do you ask?",
+          "options": ["¿De quién es este reloj?", "¿Quién es este reloj?", "¿Quién de este reloj es?"],
+          "answer": 0,
+          "why": "Whose is \"of whom\" in Spanish: de quién. ¿Quién es? asks who a person is."
+        }
+      ],
+      "culture": "A mobile phone is un móvil in Spain and un celular in most of Latin America. How you answer it changes too. In Spain many people say ¿Sí? or ¿Diga?, while in Mexico you hear ¿Bueno?"
+    }
+  ]
+}

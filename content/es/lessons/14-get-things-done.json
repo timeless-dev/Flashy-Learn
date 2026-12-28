@@ -1,0 +1,666 @@
+{
+  "slug": "get-things-done",
+  "title": "Get things done",
+  "goal": "Ask for things, give them, and get help when something breaks.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "come-do-say",
+      "title": "Come here, do it, tell me",
+      "goal": "Tell a friend to come, sit down, hurry up or help at home.",
+      "description": "Learn the short Spanish commands ven, haz, pon, sal, di, ten, ve and sé, and how to join a pronoun to them: dime, siéntate, date prisa. With audio.",
+      "intro": "You can already say habla, come and gira. But the commands people use most at home are shorter than that: ven, haz, pon. There are eight of them. You also learn where me, te and lo go in a command.",
+      "sentence": {
+        "text": "Ven aquí, siéntate y dime la verdad.",
+        "translation": "Come here, sit down and tell me the truth.",
+        "parts": [
+          { "t": "Ven", "means": "come", "note": "From venir. One of the eight short commands.", "grammar": true },
+          { "t": "aquí,", "means": "here" },
+          { "t": "siéntate", "means": "sit down", "note": "sienta + te → siéntate. The mark keeps the loud part where it was.", "grammar": true },
+          { "t": "y", "means": "and" },
+          { "t": "dime", "means": "tell me", "note": "di + me → dime. Di comes from decir.", "grammar": true },
+          { "t": "la", "means": "the" },
+          { "t": "verdad.", "means": "truth" }
+        ]
+      },
+      "words": ["sentarse", "irse", "poner-la-mesa", "darse-prisa", "la-basura", "callarse", "ordenar", "despacio"],
+      "grammar": {
+        "title": "Eight short commands, and pronouns at the end",
+        "body": [
+          "To tell a friend what to do, you normally use the él form: habla, come, ordena. Eight very common verbs have a short form of their own. You find them in the table.",
+          "Little words such as me, te, lo and la go behind a command and are written together with it: di + me is dime, haz + lo is hazlo.",
+          "The word gets longer, but the loud part stays where it was. That is why many of these commands need an accent mark: sienta, siéntate; calla, cállate. Short ones like dime and hazlo don't.",
+          "Verbs with se take te when you talk to a friend: darse prisa becomes date prisa, \"hurry up\". Irse becomes vete, \"go away\" or \"go home\"."
+        ],
+        "pattern": "command + me / te / lo / la, in one word",
+        "table": {
+          "head": ["Verb", "Command", "Example", "Meaning"],
+          "rows": [
+            ["venir", "ven", "Ven aquí.", "Come here."],
+            ["decir", "di", "Dime tu nombre.", "Tell me your name."],
+            ["hacer", "haz", "Hazlo ahora.", "Do it now."],
+            ["poner", "pon", "Pon la mesa.", "Set the table."],
+            ["salir", "sal", "Sal de la cocina.", "Get out of the kitchen."],
+            ["tener", "ten", "Ten cuidado.", "Be careful."],
+            ["ir", "ve", "Ve despacio.", "Go slowly."],
+            ["ser", "sé", "Sé simpático.", "Be nice."]
+          ]
+        },
+        "examples": [
+          { "text": "Ordena tu habitación, por favor.", "translation": "Tidy your room, please." },
+          { "text": "Date prisa, el autobús ya está aquí.", "translation": "Hurry up, the bus is already here." },
+          { "text": "Es muy tarde. Vete a casa.", "translation": "It's very late. Go home." }
+        ],
+        "tip": "Four of the eight are the verb without its ending: ven(ir), ten(er), pon(er), sal(ir). That leaves only di, haz, ve and sé to learn.",
+        "check": {
+          "q": "How do you tell a friend to hurry up?",
+          "options": ["Te da prisa.", "Da prisa te.", "Date prisa."],
+          "answer": 2,
+          "why": "In a command, te goes right behind the verb and is written together with it: da + te is date."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ la mesa, por favor. Vamos a cenar.",
+          "translation": "Set the table, please. We're going to have dinner.",
+          "options": ["Pon", "Pone", "Pongo"],
+          "answer": 0,
+          "why": "Poner is one of the eight verbs with a short command: pon. Pone means \"he puts\" or \"she puts\"."
+        },
+        {
+          "text": "Marta, __ qué ha pasado.",
+          "translation": "Marta, tell me what has happened.",
+          "options": ["me di", "dime", "digo"],
+          "answer": 1,
+          "why": "Me goes behind the command and is written together with it: dime."
+        },
+        {
+          "text": "¿Los deberes? __ ahora, Leo.",
+          "translation": "Your homework? Do it now, Leo.",
+          "options": ["Los haz", "Haces", "Hazlos"],
+          "answer": 2,
+          "why": "The command is haz. Deberes is plural in Spanish, so \"it\" is los, and it goes at the end: hazlos."
+        }
+      ],
+      "build": [
+        { "en": "Come here, sit down and eat something. (to a friend)", "tiles": ["Ven", "aquí,", "siéntate", "y", "come", "algo."] },
+        { "en": "Take the rubbish down and set the table, please.", "tiles": ["Baja", "la basura", "y", "pon", "la mesa,", "por favor."] },
+        { "en": "Hurry up, the train leaves in five minutes!", "tiles": ["¡Date", "prisa,", "el tren sale", "en", "cinco", "minutos!"] }
+      ],
+      "grow": [
+        { "text": "Ven.", "translation": "Come.", "note": "One syllable is a whole sentence." },
+        { "text": "Ven a la cocina.", "translation": "Come to the kitchen.", "note": "A says where to." },
+        { "text": "Ven a la cocina y pon la mesa.", "translation": "Come to the kitchen and set the table.", "note": "A second short command, from poner." },
+        {
+          "text": "Ven a la cocina, pon la mesa y date prisa, por favor.",
+          "translation": "Come to the kitchen, set the table and hurry up, please.",
+          "note": "Date prisa comes from darse prisa: da + te. In a list, y stands only before the last one."
+        }
+      ],
+      "mistakes": [
+        { "en": "Tell me the truth.", "wrong": "Me di la verdad.", "right": "Dime la verdad.", "why": "In a normal sentence me goes before the verb: me dices. In a command it goes behind it: dime." },
+        { "en": "Come here, Luis!", "wrong": "¡Viene aquí, Luis!", "right": "¡Ven aquí, Luis!", "why": "Viene means \"he comes\" or \"she comes\". The command of venir is the short form ven." }
+      ],
+      "dialogue": {
+        "scene": "Carmen is cooking. Her son Diego is on the sofa. His grandparents are coming to dinner.",
+        "lines": [
+          { "who": "Carmen", "text": "Diego, ven aquí. Los abuelos llegan en diez minutos.", "translation": "Diego, come here. Your grandparents are arriving in ten minutes." },
+          { "who": "Diego", "text": "Voy, mamá. ¿Qué hago?", "translation": "Coming, Mum. What shall I do?" },
+          { "who": "Carmen", "text": "Ordena tu habitación y pon la mesa. ¡Y date prisa!", "translation": "Tidy your room and set the table. And hurry up!" },
+          { "who": "Diego", "text": "¿Y la basura?", "translation": "And the rubbish?" },
+          { "who": "Carmen", "text": "Bájala también, por favor.", "translation": "Take it down too, please." },
+          { "who": "Diego", "text": "Mamá, siéntate un momento y mira el móvil.", "translation": "Mum, sit down for a moment and look at your phone." },
+          { "who": "Carmen", "text": "¿Por qué? Dime qué pasa.", "translation": "Why? Tell me what's going on." },
+          { "who": "Diego", "text": "¡Los abuelos vienen mañana!", "translation": "They're coming tomorrow!" }
+        ],
+        "check": {
+          "q": "Why can Carmen sit down?",
+          "options": ["The grandparents are coming tomorrow", "Diego has already set the table", "The dinner is ready"],
+          "answer": 0,
+          "why": "Diego has seen the message on the phone: Los abuelos vienen mañana."
+        }
+      },
+      "test": [
+        { "q": "It is late, and you want your friend to go home. ___ a casa.", "options": ["Te va", "Vete", "Vate", "Te ve"], "answer": 1, "why": "Irse has the command vete: ve + te." },
+        { "q": "Leo has been in the bathroom for an hour. Leo, ___ del baño.", "options": ["sale", "salgo", "sal"], "answer": 2, "why": "Salir is one of the eight: sal. Sale means \"he goes out\" or \"she goes out\"." }
+      ],
+      "culture": "When somebody calls you, the Spanish answer is ¡Voy!, word for word \"I'm going\". ¡Vengo! would be wrong, although English says \"I'm coming\". And be careful with ¡Cállate!, \"Be quiet!\": it sounds as hard as \"Shut up!\"."
+    },
+    {
+      "slug": "polite-commands",
+      "title": "Polite commands: pase, siéntese",
+      "goal": "Understand and give instructions with usted, in an office, a shop or a hotel.",
+      "description": "Use polite commands in Spanish: pase, firme, siéntese, dígame. Learn how to form them for usted and ustedes, and where the little pronouns go.",
+      "intro": "In an office, at a border or at the doctor's, you will hear pase, firme aquí and siéntese. These are commands too, but the polite ones, for usted. You make them by swapping one vowel.",
+      "sentence": {
+        "text": "Pase, siéntese y rellene este formulario, por favor.",
+        "translation": "Come in, sit down and fill in this form, please.",
+        "parts": [
+          { "t": "Pase,", "means": "come in", "note": "From pasar. A verb in -ar gets -e.", "grammar": true },
+          { "t": "siéntese", "means": "sit down", "note": "siente + se → siéntese. For usted the little word is se, not te.", "grammar": true },
+          { "t": "y", "means": "and" },
+          { "t": "rellene", "means": "fill in", "note": "From rellenar. Again -ar gets -e.", "grammar": true },
+          { "t": "este", "means": "this" },
+          { "t": "formulario,", "means": "form" },
+          { "t": "por favor.", "means": "please" }
+        ]
+      },
+      "words": ["pasar", "firmar", "mostrar", "el-formulario", "rellenar", "el-pasaporte", "disculpar", "sientese-por-favor"],
+      "grammar": {
+        "title": "Swap the vowel: -ar gets -e, -er and -ir get -a",
+        "body": [
+          "For usted, a command takes the \"wrong\" vowel. Verbs in -ar get -e: firmar, firme. Verbs in -er and -ir get -a: comer, coma; escribir, escriba.",
+          "Start from the yo form, take away the -o and add the new vowel. So everything that is special about yo stays: tengo, tenga; digo, diga; hago, haga. Mostrar, \"to show\", has muestro, so it is muestre. A few verbs go their own way, such as ir: vaya.",
+          "For several people add -n: pasen, firmen, vengan. In Latin America this is also the form for a group of friends, because everybody there is ustedes.",
+          "Pronouns go at the end, as in dime and siéntate: dígame, \"tell me\"; siéntese, \"sit down\"; rellénelo, \"fill it in\"."
+        ],
+        "pattern": "yo form without -o + e (-ar) / a (-er, -ir)",
+        "table": {
+          "head": ["Verb", "yo", "usted", "ustedes"],
+          "rows": [
+            ["pasar", "paso", "pase", "pasen"],
+            ["firmar", "firmo", "firme", "firmen"],
+            ["comer", "como", "coma", "coman"],
+            ["escribir", "escribo", "escriba", "escriban"],
+            ["tener", "tengo", "tenga", "tengan"],
+            ["venir", "vengo", "venga", "vengan"],
+            ["decir", "digo", "diga", "digan"],
+            ["hacer", "hago", "haga", "hagan"],
+            ["ir", "voy", "vaya", "vayan"]
+          ]
+        },
+        "examples": [
+          { "text": "Muestre el pasaporte, por favor.", "translation": "Show your passport, please." },
+          { "text": "Disculpe, ¿dónde firmo?", "translation": "Excuse me, where do I sign?" },
+          { "text": "Vengan mañana a las nueve.", "translation": "Come tomorrow at nine. (to several people)" }
+        ],
+        "tip": "Think of a swap: -ar verbs borrow the e, -er and -ir verbs borrow the a. The strange vowel is the polite one.",
+        "check": {
+          "q": "A clerk asks an older customer to write their name. What does the clerk say?",
+          "options": ["Escribe aquí su nombre.", "Escriba aquí su nombre.", "Escribo aquí su nombre."],
+          "answer": 1,
+          "why": "Escribir is an -ir verb, so for usted it takes -a: escriba. Escribe would be the command for tú."
+        }
+      },
+      "fill": [
+        {
+          "text": "Señor Ruiz, __ aquí, por favor.",
+          "translation": "Mr Ruiz, sign here, please. (with usted)",
+          "options": ["firmo", "firma", "firme"],
+          "answer": 2,
+          "why": "Firmar is an -ar verb, so for usted it takes -e: firme. Firma is for a friend."
+        },
+        {
+          "text": "__, ¿dónde está la estación?",
+          "translation": "Excuse me, where is the station? (with usted)",
+          "options": ["Disculpe", "Disculpa", "Disculpo"],
+          "answer": 0,
+          "why": "Disculpar is an -ar verb, so the polite form is disculpe. To someone of your age you can say disculpa."
+        },
+        {
+          "text": "Señora, __ el pasaporte, por favor.",
+          "translation": "Madam, show me your passport, please.",
+          "options": ["me muestre", "muéstreme", "muéstrome"],
+          "answer": 1,
+          "why": "Me goes behind the command, in one word: muestre + me is muéstreme."
+        }
+      ],
+      "build": [
+        { "en": "Come in and sit down, please. (with usted)", "tiles": ["Pase", "y", "siéntese,", "por", "favor."] },
+        { "en": "Fill in the form and sign here, please. (with usted)", "tiles": ["Rellene", "el", "formulario", "y", "firme", "aquí,", "por favor."] },
+        { "en": "Tell me your name, please. (with usted)", "tiles": ["Dígame", "su", "nombre,", "por favor."] }
+      ],
+      "grow": [
+        { "text": "Pase.", "translation": "Come in.", "note": "The command alone. With a smile it is polite enough." },
+        { "text": "Pase, por favor.", "translation": "Come in, please.", "note": "Por favor makes it warmer." },
+        { "text": "Pase y siéntese, por favor.", "translation": "Come in and sit down, please.", "note": "Siéntese comes from sentarse. Se goes at the end." },
+        { "text": "Pase, siéntese y firme este formulario, por favor.", "translation": "Come in, sit down and sign this form, please.", "note": "Three commands, and all three have the polite vowel." }
+      ],
+      "mistakes": [
+        { "en": "Sit down, please. (with usted)", "wrong": "Se siente, por favor.", "right": "Siéntese, por favor.", "why": "In a command, se goes behind the verb and is written together with it." },
+        { "en": "Be careful, sir.", "wrong": "Tiene cuidado, señor.", "right": "Tenga cuidado, señor.", "why": "Tiene cuidado means \"he is careful\". The polite command comes from tengo: tenga." }
+      ],
+      "dialogue": {
+        "scene": "Señor Ruiz needs a new passport. He is in a small office.",
+        "lines": [
+          { "who": "Clerk", "text": "Buenos días. Pase y siéntese, por favor.", "translation": "Good morning. Come in and sit down, please." },
+          { "who": "Señor Ruiz", "text": "Gracias. Quiero un pasaporte nuevo.", "translation": "Thank you. I want a new passport." },
+          { "who": "Clerk", "text": "Muy bien. Rellene este formulario.", "translation": "Very well. Fill in this form." },
+          { "who": "Señor Ruiz", "text": "Disculpe, ¿tiene un bolígrafo?", "translation": "Excuse me, do you have a pen?" },
+          { "who": "Clerk", "text": "Sí, tenga. Escriba aquí su nombre y firme al final.", "translation": "Yes, here you are. Write your name here and sign at the end." },
+          { "who": "Señor Ruiz", "text": "Ya está. ¿Y ahora?", "translation": "Done. And now?" },
+          { "who": "Clerk", "text": "Ahora muéstreme el pasaporte viejo.", "translation": "Now show me the old passport." },
+          { "who": "Señor Ruiz", "text": "¿El viejo? ¡Lo he perdido en el tren!", "translation": "The old one? I've lost it on the train!" }
+        ],
+        "check": {
+          "q": "What is the problem at the end?",
+          "options": ["He has no pen", "He hasn't signed the form", "He can't show his old passport"],
+          "answer": 2,
+          "why": "The clerk wants to see the old passport, but he has lost it: Lo he perdido en el tren. He got a pen earlier."
+        }
+      },
+      "test": [
+        {
+          "q": "A guide speaks to a group of tourists: ___ por aquí, por favor.",
+          "options": ["Pase", "Pasen", "Pasa", "Pasan"],
+          "answer": 1,
+          "why": "For several people the polite command gets -n: pasen. Pasan means \"they pass\"."
+        },
+        {
+          "q": "Señora, ___ una foto, por favor. (Madam, take a photo, please. (with usted))",
+          "options": ["haga", "hace", "haz"],
+          "answer": 0,
+          "why": "The polite command comes from hago: haga. Haz is the command for a friend."
+        }
+      ],
+      "culture": "Many people in Spain answer the phone with ¿Diga? or ¿Dígame?, the polite command \"Tell me\". In Mexico you hear ¿Bueno? instead. For \"show me\", Spaniards often say enséñeme, while muéstreme is more common in Latin America."
+    },
+    {
+      "slug": "give-it-to-me",
+      "title": "Give it to me: me lo, te la",
+      "goal": "Lend, borrow and give things without naming them twice.",
+      "description": "Put two Spanish pronouns together: me lo das, te la presto, dámelo. Learn which one comes first and where they go, with a table, audio and practice.",
+      "intro": "You know me and te for the person, and lo and la for the thing. Now you use both at once: \"I'll lend it to you\". Spanish puts them side by side, and the person comes first.",
+      "sentence": {
+        "text": "¿Tienes el cargador? Dámelo, te lo devuelvo mañana.",
+        "translation": "Do you have the charger? Give it to me, I'll give it back to you tomorrow.",
+        "parts": [
+          { "t": "¿Tienes", "means": "do you have" },
+          { "t": "el", "means": "the" },
+          { "t": "cargador?", "means": "charger" },
+          { "t": "Dámelo,", "means": "give it to me", "note": "da + me + lo → dámelo. All in one word.", "grammar": true },
+          { "t": "te", "means": "to you", "note": "The person comes first.", "grammar": true },
+          { "t": "lo", "means": "it", "note": "The thing comes second. Lo, because it is el cargador.", "grammar": true },
+          { "t": "devuelvo", "means": "I give back" },
+          { "t": "mañana.", "means": "tomorrow" }
+        ]
+      },
+      "words": ["prestar", "el-cargador", "guardar", "la-toalla", "el-paraguas", "las-tijeras", "la-manta", "me-dejas-un-boligrafo"],
+      "grammar": {
+        "title": "First the person, then the thing",
+        "body": [
+          "When you use two pronouns, the person comes first: me, te, nos or os. Then comes the thing: lo, la, los or las. ¿Me lo prestas? is \"Can you lend it to me?\" English does it the other way round: it to me.",
+          "The thing decides between lo and la: el paraguas is lo, la toalla is la, las tijeras is las.",
+          "The two always stay together. They stand before the verb: Te lo presto. With a command they go at the end, in one word: Dámelo.",
+          "With an infinitive, which is the form you find in the dictionary, you can choose: Te lo quiero dar or Quiero dártelo. The longer word gets an accent mark. For \"to him\" and \"to her\" there is a surprise. It comes in the next lesson."
+        ],
+        "pattern": "me / te / nos / os + lo / la / los / las + verb",
+        "table": {
+          "head": ["To whom", "el paraguas", "la toalla", "las tijeras"],
+          "rows": [
+            ["to me", "me lo das", "me la das", "me las das"],
+            ["to you (tú)", "te lo doy", "te la doy", "te las doy"],
+            ["to us", "nos lo das", "nos la das", "nos las das"],
+            ["to you (vosotros)", "os lo doy", "os la doy", "os las doy"],
+            ["command", "dámelo", "dámela", "dámelas"]
+          ]
+        },
+        "examples": [
+          { "text": "¿La manta? Te la doy ahora.", "translation": "The blanket? I'll give it to you now." },
+          { "text": "¿Me dejas un bolígrafo? Te lo devuelvo en un minuto.", "translation": "Can you lend me a pen? I'll give it back to you in a minute." },
+          { "text": "Tengo un paraguas. ¿Me lo guardas un momento?", "translation": "I have an umbrella. Can you keep it for me for a moment?" }
+        ],
+        "tip": "People before things: first me or te, then lo or la. Good manners help you with the order.",
+        "check": {
+          "q": "The scissors are next to your friend. How do you say \"Give them to me\"?",
+          "options": ["Dálasme, por favor.", "Dámelos, por favor.", "Dámelas, por favor."],
+          "answer": 2,
+          "why": "First the person, me, and then the thing. Las tijeras is feminine plural, so it is las: dámelas."
+        }
+      },
+      "fill": [
+        {
+          "text": "¿No tienes paraguas? __ presto.",
+          "translation": "Don't you have an umbrella? I'll lend it to you.",
+          "options": ["Te lo", "Lo te", "Te la"],
+          "answer": 0,
+          "why": "The person comes first, te. Paraguas is masculine, so the thing is lo."
+        },
+        {
+          "text": "¿La manta? Ana __ trae ahora.",
+          "translation": "The blanket? Ana is bringing it to us now.",
+          "options": ["la nos", "nos lo", "nos la"],
+          "answer": 2,
+          "why": "Nos is the person and comes first. La manta is feminine, so it is la."
+        },
+        {
+          "text": "Es mi cargador. ¿Puedes __ mañana?",
+          "translation": "It's my charger. Can you give it back to me tomorrow?",
+          "options": ["me lo devolver", "devolvérmelo", "devolverlome"],
+          "answer": 1,
+          "why": "Behind an infinitive both pronouns go at the end, in one word, and the person comes first: devolvérmelo."
+        }
+      ],
+      "build": [
+        { "en": "My umbrella? I'll lend it to you. (to a friend)", "tiles": ["¿Mi", "paraguas?", "Te", "lo", "presto."] },
+        { "en": "Where is the towel? Can you give it to me?", "tiles": ["¿Dónde está", "la toalla?", "¿Me", "la", "puedes", "dar?"] },
+        { "en": "I have your scissors and I want to give them back to you.", "tiles": ["Tengo", "tus tijeras", "y", "quiero", "devolvértelas."] }
+      ],
+      "grow": [
+        { "text": "Te lo presto.", "translation": "I'll lend it to you.", "note": "Person, thing, verb." },
+        { "text": "¿El paraguas? Te lo presto.", "translation": "The umbrella? I'll lend it to you.", "note": "Name the thing first, and everybody knows what lo is." },
+        {
+          "text": "¿El paraguas? Te lo presto, pero lo quiero mañana.",
+          "translation": "The umbrella? I'll lend it to you, but I want it tomorrow.",
+          "note": "Lo quiero has only one pronoun, because here you don't say who gets the umbrella."
+        },
+        {
+          "text": "¿El paraguas? Te lo presto, pero lo quiero mañana. Devuélvemelo, por favor.",
+          "translation": "The umbrella? I'll lend it to you, but I want it tomorrow. Give it back to me, please.",
+          "note": "In a command the pair goes to the end: devuelve + me + lo."
+        }
+      ],
+      "mistakes": [
+        { "en": "Can you lend it to me? (the umbrella)", "wrong": "¿Lo me prestas?", "right": "¿Me lo prestas?", "why": "English says \"it to me\". Spanish puts the person first: me lo." },
+        {
+          "en": "I want to give it to you. (the book)",
+          "wrong": "Quiero te lo dar.",
+          "right": "Quiero dártelo.",
+          "why": "The pair can't stand between the two verbs. Put it at the end, or before the first verb: Te lo quiero dar."
+        }
+      ],
+      "dialogue": {
+        "scene": "Nora and Marcos share a flat. Nora is packing a bag.",
+        "lines": [
+          { "who": "Nora", "text": "Marcos, ¿me dejas un bolígrafo?", "translation": "Marcos, can you lend me a pen?" },
+          { "who": "Marcos", "text": "Sí, toma.", "translation": "Yes, here you are." },
+          { "who": "Nora", "text": "¿Y el cargador? ¿Me lo prestas?", "translation": "And the charger? Can you lend it to me?" },
+          { "who": "Marcos", "text": "Vale, te lo presto. ¿Algo más?", "translation": "OK, I'll lend it to you. Anything else?" },
+          { "who": "Nora", "text": "Sí, tu toalla azul. ¿Me la das?", "translation": "Yes, your blue towel. Can you give it to me?" },
+          { "who": "Marcos", "text": "¿La toalla también? ¿Adónde vas?", "translation": "The towel too? Where are you going?" },
+          { "who": "Nora", "text": "A la playa, con todos tus amigos.", "translation": "To the beach, with all your friends." },
+          { "who": "Marcos", "text": "¿Con mis amigos? ¡No me lo han dicho!", "translation": "With my friends? They haven't told me!" }
+        ],
+        "check": {
+          "q": "Why is Marcos surprised at the end?",
+          "options": ["Nora has lost his charger", "His friends are going to the beach without him", "His towel is already at the beach"],
+          "answer": 1,
+          "why": "Nora is going to the beach con todos tus amigos, and nobody has told him: ¡No me lo han dicho!"
+        }
+      },
+      "test": [
+        {
+          "q": "A friend asks: ¿Me dejas un bolígrafo? What do they want?",
+          "options": ["To borrow a pen", "To give you a pen", "To leave without a pen"],
+          "answer": 0,
+          "why": "In Spain, dejar is an everyday word for \"to lend\"."
+        },
+        {
+          "q": "You are cold, and a friend is holding the blanket, la manta. What do you say?",
+          "options": ["Dámelo, por favor.", "Dalame, por favor.", "Me dala, por favor.", "Dámela, por favor."],
+          "answer": 3,
+          "why": "Da + me + la, in this order and in one word. La manta is feminine, so it can't be lo."
+        }
+      ],
+      "culture": "In Spain, friends who borrow something usually say ¿Me dejas…?, with dejar. In Latin America you hear ¿Me prestas…? instead. Everybody understands prestar, so you can use it in both places."
+    },
+    {
+      "slug": "give-it-to-them",
+      "title": "Give it to her: se lo",
+      "goal": "Say who you give, send or tell something to, without repeating the thing.",
+      "description": "Why Spanish says se lo and not le lo: learn to give, send and tell things to him, her or them, with se lo doy and díselo. Clear table, audio and practice.",
+      "intro": "Here is the surprise from the last lesson. \"I give it to her\" should be le lo doy, but no Spanish speaker says that. Two short words with l next to each other are not allowed, so the first one becomes se.",
+      "sentence": {
+        "text": "¿La receta? Se la mando a Ana esta tarde.",
+        "translation": "The recipe? I'm sending it to Ana this afternoon.",
+        "parts": [
+          { "t": "¿La", "means": "the" },
+          { "t": "receta?", "means": "recipe" },
+          { "t": "Se", "means": "to her", "note": "It stands for le. Before lo, la, los or las, le becomes se.", "grammar": true },
+          { "t": "la", "means": "it", "note": "La, because it is la receta.", "grammar": true },
+          { "t": "mando", "means": "I send" },
+          { "t": "a", "means": "to" },
+          { "t": "Ana", "means": "Ana", "note": "A Ana says who se is.", "grammar": true },
+          { "t": "esta", "means": "this" },
+          { "t": "tarde.", "means": "afternoon" }
+        ]
+      },
+      "words": ["mandar", "la-receta", "el-secreto", "el-paquete", "la-direccion", "entregar", "el-cliente", "la-sorpresa"],
+      "grammar": {
+        "title": "Le and les become se before lo, la, los, las",
+        "body": [
+          "Le and les mean \"to him\", \"to her\", \"to them\" and \"to you\" with usted. When lo, la, los or las follows, both become se: Se lo doy, \"I give it to him\".",
+          "This se has nothing to do with the se in se levanta. It is only le in different clothes.",
+          "Se lo doy can mean \"to him\", \"to her\", \"to them\" or \"to you\" with usted. When it isn't clear, add the person at the end: Se lo doy a Ana. Se lo doy a ellos. The se stays, even then.",
+          "The place is the same as for me lo: before the verb, or at the end of a command or an infinitive. Dáselo. Quiero mandárselo."
+        ],
+        "pattern": "le / les + lo / la / los / las → se lo / se la / se los / se las",
+        "table": {
+          "head": ["The two words", "Together", "Example"],
+          "rows": [
+            ["le + lo", "se lo", "¿El paquete? Se lo doy a Luis."],
+            ["le + la", "se la", "¿La carta? Se la doy a Eva."],
+            ["les + los", "se los", "¿Los libros? Se los doy a mis primos."],
+            ["les + las", "se las", "¿Las fotos? Se las mando a mis padres."],
+            ["di + le + lo", "díselo", "¿El secreto? Díselo a Marta."]
+          ]
+        },
+        "examples": [
+          { "text": "¿El paquete? Se lo entrego al cliente mañana.", "translation": "The parcel? I'm delivering it to the customer tomorrow." },
+          { "text": "¿La dirección? Ya se la he dado a Luis.", "translation": "The address? I've already given it to Luis." },
+          { "text": "Es una sorpresa. No se lo hemos dicho a Eva.", "translation": "It's a surprise. We haven't told Eva." }
+        ],
+        "tip": "Try to say le lo le la quickly. Your tongue gets lost. Se lo is much easier, and that is all you have to remember.",
+        "check": {
+          "q": "You have a book for Diego. How do you say \"I'm giving it to him tomorrow\"?",
+          "options": ["Le lo doy mañana.", "Se lo doy mañana.", "Lo se doy mañana."],
+          "answer": 1,
+          "why": "Le becomes se before lo, and the person still comes first: se lo."
+        }
+      },
+      "fill": [
+        {
+          "text": "¿El regalo? __ doy a mi madre el domingo.",
+          "translation": "The present? I'm giving it to my mother on Sunday.",
+          "options": ["Se lo", "Le lo", "Lo le"],
+          "answer": 0,
+          "why": "Le can't stand before lo. It becomes se, and it comes first."
+        },
+        {
+          "text": "Tengo unas fotos y quiero __ a mis primos.",
+          "translation": "I have some photos and I want to send them to my cousins.",
+          "options": ["mandarlelas", "mandárselos", "mandárselas"],
+          "answer": 2,
+          "why": "Les becomes se. Las fotos is feminine, so the thing is las: mandárselas."
+        },
+        {
+          "text": "Luis no conoce el secreto. __, por favor.",
+          "translation": "Luis doesn't know the secret. Tell him, please.",
+          "options": ["Cuéntalelo", "Cuéntaselo", "Se lo cuento"],
+          "answer": 1,
+          "why": "It is a command, so the pair goes at the end, and le becomes se: cuenta + se + lo. Se lo cuento means \"I tell him\"."
+        }
+      ],
+      "build": [
+        { "en": "The parcel? I'm giving it to the customer tomorrow.", "tiles": ["¿El paquete?", "Se", "lo", "doy", "al cliente", "mañana."] },
+        { "en": "The recipe? I have already sent it to my sister.", "tiles": ["¿La receta?", "Ya", "se la", "he", "mandado", "a", "mi hermana."] },
+        { "en": "Do you want to tell Luis, or is it a secret?", "tiles": ["¿Quieres", "contárselo", "a", "Luis", "o", "es", "un secreto?"] }
+      ],
+      "grow": [
+        { "text": "Se lo mando.", "translation": "I'm sending it to him.", "note": "Se is the person, lo is the thing." },
+        { "text": "Se lo mando a Luis.", "translation": "I'm sending it to Luis.", "note": "A Luis makes clear who it is. Se stays." },
+        { "text": "Se lo mando a Luis mañana.", "translation": "I'm sending it to Luis tomorrow.", "note": "The time can go at the end." },
+        { "text": "Se lo mando a Luis mañana porque es su cumpleaños.", "translation": "I'm sending it to Luis tomorrow because it's his birthday.", "note": "Porque adds the reason." }
+      ],
+      "mistakes": [
+        { "en": "I'm giving it to him tomorrow. (the book)", "wrong": "Le lo doy mañana.", "right": "Se lo doy mañana.", "why": "Le and lo never stand side by side. Le becomes se." },
+        {
+          "en": "Tell Marta. (the secret, to a friend)",
+          "wrong": "Se lo di a Marta.",
+          "right": "Díselo a Marta.",
+          "why": "In a command se and lo go at the end, in one word: di + se + lo. In front of the verb, di comes from dar: Se lo di a Marta means \"I gave it to Marta\"."
+        }
+      ],
+      "dialogue": {
+        "scene": "Irene and Luis are planning a surprise party for Marta.",
+        "lines": [
+          { "who": "Irene", "text": "¿Ya tienes el regalo de Marta?", "translation": "Do you already have Marta's present?" },
+          { "who": "Luis", "text": "Sí, se lo doy el sábado en la fiesta.", "translation": "Yes, I'm giving it to her at the party on Saturday." },
+          { "who": "Irene", "text": "La fiesta es una sorpresa. No se lo has dicho, ¿verdad?", "translation": "The party is a surprise. You haven't told her, have you?" },
+          { "who": "Luis", "text": "No, es un secreto.", "translation": "No, it's a secret." },
+          { "who": "Irene", "text": "¿Y la dirección del restaurante?", "translation": "And the address of the restaurant?" },
+          { "who": "Luis", "text": "Se la he mandado a todos esta mañana.", "translation": "I sent it to everybody this morning." },
+          { "who": "Irene", "text": "¿A todos? ¿También a Marta?", "translation": "To everybody? To Marta too?" },
+          { "who": "Luis", "text": "Ay…", "translation": "Oh no…" }
+        ],
+        "check": {
+          "q": "What has Luis done wrong?",
+          "options": ["He has lost the present", "He has gone to the wrong restaurant", "He has sent the address to Marta too"],
+          "answer": 2,
+          "why": "He sent it a todos, to everybody. So Marta has it too, and the surprise is in danger."
+        }
+      },
+      "test": [
+        { "q": "¿La receta? ___ mando a mis amigos. (I'm sending it to my friends.)", "options": ["Les la", "La se", "Se lo", "Se la"], "answer": 3, "why": "Les becomes se. The thing is la receta, so it is la, not lo." },
+        {
+          "q": "Somebody says: Se lo doy. Who can se be?",
+          "options": ["Him, her, them or usted", "Only a woman", "The person who is speaking"],
+          "answer": 0,
+          "why": "Le and les both become se, so only the situation or a name can tell: Se lo doy a Ana."
+        }
+      ],
+      "culture": "In Spain, \"I told them\" is Se lo dije. In much of Latin America you will also hear Se los dije. There the -s wants to show that several people were told, because se can't show it."
+    },
+    {
+      "slug": "something-broke",
+      "title": "It broke: se me ha roto",
+      "goal": "Say that something broke, fell or got lost, and ask for help with it.",
+      "description": "Say in Spanish that something broke, fell or slipped your mind: se me ha roto, se me ha caído, se me ha olvidado. It just happened, and nobody is to blame.",
+      "intro": "\"I've broken the screen\" sounds as if you did it with a hammer. When something simply happens to you, Spanish has a friendlier way: \"it has broken itself to me\". You will need it for phones, keys and passwords.",
+      "sentence": {
+        "text": "Se me ha caído el móvil y se me ha roto la pantalla.",
+        "translation": "I've dropped my phone and the screen has broken.",
+        "parts": [
+          { "t": "Se", "means": "itself", "note": "It says that the thing did it by itself.", "grammar": true },
+          { "t": "me", "means": "to me", "note": "The person it happened to.", "grammar": true },
+          { "t": "ha caído", "means": "has fallen", "note": "Ha, because one thing fell.", "grammar": true },
+          { "t": "el", "means": "the" },
+          { "t": "móvil", "means": "phone" },
+          { "t": "y", "means": "and" },
+          { "t": "se", "means": "itself", "grammar": true },
+          { "t": "me", "means": "to me", "grammar": true },
+          { "t": "ha roto", "means": "has broken", "note": "The phone and the screen do the action, not you.", "grammar": true },
+          { "t": "la", "means": "the" },
+          { "t": "pantalla.", "means": "screen" }
+        ]
+      },
+      "words": ["caer", "la-pantalla", "funcionar", "reparar", "la-contrasenya", "la-bateria", "estropear", "la-lavadora"],
+      "grammar": {
+        "title": "Se + me + verb: it happened to me",
+        "body": [
+          "Se me ha roto el reloj is word for word \"The watch has broken itself to me\". The watch is what the verb is about. You are only the person it happened to, as in me duele or me gusta.",
+          "So the verb follows the thing: Se me ha roto el reloj, but Se me han roto las gafas. The person changes the little word: se me, se te, se le, se nos, se os, se les.",
+          "Compare: He roto el vaso says that you did it. Se me ha roto el vaso says that it was an accident. It is the normal way to speak about dropping, losing, forgetting and breaking things.",
+          "Without a person, leave out the little word: Se ha estropeado la lavadora, \"The washing machine has broken down\". And for \"it doesn't work\", say no funciona."
+        ],
+        "pattern": "se + me / te / le / nos / os / les + verb + thing",
+        "table": {
+          "head": ["Who", "One thing", "Several things"],
+          "rows": [
+            ["yo", "se me ha roto", "se me han roto"],
+            ["tú", "se te ha roto", "se te han roto"],
+            ["él, ella, usted", "se le ha roto", "se le han roto"],
+            ["nosotros", "se nos ha roto", "se nos han roto"],
+            ["vosotros", "se os ha roto", "se os han roto"],
+            ["ellos, ustedes", "se les ha roto", "se les han roto"]
+          ]
+        },
+        "examples": [
+          { "text": "Se me ha olvidado la contraseña.", "translation": "I've forgotten the password." },
+          { "text": "A Luis se le han perdido las llaves.", "translation": "Luis has lost his keys." },
+          { "text": "La lavadora no funciona, se ha estropeado.", "translation": "The washing machine doesn't work, it has broken down." }
+        ],
+        "tip": "Look at the thing, not at yourself. One thing: se me ha. Several things: se me han.",
+        "check": {
+          "q": "Your glasses fell on the floor by accident. What do you say?",
+          "options": ["Se me han caído las gafas.", "Se me ha caído las gafas.", "He caído las gafas."],
+          "answer": 0,
+          "why": "Las gafas is plural, so it is han. Caer means \"to fall\", and it was the glasses that fell, not you."
+        }
+      },
+      "fill": [
+        {
+          "text": "Se me __ las llaves.",
+          "translation": "I've lost my keys. (by accident)",
+          "options": ["ha perdido", "he perdido", "han perdido"],
+          "answer": 2,
+          "why": "The verb follows the thing. Las llaves is plural, so it is han."
+        },
+        { "text": "A Carmen se __ ha roto el reloj.", "translation": "Carmen's watch has broken.", "options": ["me", "le", "la"], "answer": 1, "why": "It happened to Carmen, so you need the word for \"to her\": le." },
+        { "text": "El ordenador no __.", "translation": "The computer doesn't work.", "options": ["funciona", "repara", "cae"], "answer": 0, "why": "For machines, \"to work\" is funcionar. Reparar means \"to repair\"." }
+      ],
+      "build": [
+        { "en": "My watch has broken. (by accident)", "tiles": ["Se", "me", "ha", "roto", "el reloj."] },
+        { "en": "Ana has lost her keys. (by accident)", "tiles": ["A Ana", "se", "le", "han", "perdido", "las llaves."] },
+        { "en": "The washing machine doesn't work. Can you repair it?", "tiles": ["La lavadora", "no", "funciona.", "¿Puedes", "repararla?"] }
+      ],
+      "grow": [
+        { "text": "Se ha roto.", "translation": "It has broken.", "note": "No person yet. It just happened." },
+        { "text": "Se me ha roto.", "translation": "It has broken on me.", "note": "Me says whom it happened to." },
+        { "text": "Se me ha roto la pantalla del móvil.", "translation": "The screen of my phone has broken.", "note": "Now you know what broke. No mi is needed, because me already says whose it is." },
+        {
+          "text": "Se me ha roto la pantalla del móvil y la batería no funciona.",
+          "translation": "The screen of my phone has broken and the battery doesn't work.",
+          "note": "No funciona is for everything with a plug or a battery."
+        }
+      ],
+      "mistakes": [
+        { "en": "My glasses have broken.", "wrong": "Se me ha roto las gafas.", "right": "Se me han roto las gafas.", "why": "The glasses broke, and gafas is plural. So the verb is plural too: han." },
+        {
+          "en": "I've forgotten the password.",
+          "wrong": "Se ha me olvidado la contraseña.",
+          "right": "Se me ha olvidado la contraseña.",
+          "why": "Nothing goes between ha and olvidado, and me doesn't go behind ha. Se me stays together before the verb."
+        }
+      ],
+      "dialogue": {
+        "scene": "Eva takes her phone to a repair shop.",
+        "lines": [
+          { "who": "Technician", "text": "Buenas tardes. ¿Qué le pasa al móvil?", "translation": "Good afternoon. What's wrong with the phone?" },
+          { "who": "Eva", "text": "Se me ha caído y no funciona.", "translation": "I've dropped it and it doesn't work." },
+          { "who": "Technician", "text": "La pantalla está bien. ¿Dónde se le ha caído?", "translation": "The screen is fine. Where did you drop it?" },
+          { "who": "Eva", "text": "En la lavadora. Bueno, estaba en los pantalones.", "translation": "In the washing machine. Well, it was in my trousers." },
+          { "who": "Technician", "text": "¿Y ha lavado los pantalones?", "translation": "And have you washed the trousers?" },
+          { "who": "Eva", "text": "Sí, dos horas. ¿Lo puede reparar?", "translation": "Yes, for two hours. Can you repair it?" },
+          { "who": "Technician", "text": "No, señora. ¡Pero está muy limpio!", "translation": "No, madam. But it's very clean!" }
+        ],
+        "check": {
+          "q": "Why doesn't the phone work?",
+          "options": ["The screen has broken", "It has been in the washing machine", "The battery is old"],
+          "answer": 1,
+          "why": "It was in her trousers, and she washed them for two hours. The screen is fine: La pantalla está bien."
+        }
+      },
+      "story": {
+        "title": "A terrible Monday",
+        "lines": [
+          { "text": "El lunes fue un día horrible.", "translation": "Monday was a horrible day." },
+          { "text": "Primero se me cayó el café en la camiseta nueva.", "translation": "First I spilt my coffee on my new T-shirt." },
+          { "text": "Luego se me olvidaron las llaves en casa y perdí el autobús.", "translation": "Then I left my keys at home and missed the bus." },
+          { "text": "En la oficina el ordenador no funcionaba.", "translation": "At the office the computer wasn't working." },
+          { "text": "Por la tarde se me olvidó la contraseña del correo.", "translation": "In the afternoon I forgot my email password." },
+          { "text": "Llamé a Javi y se lo conté todo.", "translation": "I called Javi and told him everything." },
+          { "text": "Javi me dijo: \"Ven a mi casa a las ocho y cena conmigo.\"", "translation": "Javi said to me: \"Come to my house at eight and have dinner with me.\"" },
+          { "text": "Fui a su casa, pero Javi no abrió la puerta.", "translation": "I went to his house, but Javi didn't open the door." },
+          { "text": "¡Se le había olvidado!", "translation": "He had forgotten!" }
+        ],
+        "check": {
+          "q": "Why didn't Javi open the door?",
+          "options": ["He had lost his keys", "He was ill", "He had forgotten the dinner"],
+          "answer": 2,
+          "why": "Se le había olvidado: it had slipped his mind. The keys were the problem of the person who tells the story."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone says: Se me ha roto el vaso. What do they want to tell you?",
+          "options": ["It was an accident", "They did it on purpose", "You broke the glass"],
+          "answer": 0,
+          "why": "Se me ha roto means that it happened to them. He roto el vaso would only say who did it."
+        },
+        { "q": "A mis padres se ___ ha estropeado la lavadora.", "options": ["nos", "los", "les", "han"], "answer": 2, "why": "It happened to my parents, so you need the word for \"to them\": les." }
+      ],
+      "culture": "In most of Latin America you would hear the simple past here: Se me cayó el celular, Se me rompió la pantalla. In Spain that form fits for yesterday. For something that has happened just now, people there say se me ha caído."
+    }
+  ]
+}

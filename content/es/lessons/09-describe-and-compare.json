@@ -1,0 +1,602 @@
+{
+  "slug": "describe-and-compare",
+  "title": "Describe and compare",
+  "goal": "Describe people, compare things and say what is happening now.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "ser-or-estar",
+      "title": "To be or to be: ser and estar",
+      "goal": "Choose between ser and estar when you describe people, things and places.",
+      "description": "Ser or estar? Learn when Spanish uses es and when está, why está cerrado is right, and how aburrido and listo change their meaning with the verb.",
+      "intro": "You know both verbs for \"to be\". Ser is for who and what, estar is for how someone feels and where things are. Now you meet words that can go with both, and then the verb decides what they mean.",
+      "sentence": {
+        "text": "El museo es interesante, pero hoy está cerrado.",
+        "translation": "The museum is interesting, but today it's closed.",
+        "parts": [
+          { "t": "El", "means": "the" },
+          { "t": "museo", "means": "museum" },
+          { "t": "es", "means": "it is", "note": "From ser: this is what kind of museum it is.", "grammar": true },
+          { "t": "interesante,", "means": "interesting" },
+          { "t": "pero", "means": "but" },
+          { "t": "hoy", "means": "today" },
+          { "t": "está", "means": "it is", "note": "From estar: this is the state it is in now.", "grammar": true },
+          { "t": "cerrado.", "means": "closed" }
+        ]
+      },
+      "words": ["aburrido", "abierto", "enfermo", "listo", "tranquilo", "cerrado", "ocupado", "feliz"],
+      "grammar": {
+        "title": "What it is like, or what state it is in",
+        "body": [
+          "Use ser to say what someone or something is like in general: La calle es tranquila, \"The street is quiet\". Use estar for the state they are in: Ana está tranquila, \"Ana is calm\" right now.",
+          "Some words clearly change their meaning. Leo es aburrido means that Leo is boring. Leo está aburrido means that he is bored. Es lista is \"She's clever\", está lista is \"She's ready\".",
+          "Abierto, cerrado, enfermo and ocupado describe a state, so they go with estar: El banco está abierto. Eva está enferma. That is true even if the shop has been closed for years.",
+          "Feliz goes with both. Soy feliz is about your life, estoy feliz is about this moment."
+        ],
+        "pattern": "ser + what it is like / estar + what state it is in",
+        "table": {
+          "head": ["Word", "with ser", "with estar"],
+          "rows": [["aburrido", "boring", "bored"], ["listo", "clever", "ready"], ["malo", "bad", "ill"], ["rico", "rich", "tasty"], ["tranquilo", "quiet, a calm person", "calm at the moment"]]
+        },
+        "examples": [
+          { "text": "La farmacia está abierta.", "translation": "The pharmacy is open." },
+          { "text": "Leo es muy listo.", "translation": "Leo is very clever." },
+          { "text": "¿Estás lista, Ana?", "translation": "Are you ready, Ana?" }
+        ],
+        "tip": "Ask two questions. \"What is it like?\" is ser. \"What state is it in?\" is estar.",
+        "check": {
+          "q": "A man wants to say \"I'm bored\". What does he say?",
+          "options": ["Soy aburrido.", "Estoy aburrido.", "Tengo aburrido."],
+          "answer": 1,
+          "why": "Being bored is a state, so it goes with estar. Soy aburrido would mean \"I'm a boring person\"."
+        }
+      },
+      "fill": [
+        { "text": "La farmacia __ cerrada.", "translation": "The pharmacy is closed.", "options": ["es", "son", "está"], "answer": 2, "why": "Closed is a state, so you need estar." },
+        {
+          "text": "Leo __ muy listo: habla cinco idiomas.",
+          "translation": "Leo is very clever: he speaks five languages.",
+          "options": ["es", "está", "tiene"],
+          "answer": 0,
+          "why": "\"Clever\" is what Leo is like, so listo goes with ser. With estar it means \"ready\"."
+        },
+        { "text": "Hoy no trabajo. __ enfermo.", "translation": "I'm not working today. I'm ill.", "options": ["Soy", "Estoy", "Tengo"], "answer": 1, "why": "Being ill is a state: estoy enfermo." }
+      ],
+      "build": [
+        { "en": "The restaurant is closed on Mondays.", "tiles": ["El restaurante", "está", "cerrado", "los", "lunes."] },
+        { "en": "Are you ready or are you busy? (to a woman)", "tiles": ["¿Estás", "lista", "o", "estás", "ocupada?"] },
+        { "en": "My street is very quiet.", "tiles": ["Mi", "calle", "es", "muy", "tranquila."] }
+      ],
+      "grow": [
+        { "text": "Está cerrado.", "translation": "It's closed.", "note": "A state, so estar." },
+        { "text": "El museo está cerrado.", "translation": "The museum is closed.", "note": "Now we know what is closed. Cerrado matches museo." },
+        { "text": "El museo está cerrado los lunes.", "translation": "The museum is closed on Mondays.", "note": "It is closed every Monday, and still it is estar." },
+        { "text": "El museo está cerrado los lunes, pero hoy está abierto.", "translation": "The museum is closed on Mondays, but today it's open.", "note": "The opposite of cerrado is abierto." }
+      ],
+      "mistakes": [
+        { "en": "The bank is open.", "wrong": "El banco es abierto.", "right": "El banco está abierto.", "why": "Open and closed are states, and states go with estar." },
+        { "en": "I'm bored. (a woman speaking)", "wrong": "Soy aburrida.", "right": "Estoy aburrida.", "why": "With ser you say that you are a boring person. For how you feel, use estar." }
+      ],
+      "dialogue": {
+        "scene": "Marcos calls Nora. They want to go to the cinema.",
+        "lines": [
+          { "who": "Marcos", "text": "¿Estás lista? La película empieza a las ocho.", "translation": "Are you ready? The film starts at eight." },
+          { "who": "Nora", "text": "No, estoy ocupada. Tengo que trabajar.", "translation": "No, I'm busy. I have to work." },
+          { "who": "Marcos", "text": "¡Pero es sábado!", "translation": "But it's Saturday!" },
+          { "who": "Nora", "text": "Sí, y estoy muy aburrida.", "translation": "Yes, and I'm very bored." },
+          { "who": "Marcos", "text": "Bueno, la película también es aburrida.", "translation": "Well, the film is boring too." },
+          { "who": "Nora", "text": "¿Y por qué vas?", "translation": "So why are you going?" },
+          { "who": "Marcos", "text": "Porque el cine es muy tranquilo. ¡Siempre duermo muy bien!", "translation": "Because the cinema is very quiet. I always sleep very well!" }
+        ],
+        "check": {
+          "q": "What does Marcos think of the film?",
+          "options": ["It's boring", "It's interesting", "It's too long"],
+          "answer": 0,
+          "why": "He says la película es aburrida. With es, aburrida means \"boring\". Nora is the one who is bored: estoy aburrida."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone says to you: Eres muy lista. What do they mean?",
+          "options": ["You're ready", "You're very busy", "You're very clever"],
+          "answer": 2,
+          "why": "Eres comes from ser, and with ser listo means \"clever\". \"You're ready\" is estás lista."
+        },
+        { "q": "Which sentence is right?", "options": ["El parque es abierto.", "La piscina está cerrada.", "El cine es cerrado."], "answer": 1, "why": "Open and closed are states, so all three sentences need estar." }
+      ],
+      "culture": "In smaller towns in Spain, many shops close for a few hours in the early afternoon, often from about two to five, and open again until eight or later. Many museums are closed on Mondays."
+    },
+    {
+      "slug": "describe-people",
+      "title": "What people look like",
+      "goal": "Describe what someone looks like and recognise a person from a description.",
+      "description": "Describe people in Spanish: es alto, tiene el pelo largo, lleva gafas. Learn which of the three verbs you need and how to ask what somebody is like.",
+      "intro": "You are meeting someone you have never seen before. What do they look like? English says \"she is tall\", \"she has long hair\" and \"she wears glasses\". Spanish uses three verbs in the same way, with some small differences.",
+      "sentence": {
+        "text": "Mi hermana es alta, tiene el pelo largo y lleva gafas.",
+        "translation": "My sister is tall, has long hair and wears glasses.",
+        "parts": [
+          { "t": "Mi", "means": "my" },
+          { "t": "hermana", "means": "sister" },
+          { "t": "es", "means": "is", "note": "Ser for what someone looks like as a whole.", "grammar": true },
+          { "t": "alta,", "means": "tall", "note": "It matches hermana." },
+          { "t": "tiene", "means": "has", "note": "Tener for hair and eyes.", "grammar": true },
+          { "t": "el", "means": "the", "note": "Spanish says \"the hair\"." },
+          { "t": "pelo", "means": "hair" },
+          { "t": "largo", "means": "long", "note": "It matches pelo, not hermana." },
+          { "t": "y", "means": "and" },
+          { "t": "lleva", "means": "wears", "note": "Llevar for glasses and clothes.", "grammar": true },
+          { "t": "gafas.", "means": "glasses" }
+        ]
+      },
+      "words": ["alto", "el-pelo", "las-gafas", "guapo", "bajo", "largo", "el-ojo", "moreno", "rubio", "delgado"],
+      "grammar": {
+        "title": "Es alto, tiene pelo, lleva gafas",
+        "body": [
+          "Use ser for the person as a whole: Es alto, es delgada, es guapo. Here the describing word matches the person.",
+          "Use tener for hair and eyes, usually with el or los: Tiene el pelo largo, tiene los ojos verdes. Now the describing word matches the hair or the eyes. That is why it is Ana tiene el pelo largo, although Ana is a woman.",
+          "Use llevar for what you can put on and take off: Lleva gafas, lleva una falda roja.",
+          "Moreno and rubio can describe the hair or the person: Tiene el pelo rubio or Es rubia. The question is ¿Cómo es? It asks what someone is like. Remember that ¿Cómo está? asks how someone feels."
+        ],
+        "pattern": "ser + tall, slim / tener + hair, eyes / llevar + glasses, clothes",
+        "table": {
+          "head": ["Verb", "Use it for", "Example"],
+          "rows": [
+            ["ser", "height, build, looks", "Es alta y delgada."],
+            ["ser", "hair colour of a person", "Es rubio."],
+            ["tener", "hair", "Tiene el pelo largo."],
+            ["tener", "eyes", "Tiene los ojos azules."],
+            ["llevar", "glasses, clothes", "Lleva gafas."]
+          ]
+        },
+        "examples": [
+          { "text": "Leo es alto y moreno.", "translation": "Leo is tall and dark-haired." },
+          { "text": "Eva tiene los ojos verdes.", "translation": "Eva has green eyes." },
+          { "text": "Mi abuelo lleva gafas.", "translation": "My grandfather wears glasses." }
+        ],
+        "tip": "What you are: ser. What grows on you: tener. What you can take off: llevar.",
+        "check": {
+          "q": "How do you say \"Eva has long hair\"?",
+          "options": ["Eva es el pelo largo.", "Eva tiene el pelo larga.", "Eva tiene el pelo largo."],
+          "answer": 2,
+          "why": "Hair goes with tener, and largo matches el pelo, not Eva."
+        }
+      },
+      "fill": [
+        { "text": "Mi padre __ gafas.", "translation": "My father wears glasses.", "options": ["lleva", "es", "está"], "answer": 0, "why": "Glasses are something you put on, so you need llevar." },
+        { "text": "Tom tiene los ojos __.", "translation": "Tom has blue eyes.", "options": ["azul", "azules", "azulos"], "answer": 1, "why": "Ojos is plural, and azul gets -es." },
+        {
+          "text": "Rosa es baja y __.",
+          "translation": "Rosa is short and slim.",
+          "options": ["delgado", "delgadas", "delgada"],
+          "answer": 2,
+          "why": "After es, the word matches the person: Rosa is one woman, so it is delgada."
+        }
+      ],
+      "build": [
+        { "en": "My brother is short and blond.", "tiles": ["Mi", "hermano", "es", "bajo", "y", "rubio."] },
+        { "en": "She has long hair and green eyes.", "tiles": ["Tiene", "el pelo", "largo", "y", "los ojos", "verdes."] },
+        { "en": "What is your sister like? (to a friend)", "tiles": ["¿Cómo", "es", "tu", "hermana?"] }
+      ],
+      "grow": [
+        { "text": "Es alto.", "translation": "He's tall.", "note": "The -o shows that it is a man." },
+        { "text": "Es alto y moreno.", "translation": "He's tall and dark-haired.", "note": "Both words match the person." },
+        { "text": "Mi padre es alto y moreno.", "translation": "My father is tall and dark-haired.", "note": "Now we know who." },
+        { "text": "Mi padre es alto y moreno, y tiene los ojos azules.", "translation": "My father is tall and dark-haired, and he has blue eyes.", "note": "A new verb for the eyes. Azules matches ojos." },
+        {
+          "text": "Mi padre es alto y moreno, tiene los ojos azules y siempre lleva gafas negras.",
+          "translation": "My father is tall and dark-haired, has blue eyes and always wears black glasses.",
+          "note": "All three verbs in one sentence."
+        }
+      ],
+      "mistakes": [
+        { "en": "Ana has long hair.", "wrong": "Ana tiene el pelo larga.", "right": "Ana tiene el pelo largo.", "why": "The hair is long, not Ana. El pelo is masculine, so it is largo." },
+        { "en": "What is Leo like?", "wrong": "¿Qué es Leo como?", "right": "¿Cómo es Leo?", "why": "Don't translate \"what … like\" word for word. Spanish asks \"How is Leo?\" with cómo and ser." }
+      ],
+      "dialogue": {
+        "scene": "Irene is at the station to pick up Pablo's mother. The two have never met, so she calls Pablo.",
+        "lines": [
+          { "who": "Irene", "text": "Estoy en la estación. ¿Cómo es tu madre?", "translation": "I'm at the station. What does your mother look like?" },
+          { "who": "Pablo", "text": "Es baja y delgada, y tiene el pelo blanco.", "translation": "She's short and slim, and she has white hair." },
+          { "who": "Irene", "text": "¿Lleva gafas?", "translation": "Does she wear glasses?" },
+          { "who": "Pablo", "text": "Sí, y una chaqueta roja.", "translation": "Yes, and a red jacket." },
+          { "who": "Irene", "text": "Bueno… aquí hay una mujer con un gato.", "translation": "Well… there's a woman with a cat here." },
+          { "who": "Pablo", "text": "¿Y lleva una chaqueta roja?", "translation": "And is she wearing a red jacket?" },
+          { "who": "Irene", "text": "Sí. ¡Y el gato también!", "translation": "Yes. And so is the cat!" },
+          { "who": "Pablo", "text": "¡Es mi madre!", "translation": "That's my mother!" }
+        ],
+        "check": {
+          "q": "What does Pablo's mother look like?",
+          "options": ["Tall, with white hair and glasses", "Short, with white hair and glasses", "Short, with dark hair and no glasses"],
+          "answer": 1,
+          "why": "Pablo says es baja y delgada and tiene el pelo blanco. When Irene asks about the glasses, he says sí."
+        }
+      },
+      "test": [
+        { "q": "Complete the sentence: Mi hija ___ los ojos verdes.", "options": ["tiene", "es", "está", "hace"], "answer": 0, "why": "Eyes go with tener: she has green eyes." },
+        {
+          "q": "Who fits this description? Es alto y moreno, y lleva gafas.",
+          "options": ["A tall blonde woman with glasses", "A short man with dark hair", "A tall man with dark hair and glasses"],
+          "answer": 2,
+          "why": "Alto with -o is a tall man, moreno is dark-haired, and lleva gafas means he wears glasses."
+        }
+      ],
+      "culture": "In Spain, moreno can also mean \"tanned\". After your holiday a friend may say ¡Qué moreno estás! or ¡Qué morena estás! The word for \"blond\" changes from country to country: rubio in Spain, güero in Mexico, mono in Colombia."
+    },
+    {
+      "slug": "more-and-less",
+      "title": "More, less, as … as",
+      "goal": "Compare people, things and places.",
+      "description": "Compare things in Spanish with más que, menos que and tan como. Learn why it is que yo and not que mí, and when \"more than\" is más de. With clear tables.",
+      "intro": "Is the village quieter than the city? Is your brother taller than you? To compare, English has two ways: \"faster\" and \"more interesting\". Spanish nearly always uses just one: más, \"more\".",
+      "sentence": {
+        "text": "El avión es más rápido que el coche.",
+        "translation": "The plane is faster than the car.",
+        "parts": [
+          { "t": "El", "means": "the" },
+          { "t": "avión", "means": "plane" },
+          { "t": "es", "means": "is" },
+          { "t": "más", "means": "more", "note": "It does the job of the English ending -er.", "grammar": true },
+          { "t": "rápido", "means": "fast", "note": "It matches avión." },
+          { "t": "que", "means": "than", "note": "It joins the two things you compare.", "grammar": true },
+          { "t": "el", "means": "the" },
+          { "t": "coche.", "means": "car" }
+        ]
+      },
+      "words": ["mas", "joven", "rapido", "el-pueblo", "menos", "tan", "lento", "fuerte"],
+      "grammar": {
+        "title": "Más … que, menos … que, tan … como",
+        "body": [
+          "Put más, \"more\", before the word and que, \"than\", after it: más rápido que, más interesante que. There is no ending like \"-er\". The describing word still matches its noun: Ana es más alta que Leo.",
+          "Menos … que is \"less … than\". Tan … como is \"as … as\": Soy tan alto como mi padre. With no in front it means \"not as … as\", and people say this a lot: El coche no es tan rápido como el avión.",
+          "After que and como, use yo and tú, not mí and ti: Leo es más joven que yo.",
+          "Before a number, \"more than\" is más de: El pueblo tiene más de mil años. In the same way, \"less than\" is menos de."
+        ],
+        "pattern": "más / menos + word + que, tan + word + como",
+        "table": {
+          "head": ["Meaning", "Spanish", "Example"],
+          "rows": [
+            ["more … than", "más … que", "Ana es más alta que Leo."],
+            ["less … than", "menos … que", "Leo es menos alto que Ana."],
+            ["as … as", "tan … como", "Eva es tan alta como Ana."],
+            ["not as … as", "no … tan … como", "Leo no es tan alto como Eva."],
+            ["more than + number", "más de", "Tengo más de cien libros."]
+          ]
+        },
+        "examples": [
+          { "text": "Mi hermana es más joven que yo.", "translation": "My sister is younger than me." },
+          { "text": "El pueblo es menos caro que la ciudad.", "translation": "The village is less expensive than the city." },
+          { "text": "El perro es tan grande como la mesa.", "translation": "The dog is as big as the table." }
+        ],
+        "tip": "Different: que. The same: como. A number: de.",
+        "check": {
+          "q": "How do you say \"Eva is younger than me\"?",
+          "options": ["Eva es más joven que mí.", "Eva es más joven que yo.", "Eva es más joven de yo."],
+          "answer": 1,
+          "why": "\"Than\" is que, and after it Spanish uses yo, as in \"younger than I am\"."
+        }
+      },
+      "fill": [
+        { "text": "Leo es __ fuerte como su padre.", "translation": "Leo is as strong as his father.", "options": ["más", "menos", "tan"], "answer": 2, "why": "Como tells you that both are the same, so you need tan." },
+        {
+          "text": "Mi casa tiene más __ cien años.",
+          "translation": "My house is more than a hundred years old.",
+          "options": ["de", "que", "como"],
+          "answer": 0,
+          "why": "Cien años is a number, so \"more than\" is más de."
+        },
+        { "text": "El gato es más rápido __ el perro.", "translation": "The cat is faster than the dog.", "options": ["de", "que", "como"], "answer": 1, "why": "You compare two animals with más, so \"than\" is que." }
+      ],
+      "build": [
+        { "en": "I'm not as fast as you. (a man speaking to a friend)", "tiles": ["No", "soy", "tan", "rápido", "como", "tú."] },
+        { "en": "This film is less interesting than the book.", "tiles": ["Esta", "película", "es", "menos", "interesante", "que", "el libro."] },
+        { "en": "My village is quieter than the city.", "tiles": ["Mi", "pueblo", "es", "más", "tranquilo", "que", "la ciudad."] }
+      ],
+      "grow": [
+        { "text": "Es más lento.", "translation": "It's slower.", "note": "Más comes before the describing word." },
+        { "text": "El coche es más lento.", "translation": "The car is slower.", "note": "Lento matches coche." },
+        { "text": "El coche es más lento que el avión.", "translation": "The car is slower than the plane.", "note": "Que brings in the other thing." },
+        {
+          "text": "El coche es más lento que el avión, pero no es tan caro.",
+          "translation": "The car is slower than the plane, but it isn't as expensive.",
+          "note": "The second como el avión is clear, so you can leave it out."
+        }
+      ],
+      "mistakes": [
+        { "en": "Leo is taller than me.", "wrong": "Leo es más alto que mí.", "right": "Leo es más alto que yo.", "why": "Mí goes with words such as para: para mí. After que you need yo." },
+        { "en": "I have more than twenty photos.", "wrong": "Tengo más que veinte fotos.", "right": "Tengo más de veinte fotos.", "why": "Before a number, \"more than\" is más de." }
+      ],
+      "dialogue": {
+        "scene": "Diego lives in the centre of Madrid. Carmen lives in a small village.",
+        "lines": [
+          { "who": "Diego", "text": "¿Y te gusta vivir en un pueblo?", "translation": "And do you like living in a village?" },
+          { "who": "Carmen", "text": "Sí, es más tranquilo y más barato que Madrid.", "translation": "Yes, it's quieter and cheaper than Madrid." },
+          { "who": "Diego", "text": "¿Y no es más aburrido?", "translation": "And isn't it more boring?" },
+          { "who": "Carmen", "text": "No, no es tan aburrido como piensas.", "translation": "No, it isn't as boring as you think." },
+          { "who": "Diego", "text": "Pero en Madrid hay más de veinte cines.", "translation": "But in Madrid there are more than twenty cinemas." },
+          { "who": "Carmen", "text": "¿Y cuántas veces al mes vas al cine?", "translation": "And how many times a month do you go to the cinema?" },
+          { "who": "Diego", "text": "Nunca. Es demasiado caro.", "translation": "Never. It's too expensive." }
+        ],
+        "check": {
+          "q": "What do we find out about Diego at the end?",
+          "options": ["He never goes to the cinema", "He wants to live in a village", "He works in a cinema"],
+          "answer": 0,
+          "why": "He says that Madrid has more cinemas, but how often does he go? Nunca."
+        }
+      },
+      "test": [
+        {
+          "q": "Ana is 20, Eva is 20 and Leo is 25. Which sentence is true?",
+          "options": ["Ana es más joven que Eva.", "Leo es tan joven como Ana.", "Leo es más joven que Eva.", "Ana es tan joven como Eva."],
+          "answer": 3,
+          "why": "Ana and Eva are the same age, so you need tan … como."
+        },
+        { "q": "Complete the sentence: El té es menos caro ___ la cerveza.", "options": ["como", "de", "que"], "answer": 2, "why": "After menos, \"than\" is que. Como goes with tan, and de comes before a number." }
+      ],
+      "culture": "Many families in Spanish cities have un pueblo, the village that their parents or grandparents come from. In August a lot of people go back there for the holidays and the village fiestas. That is why Spaniards may ask you Y tú, ¿de qué pueblo eres?"
+    },
+    {
+      "slug": "the-most",
+      "title": "The best and the biggest",
+      "goal": "Say what is the best, the worst, the biggest or the most famous.",
+      "description": "Learn the superlative in Spanish: el río más largo, la mejor amiga, el peor café. Find out why \"in the world\" is del mundo and what carísimo means.",
+      "intro": "From \"taller\" to \"the tallest\" is a tiny step in Spanish: you add \"the\". \"Better\" and \"worse\" have forms of their own, and so do \"older\" and \"younger\" when you talk about your brothers and sisters.",
+      "sentence": {
+        "text": "Es la montaña más alta del mundo.",
+        "translation": "It's the highest mountain in the world.",
+        "parts": [
+          { "t": "Es", "means": "it is" },
+          { "t": "la", "means": "the", "note": "\"The\" turns \"higher\" into \"the highest\".", "grammar": true },
+          { "t": "montaña", "means": "mountain", "note": "The noun stands between la and más." },
+          { "t": "más", "means": "more, most", "note": "The same word for \"higher\" and \"highest\".", "grammar": true },
+          { "t": "alta", "means": "high" },
+          { "t": "del", "means": "of the", "note": "de + el → del. English says \"in the world\", Spanish \"of the world\".", "grammar": true },
+          { "t": "mundo.", "means": "world" }
+        ]
+      },
+      "words": ["mejor", "el-mundo", "la-montanya", "famoso", "peor", "el-rio", "mayor", "menor", "importante"],
+      "grammar": {
+        "title": "El más …, el mejor, el mayor",
+        "body": [
+          "Take más and add el, la, los or las: Ana es la más alta, \"Ana is the tallest\". If you name the thing, it comes right after the article: la ciudad más grande, \"the biggest city\". The group follows with de, where English often has \"in\": la más alta de la clase.",
+          "Bueno and malo have their own forms: mejor is \"better\" and \"best\", peor is \"worse\" and \"worst\". They usually stand before the noun: el mejor restaurante, mi mejor amiga.",
+          "For age in the family, use mayor and menor: mi hermano mayor, \"my older brother\". For the size of things, people normally say más grande and más pequeño.",
+          "Without comparing, -ísimo makes a word very strong: carísimo is \"really, really expensive\". And before a masculine noun bueno becomes buen, while grande becomes gran before any singular noun and then often means \"great\": un buen libro, una gran ciudad."
+        ],
+        "pattern": "el, la, los, las + noun + más + word + de",
+        "table": {
+          "head": ["Word", "more", "the most"],
+          "rows": [
+            ["alto", "más alto", "el más alto, la más alta"],
+            ["famoso", "más famoso", "el más famoso, la más famosa"],
+            ["importante", "más importante", "el más importante, la más importante"],
+            ["bueno", "mejor", "el mejor, la mejor"],
+            ["malo", "peor", "el peor, la peor"],
+            ["grande (age)", "mayor", "el mayor, la mayor"],
+            ["pequeño (age)", "menor", "el menor, la menor"]
+          ]
+        },
+        "examples": [
+          { "text": "Es el río más largo de España.", "translation": "It's the longest river in Spain." },
+          { "text": "Es el mejor restaurante de la ciudad.", "translation": "It's the best restaurant in the city." },
+          { "text": "Mi hermana mayor es médica.", "translation": "My older sister is a doctor." }
+        ],
+        "tip": "Mejor and peor already contain más. \"Más mejor\" is as wrong as \"more better\".",
+        "check": {
+          "q": "How do you say \"the most famous museum in the city\"?",
+          "options": ["el más museo famoso de la ciudad", "el museo famoso más de la ciudad", "el museo más famoso de la ciudad"],
+          "answer": 2,
+          "why": "First the article and the noun, then más and the describing word, and then de."
+        }
+      },
+      "fill": [
+        {
+          "text": "Es el __ café de la ciudad.",
+          "translation": "It's the best café in the city.",
+          "options": ["más bueno", "mejor", "más mejor"],
+          "answer": 1,
+          "why": "\"Best\" has its own form, mejor, and it needs no más."
+        },
+        {
+          "text": "El Everest es la montaña más alta __ mundo.",
+          "translation": "Everest is the highest mountain in the world.",
+          "options": ["del", "al", "de la"],
+          "answer": 0,
+          "why": "The group follows with de, and de + el mundo becomes del mundo."
+        },
+        {
+          "text": "Mi hermano __ tiene ocho años y yo tengo veinte.",
+          "translation": "My younger brother is eight and I'm twenty.",
+          "options": ["mayor", "mejor", "menor"],
+          "answer": 2,
+          "why": "He is younger than you, so he is your hermano menor."
+        }
+      ],
+      "build": [
+        { "en": "Madrid is the biggest city in Spain.", "tiles": ["Madrid", "es", "la", "ciudad", "más grande", "de", "España."] },
+        { "en": "Ana is my best friend.", "tiles": ["Ana", "es", "mi", "mejor", "amiga."] },
+        { "en": "It's the worst film of the year.", "tiles": ["Es", "la peor", "película", "del", "año."] }
+      ],
+      "grow": [
+        { "text": "Es una montaña.", "translation": "It's a mountain.", "note": "One of many, so una." },
+        { "text": "Es la montaña más alta.", "translation": "It's the highest mountain.", "note": "La and más together make \"the highest\"." },
+        { "text": "Es la montaña más alta de España.", "translation": "It's the highest mountain in Spain.", "note": "De names the group. English says \"in\"." },
+        { "text": "El Teide es la montaña más alta de España.", "translation": "Teide is the highest mountain in Spain.", "note": "Spanish often gives mountains an article: el Teide." },
+        { "text": "El Teide es la montaña más alta de España y está en Tenerife.", "translation": "Teide is the highest mountain in Spain, and it's in Tenerife.", "note": "What it is: es. Where it is: está." }
+      ],
+      "mistakes": [
+        { "en": "It's the best café.", "wrong": "Es el más mejor café.", "right": "Es el mejor café.", "why": "Mejor already means \"best\", so más is too much." },
+        { "en": "It's a good book.", "wrong": "Es un bueno libro.", "right": "Es un buen libro.", "why": "Before a masculine noun, bueno loses its -o. After the noun it keeps it: un libro bueno." }
+      ],
+      "dialogue": {
+        "scene": "Luis and Eva are talking about food, and about their families.",
+        "lines": [
+          { "who": "Luis", "text": "Mi madre hace la mejor sopa del mundo.", "translation": "My mother makes the best soup in the world." },
+          { "who": "Eva", "text": "Imposible. La mejor sopa está en el restaurante de mi abuela.", "translation": "Impossible. The best soup is in my grandmother's restaurant." },
+          { "who": "Luis", "text": "¿Tu abuela tiene un restaurante?", "translation": "Your grandmother has a restaurant?" },
+          { "who": "Eva", "text": "Sí, El Río. Es el más famoso del pueblo.", "translation": "Yes, El Río. It's the most famous one in the village." },
+          { "who": "Luis", "text": "¿El Río? ¡Mi madre trabaja en la cocina!", "translation": "El Río? My mother works in the kitchen!" },
+          { "who": "Eva", "text": "Entonces es la misma sopa.", "translation": "Then it's the same soup." },
+          { "who": "Luis", "text": "Sí. ¡Y está buenísima!", "translation": "Yes. And it's absolutely delicious!" }
+        ],
+        "check": {
+          "q": "What do Luis and Eva find out?",
+          "options": ["They mean the same soup", "They have the same grandmother", "The restaurant is closed"],
+          "answer": 0,
+          "why": "Luis's mother cooks in the restaurant of Eva's grandmother. So both were right."
+        }
+      },
+      "test": [
+        {
+          "q": "You have one sister. She is older than you. What do you call her?",
+          "options": ["mi hermana mejor", "mi hermana mayor", "mi hermana menor"],
+          "answer": 1,
+          "why": "For age, mayor is \"older\" and menor is \"younger\". Mejor means \"better\"."
+        },
+        {
+          "q": "Someone says: Este hotel es carísimo. What do they mean?",
+          "options": ["It's quite cheap", "It's the best one", "It's as expensive as the others", "It's extremely expensive"],
+          "answer": 3,
+          "why": "The ending -ísimo makes a word very strong: carísimo is more than muy caro."
+        }
+      ],
+      "culture": "The highest mountain in Spain, el Teide, isn't on the mainland. It is a volcano on the island of Tenerife and 3,715 metres high. The highest mountain in the Americas is also in a Spanish-speaking country: el Aconcagua in Argentina, with more than 6,900 metres."
+    },
+    {
+      "slug": "right-now",
+      "title": "What are you doing right now?",
+      "goal": "Say what you and others are doing at this moment.",
+      "description": "Say what is happening right now in Spanish with estar and -ando or -iendo: estoy esperando, está leyendo. Learn when not to use it, and read a story.",
+      "intro": "\"I'm waiting\", \"she's laughing\": English uses these forms all the time. Spanish has them too, and they are easy to build. But it uses them less, mostly for what is really going on at this moment.",
+      "sentence": {
+        "text": "Los niños están jugando en el parque.",
+        "translation": "The children are playing in the park.",
+        "parts": [
+          { "t": "Los", "means": "the" },
+          { "t": "niños", "means": "children" },
+          { "t": "están", "means": "they are", "note": "Always estar, never ser. Only this word changes with the person.", "grammar": true },
+          { "t": "jugando", "means": "playing", "note": "From jugar. The ending -ando is like \"-ing\".", "grammar": true },
+          { "t": "en", "means": "in" },
+          { "t": "el", "means": "the" },
+          { "t": "parque.", "means": "park" }
+        ]
+      },
+      "words": ["ahora", "esperar", "el-ninyo", "correr", "mirar", "llorar", "reirse", "sonreir"],
+      "grammar": {
+        "title": "Estar + -ando / -iendo",
+        "body": [
+          "Take estar and add the form that works like \"-ing\". Verbs in -ar get -ando: hablar, hablando. Verbs in -er and -ir get -iendo: comer, comiendo; vivir, viviendo. This form never changes. Estar shows the person.",
+          "A few verbs are special. Between two vowels the i becomes y: leyendo, oyendo. Some verbs in -ir change their vowel: durmiendo, pidiendo, diciendo, riendo, sonriendo.",
+          "Use it for what is going on right now. For plans, English can say \"I'm working tomorrow\", but Spanish says Mañana trabajo or Mañana voy a trabajar. The simple present can also mean now: ¿Qué haces?",
+          "Me, te, lo and the others have two places: Te estoy esperando or Estoy esperándote. When it hangs on at the end, the verb gets an accent mark, so that the loud part stays the same."
+        ],
+        "pattern": "estar + -ando (-ar) / -iendo (-er, -ir)",
+        "table": {
+          "head": ["Who", "Spanish", "English"],
+          "rows": [
+            ["yo", "estoy hablando", "I'm speaking"],
+            ["tú", "estás comiendo", "you're eating"],
+            ["él, ella, usted", "está leyendo", "he's, she's reading"],
+            ["nosotros", "estamos esperando", "we're waiting"],
+            ["vosotros", "estáis corriendo", "you're all running"],
+            ["ellos, ustedes", "están durmiendo", "they're sleeping"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Qué estás haciendo?", "translation": "What are you doing?" },
+          { "text": "Ana está leyendo.", "translation": "Ana is reading." },
+          { "text": "Te estoy esperando.", "translation": "I'm waiting for you." }
+        ],
+        "tip": "Can you point at it while it happens? Then use estar and -ando or -iendo.",
+        "check": {
+          "q": "How do you say \"The children are sleeping\"?",
+          "options": ["Los niños están dormiendo.", "Los niños son durmiendo.", "Los niños están durmiendo."],
+          "answer": 2,
+          "why": "You need estar, and dormir changes its o to u: durmiendo."
+        }
+      },
+      "fill": [
+        { "text": "Ahora __ comiendo, Marta.", "translation": "I'm eating right now, Marta.", "options": ["soy", "estoy", "tengo"], "answer": 1, "why": "The \"to be\" in this form is always estar." },
+        { "text": "El niño está __.", "translation": "The little boy is crying.", "options": ["llora", "llorar", "llorando"], "answer": 2, "why": "After está you need the form that works like \"-ing\": llorando." },
+        {
+          "text": "¿Dónde estás? __ estoy esperando.",
+          "translation": "Where are you? I'm waiting for you.",
+          "options": ["Te", "Tú", "Se"],
+          "answer": 0,
+          "why": "You wait for tú, and before the verb that is te. Esperar already contains the \"for\"."
+        }
+      ],
+      "build": [
+        { "en": "What are you looking at now? (to a friend)", "tiles": ["¿Qué", "estás", "mirando", "ahora?"] },
+        { "en": "The children are running in the park.", "tiles": ["Los niños", "están", "corriendo", "en", "el", "parque."] },
+        { "en": "I'm reading and my son is playing.", "tiles": ["Estoy", "leyendo", "y", "mi hijo", "está jugando."] }
+      ],
+      "grow": [
+        { "text": "Está llorando.", "translation": "He's crying.", "note": "Estar and the form in -ando." },
+        { "text": "El niño está llorando.", "translation": "The little boy is crying.", "note": "Now we know who." },
+        { "text": "El niño está llorando en el parque.", "translation": "The little boy is crying in the park.", "note": "The place comes after the verb." },
+        {
+          "text": "El niño está llorando en el parque, pero su hermana se está riendo.",
+          "translation": "The little boy is crying in the park, but his sister is laughing.",
+          "note": "Reírse needs se. It stands before está. Está riéndose is right too."
+        }
+      ],
+      "mistakes": [
+        { "en": "The boy is running.", "wrong": "El niño es corriendo.", "right": "El niño está corriendo.", "why": "When something is going on right now, \"is\" plus \"-ing\" is estar, not ser." },
+        { "en": "I like swimming.", "wrong": "Me gusta nadando.", "right": "Me gusta nadar.", "why": "English uses \"-ing\" here too, but nothing is happening right now. After gustar, Spanish uses the infinitive." }
+      ],
+      "dialogue": {
+        "scene": "Marta is standing in front of the cinema. She calls Javi.",
+        "lines": [
+          { "who": "Marta", "text": "Javi, ¿dónde estás? Te estoy esperando.", "translation": "Javi, where are you? I'm waiting for you." },
+          { "who": "Javi", "text": "Estoy en la calle. Estoy corriendo.", "translation": "I'm in the street. I'm running." },
+          { "who": "Marta", "text": "¡La película está empezando!", "translation": "The film is starting!" },
+          { "who": "Javi", "text": "Sí, sí, ahora llego.", "translation": "Yes, yes, I'm nearly there." },
+          { "who": "Marta", "text": "Javi… ¿qué estoy oyendo?", "translation": "Javi… what's that I'm hearing?" },
+          { "who": "Javi", "text": "Bueno… es la lluvia.", "translation": "Well… it's the rain." },
+          { "who": "Marta", "text": "No está lloviendo. ¡Estás en la ducha!", "translation": "It isn't raining. You're in the shower!" }
+        ],
+        "check": {
+          "q": "Where is Javi really?",
+          "options": ["In the street", "In the shower", "In the cinema"],
+          "answer": 1,
+          "why": "He says that he's running and that it's raining. But no está lloviendo: Marta can hear the shower."
+        }
+      },
+      "story": {
+        "title": "Under the table",
+        "lines": [
+          { "text": "Son las seis, y Rosa y su hija Lucía están en el café del parque.", "translation": "It's six o'clock, and Rosa and her daughter Lucía are in the café in the park." },
+          { "text": "Hace sol y muchos niños están jugando al fútbol.", "translation": "It's sunny and a lot of children are playing football." },
+          { "text": "Un niño está llorando: no encuentra a su perro.", "translation": "A little boy is crying: he can't find his dog." },
+          { "text": "Su padre lo está buscando detrás de los árboles.", "translation": "His father is looking for it behind the trees." },
+          { "text": "Lucía no está jugando. Está mirando debajo de la mesa y sonríe.", "translation": "Lucía isn't playing. She's looking under the table and smiling." },
+          { "text": "\"¿Por qué te estás riendo?\", pregunta Rosa.", "translation": "\"Why are you laughing?\" asks Rosa." },
+          { "text": "Rosa mira también. ¡Es el perro!", "translation": "Rosa looks too. It's the dog!" },
+          { "text": "Está durmiendo muy tranquilo, y en la boca tiene el bocadillo de Rosa.", "translation": "It's sleeping very peacefully, and it has Rosa's sandwich in its mouth." }
+        ],
+        "check": {
+          "q": "What is the dog doing?",
+          "options": ["It's sleeping under the table", "It's running behind the trees", "It's playing with the boy"],
+          "answer": 0,
+          "why": "Lucía looks debajo de la mesa, and there the dog está durmiendo."
+        }
+      },
+      "test": [
+        {
+          "q": "Which sentence is about this very moment?",
+          "options": ["Voy a leer un libro.", "Leo todos los días.", "Estoy leyendo un libro.", "Me gusta leer."],
+          "answer": 2,
+          "why": "Estoy leyendo is \"I'm reading\" right now. Voy a leer is a plan, and leo todos los días is a habit."
+        },
+        {
+          "q": "You are working tomorrow. How do you say it?",
+          "options": ["Mañana trabajo.", "Mañana soy trabajando.", "Mañana trabajando."],
+          "answer": 0,
+          "why": "For plans, Spanish uses the simple present or voy a: Mañana trabajo."
+        }
+      ],
+      "culture": "When Spanish speakers laugh in a message, they write jajaja, because j has the sound of a strong English h. Words for children vary a lot: niño is understood everywhere, but you also hear chamaco in Mexico and pibe in Argentina."
+    }
+  ]
+}

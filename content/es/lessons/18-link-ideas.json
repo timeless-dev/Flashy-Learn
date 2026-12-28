@@ -1,0 +1,668 @@
+{
+  "slug": "link-ideas",
+  "title": "Link your ideas",
+  "goal": "Join sentences with so that, until, although and the one who.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "so-that",
+      "title": "So that you know: para que",
+      "goal": "Say what you do something for, and what happens as a result.",
+      "description": "Say so that in Spanish: para with an infinitive for one person, para que with the subjunctive for two, sin que, and así que for a result. With audio.",
+      "intro": "You already say para aprender, \"in order to learn\". That works when one person does both things. But what if I do something so that you can do something else? Then you need para que and the subjunctive.",
+      "sentence": {
+        "text": "Te doy un mapa para que no te pierdas.",
+        "translation": "I'll give you a map so that you don't get lost.",
+        "parts": [
+          { "t": "Te", "means": "to you" },
+          { "t": "doy", "means": "I give", "note": "The present is normal for a quick offer." },
+          { "t": "un", "means": "a" },
+          { "t": "mapa", "means": "map", "note": "Masculine, although it ends in -a." },
+          { "t": "para que", "means": "so that", "note": "Two people: I give, you don't get lost.", "grammar": true },
+          { "t": "no", "means": "not" },
+          { "t": "te", "means": "yourself", "note": "It belongs to perderse, \"to get lost\"." },
+          { "t": "pierdas.", "means": "you get lost", "note": "The subjunctive of perder. The normal form is pierdes.", "grammar": true }
+        ]
+      },
+      "words": ["para-que", "avisar", "cuidar", "el-mapa", "asi-que", "enterarse", "la-regla", "la-seguridad"],
+      "grammar": {
+        "title": "Para or para que?",
+        "body": [
+          "One person does both things: use para + infinitive. Llevo un mapa para no perderme, \"I carry a map so as not to get lost\".",
+          "Two different people: use para que + subjunctive. Te doy un mapa para que no te pierdas. The subjunctive always follows para que, because it talks about a goal and not about a fact.",
+          "Sin works in the same way. Sin hacer ruido is \"without making noise\". Sin que me oigas is \"without you hearing me\": two people, so que and the subjunctive.",
+          "English \"so\" can also give a result. That is así que, and a result is a fact, so the normal form follows: Llueve, así que me quedo en casa."
+        ],
+        "pattern": "para + infinitive / para que + subjunctive / así que + normal form",
+        "table": {
+          "head": ["Who finds out", "Ana llama para que …"],
+          "rows": [["yo", "me entere"], ["tú", "te enteres"], ["él, ella, usted", "se entere"], ["nosotros", "nos enteremos"], ["vosotros", "os enteréis"], ["ellos, ustedes", "se enteren"]]
+        },
+        "examples": [
+          { "text": "Te lo explico para que entiendas las reglas.", "translation": "I'm explaining it to you so that you understand the rules." },
+          { "text": "Siempre cierro la puerta por seguridad.", "translation": "I always close the door for safety." },
+          { "text": "No hay autobuses, así que vamos a pie.", "translation": "There are no buses, so we're going on foot." }
+        ],
+        "tip": "One person: para. Two people: para que. The que is a bridge to the second person.",
+        "check": {
+          "q": "You want your friend to know something. How do you say \"I'm calling you so that you know\"?",
+          "options": ["Te llamo para que lo sepas.", "Te llamo para que lo sabes.", "Te llamo para saberlo."],
+          "answer": 0,
+          "why": "I call, you know: two people, so para que and the subjunctive sepas. Para saberlo would mean that I want to find out."
+        }
+      },
+      "fill": [
+        {
+          "text": "Habla más despacio para que te __.",
+          "translation": "Speak more slowly so that we understand you.",
+          "options": ["entendemos", "entender", "entendamos"],
+          "answer": 2,
+          "why": "You speak, we understand. After para que comes the subjunctive: entendamos."
+        },
+        {
+          "text": "Estudio español __ trabajar en México.",
+          "translation": "I'm studying Spanish to work in Mexico.",
+          "options": ["para que", "para", "así que"],
+          "answer": 1,
+          "why": "I study and I work: one person, so para + infinitive."
+        },
+        {
+          "text": "El museo está cerrado, __ volvemos mañana.",
+          "translation": "The museum is closed, so we're coming back tomorrow.",
+          "options": ["así que", "para que", "sin que"],
+          "answer": 0,
+          "why": "This \"so\" gives a result, and volvemos is the normal form: así que."
+        }
+      ],
+      "build": [
+        { "en": "I'm letting you know so that you don't worry. (to a friend)", "tiles": ["Te", "aviso", "para que", "no", "te preocupes."] },
+        { "en": "I'm looking at the map so as not to get lost.", "tiles": ["Miro", "el mapa", "para", "no", "perderme."] },
+        {
+          "en": "She looks after the children so that their parents can work.",
+          "tiles": ["Cuida", "a los niños", "para que", "sus padres", "puedan", "trabajar."],
+          "also": [["Cuida", "a los niños", "para que", "puedan", "sus padres", "trabajar."]]
+        }
+      ],
+      "grow": [
+        { "text": "Te llamo.", "translation": "I'm calling you.", "note": "One person, one thing." },
+        { "text": "Te llamo para que te enteres.", "translation": "I'm calling you so that you hear about it.", "note": "A second person comes in, so para que + subjunctive." },
+        { "text": "Te llamo para que te enteres de la noticia.", "translation": "I'm calling you so that you hear the news.", "note": "Enterarse goes with de." },
+        { "text": "Te llamo para que te enteres de la noticia antes que tu hermano.", "translation": "I'm calling you so that you hear the news before your brother does.", "note": "Antes que + person: before him." }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm going to the shop to buy bread.",
+          "wrong": "Voy a la tienda para que comprar pan.",
+          "right": "Voy a la tienda para comprar pan.",
+          "why": "One person does both things, so there is no que before the infinitive."
+        },
+        {
+          "en": "I'm telling you so that you know the rules.",
+          "wrong": "Te lo digo para que conoces las reglas.",
+          "right": "Te lo digo para que conozcas las reglas.",
+          "why": "After para que comes the subjunctive: conozco, conozcas."
+        }
+      ],
+      "dialogue": {
+        "scene": "Carmen is going away for a week, and Javi looks after her cat.",
+        "lines": [
+          { "who": "Carmen", "text": "Gracias por cuidar a mi gato. Te he escrito las reglas.", "translation": "Thanks for looking after my cat. I've written down the rules for you." },
+          { "who": "Javi", "text": "¿Reglas? ¿Para un gato?", "translation": "Rules? For a cat?" },
+          { "who": "Carmen", "text": "Cierra siempre la cocina para que no entre.", "translation": "Always close the kitchen so that he doesn't go in." },
+          { "who": "Javi", "text": "Muy bien.", "translation": "All right." },
+          { "who": "Carmen", "text": "Y por la noche no hagas ruido, para que pueda dormir.", "translation": "And don't make any noise at night, so that he can sleep." },
+          { "who": "Javi", "text": "Y yo, ¿dónde duermo?", "translation": "And where do I sleep?" },
+          { "who": "Carmen", "text": "En el sofá, para que él tenga la cama.", "translation": "On the sofa, so that he has the bed." },
+          { "who": "Javi", "text": "Así que la casa es del gato.", "translation": "So it's the cat's house." }
+        ],
+        "check": {
+          "q": "Why does Javi have to sleep on the sofa?",
+          "options": ["He makes too much noise", "The cat gets the bed", "The kitchen is closed"],
+          "answer": 1,
+          "why": "Carmen says: para que él tenga la cama. Él is the cat."
+        }
+      },
+      "test": [
+        {
+          "q": "Complete the sentence \"I leave without anybody hearing me\": Salgo sin que nadie me ___.",
+          "options": ["oye", "oír", "oiga"],
+          "answer": 2,
+          "why": "Sin que takes the subjunctive, like para que. From oigo you get oiga."
+        },
+        {
+          "q": "What does así que tell you?",
+          "options": ["what the result is", "what the goal is", "what you doubt"],
+          "answer": 0,
+          "why": "Así que means \"so\", \"and so\". A result is a fact, so the normal form follows."
+        }
+      ],
+      "culture": "Mapa ends in -a but is masculine: el mapa. The same is true of el problema, el idioma, el clima, el planeta and el tema. Many of the words in -ma came into Spanish from Greek. The day is another surprise: el día."
+    },
+    {
+      "slug": "when-you-arrive",
+      "title": "When you arrive, call me",
+      "goal": "Talk about what you will do when something else happens.",
+      "description": "Say when, as soon as, until and before in Spanish. Learn why cuando llegue talks about the future, and cuando llego about what you do every day.",
+      "intro": "\"When I get home, I'll call you.\" You aren't home yet, so for Spanish this is not a fact. After cuando, that makes a difference: every day it is cuando llego, but later today it is cuando llegue.",
+      "sentence": {
+        "text": "Te llamo en cuanto llegue a casa.",
+        "translation": "I'll call you as soon as I get home.",
+        "parts": [
+          { "t": "Te", "means": "you" },
+          { "t": "llamo", "means": "I call", "note": "The present can talk about the near future." },
+          { "t": "en cuanto", "means": "as soon as", "note": "It works like cuando, only faster.", "grammar": true },
+          { "t": "llegue", "means": "I arrive", "note": "The subjunctive of llegar: it hasn't happened yet.", "grammar": true },
+          { "t": "a", "means": "at, to" },
+          { "t": "casa.", "means": "home" }
+        ]
+      },
+      "words": ["en-cuanto", "crecer", "la-llegada", "el-bebe", "despues", "jubilarse", "el-adulto", "el-final"],
+      "grammar": {
+        "title": "Cuando llego, cuando llegué, cuando llegue",
+        "body": [
+          "If something happens again and again, or if it is over, it is a fact, and cuando takes the normal form: Cuando llego a casa, ceno. Cuando llegué, cené.",
+          "If it is still to come, cuando takes the subjunctive: Cuando llegue, cenaré. English uses the present here too, \"when I arrive\". Don't use the future after this cuando.",
+          "En cuanto (as soon as), hasta que (until) and después de que (after) follow the same rule: Espero hasta que vuelvas, \"I'll wait until you come back\".",
+          "Antes de que (before) always takes the subjunctive: Ceno antes de que llegue Ana. If one person does both things, use antes de or después de + infinitive: Ceno antes de salir."
+        ],
+        "pattern": "cuando + normal form = fact / cuando + subjunctive = still to come",
+        "table": {
+          "head": ["When?", "Form", "Example"],
+          "rows": [
+            ["every day", "llego", "Cuando llego, ceno."],
+            ["yesterday", "llegué", "Cuando llegué, cené."],
+            ["still to come", "llegue", "Cuando llegue, cenaré."],
+            ["until then", "llegue", "Espera hasta que llegue."],
+            ["before that", "llegue", "Vuelve antes de que llegue."]
+          ]
+        },
+        "examples": [
+          { "text": "Cuando mis hijos sean adultos, me mudaré a un pueblo.", "translation": "When my children are adults, I'll move to a village." },
+          { "text": "Primero termina los deberes y después juega.", "translation": "Finish your homework first, and play afterwards." },
+          { "text": "No me cuentes el final antes de que vea la película.", "translation": "Don't tell me the ending before I see the film." }
+        ],
+        "tip": "Ask yourself: has it happened? If not, the verb after cuando is in the special form.",
+        "check": {
+          "q": "How do you say \"When I retire, I'll travel a lot\"?",
+          "options": ["Cuando me jubilaré, viajaré mucho.", "Cuando me jubilo, viajaré mucho.", "Cuando me jubile, viajaré mucho."],
+          "answer": 2,
+          "why": "You haven't retired yet, so the subjunctive follows cuando: jubile. The future only stands in the other part."
+        }
+      },
+      "fill": [
+        {
+          "text": "Te aviso en cuanto el bebé se __.",
+          "translation": "I'll let you know as soon as the baby wakes up.",
+          "options": ["despierta", "despierte", "despertará"],
+          "answer": 1,
+          "why": "The baby is still asleep. What is still to come takes the subjunctive after en cuanto."
+        },
+        {
+          "text": "Cuando __ a mi abuela, siempre me da dinero.",
+          "translation": "When I visit my grandmother, she always gives me money.",
+          "options": ["visito", "visite", "visitaré"],
+          "answer": 0,
+          "why": "Siempre shows that it happens again and again. That is a fact, so it is the normal form."
+        },
+        {
+          "text": "Quiero llegar antes de que __ la tienda.",
+          "translation": "I want to get there before the shop closes.",
+          "options": ["cierra", "cerrar", "cierre"],
+          "answer": 2,
+          "why": "Antes de que always takes the subjunctive: cierre."
+        }
+      ],
+      "build": [
+        { "en": "I'm not leaving until you eat something. (to a friend)", "tiles": ["No", "me voy", "hasta que", "comas", "algo."] },
+        { "en": "As soon as I finish, I'll call you.", "tiles": ["En cuanto", "termine,", "te", "llamo."] },
+        { "en": "When the children grow up, we'll travel more.", "tiles": ["Cuando", "los niños", "crezcan,", "viajaremos", "más."] }
+      ],
+      "grow": [
+        { "text": "Llámame.", "translation": "Call me.", "note": "A friendly command." },
+        { "text": "Llámame cuando llegues.", "translation": "Call me when you arrive.", "note": "The arrival is still to come: llegues." },
+        { "text": "Llámame cuando llegues a la estación.", "translation": "Call me when you get to the station.", "note": "Now the place, with a." },
+        {
+          "text": "Llámame cuando llegues a la estación y espera allí hasta que vaya a buscarte.",
+          "translation": "Call me when you get to the station and wait there until I come to pick you up.",
+          "note": "Hasta que looks ahead as well, so ir is in the subjunctive: vaya."
+        }
+      ],
+      "mistakes": [
+        { "en": "When I arrive, I'll call you.", "wrong": "Cuando llegaré, te llamaré.", "right": "Cuando llegue, te llamaré.", "why": "The future can't follow this cuando. Use the subjunctive." },
+        { "en": "I want to eat before they come.", "wrong": "Quiero comer antes de que vienen.", "right": "Quiero comer antes de que vengan.", "why": "Antes de que always takes the subjunctive: vengan." }
+      ],
+      "dialogue": {
+        "scene": "Marcos has heard some news about his colleague Carmen.",
+        "lines": [
+          { "who": "Marcos", "text": "Carmen, ¿es verdad que te jubilas?", "translation": "Carmen, is it true that you're retiring?" },
+          { "who": "Carmen", "text": "Sí, en cuanto termine este proyecto.", "translation": "Yes, as soon as I finish this project." },
+          { "who": "Marcos", "text": "¿Y qué harás después?", "translation": "And what will you do afterwards?" },
+          { "who": "Carmen", "text": "Cuando me jubile, dormiré hasta las diez.", "translation": "When I retire, I'll sleep until ten." },
+          { "who": "Marcos", "text": "¿Y no te vas a aburrir?", "translation": "And won't you get bored?" },
+          { "who": "Carmen", "text": "No, porque voy a cuidar al bebé de mi hija.", "translation": "No, because I'm going to look after my daughter's baby." },
+          { "who": "Marcos", "text": "Carmen, los bebés se despiertan a las seis.", "translation": "Carmen, babies wake up at six." },
+          { "who": "Carmen", "text": "Entonces, a lo mejor no me jubilo.", "translation": "Then maybe I won't retire." }
+        ],
+        "check": {
+          "q": "Why does Carmen have second thoughts?",
+          "options": ["The project isn't finished", "She won't be able to sleep late", "She is afraid of getting bored"],
+          "answer": 1,
+          "why": "She wants to sleep until ten, but babies wake up at six."
+        }
+      },
+      "test": [
+        {
+          "q": "Which sentence talks about something that hasn't happened yet?",
+          "options": ["Cuando llego, ceno.", "Cuando llegue, cenaré.", "Cuando llegué, cené."],
+          "answer": 1,
+          "why": "Llegue is the subjunctive: the arrival, la llegada, is still to come."
+        },
+        {
+          "q": "Complete \"We'll stay here until it stops raining\": Nos quedaremos aquí hasta que ___ de llover.",
+          "options": ["deja", "dejará", "deje", "dejar"],
+          "answer": 2,
+          "why": "It is still raining, so hasta que takes the subjunctive: deje."
+        }
+      ],
+      "culture": "Be careful with hasta in Mexico and Central America. There, Abren hasta las nueve can mean that the shop doesn't open until nine. In Spain the same words would mean that it is open until nine. If you aren't sure, ask: ¿A qué hora abren?"
+    },
+    {
+      "slug": "although",
+      "title": "Although, in spite of, however",
+      "goal": "Say that something happens although something else speaks against it.",
+      "description": "Say although, even if, in spite of and however in Spanish. See how aunque changes its meaning with the subjunctive, with clear pairs and audio.",
+      "intro": "Life isn't always logical. You are tired but you keep running, it rains but you go out. With aunque, a pesar de and sin embargo you can put two things together that don't seem to fit.",
+      "sentence": {
+        "text": "Aunque estoy cansada, no voy a rendirme.",
+        "translation": "Although I'm tired, I'm not going to give up. (a woman speaking)",
+        "parts": [
+          { "t": "Aunque", "means": "although", "note": "It starts the part that speaks against the rest.", "grammar": true },
+          { "t": "estoy", "means": "I am", "note": "The normal form, because it is a fact.", "grammar": true },
+          { "t": "cansada,", "means": "tired" },
+          { "t": "no", "means": "not" },
+          { "t": "voy", "means": "I'm going" },
+          { "t": "a", "means": "to" },
+          { "t": "rendirme.", "means": "give up", "note": "rendir + me. The verb is rendirse." }
+        ]
+      },
+      "words": ["aunque", "rendirse", "la-meta", "lograr", "a-pesar-de", "sin-embargo", "la-dificultad", "el-dolor"],
+      "grammar": {
+        "title": "Aunque: although or even if",
+        "body": [
+          "With the normal form, aunque means \"although\". It is a fact: Aunque llueve, salimos. It is raining now, and we go out all the same.",
+          "With the subjunctive, aunque can mean \"even if\". You don't know yet, or it makes no difference: Aunque llueva, saldremos.",
+          "A pesar de means \"in spite of\" and takes a noun or an infinitive: a pesar del dolor, a pesar de tener fiebre. English uses \"having\" here, Spanish uses tener.",
+          "Sin embargo means \"however\". It often starts a new sentence, with a comma after it. In a relaxed chat, people usually say pero."
+        ],
+        "pattern": "aunque + normal form = although / aunque + subjunctive = even if",
+        "table": {
+          "head": ["Spanish", "What you know"],
+          "rows": [
+            ["Aunque llueve, salimos.", "It is raining."],
+            ["Aunque llueva, saldremos.", "Maybe it will rain, maybe not."],
+            ["A pesar de la lluvia, salimos.", "It is raining."],
+            ["Llueve. Sin embargo, salimos.", "It is raining."]
+          ]
+        },
+        "examples": [
+          { "text": "Aunque es caro, lo voy a comprar.", "translation": "Although it's expensive, I'm going to buy it." },
+          { "text": "Logró llegar a la meta a pesar del dolor.", "translation": "She managed to reach the finish line in spite of the pain." },
+          { "text": "Es muy joven. Sin embargo, tiene mucha experiencia.", "translation": "He's very young. However, he has a lot of experience." }
+        ],
+        "tip": "Fact: although, normal form. Not sure yet: even if, special form.",
+        "check": {
+          "q": "You don't know the price yet. How do you say \"Even if it's expensive, I'll buy it\"?",
+          "options": ["Aunque sea caro, lo compraré.", "Aunque es caro, lo compraré.", "A pesar de caro, lo compraré."],
+          "answer": 0,
+          "why": "\"Even if\" leaves it open, so you need the subjunctive: sea."
+        }
+      },
+      "fill": [
+        {
+          "text": "Aunque __ mañana, iremos a la playa.",
+          "translation": "Even if it rains tomorrow, we'll go to the beach.",
+          "options": ["llueve", "llover", "llueva"],
+          "answer": 2,
+          "why": "Nobody knows the weather of tomorrow for sure, so \"even if\" takes the subjunctive."
+        },
+        {
+          "text": "Terminó la carrera a pesar __ dolor.",
+          "translation": "She finished the race in spite of the pain.",
+          "options": ["del", "el", "de"],
+          "answer": 0,
+          "why": "A pesar de + el dolor: de and el melt into del."
+        },
+        {
+          "text": "Estudié mucho. __, no aprobé.",
+          "translation": "I studied a lot. However, I didn't pass.",
+          "options": ["Aunque", "Sin embargo", "A pesar de"],
+          "answer": 1,
+          "why": "Of these three, only sin embargo can stand alone at the start of a sentence, with a comma after it."
+        }
+      ],
+      "build": [
+        { "en": "Although it was cold, we went for a walk.", "tiles": ["Aunque", "hacía", "frío,", "dimos", "un paseo."] },
+        { "en": "I managed to finish in spite of the difficulties.", "tiles": ["Logré", "terminar", "a pesar de", "las", "dificultades."] },
+        { "en": "Don't give up, even if it's difficult. (to a friend)", "tiles": ["No", "te", "rindas", "aunque", "sea", "difícil."] }
+      ],
+      "grow": [
+        { "text": "No me rindo.", "translation": "I'm not giving up.", "note": "Rendirse changes like pedir: me rindo." },
+        { "text": "No me rindo, aunque es difícil.", "translation": "I'm not giving up, although it's difficult.", "note": "You know that it's difficult: normal form." },
+        { "text": "No me rindo, aunque es difícil llegar a la meta.", "translation": "I'm not giving up, although it's difficult to reach the finish line.", "note": "What is difficult? An infinitive follows." },
+        {
+          "text": "A pesar del dolor, no me rindo, aunque es difícil llegar a la meta.",
+          "translation": "In spite of the pain, I'm not giving up, although it's difficult to reach the finish line.",
+          "note": "A pesar de + noun can open the sentence."
+        }
+      ],
+      "mistakes": [
+        { "en": "In spite of the rain, we went out.", "wrong": "A pesar la lluvia, salimos.", "right": "A pesar de la lluvia, salimos.", "why": "The phrase has three words: a pesar de. The de can't be left out." },
+        {
+          "en": "In spite of having a fever, he went to work.",
+          "wrong": "A pesar de teniendo fiebre, fue a trabajar.",
+          "right": "A pesar de tener fiebre, fue a trabajar.",
+          "why": "After de, Spanish uses the infinitive, never the form in -ando or -iendo."
+        }
+      ],
+      "dialogue": {
+        "scene": "Nora and Leo are running a race in Valencia. Two kilometres are left.",
+        "lines": [
+          { "who": "Nora", "text": "¡Vamos, Leo! La meta está cerca.", "translation": "Come on, Leo! The finish line is near." },
+          { "who": "Leo", "text": "No puedo. Me duelen las piernas.", "translation": "I can't. My legs hurt." },
+          { "who": "Nora", "text": "No te rindas, aunque te duelan.", "translation": "Don't give up, even if they hurt." },
+          { "who": "Leo", "text": "Aunque llegue, seré el último.", "translation": "Even if I get there, I'll be the last one." },
+          { "who": "Nora", "text": "Mira a esa señora. Es mayor que mi abuela.", "translation": "Look at that lady. She's older than my grandmother." },
+          { "who": "Leo", "text": "¿Y qué?", "translation": "So what?" },
+          { "who": "Nora", "text": "A pesar de eso, corre más rápido que tú.", "translation": "In spite of that, she runs faster than you." },
+          { "who": "Leo", "text": "¡Adiós, Nora! ¡Nos vemos en la meta!", "translation": "Bye, Nora! See you at the finish line!" }
+        ],
+        "check": {
+          "q": "What makes Leo run again?",
+          "options": ["His legs have stopped hurting", "Nora has given up", "An older woman is faster than him"],
+          "answer": 2,
+          "why": "Nora points at a lady who is older than her grandmother and runs faster than Leo. That is too much for him."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone says: Aunque llueva, iré. What do they know about the rain?",
+          "options": ["It's raining now.", "It may rain or not.", "It rained yesterday."],
+          "answer": 1,
+          "why": "Llueva is the subjunctive, so this is \"even if it rains\"."
+        },
+        { "q": "Complete the sentence: Compró el coche a pesar ___ precio.", "options": ["del", "de", "al", "el"], "answer": 0, "why": "A pesar de + el precio becomes a pesar del precio." }
+      ],
+      "culture": "At a race you will hear people shout at complete strangers. In Spain it is ¡Ánimo!, ¡Venga! or ¡Vamos! In Argentina you will hear ¡Dale!, and in Mexico ¡Échale ganas!, which means something like \"Put some effort into it!\"."
+    },
+    {
+      "slug": "the-one-who",
+      "title": "The one who, the place where",
+      "goal": "Explain which person, thing or place you mean.",
+      "description": "Join two sentences in Spanish with que, quien, donde and el que. Say the friend I travel with and the house I live in, with the little words in place.",
+      "intro": "\"The neighbourhood I like\", \"the friend I travel with\": in English you just put the words side by side. Spanish always needs a word in the middle, and most of the time that word is que.",
+      "sentence": {
+        "text": "El barrio que más me gusta está cerca del río.",
+        "translation": "The neighbourhood I like best is near the river.",
+        "parts": [
+          { "t": "El", "means": "the" },
+          { "t": "barrio", "means": "neighbourhood" },
+          { "t": "que", "means": "that, which", "note": "English can leave it out. Spanish can't.", "grammar": true },
+          { "t": "más", "means": "most" },
+          { "t": "me", "means": "to me" },
+          { "t": "gusta", "means": "it pleases" },
+          { "t": "está", "means": "is" },
+          { "t": "cerca", "means": "near" },
+          { "t": "del", "means": "of the", "note": "de + el → del." },
+          { "t": "río.", "means": "river" }
+        ]
+      },
+      "words": ["que-609", "el-lugar", "el-companyero", "el-edificio", "quien-3182", "el-barrio", "la-cita", "la-pareja"],
+      "grammar": {
+        "title": "Que, con el que, donde",
+        "body": [
+          "Que joins two sentences: Tengo un amigo. Vive en Quito. Tengo un amigo que vive en Quito. It means \"who\", \"which\" and \"that\", for people and things, for one and for several. It has no accent.",
+          "With a little word such as con, en or de, that word comes first and never at the end. Then add el que, la que, los que or las que: la casa en la que vivo, el chico con el que trabajo.",
+          "For people you can also say quien after the little word: la amiga con quien viajo. For places, donde is the easiest: la casa donde vivo.",
+          "Without a noun, el que and la que mean \"the one who\" or \"the one that\": La que lleva gafas es mi hermana. For several, use los que and las que."
+        ],
+        "pattern": "noun + que + verb / con + el que, la que, quien + verb",
+        "table": {
+          "head": ["English", "Spanish", "Example"],
+          "rows": [
+            ["who, that", "que", "el chico que canta"],
+            ["with whom", "con el que, con quien", "el chico con el que trabajo"],
+            ["in which", "en la que", "la casa en la que vivo"],
+            ["where", "donde", "la casa donde vivo"],
+            ["the one who", "el que, la que", "El que canta es Leo."],
+            ["the ones who", "los que, las que", "Los que cantan son mis hijos."]
+          ]
+        },
+        "examples": [
+          { "text": "Es el edificio donde trabaja mi pareja.", "translation": "It's the building where my partner works." },
+          { "text": "Ana es la compañera con quien voy al gimnasio.", "translation": "Ana is the colleague I go to the gym with." },
+          { "text": "El que lleva la camiseta roja es mi hijo.", "translation": "The one wearing the red T-shirt is my son." }
+        ],
+        "tip": "English can hide \"that\" and put \"with\" at the end. Spanish shows its que and keeps con in front.",
+        "check": {
+          "q": "How do you say \"the film I saw yesterday\"?",
+          "options": ["la película vi ayer", "la película que vi ayer", "la película quien vi ayer"],
+          "answer": 1,
+          "why": "You can't leave out que. Quien is only for people."
+        }
+      },
+      "fill": [
+        {
+          "text": "Tengo un vecino __ toca la guitarra.",
+          "translation": "I have a neighbour who plays the guitar.",
+          "options": ["quien", "que", "donde"],
+          "answer": 1,
+          "why": "Right after the noun, \"who\" is que. Quien needs a little word such as con in front."
+        },
+        {
+          "text": "Esta es la empresa para __ trabajo.",
+          "translation": "This is the company I work for.",
+          "options": ["la que", "quien", "el que"],
+          "answer": 0,
+          "why": "Empresa is feminine and not a person, so it is la que."
+        },
+        { "text": "El __ lleva gafas es mi jefe.", "translation": "The one wearing glasses is my boss.", "options": ["quien", "donde", "que"], "answer": 2, "why": "\"The one who\" is el que for a man." }
+      ],
+      "build": [
+        { "en": "The building you see is a school.", "tiles": ["El edificio", "que", "ves", "es", "una", "escuela."] },
+        { "en": "This is the place where we met.", "tiles": ["Este es", "el lugar", "donde", "nos", "conocimos."] },
+        { "en": "She's the friend I travel with.", "tiles": ["Es", "la amiga", "con", "la que", "viajo."] }
+      ],
+      "grow": [
+        { "text": "Tengo una compañera.", "translation": "I have a colleague.", "note": "Compañera can also be a classmate." },
+        { "text": "Tengo una compañera que vive en mi barrio.", "translation": "I have a colleague who lives in my neighbourhood.", "note": "Que adds the second sentence: she lives there." },
+        {
+          "text": "Tengo una compañera que vive en mi barrio y con la que voy al trabajo.",
+          "translation": "I have a colleague who lives in my neighbourhood and who I go to work with.",
+          "note": "Con moves to the front, and la que follows."
+        },
+        {
+          "text": "Tengo una compañera que vive en mi barrio y con la que voy al trabajo todos los días.",
+          "translation": "I have a colleague who lives in my neighbourhood and who I go to work with every day.",
+          "note": "The time can close the sentence."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "The book I'm reading is very good.",
+          "wrong": "El libro estoy leyendo es muy bueno.",
+          "right": "El libro que estoy leyendo es muy bueno.",
+          "why": "English can leave out \"that\". Spanish always needs que here."
+        },
+        { "en": "She's the woman I work with.", "wrong": "Es la mujer que trabajo con.", "right": "Es la mujer con la que trabajo.", "why": "Con can't stand at the end. It goes to the front, before la que." }
+      ],
+      "dialogue": {
+        "scene": "Lucía has a date with somebody she has never seen. She is on the phone with Eva.",
+        "lines": [
+          { "who": "Eva", "text": "¿Ya estás en la cita?", "translation": "Are you on your date yet?" },
+          { "who": "Lucía", "text": "Sí, pero hay tres chicos en el café.", "translation": "Yes, but there are three guys in the café." },
+          { "who": "Eva", "text": "¿Y no sabes quién es?", "translation": "And you don't know who he is?" },
+          { "who": "Lucía", "text": "Es el que lleva una camiseta verde.", "translation": "He's the one wearing a green T-shirt." },
+          { "who": "Eva", "text": "¿Y quién la lleva?", "translation": "And who's wearing it?" },
+          { "who": "Lucía", "text": "El que está leyendo y el que habla con el camarero.", "translation": "The one who's reading and the one who's talking to the waiter." },
+          { "who": "Eva", "text": "¿Y el tercero?", "translation": "And the third one?" },
+          { "who": "Lucía", "text": "El tercero es mi jefe. ¡Y también va de verde!", "translation": "The third one is my boss. And he's in green too!" }
+        ],
+        "check": {
+          "q": "How did Lucía want to recognise her date?",
+          "options": ["By his T-shirt", "By his book", "By his glasses"],
+          "answer": 0,
+          "why": "She says: Es el que lleva una camiseta verde. Unfortunately, everybody is in green today."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you say \"the street where I live\"?",
+          "options": ["la calle que vivo", "la calle vivo en", "la calle donde vivo"],
+          "answer": 2,
+          "why": "For a place, donde is the easiest way. En la que vivo is right too."
+        },
+        { "q": "What does Los que viven aquí mean?", "options": ["the things people live on", "the ones who live here", "the place where they live"], "answer": 1, "why": "Los que without a noun means \"the ones who\"." }
+      ],
+      "culture": "La pareja is your partner, married or not, and the word stays feminine for a man too: Mi pareja se llama Luis. The same word also means \"couple\": Son una pareja simpática."
+    },
+    {
+      "slug": "what-i-mean",
+      "title": "What I mean: lo que",
+      "goal": "Talk about ideas without naming them, and explain what you mean.",
+      "description": "Use lo que, lo importante and lo de ayer in Spanish, ask what somebody means with ¿Qué quieres decir?, and read a short story about a strange phrase.",
+      "intro": "\"What you say\", \"the best thing\", \"that business yesterday\": sometimes you talk about something that has no name. For all of this Spanish has one tiny word, lo.",
+      "sentence": {
+        "text": "No entiendo lo que quieres decir.",
+        "translation": "I don't understand what you mean.",
+        "parts": [
+          { "t": "No", "means": "not" },
+          { "t": "entiendo", "means": "I understand" },
+          { "t": "lo que", "means": "what, the thing that", "note": "Not a question, so it isn't qué.", "grammar": true },
+          { "t": "quieres", "means": "you want" },
+          { "t": "decir.", "means": "to say", "note": "Querer decir, \"to want to say\", is how Spanish says \"to mean\"." }
+        ]
+      },
+      "words": ["lo-que", "el-tema", "el-ejemplo", "resumir", "significar", "o-sea", "tener-sentido", "que-quieres-decir"],
+      "grammar": {
+        "title": "Lo: the thing without a name",
+        "body": [
+          "Lo que means \"what\" in the sense of \"the thing that\": Lo que dices es verdad. Qué with an accent asks a question: ¿Qué dices? \"Everything that\" is todo lo que.",
+          "Lo + adjective means \"the … thing\": lo importante is \"the important thing\", lo mejor \"the best thing\". You don't need a word for \"thing\", and the adjective keeps its -o.",
+          "Lo de points to something that both of you know about: lo de ayer, \"that thing yesterday\", lo de Ana, \"that business with Ana\".",
+          "There are two verbs for \"to mean\". A word or a sign significa something. A person quiere decir something: ¿Qué quieres decir? Quiere decir works for words too, but significar doesn't work for what a person is trying to say."
+        ],
+        "pattern": "lo que + verb / lo + adjective / lo de + noun or time",
+        "table": {
+          "head": ["Spanish", "English"],
+          "rows": [
+            ["lo que dices", "what you say"],
+            ["todo lo que tengo", "everything I have"],
+            ["lo importante", "the important thing"],
+            ["lo mejor, lo peor", "the best thing, the worst thing"],
+            ["lo de ayer", "that thing yesterday"]
+          ]
+        },
+        "examples": [
+          { "text": "Lo que dices no tiene sentido.", "translation": "What you're saying makes no sense." },
+          { "text": "Lo mejor del viaje fue la playa.", "translation": "The best thing about the trip was the beach." },
+          { "text": "Siento mucho lo de ayer.", "translation": "I'm very sorry about yesterday." }
+        ],
+        "tip": "Can you say \"the thing that\" in English? Then say lo que.",
+        "check": {
+          "q": "How do you say \"I like what you have written\"?",
+          "options": ["Me gusta qué has escrito.", "Me gusta que has escrito.", "Me gusta lo que has escrito."],
+          "answer": 2,
+          "why": "You like the thing that they have written: lo que."
+        }
+      },
+      "fill": [
+        { "text": "Esto es __ necesito.", "translation": "This is what I need.", "options": ["que", "lo que", "qué"], "answer": 1, "why": "\"The thing that I need\": lo que. Qué is only for questions." },
+        {
+          "text": "__ importante es que estés bien.",
+          "translation": "The important thing is that you're well.",
+          "options": ["Lo", "El", "La"],
+          "answer": 0,
+          "why": "Lo + adjective gives you \"the … thing\". There is no noun, so el and la have nothing to stand for."
+        },
+        { "text": "¿Qué __ esta palabra?", "translation": "What does this word mean?", "options": ["resume", "parece", "significa"], "answer": 2, "why": "Words and signs have a meaning: significar." }
+      ],
+      "build": [
+        { "en": "I don't believe everything you tell me. (to a friend)", "tiles": ["No", "creo", "todo", "lo que", "me", "cuentas."] },
+        { "en": "The worst thing was the weather.", "tiles": ["Lo", "peor", "fue", "el", "tiempo."] },
+        { "en": "Can you sum up what he said? (to a friend)", "tiles": ["¿Puedes", "resumir", "lo que", "ha", "dicho?"] }
+      ],
+      "grow": [
+        { "text": "No entiendo.", "translation": "I don't understand.", "note": "A complete sentence already." },
+        { "text": "No entiendo el tema.", "translation": "I don't understand the topic.", "note": "Tema is masculine: el tema." },
+        {
+          "text": "No entiendo el tema, o sea, no entiendo lo que dice el profesor.",
+          "translation": "I don't understand the topic, I mean, I don't understand what the teacher is saying.",
+          "note": "O sea says the same thing again in other words."
+        },
+        {
+          "text": "No entiendo el tema, o sea, no entiendo lo que dice el profesor ni lo que significa el ejemplo.",
+          "translation": "I don't understand the topic, I mean, I don't understand what the teacher is saying or what the example means.",
+          "note": "A second lo que, joined with ni."
+        }
+      ],
+      "mistakes": [
+        { "en": "What I like is the music.", "wrong": "Qué me gusta es la música.", "right": "Lo que me gusta es la música.", "why": "This isn't a question. \"The thing that I like\" is lo que me gusta." },
+        { "en": "The important thing is to listen.", "wrong": "Lo importante cosa es escuchar.", "right": "Lo importante es escuchar.", "why": "Lo already means \"the thing\". Don't add cosa." }
+      ],
+      "dialogue": {
+        "scene": "Nora comes into the living room. Luis looks nervous.",
+        "lines": [
+          { "who": "Nora", "text": "Luis, tenemos que hablar.", "translation": "Luis, we have to talk." },
+          { "who": "Luis", "text": "Lo sé. Siento mucho lo de ayer.", "translation": "I know. I'm very sorry about yesterday." },
+          { "who": "Nora", "text": "¿Lo de ayer? ¿Qué quieres decir?", "translation": "About yesterday? What do you mean?" },
+          { "who": "Luis", "text": "Nada, nada. ¿De qué quieres hablar?", "translation": "Nothing, nothing. What do you want to talk about?" },
+          { "who": "Nora", "text": "De las vacaciones. Pero ahora lo que quiero saber es otra cosa.", "translation": "About the holidays. But now what I want to know is something else." },
+          { "who": "Luis", "text": "O sea… lo de la tarta.", "translation": "I mean… the thing with the cake." },
+          { "who": "Nora", "text": "¿La tarta para mi madre?", "translation": "The cake for my mother?" },
+          { "who": "Luis", "text": "Lo importante es que estaba muy rica.", "translation": "The important thing is that it was delicious." }
+        ],
+        "check": {
+          "q": "What did Luis do yesterday?",
+          "options": ["He ate the cake", "He forgot the holidays", "He argued with her mother"],
+          "answer": 0,
+          "why": "He says estaba muy rica: it was delicious. So he knows how it tasted."
+        }
+      },
+      "story": {
+        "title": "Tom and the milk",
+        "lines": [
+          { "text": "Cuando llegué a Madrid, no entendía todo lo que decía la gente.", "translation": "When I arrived in Madrid, I didn't understand everything people said." },
+          { "text": "Un día ayudé a mi compañera Irene con su ordenador.", "translation": "One day I helped my colleague Irene with her computer." },
+          { "text": "Me miró y me dijo: \"Tom, eres la leche.\"", "translation": "She looked at me and told me: \"Tom, you're the milk.\"" },
+          { "text": "¿La leche? Para mí, eso no tenía sentido.", "translation": "The milk? To me, that made no sense." },
+          { "text": "\"¿Qué quieres decir?\", le pregunté. \"¿Que soy un vaso de leche?\"", "translation": "\"What do you mean?\" I asked her. \"That I'm a glass of milk?\"" },
+          { "text": "Irene se rio y me explicó lo que significa: eres genial.", "translation": "Irene laughed and explained to me what it means: you're great." },
+          { "text": "Me encantó, así que empecé a decirlo todos los días.", "translation": "I loved it, so I started to say it every day." },
+          { "text": "Ayer se lo dije a la jefa: \"Señora Vega, usted es la leche.\"", "translation": "Yesterday I said it to the boss: \"Mrs Vega, you're the milk.\"" },
+          { "text": "Lo peor fue el silencio. Lo mejor fue que después ella también se rio.", "translation": "The worst thing was the silence. The best thing was that afterwards she laughed too." }
+        ],
+        "check": {
+          "q": "What did Irene mean by eres la leche?",
+          "options": ["Tom talked too much", "Tom should buy some milk", "Tom was great"],
+          "answer": 2,
+          "why": "She explains it herself: eres genial. In Spain it is very informal praise, for friends and not for bosses. Said in an angry voice, it can also be a complaint."
+        }
+      },
+      "test": [
+        {
+          "q": "You heard every word, but you don't see your friend's point. What do you ask?",
+          "options": ["¿Qué significas?", "¿Qué quieres decir?", "¿Qué tema eres?"],
+          "answer": 1,
+          "why": "For a person, \"to mean\" is querer decir. Significar is for words and signs."
+        },
+        {
+          "q": "Complete the sentence: ___ más me gusta de Sevilla es la gente.",
+          "options": ["Lo que", "Qué", "Que", "Lo"],
+          "answer": 0,
+          "why": "\"What I like most\" is the thing that I like most: lo que más me gusta."
+        }
+      ],
+      "culture": "O sea is two words, although it sounds like one. In Spain and in Latin America many people use it all the time, just to gain a second to think. If you listen for it, you will hear it everywhere."
+    }
+  ]
+}

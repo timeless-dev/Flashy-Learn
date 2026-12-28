@@ -74,7 +74,7 @@ async function Lessons({ params }: Pick<PageProps<"/[lang]/lessons">, "params">)
         )}
         {language.script_name && (
           <p className="mt-3 text-base text-slate-700">
-            {letterLessons > 0 ? `Never seen ${script} before? The first ${letterLessons} lessons teach you to read it. To look up a letter, open the` : `Never seen ${script} before?`}{" "}
+            {letterLessons > 0 && language.script_name === "Alphabet" ? `The first ${letterLessons} lessons teach you how the letters sound, so that you can read any word aloud. To look up a letter, open the` : letterLessons > 0 ? `Never seen ${script} before? The first ${letterLessons} lessons teach you to read it. To look up a letter, open the` : `Never seen ${script} before?`}{" "}
             <Link href={`/${lang}/alphabet`} className="font-bold text-brand-700 underline underline-offset-4">
               {language.script_name} guide
             </Link>

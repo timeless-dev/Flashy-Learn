@@ -1,0 +1,372 @@
+{
+  "slug": "sounds-and-hello",
+  "title": "The sounds of Spanish",
+  "goal": "Read any Spanish word aloud, and say hello.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "five-vowels",
+      "title": "The five vowels: a e i o u",
+      "goal": "Say the five Spanish vowels and read your first words aloud.",
+      "description": "Learn the five Spanish vowels with audio. Each one has a single short sound, so you can read real Spanish words aloud in your very first lesson.",
+      "intro": "Spanish is written almost exactly as it sounds. English has five vowel letters and about twenty vowel sounds. Spanish has five letters and five sounds, and that is all. Learn these five first and half of the reading is done.",
+      "letters": [
+        { "char": "a", "sound": "ah, as in father", "hint": "Open your mouth wide: casa (house).", "say": "casa" },
+        { "char": "e", "sound": "eh, as in met", "hint": "Never like the English name of the letter: leche (milk).", "say": "leche" },
+        { "char": "i", "sound": "ee, as in see", "hint": "Short and clear: vino (wine).", "say": "vino" },
+        { "char": "o", "sound": "oh, but short", "hint": "Keep your lips round and still, without the \"w\" at the end of English \"go\": sopa (soup).", "say": "sopa" },
+        { "char": "u", "sound": "oo, as in moon", "hint": "Never \"yoo\": luna (moon).", "say": "luna" },
+        { "char": "ie", "sound": "yeh", "hint": "Two vowels in one go, each still clear: siete (seven).", "say": "siete" },
+        { "char": "ue", "sound": "weh", "hint": "As in \"wet\": bueno (good).", "say": "bueno" }
+      ],
+      "words": ["la-casa", "la-luna", "la-vida", "el-tomate", "la-cama", "la-sopa", "el-animal", "el-minuto"],
+      "sounds": ["masa", "mesa", "misa", "musa", "paso", "peso", "piso", "puso", "bien", "bueno"],
+      "grammar": {
+        "title": "One letter, one sound",
+        "body": [
+          "In English, the a in \"cat\", \"cake\" and \"call\" has three different sounds. In Spanish, a is always \"ah\". The same goes for e, i, o and u: they don't change from word to word. The only surprise is a u that is silent after q and sometimes after g, and that comes in the next lesson.",
+          "Keep every vowel short and clean. English speakers tend to let them slide: \"no\" becomes \"no-w\", and \"me\" becomes \"may\". In Spanish your mouth stays still until the vowel is over.",
+          "Don't swallow vowels either. In English the last a of \"banana\" is hardly there. In Spanish you hear every a in la cama. By the way, la and el both mean \"the\". You will learn which one to use in lesson 2.5."
+        ],
+        "pattern": "a = ah, e = eh, i = ee, o = oh, u = oo",
+        "table": {
+          "head": ["Vowel", "Sound", "Word"],
+          "rows": [["a", "ah", "la casa"], ["e", "eh", "el tomate"], ["i", "ee", "la vida"], ["o", "oh", "la sopa"], ["u", "oo", "la luna"]]
+        },
+        "examples": [
+          { "text": "la casa", "translation": "the house" },
+          { "text": "la luna", "translation": "the moon" },
+          { "text": "el tomate", "translation": "the tomato" }
+        ],
+        "tip": "Say \"Papa sees two\" slowly and listen to your vowels: ah, ee, oo. You already have three of the five.",
+        "check": {
+          "q": "How do you say the e in tomate?",
+          "options": ["Not at all, as in English \"late\"", "As \"eh\"", "As \"ee\""],
+          "answer": 1,
+          "why": "Every vowel is said, also the last one: to-MA-te, with a clear \"eh\" at the end."
+        }
+      },
+      "build": [
+        { "en": "tomato", "tiles": ["to", "ma", "te"], "spell": true },
+        { "en": "animal", "tiles": ["a", "ni", "mal"], "spell": true },
+        { "en": "minute", "tiles": ["mi", "nu", "to"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "Which English word has the same vowel as the u in luna?",
+          "options": ["cup", "bone", "moon"],
+          "answer": 2,
+          "why": "The Spanish u is \"oo\", as in \"moon\". It is never the \"uh\" of \"cup\" or the \"yoo\" of \"use\"."
+        },
+        {
+          "q": "What is special about Spanish vowels?",
+          "options": ["They sound the same in every word", "They are silent at the end of a word", "They change with the next letter"],
+          "answer": 0,
+          "why": "One letter, one sound. That is why you can read new words aloud without hearing them first."
+        }
+      ],
+      "culture": "Spanish is the first language of about 500 million people, more than English. Vowels stay much the same from Madrid to Buenos Aires. What changes between countries is mostly a few consonants and the melody."
+    },
+    {
+      "slug": "c-g-and-j",
+      "title": "c, z, g and j: the letters that change",
+      "goal": "Read c, z, qu, g and j correctly in any Spanish word.",
+      "description": "When is the Spanish c a \"k\" and when is it soft? Learn c, qu, z, g, gu and j with audio, one simple rule for all of them, and eight useful words.",
+      "intro": "Most Spanish consonants sound close to English. Two of them, c and g, have a hard sound and a soft one. The good news: one rule covers both, and the next letter tells you which sound it is.",
+      "letters": [
+        { "char": "ca", "sound": "k: ca, co, cu", "hint": "Before a, o and u, c is a \"k\": casa (house).", "say": "casa" },
+        { "char": "ce", "sound": "th in Spain, s in Latin America", "hint": "Before e and i, c is soft: ciudad (city).", "say": "ciudad" },
+        { "char": "z", "sound": "the same soft sound", "hint": "th in Spain, s in Latin America, never the buzz of \"zoo\": zapato (shoe).", "say": "zapato" },
+        { "char": "qu", "sound": "k: que, qui", "hint": "The u is silent, there is no \"kw\": queso (cheese).", "say": "queso" },
+        { "char": "ga", "sound": "g: ga, go, gu", "hint": "Before a, o and u, as in \"go\": gato (cat).", "say": "gato" },
+        { "char": "ge", "sound": "a strong h: ge, gi", "hint": "Before e and i, from the back of the throat: gente (people).", "say": "gente" },
+        { "char": "gue", "sound": "g: gue, gui", "hint": "A silent u keeps the g hard: guitarra (guitar).", "say": "guitarra" },
+        { "char": "j", "sound": "always that strong h", "hint": "Before every vowel: jamón (ham).", "say": "jamón" }
+      ],
+      "words": ["el-queso", "la-cocina", "la-gente", "el-zapato", "la-guitarra", "la-boca", "la-ciudad", "el-jamon"],
+      "sounds": ["casa", "cena", "cosa", "cine", "queso", "quinto", "zona", "gato", "gente", "goma", "guerra", "jefe"],
+      "grammar": {
+        "title": "Soft before e and i",
+        "body": [
+          "Look at the letter after c or g. Before a, o and u, and before l and r as in gracias, the sound is hard: c is \"k\" and g is as in \"go\". Before e and i it is soft: c sounds like th in \"think\", and g becomes a strong h.",
+          "For the hard sound before e and i, Spanish writes qu and gu: queso, guitarra. Don't say the u: queso starts like \"kettle\".",
+          "Most people in Spain say the soft c and the z like th in \"think\". In Latin America, and in parts of southern Spain, both are a plain s. Choose one and stay with it. Everybody will understand you."
+        ],
+        "pattern": "c, g + a, o, u = hard / c, g + e, i = soft",
+        "table": {
+          "head": ["Before", "c", "g"],
+          "rows": [["a, o, u", "k: la boca", "g: el gato"], ["e, i", "th or s: la cocina", "strong h: la gente"], ["hard before e, i", "qu: el queso", "gu: la guitarra"]]
+        },
+        "examples": [
+          { "text": "la cocina", "translation": "the kitchen" },
+          { "text": "la ciudad", "translation": "the city" },
+          { "text": "el jamón", "translation": "the ham" }
+        ],
+        "tip": "Cocina has both: the first c is hard (co), the second is soft (ci). One word to remember the whole rule.",
+        "check": { "q": "How does queso start?", "options": ["Like \"queen\"", "Like \"kettle\"", "Like \"cheese\""], "answer": 1, "why": "Qu is simply \"k\". The u is silent, so there is no \"kw\" sound." }
+      },
+      "build": [
+        { "en": "shoe", "tiles": ["za", "pa", "to"], "spell": true },
+        { "en": "kitchen", "tiles": ["co", "ci", "na"], "spell": true },
+        { "en": "guitar", "tiles": ["gui", "ta", "rra"], "spell": true }
+      ],
+      "test": [
+        { "q": "Which word starts with a \"k\" sound?", "options": ["la ciudad", "la gente", "la cocina", "el zapato"], "answer": 2, "why": "C is hard before o. In ciudad it stands before i, so it is soft." },
+        { "q": "The g in gente sounds like the first letter of which word?", "options": ["guitarra", "jamón", "gato"], "answer": 1, "why": "Before e, g is the same strong h that j always is." }
+      ],
+      "culture": "The soft c of most of Spain is not a lisp. People there keep s and z apart, so casa (house) and caza (hunt) are two different sounds for them. In Latin America the two words sound the same."
+    },
+    {
+      "slug": "special-letters",
+      "title": "ñ, ll, ch, rr and the silent h",
+      "goal": "Read the letters that English doesn't have, and roll your first r.",
+      "description": "Meet the Spanish letters ñ, ll, ch and rr with audio, find out why h is silent and v sounds like b, and learn to hear pero and perro apart.",
+      "intro": "A few Spanish letters look strange or trick English speakers. The ñ has its own sound, h has none at all, and two r's make the famous rolled sound. After this lesson you can read nearly every Spanish word aloud.",
+      "letters": [
+        { "char": "ñ", "sound": "ny, as in canyon", "hint": "A letter of its own, not an n with a decoration: año (year).", "say": "año" },
+        { "char": "ll", "sound": "y, as in yes", "hint": "For most speakers: lluvia (rain).", "say": "lluvia" },
+        { "char": "ch", "sound": "ch, as in cheese", "hint": "coche (car), ducha (shower).", "say": "coche" },
+        { "char": "h", "sound": "silent", "hint": "You write it and don't say it: huevo (egg).", "say": "huevo" },
+        { "char": "v", "sound": "the same as b", "hint": "Say b, and make it softer between vowels: vaso (glass).", "say": "vaso" },
+        { "char": "r", "sound": "one quick tap", "hint": "Between vowels, like the tt in American \"butter\": pero (but).", "say": "pero" },
+        { "char": "rr", "sound": "rolled", "hint": "The tongue taps several times: perro (dog), arroz (rice).", "say": "perro" },
+        { "char": "r-", "sound": "rolled too", "hint": "A single r at the start of a word is rolled as well: rojo (red).", "say": "rojo" }
+      ],
+      "words": ["el-coche", "el-arroz", "el-huevo", "el-anyo", "la-lluvia", "espanya", "el-vaso", "la-ducha"],
+      "sounds": ["pero", "perro", "caro", "carro", "cana", "caña", "una", "uña", "hola", "leche", "llave", "vino"],
+      "grammar": {
+        "title": "Letters that trick English speakers",
+        "body": [
+          "The h is silent: huevo starts with \"weh\", and hola sounds like \"ola\". Only ch has a sound, the one in \"cheese\".",
+          "B and v are one sound in Spanish. Vaso and boca start the same way. Between vowels, as in la vida, the sound is softer: your lips come close but don't quite shut. Don't use the buzzing v of English.",
+          "A single r between vowels is one light tap. Double rr is rolled, and so is an r at the start of a word. The difference matters: pero is \"but\", perro is \"dog\". If you can't roll it yet, make it longer. People will understand."
+        ],
+        "pattern": "ñ = ny, ll = y, h = silent, v = b, rr = rolled",
+        "table": {
+          "head": ["Write", "Say", "Word"],
+          "rows": [["ñ", "ny", "el año"], ["ll", "y", "la lluvia"], ["ch", "ch", "el coche"], ["h", "nothing", "el huevo"], ["v", "b", "el vaso"], ["rr", "rolled r", "el arroz"]]
+        },
+        "examples": [
+          { "text": "el año", "translation": "the year" },
+          { "text": "la lluvia", "translation": "the rain" },
+          { "text": "el huevo", "translation": "the egg" }
+        ],
+        "tip": "To find the rolled r, say \"butter\" fast, the American way. Your tongue makes one tap in the middle. The rolled r is that tap, several times.",
+        "check": {
+          "q": "How do you say the h in huevo?",
+          "options": ["You don't say it", "Like the h in \"house\"", "Like the strong h in gente"],
+          "answer": 0,
+          "why": "H is silent in Spanish. The word starts with a \"w\" sound, as in \"wet\"."
+        }
+      },
+      "build": [
+        { "en": "Spain", "tiles": ["Es", "pa", "ña"], "spell": true },
+        { "en": "car", "tiles": ["c", "o", "ch", "e"], "spell": true },
+        { "en": "egg", "tiles": ["h", "ue", "v", "o"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "Which two words start with the same sound?",
+          "options": ["huevo and jamón", "llave and leche", "vaso and boca"],
+          "answer": 2,
+          "why": "V and b are one sound. H is silent, j is a strong h, and ll is a \"y\"."
+        },
+        {
+          "q": "You write una instead of uña. Why does it matter?",
+          "options": ["It doesn't: n and ñ sound the same", "They are two different words", "Uña is just an old spelling"],
+          "answer": 1,
+          "why": "Una means \"a\", and uña is a fingernail. The ñ is a letter of its own, with its own sound."
+        }
+      ],
+      "culture": "The ñ began as two n's. To save space, people who copied books by hand in the Middle Ages wrote a small n on top of the other, and it became a wavy line. Today ñ has its own place in the Spanish alphabet, after n."
+    },
+    {
+      "slug": "stress-and-accents",
+      "title": "Stress and accents: which part is loud",
+      "goal": "Know which part of any Spanish word is loud, and what the accent mark does.",
+      "description": "Which part of a Spanish word do you say louder? Learn two simple rules and what an accent mark like á or ó tells you, with audio and eight new words.",
+      "intro": "Every longer word has one part that is louder than the others. In English you have to learn it word by word. In Spanish the spelling tells you: two rules for normal words, and an accent mark for all the others.",
+      "letters": [
+        { "char": "-a", "sound": "second to last part", "hint": "The word ends in a vowel: to-MA-te.", "say": "tomate" },
+        { "char": "-n", "sound": "second to last part", "hint": "The same after n: e-XA-men (exam).", "say": "examen" },
+        { "char": "-s", "sound": "second to last part", "hint": "And after s: GRA-cias (thank you).", "say": "gracias" },
+        { "char": "-l", "sound": "last part", "hint": "After any other letter, the end is loud: ho-TEL, ciu-DAD.", "say": "hotel" },
+        { "char": "á", "sound": "loud right here", "hint": "A mark beats both rules: te-LÉ-fo-no, can-CIÓN (song).", "say": "canción" },
+        { "char": "ú", "sound": "the same sound, another word", "hint": "In words with only one part, the mark just tells two words apart: tu is \"your\", tú is \"you\".", "say": "tú" }
+      ],
+      "words": ["el-telefono", "la-cancion", "el-lapiz", "el-arbol", "el-sofa", "el-hotel", "el-examen", "el-avion"],
+      "sounds": ["papa", "papá", "hablo", "habló", "esta", "está", "paso", "pasó", "hotel", "árbol", "sofá", "lápiz"],
+      "grammar": {
+        "title": "Two rules and one mark",
+        "body": [
+          "Rule one: if a word ends in a vowel, n or s, the second to last part is loud. CA-sa, e-XA-men, GRA-cias. Most words are like this.",
+          "Rule two: if it ends in any other letter, the last part is loud. Ho-TEL, ciu-DAD, a-ni-MAL.",
+          "Most accent marks are for words that break these rules. ÁR-bol ends in l, so you would expect the end to be loud. The mark tells you that it isn't. See a mark, and you don't need the rules at all.",
+          "The mark is part of the spelling. Papa is a potato in Latin America, and papá is \"dad\"."
+        ],
+        "pattern": "vowel, n, s → second to last / other letters → last / á é í ó ú → right there",
+        "table": {
+          "head": ["Ending", "Loud part", "Word"],
+          "rows": [["vowel, n, s", "second to last", "el examen"], ["other letters", "last", "el hotel"], ["with a mark", "the marked one", "el árbol"], ["with a mark", "the marked one", "la canción"]]
+        },
+        "examples": [
+          { "text": "el teléfono", "translation": "the telephone" },
+          { "text": "el avión", "translation": "the plane" },
+          { "text": "el lápiz", "translation": "the pencil" }
+        ],
+        "tip": "Think of the mark as a finger that points: louder here!",
+        "check": {
+          "q": "Which part of hotel is loud?",
+          "options": ["The first: HO-tel", "The last: ho-TEL", "Both are the same"],
+          "answer": 1,
+          "why": "Hotel ends in l, which is not a vowel, n or s, and it has no mark. So the last part is loud."
+        }
+      },
+      "build": [
+        { "en": "telephone", "tiles": ["te", "lé", "fo", "no"], "spell": true },
+        { "en": "plane", "tiles": ["a", "v", "ión"], "spell": true },
+        { "en": "exam", "tiles": ["e", "xa", "men"], "spell": true }
+      ],
+      "test": [
+        {
+          "q": "Why does árbol have an accent mark?",
+          "options": ["Because it starts with a vowel", "Because the first part is loud, against the rule", "Because a is said in another way there"],
+          "answer": 1,
+          "why": "It ends in l, so without a mark you would say ar-BOL. The mark changes only the stress, never the vowel itself."
+        },
+        {
+          "q": "You have never seen the word ventana (window). Which part is loud?",
+          "options": ["ven", "na", "ta"],
+          "answer": 2,
+          "why": "It ends in a vowel and has no mark, so the second to last part is loud: ven-TA-na."
+        }
+      ],
+      "culture": "People often leave out accent marks in quick messages, much like apostrophes in English. In emails, schools and exams they count as spelling. On most phones you hold down a vowel to get its mark, and n to get ñ."
+    },
+    {
+      "slug": "say-hello",
+      "title": "Say hello and thank you in Spanish",
+      "goal": "Greet someone, say please and thank you, and choose between the two words for \"you\".",
+      "description": "Say hello, please, thank you and goodbye in Spanish, and learn when to use tú and when to use usted. With audio, a short conversation and a quick test.",
+      "intro": "You can read Spanish words aloud now, so let's talk. With hola, gracias and por favor you can already be polite. You also meet a choice that English doesn't have: Spanish has a friendly \"you\" and a respectful \"you\".",
+      "sentence": {
+        "text": "Buenos días. ¿Cómo está usted?",
+        "translation": "Good morning. How are you? (formal)",
+        "parts": [
+          { "t": "Buenos", "means": "good" },
+          { "t": "días.", "means": "days", "note": "Buenos días is word for word \"good days\". You say it until lunch." },
+          { "t": "¿Cómo", "means": "how", "note": "A question starts with an upside-down question mark, so you see early that it is one." },
+          { "t": "está", "means": "are", "note": "The form that goes with usted. To a friend you say ¿Cómo estás?", "grammar": true },
+          { "t": "usted?", "means": "you (respectful)", "note": "For older people you don't know and formal situations.", "grammar": true }
+        ]
+      },
+      "words": ["hola", "buenos-dias", "tu", "gracias", "usted", "por-favor", "de-nada", "adios"],
+      "grammar": {
+        "title": "Two words for \"you\": tú and usted",
+        "body": [
+          "Both words mean \"you\" when you talk to one person. Use tú with friends, family, children and people your own age. Use usted to show respect: with older people you don't know, or in a formal situation.",
+          "The verb changes too. To ask \"How are you?\", say ¿Cómo estás? to a friend and ¿Cómo está usted? to someone you treat formally. Learn these as whole phrases for now.",
+          "English speakers often use tú with everyone, because English has only one \"you\". Nobody will be angry, but if you aren't sure with an older person, start with usted."
+        ],
+        "pattern": "tú (friendly) / usted (respectful)",
+        "table": {
+          "head": ["You say", "To a friend", "To show respect"],
+          "rows": [["you", "tú", "usted"], ["And you?", "¿Y tú?", "¿Y usted?"], ["How are you?", "¿Cómo estás?", "¿Cómo está usted?"]]
+        },
+        "examples": [
+          { "text": "Hola, soy Ana. ¿Y tú?", "translation": "Hi, I'm Ana. And you? (to someone your age)" },
+          { "text": "Buenos días, soy Ana Ruiz. ¿Y usted?", "translation": "Good morning, I'm Ana Ruiz. And you? (formal)" },
+          { "text": "Buenos días. ¿Cómo está usted?", "translation": "Good morning. How are you? (formal)" }
+        ],
+        "tip": "The longer word is the more formal one: usted has more letters than tú.",
+        "check": {
+          "q": "You tell a friend's ten-year-old child your name. Now you want to ask \"And you?\"",
+          "options": ["¿Y usted?", "¿Y tú?", "¿Y gracias?"],
+          "answer": 1,
+          "why": "With a child you use the friendly word, tú. Usted would sound very stiff here."
+        }
+      },
+      "fill": [
+        {
+          "text": "Hola, soy Leo. ¿Y __?",
+          "translation": "Hi, I'm Leo. And you? (to a classmate)",
+          "options": ["usted", "adiós", "tú"],
+          "answer": 2,
+          "why": "A classmate is about your age, so you use the friendly word, tú."
+        },
+        {
+          "text": "Muchas gracias. __ nada.",
+          "translation": "Thank you very much. You're welcome.",
+          "options": ["De", "Con", "Y"],
+          "answer": 0,
+          "why": "The answer to thanks is de nada. In Latin America you may also hear por nada."
+        },
+        { "text": "Un café, por __.", "translation": "A coffee, please.", "options": ["gracias", "favor", "nada"], "answer": 1, "why": "\"Please\" is two words in Spanish: por favor." }
+      ],
+      "build": [
+        { "en": "Hi, I'm Pablo. And you? (to someone your age)", "tiles": ["Hola,", "soy", "Pablo.", "¿Y", "tú?"] },
+        { "en": "Good morning. How are you? (formal)", "tiles": ["Buenos", "días.", "¿Cómo", "está", "usted?"] },
+        { "en": "You're welcome. Goodbye!", "tiles": ["De", "nada.", "¡Adiós!"] }
+      ],
+      "grow": [
+        { "text": "Hola.", "translation": "Hi.", "note": "One word, and the h is silent." },
+        { "text": "Hola, buenos días.", "translation": "Hi, good morning.", "note": "The two greetings go together well." },
+        { "text": "Hola, buenos días. Soy Ana.", "translation": "Hi, good morning. I'm Ana.", "note": "Soy means \"I'm\". Your name follows." },
+        { "text": "Hola, buenos días. Soy Ana. ¿Y usted?", "translation": "Hi, good morning. I'm Ana. And you?", "note": "¿Y usted? gives the question back, politely." }
+      ],
+      "mistakes": [
+        { "en": "How are you? (to an older neighbour, politely)", "wrong": "¿Cómo estás usted?", "right": "¿Cómo está usted?", "why": "The verb has to match: estás goes with tú, está goes with usted." },
+        { "en": "Good morning!", "wrong": "¡Buenas días!", "right": "¡Buenos días!", "why": "Día ends in -a, but it goes with buenos: buenos días. With the other two greetings it is buenas tardes and buenas noches." }
+      ],
+      "dialogue": {
+        "scene": "Lucía meets Señor Ruiz, an older neighbour, at the front door of their building.",
+        "lines": [
+          { "who": "Lucía", "text": "Buenos días, señor Ruiz. ¿Cómo está usted?", "translation": "Good morning, Mr Ruiz. How are you?" },
+          { "who": "Señor Ruiz", "text": "Hola, Lucía. Bien, gracias. ¿Y tú?", "translation": "Hello, Lucía. Fine, thank you. And you?" },
+          { "who": "Lucía", "text": "Bien, gracias. Pase usted, por favor.", "translation": "Fine, thanks. After you, please." },
+          { "who": "Señor Ruiz", "text": "Muchas gracias.", "translation": "Thank you very much." },
+          { "who": "Lucía", "text": "De nada. ¡Adiós!", "translation": "You're welcome. Goodbye!" }
+        ],
+        "check": {
+          "q": "Why does Lucía say usted, while Señor Ruiz says tú?",
+          "options": ["Because it is morning", "Because they are at the door", "Because he is older and she shows respect"],
+          "answer": 2,
+          "why": "The choice depends on the person you talk to. It doesn't have to be the same in both directions."
+        }
+      },
+      "story": {
+        "title": "Good morning, everybody",
+        "lines": [
+          { "text": "Ana está en un café.", "translation": "Ana is in a café." },
+          { "text": "Hola, buenos días. Un té, por favor.", "translation": "Hi, good morning. A tea, please." },
+          { "text": "Buenos días. Un té, muy bien.", "translation": "Good morning. A tea, very good." },
+          { "text": "Muchas gracias.", "translation": "Thank you very much." },
+          { "text": "De nada. ¿Y usted, señor?", "translation": "You're welcome. And you, sir?" },
+          { "text": "Un café y pan con tomate, por favor.", "translation": "A coffee and bread with tomato, please." },
+          { "text": "Muy bien. Gracias, señor.", "translation": "Very good. Thank you, sir." }
+        ],
+        "check": {
+          "q": "Who does the waiter call usted?",
+          "options": ["The man who orders a coffee", "Ana's friend", "A child"],
+          "answer": 0,
+          "why": "The waiter asks ¿Y usted, señor? With a customer you don't know, usted is polite."
+        }
+      },
+      "test": [
+        {
+          "q": "An older woman you don't know asks: ¿Cómo está usted? What is the best answer?",
+          "options": ["Bien, gracias. ¿Y tú?", "Bien, gracias. ¿Y usted?", "De nada. ¿Y usted?", "Adiós. ¿Y tú?"],
+          "answer": 1,
+          "why": "She used usted with you, so give the same respect back: ¿Y usted?"
+        },
+        {
+          "q": "You hold the door for someone, who says: ¡Muchas gracias! What do you answer?",
+          "options": ["De nada", "Por favor", "Buenos días"],
+          "answer": 0,
+          "why": "De nada answers a thank you. Por favor is only the \"please\" of a request."
+        }
+      ],
+      "culture": "In Spain many people use tú quickly, even in shops and cafés. In many parts of Latin America usted is more common with strangers. People in Spain often say buenos días until lunch, which can be at two o'clock or later."
+    }
+  ]
+}

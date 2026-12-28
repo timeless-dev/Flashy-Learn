@@ -1,0 +1,516 @@
+{
+  "slug": "who-you-are",
+  "title": "Say who you are",
+  "goal": "Introduce yourself, say how you are and name the things around you.",
+  "stage": "Start from zero",
+  "oldCheckpoint": 1,
+  "lessons": [
+    {
+      "slug": "introduce-yourself",
+      "title": "Introduce yourself in Spanish",
+      "goal": "Say your name and where you are from, and ask someone else the same.",
+      "description": "Learn to say your name and where you come from in Spanish with me llamo and soy, ask others the same questions, and practise the verb ser: soy, eres, es.",
+      "intro": "Two short phrases are enough to introduce yourself: me llamo for your name and soy de for the place you come from. You also learn three forms of ser, a Spanish verb for \"to be\".",
+      "sentence": {
+        "text": "Me llamo Ana y soy de Madrid.",
+        "translation": "My name is Ana and I'm from Madrid.",
+        "parts": [
+          { "t": "Me", "means": "myself", "note": "Word for word the sentence starts \"I call myself Ana\"." },
+          { "t": "llamo", "means": "I call", "note": "The -o at the end already says \"I\". You don't need a word for it.", "grammar": true },
+          { "t": "Ana", "means": "Ana" },
+          { "t": "y", "means": "and" },
+          { "t": "soy", "means": "I am", "note": "One word for \"I am\". It comes from the verb ser, \"to be\".", "grammar": true },
+          { "t": "de", "means": "from" },
+          { "t": "Madrid.", "means": "Madrid" }
+        ]
+      },
+      "words": ["yo", "ser", "me-llamo", "espanyol", "como-te-llamas", "de-donde-eres", "soy-de", "encantado"],
+      "grammar": {
+        "title": "Me llamo and soy, eres, es",
+        "body": [
+          "Me llamo Ana means \"My name is Ana\". Word for word it is \"I call myself Ana\", so the \"is\" is already covered. Many English speakers add it and say \"me llamo es Ana\". That is wrong: go straight from llamo to the name.",
+          "Ser means \"to be\" when you say who someone is or where they come from. It changes with the person: soy is \"I am\", eres is \"you are\" (for tú), and es is \"he is\", \"she is\" or \"it is\". Usted also takes es.",
+          "The form already shows who you mean, so you can leave out yo: Soy Ana is a complete sentence. Say yo only to stress it, as in \"I'm Ana, and you?\""
+        ],
+        "pattern": "me llamo + name / soy, eres, es + who or where from",
+        "table": {
+          "head": ["Who", "Form of ser", "Example"],
+          "rows": [["yo (I)", "soy", "Soy Ana."], ["tú (you)", "eres", "¿Eres de Madrid?"], ["he, she, usted", "es", "Pablo es español."]]
+        },
+        "examples": [
+          { "text": "Me llamo Ana.", "translation": "My name is Ana." },
+          { "text": "Yo soy Ana. ¿Tú eres Leo?", "translation": "I'm Ana. Are you Leo?" },
+          { "text": "Pablo es español.", "translation": "Pablo is Spanish." }
+        ],
+        "tip": "Soy ends in y, like \"my\": it is about me.",
+        "check": {
+          "q": "Your name is Leo. Which sentence is right?",
+          "options": ["Me llamo Leo.", "Me llamo es Leo.", "Me soy Leo."],
+          "answer": 0,
+          "why": "Llamo is the verb here, so you don't add es. You could also say Soy Leo, without me."
+        }
+      },
+      "fill": [
+        { "text": "Hola, __ Marta.", "translation": "Hi, I'm Marta.", "options": ["eres", "soy", "es"], "answer": 1, "why": "You talk about yourself, so you need the form for \"I\": soy." },
+        { "text": "Y tú, ¿de dónde __?", "translation": "And you, where are you from?", "options": ["soy", "es", "eres"], "answer": 2, "why": "Tú goes with eres. Es goes with usted, he and she." },
+        { "text": "Leo __ de México.", "translation": "Leo is from Mexico.", "options": ["es", "soy", "eres"], "answer": 0, "why": "Leo is \"he\", so the form is es." }
+      ],
+      "build": [
+        { "en": "My name is Carlos and I'm Spanish.", "tiles": ["Me", "llamo", "Carlos", "y", "soy", "español."] },
+        { "en": "Elena is from Madrid. And you? (to someone your age)", "tiles": ["Elena", "es", "de", "Madrid.", "¿Y", "tú?"] },
+        { "en": "Hi, what's your name?", "tiles": ["Hola,", "¿cómo", "te", "llamas?"] }
+      ],
+      "grow": [
+        { "text": "Soy Tom.", "translation": "I'm Tom.", "note": "Two words make a whole sentence. Soy already contains \"I\"." },
+        { "text": "Hola, soy Tom.", "translation": "Hi, I'm Tom.", "note": "The greeting goes in front." },
+        { "text": "Hola, soy Tom y soy de Londres.", "translation": "Hi, I'm Tom and I'm from London.", "note": "Y joins two facts. Say soy again before de." },
+        {
+          "text": "Hola, soy Tom y soy de Londres. Y tú, ¿cómo te llamas?",
+          "translation": "Hi, I'm Tom and I'm from London. And you, what's your name?",
+          "note": "¿Cómo te llamas? is word for word \"How do you call yourself?\""
+        }
+      ],
+      "mistakes": [
+        { "en": "My name is Tom.", "wrong": "Me llamo es Tom.", "right": "Me llamo Tom.", "why": "Llamo is already the verb. A second verb, es, has no place here." },
+        { "en": "I'm from London.", "wrong": "Soy desde Londres.", "right": "Soy de Londres.", "why": "For the place you come from, \"from\" is de. Desde is for a starting point, as in \"from Monday\"." }
+      ],
+      "dialogue": {
+        "scene": "Marta and Tom meet on the first day of a language course. Diego is standing next to them.",
+        "lines": [
+          { "who": "Marta", "text": "¡Hola! ¿Cómo te llamas?", "translation": "Hi! What's your name?" },
+          { "who": "Tom", "text": "Me llamo Tom. ¿Y tú?", "translation": "My name is Tom. And you?" },
+          { "who": "Marta", "text": "Yo soy Marta. Encantada.", "translation": "I'm Marta. Pleased to meet you." },
+          { "who": "Tom", "text": "Encantado. ¿De dónde eres?", "translation": "Pleased to meet you. Where are you from?" },
+          { "who": "Marta", "text": "Soy de Sevilla. ¿Y tú?", "translation": "I'm from Seville. And you?" },
+          { "who": "Tom", "text": "Soy de Londres. ¿Y él?", "translation": "I'm from London. And him?" },
+          { "who": "Marta", "text": "Él es Diego. Es de México.", "translation": "He's Diego. He's from Mexico." }
+        ],
+        "check": {
+          "q": "Why does Marta say encantada, but Tom says encantado?",
+          "options": ["Marta is being more formal", "Marta is a woman and Tom is a man", "Marta speaks first"],
+          "answer": 1,
+          "why": "The ending matches the person who speaks: a man says encantado, a woman says encantada."
+        }
+      },
+      "test": [
+        { "q": "Complete the sentence: Eva ___ de Perú.", "options": ["soy", "eres", "ser", "es"], "answer": 3, "why": "You are talking about Eva, so you need the form for \"she\": es. Ser is only the dictionary form." },
+        {
+          "q": "Someone asks you: ¿De dónde eres? Which answer fits?",
+          "options": ["Me llamo Dublín.", "Eres de Dublín.", "Soy de Dublín."],
+          "answer": 2,
+          "why": "The question uses eres (you are). In your answer you talk about yourself, so it becomes soy (I am)."
+        }
+      ],
+      "culture": "In Spain, two kisses on the cheek are a common greeting when friends introduce you, though two men usually shake hands. A handshake is also usual at work. Mucho gusto is another way to say \"nice to meet you\". It never changes, and you hear it a lot in Latin America."
+    },
+    {
+      "slug": "he-she-and-jobs",
+      "title": "He, she and jobs",
+      "goal": "Say who somebody else is, what they do and where they are from.",
+      "description": "Introduce other people in Spanish with él es and ella es. Learn why jobs need no word for \"a\" and how words change from -o to -a for a woman.",
+      "intro": "You can talk about yourself. Now you introduce others: \"She's a teacher\", \"He's Mexican\". You need only one form, es, and two new ideas. Spanish leaves out \"a\" before a job, and many words have one form for a man and one for a woman.",
+      "sentence": {
+        "text": "Ella es profesora y él es estudiante.",
+        "translation": "She is a teacher and he is a student.",
+        "parts": [
+          { "t": "Ella", "means": "she", "note": "The ll sounds like a y: EH-yah." },
+          { "t": "es", "means": "is", "note": "The same form for he, she and it." },
+          { "t": "profesora", "means": "teacher", "note": "The -a shows that the teacher is a woman. No word for \"a\" in front.", "grammar": true },
+          { "t": "y", "means": "and" },
+          { "t": "él", "means": "he", "note": "The mark tells it apart from el, \"the\"." },
+          { "t": "es", "means": "is" },
+          { "t": "estudiante.", "means": "student", "note": "The same for a man and a woman.", "grammar": true }
+        ]
+      },
+      "words": ["el", "ella", "el-profesor", "el-estudiante", "el-medico", "ingles", "mexicano", "el-nombre"],
+      "grammar": {
+        "title": "No \"a\" before a job, and -o or -a at the end",
+        "body": [
+          "To say what someone does, go straight from es to the job: Es médico, \"He's a doctor\". English needs \"a\" here. Spanish leaves it out.",
+          "Many words change with the person. If the form for a man ends in -o, a woman usually gets -a: mexicano, mexicana. If it ends in a consonant, which is any letter that isn't a vowel, you often add -a: profesor, profesora, español, española, inglés, inglesa.",
+          "Words in -e usually stay the same: estudiante is right for everybody. So Es estudiante can mean \"he is\" or \"she is a student\". Add él or ella when it isn't clear who you mean."
+        ],
+        "pattern": "él / ella + es + job or nationality",
+        "table": {
+          "head": ["A man", "A woman", "Meaning"],
+          "rows": [["médico", "médica", "doctor"], ["mexicano", "mexicana", "Mexican"], ["profesor", "profesora", "teacher"], ["inglés", "inglesa", "English"], ["estudiante", "estudiante", "student"]]
+        },
+        "examples": [
+          { "text": "Él es médico.", "translation": "He's a doctor." },
+          { "text": "Ella es inglesa.", "translation": "She's English." },
+          { "text": "Soy estudiante.", "translation": "I'm a student." }
+        ],
+        "tip": "Inglés loses its accent mark in inglesa. The word got longer, so the normal rule makes the right part loud by itself: in-GLE-sa.",
+        "check": {
+          "q": "How do you say \"She's a teacher\"?",
+          "options": ["Ella es profesor.", "Ella es una profesor.", "Ella es profesora."],
+          "answer": 2,
+          "why": "Two things have to be right: no \"a\" before the job, and the form for a woman, profesora."
+        }
+      },
+      "fill": [
+        { "text": "Ana es __.", "translation": "Ana is Mexican.", "options": ["mexicana", "mexicano", "México"], "answer": 0, "why": "Ana is a woman, so the ending is -a. México is the country." },
+        { "text": "__ es médico.", "translation": "He's a doctor.", "options": ["Ella", "Él", "El"], "answer": 1, "why": "\"He\" is él, with a mark. Without the mark, el means \"the\"." },
+        { "text": "Eva es __.", "translation": "Eva is English.", "options": ["inglés", "ingles", "inglesa"], "answer": 2, "why": "For a woman, inglés gets an -a and loses its mark: inglesa." }
+      ],
+      "build": [
+        { "en": "She's a teacher and she's from London.", "tiles": ["Ella", "es", "profesora", "y", "es", "de", "Londres."] },
+        { "en": "He's Mexican. He's a doctor.", "tiles": ["Él", "es", "mexicano.", "Es médico."] },
+        { "en": "Eva is a student and she's English.", "tiles": ["Eva", "es", "estudiante", "y", "es", "inglesa."] }
+      ],
+      "grow": [
+        { "text": "Es médica.", "translation": "She's a doctor.", "note": "The -a already says that it is a woman." },
+        { "text": "Ella es médica.", "translation": "She's a doctor.", "note": "Ella makes it clear who you mean." },
+        { "text": "Ella es médica y es mexicana.", "translation": "She's a doctor and she's Mexican.", "note": "Both words have -a, because both are about her." },
+        {
+          "text": "Ella es médica, es mexicana y se llama Rosa.",
+          "translation": "She's a doctor, she's Mexican and her name is Rosa.",
+          "note": "Se llama is \"his or her name is\". You know it from me llamo. The word for \"name\" is el nombre."
+        }
+      ],
+      "mistakes": [
+        { "en": "What do I do? I'm a teacher. (a man speaking)", "wrong": "Soy un profesor.", "right": "Soy profesor.", "why": "When you say what someone does, Spanish puts no word for \"a\" before the job." },
+        { "en": "Laura is Spanish.", "wrong": "Laura es español.", "right": "Laura es española.", "why": "Laura is a woman, so español becomes española." }
+      ],
+      "dialogue": {
+        "scene": "Marta shows Tom a photo from her language course.",
+        "lines": [
+          { "who": "Tom", "text": "¿Quién es ella?", "translation": "Who is she?" },
+          { "who": "Marta", "text": "Es Rosa. Es de Puebla.", "translation": "It's Rosa. She's from Puebla." },
+          { "who": "Tom", "text": "¿Es estudiante?", "translation": "Is she a student?" },
+          { "who": "Marta", "text": "No, es la profesora.", "translation": "No, she's the teacher." },
+          { "who": "Tom", "text": "¿Y él? ¿Es profesor?", "translation": "And him? Is he a teacher?" },
+          { "who": "Marta", "text": "Tom… ¡eres tú!", "translation": "Tom… that's you!" }
+        ],
+        "check": {
+          "q": "What does Rosa do?",
+          "options": ["She is a student", "She is a doctor", "She is a teacher"],
+          "answer": 2,
+          "why": "Marta says es la profesora. Here la is right, because she means one teacher, the one of the course."
+        }
+      },
+      "test": [
+        {
+          "q": "Pablo is a student. How do you say it?",
+          "options": ["Pablo es estudianto.", "Pablo es estudiante.", "Pablo es un estudiante de."],
+          "answer": 1,
+          "why": "Words in -e usually don't change, and before a job there is no word for \"a\"."
+        },
+        {
+          "q": "Which sentence is about a woman?",
+          "options": ["Es inglés.", "Es mexicano.", "Es estudiante.", "Es española."],
+          "answer": 3,
+          "why": "Only española has the ending for a woman. Es estudiante could be about anybody."
+        }
+      ],
+      "culture": "Nationalities and languages have a small letter in Spanish: inglés, mexicano, español. Countries have a capital letter: México, España. The word for a language is often the same as the one for a man from there: inglés, español."
+    },
+    {
+      "slug": "how-are-you",
+      "title": "How are you? Feelings in Spanish",
+      "goal": "Ask a friend how they are and say how you feel.",
+      "description": "Ask ¿Cómo estás? and answer in Spanish: fine, tired, happy or sad. Find out why Spanish has two verbs for \"to be\" and when you need estar and not ser.",
+      "intro": "You know soy, \"I am\". But for \"I am tired\" Spanish uses a different verb: estoy. In this lesson you learn to ask how someone is, give an honest answer, and keep the two verbs apart.",
+      "sentence": {
+        "text": "Estoy bien, pero muy cansada.",
+        "translation": "I'm fine, but very tired. (a woman speaking)",
+        "parts": [
+          { "t": "Estoy", "means": "I am", "note": "From estar, the \"to be\" for how you feel now.", "grammar": true },
+          { "t": "bien,", "means": "well", "note": "It never changes its ending." },
+          { "t": "pero", "means": "but" },
+          { "t": "muy", "means": "very" },
+          { "t": "cansada.", "means": "tired", "note": "A woman says cansada, a man says cansado.", "grammar": true }
+        ]
+      },
+      "words": ["estar", "bien", "cansado", "contento", "como-estas", "muy", "mal", "triste"],
+      "grammar": {
+        "title": "Two verbs for \"to be\": estar and ser",
+        "body": [
+          "Use estar to say how someone feels or where something is. The forms are estoy (I am), estás (you are, for tú) and está (he, she or it is, and for usted). Use ser, from lesson 2.1, to say who or what someone is and where they come from.",
+          "The usual mistake is to use soy for everything. \"Soy cansado\" is wrong for \"I'm tired\", because being tired is how you feel now. Say estoy cansado. With bien and mal, always use estar when you talk about how someone is.",
+          "Words like cansado and contento change their ending: a man says cansado, a woman says cansada. Bien, mal and triste stay the same for both."
+        ],
+        "pattern": "estoy, estás, está + how someone feels",
+        "table": {
+          "head": ["Who", "ser: who, what, from", "estar: how, where"],
+          "rows": [["yo", "soy", "estoy"], ["tú", "eres", "estás"], ["él, ella, usted", "es", "está"]]
+        },
+        "examples": [
+          { "text": "Estoy bien.", "translation": "I'm fine." },
+          { "text": "Elena está cansada.", "translation": "Elena is tired." },
+          { "text": "Soy Elena y estoy contenta.", "translation": "I'm Elena and I'm happy." }
+        ],
+        "tip": "Ask yourself: \"How do they feel?\" or \"Where are they?\" Then use estar. \"Who, what or where from?\" Then use ser.",
+        "check": {
+          "q": "A man wants to say \"I'm tired\". What does he say?",
+          "options": ["Soy cansado.", "Está cansado.", "Estoy cansado."],
+          "answer": 2,
+          "why": "Tired is how he feels, so he needs estar, and estoy is the form for \"I\". Está is for someone else."
+        }
+      },
+      "fill": [
+        { "text": "Hola, Eva. ¿Cómo __?", "translation": "Hi, Eva. How are you?", "options": ["eres", "estás", "estoy"], "answer": 1, "why": "How someone is needs estar, and estás is the form for tú." },
+        { "text": "Pablo está __.", "translation": "Pablo is happy.", "options": ["contento", "contenta", "contentos"], "answer": 0, "why": "Pablo is one man, so the ending is -o." },
+        { "text": "__ muy triste.", "translation": "I'm very sad.", "options": ["Soy", "Es", "Estoy"], "answer": 2, "why": "A feeling goes with estar. The form for \"I\" is estoy." }
+      ],
+      "build": [
+        { "en": "Pablo is tired but happy.", "tiles": ["Pablo", "está", "cansado", "pero", "contento."] },
+        { "en": "I'm Laura and I'm very well.", "tiles": ["Soy", "Laura", "y", "estoy", "muy", "bien."] },
+        { "en": "Is Elena sad?", "tiles": ["¿Está", "triste", "Elena?"] }
+      ],
+      "grow": [
+        { "text": "Estoy bien.", "translation": "I'm fine.", "note": "Bien goes with estar, never with ser, when you say how you are." },
+        { "text": "Estoy muy bien.", "translation": "I'm very well.", "note": "Muy goes right in front of the word it makes stronger." },
+        { "text": "Estoy muy bien, gracias.", "translation": "I'm very well, thanks.", "note": "A polite answer needs thanks." },
+        {
+          "text": "Estoy muy bien, gracias. Y tú, ¿cómo estás?",
+          "translation": "I'm very well, thanks. And you, how are you?",
+          "note": "The form changes from estoy to estás, because now you ask about the other person."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm tired. (a woman speaking)", "wrong": "Soy cansada.", "right": "Estoy cansada.", "why": "Tired is how you feel now, so it goes with estar." },
+        { "en": "I'm well.", "wrong": "Estoy bueno.", "right": "Estoy bien.", "why": "To say how you are, use bien. Estoy bueno means something else: people say it for \"I'm good-looking\"." }
+      ],
+      "dialogue": {
+        "scene": "Laura and Javi are friends. They talk on the phone.",
+        "lines": [
+          { "who": "Laura", "text": "Hola, Javi. ¿Cómo estás?", "translation": "Hi, Javi. How are you?" },
+          { "who": "Javi", "text": "Bien, gracias. ¿Y tú?", "translation": "Fine, thanks. And you?" },
+          { "who": "Laura", "text": "Estoy contenta, pero muy cansada.", "translation": "I'm happy, but very tired." },
+          { "who": "Javi", "text": "¿Y Pablo? ¿Está bien?", "translation": "And Pablo? Is he OK?" },
+          { "who": "Laura", "text": "No, está triste. Su gato está enfermo.", "translation": "No, he's sad. His cat is ill." },
+          { "who": "Javi", "text": "¡Pobre Pablo!", "translation": "Poor Pablo!" }
+        ],
+        "check": { "q": "How is Laura?", "options": ["Happy but very tired", "Sad and tired", "Ill"], "answer": 0, "why": "She says estoy contenta, pero muy cansada. Pablo is the one who is sad, and his cat is ill." }
+      },
+      "test": [
+        {
+          "q": "You want to know how your friend feels today. ¿Cómo ___ hoy?",
+          "options": ["eres", "estás", "soy", "estoy"],
+          "answer": 1,
+          "why": "How someone feels needs estar, and estás is the form for tú. ¿Cómo eres? asks what a person is like."
+        },
+        {
+          "q": "Ana comes from Lima and feels sad today. Which sentence is right?",
+          "options": ["Ana es de Lima y hoy está triste.", "Ana está de Lima y hoy es triste.", "Ana está de Lima y hoy está triste."],
+          "answer": 0,
+          "why": "Where someone comes from takes ser: es de Lima. How she feels today takes estar: está triste."
+        }
+      ],
+      "culture": "¿Qué tal? is a short, friendly way to ask how someone is, and you hear it all over Spain. As in English, it is often just part of saying hello, so a quick bien, ¿y tú? is a normal answer."
+    },
+    {
+      "slug": "yes-and-no",
+      "title": "Yes, no and questions",
+      "goal": "Ask yes or no questions, answer them, and say what is not true.",
+      "description": "Ask and answer yes or no questions in Spanish. Put no before the verb, say no twice, and learn también, pero, y and o to join your first sentences.",
+      "intro": "\"Are you German?\" \"No, I'm not German, I'm English.\" In English a question changes the order of the words and \"not\" follows the verb. Spanish does both in a simpler way.",
+      "sentence": {
+        "text": "No, no soy alemán, soy inglés.",
+        "translation": "No, I'm not German, I'm English.",
+        "parts": [
+          { "t": "No,", "means": "no", "note": "The answer to the question." },
+          { "t": "no", "means": "not", "note": "The same word again. It goes right before the verb.", "grammar": true },
+          { "t": "soy", "means": "I am" },
+          { "t": "alemán,", "means": "German", "note": "A woman says alemana." },
+          { "t": "soy", "means": "I am" },
+          { "t": "inglés.", "means": "English" }
+        ]
+      },
+      "words": ["si", "no", "tambien", "pero", "simpatico", "y", "o", "aleman"],
+      "grammar": {
+        "title": "No goes before the verb",
+        "body": [
+          "To say that something isn't so, put no right before the verb: Soy alemán becomes No soy alemán. With me llamo it stands before me: No me llamo Max. There is no word like \"don't\" or \"isn't\".",
+          "In an answer you often need no twice. The first one is \"no\", the second one is \"not\": No, no soy alemán. After the first one comes a short stop.",
+          "A question can have exactly the same words as a statement. Only your voice goes up, and in writing you add ¿ and ?: Eres inglés. ¿Eres inglés? When the sentence names the person, the name often comes after the verb: ¿Es Ana alemana? ¿Ana es alemana? is right too.",
+          "Sí with a mark is \"yes\". You will meet si without a mark later. It means \"if\"."
+        ],
+        "pattern": "no + verb / ¿ + the same words + ?",
+        "table": {
+          "head": ["Yes", "No", "Question"],
+          "rows": [["Soy inglés.", "No soy inglés.", "¿Eres inglés?"], ["Está bien.", "No está bien.", "¿Está bien?"], ["Ana es simpática.", "Ana no es simpática.", "¿Es simpática Ana?"]]
+        },
+        "examples": [
+          { "text": "No soy profesora.", "translation": "I'm not a teacher." },
+          { "text": "¿Eres estudiante?", "translation": "Are you a student?" },
+          { "text": "Sí, y Leo también.", "translation": "Yes, and so is Leo." }
+        ],
+        "tip": "One no answers, one no changes the verb. If you hear no no, somebody means it.",
+        "check": { "q": "How do you say \"I'm not tired\"? (a man speaking)", "options": ["Estoy no cansado.", "No estoy cansado.", "No cansado estoy."], "answer": 1, "why": "No stands before the verb, not after it: no estoy." }
+      },
+      "fill": [
+        { "text": "Leo __ es español.", "translation": "Leo isn't Spanish.", "options": ["sí", "no", "o"], "answer": 1, "why": "No before the verb makes the sentence negative." },
+        {
+          "text": "Ana es simpática y Leo __.",
+          "translation": "Ana is nice, and so is Leo.",
+          "options": ["también", "pero", "o"],
+          "answer": 0,
+          "why": "También, \"also\", says that the same is true for Leo. Pero is \"but\" and o is \"or\"."
+        },
+        { "text": "¿Eres inglés __ alemán?", "translation": "Are you English or German?", "options": ["pero", "también", "o"], "answer": 2, "why": "O means \"or\". It joins two things to choose from." }
+      ],
+      "build": [
+        { "en": "No, I'm not a doctor.", "tiles": ["No,", "no", "soy", "médico."] },
+        { "en": "Is Rosa Mexican or Spanish?", "tiles": ["¿Rosa", "es", "mexicana", "o", "española?"] },
+        { "en": "I'm English, but I'm not from London.", "tiles": ["Soy", "inglés,", "pero", "no", "soy", "de", "Londres."] }
+      ],
+      "grow": [
+        { "text": "No soy alemán.", "translation": "I'm not German.", "note": "No, then the verb." },
+        { "text": "No, no soy alemán.", "translation": "No, I'm not German.", "note": "The first no answers the question." },
+        { "text": "No, no soy alemán, soy inglés.", "translation": "No, I'm not German, I'm English.", "note": "After what isn't true comes what is true. Say soy again." },
+        { "text": "No, no soy alemán, soy inglés, pero Eva sí es alemana.", "translation": "No, I'm not German, I'm English, but Eva is German.", "note": "A sí before the verb is strong: \"Eva is, yes\"." }
+      ],
+      "mistakes": [
+        { "en": "I'm not a student.", "wrong": "Soy no estudiante.", "right": "No soy estudiante.", "why": "In English \"not\" comes after \"am\". In Spanish no comes before the verb." },
+        { "en": "Leo isn't English.", "wrong": "Leo no inglés.", "right": "Leo no es inglés.", "why": "No doesn't replace the verb. It stands in front of it: no es." }
+      ],
+      "dialogue": {
+        "scene": "At a party, a guest thinks they know Sam.",
+        "lines": [
+          { "who": "Guest", "text": "¡Hola! ¿Eres Max, de Berlín?", "translation": "Hi! Are you Max from Berlin?" },
+          { "who": "Sam", "text": "No, no soy Max. Me llamo Sam.", "translation": "No, I'm not Max. My name is Sam." },
+          { "who": "Guest", "text": "¿Y eres alemán?", "translation": "And are you German?" },
+          { "who": "Sam", "text": "No, soy inglés.", "translation": "No, I'm English." },
+          { "who": "Guest", "text": "Pero eres médico, ¿no?", "translation": "But you're a doctor, right?" },
+          { "who": "Sam", "text": "Sí, soy médico. ¡Y Max también!", "translation": "Yes, I'm a doctor. And so is Max!" }
+        ],
+        "check": {
+          "q": "What is true about Sam?",
+          "options": ["Sam is German", "Sam is from Berlin", "Sam is a doctor"],
+          "answer": 2,
+          "why": "Sam says sí, soy médico. Everything else the guest asks is about Max. ¿no? at the end asks \"right?\"."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks: ¿Estás triste? You are fine. What do you say?",
+          "options": ["No, no estoy triste.", "No, estoy no triste.", "Sí, no estoy triste."],
+          "answer": 0,
+          "why": "First no as the answer, then no right before the verb."
+        },
+        {
+          "q": "How do you turn Leo es simpático into a question?",
+          "options": ["¿Hace Leo es simpático?", "¿No Leo simpático es?", "¿Leo es simpático?"],
+          "answer": 2,
+          "why": "The words can stay the same. Your voice and the two question marks do the work. Spanish needs no word like \"does\"."
+        }
+      ],
+      "culture": "The upside-down marks ¿ and ¡ belong to Spanish. They show you from the first word how to read a sentence, which helps, because the words alone often don't tell. In chats many people leave out the first mark."
+    },
+    {
+      "slug": "things-and-articles",
+      "title": "Spanish articles: el, la, un, una",
+      "goal": "Name things around you and use the right word for \"the\" and \"a\".",
+      "description": "What is el, la, un and una in Spanish? Learn how masculine and feminine nouns work while you name everyday things such as a book, a key, a pen and a chair.",
+      "intro": "In Spanish every noun, or naming word, belongs to one of two groups, called masculine and feminine. The group decides which word you use for \"the\" and \"a\". You learn how to spot it and how to ask what something is called.",
+      "sentence": {
+        "text": "Es un libro y está en la mesa.",
+        "translation": "It's a book and it's on the table.",
+        "parts": [
+          { "t": "Es", "means": "it is", "note": "No word for \"it\" is needed." },
+          { "t": "un", "means": "a", "note": "For masculine nouns.", "grammar": true },
+          { "t": "libro", "means": "book", "note": "It ends in -o and is masculine." },
+          { "t": "y", "means": "and" },
+          { "t": "está", "means": "it is", "note": "Estar, because you say where it is." },
+          { "t": "en", "means": "on" },
+          { "t": "la", "means": "the", "note": "For feminine nouns.", "grammar": true },
+          { "t": "mesa.", "means": "table", "note": "It ends in -a and is feminine." }
+        ]
+      },
+      "words": ["el-la", "el-libro", "la-mesa", "la-llave", "un-una", "que-es-esto", "el-boligrafo", "la-silla"],
+      "grammar": {
+        "title": "The and a: el, la, un, una",
+        "body": [
+          "With a masculine noun, \"the\" is el and \"a\" is un: el libro, un libro. With a feminine noun, \"the\" is la and \"a\" is una: la mesa, una mesa. A table isn't female in any way. It is only a group of words.",
+          "The last letter helps. Most nouns that end in -o are masculine and most that end in -a are feminine. There are exceptions, such as el día (day) and la mano (hand). With other endings you can't be sure: la llave is feminine, but el café is masculine.",
+          "English speakers often learn only the noun and then have to guess. Learn the little word with it: not llave, but la llave."
+        ],
+        "pattern": "el / un + masculine noun, la / una + feminine noun",
+        "table": {
+          "head": ["Group", "the", "a"],
+          "rows": [["masculine", "el libro", "un libro"], ["feminine", "la mesa", "una mesa"], ["masculine", "el bolígrafo", "un bolígrafo"], ["feminine", "la llave", "una llave"]]
+        },
+        "examples": [
+          { "text": "Es un libro.", "translation": "It's a book." },
+          { "text": "Es una mesa.", "translation": "It's a table." },
+          { "text": "El libro está en la mesa.", "translation": "The book is on the table." }
+        ],
+        "tip": "Think of the pairs el libro and la mesa: -o often goes with el, -a often goes with la.",
+        "check": {
+          "q": "Silla (chair) is feminine. How do you say \"a chair\"?",
+          "options": ["un silla", "una silla", "la silla"],
+          "answer": 1,
+          "why": "\"A\" with a feminine noun is una. La silla is also correct Spanish, but it means \"the chair\"."
+        }
+      },
+      "fill": [
+        { "text": "Es __ mesa.", "translation": "It's a table.", "options": ["un", "una", "el"], "answer": 1, "why": "Mesa is feminine, so \"a\" is una." },
+        { "text": "__ libro está en la silla.", "translation": "The book is on the chair.", "options": ["La", "Una", "El"], "answer": 2, "why": "Libro is masculine, and you mean \"the\" book: el libro." },
+        {
+          "text": "¿Qué es esto? Es __ llave.",
+          "translation": "What's this? It's a key.",
+          "options": ["una", "un", "el"],
+          "answer": 0,
+          "why": "Llave ends in -e, so the ending doesn't help. You learn it as la llave, and \"a\" is una."
+        }
+      ],
+      "build": [
+        { "en": "The pen is on the table.", "tiles": ["El", "bolígrafo", "está", "en", "la", "mesa."] },
+        { "en": "It's a chair, not a table.", "tiles": ["Es", "una", "silla,", "no", "una mesa."] },
+        { "en": "What's this? It's a key.", "tiles": ["¿Qué", "es", "esto?", "Es", "una", "llave."] }
+      ],
+      "grow": [
+        { "text": "Es un libro.", "translation": "It's a book.", "note": "Un, because libro is masculine." },
+        { "text": "Es un libro de español.", "translation": "It's a Spanish book.", "note": "De español says what kind of book. In Spanish that comes after the noun." },
+        { "text": "Es un libro de español y está en la mesa.", "translation": "It's a Spanish book and it's on the table.", "note": "What it is: es. Where it is: está." },
+        { "text": "Es un libro de español y está en la mesa, no en la silla.", "translation": "It's a Spanish book and it's on the table, not on the chair.", "note": "No also works like \"not\" before a place." }
+      ],
+      "mistakes": [
+        { "en": "It's a table.", "wrong": "Es un mesa.", "right": "Es una mesa.", "why": "Mesa is feminine, so \"a\" is una." },
+        { "en": "The day is long.", "wrong": "La día es larga.", "right": "El día es largo.", "why": "Día ends in -a, but it is masculine: el día. It is one of the exceptions to learn by heart." }
+      ],
+      "dialogue": {
+        "scene": "Nora is learning Spanish. She is at her friend Luis's home and asks about the things she sees.",
+        "lines": [
+          { "who": "Nora", "text": "¿Qué es esto?", "translation": "What's this?" },
+          { "who": "Luis", "text": "Es una llave.", "translation": "It's a key." },
+          { "who": "Nora", "text": "¿Y esto?", "translation": "And this?" },
+          { "who": "Luis", "text": "Es un bolígrafo.", "translation": "It's a pen." },
+          { "who": "Nora", "text": "Gracias. ¿Dónde está el libro de español?", "translation": "Thanks. Where is the Spanish book?" },
+          { "who": "Luis", "text": "Está en la silla.", "translation": "It's on the chair." }
+        ],
+        "check": {
+          "q": "Why does Luis say una llave and not un llave?",
+          "options": ["Because the key belongs to Nora", "Because there is only one key", "Because llave is a feminine noun"],
+          "answer": 2,
+          "why": "The noun decides. Llave ends in -e, so you can't see its group. You learn it as la llave."
+        }
+      },
+      "story": {
+        "title": "The first day",
+        "lines": [
+          { "text": "Hola, me llamo Tom y soy inglés.", "translation": "Hi, my name is Tom and I'm English." },
+          { "text": "Hoy estoy en Madrid. Estoy contento, pero muy cansado.", "translation": "Today I'm in Madrid. I'm happy, but very tired." },
+          { "text": "Rosa es la profesora. Es mexicana y es muy simpática.", "translation": "Rosa is the teacher. She's Mexican and very nice." },
+          { "text": "El libro está en la mesa y el bolígrafo también.", "translation": "The book is on the table, and so is the pen." },
+          { "text": "Pero ¿qué es esto? ¿Una llave?", "translation": "But what's this? A key?" },
+          { "text": "No, no es una llave. ¡Es chocolate!", "translation": "No, it isn't a key. It's chocolate!" },
+          { "text": "Gracias, Rosa. Estoy muy bien.", "translation": "Thank you, Rosa. I'm very well." }
+        ],
+        "check": {
+          "q": "What does Tom find on the table that surprises him?",
+          "options": ["Some chocolate", "A key", "A Spanish book"],
+          "answer": 0,
+          "why": "First he thinks it is a key. Then he says: No, no es una llave. ¡Es chocolate!"
+        }
+      },
+      "test": [
+        { "q": "You are looking for your pen. ¿Dónde está ___ bolígrafo?", "options": ["la", "una", "el"], "answer": 2, "why": "Bolígrafo is masculine, and you mean \"the\" pen, so it is el bolígrafo." },
+        { "q": "Which one means \"a day\"?", "options": ["un día", "una día", "la día"], "answer": 0, "why": "Día ends in -a, but it is one of the exceptions: it is masculine. That is also why it is buenos días." }
+      ],
+      "culture": "The words for everyday things can change from country to country. A pen is un bolígrafo in Spain, often shortened to un boli, but una pluma in Mexico and una lapicera in Argentina. Each word brings its own el or la."
+    }
+  ]
+}

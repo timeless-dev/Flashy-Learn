@@ -1,0 +1,595 @@
+{
+  "slug": "eating-and-shopping",
+  "title": "Eating and shopping",
+  "goal": "Order a meal, buy clothes and talk about prices.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "in-a-restaurant",
+      "title": "In a restaurant: starter, main, dessert",
+      "goal": "Order a whole meal in a restaurant and ask for the bill.",
+      "description": "Order a meal in Spanish from starter to dessert. Learn pedir and servir, where e becomes i, and phrases such as de primero, para mí and la cuenta, por favor.",
+      "intro": "In a café, quiero un café is enough. A meal has more steps: a starter, a main course, a dessert and the bill. You also meet a small group of verbs in which the e becomes i. The most important one is pedir, \"to order\".",
+      "sentence": {
+        "text": "De primero pido la sopa y de segundo, el pescado.",
+        "translation": "I'll have the soup as a starter and the fish as a main course.",
+        "parts": [
+          { "t": "De", "means": "as" },
+          { "t": "primero", "means": "first", "note": "Short for de primer plato, \"as the first course\"." },
+          { "t": "pido", "means": "I order", "note": "From pedir. The e has become i.", "grammar": true },
+          { "t": "la", "means": "the" },
+          { "t": "sopa", "means": "soup" },
+          { "t": "y", "means": "and" },
+          { "t": "de", "means": "as" },
+          { "t": "segundo,", "means": "second", "note": "The main course. The comma stands for pido, which isn't repeated." },
+          { "t": "el", "means": "the" },
+          { "t": "pescado.", "means": "fish" }
+        ]
+      },
+      "words": ["pedir", "el-camarero", "el-pescado", "el-postre", "servir", "el-primer-plato", "el-segundo-plato", "rico", "la-cuenta-por-favor"],
+      "grammar": {
+        "title": "Pedir: e becomes i",
+        "body": [
+          "Pedir means \"to ask for\" something and also \"to order\". In four forms the e becomes i: pido, pides, pide, piden. Nosotros and vosotros keep the e: pedimos, pedís. You know this change from vestirse and decir. Servir, \"to serve\", and repetir, \"to repeat\" or \"to have seconds\", do the same.",
+          "The \"for\" of \"ask for\" is already inside the verb: Pido la cuenta, \"I ask for the bill\".",
+          "The parts of a meal go with de: de primero (as a starter), de segundo (as a main course), de postre (for dessert). For your own order, para mí is short and natural: Para mí, el pescado.",
+          "When food tastes good, use estar with rico: La sopa está muy rica."
+        ],
+        "pattern": "de primero, de segundo, de postre + pedir + dish",
+        "table": {
+          "head": ["Who", "pedir", "servir", "repetir"],
+          "rows": [
+            ["yo", "pido", "sirvo", "repito"],
+            ["tú", "pides", "sirves", "repites"],
+            ["él, ella, usted", "pide", "sirve", "repite"],
+            ["nosotros", "pedimos", "servimos", "repetimos"],
+            ["vosotros", "pedís", "servís", "repetís"],
+            ["ellos, ustedes", "piden", "sirven", "repiten"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Qué pides de postre?", "translation": "What are you having for dessert?" },
+          { "text": "El camarero sirve el café.", "translation": "The waiter serves the coffee." },
+          { "text": "Siempre pedimos pescado.", "translation": "We always order fish." }
+        ],
+        "tip": "The change happens in the same four places as in quiero and puedo: everywhere but nosotros and vosotros.",
+        "check": {
+          "q": "How do you say \"We order the soup\"?",
+          "options": ["Pidimos la sopa.", "Pedimos la sopa.", "Pedimos por la sopa."],
+          "answer": 1,
+          "why": "Nosotros keeps the e, and pedir needs no extra word for \"for\"."
+        }
+      },
+      "fill": [
+        { "text": "Ana siempre __ pescado.", "translation": "Ana always orders fish.", "options": ["pede", "pido", "pide"], "answer": 2, "why": "Ana is \"she\", and in this form the e becomes i: pide." },
+        { "text": "De __ hay helado.", "translation": "For dessert there is ice cream.", "options": ["postre", "primero", "segundo"], "answer": 0, "why": "Dessert is el postre, so \"for dessert\" is de postre." },
+        {
+          "text": "¿Qué __ ustedes de primero?",
+          "translation": "What are you having as a starter? (a waiter to a couple)",
+          "options": ["pide", "piden", "pedimos"],
+          "answer": 1,
+          "why": "Ustedes takes the same form as \"they\": piden."
+        }
+      ],
+      "build": [
+        { "en": "For me, the fish, please.", "tiles": ["Para", "mí,", "el", "pescado,", "por favor."] },
+        { "en": "The waiter serves the dessert.", "tiles": ["El", "camarero", "sirve", "el", "postre."] },
+        { "en": "What are you having as a main course? (to a friend)", "tiles": ["¿Qué", "pides", "de", "segundo", "plato?"] }
+      ],
+      "grow": [
+        { "text": "Pido la sopa.", "translation": "I'll have the soup.", "note": "Spanish uses the simple present to order." },
+        { "text": "De primero pido la sopa.", "translation": "I'll have the soup as a starter.", "note": "De primero says which course you mean." },
+        { "text": "De primero pido la sopa y de segundo, el pescado.", "translation": "I'll have the soup as a starter and the fish as a main course.", "note": "You don't repeat pido. The comma marks the gap." },
+        {
+          "text": "De primero pido la sopa; de segundo, el pescado, y de postre, un helado.",
+          "translation": "I'll have the soup as a starter, the fish as a main course and an ice cream for dessert.",
+          "note": "Three courses, one verb."
+        }
+      ],
+      "mistakes": [
+        { "en": "I ask for the bill.", "wrong": "Pido por la cuenta.", "right": "Pido la cuenta.", "why": "Pedir already means \"to ask for\". An extra por is one word too many." },
+        { "en": "My son orders an ice cream.", "wrong": "Mi hijo pede un helado.", "right": "Mi hijo pide un helado.", "why": "In the form for he and she the e changes to i." }
+      ],
+      "dialogue": {
+        "scene": "Rosa is having lunch alone in a small restaurant in Bilbao.",
+        "lines": [
+          { "who": "Waiter", "text": "Buenos días. ¿Qué va a pedir?", "translation": "Good afternoon. What would you like to order?" },
+          { "who": "Rosa", "text": "De primero, la sopa, por favor.", "translation": "The soup as a starter, please." },
+          { "who": "Waiter", "text": "Muy bien. ¿Y de segundo?", "translation": "Very good. And as a main course?" },
+          { "who": "Rosa", "text": "¿El pescado está rico?", "translation": "Is the fish good?" },
+          { "who": "Waiter", "text": "Sí, está muy rico.", "translation": "Yes, it's very tasty." },
+          { "who": "Rosa", "text": "¿Y qué hay de postre?", "translation": "And what is there for dessert?" },
+          { "who": "Waiter", "text": "Hay helado y tarta de chocolate.", "translation": "There's ice cream and chocolate cake." },
+          { "who": "Rosa", "text": "Mmm… No quiero segundo plato. ¡Quiero dos postres!", "translation": "Mmm… I don't want a main course. I want two desserts!" }
+        ],
+        "check": {
+          "q": "What does Rosa have in the end?",
+          "options": ["The soup and the fish", "The soup and two desserts", "Only chocolate cake"],
+          "answer": 1,
+          "why": "She keeps the soup, but instead of the segundo plato she wants dos postres."
+        }
+      },
+      "test": [
+        {
+          "q": "You have finished your meal and want to pay. What do you say?",
+          "options": ["La cuenta, por favor.", "De postre, por favor.", "El primer plato, por favor."],
+          "answer": 0,
+          "why": "La cuenta is the bill. With por favor it is a complete, polite request."
+        },
+        { "q": "Complete the sentence: Mis hijos siempre ___ helado.", "options": ["pide", "pedimos", "peden", "piden"], "answer": 3, "why": "Mis hijos is \"they\", and there the e becomes i: piden." }
+      ],
+      "culture": "At lunchtime, many restaurants in Spain offer a menú del día: a starter, a main course and a dessert or coffee for a fixed price, often with bread and a drink. The list with all the dishes is usually called la carta there."
+    },
+    {
+      "slug": "how-much-food",
+      "title": "Much, little, too much",
+      "goal": "Talk about amounts and buy food at a market.",
+      "description": "Say how much food you want in Spanish: mucho, poco, demasiado, bastante, un kilo de. Learn which words change their ending, and when to use muy or mucho.",
+      "intro": "\"Too much salt\", \"not many apples\", \"enough meat\": in the kitchen and at the market you need amounts. English has \"much\" for salt and \"many\" for apples. Spanish has one word for both, but its ending follows the noun.",
+      "sentence": {
+        "text": "Compro muchas manzanas, pero poca carne.",
+        "translation": "I buy a lot of apples, but not much meat.",
+        "parts": [
+          { "t": "Compro", "means": "I buy" },
+          { "t": "muchas", "means": "many, a lot of", "note": "The ending follows manzanas: -as.", "grammar": true },
+          { "t": "manzanas,", "means": "apples" },
+          { "t": "pero", "means": "but" },
+          { "t": "poca", "means": "little, not much", "note": "The ending follows carne, which is feminine: -a.", "grammar": true },
+          { "t": "carne.", "means": "meat" }
+        ]
+      },
+      "words": ["poco", "la-manzana", "demasiado", "la-botella", "bastante", "el-kilo", "el-azucar", "la-carne", "la-sal"],
+      "grammar": {
+        "title": "Amounts follow the noun",
+        "body": [
+          "Before a noun, mucho (a lot of), poco (not much, not many) and demasiado (too much, too many) have four endings: mucho queso, mucha carne, muchos huevos, muchas manzanas. Bastante (enough, quite a lot of) only adds -s: bastante sal, bastantes huevos.",
+          "Before a word like caro, rico or grande, \"very\" is muy: La sopa está muy rica. Before a noun it is mucho: mucha sal. After a verb it is mucho as well, and it doesn't change: Ana come mucho.",
+          "Demasiado, bastante and poco can also stand before a describing word or after a verb. Then they never change: Las manzanas son demasiado pequeñas.",
+          "Exact amounts need de: un kilo de manzanas, una botella de zumo. Un poco needs it too: un poco de sal is \"a little salt\"."
+        ],
+        "pattern": "mucho, poco, demasiado + noun / amount + de + noun",
+        "table": {
+          "head": ["Noun", "a lot of", "not much, not many", "too much, too many"],
+          "rows": [
+            ["el queso", "mucho queso", "poco queso", "demasiado queso"],
+            ["la carne", "mucha carne", "poca carne", "demasiada carne"],
+            ["los huevos", "muchos huevos", "pocos huevos", "demasiados huevos"],
+            ["las manzanas", "muchas manzanas", "pocas manzanas", "demasiadas manzanas"]
+          ]
+        },
+        "examples": [
+          { "text": "Hay demasiada sal en la sopa.", "translation": "There's too much salt in the soup." },
+          { "text": "Quiero un kilo de manzanas.", "translation": "I want a kilo of apples." },
+          { "text": "El pescado está bastante rico.", "translation": "The fish is quite tasty." }
+        ],
+        "tip": "Before a thing you can buy, think of mucho. Before a word that describes, think of muy.",
+        "check": {
+          "q": "How do you say \"too many apples\"?",
+          "options": ["demasiado manzanas", "demasiadas manzanas", "demasiadas de manzanas"],
+          "answer": 1,
+          "why": "Manzanas is feminine plural, so you need -as. De comes after amounts such as un kilo or un poco, not after demasiado."
+        }
+      },
+      "fill": [
+        { "text": "La sopa tiene __ sal.", "translation": "There isn't much salt in the soup.", "options": ["poco", "pocas", "poca"], "answer": 2, "why": "Sal is feminine: la sal, poca sal." },
+        { "text": "La carne está __ rica.", "translation": "The meat is very tasty.", "options": ["muy", "mucha", "mucho"], "answer": 0, "why": "Rica describes the meat, so \"very\" is muy." },
+        { "text": "Quiero dos botellas __ zumo.", "translation": "I want two bottles of juice.", "options": ["del", "de", "a"], "answer": 1, "why": "After an amount comes de, without an article: dos botellas de zumo." }
+      ],
+      "build": [
+        { "en": "There's too much sugar in the coffee.", "tiles": ["Hay", "demasiado", "azúcar", "en", "el", "café."] },
+        { "en": "Two kilos of meat, please.", "tiles": ["Dos", "kilos", "de", "carne,", "por favor."] },
+        { "en": "We have enough eggs, but not much cheese.", "tiles": ["Tenemos", "bastantes", "huevos,", "pero", "poco", "queso."] }
+      ],
+      "grow": [
+        { "text": "Compro manzanas.", "translation": "I buy apples.", "note": "No amount yet." },
+        { "text": "Compro un kilo de manzanas.", "translation": "I buy a kilo of apples.", "note": "The amount goes in front, joined with de." },
+        { "text": "Siempre compro un kilo de manzanas.", "translation": "I always buy a kilo of apples.", "note": "Siempre says how often." },
+        {
+          "text": "Siempre compro un kilo de manzanas, pero mis hijos comen demasiado chocolate.",
+          "translation": "I always buy a kilo of apples, but my children eat too much chocolate.",
+          "note": "Demasiado, because chocolate is masculine."
+        }
+      ],
+      "mistakes": [
+        { "en": "The soup has a lot of salt.", "wrong": "La sopa tiene muy sal.", "right": "La sopa tiene mucha sal.", "why": "Sal is a noun, and before a noun you need mucho or mucha, never muy." },
+        { "en": "I have a lot of apples.", "wrong": "Tengo mucho manzanas.", "right": "Tengo muchas manzanas.", "why": "\"A lot of\" never changes in English. Mucho has to match manzanas." }
+      ],
+      "dialogue": {
+        "scene": "Luis is in a small food shop in his street.",
+        "lines": [
+          { "who": "Shopkeeper", "text": "Buenos días. ¿Qué desea?", "translation": "Good morning. What would you like?" },
+          { "who": "Luis", "text": "Hola. Quiero carne para una fiesta. Somos doce.", "translation": "Hello. I want meat for a party. There are twelve of us." },
+          { "who": "Shopkeeper", "text": "¿Tres kilos?", "translation": "Three kilos?" },
+          { "who": "Luis", "text": "No, es demasiado. Un kilo, por favor.", "translation": "No, that's too much. One kilo, please." },
+          { "who": "Shopkeeper", "text": "¿Un kilo para doce? Es muy poco.", "translation": "One kilo for twelve? That's very little." },
+          { "who": "Luis", "text": "Con un kilo hay bastante. Nueve no comen carne.", "translation": "One kilo is enough. Nine of them don't eat meat." },
+          { "who": "Shopkeeper", "text": "¿Y qué comen?", "translation": "And what do they eat?" },
+          { "who": "Luis", "text": "¡Es verdad! Cinco kilos de manzanas, por favor.", "translation": "Good point! Five kilos of apples, please." }
+        ],
+        "check": {
+          "q": "Why is one kilo of meat enough?",
+          "options": ["Meat is too expensive", "The party is very small", "Most of the guests don't eat meat"],
+          "answer": 2,
+          "why": "Luis says nueve no comen carne. So the meat is only for three people."
+        }
+      },
+      "test": [
+        {
+          "q": "Which word is right before both carne and queso?",
+          "options": ["mucha", "bastante", "poco", "demasiada"],
+          "answer": 1,
+          "why": "Bastante has only one form for masculine and feminine. The others change: mucha carne, but mucho queso."
+        },
+        {
+          "q": "How do you say \"The apples are very small\"?",
+          "options": ["Las manzanas son muy pequeñas.", "Las manzanas son muchas pequeñas.", "Las manzanas son mucho pequeñas."],
+          "answer": 0,
+          "why": "Pequeñas is a describing word, so \"very\" is muy."
+        }
+      ],
+      "culture": "At many market stalls in Spain people don't stand in a line. When you arrive, you ask ¿El último? or ¿La última?, \"Who's last?\" Somebody says yo, and you know that you come after that person."
+    },
+    {
+      "slug": "clothes-and-colours",
+      "title": "Clothes and colours",
+      "goal": "Say what you are wearing and ask for clothes in your colour and size.",
+      "description": "Learn clothes and colours in Spanish: una camiseta roja, unos pantalones azules. Find out which colours change their ending, and ask for your size in a shop.",
+      "intro": "A colour in Spanish is a describing word like any other. It stands after the noun and matches it. Red has four forms, blue has only two. You also get a verb for wearing clothes: llevar.",
+      "sentence": {
+        "text": "Llevo una camiseta roja y unos pantalones azules.",
+        "translation": "I'm wearing a red T-shirt and blue trousers.",
+        "parts": [
+          { "t": "Llevo", "means": "I'm wearing", "note": "From llevar. It is a regular verb." },
+          { "t": "una", "means": "a" },
+          { "t": "camiseta", "means": "T-shirt" },
+          { "t": "roja", "means": "red", "note": "After the noun, with -a like camiseta.", "grammar": true },
+          { "t": "y", "means": "and" },
+          { "t": "unos", "means": "some", "note": "Pantalones is usually plural, like \"trousers\"." },
+          { "t": "pantalones", "means": "trousers" },
+          { "t": "azules.", "means": "blue", "note": "Azul ends in a consonant, so it gets -es.", "grammar": true }
+        ]
+      },
+      "words": ["rojo", "la-camiseta", "los-pantalones", "azul", "negro", "blanco", "verde", "la-falda", "el-vestido", "la-talla"],
+      "grammar": {
+        "title": "Colours match the noun",
+        "body": [
+          "Colours come after the noun: un vestido rojo, \"a red dress\". Colours in -o have four forms: rojo, roja, rojos, rojas. Blanco and negro work in the same way.",
+          "Verde and azul don't change for masculine and feminine. They only get a plural: verdes, azules.",
+          "To ask, say ¿De qué color es? for one thing and ¿De qué color son? for several. Word for word it is \"Of what colour is it?\" The answer needs no de: Es verde.",
+          "Llevar is \"to wear\". Los pantalones is plural, so for one pair you say unos pantalones. In a shop you can ask for a colour with en: ¿Tiene esta falda en negro? Your size is la talla: Tengo la talla 40."
+        ],
+        "pattern": "noun + colour that matches it",
+        "table": {
+          "head": ["Noun", "rojo", "azul", "verde"],
+          "rows": [["el vestido", "rojo", "azul", "verde"], ["la falda", "roja", "azul", "verde"], ["los pantalones", "rojos", "azules", "verdes"], ["las camisetas", "rojas", "azules", "verdes"]]
+        },
+        "examples": [
+          { "text": "La falda es verde.", "translation": "The skirt is green." },
+          { "text": "¿De qué color es el vestido?", "translation": "What colour is the dress?" },
+          { "text": "Ana lleva unos pantalones negros.", "translation": "Ana is wearing black trousers." }
+        ],
+        "tip": "Look at the last letter of the colour: -o has four forms, -e and a consonant only get a plural.",
+        "check": {
+          "q": "How do you say \"a white T-shirt\"?",
+          "options": ["una camiseta blanca", "una camiseta blanco", "un camiseta blanca"],
+          "answer": 0,
+          "why": "Camiseta is feminine, so both the article and the colour follow it: una and blanca."
+        }
+      },
+      "fill": [
+        { "text": "Los pantalones son __.", "translation": "The trousers are blue.", "options": ["azul", "azules", "azuls"], "answer": 1, "why": "Azul ends in a consonant, so the plural gets -es." },
+        { "text": "La camiseta es __.", "translation": "The T-shirt is black.", "options": ["negro", "negras", "negra"], "answer": 2, "why": "One feminine noun: negra." },
+        { "text": "Leo __ una chaqueta verde.", "translation": "Leo is wearing a green jacket.", "options": ["llevo", "lleva", "llevas"], "answer": 1, "why": "Leo is \"he\", so llevar gets the ending -a." }
+      ],
+      "build": [
+        { "en": "I'm wearing a white skirt and a green T-shirt.", "tiles": ["Llevo", "una falda", "blanca", "y", "una camiseta", "verde."] },
+        { "en": "Do you have this dress in red? (to a shop assistant)", "tiles": ["¿Tiene", "este", "vestido", "en", "rojo?"] },
+        { "en": "What colour are the trousers?", "tiles": ["¿De", "qué", "color", "son", "los", "pantalones?"] }
+      ],
+      "grow": [
+        { "text": "Es un vestido.", "translation": "It's a dress.", "note": "Start with the thing." },
+        { "text": "Es un vestido azul.", "translation": "It's a blue dress.", "note": "The colour comes right after it." },
+        { "text": "Es un vestido azul muy bonito.", "translation": "It's a very pretty blue dress.", "note": "A second description follows the colour." },
+        { "text": "Es un vestido azul muy bonito, pero no es mi talla.", "translation": "It's a very pretty blue dress, but it isn't my size.", "note": "Talla is the size of clothes." }
+      ],
+      "mistakes": [
+        { "en": "It's a red skirt.", "wrong": "Es una roja falda.", "right": "Es una falda roja.", "why": "English puts the colour first. In Spanish the noun comes first." },
+        { "en": "The trousers are green.", "wrong": "Los pantalones son verde.", "right": "Los pantalones son verdes.", "why": "Verde doesn't change for masculine and feminine, but it does need the plural." }
+      ],
+      "dialogue": {
+        "scene": "Tom needs trousers for a party. He is in a clothes shop in Málaga.",
+        "lines": [
+          { "who": "Tom", "text": "Hola. ¿Tiene estos pantalones en negro?", "translation": "Hello. Do you have these trousers in black?" },
+          { "who": "Assistant", "text": "¿Qué talla tiene?", "translation": "What size are you?" },
+          { "who": "Tom", "text": "La 42.", "translation": "42." },
+          { "who": "Assistant", "text": "En negro, no. Pero hay verdes, azules y rojos.", "translation": "Not in black. But there are green, blue and red ones." },
+          { "who": "Tom", "text": "¿Rojos? ¿Quién lleva pantalones rojos?", "translation": "Red? Who wears red trousers?" },
+          { "who": "Assistant", "text": "Bueno… yo.", "translation": "Well… I do." },
+          { "who": "Tom", "text": "Ah, sí. Son muy bonitos. ¿Y hay camisetas negras?", "translation": "Ah, yes. They're very nice. And are there any black T-shirts?" }
+        ],
+        "check": { "q": "Which colour does the shop not have in Tom's size?", "options": ["Red", "Green", "Black"], "answer": 2, "why": "The assistant says En negro, no. Green, blue and red are there." }
+      },
+      "test": [
+        { "q": "Complete the sentence: Las faldas ___ son muy bonitas.", "options": ["blancas", "blanco", "blanca", "blancos"], "answer": 0, "why": "Faldas is feminine plural, so the colour ends in -as." },
+        {
+          "q": "Which colour has the same form for un vestido and una falda?",
+          "options": ["rojo", "blanco", "negro", "verde"],
+          "answer": 3,
+          "why": "Verde ends in -e, so it is the same for both: un vestido verde, una falda verde."
+        }
+      ],
+      "culture": "A T-shirt is una camiseta in Spain, but una playera in Mexico, una remera in Argentina and una polera in Chile. Sizes are different too: a British size 10 for women is usually a 38 in Spain."
+    },
+    {
+      "slug": "prices",
+      "title": "Prices and big numbers",
+      "goal": "Ask what things cost and understand numbers above a hundred.",
+      "description": "Ask for prices in Spanish with ¿Cuánto cuesta? and count beyond 100: ciento veinte, doscientos, quinientos, mil. Learn to say years and prices with cents.",
+      "intro": "You can count to a hundred. Now the numbers get bigger, for prices, years and everything else. You need only a few new words, because the pattern is regular nearly all the way.",
+      "sentence": {
+        "text": "La chaqueta cuesta ciento veinte euros.",
+        "translation": "The jacket costs a hundred and twenty euros.",
+        "parts": [
+          { "t": "La", "means": "the" },
+          { "t": "chaqueta", "means": "jacket" },
+          { "t": "cuesta", "means": "it costs", "note": "From costar. The o becomes ue.", "grammar": true },
+          { "t": "ciento", "means": "a hundred", "note": "Cien becomes ciento when a smaller number follows.", "grammar": true },
+          { "t": "veinte", "means": "twenty", "note": "No y after the hundred." },
+          { "t": "euros.", "means": "euros" }
+        ]
+      },
+      "words": ["cuanto-cuesta", "cien", "caro", "el-dinero", "barato", "mil", "cincuenta", "el-euro", "el-precio", "doscientos"],
+      "grammar": {
+        "title": "Cuesta, cien, ciento, mil",
+        "body": [
+          "For one thing, ask ¿Cuánto cuesta? For several things, the verb is plural: ¿Cuánto cuestan los pantalones? You know ¿Cuánto es? from the café. That one asks for the total.",
+          "100 is cien, both alone and before a noun: cien euros. With a smaller number after it, it becomes ciento: ciento uno, ciento veinte. There is no y after the hundred. The y only stands between tens and ones: ciento cincuenta y dos.",
+          "From 200 to 900, the hundreds match the noun: doscientos euros, doscientas fotos. Three are irregular: 500 quinientos, 700 setecientos, 900 novecientos.",
+          "1000 is just mil, and 2000 is dos mil, without -s. You say years as one big number: 2026 is dos mil veintiséis."
+        ],
+        "pattern": "thousands + hundreds + tens + y + ones",
+        "table": {
+          "head": ["Number", "Words"],
+          "rows": [
+            ["100", "cien"],
+            ["101", "ciento uno"],
+            ["150", "ciento cincuenta"],
+            ["200", "doscientos, doscientas"],
+            ["500", "quinientos, quinientas"],
+            ["700", "setecientos, setecientas"],
+            ["900", "novecientos, novecientas"],
+            ["1000", "mil"],
+            ["1995", "mil novecientos noventa y cinco"],
+            ["2026", "dos mil veintiséis"],
+            ["2,50 €", "dos euros con cincuenta"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Cuánto cuestan los pantalones?", "translation": "How much are the trousers?" },
+          { "text": "El móvil cuesta doscientos euros.", "translation": "The mobile phone costs two hundred euros." },
+          { "text": "Es un buen precio.", "translation": "It's a good price." }
+        ],
+        "tip": "Y lives between tens and ones, and nowhere else: cincuenta y dos, but ciento dos.",
+        "check": {
+          "q": "How do you say \"150 euros\"?",
+          "options": ["cien y cincuenta euros", "cien cincuenta euros", "ciento cincuenta euros"],
+          "answer": 2,
+          "why": "With a smaller number after it, cien becomes ciento, and there is no y after a hundred."
+        }
+      },
+      "fill": [
+        { "text": "¿Cuánto __ los bocadillos?", "translation": "How much are the sandwiches?", "options": ["cuestan", "cuesta", "cuestas"], "answer": 0, "why": "Several sandwiches, so the verb is plural: cuestan." },
+        {
+          "text": "El ordenador cuesta __ euros.",
+          "translation": "The computer costs a thousand euros.",
+          "options": ["uno mil", "mil", "miles"],
+          "answer": 1,
+          "why": "A thousand is just mil. It needs no word for \"a\" or \"one\"."
+        },
+        {
+          "text": "Tengo __ fotos de mi gato.",
+          "translation": "I have two hundred photos of my cat.",
+          "options": ["doscientos", "dos cien", "doscientas"],
+          "answer": 2,
+          "why": "Foto is feminine, and the hundreds from 200 on match the noun."
+        }
+      ],
+      "build": [
+        { "en": "How much does the red dress cost?", "tiles": ["¿Cuánto", "cuesta", "el", "vestido", "rojo?"] },
+        { "en": "The T-shirts are cheap, but the jacket is expensive.", "tiles": ["Las camisetas", "son", "baratas,", "pero", "la chaqueta", "es", "cara."] },
+        { "en": "The computer costs nine hundred euros.", "tiles": ["El", "ordenador", "cuesta", "novecientos", "euros."] }
+      ],
+      "grow": [
+        { "text": "Cuesta cien euros.", "translation": "It costs a hundred euros.", "note": "Exactly a hundred is cien." },
+        { "text": "Cuesta ciento cincuenta euros.", "translation": "It costs a hundred and fifty euros.", "note": "A number follows, so cien becomes ciento." },
+        { "text": "La falda cuesta ciento cincuenta euros.", "translation": "The skirt costs a hundred and fifty euros.", "note": "Now we know what costs so much." },
+        {
+          "text": "La falda cuesta ciento cincuenta euros y yo no tengo dinero.",
+          "translation": "The skirt costs a hundred and fifty euros and I have no money.",
+          "note": "Yo is there for contrast. No goes before the verb."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "It costs a hundred and twenty euros.",
+          "wrong": "Cuesta cien veinte euros.",
+          "right": "Cuesta ciento veinte euros.",
+          "why": "Cien only stands alone, before a noun or before mil. Before a smaller number it is ciento."
+        },
+        { "en": "How much are the T-shirts?", "wrong": "¿Cuánto cuesta las camisetas?", "right": "¿Cuánto cuestan las camisetas?", "why": "The T-shirts do the costing, and there are several: cuestan." }
+      ],
+      "dialogue": {
+        "scene": "Marta is at a flea market in Madrid. She likes an old clock.",
+        "lines": [
+          { "who": "Marta", "text": "¿Cuánto cuesta este reloj?", "translation": "How much is this clock?" },
+          { "who": "Seller", "text": "Cien euros. Es de mil novecientos veinte.", "translation": "A hundred euros. It's from 1920." },
+          { "who": "Marta", "text": "Es muy caro. Y son las cinco, pero en el reloj son las tres.", "translation": "It's very expensive. And it's five o'clock, but on the clock it's three." },
+          { "who": "Seller", "text": "Bueno, cincuenta euros. Es un buen precio.", "translation": "All right, fifty euros. It's a good price." },
+          { "who": "Marta", "text": "Solo tengo veinte.", "translation": "I only have twenty." },
+          { "who": "Seller", "text": "Está bien, veinte. ¡Y dos veces al día la hora está bien!", "translation": "All right, twenty. And twice a day the time is right!" }
+        ],
+        "check": { "q": "How much does Marta pay for the clock?", "options": ["100 euros", "50 euros", "20 euros"], "answer": 2, "why": "She says solo tengo veinte, and the seller answers está bien, veinte." }
+      },
+      "test": [
+        {
+          "q": "How do you say the year 2026?",
+          "options": ["dos mil veintiséis", "veinte veintiséis", "dos mil y veintiséis"],
+          "answer": 0,
+          "why": "Spanish doesn't cut years in two halves. You say one big number, and y has no place after mil."
+        },
+        {
+          "q": "A friend looks at a jacket and says: Es demasiado cara. What do they mean?",
+          "options": ["It's quite cheap", "It costs too much", "It's too big"],
+          "answer": 1,
+          "why": "Demasiado is \"too\", and caro is \"expensive\". The -a follows chaqueta."
+        }
+      ],
+      "culture": "Spain and most countries in South America write a comma before the cents: 3,50 €. Mexico uses a point, as in English. Several countries, among them Mexico, Colombia, Chile and Argentina, pay in pesos, and they write the sign $ for it. It doesn't mean US dollars."
+    },
+    {
+      "slug": "it-and-them",
+      "title": "It and them: lo, la, los, las",
+      "goal": "Say \"it\" and \"them\" in Spanish and buy what you like.",
+      "description": "Learn lo, la, los and las, the Spanish words for \"it\" and \"them\". Find out where they go in the sentence, when a person needs a, and read a short story.",
+      "intro": "\"Do you like the dress?\" \"Yes, I'll buy the dress.\" Nobody talks like that. You say \"it\". Spanish has four small words for \"it\" and \"them\", and they stand in a place where English speakers don't expect them.",
+      "sentence": {
+        "text": "Es un regalo bonito y lo compro.",
+        "translation": "It's a nice present and I'm buying it.",
+        "parts": [
+          { "t": "Es", "means": "it is", "note": "There is no word for \"it\" here. The verb is enough." },
+          { "t": "un", "means": "a" },
+          { "t": "regalo", "means": "present", "note": "Masculine: el regalo." },
+          { "t": "bonito", "means": "nice" },
+          { "t": "y", "means": "and" },
+          { "t": "lo", "means": "it", "note": "For el regalo. It stands before the verb.", "grammar": true },
+          { "t": "compro.", "means": "I buy" }
+        ]
+      },
+      "words": ["lo", "buscar", "el-regalo", "pagar", "vender", "usar", "la-tarjeta", "llevar", "me-lo-llevo"],
+      "grammar": {
+        "title": "Lo, la, los, las before the verb",
+        "body": [
+          "When everybody knows what you are talking about, replace it with lo, la, los or las. The word matches the noun: el regalo is lo, la tarjeta is la, los libros is los, las llaves is las.",
+          "It goes right before the verb: Lo compro, \"I'm buying it\". No comes before it: No lo compro. If there is a second verb in the infinitive, you can choose: Lo quiero comprar or Quiero comprarlo. Both are right.",
+          "The same words work for people: Lo veo can be \"I see him\", la veo \"I see her\". Me and te go in the same place: Te veo, \"I see you\".",
+          "If you name a person who is looked for, seen or helped, Spanish puts a before them: Busco a Ana. A thing has no a: Busco las llaves. Buscar already means \"to look for\"."
+        ],
+        "pattern": "lo, la, los, las + verb / infinitive + lo, la, los, las",
+        "table": {
+          "head": ["You mean", "Word", "Example"],
+          "rows": [
+            ["el regalo", "lo (it)", "Lo compro."],
+            ["la tarjeta", "la (it)", "La uso mucho."],
+            ["los libros", "los (them)", "Los vendo."],
+            ["las llaves", "las (them)", "No las encuentro."],
+            ["Leo", "lo (him)", "Lo busco."],
+            ["Ana", "la (her)", "La busco."]
+          ]
+        },
+        "examples": [
+          { "text": "¿La tarjeta? No la encuentro.", "translation": "The card? I can't find it." },
+          { "text": "Busco a Ana.", "translation": "I'm looking for Ana." },
+          { "text": "Tengo muchos libros y quiero venderlos.", "translation": "I have a lot of books and I want to sell them." }
+        ],
+        "tip": "The article shows you the word: la, los and las stay the same. Only el becomes lo.",
+        "check": {
+          "q": "¿Compras las flores? You want to say \"Yes, I'm buying them\".",
+          "options": ["Sí, los compro.", "Sí, compro las.", "Sí, las compro."],
+          "answer": 2,
+          "why": "Flores is feminine plural, so you need las, and it goes before the verb."
+        }
+      },
+      "fill": [
+        {
+          "text": "¿Dónde está mi móvil? No __ encuentro.",
+          "translation": "Where's my mobile? I can't find it.",
+          "options": ["lo", "la", "el"],
+          "answer": 0,
+          "why": "Móvil is masculine: el móvil becomes lo. El is only \"the\"."
+        },
+        {
+          "text": "Busco __ mi hermana.",
+          "translation": "I'm looking for my sister.",
+          "options": ["por", "a", "de"],
+          "answer": 1,
+          "why": "Your sister is a person, so a comes before her. The \"for\" is already in buscar."
+        },
+        {
+          "text": "Las camisetas son baratas. __ compro.",
+          "translation": "The T-shirts are cheap. I'll buy them.",
+          "options": ["Los", "Ellas", "Las"],
+          "answer": 2,
+          "why": "Camisetas is feminine plural: las. Ellas means \"they\" and is for the people who do something."
+        }
+      ],
+      "build": [
+        { "en": "I'm looking for a present for my mother.", "tiles": ["Busco", "un", "regalo", "para", "mi", "madre."] },
+        { "en": "The car is old. I want to sell it.", "tiles": ["El coche", "es", "viejo.", "Quiero", "venderlo."] },
+        { "en": "I can't see Pablo. Do you see him? (to a friend)", "tiles": ["No", "veo", "a Pablo.", "¿Tú", "lo", "ves?"] }
+      ],
+      "grow": [
+        { "text": "Lo compro.", "translation": "I'm buying it.", "note": "Lo stands before the verb." },
+        { "text": "No lo compro.", "translation": "I'm not buying it.", "note": "No comes before lo. Nothing else goes between lo and the verb." },
+        { "text": "El reloj es bonito, pero no lo compro.", "translation": "The watch is nice, but I'm not buying it.", "note": "Now we know what lo is: el reloj." },
+        { "text": "El reloj es bonito, pero no lo compro porque cuesta mil euros.", "translation": "The watch is nice, but I'm not buying it because it costs a thousand euros.", "note": "Porque adds the reason." }
+      ],
+      "mistakes": [
+        { "en": "I'm buying it.", "wrong": "Compro lo.", "right": "Lo compro.", "why": "In English \"it\" follows the verb. In Spanish lo goes before a verb such as compro." },
+        { "en": "I'm looking for Ana.", "wrong": "Busco Ana.", "right": "Busco a Ana.", "why": "A person you look for, see or help needs a. English has nothing like it, so it is easy to forget." }
+      ],
+      "dialogue": {
+        "scene": "Javi is in a shop. Tomorrow is his mother's birthday.",
+        "lines": [
+          { "who": "Javi", "text": "Hola. Busco un regalo para mi madre.", "translation": "Hello. I'm looking for a present for my mother." },
+          { "who": "Assistant", "text": "¿Este bolso? Es muy bonito.", "translation": "This handbag? It's very pretty." },
+          { "who": "Javi", "text": "Sí. ¿Lo tiene en azul?", "translation": "Yes. Do you have it in blue?" },
+          { "who": "Assistant", "text": "Sí, aquí está. Cuesta cincuenta euros.", "translation": "Yes, here it is. It costs fifty euros." },
+          { "who": "Javi", "text": "Muy bien, me lo llevo. ¿Puedo pagar con tarjeta?", "translation": "Great, I'll take it. Can I pay by card?" },
+          { "who": "Assistant", "text": "Sí, claro.", "translation": "Yes, of course." },
+          { "who": "Javi", "text": "¿Dónde está mi tarjeta? ¡No la encuentro!", "translation": "Where's my card? I can't find it!" },
+          { "who": "Assistant", "text": "La tiene en la mano…", "translation": "You have it in your hand…" }
+        ],
+        "check": {
+          "q": "Why does Javi say la in No la encuentro?",
+          "options": ["He means his mother", "He means the handbag", "He means his card"],
+          "answer": 2,
+          "why": "La tarjeta is feminine, so \"it\" is la. The handbag, el bolso, is lo."
+        }
+      },
+      "story": {
+        "title": "Flowers for Carmen",
+        "lines": [
+          { "text": "El sábado es el cumpleaños de Carmen y Luis busca un regalo.", "translation": "Saturday is Carmen's birthday and Luis is looking for a present." },
+          { "text": "Ve una chaqueta roja muy bonita, pero no es la talla de Carmen.", "translation": "He sees a very pretty red jacket, but it isn't Carmen's size." },
+          { "text": "Luego ve un reloj negro. Lo quiere comprar, pero cuesta mil euros.", "translation": "Then he sees a black watch. He wants to buy it, but it costs a thousand euros." },
+          { "text": "En la calle, el vecino de Carmen vende flores.", "translation": "In the street, Carmen's neighbour is selling flowers." },
+          { "text": "Son blancas y muy baratas. Luis las compra.", "translation": "They're white and very cheap. Luis buys them." },
+          { "text": "El sábado lleva las flores a casa de Carmen.", "translation": "On Saturday he takes the flowers to Carmen's house." },
+          { "text": "Carmen las ve y dice: \"¡Qué bonitas! Yo tengo las mismas flores en mi jardín.\"", "translation": "Carmen sees them and says: \"How pretty! I have the same flowers in my garden.\"" },
+          { "text": "Luego Carmen va al jardín y sus flores no están…", "translation": "Then Carmen goes to the garden and her flowers aren't there…" }
+        ],
+        "check": {
+          "q": "Where do Luis's flowers come from?",
+          "options": ["From an expensive shop", "From Carmen's own garden", "From Luis's garden"],
+          "answer": 1,
+          "why": "The neighbour sells very cheap flowers, and at the end the ones in Carmen's garden are gone."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks: ¿Quieres los pantalones? How do you say \"No, I don't want them\"?",
+          "options": ["No, no los quiero.", "No, los no quiero.", "No, no quiero los."],
+          "answer": 0,
+          "why": "First no, then los, then the verb."
+        },
+        {
+          "q": "Which sentence needs an a in the gap?",
+          "options": ["Busco ___ mis llaves.", "Veo ___ la tele.", "Uso ___ la tarjeta.", "Busco ___ mi abuelo."],
+          "answer": 3,
+          "why": "A grandfather is a person: Busco a mi abuelo. Keys, the TV and a card are things."
+        }
+      ],
+      "culture": "In Spain you will often hear le and not lo for a man: Le veo, \"I see him\". Both are accepted. In most of Latin America people say lo. For a woman la is right everywhere: La veo."
+    }
+  ]
+}

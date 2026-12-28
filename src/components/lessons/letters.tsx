@@ -43,7 +43,7 @@ export function SoundGrid({ sounds }: { sounds: string[] }) {
               say.text(s);
               if (!heard.includes(s)) setHeard([...heard, s]);
             }}
-            className={cn("font-kr h-16 w-full rounded-2xl border-2 font-black text-ink transition hover:border-ink active:scale-95", shownSound(s).length > 5 ? "text-lg" : shownSound(s).length > 3 ? "text-xl" : "text-3xl", heard.includes(s) ? "border-leaf bg-pop-emerald/25" : "border-transparent bg-card")}
+            className={cn("font-kr h-16 w-full rounded-2xl border-2 font-black text-ink transition hover:border-ink active:scale-95", shownSound(s).length > 5 ? "text-lg" : shownSound(s).length > 3 || /^\p{Script=Latin}+$/u.test(s) ? "text-xl" : "text-3xl", heard.includes(s) ? "border-leaf bg-pop-emerald/25" : "border-transparent bg-card")}
           >
             {shownSound(s)}
           </button>

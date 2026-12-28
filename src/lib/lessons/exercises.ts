@@ -4,6 +4,7 @@ import type { Card } from "../types";
 import { hasHangul, joinLetters, romanizeKorean } from "../hangul.ts";
 import { kanaSound } from "../japanese.ts";
 import { isKanaText, isPinyinText, pinyinOf, plainText, romajiOf } from "../ruby.ts";
+import { heardSpanish, spanishSound } from "../spanish.ts";
 import { sameAnswer, sample, shuffle } from "../utils.ts";
 import type { FillGap, Lesson, LessonQuestion, Letter, Mistake, SentenceBuild } from "./types";
 
@@ -82,11 +83,14 @@ export function mistakeExercise(m: Mistake, id: string): ChoiceExercise {
   return { kind: "choice", id, type: "mistake", q: m.en, options: options.map(termOption), answer: options.indexOf(m.right), why: m.why };
 }
 
-/** How a Hangul block or a piece of kana sounds. */
-const soundOf = (block: string) => (hasHangul(block) ? romanizeKorean(block) : isPinyinText(block) ? pinyinOf(block) : kanaSound(block));
+/** Of the languages in Latin letters, only Spanish has lessons with sounds. */
+const isSpanish = (block: string) => /^\p{Script=Latin}+$/u.test(block);
+
+/** How a Hangul block, a piece of kana or a Spanish word sounds. */
+const soundOf = (block: string) => (hasHangul(block) ? romanizeKorean(block) : isPinyinText(block) ? pinyinOf(block) : isSpanish(block) ? spanishSound(block) : kanaSound(block));
 
 /** Blocks that sound the same today (애 and 에, 왜 and 웨) can't be told apart by ear. Neither can お and を. */
-const heard = (block: string) => soundOf(block).replace(/wae|oe/g, "we").replace(/ae/g, "e");
+const heard = (block: string) => (isSpanish(block) ? heardSpanish(block) : soundOf(block).replace(/wae|oe/g, "we").replace(/ae/g, "e"));
 
 /** What the learner sees on a sound: pinyin for a Chinese one, the block itself for all others. */
 export const shownSound = (block: string) => (isPinyinText(block) ? pinyinOf(block) : block);

@@ -1,0 +1,608 @@
+{
+  "slug": "out-and-about",
+  "title": "Out and about",
+  "goal": "Travel, give directions and say what hurts.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "getting-around",
+      "title": "By train, by bus, on foot",
+      "goal": "Say how you travel, buy a ticket and get on and off at the right stop.",
+      "description": "Talk about transport in Spanish: en tren, en metro, but a pie. Learn to get on and off, buy a ticket, say how long it takes, and when not to say coger.",
+      "intro": "How do you get to work? English says \"by train\" but \"on foot\", and Spanish makes a similar difference. The verbs for travelling each bring their own small word: a, de or en.",
+      "sentence": {
+        "text": "Voy al trabajo en metro y vuelvo a pie.",
+        "translation": "I go to work by underground and come back on foot.",
+        "parts": [
+          { "t": "Voy", "means": "I go" },
+          { "t": "al", "means": "to the", "note": "a + el → al." },
+          { "t": "trabajo", "means": "work" },
+          { "t": "en", "means": "by", "note": "En comes before a vehicle, without an article.", "grammar": true },
+          { "t": "metro", "means": "underground" },
+          { "t": "y", "means": "and" },
+          { "t": "vuelvo", "means": "I come back", "note": "From volver." },
+          { "t": "a pie.", "means": "on foot", "note": "A fixed phrase, with a and not en.", "grammar": true }
+        ]
+      },
+      "words": ["el-tren", "el-billete", "a-pie", "llegar", "el-metro", "el-autobus", "la-bicicleta", "la-parada", "subir", "bajar"],
+      "grammar": {
+        "title": "En tren, a pie, and verbs with a or de",
+        "body": [
+          "For the way you travel, use en without an article: en tren, en autobús, en coche, en bicicleta. Going on foot is different: a pie.",
+          "\"To take\" a train is coger in Spain: Cojo el tren. In much of Latin America coger is a vulgar word, so say tomar there: Tomo el tren. Tomar is understood everywhere.",
+          "You get on with subir a and get off with bajar de: Subo al tren, bajo del autobús. You arrive with llegar a, although English says \"in\" or \"at\": Llego a Madrid a las seis.",
+          "For a route, use de … a …, or desde … hasta … to stress both ends: desde mi casa hasta la estación. Tardar says how long it takes: El tren tarda dos horas."
+        ],
+        "pattern": "en + transport, but a pie",
+        "table": {
+          "head": ["Spanish", "English", "Example"],
+          "rows": [
+            ["ir en autobús", "to go by bus", "Vamos en autobús."],
+            ["ir a pie", "to go on foot", "Siempre voy a pie."],
+            ["coger, tomar", "to take", "Tomamos el metro."],
+            ["subir a", "to get on", "Ana sube al tren."],
+            ["bajar de", "to get off", "Leo baja del tren."],
+            ["llegar a", "to arrive in, at", "Llego a casa a las seis."],
+            ["tardar", "to take (time)", "El metro tarda poco."]
+          ]
+        },
+        "examples": [
+          { "text": "¿Vas en bicicleta?", "translation": "Are you going by bike?" },
+          { "text": "El tren llega a las nueve.", "translation": "The train arrives at nine." },
+          { "text": "Tenemos que bajar en esta parada.", "translation": "We have to get off at this stop." }
+        ],
+        "tip": "If it has wheels, wings or an engine, say en. If it has only your shoes, say a pie.",
+        "check": { "q": "How do you say \"I'm going on foot\"?", "options": ["Voy en pie.", "Voy a pie.", "Voy con pies."], "answer": 1, "why": "Trains, buses and cars take en, but going on foot is the fixed phrase a pie." }
+      },
+      "fill": [
+        { "text": "¿Vas __ autobús o en metro?", "translation": "Are you going by bus or by underground?", "options": ["en", "a", "de"], "answer": 0, "why": "A bus carries you, so you need en, the same as in en metro." },
+        {
+          "text": "El avión llega __ Lima a las once.",
+          "translation": "The plane arrives in Lima at eleven.",
+          "options": ["en", "por", "a"],
+          "answer": 2,
+          "why": "English arrives \"in\" a city. In Spanish it is llegar a."
+        },
+        { "text": "Subimos __ tren en Sevilla.", "translation": "We get on the train in Seville.", "options": ["del", "al", "el"], "answer": 1, "why": "You get on with subir a, and a + el becomes al." }
+      ],
+      "build": [
+        { "en": "We're going from Madrid to Valencia by train.", "tiles": ["Vamos", "de Madrid a Valencia", "en", "tren."] },
+        { "en": "The bus takes twenty minutes.", "tiles": ["El autobús", "tarda", "veinte", "minutos."] },
+        { "en": "You have to get off at this stop. (to a friend)", "tiles": ["Tienes", "que", "bajar", "en", "esta", "parada."] }
+      ],
+      "grow": [
+        { "text": "Voy en metro.", "translation": "I go by underground.", "note": "En and no article." },
+        { "text": "Voy al trabajo en metro.", "translation": "I go to work by underground.", "note": "Where you go usually comes before how you go." },
+        { "text": "Voy al trabajo en metro y tardo diez minutos.", "translation": "I go to work by underground and it takes me ten minutes.", "note": "Tardar can be about a person too: tardo, \"it takes me\"." },
+        {
+          "text": "Normalmente voy al trabajo en metro y tardo diez minutos, pero hoy voy a pie.",
+          "translation": "I usually go to work by underground and it takes me ten minutes, but today I'm going on foot.",
+          "note": "Metro takes en, your feet take a."
+        }
+      ],
+      "mistakes": [
+        { "en": "I go to work on foot.", "wrong": "Voy al trabajo en pie.", "right": "Voy al trabajo a pie.", "why": "En pie means \"standing\". For walking somewhere it is a pie." },
+        { "en": "We arrive in Madrid at six.", "wrong": "Llegamos en Madrid a las seis.", "right": "Llegamos a Madrid a las seis.", "why": "Llegar goes with a, like ir: vamos a Madrid, llegamos a Madrid." }
+      ],
+      "dialogue": {
+        "scene": "Tom is at the ticket office of a station in Madrid.",
+        "lines": [
+          { "who": "Tom", "text": "Buenos días. Un billete para Toledo, por favor.", "translation": "Good morning. A ticket to Toledo, please." },
+          { "who": "Clerk", "text": "¿Para hoy?", "translation": "For today?" },
+          { "who": "Tom", "text": "Sí. ¿El tren es más rápido que el autobús?", "translation": "Yes. Is the train faster than the bus?" },
+          { "who": "Clerk", "text": "Sí, mucho más rápido. Tarda media hora.", "translation": "Yes, much faster. It takes half an hour." },
+          { "who": "Tom", "text": "Muy bien. ¿Y a qué hora sale?", "translation": "Great. And what time does it leave?" },
+          { "who": "Clerk", "text": "A las diez y cuarto.", "translation": "At quarter past ten." },
+          { "who": "Tom", "text": "¿Y qué hora es?", "translation": "And what time is it?" },
+          { "who": "Clerk", "text": "Las diez y cuarto…", "translation": "Quarter past ten…" }
+        ],
+        "check": {
+          "q": "What is Tom's problem?",
+          "options": ["The bus is faster", "The ticket is for tomorrow", "The train is leaving now"],
+          "answer": 2,
+          "why": "The train leaves at a quarter past ten, and that is exactly what time it is."
+        }
+      },
+      "test": [
+        {
+          "q": "You are on the bus and your stop is next. What do you have to do?",
+          "options": ["bajar del autobús", "subir al autobús", "esperar el autobús"],
+          "answer": 0,
+          "why": "Bajar de is \"to get off\". Subir a is \"to get on\"."
+        },
+        {
+          "q": "You are in Mexico and say that you take the bus. Which sentence is the safest?",
+          "options": ["Cojo el autobús.", "Bajo el autobús.", "Tomo el autobús."],
+          "answer": 2,
+          "why": "People in Mexico avoid coger. Tomar works in every country."
+        }
+      ],
+      "culture": "The bus has many names. In Spain it is el autobús, in Mexico often el camión, in Argentina el colectivo, and in Cuba and on the Canary Islands la guagua. A ticket is un billete in Spain and un boleto in much of Latin America."
+    },
+    {
+      "slug": "give-directions",
+      "title": "Give directions: gira, sigue, cruza",
+      "goal": "Ask the way when you are lost, and tell a friend how to get somewhere.",
+      "description": "Give directions in Spanish: gira a la derecha, sigue recto, cruza la calle. Learn the friendly command, which looks just like the form for he and she.",
+      "intro": "\"Turn right, go straight on, cross the street.\" To tell someone what to do, you need a new form. The good news: for a friend, you already know it. You have even used it in oye, mira and perdona.",
+      "sentence": {
+        "text": "Sigue recto y gira a la izquierda.",
+        "translation": "Go straight on and turn left.",
+        "parts": [
+          { "t": "Sigue", "means": "continue", "note": "From seguir. The e becomes i.", "grammar": true },
+          { "t": "recto", "means": "straight" },
+          { "t": "y", "means": "and" },
+          { "t": "gira", "means": "turn", "note": "From girar. The same form as \"he turns\".", "grammar": true },
+          { "t": "a", "means": "to" },
+          { "t": "la", "means": "the" },
+          { "t": "izquierda.", "means": "left", "note": "It means the left side, so it has la." }
+        ]
+      },
+      "words": ["girar", "la-derecha", "cruzar", "el-semaforo", "la-izquierda", "seguir", "recto", "la-esquina", "me-he-perdido"],
+      "grammar": {
+        "title": "The friendly command",
+        "body": [
+          "To tell one person you call tú what to do, use the form for he and she: habla, \"he speaks\", is also ¡Habla!, \"Speak!\" Come, lee and escribe work in the same way. Your voice and the situation make clear what you mean.",
+          "Verbs that change a vowel do it here too: seguir, sigue; cerrar, cierra; volver, vuelve. A few very common verbs have a short form of their own. You will meet them later.",
+          "For directions, say a la derecha (right), a la izquierda (left) and recto (straight on). You can count the streets: la primera calle a la derecha, la segunda calle a la izquierda.",
+          "This form is for one friend or a person of your age. Later you learn the polite form for usted. In Argentina and some other countries, people say vos and not tú, and there you will hear girá with the last part loud."
+        ],
+        "pattern": "él / ella form = command for tú",
+        "table": {
+          "head": ["Verb", "He or she …", "Command to a friend"],
+          "rows": [["girar", "gira", "¡Gira!"], ["cruzar", "cruza", "¡Cruza!"], ["seguir", "sigue", "¡Sigue!"], ["leer", "lee", "¡Lee!"], ["escribir", "escribe", "¡Escribe!"], ["volver", "vuelve", "¡Vuelve!"]]
+        },
+        "examples": [
+          { "text": "Gira a la derecha.", "translation": "Turn right." },
+          { "text": "Cruza la calle en el semáforo.", "translation": "Cross the street at the traffic lights." },
+          { "text": "Escribe tu nombre aquí.", "translation": "Write your name here." }
+        ],
+        "tip": "Take the tú form and drop the -s: giras, gira. Sigues, sigue.",
+        "check": {
+          "q": "How do you tell a friend \"Turn right\"?",
+          "options": ["Giro a la derecha.", "Gira a la derecha.", "Gira al derecha."],
+          "answer": 1,
+          "why": "Gira is the command, and right is a la derecha. Giro would be \"I turn\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ la calle en el semáforo.",
+          "translation": "Cross the street at the traffic lights. (to a friend)",
+          "options": ["Cruzo", "Cruzan", "Cruza"],
+          "answer": 2,
+          "why": "The command for a friend is the form for he and she: cruza."
+        },
+        { "text": "Gira __ la izquierda en la esquina.", "translation": "Turn left at the corner.", "options": ["a", "de", "en"], "answer": 0, "why": "Left and right go with a: a la izquierda, a la derecha." },
+        {
+          "text": "__ recto hasta el banco.",
+          "translation": "Go straight on as far as the bank. (to a friend)",
+          "options": ["Sigo", "Sigue", "Segue"],
+          "answer": 1,
+          "why": "The e of seguir becomes i, in the command too: sigue. Sigo is the form for \"I\"."
+        }
+      ],
+      "build": [
+        { "en": "Go straight on as far as the traffic lights. (to a friend)", "tiles": ["Sigue", "recto", "hasta", "el", "semáforo."] },
+        { "en": "Cross the street and turn right. (to a friend)", "tiles": ["Cruza", "la calle", "y", "gira", "a la", "derecha."] },
+        { "en": "Excuse me, I'm lost. Where is the station?", "tiles": ["Perdona,", "me he perdido.", "¿Dónde", "está", "la", "estación?"] }
+      ],
+      "grow": [
+        { "text": "Gira a la derecha.", "translation": "Turn right.", "note": "The command comes first." },
+        { "text": "Gira a la derecha en la esquina.", "translation": "Turn right at the corner.", "note": "En says where to do it." },
+        { "text": "Gira a la derecha en la esquina y sigue recto.", "translation": "Turn right at the corner and go straight on.", "note": "Two commands joined with y." },
+        {
+          "text": "Cruza la calle, gira a la derecha en la esquina y sigue recto.",
+          "translation": "Cross the street, turn right at the corner and go straight on.",
+          "note": "In a list, y comes only before the last command."
+        }
+      ],
+      "mistakes": [
+        { "en": "Turn right.", "wrong": "Gira derecha.", "right": "Gira a la derecha.", "why": "\"Right\" is one word in English. In Spanish the direction needs a la." },
+        { "en": "Go straight on.", "wrong": "Segue recto.", "right": "Sigue recto.", "why": "Seguir changes its e to i, like pedir: sigue." }
+      ],
+      "dialogue": {
+        "scene": "Nora is looking for the museum. She asks a man of her age.",
+        "lines": [
+          { "who": "Nora", "text": "Perdona, me he perdido. ¿Dónde está el museo?", "translation": "Excuse me, I'm lost. Where is the museum?" },
+          { "who": "Man", "text": "Está cerca. Sigue recto hasta el semáforo.", "translation": "It's near here. Go straight on as far as the traffic lights." },
+          { "who": "Nora", "text": "Muy bien. ¿Y luego?", "translation": "OK. And then?" },
+          { "who": "Man", "text": "Cruza la calle y gira a la izquierda. El museo está en la esquina.", "translation": "Cross the street and turn left. The museum is on the corner." },
+          { "who": "Nora", "text": "¡Muchas gracias!", "translation": "Thank you very much!" },
+          { "who": "Man", "text": "De nada. Pero… hoy es lunes, ¿no?", "translation": "You're welcome. But… today is Monday, isn't it?" },
+          { "who": "Nora", "text": "Sí. ¿Por qué?", "translation": "Yes. Why?" },
+          { "who": "Man", "text": "Los lunes está cerrado.", "translation": "It's closed on Mondays." }
+        ],
+        "check": {
+          "q": "What does Nora have to do after the traffic lights?",
+          "options": ["Cross the street and turn left", "Cross the street and turn right", "Go straight on to the bank"],
+          "answer": 0,
+          "why": "The man says: Cruza la calle y gira a la izquierda."
+        }
+      },
+      "test": [
+        { "q": "Someone tells you: Sigue recto. Where do you go?", "options": ["To the right", "To the left", "Straight on", "Back"], "answer": 2, "why": "Recto is \"straight\". Right is a la derecha." },
+        {
+          "q": "How do you tell a friend \"Read this book\"?",
+          "options": ["Leo este libro.", "Lee este libro.", "Leen este libro."],
+          "answer": 1,
+          "why": "The command is the form for he and she: lee. Leo is \"I read\"."
+        }
+      ],
+      "culture": "In Latin America, \"straight on\" is usually derecho. Listen to the end of the word: derecho is straight on, a la derecha is to the right. When you count blocks on the way, a block is una manzana in Spain, the same word as \"apple\", and una cuadra in most of Latin America."
+    },
+    {
+      "slug": "hungry-and-cold",
+      "title": "Hungry, thirsty, cold, afraid",
+      "goal": "Say that you are hungry, cold, sleepy, right or in a hurry.",
+      "description": "In Spanish you don't say you are hungry, you have hunger: tengo hambre. Learn ten phrases with tener and the difference between tengo, hace and está frío.",
+      "intro": "You already \"have\" your age in Spanish: tengo treinta años. The same goes for hunger, thirst, cold, fear and even being right. Learn the one idea, and you get a whole family of phrases.",
+      "sentence": {
+        "text": "Tengo mucha hambre, pero no tengo sed.",
+        "translation": "I'm very hungry, but I'm not thirsty.",
+        "parts": [
+          { "t": "Tengo", "means": "I have", "note": "Where English is hungry, Spanish \"has\" hunger.", "grammar": true },
+          { "t": "mucha", "means": "much", "note": "Not muy, because hambre is a noun.", "grammar": true },
+          { "t": "hambre,", "means": "hunger", "note": "Feminine, although you say el hambre." },
+          { "t": "pero", "means": "but" },
+          { "t": "no", "means": "not" },
+          { "t": "tengo", "means": "I have", "note": "Say it again for the second thing.", "grammar": true },
+          { "t": "sed.", "means": "thirst" }
+        ]
+      },
+      "words": ["el-hambre", "el-miedo", "la-sed", "tener-prisa", "el-calor", "tener-suenyo", "tener-razon", "tener-cuidado", "la-suerte"],
+      "grammar": {
+        "title": "Tener + hunger, thirst, cold …",
+        "body": [
+          "Where English says \"I am\", Spanish often says \"I have\": tengo hambre, tengo sed, tengo miedo. The words after tener are nouns, so they don't change for a man or a woman.",
+          "For \"very\", use mucho or mucha, not muy: tengo mucho sueño, tengo mucha prisa. Hambre, sed, prisa, razón and suerte are feminine. Hambre has el in front only because Spanish avoids la right before a loud a: el hambre, el agua, but mucha hambre.",
+          "Cold comes in three ways. A person has it: Tengo frío. The weather makes it: Hace frío. A thing is in that state: La sopa está fría.",
+          "What you are afraid of can follow with a or de: Tengo miedo a los perros."
+        ],
+        "pattern": "tener + (mucho, mucha) + noun",
+        "table": {
+          "head": ["Spanish", "Word for word", "English"],
+          "rows": [
+            ["tengo hambre", "I have hunger", "I'm hungry"],
+            ["tengo sed", "I have thirst", "I'm thirsty"],
+            ["tengo frío", "I have cold", "I'm cold"],
+            ["tengo calor", "I have heat", "I'm hot"],
+            ["tengo sueño", "I have sleep", "I'm sleepy"],
+            ["tengo miedo", "I have fear", "I'm afraid"],
+            ["tengo prisa", "I have hurry", "I'm in a hurry"],
+            ["tengo razón", "I have reason", "I'm right"],
+            ["tengo suerte", "I have luck", "I'm lucky"],
+            ["tengo cuidado", "I have care", "I'm careful"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Tienes frío?", "translation": "Are you cold?" },
+          { "text": "Mi hija tiene miedo a los perros.", "translation": "My daughter is afraid of dogs." },
+          { "text": "Tienes razón, hace calor.", "translation": "You're right, it's hot." }
+        ],
+        "tip": "Who or what is cold? A person tiene frío, the weather hace frío, the soup está fría.",
+        "check": { "q": "How do you say \"I'm very hungry\"?", "options": ["Estoy muy hambre.", "Tengo muy hambre.", "Tengo mucha hambre."], "answer": 2, "why": "You have hunger, and you have much of it: tengo mucha hambre." }
+      },
+      "fill": [
+        { "text": "Tengo __ sueño. Son las dos.", "translation": "I'm very sleepy. It's two o'clock.", "options": ["mucho", "muy", "mucha"], "answer": 0, "why": "Sueño is a masculine noun, so \"very\" is mucho." },
+        { "text": "La sopa __ fría.", "translation": "The soup is cold.", "options": ["hace", "está", "tiene"], "answer": 1, "why": "Soup is a thing, and cold is the state it is in: está fría." },
+        { "text": "No puedo hablar, Ana. __ prisa.", "translation": "I can't talk, Ana. I'm in a hurry.", "options": ["Soy", "Estoy", "Tengo"], "answer": 2, "why": "Being in a hurry is something you have: tengo prisa." }
+      ],
+      "build": [
+        { "en": "The children are thirsty and sleepy.", "tiles": ["Los niños", "tienen", "sed", "y", "sueño."] },
+        {
+          "en": "You're right, it's very cold here. (to a friend)",
+          "tiles": ["Tienes", "razón,", "aquí", "hace", "mucho", "frío."],
+          "also": [["Tienes", "razón,", "hace", "aquí", "mucho", "frío."]]
+        },
+        { "en": "We have to be careful.", "tiles": ["Tenemos", "que", "tener", "cuidado."] }
+      ],
+      "grow": [
+        { "text": "Tengo hambre.", "translation": "I'm hungry.", "note": "Tener and the noun, without an article." },
+        { "text": "Tengo mucha hambre.", "translation": "I'm very hungry.", "note": "Mucha, because hambre is feminine." },
+        { "text": "Tengo mucha hambre y un poco de frío.", "translation": "I'm very hungry and a bit cold.", "note": "\"A bit\" before a noun is un poco de." },
+        { "text": "Tengo mucha hambre y un poco de frío, pero no tengo miedo.", "translation": "I'm very hungry and a bit cold, but I'm not afraid.", "note": "After pero, say tengo again." }
+      ],
+      "mistakes": [
+        { "en": "I'm hungry.", "wrong": "Estoy hambre.", "right": "Tengo hambre.", "why": "English is hungry, Spanish has hunger. You need tener." },
+        { "en": "I'm hot. (it's a summer day)", "wrong": "Estoy caliente.", "right": "Tengo calor.", "why": "Caliente is for hot things such as soup. Don't say it about yourself, because it can sound vulgar." }
+      ],
+      "dialogue": {
+        "scene": "Luis and Rosa are resting high up on a mountain.",
+        "lines": [
+          { "who": "Luis", "text": "¿Tienes hambre?", "translation": "Are you hungry?" },
+          { "who": "Rosa", "text": "No, pero tengo mucha sed. ¿Y tú?", "translation": "No, but I'm very thirsty. And you?" },
+          { "who": "Luis", "text": "Yo tengo un poco de miedo.", "translation": "I'm a bit afraid." },
+          { "who": "Rosa", "text": "¿Miedo? ¿Por qué? ¿Porque la montaña es muy alta?", "translation": "Afraid? Why? Because the mountain is so high?" },
+          { "who": "Luis", "text": "No. Porque hay un animal muy grande detrás de ti.", "translation": "No. Because there's a very big animal behind you." },
+          { "who": "Rosa", "text": "Luis… ¡es una vaca!", "translation": "Luis… it's a cow!" },
+          { "who": "Luis", "text": "Sí. Y tiene hambre: ¡está mirando tu bocadillo!", "translation": "Yes. And it's hungry: it's looking at your sandwich!" }
+        ],
+        "check": { "q": "What is Luis afraid of?", "options": ["The high mountain", "The cow", "The cold wind"], "answer": 1, "why": "Rosa thinks of the mountain, but Luis means the big animal behind her: una vaca." }
+      },
+      "test": [
+        {
+          "q": "Your friend says that today is Tuesday, and it is. What do you say?",
+          "options": ["Tienes suerte.", "Tienes razón.", "Tienes prisa."],
+          "answer": 1,
+          "why": "Tener razón is \"to be right\". Tienes suerte would be \"You're lucky\"."
+        },
+        {
+          "q": "Which sentence is about the weather?",
+          "options": ["Hace frío.", "Tengo frío.", "El té está frío.", "Tenemos frío."],
+          "answer": 0,
+          "why": "The weather \"makes\" cold: hace frío. The others are about people and a cup of tea."
+        }
+      ],
+      "culture": "Some of these nouns work alone. ¡Suerte! is \"Good luck!\" and ¡Cuidado! is \"Watch out!\" When people are eating, Spaniards say ¡Que aproveche!, often even to strangers. In Latin America you will hear ¡Buen provecho!"
+    },
+    {
+      "slug": "it-hurts",
+      "title": "It hurts: me duele",
+      "goal": "Say what hurts and tell a doctor what is wrong.",
+      "description": "Tell a doctor what hurts in Spanish: me duele la cabeza, me duelen los pies. Learn the parts of the body and why you don't need the word for \"my\".",
+      "intro": "You hope you will never need this lesson on holiday, but it is good to have it. The verb doler, \"to hurt\", works like gustar. If you can say me gusta, you can also say me duele.",
+      "sentence": {
+        "text": "Me duele la cabeza y tengo fiebre.",
+        "translation": "I have a headache and a temperature.",
+        "parts": [
+          { "t": "Me", "means": "to me", "note": "The person who feels the pain, as in me gusta.", "grammar": true },
+          { "t": "duele", "means": "it hurts", "note": "From doler. The o becomes ue.", "grammar": true },
+          { "t": "la", "means": "the", "note": "Not \"my\". The me already says whose head it is.", "grammar": true },
+          { "t": "cabeza", "means": "head" },
+          { "t": "y", "means": "and" },
+          { "t": "tengo", "means": "I have" },
+          { "t": "fiebre.", "means": "fever, a temperature" }
+        ]
+      },
+      "words": ["doler", "la-cabeza", "la-fiebre", "el-pie", "la-espalda", "el-estomago", "la-garganta", "la-pierna", "el-brazo", "la-mano"],
+      "grammar": {
+        "title": "Me duele, me duelen",
+        "body": [
+          "The part of the body does the hurting: Me duele la espalda is \"The back hurts to me\". One thing hurts: duele. Several things hurt: duelen, as in Me duelen los pies.",
+          "The person is me, te, le, nos, os or les, the same words as with gustar. With a name you need a: A Leo le duele la garganta.",
+          "Spanish normally says \"the head\", not \"my head\", because me already shows whose it is. You know this from me lavo los dientes.",
+          "To ask what is wrong, say ¿Qué te pasa? to a friend. A doctor may say ¿Qué le pasa? One word to watch: la mano is feminine, although it ends in -o."
+        ],
+        "pattern": "me, te, le, nos, os, les + duele(n) + el, la, los, las",
+        "table": {
+          "head": ["Who", "One thing", "Several things"],
+          "rows": [
+            ["yo", "me duele el brazo", "me duelen los brazos"],
+            ["tú", "te duele la pierna", "te duelen las piernas"],
+            ["él, ella, usted", "le duele la mano", "le duelen las manos"],
+            ["nosotros", "nos duele la cabeza", "nos duelen los pies"],
+            ["vosotros", "os duele la espalda", "os duelen los ojos"],
+            ["ellos, ustedes", "les duele el estómago", "les duelen las piernas"]
+          ]
+        },
+        "examples": [
+          { "text": "Me duele la espalda.", "translation": "My back hurts." },
+          { "text": "¿Te duelen los pies?", "translation": "Do your feet hurt?" },
+          { "text": "A Eva le duele la garganta.", "translation": "Eva has a sore throat." }
+        ],
+        "tip": "Count the parts that hurt. One: duele. Two or more: duelen.",
+        "check": { "q": "How do you say \"My legs hurt\"?", "options": ["Me duele las piernas.", "Me duelen las piernas.", "Me duelo las piernas."], "answer": 1, "why": "The legs do the hurting, and there are two: duelen." }
+      },
+      "fill": [
+        { "text": "Me duele __ mano.", "translation": "My hand hurts.", "options": ["el", "los", "la"], "answer": 2, "why": "Mano ends in -o, but it is feminine: la mano." },
+        {
+          "text": "A Pablo le __ los ojos.",
+          "translation": "Pablo's eyes hurt.",
+          "options": ["duelen", "duele", "duelo"],
+          "answer": 0,
+          "why": "Two eyes hurt, so the verb is plural. It doesn't matter that Pablo is one person."
+        },
+        {
+          "text": "¿Qué te __, Eva? ¿Estás enferma?",
+          "translation": "What's the matter, Eva? Are you ill?",
+          "options": ["pasas", "pasa", "paso"],
+          "answer": 1,
+          "why": "¿Qué te pasa? is \"What is happening to you?\" The verb goes with qué, not with tú."
+        }
+      ],
+      "build": [
+        { "en": "My stomach hurts a lot.", "tiles": ["Me", "duele", "mucho", "el", "estómago."] },
+        { "en": "Do your feet hurt? (to a friend)", "tiles": ["¿Te", "duelen", "los", "pies?"] },
+        { "en": "I have a temperature and my throat hurts.", "tiles": ["Tengo", "fiebre", "y", "me", "duele", "la garganta."] }
+      ],
+      "grow": [
+        { "text": "Me duele la cabeza.", "translation": "I have a headache.", "note": "Me, the verb, and then what hurts." },
+        { "text": "Me duele mucho la cabeza.", "translation": "I have a bad headache.", "note": "Mucho comes right after the verb." },
+        { "text": "Hoy me duele mucho la cabeza.", "translation": "I have a bad headache today.", "note": "Nothing goes between me and duele, so hoy stands before both." },
+        { "text": "Hoy me duele mucho la cabeza y también me duelen las piernas.", "translation": "I have a bad headache today and my legs hurt too.", "note": "One head: duele. Two legs: duelen." }
+      ],
+      "mistakes": [
+        { "en": "My arms hurt.", "wrong": "Me duele los brazos.", "right": "Me duelen los brazos.", "why": "The verb follows what hurts. Two arms need duelen." },
+        { "en": "My hand hurts.", "wrong": "Me duele el mano.", "right": "Me duele la mano.", "why": "La mano is one of the few feminine nouns in -o." }
+      ],
+      "dialogue": {
+        "scene": "Señor Ruiz is at the doctor's. With one finger he touches every place that hurts.",
+        "lines": [
+          { "who": "Doctor", "text": "Buenos días, señor Ruiz. ¿Qué le pasa?", "translation": "Good morning, Mr Ruiz. What's the matter?" },
+          { "who": "Señor Ruiz", "text": "Me duele la cabeza, aquí. ¡Ay!", "translation": "My head hurts, here. Ouch!" },
+          { "who": "Doctor", "text": "¿Y le duele la garganta?", "translation": "And does your throat hurt?" },
+          { "who": "Señor Ruiz", "text": "Sí, aquí. ¡Ay! Y el estómago, y la pierna. ¡Ay!", "translation": "Yes, here. Ouch! And my stomach, and my leg. Ouch!" },
+          { "who": "Doctor", "text": "¿Tiene fiebre?", "translation": "Do you have a temperature?" },
+          { "who": "Señor Ruiz", "text": "No, pero me duele todo.", "translation": "No, but everything hurts." },
+          { "who": "Doctor", "text": "No, señor Ruiz. ¡Solo le duele la mano!", "translation": "No, Mr Ruiz. It's only your hand that hurts!" }
+        ],
+        "check": {
+          "q": "Why does it hurt everywhere he touches?",
+          "options": ["He has a high temperature", "His head is the problem", "He touches everything with the hand that hurts"],
+          "answer": 2,
+          "why": "Nothing is wrong with his head or his leg. It is his hand that hurts each time: Solo le duele la mano."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend looks very pale. How do you ask what's wrong?",
+          "options": ["¿Qué te pasa?", "¿Qué haces?", "¿Cómo eres?"],
+          "answer": 0,
+          "why": "¿Qué te pasa? is \"What's the matter?\" ¿Cómo eres? asks what someone is like."
+        },
+        {
+          "q": "Complete the sentence: A mis abuelos ___ duele la espalda.",
+          "options": ["le", "se", "nos", "les"],
+          "answer": 3,
+          "why": "Mis abuelos are two people, so you need les. Duele stays singular, because la espalda is one thing."
+        }
+      ],
+      "culture": "Be careful with Estoy constipado. In Spain it means \"I have a cold\". It has nothing to do with being constipated. In an emergency in Spain, you call 112, and the call is free."
+    },
+    {
+      "slug": "to-him-to-her",
+      "title": "To him, to her: le and les",
+      "goal": "Say who you give, show, send or tell something to.",
+      "description": "Learn le and les, the Spanish words for \"to him\", \"to her\" and \"to them\". See why you say le doy un libro a Ana, how le differs from lo, and read a story.",
+      "intro": "\"I give Ana the book\": two things happen here. There is a book, and there is a person who gets it. For the book you know lo and la. For the person, Spanish has me, te, le, nos, os and les. You have used them all with gustar and doler.",
+      "sentence": {
+        "text": "Le doy un regalo a Ana.",
+        "translation": "I'm giving Ana a present.",
+        "parts": [
+          { "t": "Le", "means": "to her", "note": "It already points to Ana. It stands before the verb.", "grammar": true },
+          { "t": "doy", "means": "I give", "note": "From dar. The form for \"I\" is like voy." },
+          { "t": "un", "means": "a" },
+          { "t": "regalo", "means": "present" },
+          { "t": "a", "means": "to", "note": "It introduces the person who gets the present.", "grammar": true },
+          { "t": "Ana.", "means": "Ana" }
+        ]
+      },
+      "words": ["le", "dar", "preguntar", "ensenyar", "enviar", "contestar", "explicar", "contar"],
+      "grammar": {
+        "title": "Le and les: who gets it",
+        "body": [
+          "Verbs such as dar, enviar, enseñar and explicar have a person who gets something. This person is me, te, le, nos, os or les, and the word stands before the verb: Eva me envía una foto. Le is \"to him\", \"to her\" and \"to you\" for usted.",
+          "If you name the person, Spanish normally says both: Le doy un regalo a Ana. To English ears that is double, \"I give her a present to Ana\", but it is what people say. If everybody knows who you mean, le is enough.",
+          "Le or lo? Lo and la are for the thing you give, or the person you see: Lo compro, la veo. Le is for the person who gets something, hears something or is asked: Le escribo, le pregunto. In Spain you will also hear le for a man you see: Le veo.",
+          "With an infinitive there are two places again: Le voy a contar una cosa or Voy a contarle una cosa. Contar changes its o to ue: cuento."
+        ],
+        "pattern": "le / les + verb + thing + a + person",
+        "table": {
+          "head": ["Who", "dar", "Who gets it", "Example"],
+          "rows": [
+            ["yo", "doy", "me", "¿Me das la sal?"],
+            ["tú", "das", "te", "Te doy mi número."],
+            ["él, ella, usted", "da", "le", "Le doy las llaves a Leo."],
+            ["nosotros", "damos", "nos", "Eva nos da un libro."],
+            ["vosotros", "dais", "os", "Os doy las fotos."],
+            ["ellos, ustedes", "dan", "les", "Les damos agua a los perros."]
+          ]
+        },
+        "examples": [
+          { "text": "Le escribo a mi madre.", "translation": "I'm writing to my mother." },
+          { "text": "¿Me enseñas las fotos?", "translation": "Will you show me the photos?" },
+          { "text": "La profesora nos explica la pregunta.", "translation": "The teacher explains the question to us." }
+        ],
+        "tip": "Ask \"to whom?\" If you can answer the question, you need le or les.",
+        "check": {
+          "q": "How do you say \"I'm sending Leo a photo\"?",
+          "options": ["Lo envío una foto a Leo.", "Le envío una foto a Leo.", "Envío le una foto a Leo."],
+          "answer": 1,
+          "why": "Leo gets the photo, so he is le, and le stands before the verb."
+        }
+      },
+      "fill": [
+        {
+          "text": "El profesor __ explica la pregunta.",
+          "translation": "The teacher explains the question to us.",
+          "options": ["os", "nosotros", "nos"],
+          "answer": 2,
+          "why": "\"To us\" before the verb is nos. Nosotros is \"we\"."
+        },
+        {
+          "text": "Voy a __ un regalo a mi hermano.",
+          "translation": "I'm going to give my brother a present.",
+          "options": ["darlo", "darle", "darla"],
+          "answer": 1,
+          "why": "Your brother gets the present, so you need le. It can hang on to the infinitive: darle."
+        },
+        {
+          "text": "¿Ves este coche? __ quiero comprar.",
+          "translation": "Do you see this car? I want to buy it.",
+          "options": ["Lo", "Le", "Les"],
+          "answer": 0,
+          "why": "The car doesn't get anything. It is the thing you buy, so it is lo."
+        }
+      ],
+      "build": [
+        { "en": "I'm giving Ana the book.", "tiles": ["Le", "doy", "el", "libro", "a", "Ana."] },
+        { "en": "Can you show me the photos? (to a friend)", "tiles": ["¿Me", "puedes", "enseñar", "las", "fotos?"] },
+        { "en": "We ask the waiter the price.", "tiles": ["Le", "preguntamos", "el", "precio", "al", "camarero."] }
+      ],
+      "grow": [
+        { "text": "Le escribo.", "translation": "I write to her.", "note": "This works when everybody knows who le is." },
+        { "text": "Le escribo a mi abuela.", "translation": "I write to my grandmother.", "note": "Now we know who it is, and le stays." },
+        { "text": "Le escribo a mi abuela todas las semanas.", "translation": "I write to my grandmother every week.", "note": "How often comes at the end." },
+        {
+          "text": "Le escribo a mi abuela todas las semanas y siempre me contesta.",
+          "translation": "I write to my grandmother every week and she always answers me.",
+          "note": "Contestar goes the other way: she answers me."
+        },
+        {
+          "text": "Le escribo a mi abuela todas las semanas y siempre me contesta con una foto de su gato.",
+          "translation": "I write to my grandmother every week and she always answers me with a photo of her cat.",
+          "note": "Con and a noun give the last detail."
+        }
+      ],
+      "mistakes": [
+        { "en": "Ana sends me photos.", "wrong": "Ana envía me fotos.", "right": "Ana me envía fotos.", "why": "In English \"me\" follows the verb. In Spanish it goes before it." },
+        { "en": "I give him the book.", "wrong": "Lo doy el libro.", "right": "Le doy el libro.", "why": "He gets the book, so he is le. Lo would be the book itself." }
+      ],
+      "dialogue": {
+        "scene": "Nora tells Leo about her grandmother's birthday.",
+        "lines": [
+          { "who": "Leo", "text": "¿Qué le vas a dar a tu abuela?", "translation": "What are you going to give your grandmother?" },
+          { "who": "Nora", "text": "Le voy a dar un móvil.", "translation": "I'm going to give her a mobile phone." },
+          { "who": "Leo", "text": "¿Y sabe usarlo?", "translation": "And does she know how to use it?" },
+          { "who": "Nora", "text": "No, pero le voy a enseñar.", "translation": "No, but I'm going to teach her." },
+          { "who": "Leo", "text": "¿Y a quién quiere llamar?", "translation": "And who does she want to call?" },
+          { "who": "Nora", "text": "A nadie. Quiere enviarme fotos de su cena todos los días.", "translation": "Nobody. She wants to send me photos of her dinner every day." }
+        ],
+        "check": {
+          "q": "What does the grandmother want to do with the phone?",
+          "options": ["Send photos to Nora", "Call Leo every day", "Learn a language"],
+          "answer": 0,
+          "why": "Nora says quiere enviarme fotos de su cena. The me in enviarme is Nora."
+        }
+      },
+      "story": {
+        "title": "The green door",
+        "lines": [
+          { "text": "Tom está en Sevilla y tiene mucha hambre.", "translation": "Tom is in Seville and he's very hungry." },
+          { "text": "Busca un restaurante famoso, pero no lo encuentra.", "translation": "He's looking for a famous restaurant, but he can't find it." },
+          { "text": "Le pregunta a una mujer, y ella le explica el camino muy rápido.", "translation": "He asks a woman, and she explains the way to him very fast." },
+          { "text": "Tom solo entiende tres cosas: recto, semáforo, izquierda.", "translation": "Tom only understands three things: straight on, traffic lights, left." },
+          { "text": "Sigue recto, cruza seis calles y gira a la izquierda.", "translation": "He goes straight on, crosses six streets and turns left." },
+          { "text": "Hace mucho calor, tiene sed y le duelen los pies.", "translation": "It's very hot, he's thirsty and his feet hurt." },
+          {
+            "text": "Entonces ve a la mujer delante de una puerta verde. Ella le da un vaso de zumo y se ríe.",
+            "translation": "Then he sees the woman in front of a green door. She gives him a glass of juice and laughs."
+          },
+          { "text": "\"Este es mi restaurante\", le dice. \"¡Está al lado de la estación!\"", "translation": "\"This is my restaurant,\" she tells him. \"It's next to the station!\"" }
+        ],
+        "check": {
+          "q": "Who does the restaurant belong to?",
+          "options": ["To Tom", "To the woman who explained the way", "To a waiter from Seville"],
+          "answer": 1,
+          "why": "The woman says Este es mi restaurante. She also gives Tom something to drink."
+        }
+      },
+      "test": [
+        {
+          "q": "Complete the sentence: Mis amigos ___ dan un regalo. (to me)",
+          "options": ["yo", "mí", "me", "mi"],
+          "answer": 2,
+          "why": "\"To me\" before the verb is me. Mí with a mark only comes after words such as para."
+        },
+        {
+          "q": "Le envío una foto a mi madre. Who or what is le?",
+          "options": ["The photo", "My mother", "The person who sends it"],
+          "answer": 1,
+          "why": "Le is the person who gets something. The same sentence names her at the end: a mi madre."
+        }
+      ],
+      "culture": "In Spain, many children get their presents on 6 January. According to the tradition, the Three Kings, los Reyes Magos, bring them during the night. The evening before, there are big parades in many towns, and the kings throw sweets to the children."
+    }
+  ]
+}

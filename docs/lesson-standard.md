@@ -1,6 +1,6 @@
 # The lesson standard
 
-How a full course is built, so that every language teaches the same way. Korean, Japanese and Chinese have one. `npm run content:check` enforces the
+How a full course is built, so that every language teaches the same way. Korean, Japanese, Chinese and Spanish have one. `npm run content:check` enforces the
 numbers on this page (`scripts/lessons-lib.mjs`).
 
 ## The idea
@@ -70,6 +70,16 @@ Chinese has no spaces, and its characters don't say how they are read. In every 
 Units 1 and 2 teach pinyin, the tones and the first characters, lesson 5.1 how characters are built. A voice can't read pinyin, so letters and spelled words have
 `say`, a word in characters, and `sounds` look like `{妈|mā}`: the pinyin is shown and the character is said. A word in a pinyin lesson only uses first sounds
 and endings taught so far.
+
+## Spanish
+
+Spanish has the alphabet English speakers know, so it needs no readings. Lessons 1.1 to 1.4 teach how the letters sound and which syllable is loud.
+
+- **Spanish from Spain**, like the cards: `coche`, `vosotros`, `he comido hoy`. Say so where Latin America differs in something a learner will meet.
+- Every sentence starts with a capital letter and ends with a sign. Questions and exclamations need `¿` and `¡`.
+- A word that melted together (`del`, `dímelo`) stays one part of the sentence, and its note says how.
+- In a lesson about letters, `sounds` are whole words of 2 to 7 letters that sound different everywhere: not `casa` next to `caza`. `src/lib/spanish.ts` works out how a word sounds. `build` puts
+  syllables or letters together.
 
 ## Rules for writing
 

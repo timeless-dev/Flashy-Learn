@@ -5,11 +5,12 @@ import { join } from "node:path";
 import { markPinyin, splitPinyin } from "../src/lib/chinese.ts";
 import { decompose, joinLetters } from "../src/lib/hangul.ts";
 import { isKanaText, kanaText, plainText } from "../src/lib/ruby.ts";
+import { heardSpanish } from "../src/lib/spanish.ts";
 
 const ROMAN = new Set(["ko", "ja", "zh"]);
 const SCRIPT = { ko: /\p{Script=Hangul}/u, ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u, zh: /\p{Script=Han}/u };
 /** How many lessons a language has. Languages with units follow docs/lesson-standard.md. */
-export const LESSON_COUNT = { ko: 100, ja: 100, zh: 100 };
+export const LESSON_COUNT = { ko: 100, ja: 100, zh: 100, es: 100 };
 const SHORT_COURSE = 10;
 export const UNIT_SIZE = 5;
 
@@ -42,7 +43,7 @@ export function unitProblems(units) {
   return out;
 }
 
-const bare = (s) => plainText(s ?? "").replace(/[\s.,!?~…"'“”‘’·:。、！？「」]/g, "");
+const bare = (s) => plainText(s ?? "").replace(/[\s.,!?¿¡~…"'“”‘’·:。、！？「」]/g, "");
 
 /** What is wrong with a piece of Japanese: a kanji or number without its reading, or a particle that isn't a word of its own. */
 export function japaneseProblems(text) {
@@ -84,6 +85,18 @@ export function pinyinLetters(syllable) {
   if (/^(zh|ch|sh|[rzcs])$/.test(first) && rest === "i") return [first, plain];
   const final = /^[jqxy]$/.test(first) ? rest.replace(/^u/, "ü") : rest;
   return first ? [first, final] : [final];
+}
+
+/** What is wrong with a sentence in Spanish: a ¿ or ¡ that is missing, or no sign at its end. */
+export function spanishProblems(text) {
+  const out = [];
+  const count = (sign) => text.split(sign).length - 1;
+  if (count("¿") !== count("?")) out.push("a question needs ¿ and ?");
+  if (count("¡") !== count("!")) out.push("an exclamation needs ¡ and !");
+  if (!/[.?!…]["”)]?$/.test(text.trim())) out.push("needs a full stop or another sign at the end");
+  if (/^[a-záéíóúñ]/.test(text.trim())) out.push("starts with a small letter");
+  if (/[—–]/.test(text)) out.push("has a dash");
+  return out;
 }
 
 const HAN = /\p{Script=Han}/u;
@@ -144,8 +157,10 @@ export function lessonProblems(lang, lessons, cards) {
       if (!s?.text?.trim() || !s.translation?.trim()) return e(`${where}: needs text and translation`);
       if ((lang === "ko" || full) && !s.roman) {
         // Worked out by the site.
-        if (!SCRIPT[lang].test(s.text)) e(`${where}: text is not in the language's script`);
+        if (SCRIPT[lang] && !SCRIPT[lang].test(s.text)) e(`${where}: text is not in the language's script`);
         if (lang !== "ko") read(s.text, where);
+        // Examples can be single words.
+        if (lang === "es" && !where.startsWith("grammar example")) for (const p of spanishProblems(s.text)) e(`${where}: ${p}`);
       } else if (ROMAN.has(lang)) {
         if (!s.roman?.trim()) e(`${where}: needs roman`);
         else if (SCRIPT[lang].test(s.roman)) e(`${where}: roman is not in Latin letters`);
@@ -228,6 +243,11 @@ export function lessonProblems(lang, lessons, cards) {
       for (const x of l.letters) if (!x.char || !x.sound?.trim() || !x.hint?.trim()) e(`letter ${x.char}: needs char, sound and hint`);
       // One kanji has several readings, so there is no single sound to tap.
       if (kanji && lang === "ja" ? l.sounds : !(l.sounds?.length >= 8 && l.sounds.length <= 16)) e(kanji ? "a kanji lesson has no sounds" : "needs 8 to 16 sounds");
+      if (lang === "es") {
+        if (l.sounds?.some((s) => !/^[a-záéíóúüñ]{2,7}$/.test(s))) e("sounds are single words of 2 to 7 letters");
+        const heard = (l.sounds ?? []).map(heardSpanish);
+        if (new Set(heard).size !== heard.length) e("two sounds can't be told apart, at least in Latin America");
+      }
       if (new Set(l.sounds).size !== (l.sounds?.length ?? 0)) e("a sound is there twice");
       if (!l.build?.every((b) => b.spell)) e("a lesson about letters builds words from letters (spell)");
       if (lang === "ja" && !kanji) {

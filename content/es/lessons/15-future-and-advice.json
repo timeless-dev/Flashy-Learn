@@ -1,0 +1,660 @@
+{
+  "slug": "future-and-advice",
+  "title": "The future and advice",
+  "goal": "Talk about the future, say what you would do and give advice.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "i-will",
+      "title": "I will: hablaré, comeré, viviré",
+      "goal": "Make promises and say what you think will happen.",
+      "description": "Learn the Spanish future tense: hablaré, comerás, viviremos. One set of endings for all verbs, a full table, and when to use it instead of voy a.",
+      "intro": "For plans you use voy a: Voy a cenar con Ana. Spanish also has a real future form, one word for \"I will talk\". You need it for promises and for what you think will happen, and it is one of the easiest tenses to build.",
+      "sentence": {
+        "text": "El próximo año ahorraré más y viajaré menos.",
+        "translation": "Next year I'll save more and travel less.",
+        "parts": [
+          { "t": "El", "means": "the" },
+          { "t": "próximo", "means": "next" },
+          { "t": "año", "means": "year" },
+          { "t": "ahorraré", "means": "I will save", "note": "ahorrar + é. The whole verb stays, and the ending comes behind it.", "grammar": true },
+          { "t": "más", "means": "more" },
+          { "t": "y", "means": "and" },
+          { "t": "viajaré", "means": "I will travel", "note": "viajar + é.", "grammar": true },
+          { "t": "menos.", "means": "less" }
+        ]
+      },
+      "words": ["ahorrar", "cambiar", "casarse", "mejorar", "proximo", "el-futuro", "el-tiempo-109", "ya-veremos"],
+      "grammar": {
+        "title": "The whole verb + é, ás, á, emos, éis, án",
+        "body": [
+          "Take the verb as you find it in the dictionary and add an ending: hablar, hablaré; comer, comeré; vivir, viviré. You don't take anything away, and the endings are the same for -ar, -er and -ir.",
+          "All the endings have an accent mark except -emos. The loud part is always in the ending: ha-bla-RÉ.",
+          "Use this form for promises and for what you think will happen: Te llamaré. Tu español mejorará. For plans you have already made, voy a is more common: Esta noche voy a cenar con Ana.",
+          "Often both are right. In everyday talk people use voy a more, above all in Latin America. In the news and in writing you will meet the future form all the time."
+        ],
+        "pattern": "infinitive + é / ás / á / emos / éis / án",
+        "table": {
+          "head": ["Who", "hablar", "comer", "vivir"],
+          "rows": [
+            ["yo", "hablaré", "comeré", "viviré"],
+            ["tú", "hablarás", "comerás", "vivirás"],
+            ["él, ella, usted", "hablará", "comerá", "vivirá"],
+            ["nosotros", "hablaremos", "comeremos", "viviremos"],
+            ["vosotros", "hablaréis", "comeréis", "viviréis"],
+            ["ellos, ustedes", "hablarán", "comerán", "vivirán"]
+          ]
+        },
+        "examples": [
+          { "text": "Te llamaré mañana.", "translation": "I'll call you tomorrow." },
+          { "text": "En el futuro viviremos más años.", "translation": "In the future we'll live longer." },
+          { "text": "¿Os casaréis algún día?", "translation": "Will you two get married one day?" }
+        ],
+        "tip": "You already know the endings. They sound like he, has, ha, hemos, habéis, han: hablaré, hablarás, hablará.",
+        "check": {
+          "q": "How do you say \"They will change the date\"?",
+          "options": ["Cambian la fecha.", "Cambiarán la fecha.", "Cambiaron la fecha."],
+          "answer": 1,
+          "why": "Cambiar + án. Cambian is \"they change\", and cambiaron is \"they changed\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "Te __ mañana por la tarde.",
+          "translation": "I'll call you tomorrow afternoon.",
+          "options": ["llamará", "llamé", "llamaré"],
+          "answer": 2,
+          "why": "Yo has the ending -é behind the whole verb: llamaré. Llamé is the past, \"I called\"."
+        },
+        {
+          "text": "En veinte años, Leo y Eva __ en otra ciudad.",
+          "translation": "In twenty years, Leo and Eva will live in another city.",
+          "options": ["vivirán", "viviremos", "vivían"],
+          "answer": 0,
+          "why": "Leo and Eva are \"they\", so the ending is -án."
+        },
+        {
+          "text": "En España tu español __ mucho.",
+          "translation": "In Spain your Spanish will improve a lot.",
+          "options": ["mejorarás", "mejorará", "mejoró"],
+          "answer": 1,
+          "why": "Not you but your Spanish will improve. That is \"it\", so the ending is -á."
+        }
+      ],
+      "build": [
+        { "en": "We'll get married next year.", "tiles": ["Nos", "casaremos", "el", "próximo", "año."] },
+        { "en": "One day I'll change jobs and learn German.", "tiles": ["Un día", "cambiaré", "de", "trabajo", "y", "aprenderé", "alemán."] },
+        { "en": "Don't you have time? I'll help you.", "tiles": ["¿No", "tienes", "tiempo?", "Yo", "te", "ayudaré."] }
+      ],
+      "grow": [
+        { "text": "Ahorraré.", "translation": "I'll save.", "note": "One word for \"I will save\"." },
+        { "text": "Ahorraré dinero.", "translation": "I'll save money.", "note": "What you will save comes behind the verb." },
+        { "text": "El próximo año ahorraré dinero.", "translation": "Next year I'll save money.", "note": "The time often comes first, as in English. But Spanish needs el: el próximo año." },
+        {
+          "text": "El próximo año ahorraré dinero y viajaré a Perú con mi hermana.",
+          "translation": "Next year I'll save money and travel to Peru with my sister.",
+          "note": "The second verb needs its own ending. English can use \"will\" once for both."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'll eat later.", "wrong": "Comré más tarde.", "right": "Comeré más tarde.", "why": "Nothing gets lost: comer + é. The whole verb stays." },
+        { "en": "I'll call Ana tomorrow.", "wrong": "Mañana voy a llamaré a Ana.", "right": "Mañana llamaré a Ana.", "why": "Choose one future: voy a llamar or llamaré. You can't mix the two." }
+      ],
+      "dialogue": {
+        "scene": "It is the last evening of the year. Leo has big plans, and Marta knows him well.",
+        "lines": [
+          { "who": "Leo", "text": "El próximo año cambiaré mi vida.", "translation": "Next year I'll change my life." },
+          { "who": "Marta", "text": "¿Ah, sí? ¿Cómo?", "translation": "Oh really? How?" },
+          { "who": "Leo", "text": "Me levantaré temprano y correré todos los días.", "translation": "I'll get up early and run every day." },
+          { "who": "Marta", "text": "¿Y el dinero?", "translation": "And the money?" },
+          { "who": "Leo", "text": "Ahorraré mucho. ¡Y mejoraré mi inglés!", "translation": "I'll save a lot. And I'll improve my English!" },
+          { "who": "Marta", "text": "El año pasado dijiste lo mismo.", "translation": "You said the same thing last year." },
+          { "who": "Leo", "text": "Esta vez es verdad. ¡Empezaré mañana!", "translation": "This time it's true. I'll start tomorrow!" },
+          { "who": "Marta", "text": "Ya veremos.", "translation": "We'll see." }
+        ],
+        "check": {
+          "q": "What does Marta think of Leo's plans?",
+          "options": ["She wants to do the same", "She thinks they are too expensive", "She doesn't quite believe him"],
+          "answer": 2,
+          "why": "He said the same last year, and her answer is ya veremos, \"we'll see\"."
+        }
+      },
+      "test": [
+        { "q": "Which form means \"we will eat\"?", "options": ["comerémos", "comemos", "comeremos", "comimos"], "answer": 2, "why": "Comer + emos. It is the only ending of the future without an accent mark." },
+        {
+          "q": "A friend asks: ¿Ganaremos el partido? You are not so sure. What do you say?",
+          "options": ["Ya veremos.", "De nada.", "Encantado."],
+          "answer": 0,
+          "why": "Ya veremos is \"we'll see\". It is the future of ver: veremos."
+        }
+      ],
+      "culture": "In Spain, many people welcome the new year with twelve grapes. They eat one with each stroke of the clock at midnight, and each grape is said to bring luck for one month. Many watch the clock at the Puerta del Sol in Madrid on television."
+    },
+    {
+      "slug": "i-will-have",
+      "title": "I will have, do, say: tendré, haré",
+      "goal": "Talk about the future with the most common verbs, and make a guess.",
+      "description": "The irregular Spanish future: tendré, haré, podré, diré, vendré, habrá. Ten common verbs to learn, and a neat trick for guessing: Estará en casa.",
+      "intro": "The endings from the last lesson fit every Spanish verb. But some very common verbs change a little before the ending. You learn ten of them here, and also how to use the future for something surprising: a guess about now.",
+      "sentence": {
+        "text": "El próximo año tendré más tiempo y haré más deporte.",
+        "translation": "Next year I'll have more time and do more sport.",
+        "parts": [
+          { "t": "El", "means": "the" },
+          { "t": "próximo", "means": "next" },
+          { "t": "año", "means": "year" },
+          { "t": "tendré", "means": "I will have", "note": "From tener. A d has taken the place of the e.", "grammar": true },
+          { "t": "más", "means": "more" },
+          { "t": "tiempo", "means": "time" },
+          { "t": "y", "means": "and" },
+          { "t": "haré", "means": "I will do", "note": "From hacer. It gets shorter: har + é.", "grammar": true },
+          { "t": "más", "means": "more" },
+          { "t": "deporte.", "means": "sport" }
+        ]
+      },
+      "words": ["conseguir", "desaparecer", "tener-exito", "el-clima", "la-oportunidad", "la-tecnologia", "el-planeta", "la-energia"],
+      "grammar": {
+        "title": "Ten verbs with a new beginning",
+        "body": [
+          "The endings don't change. Only the beginning does. In four verbs a d takes the place of the last vowel: tendré, vendré, saldré, pondré.",
+          "In four others the e simply disappears: podré, querré, sabré, habré. The last two get much shorter: haré and diré.",
+          "Habrá is the future of hay. It is one form for one or several things: Habrá un problema. Habrá problemas.",
+          "You can also use the future to guess about now: ¿Dónde está Ana? Estará en casa, \"She's probably at home\". English does the same in \"That'll be the postman\"."
+        ],
+        "pattern": "new beginning + é / ás / á / emos / éis / án",
+        "table": {
+          "head": ["Verb", "yo", "nosotros", "ellos, ustedes"],
+          "rows": [
+            ["tener", "tendré", "tendremos", "tendrán"],
+            ["venir", "vendré", "vendremos", "vendrán"],
+            ["salir", "saldré", "saldremos", "saldrán"],
+            ["poner", "pondré", "pondremos", "pondrán"],
+            ["poder", "podré", "podremos", "podrán"],
+            ["querer", "querré", "querremos", "querrán"],
+            ["saber", "sabré", "sabremos", "sabrán"],
+            ["hacer", "haré", "haremos", "harán"],
+            ["decir", "diré", "diremos", "dirán"],
+            ["haber", "habré", "habremos", "habrán"]
+          ]
+        },
+        "examples": [
+          { "text": "La tecnología cambiará el planeta.", "translation": "Technology will change the planet." },
+          { "text": "Conseguirás un buen trabajo y tendrás mucho éxito.", "translation": "You'll get a good job and be very successful." },
+          { "text": "¿Dónde está Luis? Estará en casa.", "translation": "Where is Luis? He's probably at home." }
+        ],
+        "tip": "Hear the rhythm: tendré, vendré, saldré, pondré. Four verbs that have -go in the present (tengo, vengo, salgo, pongo) have -dr in the future.",
+        "check": {
+          "q": "Which form means \"we will leave\"?",
+          "options": ["saldremos", "saliremos", "salimos"],
+          "answer": 0,
+          "why": "Salir is one of the ten: its beginning becomes saldr-. Salimos is \"we leave\" or \"we left\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "En el futuro __ más energía del sol.",
+          "translation": "In the future there will be more energy from the sun.",
+          "options": ["será", "habrá", "tendrá"],
+          "answer": 1,
+          "why": "\"There will be\" is the future of hay: habrá. Será is \"it will be\"."
+        },
+        {
+          "text": "Te lo __ mañana.",
+          "translation": "I'll tell you tomorrow.",
+          "options": ["dirá", "deciré", "diré"],
+          "answer": 2,
+          "why": "Decir becomes short in the future: dir + é. Dirá is \"he will say\" or \"she will say\"."
+        },
+        {
+          "text": "Mis primos __ a la boda en tren.",
+          "translation": "My cousins will come to the wedding by train.",
+          "options": ["vendrán", "venirán", "vendremos"],
+          "answer": 0,
+          "why": "Venir gets a d: vendr-. My cousins are \"they\", so the ending is -án."
+        }
+      ],
+      "build": [
+        { "en": "We'll leave at eight and arrive early.", "tiles": ["Saldremos", "a", "las ocho", "y", "llegaremos", "temprano."] },
+        { "en": "You'll have another opportunity next year.", "tiles": ["Tendrás", "otra", "oportunidad", "el", "próximo", "año."] },
+        { "en": "Where is Eva? She's probably in the office.", "tiles": ["¿Dónde", "está", "Eva?", "Estará", "en", "la oficina."] }
+      ],
+      "grow": [
+        { "text": "El clima cambiará.", "translation": "The climate will change.", "note": "Cambiar is regular: cambiar + á." },
+        { "text": "El clima cambiará y habrá menos agua.", "translation": "The climate will change and there will be less water.", "note": "Habrá is the future of hay." },
+        {
+          "text": "El clima cambiará, habrá menos agua y muchos animales desaparecerán.",
+          "translation": "The climate will change, there will be less water and many animals will disappear.",
+          "note": "Many animals are \"they\": -án."
+        },
+        {
+          "text": "El clima cambiará, habrá menos agua y muchos animales desaparecerán, pero podremos hacer algo.",
+          "translation": "The climate will change, there will be less water and many animals will disappear, but we'll be able to do something.",
+          "note": "Podremos comes from poder. The next verb stays in its basic form: hacer."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'll do it tomorrow.", "wrong": "Lo haceré mañana.", "right": "Lo haré mañana.", "why": "Hacer is one of the ten. It loses its ce: har + é." },
+        { "en": "There won't be time.", "wrong": "No será tiempo.", "right": "No habrá tiempo.", "why": "\"There is\" is hay and not es. So \"there will be\" is habrá and not será." }
+      ],
+      "dialogue": {
+        "scene": "Pablo and Lucía have just had dinner. Pablo is reading about the future.",
+        "lines": [
+          { "who": "Pablo", "text": "En cien años habrá un robot en todas las casas.", "translation": "In a hundred years there will be a robot in every home." },
+          { "who": "Lucía", "text": "¡Qué bien! ¿Y qué harán los robots?", "translation": "Great! And what will the robots do?" },
+          { "who": "Pablo", "text": "Limpiarán, cocinarán y harán la compra.", "translation": "They'll clean, cook and do the shopping." },
+          { "who": "Lucía", "text": "¿Y nosotros?", "translation": "And us?" },
+          { "who": "Pablo", "text": "Tendremos mucho tiempo y podremos descansar.", "translation": "We'll have a lot of time and we'll be able to rest." },
+          { "who": "Lucía", "text": "Genial. ¿Y quién lava los platos hoy?", "translation": "Brilliant. And who's washing the dishes today?" },
+          { "who": "Pablo", "text": "El robot…", "translation": "The robot…" },
+          { "who": "Lucía", "text": "El robot vendrá en cien años. ¡Hoy los lavas tú!", "translation": "The robot will come in a hundred years. Today you're washing them!" }
+        ],
+        "check": { "q": "Who has to wash the dishes tonight?", "options": ["Lucía", "Pablo", "The robot"], "answer": 1, "why": "Lucía tells him: ¡Hoy los lavas tú! The robots won't come for another hundred years." }
+      },
+      "test": [
+        {
+          "q": "Javi isn't answering his phone. You say: Estará en el trabajo. What do you mean?",
+          "options": ["He will go to work tomorrow", "He was at work", "He's probably at work"],
+          "answer": 2,
+          "why": "The future can be a guess about now. You don't know it, but you think so."
+        },
+        {
+          "q": "Eva ___ ayudarnos mañana. (Eva will be able to help us tomorrow.)",
+          "options": ["poderá", "podrá", "pudo", "pondrá"],
+          "answer": 1,
+          "why": "Poder loses its e: podr + á. Pondrá comes from poner, \"she will put\"."
+        }
+      ],
+      "culture": "The title of the famous song Que será, será looks Spanish, but it isn't a correct Spanish sentence. That would be Lo que será, será, \"What will be, will be\". The song is in English: Doris Day sang it in a Hitchcock film from 1956."
+    },
+    {
+      "slug": "if-it-rains",
+      "title": "If it rains, we'll stay at home",
+      "goal": "Say what you will do if something happens.",
+      "description": "Use si in Spanish to say what happens if it rains, snows or you have time. Learn why the present comes after si, and tell si, sí and si no apart.",
+      "intro": "Plans often depend on something: the weather, the time, the money. The little word si, \"if\", joins the two halves. The rule is almost the same as in English, so you will get it right very soon.",
+      "sentence": {
+        "text": "Si llueve mañana, nos quedaremos en casa.",
+        "translation": "If it rains tomorrow, we'll stay at home.",
+        "parts": [
+          { "t": "Si", "means": "if", "note": "Without an accent mark. Sí with a mark is \"yes\".", "grammar": true },
+          { "t": "llueve", "means": "it rains", "note": "The present, although you mean tomorrow.", "grammar": true },
+          { "t": "mañana,", "means": "tomorrow" },
+          { "t": "nos", "means": "ourselves", "note": "It belongs to quedarse." },
+          { "t": "quedaremos", "means": "we will stay", "note": "The future comes in the other half.", "grammar": true },
+          { "t": "en", "means": "at" },
+          { "t": "casa.", "means": "home" }
+        ]
+      },
+      "words": ["si-178", "quedarse", "nevar", "cancelar", "el-tiempo", "la-nieve", "el-plan", "si-no"],
+      "grammar": {
+        "title": "Si + present, and then what happens",
+        "body": [
+          "After si, \"if\", use the present, even when you talk about tomorrow: Si llueve mañana. English does the same: \"if it rains\", not \"if it will rain\".",
+          "The other half can be in the future, in the present or a command. The table shows all three.",
+          "You can turn the halves around: Nos quedaremos en casa si llueve. Write a comma when si comes first. You don't need one when it comes second.",
+          "Si no, in two words, means \"if not\" or \"otherwise\": Date prisa. Si no, perderemos el tren."
+        ],
+        "pattern": "si + present, future / present / command",
+        "table": {
+          "head": ["The si half", "The other half", "Meaning"],
+          "rows": [
+            ["Si nieva,", "cancelarán el viaje.", "If it snows, they'll cancel the trip."],
+            ["Si tengo tiempo,", "te llamaré.", "If I have time, I'll call you."],
+            ["Si hace sol,", "voy a pie.", "If it's sunny, I go on foot."],
+            ["Si quieres,", "ven con nosotros.", "If you want, come with us."],
+            ["Si no puedes,", "dímelo.", "If you can't, tell me."]
+          ]
+        },
+        "examples": [
+          { "text": "Si hay mucha nieve, no saldremos.", "translation": "If there is a lot of snow, we won't go out." },
+          { "text": "¿Qué harás si hace mal tiempo?", "translation": "What will you do if the weather is bad?" },
+          { "text": "Si estás cansado, siéntate.", "translation": "If you're tired, sit down." }
+        ],
+        "tip": "Sí with a mark is \"yes\", and it is strong. Si without a mark is \"if\", and nothing is sure yet.",
+        "check": { "q": "How do you start the sentence \"If it rains, …\"?", "options": ["Si lloverá, …", "Si llueve, …", "Sí llueve, …"], "answer": 1, "why": "Si without a mark means \"if\", and the present comes after it." }
+      },
+      "fill": [
+        {
+          "text": "Si __ tiempo, te llamaré.",
+          "translation": "If I have time, I'll call you.",
+          "options": ["tengo", "tendré", "tenía"],
+          "answer": 0,
+          "why": "After si comes the present. The future is already in the other half: llamaré."
+        },
+        {
+          "text": "Date prisa. __, perderemos el tren.",
+          "translation": "Hurry up. Otherwise we'll miss the train.",
+          "options": ["Sí no", "Sino", "Si no"],
+          "answer": 2,
+          "why": "\"If not\" is written in two words and without a mark: si no."
+        },
+        {
+          "text": "Si nieva mañana, __ la excursión.",
+          "translation": "If it snows tomorrow, we'll cancel the trip.",
+          "options": ["cancelábamos", "cancelaremos", "hemos cancelado"],
+          "answer": 1,
+          "why": "The other half says what will happen, so it is in the future: cancelaremos."
+        }
+      ],
+      "build": [
+        { "en": "If the weather is good, we'll go to the beach.", "tiles": ["Si", "hace", "buen tiempo,", "iremos", "a", "la playa."] },
+        { "en": "I'll stay at home if it snows tomorrow.", "tiles": ["Me", "quedaré", "en casa", "si", "nieva", "mañana."] },
+        { "en": "If you want, come with us to the cinema.", "tiles": ["Si", "quieres,", "ven", "con", "nosotros", "al cine."] }
+      ],
+      "grow": [
+        { "text": "Me quedaré en casa.", "translation": "I'll stay at home.", "note": "Quedarse has me in the yo form, as in me levanto." },
+        { "text": "Si nieva, me quedaré en casa.", "translation": "If it snows, I'll stay at home.", "note": "Si comes first, so a comma stands between the halves." },
+        { "text": "Si nieva mañana, me quedaré en casa y veré una película.", "translation": "If it snows tomorrow, I'll stay at home and watch a film.", "note": "Mañana, but still the present: nieva." },
+        {
+          "text": "Si nieva mañana y cancelan el tren, me quedaré en casa y veré una película.",
+          "translation": "If it snows tomorrow and they cancel the train, I'll stay at home and watch a film.",
+          "note": "Two things after one si. Both are in the present."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "If it rains, we won't go.",
+          "wrong": "Si lloverá, no iremos.",
+          "right": "Si llueve, no iremos.",
+          "why": "The rain is the condition for what you will do. In that half Spanish uses the present, as English does: \"if it rains\"."
+        },
+        { "en": "If you want, I'll help you.", "wrong": "Sí quieres, te ayudaré.", "right": "Si quieres, te ayudaré.", "why": "With a mark it is \"yes\". \"If\" is si without a mark." }
+      ],
+      "dialogue": {
+        "scene": "Ana and Diego talk about the weekend.",
+        "lines": [
+          { "who": "Ana", "text": "¿Tienes planes para el sábado?", "translation": "Do you have plans for Saturday?" },
+          { "who": "Diego", "text": "Si hace buen tiempo, iré a la montaña. ¿Vienes?", "translation": "If the weather is good, I'll go to the mountains. Are you coming?" },
+          { "who": "Ana", "text": "¿Y si nieva?", "translation": "And if it snows?" },
+          { "who": "Diego", "text": "¡Mejor! Me encanta la nieve.", "translation": "Even better! I love snow." },
+          { "who": "Ana", "text": "¿Y si llueve?", "translation": "And if it rains?" },
+          { "who": "Diego", "text": "Si llueve, me quedaré en casa y haré una tarta de chocolate.", "translation": "If it rains, I'll stay at home and make a chocolate cake." },
+          { "who": "Ana", "text": "¡Entonces quiero lluvia!", "translation": "Then I want rain!" }
+        ],
+        "check": { "q": "What does Ana like best?", "options": ["Snow in the mountains", "Sun on Saturday", "The chocolate cake"], "answer": 2, "why": "Diego makes the cake only if it rains. So Ana wants rain." }
+      },
+      "test": [
+        { "q": "Si vienes a Madrid, ___.", "options": ["llámame", "me llámame", "llamarme"], "answer": 0, "why": "The other half can be a command. Me goes at the end of it: llámame." },
+        { "q": "Which one means \"Yes, it's raining\"?", "options": ["Si llueve.", "Sí, llueve.", "Si, llueve."], "answer": 1, "why": "\"Yes\" is sí with a mark, and a comma follows. Without the mark it is \"if\"." }
+      ],
+      "culture": "El tiempo is both \"time\" and \"weather\". Usually the rest of the sentence shows which one: tengo tiempo is time, hace buen tiempo is weather. A Spanish saying plays with bad weather: Al mal tiempo, buena cara, \"To bad weather, a good face\"."
+    },
+    {
+      "slug": "i-would",
+      "title": "I would: me gustaría, podría",
+      "goal": "Say what you would do, and ask for things politely.",
+      "description": "Learn the Spanish conditional: viajaría, tendría, podría. Say what you would do with a lottery prize and ask politely with me gustaría and ¿podrías…?",
+      "intro": "What would you do with a million euros? For dreams like this, English puts \"would\" in front of the verb. Spanish puts an ending behind it. The same form makes your questions softer and more polite.",
+      "sentence": {
+        "text": "Me gustaría alquilar un barco, pero no me atrevería.",
+        "translation": "I'd like to rent a boat, but I wouldn't dare.",
+        "parts": [
+          { "t": "Me", "means": "to me", "note": "As in me gusta." },
+          { "t": "gustaría", "means": "it would please", "note": "gustar + ía. Together with me: \"I would like\".", "grammar": true },
+          { "t": "alquilar", "means": "to rent" },
+          { "t": "un", "means": "a" },
+          { "t": "barco,", "means": "boat" },
+          { "t": "pero", "means": "but" },
+          { "t": "no", "means": "not" },
+          { "t": "me", "means": "myself", "note": "It belongs to atreverse." },
+          { "t": "atrevería.", "means": "I would dare", "note": "atrever + ía.", "grammar": true }
+        ]
+      },
+      "words": ["alquilar", "el-barco", "atreverse", "gastar", "el-premio", "la-loteria", "el-suenyo", "me-puede-ayudar"],
+      "grammar": {
+        "title": "The whole verb + ía",
+        "body": [
+          "To say \"would\", take the whole verb, as for the future, and add -ía: hablar, hablaría; comer, comería; vivir, viviría. All verbs have the same endings.",
+          "The ten verbs with a new beginning have it here too: tendré, tendría; haré, haría; podré, podría; diré, diría. So you learn nothing new.",
+          "Use it for what you would do: Con más dinero, compraría un barco. Use it also to be polite: ¿Podrías ayudarme? is softer than ¿Puedes ayudarme?",
+          "Careful: comía is \"I used to eat\", and comería is \"I would eat\". The difference is the -er- in the middle."
+        ],
+        "pattern": "infinitive + ía / ías / ía / íamos / íais / ían",
+        "table": {
+          "head": ["Who", "viajar", "comer", "tener"],
+          "rows": [
+            ["yo", "viajaría", "comería", "tendría"],
+            ["tú", "viajarías", "comerías", "tendrías"],
+            ["él, ella, usted", "viajaría", "comería", "tendría"],
+            ["nosotros", "viajaríamos", "comeríamos", "tendríamos"],
+            ["vosotros", "viajaríais", "comeríais", "tendríais"],
+            ["ellos, ustedes", "viajarían", "comerían", "tendrían"]
+          ]
+        },
+        "examples": [
+          { "text": "Con ese premio viajaría por todo el mundo.", "translation": "With that prize I'd travel all over the world." },
+          { "text": "Mi sueño sería vivir cerca del mar.", "translation": "My dream would be to live near the sea." },
+          { "text": "¿Podrías hablar más despacio, por favor?", "translation": "Could you speak more slowly, please?" }
+        ],
+        "tip": "The beginning comes from the future, the ending from comía. Put them together: tendr + ía.",
+        "check": {
+          "q": "How do you ask a friend politely for help?",
+          "options": ["¿Podrías ayudarme?", "¿Poderías ayudarme?", "¿Podrías ayudarías?"],
+          "answer": 0,
+          "why": "Poder loses its e, as in podré. The second verb stays in its basic form, with me at the end."
+        }
+      },
+      "fill": [
+        {
+          "text": "¿Te __ vivir en un barco?",
+          "translation": "Would you like to live on a boat?",
+          "options": ["gustarías", "gusta", "gustaría"],
+          "answer": 2,
+          "why": "It works like te gusta. What you would like is living on a boat, one thing, so the form is gustaría."
+        },
+        {
+          "text": "Yo no __ tanto dinero en ropa.",
+          "translation": "I wouldn't spend so much money on clothes.",
+          "options": ["gastaré", "gastaría", "gastaba"],
+          "answer": 1,
+          "why": "\"Would\" is the ending -ía behind the whole verb: gastar + ía. Gastaba is \"I used to spend\"."
+        },
+        {
+          "text": "Con más tiempo, nosotros __ más deporte.",
+          "translation": "With more time, we would do more sport.",
+          "options": ["haríamos", "hacíamos", "haremos"],
+          "answer": 0,
+          "why": "Hacer has the short beginning har-, as in haré. Hacíamos is \"we used to do\"."
+        }
+      ],
+      "build": [
+        { "en": "With the prize I would buy a boat.", "tiles": ["Con", "el", "premio", "compraría", "un", "barco."] },
+        { "en": "Would you dare to sing at a concert?", "tiles": ["¿Te", "atreverías", "a", "cantar", "en", "un concierto?"] },
+        { "en": "I would like to rent a house by the beach.", "tiles": ["Me", "gustaría", "alquilar", "una casa", "en", "la playa."] }
+      ],
+      "grow": [
+        { "text": "Viajaría.", "translation": "I would travel.", "note": "One word for \"I would travel\"." },
+        { "text": "Viajaría en barco.", "translation": "I would travel by boat.", "note": "En for the way you travel, as in en tren." },
+        { "text": "Viajaría en barco por todo el mundo.", "translation": "I would travel all over the world by boat.", "note": "Por with a place means \"through\" or \"all over\"." },
+        {
+          "text": "Con el dinero de la lotería, viajaría en barco por todo el mundo.",
+          "translation": "With the lottery money, I would travel all over the world by boat.",
+          "note": "Con starts the dream: with this money, I would …"
+        }
+      ],
+      "mistakes": [
+        { "en": "I would do it.", "wrong": "Yo lo hacería.", "right": "Yo lo haría.", "why": "The beginning is the same as in the future: haré, haría." },
+        { "en": "I would like a coffee.", "wrong": "Gustaría un café.", "right": "Me gustaría un café.", "why": "With gustar you have to say who likes it: me, te, le. Word for word it is \"A coffee would please me\"." }
+      ],
+      "dialogue": {
+        "scene": "It is December in Madrid. Javi shows Rosa his lottery ticket.",
+        "lines": [
+          { "who": "Rosa", "text": "¿Qué harías con el premio?", "translation": "What would you do with the prize?" },
+          { "who": "Javi", "text": "Compraría un barco y viajaría por el mundo.", "translation": "I'd buy a boat and travel around the world." },
+          { "who": "Rosa", "text": "Pero tú tienes miedo del agua.", "translation": "But you're afraid of water." },
+          { "who": "Javi", "text": "Es verdad. Entonces alquilaría una casa en la montaña.", "translation": "That's true. Then I'd rent a house in the mountains." },
+          { "who": "Rosa", "text": "¿Y me invitarías?", "translation": "And would you invite me?" },
+          { "who": "Javi", "text": "Claro. Pero antes, ¿podrías prestarme veinte euros?", "translation": "Sure. But first, could you lend me twenty euros?" },
+          { "who": "Rosa", "text": "¿Para qué?", "translation": "What for?" },
+          { "who": "Javi", "text": "¡He gastado todo mi dinero en lotería!", "translation": "I've spent all my money on the lottery!" }
+        ],
+        "check": {
+          "q": "Why does Javi need twenty euros?",
+          "options": ["He wants to rent a boat", "He has spent his money on the lottery", "He has lost his ticket"],
+          "answer": 1,
+          "why": "He says: He gastado todo mi dinero en lotería. The boat is only a dream."
+        }
+      },
+      "test": [
+        {
+          "q": "You are at a station with a heavy suitcase. How do you ask a stranger for help, with usted?",
+          "options": ["¿Me puedes ayudas?", "¿Puedo ayudarme?", "¿Me puede ayudar?"],
+          "answer": 2,
+          "why": "Puede is the form for usted, and ayudar stays in its basic form. ¿Me podría ayudar? is even softer."
+        },
+        { "q": "Which form means \"I would eat\"?", "options": ["comía", "comeré", "comí", "comería"], "answer": 3, "why": "The whole verb comer + ía. Comía is \"I used to eat\", and comeré is \"I will eat\"." }
+      ],
+      "culture": "On 22 December, much of Spain follows the Christmas lottery on television. Children from the San Ildefonso school in Madrid sing the numbers and the prizes. The first prize is called El Gordo, \"The Fat One\", and many families and colleagues share a ticket."
+    },
+    {
+      "slug": "give-advice",
+      "title": "Give advice: you should, if I were you",
+      "goal": "Give a friend advice, from a soft idea to a clear \"you have to\".",
+      "description": "Give advice in Spanish with deberías, yo que tú and ¿por qué no…? Compare soft and strong ways, help a stressed friend and read a short story.",
+      "intro": "A friend is tired, stressed or ill, and you want to help without giving orders. The form with -ía is perfect for that. Here are several ways to give advice, from strong to very soft.",
+      "sentence": {
+        "text": "Yo que tú, trabajaría menos y dormiría más.",
+        "translation": "If I were you, I'd work less and sleep more.",
+        "parts": [
+          { "t": "Yo", "means": "I" },
+          { "t": "que", "means": "that, than", "note": "Yo que tú is a set phrase: \"if I were you\".", "grammar": true },
+          { "t": "tú,", "means": "you" },
+          { "t": "trabajaría", "means": "I would work", "note": "The yo form, because you say what you would do.", "grammar": true },
+          { "t": "menos", "means": "less" },
+          { "t": "y", "means": "and" },
+          { "t": "dormiría", "means": "I would sleep", "note": "dormir + ía.", "grammar": true },
+          { "t": "más.", "means": "more" }
+        ]
+      },
+      "words": ["el-consejo", "relajarse", "la-medicina", "dejar", "el-estres", "el-descanso", "sano", "no-te-preocupes"],
+      "grammar": {
+        "title": "Deberías, yo que tú, ¿por qué no …?",
+        "body": [
+          "Deberías is \"you should\". It comes from deber, and the next verb stays in its basic form: Deberías descansar. With usted it is debería, with vosotros deberíais. Debes and tienes que sound stronger.",
+          "Yo que tú or yo en tu lugar means \"if I were you\". Then say what you would do, so you need the yo form: Yo que tú, iría al médico.",
+          "The softest way is a question in the present: ¿Por qué no te relajas un poco? \"Why don't you relax a little?\"",
+          "To calm somebody down, say No te preocupes, \"Don't worry\". Learn it as one piece for now. You will see how it is made in unit 16."
+        ],
+        "pattern": "deberías + infinitive / yo que tú + -ía",
+        "table": {
+          "head": ["From strong to soft", "Meaning"],
+          "rows": [
+            ["Tienes que descansar.", "You have to rest."],
+            ["Debes descansar.", "You must rest."],
+            ["Deberías descansar.", "You should rest."],
+            ["Yo que tú, descansaría.", "If I were you, I'd rest."],
+            ["Yo en tu lugar, descansaría.", "In your place, I'd rest."],
+            ["¿Por qué no descansas?", "Why don't you rest?"]
+          ]
+        },
+        "examples": [
+          { "text": "Deberías hacer un descanso.", "translation": "You should take a break." },
+          { "text": "Yo en tu lugar, hablaría con ella.", "translation": "If I were you, I'd talk to her." },
+          { "text": "¿Por qué no tomas la medicina?", "translation": "Why don't you take the medicine?" }
+        ],
+        "tip": "Deberías talks about \"you\". Yo que tú starts with yo, so the verb talks about \"I\".",
+        "check": {
+          "q": "How do you say \"You should rest more\"?",
+          "options": ["Deberías a descansar más.", "Deberías descansar más.", "Deberías descansas más."],
+          "answer": 1,
+          "why": "The verb after deberías stays in its basic form, and there is no a between them."
+        }
+      },
+      "fill": [
+        {
+          "text": "Yo que tú, __ al médico.",
+          "translation": "If I were you, I'd go to the doctor.",
+          "options": ["irías", "iría", "iré"],
+          "answer": 1,
+          "why": "You say what you would do yourself, so you need the yo form: iría."
+        },
+        {
+          "text": "Señor Ruiz, __ trabajar menos.",
+          "translation": "Mr Ruiz, you should work less. (with usted)",
+          "options": ["deberías", "deberían", "debería"],
+          "answer": 2,
+          "why": "Usted takes the same form as él and ella: debería."
+        },
+        {
+          "text": "¿Por qué no __ un descanso?",
+          "translation": "Why don't you take a break? (to a friend)",
+          "options": ["haces", "haz", "haciendo"],
+          "answer": 0,
+          "why": "It is a normal question in the present, so you need the tú form: haces. Haz is only for a command."
+        }
+      ],
+      "build": [
+        { "en": "You should leave your phone in the kitchen.", "tiles": ["Deberías", "dejar", "el móvil", "en", "la cocina."] },
+        { "en": "If I were you, I'd eat healthier things.", "tiles": ["Yo", "que tú,", "comería", "cosas", "más", "sanas."] },
+        { "en": "Don't worry. Why don't you relax a little?", "tiles": ["No te preocupes.", "¿Por qué", "no", "te", "relajas", "un poco?"] }
+      ],
+      "grow": [
+        { "text": "Deberías descansar.", "translation": "You should rest.", "note": "Deberías and a verb in its basic form." },
+        { "text": "Deberías descansar un poco.", "translation": "You should rest a little.", "note": "Un poco makes the advice softer." },
+        { "text": "Deberías descansar un poco y dejar el móvil en casa.", "translation": "You should rest a little and leave your phone at home.", "note": "One deberías is enough for two verbs." },
+        {
+          "text": "Tienes mucho estrés. Deberías descansar un poco y dejar el móvil en casa.",
+          "translation": "You're under a lot of stress. You should rest a little and leave your phone at home.",
+          "note": "First the reason, then the advice."
+        }
+      ],
+      "mistakes": [
+        { "en": "You should sleep more.", "wrong": "Deberías duermes más.", "right": "Deberías dormir más.", "why": "Only the first verb shows the person. The second one stays as it is in the dictionary." },
+        { "en": "If I were you, I'd talk to him.", "wrong": "Yo que tú, hablarías con él.", "right": "Yo que tú, hablaría con él.", "why": "It is what I would do, so the verb is in the yo form: hablaría." }
+      ],
+      "dialogue": {
+        "scene": "Irene and Luis are having a coffee. Luis looks terrible.",
+        "lines": [
+          { "who": "Irene", "text": "¿Qué te pasa, Luis?", "translation": "What's wrong, Luis?" },
+          { "who": "Luis", "text": "Tengo mucho estrés y duermo muy mal.", "translation": "I'm under a lot of stress and I sleep very badly." },
+          { "who": "Irene", "text": "Deberías hacer más descansos.", "translation": "You should take more breaks." },
+          { "who": "Luis", "text": "No tengo tiempo.", "translation": "I don't have time." },
+          { "who": "Irene", "text": "Entonces, yo que tú, apagaría el móvil por la noche.", "translation": "Then if I were you, I'd switch off my phone at night." },
+          { "who": "Luis", "text": "¿Y si me llama alguien?", "translation": "And if somebody calls me?" },
+          { "who": "Irene", "text": "No te preocupes. ¿Quién llama a las tres de la mañana?", "translation": "Don't worry. Who calls at three in the morning?" },
+          { "who": "Luis", "text": "Tú. ¡Ayer me llamaste a las tres!", "translation": "You. Yesterday you called me at three!" }
+        ],
+        "check": {
+          "q": "What would Irene do in Luis's place?",
+          "options": ["Switch off the phone at night", "Look for another job", "Take some medicine"],
+          "answer": 0,
+          "why": "She says: Yo que tú, apagaría el móvil por la noche. The joke is that she is the one who calls."
+        }
+      },
+      "story": {
+        "title": "Family advice",
+        "lines": [
+          { "text": "Mañana tengo un examen y estoy muy nerviosa.", "translation": "I have an exam tomorrow and I'm very nervous." },
+          { "text": "Toda mi familia quiere darme consejos.", "translation": "My whole family wants to give me advice." },
+          { "text": "Mi madre me dice: \"Deberías comer algo sano.\"", "translation": "My mother tells me: \"You should eat something healthy.\"" },
+          { "text": "Mi padre me dice: \"Yo que tú, estudiaría toda la noche.\"", "translation": "My father tells me: \"If I were you, I'd study all night.\"" },
+          { "text": "Mi tía me dice: \"¿Por qué no te relajas y ves una película?\"", "translation": "My aunt tells me: \"Why don't you relax and watch a film?\"" },
+          { "text": "Mi hermano pequeño me dice: \"Yo en tu lugar, me quedaría en la cama.\"", "translation": "My little brother tells me: \"In your place, I'd stay in bed.\"" },
+          { "text": "Mi abuelo no dice nada y me da chocolate.", "translation": "My grandfather doesn't say anything and gives me some chocolate." },
+          { "text": "Es el mejor consejo de todos.", "translation": "It's the best advice of all." }
+        ],
+        "check": {
+          "q": "Whose \"advice\" does she like best?",
+          "options": ["Her father's", "Her little brother's", "Her grandfather's"],
+          "answer": 2,
+          "why": "He says nothing, but he gives her some chocolate: Es el mejor consejo de todos."
+        }
+      },
+      "test": [
+        {
+          "q": "Yo que tú, ___ el coche en casa. (If I were you, I'd leave the car at home.)",
+          "options": ["dejarías", "dejar", "dejaría", "dejo"],
+          "answer": 2,
+          "why": "After yo que tú you say what you would do, so it is the yo form: dejaría."
+        },
+        {
+          "q": "Your friend is worried about a trip. How do you calm them down?",
+          "options": ["No te preocupes.", "No me atrevo.", "No funciona."],
+          "answer": 0,
+          "why": "No te preocupes means \"Don't worry\". The other two are \"I don't dare\" and \"It doesn't work\"."
+        }
+      ],
+      "culture": "In Spain, a green cross shows you a pharmacy, una farmacia. Many people go there first with a cold or a headache and ask for advice. English \"advice\" has no plural, but in Spanish you can count it: un consejo, dos consejos."
+    }
+  ]
+}

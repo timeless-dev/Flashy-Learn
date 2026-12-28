@@ -1,0 +1,687 @@
+{
+  "slug": "when-i-was-small",
+  "title": "When I was small",
+  "goal": "Describe how life was and tell stories with two past tenses.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "i-used-to",
+      "title": "I used to: hablaba, comía",
+      "goal": "Talk about your childhood and what you always used to do.",
+      "description": "Say what you used to do in Spanish with hablaba, comía and vivía. Two sets of regular endings are enough to describe your childhood and life before.",
+      "intro": "What was life like before? Which games did you play? For the simple past, something happened and was over. Now you need a second past tense, for how things were and for what people did again and again.",
+      "sentence": {
+        "text": "De niño vivía en una granja y hablaba con los caballos.",
+        "translation": "As a boy I lived on a farm and talked to the horses.",
+        "parts": [
+          { "t": "De", "means": "as", "note": "De niño is \"as a boy\", de niña \"as a girl\"." },
+          { "t": "niño", "means": "boy" },
+          { "t": "vivía", "means": "I lived, I used to live", "note": "From vivir. The ending -ía is for a longer time, not one moment.", "grammar": true },
+          { "t": "en", "means": "on" },
+          { "t": "una", "means": "a" },
+          { "t": "granja", "means": "farm" },
+          { "t": "y", "means": "and" },
+          { "t": "hablaba", "means": "I talked, I used to talk", "note": "From hablar. The ending -aba says that it happened again and again.", "grammar": true },
+          { "t": "con", "means": "with, to" },
+          { "t": "los", "means": "the" },
+          { "t": "caballos.", "means": "horses" }
+        ]
+      },
+      "words": ["antes", "la-escuela", "caminar", "creer", "el-juguete", "la-infancia", "la-granja", "el-caballo"],
+      "grammar": {
+        "title": "-aba for -ar, -ía for -er and -ir",
+        "body": [
+          "This tense is called the imperfect. It describes how life was, and what people did as a habit. English often says \"used to\": Antes trabajaba en un banco, \"I used to work in a bank\".",
+          "There are only two sets of endings. Verbs in -ar take -aba, verbs in -er and -ir take -ía. The form for \"I\" and the form for \"he, she\" are the same, so add yo, él or a name if it isn't clear.",
+          "Vowels in the stem don't change: duermo, but dormía; quiero, but quería; juego, but jugaba. Even tener and hacer are regular here: tenía, hacía. Only three verbs are special, and they come in the next lesson.",
+          "Typical words with this tense are antes, \"before, in the past\", siempre, todos los días and de niño or de niña."
+        ],
+        "pattern": "-ar: -aba / -er, -ir: -ía",
+        "table": {
+          "head": ["Who", "hablar", "comer", "vivir"],
+          "rows": [
+            ["yo", "hablaba", "comía", "vivía"],
+            ["tú", "hablabas", "comías", "vivías"],
+            ["él, ella, usted", "hablaba", "comía", "vivía"],
+            ["nosotros", "hablábamos", "comíamos", "vivíamos"],
+            ["vosotros", "hablabais", "comíais", "vivíais"],
+            ["ellos, ustedes", "hablaban", "comían", "vivían"]
+          ]
+        },
+        "examples": [
+          { "text": "Antes caminaba hasta la escuela todos los días.", "translation": "I used to walk to school every day." },
+          { "text": "En mi infancia no teníamos tele.", "translation": "In my childhood we had no TV." },
+          { "text": "De niña creía en los Reyes Magos.", "translation": "As a girl I believed in the Three Kings." }
+        ],
+        "tip": "If you can say \"used to\" in English, you need -aba or -ía in Spanish.",
+        "check": {
+          "q": "Which sentence is about an old habit?",
+          "options": ["Ayer jugué al fútbol.", "Antes jugaba al fútbol.", "Hoy juego al fútbol."],
+          "answer": 1,
+          "why": "Antes and -aba together say \"I used to play\". Ayer jugué is about one single day."
+        }
+      },
+      "fill": [
+        {
+          "text": "Antes mi padre __ mucho, pero ahora va siempre en coche.",
+          "translation": "My father used to walk a lot, but now he always goes by car.",
+          "options": ["camina", "caminaba", "caminabas"],
+          "answer": 1,
+          "why": "An old habit of \"he\": -aba. Camina would be the present, and he doesn't do it now."
+        },
+        {
+          "text": "De niñas, Ana y yo siempre __ los juguetes.",
+          "translation": "As girls, Ana and I always shared our toys.",
+          "options": ["compartían", "compartía", "compartíamos"],
+          "answer": 2,
+          "why": "Ana y yo is \"we\": -íamos."
+        },
+        {
+          "text": "¿Qué música __ antes, Javi?",
+          "translation": "What music did you use to listen to, Javi? (to a friend)",
+          "options": ["escuchabas", "escuchaba", "escuchas"],
+          "answer": 0,
+          "why": "You talk to one friend, and it is about the past: -abas."
+        }
+      ],
+      "build": [
+        { "en": "We used to live near the school.", "tiles": ["Antes", "vivíamos", "cerca", "de", "la", "escuela."] },
+        { "en": "As a girl, Nora had a very big horse.", "tiles": ["De niña,", "Nora tenía", "un", "caballo", "muy", "grande."] },
+        { "en": "My grandparents used to get up at five.", "tiles": ["Mis", "abuelos", "se levantaban", "a las", "cinco."] }
+      ],
+      "grow": [
+        { "text": "Vivía en un pueblo.", "translation": "I lived in a village.", "note": "-ía: this was my life, not one event." },
+        { "text": "Antes vivía en un pueblo.", "translation": "I used to live in a village.", "note": "Antes makes the difference from today clear." },
+        { "text": "Antes vivía en un pueblo y caminaba hasta la escuela.", "translation": "I used to live in a village and walk to school.", "note": "Caminar is an -ar verb: -aba." },
+        {
+          "text": "Antes vivía en un pueblo y caminaba hasta la escuela, pero ahora cojo el metro todos los días.",
+          "translation": "I used to live in a village and walk to school, but now I take the metro every day.",
+          "note": "Ahora brings you back to the present: cojo."
+        }
+      ],
+      "mistakes": [
+        { "en": "I used to play tennis.", "wrong": "Usaba a jugar al tenis.", "right": "Antes jugaba al tenis.", "why": "Usar means \"to use\" a thing. \"Used to\" is already in the ending -aba." },
+        {
+          "en": "We used to talk a lot.",
+          "wrong": "Antes hablabamos mucho.",
+          "right": "Antes hablábamos mucho.",
+          "why": "The \"we\" form of -ar verbs needs a mark, because the loud part is the third from the end: ha-BLÁ-ba-mos."
+        }
+      ],
+      "dialogue": {
+        "scene": "Pablo is eight. He is asking his grandfather about the old days.",
+        "lines": [
+          { "who": "Pablo", "text": "Abuelo, ¿qué hacías de niño?", "translation": "Grandpa, what did you do as a boy?" },
+          { "who": "Grandfather", "text": "Vivía en una granja y caminaba una hora hasta la escuela.", "translation": "I lived on a farm and walked to school for an hour." },
+          { "who": "Pablo", "text": "¿Una hora? ¿No teníais coche?", "translation": "An hour? Didn't you have a car?" },
+          { "who": "Grandfather", "text": "No. Teníamos un caballo, pero trabajaba con mi padre.", "translation": "No. We had a horse, but it worked with my father." },
+          { "who": "Pablo", "text": "¿Y qué juguetes tenías?", "translation": "And what toys did you have?" },
+          { "who": "Grandfather", "text": "Uno: un coche de papel.", "translation": "One: a paper car." },
+          { "who": "Pablo", "text": "¿Y no tenías móvil?", "translation": "And you didn't have a mobile?" },
+          { "who": "Grandfather", "text": "No, Pablo. ¡Hablábamos!", "translation": "No, Pablo. We talked!" }
+        ],
+        "check": { "q": "How did the grandfather get to school?", "options": ["On foot", "By car", "On a horse"], "answer": 0, "why": "He says caminaba una hora. The family had a horse, but it had to work." }
+      },
+      "test": [
+        {
+          "q": "Complete the sentence: Antes Ana y Luis ___ en Bogotá, pero ahora viven en Quito.",
+          "options": ["vivía", "viven", "vivíamos", "vivían"],
+          "answer": 3,
+          "why": "Two people, \"they\", and a time before now: vivían."
+        },
+        {
+          "q": "Trabajaba en un hotel. Who can this sentence be about?",
+          "options": ["Only \"I\"", "\"I\", \"he\" or \"she\"", "\"You\" or \"we\""],
+          "answer": 1,
+          "why": "The forms for \"I\" and \"he, she\" are the same. Usted has this form too. If it isn't clear, add yo, él or ella."
+        }
+      ],
+      "culture": "Children in Spain traditionally get their presents on 6 January, from los Reyes Magos, the Three Kings. On the evening before, the kings ride through the towns in a big parade, and children leave their shoes out for them. Many families now have presents at Christmas too."
+    },
+    {
+      "slug": "i-was-and-went",
+      "title": "Was, went, saw: era, iba, veía",
+      "goal": "Describe people and places in your past, with age and time.",
+      "description": "Only three Spanish verbs are irregular in the imperfect: era, iba and veía. Use them to describe people, places, your age and the time in the past.",
+      "intro": "Three verbs, and you know every form of this tense. They are the ones you need to describe what somebody was like, where you always went and what you used to watch. You also learn to say how old you were and what time it was.",
+      "sentence": {
+        "text": "Era muy tímido y siempre iba al bosque con mi primo.",
+        "translation": "I was very shy and always went to the forest with my cousin. (a man speaking)",
+        "parts": [
+          { "t": "Era", "means": "I was", "note": "From ser. This is what you were like.", "grammar": true },
+          { "t": "muy", "means": "very" },
+          { "t": "tímido", "means": "shy", "note": "A woman says tímida." },
+          { "t": "y", "means": "and" },
+          { "t": "siempre", "means": "always" },
+          { "t": "iba", "means": "I went, I used to go", "note": "From ir. It happened again and again.", "grammar": true },
+          { "t": "al", "means": "to the", "note": "a + el → al" },
+          { "t": "bosque", "means": "forest" },
+          { "t": "con", "means": "with" },
+          { "t": "mi", "means": "my" },
+          { "t": "primo.", "means": "cousin", "note": "A male cousin. A female cousin is una prima." }
+        ]
+      },
+      "words": ["timido", "el-bosque", "el-primo", "los-dibujos-animados", "el-tio", "los-padres", "el-campo", "callado"],
+      "grammar": {
+        "title": "Only three irregular verbs",
+        "body": [
+          "Ser becomes era, ir becomes iba, and ver keeps an extra e: veía. All other verbs follow the two patterns from the last lesson.",
+          "Use this tense to describe: what people were like (Mi tía era muy callada), what things looked like, how somebody felt (Estaba cansado).",
+          "Age and time belong here too. Tenía ocho años is \"I was eight\". Era la una is \"It was one o'clock\", and for all other hours it is eran: Eran las tres.",
+          "Hay becomes había when you describe a place: Había un río, \"There was a river\". It has only this one form, also for several things: Había muchos árboles."
+        ],
+        "pattern": "era / iba / veía / tenía … años / eran las …",
+        "table": {
+          "head": ["Who", "ser", "ir", "ver"],
+          "rows": [
+            ["yo", "era", "iba", "veía"],
+            ["tú", "eras", "ibas", "veías"],
+            ["él, ella, usted", "era", "iba", "veía"],
+            ["nosotros", "éramos", "íbamos", "veíamos"],
+            ["vosotros", "erais", "ibais", "veíais"],
+            ["ellos, ustedes", "eran", "iban", "veían"]
+          ]
+        },
+        "examples": [
+          { "text": "Mis tíos eran muy callados.", "translation": "My uncle and aunt were very quiet." },
+          { "text": "Eran las tres de la tarde.", "translation": "It was three in the afternoon." },
+          { "text": "En el campo había muchos caballos.", "translation": "There were many horses in the countryside." }
+        ],
+        "tip": "Three verbs, three letters: era has r, iba has b, veía has an extra e. Say them together: era, iba, veía.",
+        "check": { "q": "How do you say \"I was ten years old\"?", "options": ["Era diez años.", "Tenía diez años.", "Estaba diez años."], "answer": 1, "why": "You have your years in Spanish, in the past too: tener, tenía." }
+      },
+      "fill": [
+        {
+          "text": "__ las ocho y todavía veíamos dibujos animados.",
+          "translation": "It was eight o'clock and we were still watching cartoons.",
+          "options": ["Eran", "Era", "Estaban"],
+          "answer": 0,
+          "why": "Eight hours is plural: eran las ocho. Only one o'clock has era."
+        },
+        {
+          "text": "En mi pueblo __ dos escuelas.",
+          "translation": "There were two schools in my village.",
+          "options": ["estaban", "eran", "había"],
+          "answer": 2,
+          "why": "\"There was\" and \"there were\" are both había. Many people, above all in Latin America, also say habían dos escuelas, but the standard form is había."
+        },
+        {
+          "text": "De niños siempre __ al campo los domingos.",
+          "translation": "As children we always went to the countryside on Sundays.",
+          "options": ["éramos", "íbamos", "iban"],
+          "answer": 1,
+          "why": "\"We went\" as a habit is íbamos, from ir. Éramos is \"we were\"."
+        }
+      ],
+      "build": [
+        { "en": "Every summer we went to my uncle's house.", "tiles": ["Todos los veranos", "íbamos", "a", "casa", "de", "mi tío."] },
+        { "en": "My cousin was shy, but very nice. (a girl)", "tiles": ["Mi", "prima", "era", "tímida,", "pero", "muy", "simpática."] },
+        { "en": "What were you like as a child? (to a man)", "tiles": ["¿Cómo", "eras", "de", "niño?"] }
+      ],
+      "grow": [
+        { "text": "Era tímida.", "translation": "I was shy. (a woman speaking)", "note": "What you were like: era." },
+        { "text": "De niña era muy tímida.", "translation": "As a girl I was very shy.", "note": "De niña sets the time." },
+        { "text": "De niña era muy tímida y no hablaba mucho.", "translation": "As a girl I was very shy and didn't talk much.", "note": "A habit: hablaba." },
+        { "text": "De niña era muy tímida y no hablaba mucho, pero ahora soy profesora.", "translation": "As a girl I was very shy and didn't talk much, but now I'm a teacher.", "note": "From then to now: era, soy." }
+      ],
+      "mistakes": [
+        { "en": "It was three o'clock.", "wrong": "Era las tres.", "right": "Eran las tres.", "why": "English always says \"it was\". Spanish counts the hours: las tres is plural, so eran." },
+        {
+          "en": "We used to see our cousins every week.",
+          "wrong": "Víamos a nuestros primos todas las semanas.",
+          "right": "Veíamos a nuestros primos todas las semanas.",
+          "why": "Ver keeps its e in this tense: veía, veíamos."
+        }
+      ],
+      "dialogue": {
+        "scene": "Marcos is looking at an old photo on Lucía's wall.",
+        "lines": [
+          { "who": "Marcos", "text": "¿Eres tú esta niña?", "translation": "Is this girl you?" },
+          { "who": "Lucía", "text": "Sí. Tenía seis años y era muy callada.", "translation": "Yes. I was six and very quiet." },
+          { "who": "Marcos", "text": "¿Tú, callada? ¿Y este niño? ¿Es tu primo?", "translation": "You, quiet? And this boy? Is he your cousin?" },
+          { "who": "Lucía", "text": "No, era el hijo de los vecinos. Veíamos dibujos animados en su casa.", "translation": "No, he was the neighbours' son. We used to watch cartoons at his house." },
+          { "who": "Marcos", "text": "¿Y cómo era?", "translation": "And what was he like?" },
+          { "who": "Lucía", "text": "Muy tímido. Siempre iba detrás de su madre.", "translation": "Very shy. He always walked behind his mother." },
+          { "who": "Marcos", "text": "¿Todavía lo ves?", "translation": "Do you still see him?" },
+          { "who": "Lucía", "text": "Todos los días. ¡Es el padre de mis hijos!", "translation": "Every day. He's the father of my children!" }
+        ],
+        "check": { "q": "Who is the boy in the photo?", "options": ["Lucía's cousin", "Lucía's brother", "Lucía's partner today"], "answer": 2, "why": "He was the neighbours' son then. Today he is el padre de mis hijos." }
+      },
+      "test": [
+        { "q": "Complete the sentence: Antes mis padres siempre ___ al trabajo en tren.", "options": ["iba", "iban", "eran", "íbamos"], "answer": 1, "why": "Mis padres is \"they\", and they went somewhere: iban." },
+        {
+          "q": "How do you say \"There were many people on the beach\"?",
+          "options": ["Había mucha gente en la playa.", "Habían mucha gente en la playa.", "Era mucha gente en la playa."],
+          "answer": 0,
+          "why": "Había is the past of hay. Besides, la gente is singular in Spanish, although it means many people."
+        }
+      ],
+      "culture": "In Spain, tío and tía are not only for the family. Friends call each other tío or tía all the time, a bit like \"mate\" in English. And cartoons have several names: dibujos animados in Spain, caricaturas in Mexico and dibujitos in Argentina."
+    },
+    {
+      "slug": "two-pasts",
+      "title": "Two pasts in one story",
+      "goal": "Tell a story: what was going on, and what happened then.",
+      "description": "Use both Spanish past tenses in one story: the imperfect paints the scene, the simple past says what happened. Dormía cuando sonó el teléfono.",
+      "intro": "Good stories have two layers. There is the scene: it was dark, it was raining, you were asleep. And there is the event: the phone rang. English shows this only sometimes. Spanish shows it every time, with its two past tenses.",
+      "sentence": {
+        "text": "Leía en el parque cuando un ladrón me robó el bolso.",
+        "translation": "I was reading in the park when a thief stole my bag.",
+        "parts": [
+          { "t": "Leía", "means": "I was reading", "note": "The scene. This was already going on.", "grammar": true },
+          { "t": "en", "means": "in" },
+          { "t": "el", "means": "the" },
+          { "t": "parque", "means": "park" },
+          { "t": "cuando", "means": "when", "note": "No mark, because it isn't a question." },
+          { "t": "un", "means": "a" },
+          { "t": "ladrón", "means": "thief" },
+          { "t": "me", "means": "from me", "note": "Spanish says from whom with me and then uses el, not mi." },
+          { "t": "robó", "means": "stole", "note": "The event. It breaks into the scene.", "grammar": true },
+          { "t": "el", "means": "the" },
+          { "t": "bolso.", "means": "bag" }
+        ]
+      },
+      "words": ["cuando-604", "robar", "sonar", "gritar", "el-ladron", "la-policia", "apagar", "asustar"],
+      "grammar": {
+        "title": "The scene and the event",
+        "body": [
+          "Use the imperfect, -aba and -ía, for the scene: what was going on, the weather, the time, how old people were, how things looked. Nothing moves forward yet.",
+          "Use the simple past, -é and -ó, for events: what happened next. Each of these verbs takes the story one step on.",
+          "Cuando often joins the two: Dormía cuando sonó el teléfono, \"I was asleep when the phone rang\". The sleeping was already going on. The ringing came into it.",
+          "Two events, one after the other, are both in the simple past: Apagué la luz y salí, \"I turned off the light and went out\". Two scenes side by side are both in the imperfect: Llovía y hacía frío."
+        ],
+        "pattern": "scene (-aba / -ía) + cuando + event (-é / -ó)",
+        "table": {
+          "head": ["The scene: what was going on", "The event: what happened"],
+          "rows": [
+            ["Dormía", "cuando sonó el teléfono."],
+            ["Llovía mucho", "cuando salimos del cine."],
+            ["Eran las diez", "cuando llegó la policía."],
+            ["Tenía ocho años", "cuando nos mudamos a Quito."],
+            ["La puerta estaba abierta", "cuando volví a casa."]
+          ]
+        },
+        "examples": [
+          { "text": "Llovía cuando salimos del cine.", "translation": "It was raining when we left the cinema." },
+          { "text": "La calle estaba tranquila cuando un perro me asustó.", "translation": "The street was quiet when a dog scared me." },
+          { "text": "El ladrón apagó la luz y salió por la ventana.", "translation": "The thief turned off the light and left through the window." }
+        ],
+        "tip": "Think of a film. The camera shows the room: -aba, -ía. Then something happens: -é, -ó. Ask \"and what happened then?\" to find the events.",
+        "check": {
+          "q": "Cenábamos cuando llegó Ana. What was already going on?",
+          "options": ["Ana's arrival", "Our dinner", "Nothing yet"],
+          "answer": 1,
+          "why": "Cenábamos is the scene: \"We were having dinner\". Llegó is the event that came into it."
+        }
+      },
+      "fill": [
+        {
+          "text": "Veíamos la tele cuando de repente __ el teléfono.",
+          "translation": "We were watching TV when suddenly the phone rang.",
+          "options": ["sonaba", "suena", "sonó"],
+          "answer": 2,
+          "why": "The ring breaks into the scene. It is the event: sonó."
+        },
+        {
+          "text": "__ las dos de la noche cuando llegó la policía.",
+          "translation": "It was two in the morning when the police arrived.",
+          "options": ["Eran", "Fueron", "Era"],
+          "answer": 0,
+          "why": "The time is part of the scene, so you need the imperfect, and two hours are plural: eran."
+        },
+        {
+          "text": "Yo __ cuando vino el ladrón, y no lo oí.",
+          "translation": "I was sleeping when the thief came, and I didn't hear him.",
+          "options": ["dormí", "dormía", "duermo"],
+          "answer": 1,
+          "why": "The sleep was already going on when the thief came: dormía."
+        }
+      ],
+      "build": [
+        { "en": "It was raining when we left the restaurant.", "tiles": ["Llovía", "cuando", "salimos", "del", "restaurante."] },
+        { "en": "The thief shouted when he saw the dog.", "tiles": ["El ladrón", "gritó", "cuando", "vio", "al", "perro."] },
+        { "en": "I was ten when we moved to Lima.", "tiles": ["Tenía", "diez años", "cuando", "nos mudamos", "a", "Lima."] }
+      ],
+      "grow": [
+        { "text": "Dormía.", "translation": "I was sleeping.", "note": "One word for the scene." },
+        { "text": "Eran las dos y dormía.", "translation": "It was two o'clock and I was sleeping.", "note": "The time belongs to the scene too." },
+        { "text": "Eran las dos y dormía cuando sonó el teléfono.", "translation": "It was two o'clock and I was sleeping when the phone rang.", "note": "Now something happens: sonó." },
+        {
+          "text": "Eran las dos y dormía cuando sonó el teléfono. Era la policía.",
+          "translation": "It was two o'clock and I was sleeping when the phone rang. It was the police.",
+          "note": "Who it was is a description again: era."
+        }
+      ],
+      "mistakes": [
+        { "en": "I was ten when we moved house.", "wrong": "Tuve diez años cuando nos mudamos.", "right": "Tenía diez años cuando nos mudamos.", "why": "Your age is the background of the story, not an event: tenía." },
+        { "en": "It was three o'clock when Leo arrived.", "wrong": "Fueron las tres cuando llegó Leo.", "right": "Eran las tres cuando llegó Leo.", "why": "The time is part of the scene as well, so it is eran." }
+      ],
+      "dialogue": {
+        "scene": "A police officer is talking to Carmen in her kitchen.",
+        "lines": [
+          { "who": "Officer", "text": "¿Qué pasó anoche, señora?", "translation": "What happened last night, madam?" },
+          { "who": "Carmen", "text": "Dormía cuando un ruido me despertó.", "translation": "I was sleeping when a noise woke me up." },
+          { "who": "Officer", "text": "¿Y qué hora era?", "translation": "And what time was it?" },
+          { "who": "Carmen", "text": "Eran las tres. Había un hombre en la cocina y comía mi tarta.", "translation": "It was three o'clock. There was a man in the kitchen, and he was eating my cake." },
+          { "who": "Officer", "text": "¿Un ladrón? ¿Y usted gritó?", "translation": "A thief? And did you shout?" },
+          { "who": "Carmen", "text": "Sí. Y él también gritó.", "translation": "Yes. And he shouted too." },
+          { "who": "Officer", "text": "¿Y cómo era?", "translation": "And what did he look like?" },
+          { "who": "Carmen", "text": "Alto, moreno, muy guapo… ¡Era mi hijo!", "translation": "Tall, dark, very handsome… It was my son!" }
+        ],
+        "check": {
+          "q": "Who was in the kitchen?",
+          "options": ["Carmen's son", "A thief", "A police officer"],
+          "answer": 0,
+          "why": "Era mi hijo. He was hungry at three in the morning, and his mother scared him as much as he scared her."
+        }
+      },
+      "test": [
+        {
+          "q": "Hacía sol, la gente bailaba y de repente un niño gritó. Which verb is the event?",
+          "options": ["hacía", "bailaba", "gritó"],
+          "answer": 2,
+          "why": "The sun and the dancing are the scene. De repente, \"suddenly\", brings the event: gritó."
+        },
+        {
+          "q": "Complete the sentence: Ana ___ en la ducha cuando sonó el móvil. (was)",
+          "options": ["estaba", "estuvo", "está", "estuve"],
+          "answer": 0,
+          "why": "She was already there when the phone rang, so it is the scene: estaba."
+        }
+      ],
+      "culture": "The emergency number in Spain is 112, as in the whole European Union. La policía is singular in Spanish, even for many officers: La policía llegó, \"The police arrived\". Some regions have their own police too, for example the Mossos d'Esquadra in Catalonia."
+    },
+    {
+      "slug": "i-was-doing",
+      "title": "I was doing … when",
+      "goal": "Say what you were in the middle of doing when something happened.",
+      "description": "Say what was happening at one moment in the past in Spanish: estaba leyendo, estábamos cenando. Learn mientras and where to put me, te and se.",
+      "intro": "\"What were you doing at eight last night?\" You know estoy leyendo, \"I'm reading\". Put estoy into the past and you have \"I was reading\". You also get a small word that joins two things going on side by side.",
+      "sentence": {
+        "text": "Estaba pintando el salón cuando oí un ruido.",
+        "translation": "I was painting the living room when I heard a noise.",
+        "parts": [
+          { "t": "Estaba", "means": "I was", "note": "The past of estoy.", "grammar": true },
+          { "t": "pintando", "means": "painting", "note": "The -ando form doesn't change.", "grammar": true },
+          { "t": "el", "means": "the" },
+          { "t": "salón", "means": "living room" },
+          { "t": "cuando", "means": "when" },
+          { "t": "oí", "means": "I heard", "note": "The event, so it is the simple past." },
+          { "t": "un", "means": "a" },
+          { "t": "ruido.", "means": "noise" }
+        ]
+      },
+      "words": ["mientras", "arreglar", "el-ruido", "pintar", "tocar", "el-jardin", "dormirse", "banyarse"],
+      "grammar": {
+        "title": "Estaba + -ando / -iendo",
+        "body": [
+          "Take estaba, estabas, estaba and add the form you know from estoy hablando: Estaba cenando, \"I was having dinner\". It puts you right in the middle of an action.",
+          "Cenaba cuando llamaste and Estaba cenando cuando llamaste are both right. The longer form is stronger: at that very moment. For habits, use the short form: De niño tocaba la guitarra.",
+          "Mientras is \"while\". It joins two actions that go on at the same time: Yo cocinaba mientras Leo ponía la mesa. It needs a verb after it: mientras yo cantaba. Before a noun alone, use durante, \"during\": durante la cena.",
+          "Me, te, se have two places, as with estoy: before estaba, or at the end of the second word. Me estaba bañando is the same as Estaba bañándome. The longer word needs a mark."
+        ],
+        "pattern": "estaba + -ando / -iendo + cuando + event",
+        "table": {
+          "head": ["Who", "estar", "With me, te, se"],
+          "rows": [
+            ["yo", "estaba pintando", "me estaba bañando"],
+            ["tú", "estabas pintando", "te estabas bañando"],
+            ["él, ella, usted", "estaba pintando", "se estaba bañando"],
+            ["nosotros", "estábamos pintando", "nos estábamos bañando"],
+            ["vosotros", "estabais pintando", "os estabais bañando"],
+            ["ellos, ustedes", "estaban pintando", "se estaban bañando"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Qué estabas haciendo a las ocho?", "translation": "What were you doing at eight?" },
+          { "text": "Nos estábamos bañando cuando empezó la tormenta.", "translation": "We were swimming when the storm began." },
+          { "text": "Rosa tocaba la guitarra mientras yo cantaba.", "translation": "Rosa played the guitar while I sang." }
+        ],
+        "tip": "Can you say \"in the middle of\"? In the middle of dinner: estaba cenando.",
+        "check": {
+          "q": "You were in the middle of dinner when the phone rang. What do you say?",
+          "options": ["Yo estaba cenar cuando sonó el teléfono.", "Estaba cenando cuando sonó el teléfono.", "Era cenando cuando sonó el teléfono."],
+          "answer": 1,
+          "why": "You need estar and the -ando form. Ser never goes with it here."
+        }
+      },
+      "fill": [
+        {
+          "text": "¿Qué __ haciendo ayer a las ocho, Nora?",
+          "translation": "What were you doing at eight yesterday, Nora?",
+          "options": ["eras", "estás", "estabas"],
+          "answer": 2,
+          "why": "Yesterday is past, and the helper verb is estar: estabas."
+        },
+        {
+          "text": "El niño se durmió __ yo leía.",
+          "translation": "The child fell asleep while I was reading.",
+          "options": ["mientras", "durante", "hasta"],
+          "answer": 0,
+          "why": "A verb follows, leía, so you need mientras. Durante comes before a noun."
+        },
+        {
+          "text": "Pablo estaba __ la bicicleta en el jardín.",
+          "translation": "Pablo was fixing the bicycle in the garden.",
+          "options": ["arreglado", "arreglando", "arreglar"],
+          "answer": 1,
+          "why": "After estaba, the action that is going on has -ando."
+        }
+      ],
+      "build": [
+        { "en": "The children were playing in the garden.", "tiles": ["Los niños", "estaban", "jugando", "en", "el jardín."] },
+        { "en": "I was cooking when I heard a horrible noise.", "tiles": ["Estaba", "cocinando", "cuando", "oí", "un", "ruido", "horrible."] },
+        {
+          "en": "Luis was singing while Rosa painted the door.",
+          "tiles": ["Luis", "cantaba", "mientras", "Rosa", "pintaba", "la puerta."],
+          "also": [["Luis", "cantaba", "mientras", "pintaba", "Rosa", "la puerta."]]
+        }
+      ],
+      "grow": [
+        { "text": "Estaba leyendo.", "translation": "I was reading.", "note": "In the middle of an action." },
+        { "text": "Estaba leyendo en la cama.", "translation": "I was reading in bed.", "note": "The place comes after the verb." },
+        { "text": "Estaba leyendo en la cama mientras Leo se duchaba.", "translation": "I was reading in bed while Leo was having a shower.", "note": "Mientras adds a second action at the same time." },
+        {
+          "text": "Estaba leyendo en la cama mientras Leo se duchaba, y de repente sonó el teléfono.",
+          "translation": "I was reading in bed while Leo was having a shower, and suddenly the phone rang.",
+          "note": "And then the event: sonó."
+        }
+      ],
+      "mistakes": [
+        { "en": "I was studying when you called.", "wrong": "Era estudiando cuando llamaste.", "right": "Estaba estudiando cuando llamaste.", "why": "For an action that is going on, \"was\" is estaba, never era." },
+        {
+          "en": "While I was cooking, the phone rang.",
+          "wrong": "Durante cocinaba, sonó el teléfono.",
+          "right": "Mientras cocinaba, sonó el teléfono.",
+          "why": "Durante only goes before a noun: durante la cena. Before a verb it is mientras."
+        }
+      ],
+      "dialogue": {
+        "scene": "Eva meets Javi, who lives in the flat above hers.",
+        "lines": [
+          { "who": "Eva", "text": "Javi, ¿qué estabais haciendo anoche a las doce?", "translation": "Javi, what were you all doing at twelve last night?" },
+          { "who": "Javi", "text": "¿Nosotros? Estábamos viendo una película.", "translation": "Us? We were watching a film." },
+          { "who": "Eva", "text": "¿Y ese ruido?", "translation": "And that noise?" },
+          { "who": "Javi", "text": "Ah… Luis estaba arreglando la mesa mientras yo tocaba la guitarra.", "translation": "Oh… Luis was fixing the table while I was playing the guitar." },
+          { "who": "Eva", "text": "¡Yo estaba intentando dormir!", "translation": "I was trying to sleep!" },
+          { "who": "Javi", "text": "Lo siento. ¿Y te dormiste?", "translation": "I'm sorry. And did you fall asleep?" },
+          { "who": "Eva", "text": "Sí, esta mañana. ¡En la oficina!", "translation": "Yes, this morning. At the office!" }
+        ],
+        "check": { "q": "Where did Eva fall asleep?", "options": ["In the bath", "In front of the TV", "At work"], "answer": 2, "why": "She says esta mañana, en la oficina. At night the table and the guitar kept her awake." }
+      },
+      "test": [
+        {
+          "q": "Someone asks: ¿Qué estabas haciendo cuando te llamé? Which answer fits?",
+          "options": ["Estaba pintando la cocina.", "Voy a pintar la cocina.", "Estoy pintando la cocina."],
+          "answer": 0,
+          "why": "The question has estabas, so you answer with estaba. Estoy pintando would be now."
+        },
+        {
+          "q": "How do you say \"I was having a bath\"?",
+          "options": ["Estaba me bañando.", "Me bañando estaba.", "Era bañándome.", "Me estaba bañando."],
+          "answer": 3,
+          "why": "Me goes before estaba or sticks to the end: estaba bañándome. It never stands between the two."
+        }
+      ],
+      "culture": "You play a game with jugar, but an instrument with tocar: jugar al fútbol, tocar la guitarra. The classical guitar as we know it today owes a lot to Antonio de Torres, a guitar maker from Almería in the south of Spain, who lived in the 19th century."
+    },
+    {
+      "slug": "had-already",
+      "title": "I had already left",
+      "goal": "Say what had already happened before something else in the past.",
+      "description": "Go one step further back in Spanish: había salido, habíamos cenado. Tell why you missed the train, what you had forgotten and when you realised it.",
+      "intro": "You run onto the platform, and the train isn't there. It had already left. In a story, some things happened before the others. For that step back you only need one new helper: había.",
+      "sentence": {
+        "text": "Cuando llegué al andén, el tren ya había salido.",
+        "translation": "When I got to the platform, the train had already left.",
+        "parts": [
+          { "t": "Cuando", "means": "when" },
+          { "t": "llegué", "means": "I arrived", "note": "The point in the past where you stand." },
+          { "t": "al", "means": "at the", "note": "a + el → al" },
+          { "t": "andén,", "means": "platform" },
+          { "t": "el", "means": "the" },
+          { "t": "tren", "means": "train" },
+          { "t": "ya", "means": "already", "note": "It goes in front of había." },
+          { "t": "había", "means": "had", "note": "The past of ha.", "grammar": true },
+          { "t": "salido.", "means": "left", "note": "The same form as in ha salido.", "grammar": true }
+        ]
+      },
+      "words": ["darse-cuenta", "la-cartera", "encender", "perder-el-tren", "el-despertador", "despedirse", "el-anden", "equivocado"],
+      "grammar": {
+        "title": "Había + -ado / -ido",
+        "body": [
+          "This tense has two parts, like he salido. Only the helper verb goes into the past: había, habías, había, habíamos, habíais, habían. The second part stays the same, with all the short forms: había visto, había hecho, había abierto.",
+          "Use it for something that happened before another moment in the past: No tenía dinero, porque había olvidado la cartera. First you forgot it. Later you had no money.",
+          "Ya, todavía no and nunca are often there, and they usually go before había: Ya habíamos cenado. Todavía no había llegado. Nothing goes between había and the second part.",
+          "A useful verb in stories is darse cuenta, \"to realise\": me di cuenta, se dio cuenta. Before a whole sentence it takes de que: Me di cuenta de que había perdido la cartera, \"I realised that I had lost my wallet\"."
+        ],
+        "pattern": "había, habías, había, habíamos, habíais, habían + -ado / -ido",
+        "table": {
+          "head": ["Who", "have left", "had left"],
+          "rows": [
+            ["yo", "he salido", "había salido"],
+            ["tú", "has salido", "habías salido"],
+            ["él, ella, usted", "ha salido", "había salido"],
+            ["nosotros", "hemos salido", "habíamos salido"],
+            ["vosotros", "habéis salido", "habíais salido"],
+            ["ellos, ustedes", "han salido", "habían salido"]
+          ]
+        },
+        "examples": [
+          { "text": "Ya habíamos cenado cuando llamaste.", "translation": "We had already had dinner when you called." },
+          { "text": "Me di cuenta de que había perdido la cartera.", "translation": "I realised that I had lost my wallet." },
+          { "text": "Ana ya se había despedido de todos cuando llegó el taxi.", "translation": "Ana had already said goodbye to everybody when the taxi arrived." }
+        ],
+        "tip": "Where English says \"had done\", Spanish says había hecho. This is one of the places where the two languages think alike.",
+        "check": {
+          "q": "Cuando llegó Ana, ya habíamos comido. What happened first?",
+          "options": ["Ana arrived", "We ate", "Both at the same time"],
+          "answer": 1,
+          "why": "Habíamos comido is one step further back. When Ana arrived, the meal was over."
+        }
+      },
+      "fill": [
+        {
+          "text": "Cuando llamaste, todavía no me __ levantado.",
+          "translation": "When you called, I hadn't got up yet.",
+          "options": ["era", "había", "tenía"],
+          "answer": 1,
+          "why": "\"Had\" in this tense is always haber, never tener: había."
+        },
+        {
+          "text": "Cuando llegó Leo, ya __ encendido la luz.",
+          "translation": "When Leo arrived, we had already turned on the light.",
+          "options": ["habían", "hemos", "habíamos"],
+          "answer": 2,
+          "why": "\"We had\" is habíamos. Hemos would be \"we have\"."
+        },
+        {
+          "text": "No tenía dinero, porque había __ la cartera en casa.",
+          "translation": "I had no money, because I had left my wallet at home.",
+          "options": ["olvidado", "olvidada", "olvidar"],
+          "answer": 0,
+          "why": "After había the form always ends in -o. It doesn't follow la cartera."
+        }
+      ],
+      "build": [
+        { "en": "I realised too late.", "tiles": ["Me", "di", "cuenta", "demasiado", "tarde."] },
+        { "en": "When I got up, Ana had already gone out.", "tiles": ["Cuando", "me", "levanté,", "Ana ya", "había", "salido."] },
+        { "en": "The alarm clock hadn't rung.", "tiles": ["El despertador", "no", "había", "sonado."] }
+      ],
+      "grow": [
+        { "text": "Había salido de casa.", "translation": "I had left home.", "note": "Había and salido belong together." },
+        { "text": "Ya había salido de casa.", "translation": "I had already left home.", "note": "Ya goes in front of both." },
+        { "text": "Ya había salido de casa cuando me di cuenta.", "translation": "I had already left home when I realised.", "note": "The later event is in the simple past: me di cuenta." },
+        {
+          "text": "Ya había salido de casa cuando me di cuenta: había olvidado la cartera.",
+          "translation": "I had already left home when I realised: I had forgotten my wallet.",
+          "note": "The forgetting came before that, so había again."
+        }
+      ],
+      "mistakes": [
+        { "en": "The train had left.", "wrong": "El tren tuvo salido.", "right": "El tren había salido.", "why": "\"Had\" as a helper verb is haber. Tener is only for things you have." },
+        {
+          "en": "I only realised the problem very late.",
+          "wrong": "Realicé el problema muy tarde.",
+          "right": "Me di cuenta del problema muy tarde.",
+          "why": "Realizar looks like \"realise\", but it means \"to carry out\". To realise is darse cuenta de."
+        }
+      ],
+      "dialogue": {
+        "scene": "Irene and Marcos wanted to go on a trip together. On the next day they talk on the phone.",
+        "lines": [
+          { "who": "Irene", "text": "¿Qué te pasó ayer? Te esperé en el andén.", "translation": "What happened to you yesterday? I waited for you on the platform." },
+          { "who": "Marcos", "text": "El despertador no sonó. Cuando me levanté, ya eran las nueve.", "translation": "The alarm clock didn't ring. When I got up, it was already nine." },
+          { "who": "Irene", "text": "¿Y cogiste un taxi?", "translation": "And did you take a taxi?" },
+          { "who": "Marcos", "text": "Sí, pero había olvidado la cartera y tuve que volver.", "translation": "Yes, but I had forgotten my wallet and had to go back." },
+          { "who": "Irene", "text": "¿Perdiste el tren, entonces?", "translation": "So you missed the train?" },
+          { "who": "Marcos", "text": "No, llegué a la estación a las diez menos cinco. ¡Pero tú no estabas!", "translation": "No, I got to the station at five to ten. But you weren't there!" },
+          { "who": "Irene", "text": "¡Yo estaba en el andén!", "translation": "I was on the platform!" },
+          { "who": "Marcos", "text": "Sí, tú sí. Yo había ido a la estación equivocada.", "translation": "Yes, you were. I had gone to the wrong station." }
+        ],
+        "check": {
+          "q": "Why didn't Marcos and Irene meet?",
+          "options": ["Irene had already left", "Marcos was at another station", "The taxi had an accident"],
+          "answer": 1,
+          "why": "Yo había ido a la estación equivocada: he had gone to the wrong station, and he realised it too late."
+        }
+      },
+      "story": {
+        "title": "The last train",
+        "lines": [
+          { "text": "Eran las once de la noche y Nora volvía a casa en tren.", "translation": "It was eleven at night and Nora was going home by train." },
+          { "text": "Estaba muy cansada, porque había trabajado todo el día.", "translation": "She was very tired, because she had worked all day." },
+          { "text": "Mientras miraba por la ventana, se durmió.", "translation": "While she was looking out of the window, she fell asleep." },
+          { "text": "Cuando se despertó, el tren ya había llegado y todos habían bajado.", "translation": "When she woke up, the train had already arrived and everybody had got off." },
+          { "text": "Cogió la maleta, salió al andén y encendió el móvil.", "translation": "She took her suitcase, went out onto the platform and turned on her mobile." },
+          { "text": "Su hermana la había llamado diez veces.", "translation": "Her sister had called her ten times." },
+          { "text": "De repente oyó un ruido: ¡era el mar!", "translation": "Suddenly she heard a noise: it was the sea!" },
+          { "text": "Nora se dio cuenta de que había cogido el tren equivocado.", "translation": "Nora realised that she had taken the wrong train." },
+          { "text": "\"¿Y ahora qué haces?\", preguntó su hermana por teléfono.", "translation": "\"And what are you doing now?\" her sister asked on the phone." },
+          { "text": "Nora miró la playa y contestó: \"Empiezo las vacaciones\".", "translation": "Nora looked at the beach and answered: \"I'm starting my holidays.\"" }
+        ],
+        "check": {
+          "q": "Why was Nora at the seaside?",
+          "options": ["She had planned a holiday there", "She was visiting her sister", "She had taken the wrong train"],
+          "answer": 2,
+          "why": "Había cogido el tren equivocado. The holiday was only her idea afterwards."
+        }
+      },
+      "test": [
+        {
+          "q": "Complete the sentence: Cuando volvimos, los niños ya se ___ acostado.",
+          "options": ["habían", "había", "han", "habíamos"],
+          "answer": 0,
+          "why": "Los niños is \"they\", and going to bed came before we got back: habían."
+        },
+        {
+          "q": "How do you say \"I realised at the station\"?",
+          "options": ["Realicé en la estación.", "Fui cuenta en la estación.", "Me di cuenta en la estación."],
+          "answer": 2,
+          "why": "To realise is darse cuenta: me di cuenta. Realizar means \"to carry out\"."
+        }
+      ],
+      "culture": "Spain's high-speed trains are called AVE, short for Alta Velocidad Española, and ave is also a word for \"bird\". At the big stations your bags go through a scanner first, and the gate closes shortly before the train leaves. So don't arrive at the last second."
+    }
+  ]
+}

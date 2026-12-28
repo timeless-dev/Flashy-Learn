@@ -1,0 +1,645 @@
+{
+  "slug": "likes-and-wishes",
+  "title": "Likes and wishes",
+  "goal": "Say what you like, what you want, what you can do and what you plan.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "say-what-you-like",
+      "title": "Say what you like: me gusta in Spanish",
+      "goal": "Say what you like and don't like, and ask a friend about their tastes.",
+      "description": "Talk about films, pets, chocolate and dancing in Spanish. Learn when to say me gusta and when me gustan, and how to agree or disagree with a friend.",
+      "intro": "Spanish doesn't really say \"I like dogs\". It says \"dogs please me\". That sounds strange at first, but it explains why you see me gusta in one sentence and me gustan in the next.",
+      "words": ["gustar", "el-cine", "el-perro", "la-playa", "mucho", "bailar", "el-gato", "el-chocolate"],
+      "grammar": {
+        "title": "Me gusta or me gustan?",
+        "body": [
+          "Me gusta el cine means \"I like the cinema\", word for word \"the cinema pleases me\". The thing you like decides the form. One thing takes gusta: me gusta la playa. More than one takes gustan: me gustan los perros. An activity takes gusta: me gusta bailar.",
+          "Change me to te to talk to a friend: ¿Te gusta el cine? To say you don't like something, put no first: No me gusta la playa.",
+          "Two mistakes are common. Don't say \"yo gusto\" for \"I like\". And don't leave out el, la, los or las: English says \"I like dogs\", but Spanish says me gustan los perros."
+        ],
+        "pattern": "me / te + gusta + one thing or activity, gustan + several things",
+        "examples": [
+          { "text": "Me gusta el cine.", "translation": "I like the cinema." },
+          { "text": "Me gustan los perros.", "translation": "I like dogs." },
+          { "text": "No me gusta la playa.", "translation": "I don't like the beach." }
+        ],
+        "tip": "Look at the thing, not at yourself. If you see los or las, you need gustan.",
+        "check": {
+          "q": "How do you say \"I like cats\"?",
+          "options": ["Me gusta los gatos.", "Me gustan los gatos.", "Yo gusto los gatos."],
+          "answer": 1,
+          "why": "Los gatos is more than one, so the verb is gustan. It doesn't matter that only you like them."
+        },
+        "table": {
+          "head": ["What you like", "Form", "Example"],
+          "rows": [
+            ["one thing", "me gusta", "Me gusta el cine."],
+            ["several things", "me gustan", "Me gustan los gatos."],
+            ["an activity", "me gusta", "Me gusta bailar."],
+            ["asking a friend", "te gusta, te gustan", "¿Te gusta la playa?"]
+          ]
+        }
+      },
+      "dialogue": {
+        "scene": "Alba and Diego are friends. They are planning their weekend.",
+        "lines": [
+          { "who": "Alba", "text": "¿Te gusta bailar?", "translation": "Do you like dancing?" },
+          { "who": "Diego", "text": "No, no me gusta. ¿Y a ti?", "translation": "No, I don't. And you?" },
+          { "who": "Alba", "text": "A mí sí, me gusta mucho.", "translation": "I do, I like it a lot." },
+          { "who": "Diego", "text": "A mí me gusta el cine.", "translation": "I like the cinema." },
+          { "who": "Alba", "text": "¡A mí también! ¿Te gustan las películas de terror?", "translation": "Me too! Do you like horror films?" },
+          { "who": "Diego", "text": "¡Sí, me gustan mucho!", "translation": "Yes, I like them a lot!" }
+        ],
+        "check": {
+          "q": "What do Alba and Diego both like?",
+          "options": ["Dancing", "The beach", "The cinema"],
+          "answer": 2,
+          "why": "Diego says me gusta el cine, and Alba answers a mí también, \"me too\". Only Alba likes dancing."
+        }
+      },
+      "build": [
+        { "en": "I like the beach a lot.", "tiles": ["Me", "gusta", "mucho", "la", "playa."] },
+        { "en": "I don't like cats.", "tiles": ["No", "me", "gustan", "los", "gatos."] },
+        { "en": "I don't like dancing, but I like the cinema.", "tiles": ["No me gusta", "bailar,", "pero", "me gusta", "el cine."] }
+      ],
+      "test": [
+        {
+          "q": "You want to ask a friend: \"Do you like chocolate?\"",
+          "options": ["¿Tú gustas el chocolate?", "¿Te gustas el chocolate?", "¿Te gusta el chocolate?", "¿Te gusta chocolate?"],
+          "answer": 2,
+          "why": "Chocolate is one thing, so you use gusta, with te for \"you\". Spanish also needs el here."
+        },
+        {
+          "q": "A friend says: Me gusta el cine. You like it too. What do you say?",
+          "options": ["A mí también.", "Yo también.", "Yo gusto también."],
+          "answer": 0,
+          "why": "With me gusta, \"me too\" is a mí también. Yo también goes with sentences such as vivo aquí."
+        }
+      ],
+      "culture": "Be careful with people. Me gustas, said to someone, usually means that you are attracted to them. To say that you like someone as a person, use me cae bien, which works in Spain and in Latin America.",
+      "sentence": {
+        "text": "Me gusta el chocolate y me gustan los perros.",
+        "translation": "I like chocolate and I like dogs.",
+        "parts": [
+          { "t": "Me", "means": "to me", "note": "Word for word: \"to me it is pleasing\"." },
+          { "t": "gusta", "means": "is pleasing", "note": "One thing, el chocolate, so it is gusta.", "grammar": true },
+          { "t": "el", "means": "the", "note": "English leaves it out. Spanish needs it." },
+          { "t": "chocolate", "means": "chocolate" },
+          { "t": "y", "means": "and" },
+          { "t": "me", "means": "to me" },
+          { "t": "gustan", "means": "are pleasing", "note": "Several, los perros, so it gets an -n.", "grammar": true },
+          { "t": "los", "means": "the" },
+          { "t": "perros.", "means": "dogs" }
+        ]
+      },
+      "fill": [
+        { "text": "¿Te __ los perros?", "translation": "Do you like dogs?", "options": ["gusta", "gustas", "gustan"], "answer": 2, "why": "Los perros are several, so the verb is gustan." },
+        { "text": "__ gusta mucho leer.", "translation": "I like reading a lot.", "options": ["Yo", "Me", "Te"], "answer": 1, "why": "The reading pleases me, so you need me and not yo." },
+        { "text": "Me gusta __ música.", "translation": "I like music.", "options": ["la", "el", "los"], "answer": 0, "why": "Spanish keeps the article, and música is feminine: la música." }
+      ],
+      "grow": [
+        { "text": "Me gusta el cine.", "translation": "I like the cinema.", "note": "One thing: gusta, with el." },
+        { "text": "Me gusta mucho el cine.", "translation": "I like the cinema a lot.", "note": "Mucho goes right after the verb." },
+        { "text": "Me gusta mucho el cine, pero no me gusta bailar.", "translation": "I like the cinema a lot, but I don't like dancing.", "note": "No goes before me. An activity takes gusta." },
+        {
+          "text": "Me gusta mucho el cine, pero no me gusta bailar. ¿Y a ti?",
+          "translation": "I like the cinema a lot, but I don't like dancing. And you?",
+          "note": "With gustar, \"and you?\" is ¿Y a ti?, because the question is what pleases you."
+        }
+      ],
+      "mistakes": [
+        { "en": "I like chocolate.", "wrong": "Me gusta chocolate.", "right": "Me gusta el chocolate.", "why": "English has no \"the\" here. In Spanish the thing you like needs its article." },
+        { "en": "I like dogs and cats.", "wrong": "Me gusta los perros y los gatos.", "right": "Me gustan los perros y los gatos.", "why": "Dogs and cats are several, so gusta needs an -n." }
+      ]
+    },
+    {
+      "slug": "what-others-like",
+      "title": "What others like: le gusta, nos gusta",
+      "goal": "Say what other people like and love, and agree or disagree with them.",
+      "description": "Say what he, she, we and they like in Spanish with le, nos, os and les gusta. Learn a mí también, a mí tampoco and how to say that you love something.",
+      "intro": "You can talk about your own taste. Now you add everybody else's: your sister loves travelling, your neighbours don't like football. The verb stays as it is. Only the little word in front of it changes.",
+      "sentence": {
+        "text": "A Leo le gusta cocinar y a mí me encanta viajar.",
+        "translation": "Leo likes cooking and I love travelling.",
+        "parts": [
+          { "t": "A", "means": "to", "note": "It introduces the person who likes something.", "grammar": true },
+          { "t": "Leo", "means": "Leo" },
+          { "t": "le", "means": "to him", "note": "You need it although Leo is already named.", "grammar": true },
+          { "t": "gusta", "means": "is pleasing" },
+          { "t": "cocinar", "means": "to cook, cooking" },
+          { "t": "y", "means": "and" },
+          { "t": "a", "means": "to" },
+          { "t": "mí", "means": "me", "note": "It stresses me, in contrast to Leo.", "grammar": true },
+          { "t": "me", "means": "to me" },
+          { "t": "encanta", "means": "delights", "note": "Stronger than gusta: you love it." },
+          { "t": "viajar.", "means": "to travel, travelling" }
+        ]
+      },
+      "words": ["encantar", "el-deporte", "cantar", "tampoco", "cocinar", "viajar", "el-futbol", "yo-tambien"],
+      "grammar": {
+        "title": "Me, te, le, nos, os, les + gusta",
+        "body": [
+          "The verb still looks at the thing: gusta for one thing or an activity, gustan for several. The little word says who likes it: me, te, le, nos, os, les.",
+          "Le can be him, her or usted, and les can be them or ustedes. To make it clear, put a and the person in front: A Ana le gusta el deporte. You need both, a Ana and le.",
+          "To agree, say a mí también after a positive sentence and a mí tampoco after a sentence with no. To disagree, say a mí no or a mí sí. With normal verbs it is yo también and yo tampoco: Trabajo aquí. Yo también.",
+          "Encantar works like gustar and means that you love a thing or an activity. It is strong enough without mucho: Me encanta cantar."
+        ],
+        "pattern": "(a + person) + me, te, le, nos, os, les + gusta / gustan",
+        "table": {
+          "head": ["To stress it", "Little word", "Example"],
+          "rows": [
+            ["a mí", "me", "Me gusta el fútbol."],
+            ["a ti", "te", "¿Te gusta cocinar?"],
+            ["a él, a ella, a usted", "le", "A Eva le gusta cantar."],
+            ["a nosotros", "nos", "Nos gustan los perros."],
+            ["a vosotros", "os", "¿Os gusta viajar?"],
+            ["a ellos, a ellas, a ustedes", "les", "A mis padres les gusta bailar."]
+          ]
+        },
+        "examples": [
+          { "text": "A Ana le encanta cantar.", "translation": "Ana loves singing." },
+          { "text": "No nos gusta el fútbol.", "translation": "We don't like football." },
+          { "text": "A mis abuelos les gustan los deportes.", "translation": "My grandparents like sports." }
+        ],
+        "tip": "If your sentence starts with the name of the person who likes something, put a in front: not Leo, but a Leo.",
+        "check": {
+          "q": "How do you say \"Marta likes sport\"?",
+          "options": ["Marta le gusta el deporte.", "A Marta le gusta el deporte.", "Marta gusta el deporte."],
+          "answer": 1,
+          "why": "Sport is pleasing to Marta, so she needs a. And le has to be there too."
+        }
+      },
+      "fill": [
+        {
+          "text": "A mis hermanos __ gusta el fútbol.",
+          "translation": "My brothers like football.",
+          "options": ["le", "les", "nos"],
+          "answer": 1,
+          "why": "Mis hermanos are several people, \"to them\" is les. Gusta stays, because football is one thing."
+        },
+        {
+          "text": "A Carmen y a mí nos __ los gatos.",
+          "translation": "Carmen and I love cats.",
+          "options": ["encantan", "encanta", "encantamos"],
+          "answer": 0,
+          "why": "The verb looks at the cats, and they are several: encantan."
+        },
+        {
+          "text": "A Pablo no le gusta cocinar, y a mí __.",
+          "translation": "Pablo doesn't like cooking, and neither do I.",
+          "options": ["también", "mucho", "tampoco"],
+          "answer": 2,
+          "why": "After a sentence with no, \"neither\" is tampoco. También goes after a positive sentence."
+        }
+      ],
+      "build": [
+        { "en": "Eva loves travelling.", "tiles": ["A", "Eva", "le", "encanta", "viajar."] },
+        { "en": "My parents don't like football.", "tiles": ["A mis", "padres", "no", "les", "gusta", "el fútbol."] },
+        { "en": "Do you like dogs? (to friends in Spain)", "tiles": ["¿Os", "gustan", "los", "perros?"] }
+      ],
+      "grow": [
+        { "text": "Le gusta cantar.", "translation": "He or she likes singing.", "note": "Le doesn't say who it is." },
+        { "text": "A Javi le gusta cantar.", "translation": "Javi likes singing.", "note": "A Javi makes it clear. Le stays." },
+        { "text": "A Javi le gusta cantar en la ducha.", "translation": "Javi likes singing in the shower.", "note": "The place comes after the activity." },
+        {
+          "text": "A Javi le gusta cantar en la ducha, pero a sus vecinos no.",
+          "translation": "Javi likes singing in the shower, but his neighbours don't.",
+          "note": "The neighbours need a too. After no you can stop: les gusta is understood."
+        }
+      ],
+      "mistakes": [
+        { "en": "My sister likes dancing.", "wrong": "Mi hermana le gusta bailar.", "right": "A mi hermana le gusta bailar.", "why": "Dancing pleases her, so she isn't the subject of the sentence. She needs a." },
+        { "en": "I love football.", "wrong": "Me encanto el fútbol.", "right": "Me encanta el fútbol.", "why": "The verb looks at football, not at you. So it is encanta, never encanto." }
+      ],
+      "dialogue": {
+        "scene": "Tom has a new flatmate, Luis. Ana wants to know more.",
+        "lines": [
+          { "who": "Ana", "text": "¿Cómo es Luis?", "translation": "What's Luis like?" },
+          { "who": "Tom", "text": "Muy simpático. Le encanta cocinar.", "translation": "Very nice. He loves cooking." },
+          { "who": "Ana", "text": "¡Qué bien! A mí no me gusta cocinar.", "translation": "How nice! I don't like cooking." },
+          { "who": "Tom", "text": "A mí tampoco. Y le gusta mucho la música.", "translation": "Me neither. And he likes music a lot." },
+          { "who": "Ana", "text": "¿Le gusta cantar?", "translation": "Does he like singing?" },
+          { "who": "Tom", "text": "Sí. ¡Canta a las seis de la mañana!", "translation": "Yes. He sings at six in the morning!" },
+          { "who": "Ana", "text": "¿Y a los vecinos les gusta?", "translation": "And do the neighbours like it?" },
+          { "who": "Tom", "text": "No. ¡Y a mí tampoco!", "translation": "No. And neither do I!" }
+        ],
+        "check": {
+          "q": "What do Ana and Tom have in common?",
+          "options": ["They love music", "They don't like cooking", "They sing in the morning"],
+          "answer": 1,
+          "why": "Ana says a mí no me gusta cocinar, and Tom answers a mí tampoco, \"me neither\"."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend says: Me encanta viajar. You love it too. What do you say?",
+          "options": ["Yo también.", "A mí tampoco.", "A mí también."],
+          "answer": 2,
+          "why": "The sentence has me, so your answer needs a mí. It is positive, so it is también."
+        },
+        { "q": "Complete the sentence: A Pablo y a Rosa ___ gusta el deporte.", "options": ["le", "os", "nos", "les"], "answer": 3, "why": "Pablo and Rosa are two people, so \"to them\" is les." }
+      ],
+      "culture": "Encantar is for things and activities. To someone in your family or to your partner you say te quiero, \"I love you\". Football is fútbol in Spain and South America, but in Mexico people say futbol, without a mark and with the loud part at the end."
+    },
+    {
+      "slug": "want-and-prefer",
+      "title": "Want, prefer, think: e becomes ie",
+      "goal": "Say what you want to do, what you prefer and what you understand.",
+      "description": "Learn the Spanish verbs that change e to ie: quiero, prefiero, empiezo, cierro, entiendo and pienso. Say what you want to do and what you would rather do.",
+      "intro": "You order with quiero, but the verb is querer. Where does the i come from? A whole family of verbs does this, and once you see the pattern you know them all. You also learn how to say what you want to do, not only what you want to have.",
+      "sentence": {
+        "text": "Prefiero leer, pero mis amigos quieren bailar.",
+        "translation": "I prefer to read, but my friends want to dance.",
+        "parts": [
+          { "t": "Prefiero", "means": "I prefer", "note": "From preferir: the second e becomes ie.", "grammar": true },
+          { "t": "leer,", "means": "to read", "note": "The second verb keeps its dictionary form." },
+          { "t": "pero", "means": "but" },
+          { "t": "mis", "means": "my" },
+          { "t": "amigos", "means": "friends" },
+          { "t": "quieren", "means": "they want", "note": "From querer: e becomes ie.", "grammar": true },
+          { "t": "bailar.", "means": "to dance", "note": "No word for \"to\" in front." }
+        ]
+      },
+      "words": ["preferir", "empezar", "cerrar", "pensar", "entender", "la-pelicula", "el-helado", "la-cerveza"],
+      "grammar": {
+        "title": "When the e is loud, it becomes ie",
+        "body": [
+          "In some verbs the last e before the ending changes to ie: querer, quiero; preferir, prefiero; empezar, empiezo; cerrar, cierro; entender, entiendo; pensar, pienso. The endings are the normal ones.",
+          "The change happens only where this e is the loud part of the word. With nosotros and vosotros the ending is loud, so the e stays: queremos, queréis.",
+          "After querer and preferir you can put a second verb. It stays in the dictionary form, and there is no word for \"to\": Quiero bailar. Prefiero leer.",
+          "You can't see from the dictionary form which verbs change. Beber doesn't, for example. So learn the \"I\" form together with the verb: cerrar, cierro."
+        ],
+        "pattern": "e → ie, but not with nosotros and vosotros",
+        "table": {
+          "head": ["Who", "querer", "preferir", "empezar"],
+          "rows": [
+            ["yo", "quiero", "prefiero", "empiezo"],
+            ["tú", "quieres", "prefieres", "empiezas"],
+            ["él, ella, usted", "quiere", "prefiere", "empieza"],
+            ["nosotros", "queremos", "preferimos", "empezamos"],
+            ["vosotros", "queréis", "preferís", "empezáis"],
+            ["ellos, ellas, ustedes", "quieren", "prefieren", "empiezan"]
+          ]
+        },
+        "examples": [
+          { "text": "La película empieza a las ocho.", "translation": "The film starts at eight." },
+          { "text": "No entiendo la pregunta.", "translation": "I don't understand the question." },
+          { "text": "¿Preferís té o café?", "translation": "Do you prefer tea or coffee? (to friends in Spain)" }
+        ],
+        "tip": "Say the forms aloud. Where your voice presses on the e, it breaks into two sounds: ie.",
+        "check": {
+          "q": "How do you say \"We want an ice cream\"?",
+          "options": ["Quieremos un helado.", "Queremos un helado.", "Quieren un helado."],
+          "answer": 1,
+          "why": "With \"we\" the ending is loud, so the e doesn't change: queremos."
+        }
+      },
+      "fill": [
+        {
+          "text": "El supermercado __ a las nueve.",
+          "translation": "The supermarket closes at nine.",
+          "options": ["cierra", "cerra", "cerramos"],
+          "answer": 0,
+          "why": "The supermarket is \"it\", and there the e of cerrar becomes ie."
+        },
+        {
+          "text": "Mis padres __ ir al cine.",
+          "translation": "My parents prefer to go to the cinema.",
+          "options": ["preferen", "prefieren", "preferimos"],
+          "answer": 1,
+          "why": "Mis padres are \"they\": the e becomes ie, and the ending is -en."
+        },
+        {
+          "text": "Marta no quiere __ hoy.",
+          "translation": "Marta doesn't want to cook today.",
+          "options": ["cocina", "a cocinar", "cocinar"],
+          "answer": 2,
+          "why": "After querer, the second verb keeps its dictionary form, and no a comes in between."
+        }
+      ],
+      "build": [
+        { "en": "I prefer to go to the beach.", "tiles": ["Prefiero", "ir", "a la", "playa."] },
+        { "en": "What time does the film start?", "tiles": ["¿A qué", "hora", "empieza", "la", "película?"] },
+        { "en": "We want to close the window.", "tiles": ["Queremos", "cerrar", "la", "ventana."] }
+      ],
+      "grow": [
+        { "text": "Quiero un helado.", "translation": "I want an ice cream.", "note": "Quiero with a thing." },
+        { "text": "Quiero comer un helado.", "translation": "I want to eat an ice cream.", "note": "Quiero with a verb. Comer stays in the dictionary form." },
+        { "text": "Quiero comer un helado, pero Eva prefiere una cerveza.", "translation": "I want to eat an ice cream, but Eva prefers a beer.", "note": "Eva is \"she\": prefiere." },
+        {
+          "text": "Quiero comer un helado, pero Eva prefiere una cerveza y Luis no entiende la pregunta.",
+          "translation": "I want to eat an ice cream, but Eva prefers a beer and Luis doesn't understand the question.",
+          "note": "Entender belongs to the same family: entiende."
+        }
+      ],
+      "mistakes": [
+        { "en": "I want to dance.", "wrong": "Quiero a bailar.", "right": "Quiero bailar.", "why": "The \"to\" is already in bailar. Nothing goes between the two verbs." },
+        { "en": "We don't understand the question.", "wrong": "No entiendemos la pregunta.", "right": "No entendemos la pregunta.", "why": "With \"we\" the loud part is the ending, so the e stays as it is." }
+      ],
+      "dialogue": {
+        "scene": "Friday evening. Marcos and Lucía are making plans.",
+        "lines": [
+          { "who": "Marcos", "text": "¿Quieres ir al cine?", "translation": "Do you want to go to the cinema?" },
+          { "who": "Lucía", "text": "Sí. ¿A qué hora empieza la película?", "translation": "Yes. What time does the film start?" },
+          { "who": "Marcos", "text": "A las diez. Es una película alemana.", "translation": "At ten. It's a German film." },
+          { "who": "Lucía", "text": "¿En alemán? Yo no entiendo el alemán.", "translation": "In German? I don't understand German." },
+          { "who": "Marcos", "text": "Yo tampoco. ¿Prefieres un helado?", "translation": "Me neither. Would you rather have an ice cream?" },
+          { "who": "Lucía", "text": "¡Sí! El helado habla todos los idiomas.", "translation": "Yes! Ice cream speaks every language." }
+        ],
+        "check": {
+          "q": "Why do they decide against the film?",
+          "options": ["It starts too late", "It is in German", "The cinema is closed"],
+          "answer": 1,
+          "why": "Lucía says no entiendo el alemán, and Marcos doesn't understand it either."
+        }
+      },
+      "test": [
+        { "q": "Which form of cerrar goes with nosotros?", "options": ["cerramos", "cierramos", "cierran"], "answer": 0, "why": "Nosotros keeps the plain e. Cierran is the form for ellos." },
+        {
+          "q": "A friend looks at you and asks: ¿Qué piensas? What do they want to know?",
+          "options": ["What you want to eat", "What you prefer", "What you think"],
+          "answer": 2,
+          "why": "Piensas is the tú form of pensar, \"to think\". Prefer would be prefieres."
+        }
+      ],
+      "culture": "In Spain, most foreign films are shown with Spanish voices. If you want to hear the actors themselves, look for the letters VOSE on the programme. They mean that the film is in the original language with Spanish subtitles."
+    },
+    {
+      "slug": "can-you",
+      "title": "Can you? puedo, duermo, juego",
+      "goal": "Say what you can and can't do, ask for a favour and talk about skills.",
+      "description": "Say I can in Spanish with puedo, ask a friend for a favour with ¿Puedes…? and learn the verbs that change o to ue. Plus: when \"can\" is saber.",
+      "intro": "In the last lesson an e became ie. Now an o becomes ue, in the same places. The most important verb of this group is poder, \"can\". But careful: \"I can swim\" is sometimes a different verb in Spanish.",
+      "sentence": {
+        "text": "Sé conducir, pero hoy no puedo.",
+        "translation": "I can drive, but today I can't.",
+        "parts": [
+          { "t": "Sé", "means": "I know how to", "note": "From saber. For something you have learned.", "grammar": true },
+          { "t": "conducir,", "means": "to drive", "note": "The dictionary form. On its own, \"I drive\" is conduzco." },
+          { "t": "pero", "means": "but" },
+          { "t": "hoy", "means": "today" },
+          { "t": "no", "means": "not" },
+          { "t": "puedo.", "means": "I can", "note": "From poder: o becomes ue. For what is possible now.", "grammar": true }
+        ]
+      },
+      "words": ["poder", "saber", "dormir", "jugar", "volver", "encontrar", "nadar", "conducir"],
+      "grammar": {
+        "title": "O becomes ue, and two verbs for \"can\"",
+        "body": [
+          "In the verbs of this lesson, the o becomes ue when it is the loud part: poder, puedo; dormir, duermo; volver, vuelvo; encontrar, encuentro. Nosotros and vosotros keep the o: podemos, podéis. Jugar does the same with its u: juego, but jugamos.",
+          "Poder with a second verb in the dictionary form means \"can\": Puedo ir mañana. With ¿Puedes…? you ask a friend for something: ¿Puedes cerrar la puerta?",
+          "For a skill, something you have learned, Spanish uses saber, \"to know\": Sé nadar, \"I can swim\". The forms are sé, sabes, sabe, sabemos, sabéis, saben. No puedo nadar says nothing about the skill. It means that something stops you, a bad arm for example.",
+          "With games and sports, people in Spain say jugar a: Juego al fútbol. In Latin America many people leave out the al: Juego fútbol."
+        ],
+        "pattern": "puedo + verb: it is possible / sé + verb: I have learned it",
+        "table": {
+          "head": ["Who", "poder", "dormir", "jugar"],
+          "rows": [
+            ["yo", "puedo", "duermo", "juego"],
+            ["tú", "puedes", "duermes", "juegas"],
+            ["él, ella, usted", "puede", "duerme", "juega"],
+            ["nosotros", "podemos", "dormimos", "jugamos"],
+            ["vosotros", "podéis", "dormís", "jugáis"],
+            ["ellos, ellas, ustedes", "pueden", "duermen", "juegan"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Puedes cerrar la ventana, por favor?", "translation": "Can you close the window, please?" },
+          { "text": "Mi hermana sabe conducir.", "translation": "My sister can drive." },
+          { "text": "No encuentro mis llaves.", "translation": "I can't find my keys." }
+        ],
+        "tip": "Saber is in your head and stays there. Poder depends on the day.",
+        "check": {
+          "q": "You learned to swim as a child. How do you tell someone that you have this skill?",
+          "options": ["Puedo nadar.", "Sé a nadar.", "Sé nadar."],
+          "answer": 2,
+          "why": "Something you have learned goes with saber, and the second verb follows directly."
+        }
+      },
+      "fill": [
+        {
+          "text": "Mis hijos __ al fútbol los sábados.",
+          "translation": "My children play football on Saturdays.",
+          "options": ["juegan", "jugan", "juega"],
+          "answer": 0,
+          "why": "Mis hijos are \"they\". The u of jugar becomes ue: juegan."
+        },
+        {
+          "text": "No __ mi móvil. ¿Dónde está?",
+          "translation": "I can't find my phone. Where is it?",
+          "options": ["encontro", "encuentra", "encuentro"],
+          "answer": 2,
+          "why": "The o becomes ue, and the ending for \"I\" is -o."
+        },
+        {
+          "text": "¿__ cerrar la puerta, por favor?",
+          "translation": "Can you close the door, please? (to a friend)",
+          "options": ["Sabes", "Puedes", "Puedo"],
+          "answer": 1,
+          "why": "You ask for a favour, not for a skill, so you need poder, in the form for tú."
+        }
+      ],
+      "build": [
+        { "en": "Can you come back at six? (to a friend)", "tiles": ["¿Puedes", "volver", "a", "las", "seis?"] },
+        { "en": "My father can't drive today.", "tiles": ["Mi", "padre", "no", "puede", "conducir", "hoy."] },
+        { "en": "On Sundays we play in the park.", "tiles": ["Los", "domingos", "jugamos", "en el", "parque."] }
+      ],
+      "grow": [
+        { "text": "¿Puedes volver?", "translation": "Can you come back?", "note": "Poder, then the second verb in the dictionary form." },
+        { "text": "¿Puedes volver a casa?", "translation": "Can you come back home?", "note": "The way home needs a." },
+        { "text": "¿Puedes volver a casa a las ocho?", "translation": "Can you come back home at eight?", "note": "The time comes with a las." },
+        {
+          "text": "¿Puedes volver a casa a las ocho, por favor? No encuentro mis llaves.",
+          "translation": "Can you come back home at eight, please? I can't find my keys.",
+          "note": "Spanish says \"I don't find\". It needs no word for \"can\" here."
+        }
+      ],
+      "mistakes": [
+        { "en": "We can go tomorrow.", "wrong": "Puedemos ir mañana.", "right": "Podemos ir mañana.", "why": "With \"we\" the o doesn't change, because the ending is the loud part." },
+        { "en": "I can't sleep.", "wrong": "No puedo duermo.", "right": "No puedo dormir.", "why": "Only the first verb shows the person. The second one stays in the dictionary form." }
+      ],
+      "dialogue": {
+        "scene": "Diego calls his friend Nora on Saturday evening.",
+        "lines": [
+          { "who": "Diego", "text": "¿Puedes jugar al fútbol mañana?", "translation": "Can you play football tomorrow?" },
+          { "who": "Nora", "text": "¿A qué hora?", "translation": "What time?" },
+          { "who": "Diego", "text": "A las nueve.", "translation": "At nine." },
+          { "who": "Nora", "text": "¿Un domingo? ¡A las nueve duermo!", "translation": "On a Sunday? At nine I'm asleep!" },
+          { "who": "Diego", "text": "¿Y a las doce?", "translation": "And at twelve?" },
+          { "who": "Nora", "text": "A las doce sí puedo. Pero, Diego… no sé jugar.", "translation": "At twelve I can. But, Diego… I can't play." },
+          { "who": "Diego", "text": "Nosotros tampoco. ¡Es perfecto!", "translation": "Neither can we. It's perfect!" }
+        ],
+        "check": {
+          "q": "Why is it no problem that Nora can't play?",
+          "options": ["The others can't play either", "She only wants to watch", "Diego is a good teacher"],
+          "answer": 0,
+          "why": "Nora says no sé jugar: she has never learned it. Diego answers nosotros tampoco."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks you: ¿Sabes conducir? What do they want to know?",
+          "options": ["If you have your car here", "If you have learned to drive", "If you want to drive today"],
+          "answer": 1,
+          "why": "Saber with a verb is about a skill. ¿Puedes conducir? would ask if it is possible now."
+        },
+        {
+          "q": "Complete the sentence: Nosotros ___ a casa a las diez.",
+          "options": ["vuelvemos", "vuelven", "volvemos", "volver"],
+          "answer": 2,
+          "why": "With nosotros the o stays: volvemos. Vuelven is the form for ellos."
+        }
+      ],
+      "culture": "Conducir is the word for driving in Spain. In most of Latin America people say manejar. The car changes too: el coche in Spain and Mexico, el carro in Colombia and Venezuela, el auto in Argentina and Chile."
+    },
+    {
+      "slug": "make-plans",
+      "title": "Make plans: voy a …",
+      "goal": "Say what you are going to do and suggest a plan to friends.",
+      "description": "Talk about your plans in Spanish with voy a and a verb: voy a descansar, vamos a visitar un museo. Ask friends about their weekend and suggest something.",
+      "intro": "English says \"I'm going to buy\", and Spanish does the same: voy a comprar. You know all the forms of ir already, so from today you can talk about the future.",
+      "sentence": {
+        "text": "Este fin de semana voy a visitar un museo.",
+        "translation": "This weekend I'm going to visit a museum.",
+        "parts": [
+          { "t": "Este", "means": "this" },
+          { "t": "fin de semana", "means": "weekend", "note": "Word for word \"end of week\"." },
+          { "t": "voy", "means": "I'm going", "note": "From ir. Only this verb shows who it is.", "grammar": true },
+          { "t": "a", "means": "to", "note": "You always need it between the two verbs.", "grammar": true },
+          { "t": "visitar", "means": "to visit", "note": "The dictionary form.", "grammar": true },
+          { "t": "un", "means": "a" },
+          { "t": "museo.", "means": "museum" }
+        ]
+      },
+      "words": ["comprar", "visitar", "descansar", "el-viaje", "el-museo", "pronto", "luego", "que-haces-este-fin-de-semana"],
+      "grammar": {
+        "title": "Ir + a + verb",
+        "body": [
+          "For a plan, take the form of ir, then a, then the second verb in the dictionary form: Voy a comprar un libro. It works like \"going to\" in English.",
+          "To say no, put no before the form of ir: No voy a trabajar mañana.",
+          "Vamos a can mean \"we're going to\" and also \"let's\": ¡Vamos a bailar! With a question you suggest something: ¿Vamos al museo?, \"Shall we go to the museum?\"",
+          "If the time is clear, the plain present is often enough, as in ¿Qué haces este fin de semana?, \"What are you doing this weekend?\" Haces comes from hacer, \"to do\"."
+        ],
+        "pattern": "voy, vas, va, vamos, vais, van + a + verb",
+        "table": {
+          "head": ["Who", "Form", "Example"],
+          "rows": [
+            ["yo", "voy a", "Voy a descansar."],
+            ["tú", "vas a", "¿Vas a comprar un móvil?"],
+            ["él, ella, usted", "va a", "Eva va a cocinar."],
+            ["nosotros", "vamos a", "Vamos a visitar el museo."],
+            ["vosotros", "vais a", "¿Vais a bailar?"],
+            ["ellos, ellas, ustedes", "van a", "Mis padres van a viajar."]
+          ]
+        },
+        "examples": [
+          { "text": "Mañana voy a descansar.", "translation": "Tomorrow I'm going to rest." },
+          { "text": "¿Vamos al museo el domingo?", "translation": "Shall we go to the museum on Sunday?" },
+          { "text": "Luis va a volver pronto.", "translation": "Luis is going to come back soon." }
+        ],
+        "tip": "Count three pieces: voy, a, descansar. If you only have two, the a is missing.",
+        "check": {
+          "q": "How do you say \"Ana is going to buy a car\"?",
+          "options": ["Ana va comprar un coche.", "Ana va a comprar un coche.", "Ana va a compra un coche."],
+          "answer": 1,
+          "why": "You need all three pieces: va, a and the dictionary form comprar."
+        }
+      },
+      "fill": [
+        {
+          "text": "Mañana __ a descansar.",
+          "translation": "Tomorrow we're going to rest.",
+          "options": ["vamos", "voy", "van"],
+          "answer": 0,
+          "why": "\"We\" is vamos. The other two pieces, a and descansar, never change."
+        },
+        {
+          "text": "Voy a __ un libro para el viaje.",
+          "translation": "I'm going to buy a book for the trip.",
+          "options": ["compro", "compra", "comprar"],
+          "answer": 2,
+          "why": "After voy a, the verb stays in the dictionary form."
+        },
+        {
+          "text": "No estoy en casa, pero vuelvo __.",
+          "translation": "I'm not at home, but I'll be back soon.",
+          "options": ["lejos", "pronto", "mucho"],
+          "answer": 1,
+          "why": "Pronto is \"soon\". The plain present vuelvo is enough, because pronto shows that you mean the future."
+        }
+      ],
+      "build": [
+        { "en": "Are you going to buy this book? (to a friend)", "tiles": ["¿Vas", "a", "comprar", "este", "libro?"] },
+        { "en": "We're not going to travel in August.", "tiles": ["No", "vamos", "a", "viajar", "en", "agosto."] },
+        { "en": "My sister is going to visit the museum.", "tiles": ["Mi", "hermana", "va", "a", "visitar", "el", "museo."] }
+      ],
+      "grow": [
+        { "text": "Voy a descansar.", "translation": "I'm going to rest.", "note": "Three pieces: voy, a, descansar." },
+        { "text": "Este fin de semana voy a descansar.", "translation": "This weekend I'm going to rest.", "note": "The time can open the sentence." },
+        {
+          "text": "Este fin de semana voy a descansar y luego voy a visitar a mi abuela.",
+          "translation": "This weekend I'm going to rest, and then I'm going to visit my grandmother.",
+          "note": "Before a person you visit there is an extra a: visitar a mi abuela, but visitar un museo."
+        },
+        {
+          "text": "Este fin de semana voy a descansar y luego voy a visitar a mi abuela. Y tú, ¿qué haces?",
+          "translation": "This weekend I'm going to rest, and then I'm going to visit my grandmother. And you, what are you doing?",
+          "note": "For the question back, the plain present is enough."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm going to sleep.", "wrong": "Voy dormir.", "right": "Voy a dormir.", "why": "Between ir and the second verb there has to be an a." },
+        { "en": "Marta is going to cook.", "wrong": "Marta va a cocina.", "right": "Marta va a cocinar.", "why": "Only ir shows the person. The second verb keeps the ending of the dictionary." }
+      ],
+      "dialogue": {
+        "scene": "Thursday at the office. Lucía and Tom are having a coffee.",
+        "lines": [
+          { "who": "Lucía", "text": "¿Qué haces este fin de semana?", "translation": "What are you doing this weekend?" },
+          { "who": "Tom", "text": "El sábado voy a visitar el museo.", "translation": "On Saturday I'm going to visit the museum." },
+          { "who": "Lucía", "text": "¿Y luego?", "translation": "And then?" },
+          { "who": "Tom", "text": "Luego voy a comer con Eva. ¿Y tú?", "translation": "Then I'm going to have lunch with Eva. And you?" },
+          { "who": "Lucía", "text": "Yo voy a dormir, descansar y comer helado.", "translation": "I'm going to sleep, rest and eat ice cream." },
+          { "who": "Tom", "text": "¿Y el domingo?", "translation": "And on Sunday?" },
+          { "who": "Lucía", "text": "El domingo también. ¡Es un plan perfecto!", "translation": "On Sunday too. It's a perfect plan!" }
+        ],
+        "check": {
+          "q": "What is Lucía going to do on Sunday?",
+          "options": ["Visit a museum", "Have lunch with Eva", "Rest and eat ice cream"],
+          "answer": 2,
+          "why": "El domingo también: she is going to do the same as on Saturday. The museum and the lunch are Tom's plans."
+        }
+      },
+      "story": {
+        "title": "Three days in Cádiz",
+        "lines": [
+          { "text": "Pronto vamos a viajar a Cádiz: mi hermano Javi, su perro y yo.", "translation": "Soon we're going to travel to Cádiz: my brother Javi, his dog and I." },
+          { "text": "Vamos el viernes y volvemos el domingo.", "translation": "We're going on Friday and coming back on Sunday." },
+          { "text": "Yo quiero visitar un museo y comer en un restaurante.", "translation": "I want to visit a museum and eat in a restaurant." },
+          { "text": "Javi prefiere la playa. Va a nadar y luego va a dormir.", "translation": "Javi prefers the beach. He's going to swim, and then he's going to sleep." },
+          { "text": "El perro no puede entrar en el museo, pero le encanta la playa.", "translation": "The dog can't go into the museum, but it loves the beach." },
+          { "text": "¿Qué vamos a hacer? Tengo un plan.", "translation": "What are we going to do? I have a plan." },
+          { "text": "El sábado voy a ir al museo, y Javi va a estar en la playa con el perro.", "translation": "On Saturday I'm going to go to the museum, and Javi is going to be on the beach with the dog." },
+          { "text": "Y el domingo vamos a comer los tres cerca de la playa.", "translation": "And on Sunday the three of us are going to have lunch near the beach." },
+          { "text": "El viaje va a ser perfecto, y el perro está muy contento.", "translation": "The trip is going to be perfect, and the dog is very happy." }
+        ],
+        "check": {
+          "q": "Why does the dog stay with Javi on Saturday?",
+          "options": ["Dogs can't go into the museum", "The dog doesn't like the beach", "The dog wants to sleep at home"],
+          "answer": 0,
+          "why": "El perro no puede entrar en el museo. So it goes to the beach with Javi, and it loves that."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend asks you: ¿Vamos al cine? What do they mean?",
+          "options": ["They go to the cinema every week", "They want to know if you are at the cinema", "They would like to go with you"],
+          "answer": 2,
+          "why": "A question with vamos is an invitation: \"Shall we go?\""
+        },
+        { "q": "Complete the sentence: Mis vecinos ___ a comprar una casa.", "options": ["va", "van", "vais", "vamos"], "answer": 1, "why": "Mis vecinos are \"they\", so the form of ir is van." }
+      ],
+      "culture": "Many museums in Spain, the Prado in Madrid among them, have certain hours when you can go in for free. A lot of museums are closed on Mondays, so check the times before you make a plan."
+    }
+  ]
+}

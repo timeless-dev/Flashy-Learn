@@ -1,0 +1,645 @@
+{
+  "slug": "what-have-you-done",
+  "title": "What have you done?",
+  "goal": "Talk about what you have done, already and not yet.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "i-have-done",
+      "title": "I have done: he hablado",
+      "goal": "Say what you have done today or this week.",
+      "description": "Learn the first Spanish past tense: he, has, ha plus -ado or -ido. Say what you have done today, what you have lost and what you haven't finished.",
+      "intro": "So far you have talked about now and about plans. This is your first past tense, and it looks a lot like English: \"I have finished\" is he terminado. You need six short words and two endings.",
+      "sentence": {
+        "text": "Hoy he perdido la maleta en la estación.",
+        "translation": "I've lost my suitcase at the station today.",
+        "parts": [
+          { "t": "Hoy", "means": "today", "note": "Today isn't over yet. That is the typical time for this tense." },
+          { "t": "he", "means": "I have", "note": "The helper verb, for \"I\". The h is silent.", "grammar": true },
+          { "t": "perdido", "means": "lost", "note": "From perder. The -er ending becomes -ido.", "grammar": true },
+          { "t": "la", "means": "the", "note": "\"The\" is enough. Everybody knows it is your own suitcase." },
+          { "t": "maleta", "means": "suitcase" },
+          { "t": "en", "means": "at" },
+          { "t": "la", "means": "the" },
+          { "t": "estación.", "means": "station" }
+        ]
+      },
+      "words": ["terminar", "perder", "recibir", "la-maleta", "olvidar", "la-reunion", "la-oficina", "el-correo"],
+      "grammar": {
+        "title": "He, has, ha + -ado or -ido",
+        "body": [
+          "This past tense has two parts, as in English. The first is the helper verb haber, \"to have\". It changes with the person: he, has, ha, hemos, habéis, han. It only helps other verbs. For things you own, the verb is still tener.",
+          "The second part comes from the main verb: -ar becomes -ado, and -er and -ir become -ido: terminar, terminado; perder, perdido; recibir, recibido. After he, has or ha it never changes: Ana ha terminado, ellas han terminado.",
+          "Keep the two parts together. No and small words such as lo or me go in front of both: No he terminado. Lo he perdido. Me he levantado tarde.",
+          "Use it for a time that isn't over: hoy, esta semana, este año. That is how most of Spain speaks. In Latin America people often use another past tense here, the one you learn in unit 12, but they understand you without any trouble."
+        ],
+        "pattern": "he, has, ha, hemos, habéis, han + -ado / -ido",
+        "table": {
+          "head": ["Who", "haber", "-ar: terminar", "-er / -ir: perder"],
+          "rows": [
+            ["yo", "he", "he terminado", "he perdido"],
+            ["tú", "has", "has terminado", "has perdido"],
+            ["él, ella, usted", "ha", "ha terminado", "ha perdido"],
+            ["nosotros", "hemos", "hemos terminado", "hemos perdido"],
+            ["vosotros", "habéis", "habéis terminado", "habéis perdido"],
+            ["ellos, ustedes", "han", "han terminado", "han perdido"]
+          ]
+        },
+        "examples": [
+          { "text": "Hoy no he trabajado.", "translation": "I haven't worked today." },
+          { "text": "¿Has recibido mi correo?", "translation": "Have you got my email?" },
+          { "text": "Esta semana hemos tenido tres reuniones.", "translation": "We've had three meetings this week." }
+        ],
+        "tip": "He, has, ha is as close as English \"I've\". You can't put anything between the two parts, so say them in one breath: hehablado, hascomido.",
+        "check": {
+          "q": "How do you say \"Ana has finished\"?",
+          "options": ["Ana ha terminada.", "Ana ha terminado.", "Ana tiene terminado."],
+          "answer": 1,
+          "why": "The helper verb is haber, not tener, and terminado keeps its -o even when you talk about a woman."
+        }
+      },
+      "fill": [
+        {
+          "text": "Leo __ olvidado las llaves en la oficina.",
+          "translation": "Leo has left his keys at the office.",
+          "options": ["ha", "has", "he"],
+          "answer": 0,
+          "why": "Leo is \"he\", so you need ha. He is the form for \"I\", even though it looks like the English word."
+        },
+        { "text": "Hoy no he __ correo.", "translation": "I haven't received any mail today.", "options": ["recibo", "recibado", "recibido"], "answer": 2, "why": "Recibir is an -ir verb, so it takes -ido." },
+        {
+          "text": "¿__ terminado los deberes, niños?",
+          "translation": "Have you finished your homework, children?",
+          "options": ["Has", "Habéis", "Hemos"],
+          "answer": 1,
+          "why": "You talk to several children, so in Spain it is habéis. In Latin America you would say han."
+        }
+      ],
+      "build": [
+        { "en": "We've worked a lot this week.", "tiles": ["Esta semana", "hemos", "trabajado", "mucho."] },
+        { "en": "Ana has left her bag at the office.", "tiles": ["Ana", "ha", "olvidado", "el bolso", "en", "la oficina."] },
+        { "en": "Have you lost your keys? (to a friend)", "tiles": ["¿Has", "perdido", "las", "llaves?"] }
+      ],
+      "grow": [
+        { "text": "He trabajado.", "translation": "I've worked.", "note": "Two words: he for \"I have\", trabajado for \"worked\"." },
+        { "text": "He trabajado mucho.", "translation": "I've worked a lot.", "note": "Mucho comes after both parts, never between them." },
+        { "text": "Hoy he trabajado mucho.", "translation": "I've worked a lot today.", "note": "Hoy likes to stand at the beginning." },
+        { "text": "Hoy he trabajado mucho y no he comido.", "translation": "I've worked a lot today and I haven't eaten.", "note": "For \"not\", put no in front of he." },
+        { "text": "Hoy he trabajado mucho y no he comido, pero he terminado.", "translation": "I've worked a lot today and I haven't eaten, but I've finished.", "note": "Say he again for each new verb." }
+      ],
+      "mistakes": [
+        { "en": "I haven't finished.", "wrong": "He no terminado.", "right": "No he terminado.", "why": "In English \"not\" goes between the two parts. In Spanish nothing does, so no comes first." },
+        { "en": "Marta has lost her suitcase.", "wrong": "Marta ha perdida la maleta.", "right": "Marta ha perdido la maleta.", "why": "After ha the ending is -o for everybody. It follows neither Marta nor maleta." }
+      ],
+      "dialogue": {
+        "scene": "Marta meets her colleague Diego in front of the office.",
+        "lines": [
+          { "who": "Marta", "text": "Hola, Diego. ¿Ha terminado la reunión?", "translation": "Hi, Diego. Has the meeting finished?" },
+          { "who": "Diego", "text": "Sí, después de tres horas. ¡Y no he comido!", "translation": "Yes, after three hours. And I haven't eaten!" },
+          { "who": "Marta", "text": "¿Has recibido mi correo?", "translation": "Have you got my email?" },
+          { "who": "Diego", "text": "No, hoy no lo he abierto. ¿Qué pasa?", "translation": "No, I haven't opened it today. What's the matter?" },
+          { "who": "Marta", "text": "He olvidado las llaves de casa en tu coche.", "translation": "I've left my house keys in your car." },
+          { "who": "Diego", "text": "Marta… esta semana he vendido el coche.", "translation": "Marta… I've sold the car this week." }
+        ],
+        "check": {
+          "q": "Why can't Diego give Marta her keys?",
+          "options": ["He has lost them", "He is still in the meeting", "He has sold the car"],
+          "answer": 2,
+          "why": "Diego says he vendido el coche. The keys are in it, and the car now belongs to somebody else."
+        }
+      },
+      "test": [
+        {
+          "q": "Ana and Leo have missed the bus. Complete the sentence: Ana y Leo ___ perdido el autobús.",
+          "options": ["ha", "hemos", "habéis", "han"],
+          "answer": 3,
+          "why": "Ana y Leo are \"they\", so you need han. Perder el autobús is \"to miss the bus\"."
+        },
+        { "q": "How do you say \"I haven't slept today\"?", "options": ["Hoy no he dormido.", "Hoy he no dormido.", "Hoy no dormido."], "answer": 0, "why": "No goes in front of he, and you can't leave out he." }
+      ],
+      "culture": "The post office in Spain is called Correos, and its letterboxes are yellow. El correo is the post, but in everyday life un correo is very often an email. Some people say un email or un mail instead."
+    },
+    {
+      "slug": "seen-and-broken",
+      "title": "Seen, done, broken: short forms",
+      "goal": "Say what you have seen, done, written or broken.",
+      "description": "A few very common Spanish verbs don't take -ado or -ido: hecho, visto, dicho, puesto, roto and more. Learn them in two small groups.",
+      "intro": "English has \"seen\", \"done\" and \"broken\" instead of \"seed\", \"doed\" and \"breaked\". Spanish has a few verbs like that too, and they are the ones you need every day. The good news: there are only about ten.",
+      "sentence": {
+        "text": "¡Hemos roto el cristal de la ventana!",
+        "translation": "We've broken the window pane!",
+        "parts": [
+          { "t": "¡Hemos", "means": "we have", "note": "The helper verb is regular, as always.", "grammar": true },
+          { "t": "roto", "means": "broken", "note": "From romper. Not \"rompido\".", "grammar": true },
+          { "t": "el", "means": "the" },
+          { "t": "cristal", "means": "glass, pane" },
+          { "t": "de", "means": "of" },
+          { "t": "la", "means": "the" },
+          { "t": "ventana!", "means": "window" }
+        ]
+      },
+      "words": ["abrir", "romper", "la-carta", "descubrir", "la-noticia", "el-cristal", "devolver", "morir"],
+      "grammar": {
+        "title": "Short forms to learn by heart",
+        "body": [
+          "He, has, ha stay the same. Only the second part is special. Most of these forms end in -to: abierto, escrito, puesto, roto, visto, vuelto, muerto. Two end in -cho: hecho, dicho.",
+          "If a verb hides inside a longer one, the form does too. Descubrir works like abrir: descubierto. Devolver works like volver: devuelto.",
+          "Volver is \"to come back\" yourself. Devolver is \"to give something back\": Leo ha vuelto, \"Leo is back\". Leo ha devuelto el libro, \"Leo has returned the book\".",
+          "After he, has or ha these forms never change: He roto las gafas. After estar they describe a thing, and then the ending follows it: Las gafas están rotas. La puerta está abierta."
+        ],
+        "pattern": "he + hecho, dicho / visto, puesto, escrito, abierto, roto, vuelto, muerto",
+        "table": {
+          "head": ["Verb", "Form", "Meaning"],
+          "rows": [
+            ["hacer", "hecho", "done, made"],
+            ["decir", "dicho", "said"],
+            ["ver", "visto", "seen"],
+            ["poner", "puesto", "put"],
+            ["escribir", "escrito", "written"],
+            ["abrir", "abierto", "opened"],
+            ["descubrir", "descubierto", "discovered"],
+            ["romper", "roto", "broken"],
+            ["volver", "vuelto", "come back"],
+            ["devolver", "devuelto", "given back"],
+            ["morir", "muerto", "died"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Has visto la noticia?", "translation": "Have you seen the news?" },
+          { "text": "Han abierto un restaurante nuevo.", "translation": "They've opened a new restaurant." },
+          { "text": "¿Quién ha dicho eso?", "translation": "Who said that?" }
+        ],
+        "tip": "Learn them as short sentences about a bad day: He roto el móvil. No he hecho la compra. He dicho una cosa horrible.",
+        "check": {
+          "q": "How do you say \"I've written a letter\"?",
+          "options": ["He escrito una carta.", "He escribido una carta.", "He escrita una carta."],
+          "answer": 0,
+          "why": "Escribir has the short form escrito. After he it never takes the -a of carta."
+        }
+      },
+      "fill": [
+        { "text": "¿Qué has __ hoy?", "translation": "What have you done today?", "options": ["hacido", "hecho", "hacer"], "answer": 1, "why": "Hacer has a special form: hecho. \"Hacido\" doesn't exist." },
+        {
+          "text": "Ana ha __ las llaves en el bolso.",
+          "translation": "Ana has put the keys in her bag.",
+          "options": ["ponido", "puestas", "puesto"],
+          "answer": 2,
+          "why": "Poner becomes puesto, and after ha it keeps its -o, although there are several keys."
+        },
+        {
+          "text": "Javi no ha __ el libro a la biblioteca.",
+          "translation": "Javi hasn't returned the book to the library.",
+          "options": ["vuelto", "devuelto", "devolvido"],
+          "answer": 1,
+          "why": "To give something back is devolver, devuelto. Vuelto is for a person who comes back."
+        }
+      ],
+      "build": [
+        { "en": "Who has opened the window?", "tiles": ["¿Quién", "ha", "abierto", "la", "ventana?"] },
+        { "en": "The cat has broken a bottle.", "tiles": ["El", "gato", "ha", "roto", "una", "botella."] },
+        { "en": "My grandparents haven't come back.", "tiles": ["Mis", "abuelos", "no", "han", "vuelto."] }
+      ],
+      "grow": [
+        { "text": "He visto a Pablo.", "translation": "I've seen Pablo.", "note": "Pablo is a person, so there is an a in front of him." },
+        { "text": "Hoy he visto a Pablo.", "translation": "I've seen Pablo today.", "note": "Hoy goes at the beginning, not between he and visto." },
+        { "text": "Hoy he visto a Pablo y me ha dicho una cosa.", "translation": "I've seen Pablo today and he told me something.", "note": "Me, \"to me\", stands in front of ha." },
+        {
+          "text": "Hoy he visto a Pablo y me ha dicho una cosa: ha escrito un libro.",
+          "translation": "I've seen Pablo today and he told me something: he has written a book.",
+          "note": "Three short forms in one sentence: visto, dicho, escrito."
+        }
+      ],
+      "mistakes": [
+        { "en": "I've done the shopping.", "wrong": "He hacido la compra.", "right": "He hecho la compra.", "why": "Hacer is one of the special verbs. The form is hecho, with a silent h." },
+        {
+          "en": "Leo has opened the door.",
+          "wrong": "Leo ha abrido la puerta.",
+          "right": "Leo ha abierto la puerta.",
+          "why": "\"Abrido\" sounds logical, but the form is abierto. You know it from está abierto, \"it's open\"."
+        }
+      ],
+      "dialogue": {
+        "scene": "Eva comes home to the flat she shares with Luis and a cat.",
+        "lines": [
+          { "who": "Eva", "text": "Luis, ¿has visto la ventana? ¡El cristal está roto!", "translation": "Luis, have you seen the window? The glass is broken!" },
+          { "who": "Luis", "text": "Sí, lo he visto. Ha sido el gato.", "translation": "Yes, I've seen it. It was the cat." },
+          { "who": "Eva", "text": "¿El gato? ¿Y cómo lo ha hecho?", "translation": "The cat? And how did it do that?" },
+          { "who": "Luis", "text": "Ha estado jugando en el salón.", "translation": "It's been playing in the living room." },
+          { "who": "Eva", "text": "¿Y quién ha puesto tus botas de fútbol en el sofá?", "translation": "And who put your football boots on the sofa?" },
+          { "who": "Luis", "text": "Eh… ¿también el gato?", "translation": "Er… the cat as well?" }
+        ],
+        "check": { "q": "Who has probably broken the window?", "options": ["The cat", "Eva", "Luis"], "answer": 2, "why": "His football boots are in the living room. Ha sido el gato is only his excuse." }
+      },
+      "test": [
+        {
+          "q": "Which sentence is right?",
+          "options": ["He descubrido un pueblo muy bonito.", "He descubierta un pueblo muy bonito.", "He descubierto un pueblo muy bonito."],
+          "answer": 2,
+          "why": "Descubrir works like abrir: abierto, descubierto. After he the ending stays -o."
+        },
+        {
+          "q": "You read: Ha muerto un médico muy famoso. What has happened?",
+          "options": ["A famous doctor has moved", "A famous doctor has died", "A famous doctor has opened a hospital"],
+          "answer": 1,
+          "why": "Muerto comes from morir, \"to die\"."
+        }
+      ],
+      "culture": "In a restaurant in Spain, la carta is the menu where you choose each dish. El menú, or el menú del día, is something else: a set lunch with a first course, a second course and usually a drink, for one fixed price."
+    },
+    {
+      "slug": "already-and-not-yet",
+      "title": "Already, not yet, ever, never",
+      "goal": "Say what you have already done and what you have never tried.",
+      "description": "Use ya, todavía no, alguna vez and nunca in Spanish to talk about your experiences: places you have been to, food you have tried, things still to do.",
+      "intro": "\"Have you ever been to Mexico?\" \"Not yet.\" Travel, food, films: many good conversations start with your experiences. You have the tense for it. Now you add the small words that go with it.",
+      "sentence": {
+        "text": "Ya he probado la paella, pero todavía no he estado en Valencia.",
+        "translation": "I've already tried paella, but I haven't been to Valencia yet.",
+        "parts": [
+          { "t": "Ya", "means": "already", "note": "It stands before he.", "grammar": true },
+          { "t": "he", "means": "I have" },
+          { "t": "probado", "means": "tried, tasted" },
+          { "t": "la", "means": "the" },
+          { "t": "paella,", "means": "paella" },
+          { "t": "pero", "means": "but" },
+          { "t": "todavía", "means": "yet, still", "note": "Together with no it is \"not yet\".", "grammar": true },
+          { "t": "no", "means": "not", "note": "It comes after todavía and before he.", "grammar": true },
+          { "t": "he", "means": "I have" },
+          { "t": "estado", "means": "been", "note": "From estar, because it is about being in a place." },
+          { "t": "en", "means": "in" },
+          { "t": "Valencia.", "means": "Valencia" }
+        ]
+      },
+      "words": ["ya", "todavia", "probar", "el-extranjero", "alguno", "ninguno", "la-experiencia", "la-isla"],
+      "grammar": {
+        "title": "Ya, todavía no, alguna vez, nunca",
+        "body": [
+          "Ya is \"already\": Ya he comido. In a question it is often \"yet\": ¿Ya has comido? You can also put it at the end: ¿Has comido ya? \"Not yet\" is todavía no: Todavía no he comido. As a short answer, just say Todavía no.",
+          "For \"ever\", ask with alguna vez, \"some time\": ¿Has estado alguna vez en Perú? \"Never\" is nunca. It goes before he: Nunca he estado en Perú. Or you say no at the beginning and nunca later: No he estado nunca en Perú.",
+          "Alguno is \"some\" or \"any\", ninguno is \"not any\". Before a masculine noun they lose the -o and get a mark: algún libro, ningún libro. Before a feminine noun they are alguna and ninguna: alguna isla, ninguna isla.",
+          "When ninguno comes after the verb, the verb needs a no as well: No he visto ninguna isla. In English two negatives are a mistake. In Spanish they belong together."
+        ],
+        "pattern": "ya he … / todavía no he … / ¿has … alguna vez? / nunca he …",
+        "table": {
+          "head": ["English", "Spanish", "Example"],
+          "rows": [
+            ["already", "ya", "Ya he visto esa película."],
+            ["not yet", "todavía no", "Todavía no he terminado."],
+            ["ever", "alguna vez", "¿Has vivido alguna vez en Italia?"],
+            ["never", "nunca", "Nunca he comido pescado."],
+            ["some, any", "algún, alguna", "¿Has leído algún libro en español?"],
+            ["not any", "ningún, ninguna", "No he leído ningún libro."]
+          ]
+        },
+        "examples": [
+          { "text": "¿Has vivido alguna vez en el extranjero?", "translation": "Have you ever lived abroad?" },
+          { "text": "Todavía no hemos comido.", "translation": "We haven't eaten yet." },
+          { "text": "No tengo ninguna experiencia.", "translation": "I don't have any experience." }
+        ],
+        "tip": "Ya closes the box: it's done. Todavía no leaves it open: it can still happen. Nunca: the box is empty.",
+        "check": {
+          "q": "A friend asks: ¿Ya has comido? You haven't, but you are going to. What do you say?",
+          "options": ["Nunca.", "Todavía no.", "Sí, ya."],
+          "answer": 1,
+          "why": "Todavía no is \"not yet\". Nunca would mean that you have never eaten in your life."
+        }
+      },
+      "fill": [
+        { "text": "¿Has probado __ vez el jamón español?", "translation": "Have you ever tried Spanish ham?", "options": ["algún", "ninguna", "alguna"], "answer": 2, "why": "Vez is feminine, so \"ever\" is alguna vez." },
+        {
+          "text": "__ no he terminado el libro.",
+          "translation": "I haven't finished the book yet.",
+          "options": ["Todavía", "Ya", "Nunca"],
+          "answer": 0,
+          "why": "Todavía no is \"not yet\". Nunca is already negative, so it takes no second no after it."
+        },
+        {
+          "text": "No he visitado __ museo en esta ciudad.",
+          "translation": "I haven't visited any museum in this city.",
+          "options": ["ninguno", "ningún", "ninguna"],
+          "answer": 1,
+          "why": "Before a masculine noun ninguno loses its -o: ningún museo."
+        }
+      ],
+      "build": [
+        { "en": "Have you ever been to Mexico? (to a friend)", "tiles": ["¿Has", "estado", "alguna vez", "en", "México?"] },
+        { "en": "We haven't tried the fish yet.", "tiles": ["Todavía", "no", "hemos", "probado", "el", "pescado."] },
+        { "en": "I've never lived abroad.", "tiles": ["Nunca", "he", "vivido", "en", "el extranjero."] }
+      ],
+      "grow": [
+        { "text": "He vivido en España.", "translation": "I've lived in Spain.", "note": "An experience, without saying when." },
+        { "text": "Ya he vivido en España y en México.", "translation": "I've already lived in Spain and in Mexico.", "note": "Ya goes before he." },
+        { "text": "Ya he vivido en España y en México, pero nunca he estado en Cuba.", "translation": "I've already lived in Spain and in Mexico, but I've never been to Cuba.", "note": "Nunca goes before he as well." },
+        {
+          "text": "Ya he vivido en España y en México, pero nunca he estado en Cuba. ¿Has estado alguna vez en una isla?",
+          "translation": "I've already lived in Spain and in Mexico, but I've never been to Cuba. Have you ever been to an island?",
+          "note": "In the question, \"ever\" is alguna vez."
+        }
+      ],
+      "mistakes": [
+        { "en": "I've never been to Spain.", "wrong": "He nunca estado en España.", "right": "Nunca he estado en España.", "why": "\"Never\" stands between the two parts in English. In Spanish it goes in front of he." },
+        { "en": "I haven't visited any islands.", "wrong": "He visitado ninguna isla.", "right": "No he visitado ninguna isla.", "why": "Ninguna alone is not enough after the verb. You need no in front of it too." }
+      ],
+      "dialogue": {
+        "scene": "Rosa and Tom look at a travel website during their break.",
+        "lines": [
+          { "who": "Rosa", "text": "¿Has estado alguna vez en una isla?", "translation": "Have you ever been to an island?" },
+          { "who": "Tom", "text": "No, todavía no he visitado ninguna isla. ¿Y tú?", "translation": "No, I haven't visited any islands yet. And you?" },
+          { "who": "Rosa", "text": "Yo ya he estado en Cuba, en Ibiza y en Mallorca.", "translation": "I've already been to Cuba, Ibiza and Mallorca." },
+          { "who": "Tom", "text": "¡Qué suerte!", "translation": "Lucky you!" },
+          { "who": "Rosa", "text": "Un momento, Tom. ¿De dónde eres tú?", "translation": "Wait a moment, Tom. Where are you from?" },
+          { "who": "Tom", "text": "De Londres.", "translation": "From London." },
+          { "who": "Rosa", "text": "¡Has vivido siempre en una isla!", "translation": "You've always lived on an island!" }
+        ],
+        "check": {
+          "q": "Why is Tom's answer funny?",
+          "options": ["He comes from an island himself", "He has never seen the sea", "He has been to Cuba many times"],
+          "answer": 0,
+          "why": "London is in Great Britain, and that is an island. So Tom has quite a lot of experience."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you say \"I've never eaten fish\"?",
+          "options": ["Todavía he comido pescado.", "He nunca comido pescado.", "Ya he comido pescado.", "Nunca he comido pescado."],
+          "answer": 3,
+          "why": "Nunca comes before he. Nothing stands between he and comido."
+        },
+        {
+          "q": "You need medicine. How do you ask \"Is there any pharmacy near here?\"",
+          "options": ["¿Hay algún farmacia cerca de aquí?", "¿Hay alguna farmacia cerca de aquí?", "¿Hay ninguna farmacia cerca de aquí?"],
+          "answer": 1,
+          "why": "Farmacia is feminine, so it is alguna. Ninguna is only for \"not any\"."
+        }
+      ],
+      "culture": "Spain has two large groups of islands. The Balearic Islands are in the Mediterranean, and the Canary Islands are in the Atlantic, close to Africa. Clocks there are one hour behind the mainland, so on the radio you hear una hora menos en Canarias, \"one hour earlier in the Canaries\"."
+    },
+    {
+      "slug": "just-and-again",
+      "title": "Just done, again, no more",
+      "goal": "Say what you have just done, what you do again and what you have given up.",
+      "description": "Learn four useful Spanish pairs: acabar de, volver a, dejar de and empezar a. Say you have just arrived, stopped smoking or started again.",
+      "intro": "\"I've just arrived\", \"I've stopped smoking\", \"I've started again\". English uses small extra words here. Spanish uses a verb, then de or a, then the basic form of the next verb. Learn the pairs as fixed blocks.",
+      "sentence": {
+        "text": "Acabo de llegar del gimnasio y ya tengo hambre otra vez.",
+        "translation": "I've just got back from the gym and I'm already hungry again.",
+        "parts": [
+          { "t": "Acabo", "means": "I have just", "note": "The present tense, although English says \"have\".", "grammar": true },
+          { "t": "de", "means": "(joins the verbs)", "note": "It belongs to acabar. You can't leave it out.", "grammar": true },
+          { "t": "llegar", "means": "to arrive", "note": "The basic form, because a verb comes before it.", "grammar": true },
+          { "t": "del", "means": "from the", "note": "de + el → del" },
+          { "t": "gimnasio", "means": "gym" },
+          { "t": "y", "means": "and" },
+          { "t": "ya", "means": "already" },
+          { "t": "tengo", "means": "I have" },
+          { "t": "hambre", "means": "hunger" },
+          { "t": "otra vez.", "means": "again", "note": "Word for word \"other time\". No word for \"an\" in front of otra." }
+        ]
+      },
+      "words": ["acabar-de", "dejar-de", "comenzar", "otra-vez", "intentar", "el-gimnasio", "fumar", "el-curso"],
+      "grammar": {
+        "title": "Verb + de or a + basic form",
+        "body": [
+          "Acabar de is \"to have just done something\". Acabar is a normal -ar verb, and here you use it in the present: acabo, acabas, acaba, acabamos, acabáis, acaban. Acabamos de comer is \"We've just eaten\".",
+          "Dejar de is \"to stop doing something\", volver a is \"to do something again\", and empezar a or comenzar a is \"to start to do something\". These three work in any tense: Dejo de trabajar a las seis. He dejado de fumar.",
+          "After de and a the next verb stays in its basic form, the one with -ar, -er or -ir. English often has \"-ing\" there: \"stop smoking\" is dejar de fumar.",
+          "Two more things. \"Again\" can also be otra vez: He llamado otra vez is the same as He vuelto a llamar. And intentar, \"to try\", needs no small word at all: Intento dormir."
+        ],
+        "pattern": "acabar de, dejar de / volver a, empezar a + basic form",
+        "table": {
+          "head": ["Spanish", "English", "Example"],
+          "rows": [
+            ["acabar de", "to have just …", "Acabo de comer."],
+            ["dejar de", "to stop …", "He dejado de comer carne."],
+            ["volver a", "to … again", "He vuelto a leer el libro."],
+            ["empezar a, comenzar a", "to start to …", "Ha empezado a llover."],
+            ["intentar", "to try to …", "He intentado abrir la puerta."]
+          ]
+        },
+        "examples": [
+          { "text": "Leo acaba de salir.", "translation": "Leo has just gone out." },
+          { "text": "¿Puedes volver a llamar mañana?", "translation": "Can you call again tomorrow?" },
+          { "text": "El curso comienza el lunes.", "translation": "The course starts on Monday." }
+        ],
+        "tip": "De looks back, at something that is over: acabar de, dejar de. A looks forward, at something that starts: volver a, empezar a, and also voy a.",
+        "check": {
+          "q": "Nora came in through the door one minute ago. What does she say?",
+          "options": ["Dejo de llegar.", "Acabo de llegar.", "Vuelvo a llegar."],
+          "answer": 1,
+          "why": "Acabo de + basic form is for something that happened a moment ago."
+        }
+      },
+      "fill": [
+        { "text": "Mi hermana ha dejado __ comer carne.", "translation": "My sister has stopped eating meat.", "options": ["de", "a", "en"], "answer": 0, "why": "To stop is dejar de. The de stays in every tense." },
+        { "text": "El niño ha vuelto __ llorar.", "translation": "The child has started crying again.", "options": ["de", "por", "a"], "answer": 2, "why": "Volver a + basic form says that something happens again." },
+        {
+          "text": "__ de comer, no tengo hambre.",
+          "translation": "I've just eaten, I'm not hungry.",
+          "options": ["Vuelvo", "Acabo", "Dejo"],
+          "answer": 1,
+          "why": "\"Just\" is acabar de. Dejo de comer would mean \"I stop eating\"."
+        }
+      ],
+      "build": [
+        { "en": "The course has just started.", "tiles": ["El", "curso", "acaba", "de", "comenzar."] },
+        { "en": "My father has stopped smoking.", "tiles": ["Mi", "padre", "ha", "dejado", "de", "fumar."] },
+        { "en": "It has started to rain again.", "tiles": ["Ha", "vuelto", "a", "llover."] }
+      ],
+      "grow": [
+        { "text": "He ido al gimnasio.", "translation": "I've been to the gym.", "note": "Ido is from ir." },
+        { "text": "He vuelto a ir al gimnasio.", "translation": "I've gone to the gym again.", "note": "Volver a says \"again\", and ir goes back to its basic form." },
+        { "text": "Este mes he vuelto a ir al gimnasio.", "translation": "This month I've gone to the gym again.", "note": "The time goes first." },
+        { "text": "Este mes he vuelto a ir al gimnasio y he dejado de fumar.", "translation": "This month I've gone to the gym again and I've stopped smoking.", "note": "The second pair: dejar de." }
+      ],
+      "mistakes": [
+        { "en": "I've just eaten.", "wrong": "He justo comido.", "right": "Acabo de comer.", "why": "Don't look for a word for \"just\". Spanish says it with a verb: acabo de, in the present." },
+        { "en": "Leo has stopped smoking.", "wrong": "Leo ha dejado fumando.", "right": "Leo ha dejado de fumar.", "why": "\"Smoking\" isn't fumando here. After dejar you need de and the basic form." }
+      ],
+      "dialogue": {
+        "scene": "Irene calls her brother Luis.",
+        "lines": [
+          { "who": "Irene", "text": "Hola, Luis. ¿Qué haces?", "translation": "Hi, Luis. What are you doing?" },
+          { "who": "Luis", "text": "Acabo de llegar al gimnasio.", "translation": "I've just arrived at the gym." },
+          { "who": "Irene", "text": "¿Tú? ¿Al gimnasio?", "translation": "You? At the gym?" },
+          { "who": "Luis", "text": "Sí. He dejado de comer chocolate y he vuelto a hacer deporte.", "translation": "Yes. I've stopped eating chocolate and I've started doing sport again." },
+          { "who": "Irene", "text": "¡Qué bien! ¿Y ya has empezado?", "translation": "Great! And have you started yet?" },
+          { "who": "Luis", "text": "Todavía no. He intentado abrir la puerta, pero está cerrado.", "translation": "Not yet. I've tried to open the door, but it's closed." },
+          { "who": "Irene", "text": "¿Y ahora qué vas a hacer?", "translation": "And what are you going to do now?" },
+          { "who": "Luis", "text": "Comprar chocolate.", "translation": "Buy some chocolate." }
+        ],
+        "check": {
+          "q": "What has Luis done at the gym so far?",
+          "options": ["He has swum a little", "He has started a course", "Nothing, it is closed"],
+          "answer": 2,
+          "why": "He has only just arrived and tried the door: está cerrado. So he goes back to chocolate."
+        }
+      },
+      "test": [
+        {
+          "q": "What does Acabo de ver a Pablo mean?",
+          "options": ["I've just seen Pablo", "I've stopped seeing Pablo", "I'm going to see Pablo"],
+          "answer": 0,
+          "why": "Acabo de is \"I have just\". Stopping would be dejar de, and a plan would be voy a."
+        },
+        {
+          "q": "Ana was ill, but now she works again. Which sentence fits?",
+          "options": ["Ana ha dejado de trabajar.", "Ana acaba de trabajar.", "Ana intenta trabajar.", "Ana ha vuelto a trabajar."],
+          "answer": 3,
+          "why": "Volver a trabajar is \"to work again\". Dejar de is the opposite."
+        }
+      ],
+      "culture": "Many people in Spain start the year with twelve grapes, one for each stroke of the clock at midnight. The good intentions come right after that: el gimnasio, dejar de fumar. September is the other time for new plans, because then el curso, the school year, begins."
+    },
+    {
+      "slug": "for-how-long",
+      "title": "For how long? Desde and hace",
+      "goal": "Say how long you have lived somewhere or known someone.",
+      "description": "Say how long something has been going on in Spanish: desde hace, hace que, desde, hasta and durante. Why vivo aquí is right for \"I have lived here\".",
+      "intro": "\"How long have you lived here?\" Everybody asks you that. English needs \"have lived\" in the answer. Spanish thinks differently: you still live here, so you use the present. The rest is one small phrase.",
+      "sentence": {
+        "text": "Vivo en Madrid desde hace tres años.",
+        "translation": "I've lived in Madrid for three years.",
+        "parts": [
+          { "t": "Vivo", "means": "I live", "note": "The present, because you still live there.", "grammar": true },
+          { "t": "en", "means": "in" },
+          { "t": "Madrid", "means": "Madrid" },
+          { "t": "desde hace", "means": "for", "note": "Word for word \"since it makes\". It comes before a length of time.", "grammar": true },
+          { "t": "tres", "means": "three" },
+          { "t": "años.", "means": "years" }
+        ]
+      },
+      "words": ["desde-hace", "conocer", "mudarse", "hasta", "desde", "el-rato", "durante", "hace-poco"],
+      "grammar": {
+        "title": "Still true? Then use the present",
+        "body": [
+          "If something started in the past and is still going on, Spanish uses the present: Trabajo aquí desde hace un año, \"I've worked here for a year\". You can also turn it around: Hace un año que trabajo aquí. Both mean the same.",
+          "Desde hace goes with a length of time: desde hace dos horas, desde hace un rato. Desde alone goes with a starting point: desde el lunes, desde 2020. The question is ¿Desde cuándo?, \"Since when?\"",
+          "Hasta is \"until\": hasta las ocho. Durante is \"during\" or \"for\", with a clear beginning and end: He esperado durante dos horas, and now the waiting is over. Hace poco is \"not long ago\": Me he mudado hace poco.",
+          "Conocer is \"to know\" a person or a place. Only the form for \"I\" is special: conozco, conoces, conoce, conocemos, conocéis, conocen. A person needs a: Conozco a Leo. For facts and skills, the verb is saber."
+        ],
+        "pattern": "present + desde hace + length of time / present + desde + starting point",
+        "table": {
+          "head": ["Word", "Goes with", "Example"],
+          "rows": [
+            ["desde hace", "a length of time", "Vivo aquí desde hace un año."],
+            ["hace … que", "a length of time", "Hace un año que vivo aquí."],
+            ["desde", "a starting point", "Vivo aquí desde agosto."],
+            ["hasta", "an end point", "Trabajo hasta las seis."],
+            ["durante", "a time from start to end", "He dormido durante el viaje."]
+          ]
+        },
+        "examples": [
+          { "text": "Conozco a Ana desde 2020.", "translation": "I've known Ana since 2020." },
+          { "text": "Hace un año que estudio español.", "translation": "I've been learning Spanish for a year." },
+          { "text": "La farmacia está abierta hasta las ocho.", "translation": "The chemist's is open until eight." }
+        ],
+        "tip": "Can you put it in a calendar? El lunes, agosto, 2020: desde. Do you count it? Dos horas, tres años: desde hace.",
+        "check": {
+          "q": "You started Spanish six months ago and you still learn it. What do you say?",
+          "options": ["Estudio español desde seis meses.", "Estudio español hasta seis meses.", "Estudio español desde hace seis meses."],
+          "answer": 2,
+          "why": "Six months is a length of time, so desde needs hace."
+        }
+      },
+      "fill": [
+        {
+          "text": "Trabajo en este hotel __ enero.",
+          "translation": "I've worked in this hotel since January.",
+          "options": ["desde", "desde hace", "hasta"],
+          "answer": 0,
+          "why": "January is a starting point, so desde is enough."
+        },
+        {
+          "text": "__ dos años que vivo en Lima.",
+          "translation": "I've lived in Lima for two years.",
+          "options": ["Desde", "Hace", "Durante"],
+          "answer": 1,
+          "why": "When que follows, the sentence starts with hace: Hace dos años que …"
+        },
+        {
+          "text": "Te estoy esperando __ un rato.",
+          "translation": "I've been waiting for you for a while.",
+          "options": ["desde", "hasta", "desde hace"],
+          "answer": 2,
+          "why": "Un rato is a length of time, so you need desde hace."
+        }
+      ],
+      "build": [
+        { "en": "Since when have you lived here? (to a friend)", "tiles": ["¿Desde", "cuándo", "vives", "aquí?"] },
+        { "en": "I've known Marta for ten years.", "tiles": ["Conozco", "a", "Marta", "desde", "hace", "diez", "años."] },
+        { "en": "The library is open until nine.", "tiles": ["La biblioteca", "está", "abierta", "hasta", "las", "nueve."] }
+      ],
+      "grow": [
+        { "text": "Vivo aquí.", "translation": "I live here.", "note": "The present. It stays like this to the end." },
+        { "text": "Vivo aquí desde agosto.", "translation": "I've lived here since August.", "note": "English changes to \"I've lived\". Spanish doesn't." },
+        { "text": "Vivo aquí desde agosto y todavía no conozco a los vecinos.", "translation": "I've lived here since August and I don't know the neighbours yet.", "note": "A los vecinos: people need the a." },
+        {
+          "text": "Vivo aquí desde agosto y todavía no conozco a los vecinos, pero conozco muy bien su música.",
+          "translation": "I've lived here since August and I don't know the neighbours yet, but I know their music very well.",
+          "note": "No a this time, because music isn't a person."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "I've lived here for two years.",
+          "wrong": "He vivido aquí para dos años.",
+          "right": "Vivo aquí desde hace dos años.",
+          "why": "You still live here, so use the present. And \"for\" isn't para, it is desde hace."
+        },
+        { "en": "I know Madrid very well.", "wrong": "Sé Madrid muy bien.", "right": "Conozco Madrid muy bien.", "why": "Saber is for facts and skills. People and places take conocer." }
+      ],
+      "dialogue": {
+        "scene": "Nora has moved into a new building. She meets Mr Ruiz on the stairs.",
+        "lines": [
+          { "who": "Nora", "text": "Hola, soy Nora. Me he mudado hace poco.", "translation": "Hello, I'm Nora. I moved in not long ago." },
+          { "who": "Mr Ruiz", "text": "Encantado. Yo vivo aquí desde hace cuarenta años.", "translation": "Pleased to meet you. I've lived here for forty years." },
+          { "who": "Nora", "text": "¡Cuarenta años! ¿Y conoce a todos los vecinos?", "translation": "Forty years! And do you know all the neighbours?" },
+          { "who": "Mr Ruiz", "text": "A todos. La vecina de al lado canta desde las siete hasta las ocho.", "translation": "All of them. The woman next door sings from seven to eight." },
+          { "who": "Nora", "text": "¿Y canta bien?", "translation": "And does she sing well?" },
+          { "who": "Mr Ruiz", "text": "Canta desde hace veinte años… ¡y todavía no ha aprendido!", "translation": "She's been singing for twenty years… and she still hasn't learned!" }
+        ],
+        "check": {
+          "q": "How long has Mr Ruiz lived in the building?",
+          "options": ["For twenty years", "For forty years", "Since seven o'clock"],
+          "answer": 1,
+          "why": "He says vivo aquí desde hace cuarenta años. Twenty years is how long his neighbour has been singing."
+        }
+      },
+      "story": {
+        "title": "The first tortilla",
+        "lines": [
+          { "text": "Vivo en Valencia desde hace tres meses.", "translation": "I've lived in Valencia for three months." },
+          { "text": "Me he mudado porque he encontrado un trabajo nuevo.", "translation": "I've moved because I've found a new job." },
+          { "text": "Todavía no conozco a mucha gente, pero ya conozco a mi vecina Carmen.", "translation": "I don't know many people yet, but I already know my neighbour Carmen." },
+          { "text": "Carmen tiene ochenta años y vive en esta casa desde 1970.", "translation": "Carmen is eighty and has lived in this building since 1970." },
+          { "text": "Nunca ha vivido en el extranjero, pero ha visitado todas las islas de España.", "translation": "She has never lived abroad, but she has visited all the islands of Spain." },
+          { "text": "Este mes me ha enseñado a hacer una tortilla española.", "translation": "This month she has taught me how to make a Spanish omelette." },
+          { "text": "Lo he intentado tres domingos, durante horas.", "translation": "I've tried it on three Sundays, for hours." },
+          { "text": "Hoy lo he intentado otra vez, y Carmen acaba de probar la tortilla.", "translation": "I've tried it again today, and Carmen has just tried the omelette." },
+          { "text": "Me ha mirado y me ha preguntado: \"¿Has olvidado los huevos?\".", "translation": "She looked at me and asked: \"Have you forgotten the eggs?\"" }
+        ],
+        "check": {
+          "q": "What is wrong with the tortilla?",
+          "options": ["There are no eggs in it", "Carmen has eaten it all", "It has too much salt"],
+          "answer": 0,
+          "why": "Carmen asks ¿Has olvidado los huevos? A Spanish tortilla is made of eggs and potatoes, so that is a real problem."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks: ¿Desde cuándo conoces a Leo? Which answer fits?",
+          "options": ["Hasta el lunes.", "Durante dos horas.", "Desde 2019."],
+          "answer": 2,
+          "why": "¿Desde cuándo? asks for the starting point, so the answer starts with desde."
+        },
+        {
+          "q": "Eva started this job five years ago and still has it. Which sentence is right?",
+          "options": ["Eva trabaja aquí desde hace cinco años.", "Eva trabaja aquí desde cinco años.", "Eva trabaja aquí hasta cinco años.", "Eva trabaja aquí para cinco años."],
+          "answer": 0,
+          "why": "The job goes on, so it is the present, and five years is a length of time: desde hace."
+        }
+      ],
+      "culture": "In Mexico and some other countries of Latin America you will also hear Tengo dos años viviendo aquí, word for word \"I have two years living here\". It means the same as Vivo aquí desde hace dos años. A tortilla in Mexico, by the way, is a thin flat bread and has no eggs in it."
+    }
+  ]
+}

@@ -2,7 +2,7 @@
 
 import { Eye, EyeOff, Lightbulb, Volume2 } from "lucide-react";
 import { useEffect, useState } from "react";
-import { added, areCharacters } from "@/lib/lessons/parts";
+import { added, areCharacters, areLatin } from "@/lib/lessons/parts";
 import type { GrowStep as Grown, KeySentence, Lesson, LessonExample, Letter, Story } from "@/lib/lessons/types";
 import { useProgress } from "@/lib/progress/provider";
 import { showsRomanization, termSize } from "@/lib/study-text";
@@ -114,6 +114,8 @@ export function LettersStep({ letters }: { letters: Letter[] }) {
     <div>
       {areCharacters(letters) ? (
         <Heading title="New characters">Look at the shape and what it stands for.</Heading>
+      ) : areLatin(letters) ? (
+        <Heading title="How it sounds">Say each one aloud, then tap the speaker and compare.</Heading>
       ) : (
         <Heading title="New letters">Look at the shape and say the sound aloud.</Heading>
       )}

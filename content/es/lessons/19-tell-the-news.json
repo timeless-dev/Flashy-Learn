@@ -1,0 +1,628 @@
+{
+  "slug": "tell-the-news",
+  "title": "Tell the news",
+  "goal": "Pass on what others said and tell how things changed.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "they-said-that",
+      "title": "They said that …",
+      "goal": "Pass on what somebody said, today or some time ago.",
+      "description": "Report what others said in Spanish: dice que keeps the tense, dijo que moves it one step back. With a table of the changes, a news story and audio.",
+      "intro": "News travels because people pass it on: \"She says she's coming\", \"He said he was ill\". If the first verb is in the past, the second one takes a step back, much as in English.",
+      "sentence": {
+        "text": "Eva me dijo que estaba enferma y que no vendría.",
+        "translation": "Eva told me that she was ill and that she wouldn't come.",
+        "parts": [
+          { "t": "Eva", "means": "Eva" },
+          { "t": "me", "means": "to me" },
+          { "t": "dijo", "means": "told", "note": "From decir. It opens the report.", "grammar": true },
+          { "t": "que", "means": "that", "note": "You can't leave it out." },
+          { "t": "estaba", "means": "she was", "note": "Her words: Estoy enferma. Estoy becomes estaba.", "grammar": true },
+          { "t": "enferma", "means": "ill" },
+          { "t": "y", "means": "and" },
+          { "t": "que", "means": "that", "note": "For the second thing, que comes again." },
+          { "t": "no", "means": "not" },
+          { "t": "vendría.", "means": "she would come", "note": "Her words: No vendré. Vendré becomes vendría.", "grammar": true }
+        ]
+      },
+      "words": ["el-periodista", "anunciar", "negar", "la-historia", "la-entrevista", "comentar", "el-periodico", "segun"],
+      "grammar": {
+        "title": "Dice que, dijo que",
+        "body": [
+          "With dice que, \"he says that\", the tense stays as it was. Only the person changes: \"Tengo hambre\" becomes Dice que tiene hambre.",
+          "With dijo que, \"he said that\", the verb usually goes one step back into the past. The table shows how. If something is still true, people often keep the present: Dijo que vive en Lima.",
+          "Other words move too. I and you change places, mi becomes su, and after some time mañana becomes al día siguiente, \"the next day\".",
+          "To say where you have your news from, use según, \"according to\": Según el periódico, va a llover. No que is needed, and the verb is in the normal form."
+        ],
+        "pattern": "dice que + same tense / dijo que + one step back",
+        "table": {
+          "head": ["Their words", "Later you say"],
+          "rows": [
+            ["Estoy cansado.", "Dijo que estaba cansado."],
+            ["He perdido el tren.", "Dijo que había perdido el tren."],
+            ["Ayer llamé a Ana.", "Dijo que había llamado a Ana."],
+            ["Voy a salir.", "Dijo que iba a salir."],
+            ["Vendré mañana.", "Dijo que vendría al día siguiente."]
+          ]
+        },
+        "examples": [
+          { "text": "La periodista dice que la historia es verdad.", "translation": "The journalist says that the story is true." },
+          { "text": "La empresa anunció que iba a cerrar.", "translation": "The company announced that it was going to close." },
+          { "text": "Según el periódico, mañana lloverá.", "translation": "According to the newspaper, it will rain tomorrow." }
+        ],
+        "tip": "One step back: estoy becomes estaba, he becomes había, vendré becomes vendría.",
+        "check": {
+          "q": "Last week Ana told you: Tengo hambre. How do you pass it on today?",
+          "options": ["Ana dijo que tengo hambre.", "Ana dijo que tenía hambre.", "Ana dijo tenía hambre."],
+          "answer": 1,
+          "why": "Tengo goes one step back to tenía, and que can't be missing. Dijo que tengo would mean that you are hungry."
+        }
+      },
+      "fill": [
+        {
+          "text": "Luis dijo que __ a la fiesta al día siguiente.",
+          "translation": "Luis said he would come to the party the next day.",
+          "options": ["venga", "viene", "vendría"],
+          "answer": 2,
+          "why": "He said Vendré, and the future goes one step back to vendría."
+        },
+        {
+          "text": "La periodista me dijo que ya __ la entrevista.",
+          "translation": "The journalist told me that she had already written the interview.",
+          "options": ["había escrito", "escribe", "escribiría"],
+          "answer": 0,
+          "why": "\"Had already written\" is había escrito, one step back from he escrito."
+        },
+        {
+          "text": "Javi dice que __ mucho trabajo esta semana.",
+          "translation": "Javi says he has a lot of work this week.",
+          "options": ["tengo", "tiene", "tener"],
+          "answer": 1,
+          "why": "Dice is the present, so the tense stays. Only the person changes: tengo becomes tiene."
+        }
+      ],
+      "build": [
+        { "en": "Pablo told me that he was ill.", "tiles": ["Pablo", "me", "dijo", "que", "estaba", "enfermo."] },
+        { "en": "The company announced that it was going to close.", "tiles": ["La empresa", "anunció", "que", "iba", "a", "cerrar."] },
+        { "en": "According to the newspaper, the story is true.", "tiles": ["Según", "el periódico,", "la historia", "es", "verdad."] }
+      ],
+      "grow": [
+        { "text": "Marta dice que viene.", "translation": "Marta says she's coming.", "note": "The present: nothing changes but the person." },
+        { "text": "Marta me dijo que venía.", "translation": "Marta told me she was coming.", "note": "Dijo pulls viene one step back: venía." },
+        { "text": "Marta me dijo que venía con su pareja.", "translation": "Marta told me she was coming with her partner.", "note": "She said mi pareja. You say su pareja." },
+        {
+          "text": "Marta me dijo que venía con su pareja, pero que llegarían tarde.",
+          "translation": "Marta told me she was coming with her partner, but that they would arrive late.",
+          "note": "She said llegaremos. It becomes llegarían."
+        }
+      ],
+      "mistakes": [
+        { "en": "She said she was tired.", "wrong": "Dijo estaba cansada.", "right": "Dijo que estaba cansada.", "why": "English can leave out \"that\". In Spanish, que has to be there." },
+        { "en": "Ana told me that she was coming.", "wrong": "Ana dijo me que venía.", "right": "Ana me dijo que venía.", "why": "Me stands before the verb: me dijo." }
+      ],
+      "dialogue": {
+        "scene": "Rosa is reading a magazine. Marcos is making coffee.",
+        "lines": [
+          { "who": "Rosa", "text": "¿Has leído la entrevista con este actor?", "translation": "Have you read the interview with this actor?" },
+          { "who": "Marcos", "text": "No. ¿Qué dice?", "translation": "No. What does he say?" },
+          { "who": "Rosa", "text": "Dice que no tiene pareja.", "translation": "He says he doesn't have a partner." },
+          { "who": "Marcos", "text": "¡Qué raro! Según el periódico, se va a casar.", "translation": "How strange! According to the newspaper, he's getting married." },
+          { "who": "Rosa", "text": "Él lo niega. Dijo que era un malentendido.", "translation": "He denies it. He said it was a misunderstanding." },
+          { "who": "Marcos", "text": "A mí me comentó que la boda sería en mayo.", "translation": "He mentioned to me that the wedding would be in May." },
+          { "who": "Rosa", "text": "¿A ti? ¿Lo conoces?", "translation": "To you? Do you know him?" },
+          { "who": "Marcos", "text": "Claro. Es mi primo.", "translation": "Of course. He's my cousin." }
+        ],
+        "check": {
+          "q": "How does Marcos know about the wedding?",
+          "options": ["He read the interview", "He is related to the actor", "He works for the newspaper"],
+          "answer": 1,
+          "why": "Es mi primo: the actor is his cousin and told him about it."
+        }
+      },
+      "test": [
+        {
+          "q": "In March Leo said: Llamaré mañana. How do you report it in June?",
+          "options": ["Leo dijo que llamaré mañana.", "Leo dice que llama mañana.", "Leo dijo que llamaría al día siguiente."],
+          "answer": 2,
+          "why": "Llamaré goes back to llamaría, and mañana is no longer tomorrow: al día siguiente."
+        },
+        { "q": "What does Lo niega todo mean?", "options": ["He denies everything.", "He knows everything.", "He tells everything."], "answer": 0, "why": "Negar means \"to deny\", and it changes like pensar: niega." }
+      ],
+      "culture": "The Chilean newspaper El Mercurio de Valparaíso first came out in 1827. It is often called the oldest newspaper in Spanish that is still published. In Spanish, a newspaper is un periódico or un diario."
+    },
+    {
+      "slug": "i-asked-if",
+      "title": "I asked if, I wonder",
+      "goal": "Repeat a question inside a sentence and say what you don't know.",
+      "description": "Put questions inside a sentence in Spanish: preguntar si, no sé dónde, me pregunto por qué. Learn when si is right and why the accents stay.",
+      "intro": "\"Where is the bank?\" is a question. \"I don't know where the bank is\" is not, but the question is still inside. In Spanish this is easier than in English, because the word order stays the same.",
+      "sentence": {
+        "text": "La policía me preguntó si había visto algo raro.",
+        "translation": "The police asked me if I had seen anything strange.",
+        "parts": [
+          { "t": "La", "means": "the" },
+          { "t": "policía", "means": "police" },
+          { "t": "me", "means": "me" },
+          { "t": "preguntó", "means": "asked", "note": "It opens the question inside.", "grammar": true },
+          { "t": "si", "means": "if, whether", "note": "For a question with yes or no. No accent.", "grammar": true },
+          { "t": "había", "means": "I had", "note": "One step back. They asked: ¿Ha visto algo raro?", "grammar": true },
+          { "t": "visto", "means": "seen" },
+          { "t": "algo", "means": "anything" },
+          { "t": "raro.", "means": "strange" }
+        ]
+      },
+      "words": ["preguntarse", "el-testigo", "averiguar", "responder", "curioso", "el-detalle", "la-clave", "hacer-una-pregunta"],
+      "grammar": {
+        "title": "Si, dónde, cuándo: the question inside",
+        "body": [
+          "If the answer is yes or no, the question starts with si, \"if\", \"whether\": No sé si viene. This si has no accent. Sí with an accent is \"yes\".",
+          "With a question word, that word stays, and so does its accent: No sé dónde vive. The verb usually still comes before the person or thing: No sé dónde está el banco. English turns the words around, Spanish doesn't.",
+          "There are no question marks unless the whole sentence is a question: ¿Sabes dónde está el banco? After preguntó, the verb goes one step back, as in the last lesson.",
+          "Preguntarse is \"to ask yourself\", so me pregunto means \"I wonder\". And you don't \"ask\" a question in Spanish, you make one: hacer una pregunta."
+        ],
+        "pattern": "no sé, preguntar, me pregunto + si / question word + verb",
+        "table": {
+          "head": ["The question", "The question inside"],
+          "rows": [
+            ["¿Está abierto?", "No sé si está abierto."],
+            ["¿Quién ha llamado?", "Me pregunto quién ha llamado."],
+            ["¿Vienes?", "Me preguntó si venía."],
+            ["¿Dónde vives?", "Me preguntó dónde vivía."],
+            ["¿Qué has visto?", "Me preguntó qué había visto."],
+            ["¿Cuándo volverás?", "Me preguntó cuándo volvería."]
+          ]
+        },
+        "examples": [
+          { "text": "No sé si Ana come carne.", "translation": "I don't know if Ana eats meat." },
+          { "text": "Me pregunto por qué no responde Ana.", "translation": "I wonder why Ana isn't answering." },
+          { "text": "¿Sabes a qué hora empieza la película?", "translation": "Do you know what time the film starts?" }
+        ],
+        "tip": "Yes or no: si. Everything else: the question word, with its accent.",
+        "check": {
+          "q": "How do you say \"I don't know where the key is\"?",
+          "options": ["No sé dónde está la llave.", "No sé dónde la llave está.", "No sé ¿dónde está la llave?"],
+          "answer": 0,
+          "why": "The order is the same as in the question ¿Dónde está la llave?, but there are no question marks."
+        }
+      },
+      "fill": [
+        {
+          "text": "Le pregunté al testigo __ había visto el coche.",
+          "translation": "I asked the witness if he had seen the car.",
+          "options": ["cuál", "si", "sí"],
+          "answer": 1,
+          "why": "The answer would be yes or no, so you need si. With an accent it would mean \"yes\"."
+        },
+        { "text": "No sé __ vive Nora.", "translation": "I don't know where Nora lives.", "options": ["donde", "si", "dónde"], "answer": 2, "why": "There is a question inside, ¿Dónde vive Nora?, so the accent stays." },
+        {
+          "text": "Ana me preguntó cuándo __.",
+          "translation": "Ana asked me when I would come back.",
+          "options": ["volvería", "volverás", "vuelva"],
+          "answer": 0,
+          "why": "\"Would come back\" is one step back from volverás: volvería."
+        }
+      ],
+      "build": [
+        { "en": "I wonder who has called.", "tiles": ["Me", "pregunto", "quién", "ha", "llamado."] },
+        { "en": "I asked her if she was tired.", "tiles": ["Le", "pregunté", "si", "estaba", "cansada."] },
+        { "en": "Do you know what time the shop closes? (to a friend)", "tiles": ["¿Sabes", "a qué hora", "cierra", "la", "tienda?"] }
+      ],
+      "grow": [
+        { "text": "No sé.", "translation": "I don't know.", "note": "The start of many good sentences." },
+        { "text": "No sé quién es.", "translation": "I don't know who they are.", "note": "¿Quién es? goes inside and keeps its accent." },
+        { "text": "No sé quién es ni dónde vive.", "translation": "I don't know who they are or where they live.", "note": "After no, the second question comes with ni." },
+        { "text": "No sé quién es ni dónde vive, pero voy a averiguarlo.", "translation": "I don't know who they are or where they live, but I'm going to find out.", "note": "Averiguar needs its object: lo." }
+      ],
+      "mistakes": [
+        {
+          "en": "I don't know where the station is.",
+          "wrong": "No sé dónde la estación es.",
+          "right": "No sé dónde está la estación.",
+          "why": "Keep the order of the question. And for a place where something is, use estar."
+        },
+        { "en": "Can I ask you a question?", "wrong": "¿Puedo preguntarte una pregunta?", "right": "¿Puedo hacerte una pregunta?", "why": "In Spanish you \"make\" a question: hacer una pregunta." }
+      ],
+      "dialogue": {
+        "scene": "A bank has been robbed. A police officer talks to Rosa, the only witness.",
+        "lines": [
+          { "who": "Officer", "text": "¿Puedo hacerle una pregunta, señora?", "translation": "May I ask you a question, madam?" },
+          { "who": "Rosa", "text": "Claro. ¿Quiere saber si vi al ladrón?", "translation": "Of course. Do you want to know if I saw the thief?" },
+          { "who": "Officer", "text": "Sí. Cualquier detalle es importante.", "translation": "Yes. Any detail is important." },
+          { "who": "Rosa", "text": "Era alto, moreno y muy educado.", "translation": "He was tall, dark-haired and very polite." },
+          { "who": "Officer", "text": "¿Educado? ¿Cómo lo sabe?", "translation": "Polite? How do you know?" },
+          { "who": "Rosa", "text": "Me preguntó dónde estaba el banco.", "translation": "He asked me where the bank was." },
+          { "who": "Officer", "text": "¿Y usted qué respondió?", "translation": "And what did you answer?" },
+          { "who": "Rosa", "text": "Que estaba en la esquina. ¡Y me dio las gracias!", "translation": "That it was on the corner. And he said thank you!" }
+        ],
+        "check": {
+          "q": "What did the thief want to know from Rosa?",
+          "options": ["If she had any money", "What time it was", "Where the bank was"],
+          "answer": 2,
+          "why": "Me preguntó dónde estaba el banco. Rosa was happy to help."
+        }
+      },
+      "test": [
+        {
+          "q": "Ana asked you: ¿Tienes hambre? How do you report it?",
+          "options": ["Ana me preguntó que tenía hambre.", "Ana me preguntó si tenía hambre.", "Ana me pidió si tenía hambre."],
+          "answer": 1,
+          "why": "A yes or no question goes with si. Pedir is asking for something, not asking a question."
+        },
+        {
+          "q": "What does Me pregunto si vendrá Leo mean?",
+          "options": ["I asked Leo to come.", "Leo asked if I'd come.", "I wonder if Leo will come."],
+          "answer": 2,
+          "why": "Me pregunto is \"I ask myself\", so \"I wonder\"."
+        }
+      ],
+      "culture": "La clave is the key to a problem or a secret, and in many places also your password or PIN. In Cuban music, las claves are two short wooden sticks that you hit together, and la clave is the rhythm they play. A curious person, by the way, is curioso, and so is a curious thing."
+    },
+    {
+      "slug": "for-sale",
+      "title": "For sale, spoken here: se",
+      "goal": "Read signs and say what people do in general.",
+      "description": "Understand signs in Spain and Latin America: se vende, se alquila, se habla español. Learn how the verb follows the thing, and how to ask ¿Se puede?",
+      "intro": "Walk through a town in Spain or Latin America and you will see signs like Se vende or Se habla inglés. The little word se says that somebody does it, but not who.",
+      "sentence": {
+        "text": "Se alquilan habitaciones para estudiantes.",
+        "translation": "Rooms to rent for students.",
+        "parts": [
+          { "t": "Se", "means": "is done, are done", "note": "It doesn't say who rents them out.", "grammar": true },
+          { "t": "alquilan", "means": "rent out", "note": "There are several rooms, so the verb has the -n of several.", "grammar": true },
+          { "t": "habitaciones", "means": "rooms", "note": "On signs, the article is often left out." },
+          { "t": "para", "means": "for" },
+          { "t": "estudiantes.", "means": "students" }
+        ]
+      },
+      "words": ["el-cartel", "construir", "prohibido", "producir", "entrar", "el-alquiler", "el-anuncio", "se-puede"],
+      "grammar": {
+        "title": "Se + verb: nobody says who",
+        "body": [
+          "Use se when it isn't important who does something. The verb follows the thing: Se vende un coche, but Se venden dos coches. English says \"is sold\", \"for sale\".",
+          "If there is no thing to follow, the verb stays in the form for one. Then se means \"you\", \"one\", \"people in general\": Aquí se come bien. No se puede fumar.",
+          "It works in the past too: Se construyó un hotel, \"A hotel was built\". Spanish can also say fue construido, with ser, as English does. You will read that in the newspaper, but you will seldom hear it.",
+          "Many useful questions have this se: ¿Cómo se dice? ¿Se puede pagar con tarjeta? And if you open a door just a little, ¿Se puede? means \"May I come in?\"."
+        ],
+        "pattern": "se + verb for one + one thing / se + verb for several + several things",
+        "table": {
+          "head": ["One thing", "Several things"],
+          "rows": [["Se vende un coche.", "Se venden coches."], ["Se habla inglés.", "Se hablan tres idiomas."], ["Se produce vino.", "Se producen coches."], ["Se construyó un hotel.", "Se construyeron dos hoteles."]]
+        },
+        "examples": [
+          { "text": "En esta región se produce mucho vino.", "translation": "A lot of wine is produced in this region." },
+          { "text": "¿Se puede pagar con tarjeta?", "translation": "Can you pay by card?" },
+          { "text": "Se dice que el alquiler va a subir.", "translation": "People say that the rent is going to go up." }
+        ],
+        "tip": "Count the things. One: se vende. Two: se venden.",
+        "check": {
+          "q": "You want to put up a sign because you have several bikes for sale. What is the standard way to write it?",
+          "options": ["Se vende bicicletas.", "Se venden bicicletas.", "Venden se bicicletas."],
+          "answer": 1,
+          "why": "Several bikes, so the verb takes the form for several: se venden. You may see se vende bicicletas on a real sign, but the standard form is se venden."
+        }
+      },
+      "fill": [
+        { "text": "Aquí se __ tres idiomas.", "translation": "Three languages are spoken here.", "options": ["habla", "hablamos", "hablan"], "answer": 2, "why": "Tres idiomas is more than one thing: se hablan." },
+        {
+          "text": "¿Cómo se __ \"cheers\" en español?",
+          "translation": "How do you say \"cheers\" in Spanish?",
+          "options": ["dice", "dicen", "digo"],
+          "answer": 0,
+          "why": "You ask what people say in general, for one word: se dice."
+        },
+        {
+          "text": "En este restaurante se __ muy bien.",
+          "translation": "You eat very well in this restaurant.",
+          "options": ["comen", "come", "comes"],
+          "answer": 1,
+          "why": "There is no thing, only \"people in general\". The verb stays in the form for one."
+        }
+      ],
+      "build": [
+        { "en": "You can't smoke here.", "tiles": ["Aquí", "no", "se", "puede", "fumar."] },
+        { "en": "The sign says that it's forbidden to go in.", "tiles": ["El cartel", "dice", "que", "está", "prohibido", "entrar."] },
+        { "en": "Two hotels were built next to the beach.", "tiles": ["Se", "construyeron", "dos hoteles", "al lado de", "la playa."] }
+      ],
+      "grow": [
+        { "text": "Se alquila habitación.", "translation": "Room to rent.", "note": "On a sign or in an advert, the article can go." },
+        { "text": "Se alquila habitación grande y tranquila.", "translation": "Big, quiet room to rent.", "note": "The adjectives follow habitación." },
+        { "text": "Se alquila habitación grande y tranquila, a cinco minutos del metro.", "translation": "Big, quiet room to rent, five minutes from the metro.", "note": "A + time gives the distance." },
+        {
+          "text": "Se alquila habitación grande y tranquila, a cinco minutos del metro, en un piso donde no se puede fumar.",
+          "translation": "Big, quiet room to rent, five minutes from the metro, in a flat where you can't smoke.",
+          "note": "A second se, this time for \"you\" in general."
+        }
+      ],
+      "mistakes": [
+        { "en": "English is spoken here.", "wrong": "Inglés es hablado aquí.", "right": "Aquí se habla inglés.", "why": "Don't copy \"is spoken\" with ser. Everyday Spanish uses se." },
+        { "en": "Smoking is forbidden.", "wrong": "Fumando está prohibido.", "right": "Fumar está prohibido.", "why": "When an action is the topic, English uses -ing. Spanish uses the infinitive." }
+      ],
+      "dialogue": {
+        "scene": "Nora has seen an advert for a room and calls the owner.",
+        "lines": [
+          { "who": "Nora", "text": "Buenos días. Llamo por el anuncio de la habitación.", "translation": "Good morning. I'm calling about the advert for the room." },
+          { "who": "Owner", "text": "Sí, todavía se alquila. ¿Quiere verla?", "translation": "Yes, it's still available. Would you like to see it?" },
+          { "who": "Nora", "text": "Primero, ¿cuánto es el alquiler?", "translation": "First, how much is the rent?" },
+          { "who": "Owner", "text": "Doscientos euros al mes.", "translation": "Two hundred euros a month." },
+          { "who": "Nora", "text": "¡Qué barato! ¿Se puede cocinar?", "translation": "That's cheap! Can you cook there?" },
+          { "who": "Owner", "text": "Sí, pero está prohibido hablar después de las ocho.", "translation": "Yes, but it's forbidden to talk after eight." },
+          { "who": "Nora", "text": "¿Y se puede dormir?", "translation": "And can you sleep?" },
+          { "who": "Owner", "text": "Claro. Eso está incluido en el precio.", "translation": "Of course. That's included in the price." }
+        ],
+        "check": {
+          "q": "What isn't allowed in the flat?",
+          "options": ["talking after eight", "cooking in the evening", "sleeping in the daytime"],
+          "answer": 0,
+          "why": "Está prohibido hablar después de las ocho. Cooking is fine, and sleep is included."
+        }
+      },
+      "test": [
+        { "q": "You knock on an office door and open it a little. What do you ask?", "options": ["¿Se vende?", "¿Se dice?", "¿Se puede?"], "answer": 2, "why": "¿Se puede? is short for \"May I come in?\"." },
+        { "q": "Complete the advert: Se ___ dos bicicletas casi nuevas.", "options": ["vende", "vendo", "venden"], "answer": 2, "why": "Two bikes are several things, so it is se venden." }
+      ],
+      "culture": "A sign for a flat to rent looks different from country to country. In Spain it says Se alquila, in Mexico Se renta, and in Chile or Colombia Se arrienda. Se vende is understood everywhere."
+    },
+    {
+      "slug": "become",
+      "title": "How people change: to become",
+      "goal": "Say how people and things change and what they turn into.",
+      "description": "Spanish has no single word for become. Learn when to use ponerse, hacerse, volverse, quedarse and convertirse en, with examples you can remember.",
+      "intro": "In English you get nervous, become a singer, go mad and fall silent. Spanish has several verbs for this as well, and each one tells you what kind of change it is.",
+      "sentence": {
+        "text": "Luis se puso rojo y se quedó callado.",
+        "translation": "Luis went red and fell silent.",
+        "parts": [
+          { "t": "Luis", "means": "Luis" },
+          { "t": "se", "means": "himself", "note": "All these verbs come with me, te, se …" },
+          { "t": "puso", "means": "went, turned", "note": "From ponerse: a colour or a mood, for a short time.", "grammar": true },
+          { "t": "rojo", "means": "red" },
+          { "t": "y", "means": "and" },
+          { "t": "se", "means": "himself" },
+          { "t": "quedó", "means": "was left", "note": "From quedarse: what the result is after something happened.", "grammar": true },
+          { "t": "callado.", "means": "silent" }
+        ]
+      },
+      "words": ["ponerse-nervioso", "vegetariano", "el-cantante", "hacerse", "convertirse", "volverse-loco", "quedarse-dormido", "hacerse-tarde"],
+      "grammar": {
+        "title": "Five verbs for one English word",
+        "body": [
+          "Ponerse + adjective: a mood, a colour or your health changes, usually not for long. Me pongo nervioso. Se puso enferma.",
+          "Hacerse + job or belief: often your own choice, and it takes time. Se hizo cantante. Se ha hecho vegetariano. There is no un or una before the job. It also gives you hacerse tarde, \"to get late\".",
+          "Volverse + adjective: somebody's character changes deeply, and it often lasts. Se volvió loco. Se ha vuelto muy tranquila.",
+          "Quedarse shows the result after something has happened: Me quedé dormido. Se quedó solo. Convertirse en + noun is \"to turn into\": El cine se convirtió en un supermercado."
+        ],
+        "pattern": "ponerse, volverse, quedarse + adjective / hacerse + job, belief / convertirse en + noun",
+        "table": {
+          "head": ["Verb", "What changes", "Example"],
+          "rows": [
+            ["ponerse", "mood, colour, health", "Se puso triste."],
+            ["hacerse", "job, belief", "Se hizo médica."],
+            ["volverse", "character", "Se volvió muy tímido."],
+            ["quedarse", "the result", "Se quedó dormida."],
+            ["convertirse en", "one thing turns into another", "Se convirtió en un museo."]
+          ]
+        },
+        "examples": [
+          { "text": "Mi vecina se hizo vegetariana el año pasado.", "translation": "My neighbour became a vegetarian last year." },
+          { "text": "El pueblo se ha convertido en una ciudad.", "translation": "The village has turned into a city." },
+          { "text": "¿Mil euros por una silla? ¿Te has vuelto loco?", "translation": "A thousand euros for a chair? Have you gone mad?" }
+        ],
+        "tip": "Ponerse is weather, volverse is climate. One passes, the other stays.",
+        "check": {
+          "q": "How do you say \"Eva became a doctor\"?",
+          "options": ["Eva se puso médica.", "Eva se quedó médica.", "Eva se hizo médica."],
+          "answer": 2,
+          "why": "A job is something you work for: hacerse. And there is no una before it."
+        }
+      },
+      "fill": [
+        {
+          "text": "Siempre me __ nerviosa antes de un examen.",
+          "translation": "I always get nervous before an exam. (a woman speaking)",
+          "options": ["hago", "pongo", "convierto"],
+          "answer": 1,
+          "why": "Being nervous is a mood that passes: ponerse."
+        },
+        {
+          "text": "Estaba muy cansado y me __ dormido en el sofá.",
+          "translation": "I was very tired and fell asleep on the sofa. (a man speaking)",
+          "options": ["quedé", "puse", "hice"],
+          "answer": 0,
+          "why": "\"To fall asleep\" is quedarse dormido. It is the result of being tired."
+        },
+        { "text": "La vieja estación se convirtió __ un museo.", "translation": "The old station turned into a museum.", "options": ["a", "de", "en"], "answer": 2, "why": "Convertirse goes with en." }
+      ],
+      "build": [
+        { "en": "My sister became a vegetarian.", "tiles": ["Mi hermana", "se", "hizo", "vegetariana."] },
+        { "en": "It's getting late, let's go home.", "tiles": ["Se", "hace", "tarde,", "vamos", "a casa."] },
+        { "en": "When he saw her, he went red.", "tiles": ["Cuando", "la", "vio,", "se", "puso", "rojo."] }
+      ],
+      "grow": [
+        { "text": "Me puse nervioso.", "translation": "I got nervous. (a man speaking)", "note": "A mood: ponerse." },
+        { "text": "Me puse nervioso y me quedé callado.", "translation": "I got nervous and fell silent.", "note": "The result: quedarse." },
+        { "text": "Cuando me llamaron, me puse nervioso y me quedé callado.", "translation": "When they called me, I got nervous and fell silent.", "note": "Cuando + past gives the moment." },
+        {
+          "text": "Cuando me llamaron para darme la noticia, me puse nervioso y me quedé callado.",
+          "translation": "When they called me to give me the news, I got nervous and fell silent.",
+          "note": "The goal of the call comes with para + infinitive."
+        }
+      ],
+      "mistakes": [
+        { "en": "She became a singer.", "wrong": "Se puso una cantante.", "right": "Se hizo cantante.", "why": "A job goes with hacerse, and without una." },
+        { "en": "I got nervous.", "wrong": "Conseguí nervioso.", "right": "Me puse nervioso.", "why": "Conseguir is \"to get\" something you wanted. For a mood, use ponerse." }
+      ],
+      "dialogue": {
+        "scene": "Irene and Pablo meet at a school reunion in Zaragoza.",
+        "lines": [
+          { "who": "Irene", "text": "¿Has visto a Diego? ¡Cómo ha cambiado!", "translation": "Have you seen Diego? He's changed so much!" },
+          { "who": "Pablo", "text": "Sí, se ha hecho cantante.", "translation": "Yes, he's become a singer." },
+          { "who": "Irene", "text": "¿Cantante? ¡Pero si se ponía rojo cuando hablaba!", "translation": "A singer? But he used to go red when he spoke!" },
+          { "who": "Pablo", "text": "Y ahora canta delante de mil personas.", "translation": "And now he sings in front of a thousand people." },
+          { "who": "Irene", "text": "¿Y tú? ¿Qué tal?", "translation": "And you? How are you?" },
+          { "who": "Pablo", "text": "Yo tengo tres hijos. Me quedo dormido en todas partes.", "translation": "I have three children. I fall asleep everywhere." },
+          { "who": "Irene", "text": "¡Tres! ¿Cuántos años tienen? … ¿Pablo? ¡Pablo!", "translation": "Three! How old are they? … Pablo? Pablo!" }
+        ],
+        "check": { "q": "Why doesn't Pablo answer at the end?", "options": ["He has gone red", "He has fallen asleep", "He is singing"], "answer": 1, "why": "He has just said it: Me quedo dormido en todas partes." }
+      },
+      "test": [
+        { "q": "Someone decides not to eat meat any more. Which verb goes with vegetariano?", "options": ["ponerse", "quedarse", "hacerse"], "answer": 2, "why": "A way of life that you choose goes with hacerse." },
+        {
+          "q": "What does ¿Te has vuelto loco? mean?",
+          "options": ["Have you gone mad?", "Have you come back?", "Have you got lost?"],
+          "answer": 0,
+          "why": "Volverse loco is \"to go mad\". Without the se, volver is \"to come back\"."
+        }
+      ],
+      "culture": "Quedarse embarazada means \"to become pregnant\". Embarazada looks like \"embarrassed\", and many learners have said it by accident. If something embarrasses you, say Me da vergüenza."
+    },
+    {
+      "slug": "keep-going",
+      "title": "Keep going: sigo, llevo, suelo",
+      "goal": "Say what you still do, how long you have done it and what you usually do.",
+      "description": "Say you are still doing something, how long you have been doing it and what you usually do in Spanish with seguir, llevar and soler. With a short story.",
+      "intro": "\"I'm still learning\", \"I've been learning for two years\", \"I usually study at night\". English needs little words such as \"still\" and \"usually\". Spanish often puts all of that into the verb.",
+      "sentence": {
+        "text": "Llevo dos años aprendiendo español y sigo practicando todos los días.",
+        "translation": "I've been learning Spanish for two years, and I still practise every day.",
+        "parts": [
+          { "t": "Llevo", "means": "I've been", "note": "From llevar, here with a time: it has been going on for two years.", "grammar": true },
+          { "t": "dos", "means": "two" },
+          { "t": "años", "means": "years" },
+          { "t": "aprendiendo", "means": "learning", "note": "The form in -iendo says what you have been doing.", "grammar": true },
+          { "t": "español", "means": "Spanish" },
+          { "t": "y", "means": "and" },
+          { "t": "sigo", "means": "I still, I keep", "note": "From seguir, \"to go on\".", "grammar": true },
+          { "t": "practicando", "means": "practising", "note": "Again -ando, never the infinitive.", "grammar": true },
+          { "t": "todos los días.", "means": "every day" }
+        ]
+      },
+      "words": ["soler", "entrenar", "la-paciencia", "el-habito", "madrugar", "echar-de-menos", "continuar", "acostumbrarse"],
+      "grammar": {
+        "title": "Seguir, llevar, soler",
+        "body": [
+          "Seguir + -ando / -iendo means that something hasn't stopped: Sigo trabajando, \"I'm still working\", \"I keep working\".",
+          "Llevar + time + -ando / -iendo says how long: Llevo dos años aprendiendo español. English says \"I've been learning\", Spanish uses the present. It means the same as Aprendo español desde hace dos años.",
+          "Soler + infinitive means \"usually\": Suelo madrugar, \"I usually get up early\". The o becomes ue, as in poder. For old habits, say solía: Solía fumar.",
+          "One more for the last second: estar a punto de + infinitive, \"to be about to\". El tren está a punto de salir."
+        ],
+        "pattern": "seguir + -ando / llevar + time + -ando / soler + infinitive",
+        "table": {
+          "head": ["Who", "seguir", "llevar", "soler"],
+          "rows": [
+            ["yo", "sigo", "llevo", "suelo"],
+            ["tú", "sigues", "llevas", "sueles"],
+            ["él, ella, usted", "sigue", "lleva", "suele"],
+            ["nosotros", "seguimos", "llevamos", "solemos"],
+            ["vosotros", "seguís", "lleváis", "soléis"],
+            ["ellos, ustedes", "siguen", "llevan", "suelen"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Cuánto tiempo llevas esperando?", "translation": "How long have you been waiting?" },
+          { "text": "Suelo madrugar para entrenar.", "translation": "I usually get up early to train." },
+          { "text": "El tren está a punto de salir.", "translation": "The train is about to leave." }
+        ],
+        "tip": "Seguir and llevar look at an action that is running, so they take -ando. Soler names a habit, so it takes the infinitive.",
+        "check": {
+          "q": "How do you say \"We still live in Quito\"?",
+          "options": ["Seguimos a vivir en Quito.", "Seguimos viviendo en Quito.", "Seguimos vivir en Quito."],
+          "answer": 1,
+          "why": "After seguir comes the form in -ando or -iendo: viviendo."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ tres años viviendo en Valencia.",
+          "translation": "I've been living in Valencia for three years.",
+          "options": ["Soy", "Tengo", "Llevo"],
+          "answer": 2,
+          "why": "How long something has been going on: llevar + time + -iendo."
+        },
+        {
+          "text": "Los domingos __ comer en casa de mis padres.",
+          "translation": "On Sundays we usually eat at my parents' house.",
+          "options": ["solemos", "seguimos", "llevamos"],
+          "answer": 0,
+          "why": "An infinitive follows, comer, and it is a habit: soler."
+        },
+        {
+          "text": "Todavía no he terminado. Sigo __.",
+          "translation": "I haven't finished yet. I'm still working.",
+          "options": ["trabajar", "trabajando", "trabajado"],
+          "answer": 1,
+          "why": "Seguir takes the form in -ando: it is still going on."
+        }
+      ],
+      "build": [
+        { "en": "I still miss my grandmother.", "tiles": ["Sigo", "echando", "de menos", "a", "mi", "abuela."] },
+        { "en": "How long have you been training? (to a friend)", "tiles": ["¿Cuánto", "tiempo", "llevas", "entrenando?"] },
+        { "en": "The concert is about to start.", "tiles": ["El concierto", "está", "a punto", "de", "empezar."] }
+      ],
+      "grow": [
+        { "text": "Entreno por la mañana.", "translation": "I train in the morning.", "note": "The present, just as you know it." },
+        { "text": "Suelo entrenar por la mañana.", "translation": "I usually train in the morning.", "note": "Suelo makes it a habit." },
+        { "text": "Llevo un año entrenando por la mañana.", "translation": "I've been training in the morning for a year.", "note": "Llevar + time says how long." },
+        {
+          "text": "Llevo un año entrenando por la mañana, pero todavía no me he acostumbrado a madrugar.",
+          "translation": "I've been training in the morning for a year, but I still haven't got used to getting up early.",
+          "note": "Acostumbrarse goes with a, and the infinitive follows."
+        }
+      ],
+      "mistakes": [
+        { "en": "I've been waiting for an hour.", "wrong": "He estado esperando para una hora.", "right": "Llevo una hora esperando.", "why": "For how long: llevar + time + -ando. Para can't give the length of time." },
+        { "en": "I keep learning.", "wrong": "Sigo aprender.", "right": "Sigo aprendiendo.", "why": "Seguir takes the form in -iendo, not the infinitive." }
+      ],
+      "dialogue": {
+        "scene": "Six in the morning in a gym in Barcelona. Leo is new, Marta isn't.",
+        "lines": [
+          { "who": "Leo", "text": "¿Cuánto tiempo llevas entrenando aquí?", "translation": "How long have you been training here?" },
+          { "who": "Marta", "text": "Seis meses. Suelo venir a las seis.", "translation": "Six months. I usually come at six." },
+          { "who": "Leo", "text": "¿Y te has acostumbrado a madrugar?", "translation": "And have you got used to getting up early?" },
+          { "who": "Marta", "text": "No. Sigo echando de menos mi cama.", "translation": "No. I still miss my bed." },
+          { "who": "Leo", "text": "Entonces, ¿por qué continúas?", "translation": "Then why do you go on?" },
+          { "who": "Marta", "text": "Es cuestión de paciencia. Y es un buen hábito.", "translation": "It's a question of patience. And it's a good habit." },
+          { "who": "Leo", "text": "¿Y qué haces después?", "translation": "And what do you do afterwards?" },
+          { "who": "Marta", "text": "Vuelvo a casa y duermo hasta las once.", "translation": "I go back home and sleep until eleven." }
+        ],
+        "check": {
+          "q": "What does Marta do after her training?",
+          "options": ["She goes to work", "She has breakfast with Leo", "She goes back to bed"],
+          "answer": 2,
+          "why": "Duermo hasta las once. That is how she manages to get up early."
+        }
+      },
+      "story": {
+        "title": "The neighbour with the towel",
+        "lines": [
+          { "text": "Llevo diez años viviendo en Berlín, pero sigo echando de menos el sol de Málaga.", "translation": "I've been living in Berlin for ten years, but I still miss the sun of Málaga." },
+          { "text": "El primer invierno fue horrible: no me acostumbraba al frío.", "translation": "The first winter was horrible: I couldn't get used to the cold." },
+          { "text": "Mi vecina, la señora Weber, tiene ochenta años y suele madrugar.", "translation": "My neighbour, Mrs Weber, is eighty and usually gets up early." },
+          { "text": "Todas las mañanas sale de casa a las seis con una toalla.", "translation": "Every morning she leaves the house at six with a towel." },
+          { "text": "Un día le pregunté adónde iba.", "translation": "One day I asked her where she was going." },
+          { "text": "\"Al lago\", me dijo. \"Llevo cuarenta años nadando allí, también en invierno.\"", "translation": "\"To the lake,\" she told me. \"I've been swimming there for forty years, in winter too.\"" },
+          { "text": "Me quedé callado. Después le dije que estaba loca.", "translation": "I fell silent. Then I told her that she was mad." },
+          { "text": "Al día siguiente fui con ella. El agua estaba helada y grité, pero volví otro día.", "translation": "The next day I went with her. The water was icy and I screamed, but I went back another day." },
+          { "text": "Con un poco de paciencia, se convirtió en un hábito.", "translation": "With a little patience, it turned into a habit." },
+          { "text": "Son las seis y estoy a punto de salir. ¿Dónde está mi toalla?", "translation": "It's six o'clock and I'm about to leave. Where is my towel?" }
+        ],
+        "check": {
+          "q": "Where does Mrs Weber go with her towel?",
+          "options": ["To the beach in Málaga", "To the lake, to swim", "To a friend's house"],
+          "answer": 1,
+          "why": "Al lago: she has been swimming there for forty years, even in winter."
+        }
+      },
+      "test": [
+        { "q": "What does Suelo madrugar mean?", "options": ["I usually get up early.", "I'm still getting up.", "I'm about to get up."], "answer": 0, "why": "Soler + infinitive is a habit: \"usually\"." },
+        {
+          "q": "The film starts in ten seconds. Complete: La película está ___ empezar.",
+          "options": ["al lado de", "a punto de", "después de"],
+          "answer": 1,
+          "why": "Estar a punto de + infinitive means \"to be about to\"."
+        }
+      ],
+      "culture": "In Spain you say te echo de menos for \"I miss you\". In most of Latin America it is te extraño. Both are understood everywhere. In Spain, extrañar more often makes people think of surprise: Me extraña, \"That surprises me\"."
+    }
+  ]
+}

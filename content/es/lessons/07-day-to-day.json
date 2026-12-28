@@ -1,0 +1,634 @@
+{
+  "slug": "day-to-day",
+  "title": "Day to day",
+  "goal": "Talk about your day, your duties and the weather.",
+  "stage": "Everyday life",
+  "lessons": [
+    {
+      "slug": "my-morning",
+      "title": "My morning: me levanto",
+      "goal": "Talk about your morning and say when you get up and go to bed.",
+      "description": "Talk about your daily routine in Spanish with me levanto, me ducho and me acuesto. Learn when a verb needs me, te or se, with a full table and a dialogue.",
+      "intro": "Getting up, having a shower, getting dressed: these are things you do to yourself, and Spanish says so. The verbs need a small extra word that changes with the person. You have used it since your first Spanish sentence: me llamo.",
+      "sentence": {
+        "text": "Me levanto temprano y me ducho.",
+        "translation": "I get up early and have a shower.",
+        "parts": [
+          { "t": "Me", "means": "myself", "note": "It belongs to the verb. Word for word: \"I raise myself\".", "grammar": true },
+          { "t": "levanto", "means": "I raise", "note": "From levantarse. The -o says \"I\", as in hablo." },
+          { "t": "temprano", "means": "early" },
+          { "t": "y", "means": "and" },
+          { "t": "me", "means": "myself", "note": "The second verb needs its own me.", "grammar": true },
+          { "t": "ducho.", "means": "I shower", "note": "From ducharse." }
+        ]
+      },
+      "words": ["levantarse", "ducharse", "vestirse", "acostarse", "desayunar", "despertarse", "temprano", "lavarse-los-dientes"],
+      "grammar": {
+        "title": "Verbs with me, te, se",
+        "body": [
+          "In the dictionary, some verbs end in -se: levantarse, ducharse, vestirse. The -se tells you that the verb needs a small word for \"myself\", \"yourself\" and so on: me, te, se, nos, os, se. It stands right before the verb and matches the person: me levanto, te levantas.",
+          "The verb itself works as you know it. Despertarse changes e to ie (me despierto) and acostarse changes o to ue (me acuesto). Vestirse has a new change, from e to i: me visto. As always, nosotros and vosotros don't change.",
+          "Not every morning verb has it. Desayunar, \"to have breakfast\", works alone: desayuno.",
+          "With parts of the body, Spanish says \"the\" and not \"my\": Me lavo los dientes, \"I brush my teeth\". The me already shows whose teeth they are."
+        ],
+        "pattern": "me, te, se, nos, os, se + verb",
+        "table": {
+          "head": ["Who", "levantarse", "acostarse", "vestirse"],
+          "rows": [
+            ["yo", "me levanto", "me acuesto", "me visto"],
+            ["tú", "te levantas", "te acuestas", "te vistes"],
+            ["él, ella, usted", "se levanta", "se acuesta", "se viste"],
+            ["nosotros", "nos levantamos", "nos acostamos", "nos vestimos"],
+            ["vosotros", "os levantáis", "os acostáis", "os vestís"],
+            ["ellos, ustedes", "se levantan", "se acuestan", "se visten"]
+          ]
+        },
+        "examples": [
+          { "text": "Me ducho y me visto.", "translation": "I have a shower and get dressed." },
+          { "text": "Ana se despierta a las siete.", "translation": "Ana wakes up at seven." },
+          { "text": "Nos lavamos los dientes.", "translation": "We brush our teeth." }
+        ],
+        "tip": "If you do it to yourself, you need the small word: me lavo, \"I wash\". If you do it to something else, you don't: lavo el coche, \"I wash the car\".",
+        "check": {
+          "q": "How do you say \"We get up at eight\"?",
+          "options": ["Levantamos a las ocho.", "Se levantamos a las ocho.", "Nos levantamos a las ocho."],
+          "answer": 2,
+          "why": "The small word matches the person. For \"we\" it is nos. Without it, levantamos would mean that we lift something."
+        }
+      },
+      "fill": [
+        { "text": "Leo __ ducha a las ocho.", "translation": "Leo has a shower at eight.", "options": ["me", "se", "te"], "answer": 1, "why": "Leo is \"he\", and the small word for he and she is se." },
+        {
+          "text": "¿A qué hora __, Marta?",
+          "translation": "What time do you get up, Marta? (to a friend)",
+          "options": ["te levantas", "se levantas", "te levanta"],
+          "answer": 0,
+          "why": "Both parts have to match tú: te and the ending -as."
+        },
+        {
+          "text": "Nos __ a las once.",
+          "translation": "We go to bed at eleven.",
+          "options": ["acuestamos", "acuestan", "acostamos"],
+          "answer": 2,
+          "why": "Nos goes with the form for \"we\", and there the o doesn't change: acostamos."
+        }
+      ],
+      "build": [
+        { "en": "Marta gets up at seven and has breakfast.", "tiles": ["Marta", "se", "levanta", "a las siete", "y", "desayuna."] },
+        { "en": "We brush our teeth and go to bed.", "tiles": ["Nos", "lavamos", "los dientes", "y", "nos", "acostamos."] },
+        { "en": "Do you get up early on Mondays? (to a friend)", "tiles": ["¿Te", "levantas", "temprano", "los", "lunes?"] }
+      ],
+      "grow": [
+        { "text": "Me despierto.", "translation": "I wake up.", "note": "Me and the form for \"I\". The e becomes ie." },
+        { "text": "Me despierto a las siete.", "translation": "I wake up at seven.", "note": "The time comes after the verb." },
+        { "text": "Me despierto a las siete y me levanto.", "translation": "I wake up at seven and get up.", "note": "A new verb, a new me." },
+        { "text": "Me despierto a las siete, pero me levanto a las ocho.", "translation": "I wake up at seven, but I get up at eight.", "note": "With pero and a second time, it is a more honest sentence." }
+      ],
+      "mistakes": [
+        {
+          "en": "I get up at seven.",
+          "wrong": "Levanto a las siete.",
+          "right": "Me levanto a las siete.",
+          "why": "English \"get up\" has no \"myself\", so it is easy to forget the me. Levanto alone means \"I lift\", and people ask: what?"
+        },
+        { "en": "I brush my teeth.", "wrong": "Lavo mis dientes.", "right": "Me lavo los dientes.", "why": "Me says that the teeth are yours. Then \"the teeth\" is enough: los dientes." }
+      ],
+      "dialogue": {
+        "scene": "Nora has just moved in with Luis. The flat has only one bathroom.",
+        "lines": [
+          { "who": "Luis", "text": "¿A qué hora te levantas, Nora?", "translation": "What time do you get up, Nora?" },
+          { "who": "Nora", "text": "Me levanto a las siete y me ducho. ¿Y tú?", "translation": "I get up at seven and have a shower. And you?" },
+          { "who": "Luis", "text": "Yo también me levanto a las siete.", "translation": "I get up at seven too." },
+          { "who": "Nora", "text": "¡Pero solo hay un baño!", "translation": "But there is only one bathroom!" },
+          { "who": "Luis", "text": "No hay problema. Tú te duchas y yo desayuno.", "translation": "No problem. You have a shower and I have breakfast." },
+          { "who": "Nora", "text": "¿Y luego te duchas tú?", "translation": "And then you have a shower?" },
+          { "who": "Luis", "text": "No, yo me ducho por la noche.", "translation": "No, I have my shower at night." }
+        ],
+        "check": {
+          "q": "Why is one bathroom enough?",
+          "options": ["Nora gets up later than Luis", "Luis has his shower at night", "Luis has breakfast in a café"],
+          "answer": 1,
+          "why": "Both get up at seven, but Luis says yo me ducho por la noche. In the morning Nora has the bathroom to herself."
+        }
+      },
+      "test": [
+        {
+          "q": "Complete the sentence: Los sábados mis hijos ___ a las diez.",
+          "options": ["se levantan", "se levanta", "nos levantamos", "me levanto"],
+          "answer": 0,
+          "why": "Mis hijos is \"they\", so you need se and the ending -an."
+        },
+        {
+          "q": "A friend asks: ¿A qué hora te acuestas? What do you answer?",
+          "options": ["Te acuesto a las once.", "Me acuesta a las once.", "Me acuesto a las once."],
+          "answer": 2,
+          "why": "The question has te and the tú form. In your answer both change: me acuesto."
+        }
+      ],
+      "culture": "In Spain you will also hear pronto for \"early\": Me levanto pronto. In Latin America, temprano is the usual word. Breakfast in Spain is often small, for example coffee and toast, and many people eat something again in the middle of the morning."
+    },
+    {
+      "slug": "i-do-i-go-out",
+      "title": "I do, I go out, I put",
+      "goal": "Say what you do, make, bring, see and hear.",
+      "description": "Learn everyday Spanish verbs with a special form for \"I\": hago, salgo, pongo, veo, traigo, digo and oigo. With tables, sentences to build and a short dialogue.",
+      "intro": "Some of the most useful verbs in Spanish have one odd form, and it is the one you need most: the form for \"I\". You know this from tengo and tienes. Here are seven more verbs like that, and nearly all of them share the same letter.",
+      "sentence": {
+        "text": "Hago el café y pongo la tele.",
+        "translation": "I make the coffee and put the TV on.",
+        "parts": [
+          { "t": "Hago", "means": "I make", "note": "From hacer. It can mean \"I do\" and \"I make\".", "grammar": true },
+          { "t": "el", "means": "the" },
+          { "t": "café", "means": "coffee" },
+          { "t": "y", "means": "and" },
+          { "t": "pongo", "means": "I put", "note": "From poner. With la tele it means \"I put on\".", "grammar": true },
+          { "t": "la", "means": "the" },
+          { "t": "tele.", "means": "TV", "note": "Short for televisión." }
+        ]
+      },
+      "words": ["hacer", "salir", "ver", "la-tele", "poner", "traer", "decir", "oir"],
+      "grammar": {
+        "title": "Only yo is special",
+        "body": [
+          "These verbs have a g in the form for \"I\": hacer, hago; salir, salgo; poner, pongo; traer, traigo; decir, digo; oír, oigo. Ver has no g, but it keeps an extra e: veo.",
+          "After that, hacer, salir, poner, traer and ver are regular: haces, sales, pones, traes, ves. Two verbs change a bit more. Decir turns e into i, like vestirse: dices, dice, dicen, but decimos. Oír gets a y between the vowels: oyes, oye, oyen, but oímos and oís.",
+          "Hacer is \"to do\" and \"to make\": hago deporte, hago la cama. Salir means \"to go out\", and with de it means \"to leave\" a place: Salgo de casa a las ocho. Traer is \"to bring\" something here, to the place where you are now.",
+          "¿Qué haces? asks \"What do you do?\" and also \"What are you doing?\""
+        ],
+        "pattern": "yo: -go / all others: normal endings",
+        "table": {
+          "head": ["Who", "hacer", "salir", "decir"],
+          "rows": [
+            ["yo", "hago", "salgo", "digo"],
+            ["tú", "haces", "sales", "dices"],
+            ["él, ella, usted", "hace", "sale", "dice"],
+            ["nosotros", "hacemos", "salimos", "decimos"],
+            ["vosotros", "hacéis", "salís", "decís"],
+            ["ellos, ustedes", "hacen", "salen", "dicen"]
+          ]
+        },
+        "examples": [
+          { "text": "Salgo del cine a las diez.", "translation": "I leave the cinema at ten." },
+          { "text": "¿Qué haces hoy?", "translation": "What are you doing today?" },
+          { "text": "No oigo la música.", "translation": "I can't hear the music." }
+        ],
+        "tip": "Think of a g for \"I\": tengo, hago, salgo, pongo, traigo, digo, oigo. Of the seven new verbs, only veo does without it.",
+        "check": {
+          "q": "How do you say \"I go out on Saturdays\"?",
+          "options": ["Salo los sábados.", "Sale los sábados.", "Salgo los sábados."],
+          "answer": 2,
+          "why": "The form for \"I\" has a g: salgo. Sale is \"he goes out\" or \"she goes out\"."
+        }
+      },
+      "fill": [
+        { "text": "__ la tele con mi abuela.", "translation": "I watch TV with my grandmother.", "options": ["Vo", "Veo", "Ve"], "answer": 1, "why": "Ver keeps its e in the form for \"I\": veo. Ve is for he and she." },
+        {
+          "text": "¿Qué __, Ana? No oigo bien.",
+          "translation": "What are you saying, Ana? I can't hear well. (to a friend)",
+          "options": ["dices", "digo", "dicen"],
+          "answer": 0,
+          "why": "You talk to one friend, so you need the tú form. The e of decir becomes i: dices."
+        },
+        {
+          "text": "Yo traigo el queso y Leo __ el jamón.",
+          "translation": "I bring the cheese and Leo brings the ham.",
+          "options": ["traigo", "traes", "trae"],
+          "answer": 2,
+          "why": "Only yo has the special form. For Leo it is the normal one: trae."
+        }
+      ],
+      "build": [
+        { "en": "I leave home at eight.", "tiles": ["Salgo", "de", "casa", "a las", "ocho."] },
+        { "en": "I bring the cheese and you bring the ham. (to a friend)", "tiles": ["Yo", "traigo", "el queso", "y", "tú", "traes", "el jamón."] },
+        { "en": "I put the flowers on the table.", "tiles": ["Pongo", "las flores", "en", "la", "mesa."] }
+      ],
+      "grow": [
+        { "text": "Salgo.", "translation": "I go out.", "note": "One word, one complete sentence." },
+        { "text": "Salgo con mis amigos.", "translation": "I go out with my friends.", "note": "Con says who is with you." },
+        { "text": "Los sábados salgo con mis amigos.", "translation": "On Saturdays I go out with my friends.", "note": "The day can come first. Los sábados means every Saturday." },
+        {
+          "text": "Los sábados salgo con mis amigos, pero hoy hago deporte.",
+          "translation": "On Saturdays I go out with my friends, but today I'm doing sport.",
+          "note": "Two verbs with a g. The Spanish present also covers \"I'm doing\"."
+        }
+      ],
+      "mistakes": [
+        { "en": "I make the bed.", "wrong": "Hazo la cama.", "right": "Hago la cama.", "why": "The normal pattern would give a form like hazo, but hacer has its own form for \"I\": hago." },
+        {
+          "en": "I leave work at six.",
+          "wrong": "Salgo el trabajo a las seis.",
+          "right": "Salgo del trabajo a las seis.",
+          "why": "In English you leave a place. In Spanish you go out of it: salir de, and de + el becomes del."
+        }
+      ],
+      "dialogue": {
+        "scene": "Eva is at Javi's flat. They are planning a football night there with friends.",
+        "lines": [
+          { "who": "Javi", "text": "¿Qué haces el sábado?", "translation": "What are you doing on Saturday?" },
+          { "who": "Eva", "text": "Nada. ¿Por qué?", "translation": "Nothing. Why?" },
+          { "who": "Javi", "text": "Vemos el fútbol aquí. Yo pongo la tele y el sofá.", "translation": "We're watching the football here. I'll provide the TV and the sofa." },
+          { "who": "Eva", "text": "¡Qué bien! Yo traigo la cerveza.", "translation": "Great! I'll bring the beer." },
+          { "who": "Javi", "text": "¿Y quién hace los bocadillos?", "translation": "And who's making the sandwiches?" },
+          { "who": "Eva", "text": "¿Qué dices? No oigo bien…", "translation": "What are you saying? I can't hear very well…" }
+        ],
+        "check": {
+          "q": "Why does Eva say that she can't hear well?",
+          "options": ["She doesn't want to make the sandwiches", "The TV is too loud", "She is at a party"],
+          "answer": 0,
+          "why": "She hears everything until Javi asks who makes the sandwiches. Then she says: No oigo bien."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone asks you: ¿A qué hora sales? Which answer is right?",
+          "options": ["Sale a las nueve.", "Salgo a las nueve.", "Sales a las nueve.", "Salo a las nueve."],
+          "answer": 1,
+          "why": "You talk about yourself, so you need the form with g: salgo."
+        },
+        {
+          "q": "What does Oigo la música mean?",
+          "options": ["I hear the music", "He hears the music", "I see the music"],
+          "answer": 0,
+          "why": "Oigo is the form for \"I\" of oír. For he or she it is oye, and that is also what people say for \"Hey!\""
+        }
+      ],
+      "culture": "The main evening programmes on Spanish television often start after ten at night. La tele is short for la televisión, just as la foto is short for la fotografía. In everyday talk, almost everybody uses the short words."
+    },
+    {
+      "slug": "how-often",
+      "title": "Always, sometimes, never",
+      "goal": "Say how often you do something.",
+      "description": "Say how often you do things in Spanish: siempre, normalmente, a veces, nunca, todos los días, una vez a la semana. Learn why nunca sometimes needs a no.",
+      "intro": "\"I never cook.\" \"I swim twice a week.\" Most talk about daily life is about how often. The words are easy, but nunca, \"never\", has a rule that surprises English speakers: two negative words in one sentence are fine.",
+      "sentence": {
+        "text": "Siempre me levanto temprano y nunca me acuesto tarde.",
+        "translation": "I always get up early and I never go to bed late.",
+        "parts": [
+          { "t": "Siempre", "means": "always", "note": "It stands before the verb and its me.", "grammar": true },
+          { "t": "me", "means": "myself" },
+          { "t": "levanto", "means": "I raise" },
+          { "t": "temprano", "means": "early" },
+          { "t": "y", "means": "and" },
+          { "t": "nunca", "means": "never", "note": "Before the verb it works alone, without no.", "grammar": true },
+          { "t": "me", "means": "myself" },
+          { "t": "acuesto", "means": "I lay" },
+          { "t": "tarde.", "means": "late" }
+        ]
+      },
+      "words": ["siempre", "la-vez", "tarde", "nunca", "a-veces", "normalmente", "casi", "todo"],
+      "grammar": {
+        "title": "How often, and the two places of nunca",
+        "body": [
+          "Siempre, normalmente, a veces and nunca often stand before the verb: Siempre desayuno en casa. Me, te and se stay with the verb, so the word goes before them: Siempre me levanto temprano. Some other orders are possible too: Desayuno siempre en casa.",
+          "Nunca has two places. Before the verb it works alone: Nunca cocino. After the verb it needs a no in front: No cocino nunca. Both mean \"I never cook\". In Spanish, two negative words don't cancel each other.",
+          "Todo changes with the noun and keeps the article: todo el día is \"all day\", toda la semana is \"all week\". The plural means \"every\": todos los días, todas las semanas.",
+          "To count, use vez and a: una vez a la semana, dos veces al mes. The z becomes c in the plural. Casi is \"almost\": casi siempre, casi nunca."
+        ],
+        "pattern": "nunca + verb = no + verb + nunca",
+        "table": {
+          "head": ["How often", "Spanish", "Example"],
+          "rows": [
+            ["always", "siempre", "Siempre como a las dos."],
+            ["every day", "todos los días", "Cocino todos los días."],
+            ["usually", "normalmente", "Normalmente voy con Ana."],
+            ["sometimes", "a veces", "A veces salgo."],
+            ["once a week", "una vez a la semana", "Nado una vez a la semana."],
+            ["almost never", "casi nunca", "Casi nunca veo la tele."],
+            ["never", "nunca / no … nunca", "Nunca bailo. No bailo nunca."]
+          ]
+        },
+        "examples": [
+          { "text": "A veces trabajo los domingos.", "translation": "Sometimes I work on Sundays." },
+          { "text": "No veo la tele nunca.", "translation": "I never watch TV." },
+          { "text": "Leo todos los días.", "translation": "I read every day." }
+        ],
+        "tip": "Something negative has to stand before the verb: either nunca itself or no.",
+        "check": {
+          "q": "How do you say \"I never cook\"?",
+          "options": ["Cocino nunca.", "No cocino nunca.", "No cocino siempre."],
+          "answer": 1,
+          "why": "After the verb, nunca needs a no in front. Nunca cocino is right too. No cocino siempre means \"I don't always cook\"."
+        }
+      },
+      "fill": [
+        { "text": "Escucho música __ los días.", "translation": "I listen to music every day.", "options": ["todo", "todas", "todos"], "answer": 2, "why": "Día is masculine and here it is plural, so you need todos." },
+        { "text": "Voy al cine dos __ al mes.", "translation": "I go to the cinema twice a month.", "options": ["veces", "vez", "vezes"], "answer": 0, "why": "Two times is plural, and the z of vez becomes c: veces." },
+        {
+          "text": "__ salgo los lunes. Siempre estoy cansado.",
+          "translation": "I never go out on Mondays. I'm always tired.",
+          "options": ["Casi", "Nunca", "Tarde"],
+          "answer": 1,
+          "why": "\"Never\" before the verb is nunca, and it needs no other word. Casi is only \"almost\": casi nunca, \"almost never\"."
+        }
+      ],
+      "build": [
+        {
+          "en": "Marta always has breakfast at home.",
+          "tiles": ["Marta", "siempre", "desayuna", "en", "casa."],
+          "also": [["Marta", "desayuna", "siempre", "en", "casa."]]
+        },
+        { "en": "I go to the cinema once a month.", "tiles": ["Voy", "al", "cine", "una vez al mes."] },
+        { "en": "We almost never go out on Mondays.", "tiles": ["Casi", "nunca", "salimos", "los", "lunes."] }
+      ],
+      "grow": [
+        { "text": "Nado.", "translation": "I swim.", "note": "Just the verb." },
+        { "text": "Nado una vez a la semana.", "translation": "I swim once a week.", "note": "The number of times, then a and the week." },
+        { "text": "Normalmente nado una vez a la semana.", "translation": "I usually swim once a week.", "note": "Normalmente opens the sentence." },
+        {
+          "text": "Normalmente nado una vez a la semana, pero en agosto nado todos los días.",
+          "translation": "I usually swim once a week, but in August I swim every day.",
+          "note": "Once a week against every day: una vez a la semana, todos los días."
+        }
+      ],
+      "mistakes": [
+        { "en": "I never watch TV.", "wrong": "Veo la tele nunca.", "right": "No veo la tele nunca.", "why": "After the verb, nunca can't stand alone. Put no before the verb, or start with nunca: Nunca veo la tele." },
+        { "en": "I work all day.", "wrong": "Trabajo todo día.", "right": "Trabajo todo el día.", "why": "English says \"all day\". Spanish needs the article: todo el día." }
+      ],
+      "dialogue": {
+        "scene": "Pablo is at the doctor's for a check-up.",
+        "lines": [
+          { "who": "Doctor", "text": "¿Hace deporte, Pablo?", "translation": "Do you do any sport, Pablo?" },
+          { "who": "Pablo", "text": "Sí, a veces. Juego al fútbol con mis hijos.", "translation": "Yes, sometimes. I play football with my children." },
+          { "who": "Doctor", "text": "¿Cuántas veces a la semana?", "translation": "How many times a week?" },
+          { "who": "Pablo", "text": "Bueno… una vez al mes.", "translation": "Well… once a month." },
+          { "who": "Doctor", "text": "¿Y a qué hora se acuesta normalmente?", "translation": "And what time do you usually go to bed?" },
+          { "who": "Pablo", "text": "Casi siempre tarde. Veo películas todos los días.", "translation": "Almost always late. I watch films every day." },
+          { "who": "Doctor", "text": "Eso no es bueno, Pablo. ¿Y qué películas ve?", "translation": "That's not good, Pablo. And which films do you watch?" }
+        ],
+        "check": { "q": "How often does Pablo play football?", "options": ["Once a week", "Every day", "Once a month"], "answer": 2, "why": "First he says a veces. When the doctor asks for a number, he says una vez al mes." }
+      },
+      "test": [
+        {
+          "q": "You go swimming every Monday and every Friday. How often is that?",
+          "options": ["Dos veces a la semana", "Una vez a la semana", "Dos veces al mes", "Todos los días"],
+          "answer": 0,
+          "why": "Two times in a week: dos veces a la semana."
+        },
+        {
+          "q": "How do you say \"I work all week\"?",
+          "options": ["Trabajo todas las semanas.", "Trabajo toda la semana.", "Trabajo todo la semana."],
+          "answer": 1,
+          "why": "One whole week is toda la semana. Todas las semanas means \"every week\"."
+        }
+      ],
+      "culture": "What tarde means depends on the country. In Spain, lunch is usually between two and three and dinner around nine or later. In many Latin American countries people have both meals earlier. La tarde is also a noun: it covers the afternoon and the early evening."
+    },
+    {
+      "slug": "have-to",
+      "title": "Have to, must and should",
+      "goal": "Say what you have to do and what others should do.",
+      "description": "Say \"I have to\" in Spanish with tengo que, \"it has to be done\" with hay que and \"you should\" with debes. With a table, common mistakes and a dialogue.",
+      "intro": "The bathroom is dirty, the fridge is empty, the homework isn't done. Spanish has three ways to talk about duties, and each has its own job. After all three comes the infinitive, the form from the dictionary.",
+      "sentence": {
+        "text": "Tengo que limpiar el baño y hacer la compra.",
+        "translation": "I have to clean the bathroom and do the shopping.",
+        "parts": [
+          { "t": "Tengo", "means": "I have", "note": "Only this word changes with the person.", "grammar": true },
+          { "t": "que", "means": "to", "note": "English has no exact word for it, but you can't leave it out.", "grammar": true },
+          { "t": "limpiar", "means": "clean", "note": "The infinitive, the form from the dictionary.", "grammar": true },
+          { "t": "el", "means": "the" },
+          { "t": "baño", "means": "bathroom" },
+          { "t": "y", "means": "and" },
+          { "t": "hacer", "means": "do", "note": "Also an infinitive. You don't repeat tengo que." },
+          { "t": "la", "means": "the" },
+          { "t": "compra.", "means": "shopping", "note": "Shopping for food." }
+        ]
+      },
+      "words": ["tener-que", "limpiar", "ayudar", "los-deberes", "hay-que", "deber", "lavar", "la-compra"],
+      "grammar": {
+        "title": "Tener que, hay que, deber",
+        "body": [
+          "Tener que + infinitive is \"to have to\". You already know the forms of tener: tengo que trabajar, tienes que trabajar. No tengo que trabajar means that you don't have to.",
+          "Hay que + infinitive says that something has to be done, without saying who does it: Hay que limpiar la cocina. Hay que is the same for everybody.",
+          "Deber is \"must\" or \"should\". It is regular, and the infinitive follows directly, without que: Debes descansar, \"You should rest\". No debes means \"you mustn't\" or \"you shouldn't\".",
+          "If the infinitive ends in -se, the small word matches the person: Tengo que levantarme, tienes que levantarte, tenemos que levantarnos. It can also go before tener: Me tengo que levantar."
+        ],
+        "pattern": "tener que / hay que / deber + infinitive",
+        "table": {
+          "head": ["Who", "to have to", "must, should"],
+          "rows": [
+            ["yo", "tengo que limpiar", "debo limpiar"],
+            ["tú", "tienes que limpiar", "debes limpiar"],
+            ["él, ella, usted", "tiene que limpiar", "debe limpiar"],
+            ["nosotros", "tenemos que limpiar", "debemos limpiar"],
+            ["vosotros", "tenéis que limpiar", "debéis limpiar"],
+            ["ellos, ustedes", "tienen que limpiar", "deben limpiar"]
+          ]
+        },
+        "examples": [
+          { "text": "Tengo que trabajar el sábado.", "translation": "I have to work on Saturday." },
+          { "text": "Hay que lavar el coche.", "translation": "The car needs washing." },
+          { "text": "Debes dormir ocho horas.", "translation": "You should sleep eight hours." }
+        ],
+        "tip": "Que follows tener and hay. After deber there is no que.",
+        "check": {
+          "q": "How do you say \"I have to study\"?",
+          "options": ["Tengo estudiar.", "Tengo que estudiar.", "Tengo que estudio."],
+          "answer": 1,
+          "why": "You need all three pieces: tengo, que and the infinitive estudiar."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ana __ que ayudar a su madre.",
+          "translation": "Ana has to help her mother.",
+          "options": ["tiene", "debe", "hay"],
+          "answer": 0,
+          "why": "Que and a person: Ana tiene que. Debe has no que, and hay que names nobody."
+        },
+        { "text": "Hay __ limpiar la cocina.", "translation": "The kitchen has to be cleaned.", "options": ["de", "a", "que"], "answer": 2, "why": "Hay que is a fixed pair. Hay without que means \"there is\"." },
+        { "text": "__ descansar, Pablo.", "translation": "You should rest, Pablo.", "options": ["Tienes", "Debes", "Hay"], "answer": 1, "why": "There is no que in the sentence, so only deber fits: debes descansar." }
+      ],
+      "build": [
+        { "en": "I have to help my brother.", "tiles": ["Tengo", "que", "ayudar", "a", "mi", "hermano."] },
+        { "en": "Tomorrow we have to get up early.", "tiles": ["Mañana", "tenemos", "que", "levantarnos", "temprano."] },
+        { "en": "My children have to do their homework.", "tiles": ["Mis hijos", "tienen", "que", "hacer", "los", "deberes."] }
+      ],
+      "grow": [
+        { "text": "Tengo que limpiar.", "translation": "I have to clean.", "note": "Three words: tengo, que and an infinitive." },
+        { "text": "Tengo que limpiar la cocina.", "translation": "I have to clean the kitchen.", "note": "What you clean comes after the infinitive." },
+        { "text": "Hoy tengo que limpiar la cocina y hacer la compra.", "translation": "Today I have to clean the kitchen and do the shopping.", "note": "One tengo que is enough for two duties." },
+        {
+          "text": "Hoy tengo que limpiar la cocina y hacer la compra, pero quiero ver la tele.",
+          "translation": "Today I have to clean the kitchen and do the shopping, but I want to watch TV.",
+          "note": "Querer also takes the infinitive, but without que."
+        }
+      ],
+      "mistakes": [
+        { "en": "I have to work.", "wrong": "Tengo trabajar.", "right": "Tengo que trabajar.", "why": "The \"to\" of \"have to\" is que. Without it, the sentence falls apart." },
+        { "en": "You should rest.", "wrong": "Debes que descansar.", "right": "Debes descansar.", "why": "Deber is like \"should\" in English: the next verb follows directly." }
+      ],
+      "dialogue": {
+        "scene": "Carmen comes home. Her son Leo is lying on the sofa.",
+        "lines": [
+          { "who": "Carmen", "text": "Leo, tienes que hacer los deberes.", "translation": "Leo, you have to do your homework." },
+          { "who": "Leo", "text": "Sí, mamá. Luego.", "translation": "Yes, Mum. Later." },
+          { "who": "Carmen", "text": "Y hay que limpiar tu habitación.", "translation": "And your room needs cleaning." },
+          { "who": "Leo", "text": "¿Hay que limpiar? ¿Quién tiene que limpiar?", "translation": "It needs cleaning? Who has to clean it?" },
+          { "who": "Carmen", "text": "Tú, claro. Yo tengo que hacer la compra y lavar el coche.", "translation": "You, of course. I have to do the shopping and wash the car." },
+          { "who": "Leo", "text": "¿Puedo ayudar con la compra? ¡Me gusta mucho el supermercado!", "translation": "Can I help with the shopping? I love the supermarket!" }
+        ],
+        "check": {
+          "q": "Why does Leo suddenly like the supermarket?",
+          "options": ["He wants to buy chocolate", "He wants to do his homework there", "He doesn't want to clean his room"],
+          "answer": 2,
+          "why": "He has to do his homework and clean his room. Shopping with his mother looks like the easier job."
+        }
+      },
+      "test": [
+        {
+          "q": "A note in the office kitchen asks everybody to wash the glasses. What does it say?",
+          "options": ["Hay lavar los vasos.", "Hay que lavar los vasos.", "Tengo que lavar los vasos."],
+          "answer": 1,
+          "why": "Hay que is for things that have to be done, no matter who does them. Tengo que would only be about the writer."
+        },
+        {
+          "q": "Complete the sentence: Mañana es domingo. No ___ que trabajar. (I don't have to)",
+          "options": ["tengo", "debo", "tienes", "soy"],
+          "answer": 0,
+          "why": "With que you need tener, and the form for \"I\" is tengo."
+        }
+      ],
+      "culture": "Homework is los deberes in Spain, but la tarea in most of Latin America. In Spain, hacer la compra is shopping for food and other things for the home. Ir de compras is the other kind of shopping, for clothes and nice things."
+    },
+    {
+      "slug": "weather-and-seasons",
+      "title": "The weather and the seasons",
+      "goal": "Say what the weather is like and talk about the seasons.",
+      "description": "Talk about the weather in Spanish: hace frío, hace calor, hace sol, llueve. Learn why it is hace and not es, and when to use mucho, plus a short story.",
+      "intro": "In English the weather \"is\" cold. In Spanish it \"makes\" cold: hace frío. Once you have this one idea, you can talk about any day of the year.",
+      "sentence": {
+        "text": "En verano hace mucho calor y no llueve.",
+        "translation": "In summer it's very hot and it doesn't rain.",
+        "parts": [
+          { "t": "En", "means": "in" },
+          { "t": "verano", "means": "summer", "note": "Seasons often have no article after en." },
+          { "t": "hace", "means": "it makes", "note": "The form for he and she of hacer. There is no word for \"it\".", "grammar": true },
+          { "t": "mucho", "means": "much", "note": "Not muy, because calor is a noun: \"much heat\".", "grammar": true },
+          { "t": "calor", "means": "heat" },
+          { "t": "y", "means": "and" },
+          { "t": "no", "means": "not" },
+          { "t": "llueve.", "means": "it rains", "note": "From llover. The o becomes ue.", "grammar": true }
+        ]
+      },
+      "words": ["que-tiempo-hace", "el-verano", "llover", "hace-frio", "hace-calor", "hace-sol", "hace-viento", "el-invierno", "la-primavera", "el-otonyo"],
+      "grammar": {
+        "title": "The weather makes: hace",
+        "body": [
+          "For most weather, use hace, \"it makes\": hace frío, hace calor, hace sol, hace viento. It has only this one form, and the \"it\" of English is not there at all. The question is ¿Qué tiempo hace?",
+          "Frío, calor, sol and viento are nouns here, words for things: cold, heat, sun, wind. So \"very\" is not muy but mucho: Hace mucho calor, \"It makes much heat\".",
+          "Rain has its own verb. Llueve means both \"it rains\" and \"it's raining\". For the sky, use estar: Está nublado, \"It's cloudy\". Good and bad weather are hace buen tiempo and hace mal tiempo.",
+          "The seasons are la primavera, el verano, el otoño and el invierno. After en you can leave out the article: en invierno."
+        ],
+        "pattern": "hace + (mucho) + frío, calor, sol, viento",
+        "table": {
+          "head": ["Spanish", "Word for word", "English"],
+          "rows": [
+            ["hace frío", "it makes cold", "it's cold"],
+            ["hace mucho calor", "it makes much heat", "it's very hot"],
+            ["hace sol", "it makes sun", "it's sunny"],
+            ["hace viento", "it makes wind", "it's windy"],
+            ["llueve", "it rains", "it rains, it's raining"],
+            ["está nublado", "it is clouded", "it's cloudy"]
+          ]
+        },
+        "examples": [
+          { "text": "Hoy hace sol.", "translation": "It's sunny today." },
+          { "text": "En invierno hace mucho frío.", "translation": "In winter it's very cold." },
+          { "text": "En otoño llueve mucho.", "translation": "It rains a lot in autumn." }
+        ],
+        "tip": "Three verbs, three jobs: hace for what you feel, llueve for the rain, está for the sky.",
+        "check": {
+          "q": "How do you say \"It's very hot today\"?",
+          "options": ["Hoy es muy calor.", "Hoy hace muy calor.", "Hoy hace mucho calor."],
+          "answer": 2,
+          "why": "The weather goes with hace, and calor is a noun, so \"very\" is mucho."
+        }
+      },
+      "fill": [
+        {
+          "text": "En primavera __ mucho viento.",
+          "translation": "In spring it's very windy.",
+          "options": ["es", "hace", "está"],
+          "answer": 1,
+          "why": "Wind is one of the things that the weather \"makes\": hace viento."
+        },
+        {
+          "text": "Hoy no salgo. __ mucho.",
+          "translation": "I'm not going out today. It's raining a lot.",
+          "options": ["Llueve", "Llover", "Llueven"],
+          "answer": 0,
+          "why": "Rain has one form for all of it: llueve. Llover is the form from the dictionary."
+        },
+        {
+          "text": "Hace __ sol.",
+          "translation": "It's very sunny.",
+          "options": ["muy", "mucha", "mucho"],
+          "answer": 2,
+          "why": "Sol is a masculine noun, so you need mucho. Muy only goes with words like grande or cansado."
+        }
+      ],
+      "build": [
+        { "en": "What's the weather like in Madrid in winter?", "tiles": ["¿Qué", "tiempo", "hace", "en invierno", "en", "Madrid?"] },
+        { "en": "It's sunny, but it's very cold.", "tiles": ["Hace", "sol,", "pero", "hace", "mucho", "frío."] },
+        { "en": "In autumn it rains almost every day.", "tiles": ["En", "otoño", "llueve", "casi", "todos", "los días."] }
+      ],
+      "grow": [
+        { "text": "Hace calor.", "translation": "It's hot.", "note": "Two words are enough for the weather." },
+        { "text": "Hace mucho calor.", "translation": "It's very hot.", "note": "Mucho, because calor is a noun." },
+        { "text": "En verano hace mucho calor.", "translation": "In summer it's very hot.", "note": "The season comes first and has no article." },
+        { "text": "En verano hace mucho calor y casi nunca llueve.", "translation": "In summer it's very hot and it almost never rains.", "note": "Casi nunca stands before the verb, so there is no no." }
+      ],
+      "mistakes": [
+        { "en": "It's cold today.", "wrong": "Hoy es frío.", "right": "Hoy hace frío.", "why": "English uses \"to be\" for the weather. Spanish uses hacer." },
+        { "en": "It's very windy.", "wrong": "Hace muy viento.", "right": "Hace mucho viento.", "why": "Muy can't stand before a noun. \"Much wind\" is mucho viento." }
+      ],
+      "dialogue": {
+        "scene": "It is January. Eva is in Madrid and calls Diego in Buenos Aires.",
+        "lines": [
+          { "who": "Eva", "text": "Hola, Diego. ¿Qué tiempo hace en Buenos Aires?", "translation": "Hi, Diego. What's the weather like in Buenos Aires?" },
+          { "who": "Diego", "text": "Hace mucho calor. Voy a la piscina todos los días.", "translation": "It's very hot. I go to the pool every day." },
+          { "who": "Eva", "text": "¿En enero? ¡Aquí hace frío y llueve!", "translation": "In January? It's cold and rainy here!" },
+          { "who": "Diego", "text": "Claro, pero aquí es verano.", "translation": "Of course, but it's summer here." },
+          { "who": "Eva", "text": "¿Y qué haces en invierno?", "translation": "And what do you do in winter?" },
+          { "who": "Diego", "text": "En agosto voy a España. ¡Tengo dos veranos al año!", "translation": "In August I go to Spain. I have two summers a year!" }
+        ],
+        "check": {
+          "q": "Why is it hot in Buenos Aires in January?",
+          "options": ["Because it's summer there", "Because it never rains there", "Because Diego is at the pool"],
+          "answer": 0,
+          "why": "Diego says aquí es verano. South of the equator the seasons are the other way round."
+        }
+      },
+      "story": {
+        "title": "A day at the beach",
+        "lines": [
+          { "text": "Es domingo y Pablo se levanta temprano.", "translation": "It's Sunday and Pablo gets up early." },
+          { "text": "Quiere ir a la playa con sus hijos.", "translation": "He wants to go to the beach with his children." },
+          { "text": "Su móvil dice: hoy hace mucho sol.", "translation": "His phone says: it's very sunny today." },
+          { "text": "Pablo hace cuatro bocadillos y salen de casa a las diez.", "translation": "Pablo makes four sandwiches and they leave home at ten." },
+          { "text": "En la playa hace frío, hace viento y llueve.", "translation": "At the beach it's cold, it's windy and it's raining." },
+          { "text": "Tienen que comer los bocadillos en el coche.", "translation": "They have to eat the sandwiches in the car." },
+          { "text": "Su hija escribe a la abuela: \"¿Qué tiempo hace en casa?\"", "translation": "His daughter writes to her grandmother: \"What's the weather like at home?\"" },
+          { "text": "La abuela escribe: \"¡Hace mucho sol! ¿Y ahí?\"", "translation": "Her grandmother writes: \"It's very sunny! And there?\"" }
+        ],
+        "check": { "q": "Where do they eat the sandwiches?", "options": ["On the beach", "In the car", "At home"], "answer": 1, "why": "At the beach it's raining, so tienen que comer los bocadillos en el coche." }
+      },
+      "test": [
+        {
+          "q": "Which question asks about the weather?",
+          "options": ["¿Qué hora es?", "¿Qué día es hoy?", "¿Qué tiempo hace?", "¿Qué haces hoy?"],
+          "answer": 2,
+          "why": "Tiempo is the weather here. The last question asks \"What are you doing today?\""
+        },
+        {
+          "q": "A friend says: En invierno hace mucho frío aquí, pero casi nunca llueve. What is winter like there?",
+          "options": ["Cold and dry", "Cold and wet", "Windy and dry"],
+          "answer": 0,
+          "why": "Hace mucho frío: it is very cold. Casi nunca llueve: it almost never rains."
+        }
+      ],
+      "culture": "Tiempo means \"weather\" and also \"time\": No tengo tiempo is \"I don't have time\". In countries near the equator, such as Colombia and Ecuador, there are no four seasons as in Europe. People talk about a rainy and a dry season, and often call the rainy one invierno."
+    }
+  ]
+}

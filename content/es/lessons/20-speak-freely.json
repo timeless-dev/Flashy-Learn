@@ -1,0 +1,690 @@
+{
+  "slug": "speak-freely",
+  "title": "Speak freely",
+  "goal": "Dream, regret, joke and tell your own story.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "if-i-were",
+      "title": "If I were you, if I had time",
+      "goal": "Imagine things that aren't true and say what you would do.",
+      "description": "Dream in Spanish: si tuviera, si fuera, si pudiera with the conditional. Learn one simple way to build the form, and use como si for as if. With audio.",
+      "intro": "\"If it rains, we'll stay home\" is a real plan. \"If I could fly\" is a dream. For dreams, Spanish needs a new form in the first part and the conditional in the second.",
+      "sentence": {
+        "text": "Si pudiera volar, iría a verte todos los días.",
+        "translation": "If I could fly, I'd go and see you every day.",
+        "parts": [
+          { "t": "Si", "means": "if" },
+          { "t": "pudiera", "means": "I could", "note": "From poder. It says: I can't, I'm only imagining it.", "grammar": true },
+          { "t": "volar,", "means": "fly" },
+          { "t": "iría", "means": "I would go", "note": "The conditional, as in lesson 15.4.", "grammar": true },
+          { "t": "a", "means": "to" },
+          { "t": "verte", "means": "see you", "note": "ver + te" },
+          { "t": "todos los días.", "means": "every day" }
+        ]
+      },
+      "words": ["imaginar", "el-rey", "volar", "el-tesoro", "invisible", "la-libertad", "el-poder", "inventar"],
+      "grammar": {
+        "title": "Si tuviera, me iría",
+        "body": [
+          "To imagine something that isn't so, say si + tuviera, fuera, pudiera …, and the conditional in the other part: Si tuviera dinero, viajaría. English uses its past here too: \"If I had money\". The two parts can change places.",
+          "You already have what you need to build the form. Take the \"they\" form of the simple past, cut off -ron and add -ra: tuvieron, tuviera. Fueron, fuera. Hablaron, hablara. It works for every verb. Its name is the past subjunctive.",
+          "Don't put the conditional right after this si. You may hear si tendría in parts of northern Spain, but the standard form is si tuviera. English doesn't say \"if I would have money\" either.",
+          "Como si means \"as if\" and takes the same form: Habla como si fuera el rey, \"He talks as if he were the king\". You may also read tuviese for tuviera. It means the same."
+        ],
+        "pattern": "si + -ra form + conditional / como si + -ra form",
+        "table": {
+          "head": ["Who", "tener", "ser and ir", "hablar"],
+          "rows": [
+            ["yo", "tuviera", "fuera", "hablara"],
+            ["tú", "tuvieras", "fueras", "hablaras"],
+            ["él, ella, usted", "tuviera", "fuera", "hablara"],
+            ["nosotros", "tuviéramos", "fuéramos", "habláramos"],
+            ["vosotros", "tuvierais", "fuerais", "hablarais"],
+            ["ellos, ustedes", "tuvieran", "fueran", "hablaran"]
+          ]
+        },
+        "examples": [
+          { "text": "Si inventaran un coche invisible, nadie encontraría el suyo.", "translation": "If they invented an invisible car, nobody would find theirs." },
+          { "text": "Si tuviéramos más libertad, trabajaríamos mejor.", "translation": "If we had more freedom, we'd work better." },
+          { "text": "Gasta dinero como si fuera rica.", "translation": "She spends money as if she were rich." }
+        ],
+        "tip": "Think of ellos first: ellos pudieron, so si pudiera. That way you never need a list.",
+        "check": {
+          "q": "How do you say \"If I had money, I'd buy it\"?",
+          "options": ["Si tendría dinero, lo compraría.", "Si tuviera dinero, lo compraría.", "Si tengo dinero, lo compraría."],
+          "answer": 1,
+          "why": "After si comes tuviera, and the conditional goes in the other part."
+        }
+      },
+      "fill": [
+        {
+          "text": "Si __ el rey, cambiaría las reglas.",
+          "translation": "If I were the king, I'd change the rules.",
+          "options": ["soy", "sería", "fuera"],
+          "answer": 2,
+          "why": "You aren't the king, you only imagine it. From fueron you get fuera."
+        },
+        {
+          "text": "Si tuviera un barco, __ un tesoro.",
+          "translation": "If I had a boat, I'd look for treasure.",
+          "options": ["buscaría", "buscaré", "busco"],
+          "answer": 0,
+          "why": "Si tuviera is a dream, so the other part takes the conditional: buscaría."
+        },
+        {
+          "text": "Leo habla como si lo __ todo.",
+          "translation": "Leo talks as if he knew everything.",
+          "options": ["sabe", "supiera", "sabría"],
+          "answer": 1,
+          "why": "After como si you need the form in -ra. Supieron gives you supiera."
+        }
+      ],
+      "build": [
+        { "en": "If I were you, I'd tell the truth. (to a friend)", "tiles": ["Si yo", "fuera", "tú,", "diría", "la", "verdad."] },
+        { "en": "If we could, we'd live near the beach.", "tiles": ["Si", "pudiéramos,", "viviríamos", "cerca", "de", "la playa."] },
+        { "en": "What would you do if you were invisible? (to a friend)", "tiles": ["¿Qué", "harías", "si", "fueras", "invisible?"] }
+      ],
+      "grow": [
+        { "text": "Viajaría más.", "translation": "I'd travel more.", "note": "The conditional alone: there is an \"if\" behind it." },
+        { "text": "Si tuviera dinero, viajaría más.", "translation": "If I had money, I'd travel more.", "note": "Now you say the \"if\": tuviera." },
+        { "text": "Si tuviera dinero y tiempo, viajaría por todo el mundo.", "translation": "If I had money and time, I'd travel all over the world.", "note": "Por is the way through a place." },
+        {
+          "text": "Si tuviera dinero y tiempo, viajaría por todo el mundo como si fuera una reina.",
+          "translation": "If I had money and time, I'd travel all over the world as if I were a queen.",
+          "note": "Como si takes the same form as si."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "If I were rich, I'd travel a lot.",
+          "wrong": "Si yo era rica, viajaría mucho.",
+          "right": "Si yo fuera rica, viajaría mucho.",
+          "why": "Era describes how something really was. For something imagined, use fuera."
+        },
+        { "en": "He talks as if he were the boss.", "wrong": "Habla como si es el jefe.", "right": "Habla como si fuera el jefe.", "why": "Como si shows that it isn't true, so it takes the form in -ra." }
+      ],
+      "dialogue": {
+        "scene": "Javi and Nora are waiting for the bus and playing a game.",
+        "lines": [
+          { "who": "Javi", "text": "Imagina que tienes un poder. ¿Qué harías?", "translation": "Imagine you have a power. What would you do?" },
+          { "who": "Nora", "text": "Si pudiera volar, llegaría al trabajo en cinco minutos.", "translation": "If I could fly, I'd get to work in five minutes." },
+          { "who": "Javi", "text": "¿Al trabajo? Si yo pudiera volar, me iría a Japón.", "translation": "To work? If I could fly, I'd go off to Japan." },
+          { "who": "Nora", "text": "¿Y qué poder te gustaría tener?", "translation": "And what power would you like to have?" },
+          { "who": "Javi", "text": "Ser invisible. Así mi jefe no me encontraría nunca.", "translation": "Being invisible. That way my boss would never find me." },
+          { "who": "Nora", "text": "Tu jefe habla de ti como si ya lo fueras.", "translation": "Your boss talks about you as if you already were." }
+        ],
+        "check": {
+          "q": "Why would Javi like to be invisible?",
+          "options": ["To fly to Japan for free", "To get to work faster", "To hide from his boss"],
+          "answer": 2,
+          "why": "Así mi jefe no me encontraría nunca. According to Nora, he manages that already."
+        }
+      },
+      "test": [
+        {
+          "q": "Sofía says: Si tuviera un perro, saldría más. Does she have a dog?",
+          "options": ["No, she only imagines it.", "Yes, and she goes out a lot.", "Yes, but she never goes out."],
+          "answer": 0,
+          "why": "Tuviera shows that it isn't so. She has no dog."
+        },
+        {
+          "q": "From tuvieron you get tuviera. What do you get from pudieron?",
+          "options": ["podría", "puediera", "podiera", "pudiera"],
+          "answer": 3,
+          "why": "Cut off -ron and add -ra: pudie-ra. Podría is the conditional."
+        }
+      ],
+      "culture": "The same form makes a very polite request: Quisiera un café, \"I would like a coffee\". It comes from querer. Latin America clearly prefers the forms in -ra, and there you will meet the second form, in -se as in tuviese, mostly in books."
+    },
+    {
+      "slug": "if-i-had-known",
+      "title": "If I had known",
+      "goal": "Talk about what could have been different, and what you regret.",
+      "description": "Say if I had known, I wish I had and I should have in Spanish with si hubiera, ojalá hubiera and debería haber. With a full table, a dialogue and audio.",
+      "intro": "The train has gone, the money is spent, the word is said. You can't change the past, but you can talk about how it could have been. You already know every piece of it.",
+      "sentence": {
+        "text": "Si lo hubiera sabido, no habría venido.",
+        "translation": "If I had known, I wouldn't have come.",
+        "parts": [
+          { "t": "Si", "means": "if" },
+          { "t": "lo", "means": "it", "note": "English leaves it out here. Spanish says it." },
+          { "t": "hubiera", "means": "I had", "note": "From haber: hubieron gives you hubiera.", "grammar": true },
+          { "t": "sabido,", "means": "known", "note": "It never changes.", "grammar": true },
+          { "t": "no", "means": "not" },
+          { "t": "habría", "means": "I would have", "note": "The conditional of haber.", "grammar": true },
+          { "t": "venido.", "means": "come", "note": "Again -ido: the two parts look alike.", "grammar": true }
+        ]
+      },
+      "words": ["arrepentirse", "la-culpa", "evitar", "perdonar", "el-error", "la-decision", "merecer", "menos-mal"],
+      "grammar": {
+        "title": "Si hubiera + -ado, habría + -ado",
+        "body": [
+          "Something didn't happen, and you imagine that it did. After si, use hubiera + -ado / -ido. In the other part, use habría + -ado / -ido: Si hubiera estudiado, habría aprobado.",
+          "You will often hear hubiera in both parts: Si lo hubiera sabido, no hubiera venido. That is right too. But in standard Spanish, habría doesn't go after this si.",
+          "Ojalá + hubiera is \"I wish I had\" or \"if only\": Ojalá hubiera estudiado más.",
+          "\"I should have\" is debería haber + -ado / -ido: Debería haber llamado. With another person: Deberías haberme llamado. Nothing stands between haber and the form in -ado."
+        ],
+        "pattern": "si + hubiera + -ado / -ido, habría + -ado / -ido",
+        "table": {
+          "head": ["Who", "If … had gone", "… would have gone"],
+          "rows": [
+            ["yo", "hubiera ido", "habría ido"],
+            ["tú", "hubieras ido", "habrías ido"],
+            ["él, ella, usted", "hubiera ido", "habría ido"],
+            ["nosotros", "hubiéramos ido", "habríamos ido"],
+            ["vosotros", "hubierais ido", "habríais ido"],
+            ["ellos, ustedes", "hubieran ido", "habrían ido"]
+          ]
+        },
+        "examples": [
+          { "text": "Si me hubieras avisado, te habría esperado.", "translation": "If you had let me know, I'd have waited for you." },
+          { "text": "Ojalá hubiera estudiado más.", "translation": "I wish I had studied more." },
+          { "text": "No deberías haber dicho eso.", "translation": "You shouldn't have said that." }
+        ],
+        "tip": "Si is followed by hubiera. The rest can take habría.",
+        "check": {
+          "q": "How do you say \"If I'd had time, I would have called you\"?",
+          "options": ["Si hubiera tenido tiempo, te habría llamado.", "Si habría tenido tiempo, te habría llamado.", "Si he tenido tiempo, te habría llamado."],
+          "answer": 0,
+          "why": "After si comes hubiera, and habría goes in the other part."
+        }
+      },
+      "fill": [
+        {
+          "text": "Si __ antes, habríamos evitado el atasco.",
+          "translation": "If we had left earlier, we'd have avoided the traffic jam.",
+          "options": ["habríamos salido", "salimos", "hubiéramos salido"],
+          "answer": 2,
+          "why": "After si, \"we had left\" is hubiéramos salido. Habríamos belongs in the other part."
+        },
+        {
+          "text": "Ojalá no __ esa decisión.",
+          "translation": "I wish I hadn't made that decision.",
+          "options": ["hubiera tomado", "habría tomado", "he tomado"],
+          "answer": 0,
+          "why": "A wish about the past: ojalá + hubiera. A decision is \"taken\" in Spanish: tomar."
+        },
+        {
+          "text": "Yo debería __ perdonado a mi hermano.",
+          "translation": "I should have forgiven my brother.",
+          "options": ["tener", "haber", "había"],
+          "answer": 1,
+          "why": "Debería is followed by an infinitive. \"To have\" done something is haber, not tener."
+        }
+      ],
+      "build": [
+        { "en": "If you had called me, I'd have helped you. (to a friend)", "tiles": ["Si", "me", "hubieras", "llamado,", "te", "habría", "ayudado."] },
+        { "en": "I regret that decision.", "tiles": ["Me", "arrepiento", "de", "esa", "decisión."] },
+        { "en": "You should have told me the truth. (to a friend)", "tiles": ["Deberías", "haberme", "dicho", "la", "verdad."] }
+      ],
+      "grow": [
+        { "text": "Fue un error.", "translation": "It was a mistake.", "note": "A simple fact." },
+        { "text": "Fue un error, pero no fue tu culpa.", "translation": "It was a mistake, but it wasn't your fault.", "note": "La culpa is the fault or the blame." },
+        { "text": "Fue un error, pero no fue tu culpa: no lo sabías.", "translation": "It was a mistake, but it wasn't your fault: you didn't know.", "note": "The reason, in the past that describes." },
+        {
+          "text": "Fue un error, pero no fue tu culpa: si lo hubieras sabido, lo habrías evitado.",
+          "translation": "It was a mistake, but it wasn't your fault: if you had known, you'd have avoided it.",
+          "note": "Now you imagine that things were different."
+        }
+      ],
+      "mistakes": [
+        { "en": "I should have called.", "wrong": "Debería he llamado.", "right": "Debería haber llamado.", "why": "After debería you need the infinitive haber, not he." },
+        { "en": "I regret it.", "wrong": "Lo arrepiento.", "right": "Me arrepiento.", "why": "The verb is arrepentirse, so it needs me, te, se. What you regret comes with de." }
+      ],
+      "dialogue": {
+        "scene": "Irene and Luis run into the station in Córdoba, twenty minutes late.",
+        "lines": [
+          { "who": "Luis", "text": "Si hubiéramos salido antes, no habríamos perdido el tren.", "translation": "If we had left earlier, we wouldn't have missed the train." },
+          { "who": "Irene", "text": "Lo sé. No debería haber vuelto a casa por las gafas.", "translation": "I know. I shouldn't have gone back home for my glasses." },
+          { "who": "Luis", "text": "¿Y las has encontrado?", "translation": "And did you find them?" },
+          { "who": "Irene", "text": "Sí. Las llevaba en la cabeza.", "translation": "Yes. They were on my head." },
+          { "who": "Luis", "text": "Te perdono, pero me merezco un café.", "translation": "I forgive you, but I deserve a coffee." },
+          { "who": "Irene", "text": "¡Espera! El tren tiene una hora de retraso.", "translation": "Wait! The train is an hour late." },
+          { "who": "Luis", "text": "¡Menos mal!", "translation": "Thank goodness!" },
+          { "who": "Irene", "text": "¿Ves? Si hubiéramos salido antes, habríamos esperado mucho más.", "translation": "You see? If we had left earlier, we'd have waited much longer." }
+        ],
+        "check": { "q": "Where were Irene's glasses?", "options": ["In the station", "On her head", "At home, on the table"], "answer": 1, "why": "Las llevaba en la cabeza: she was wearing them on her head all the time." }
+      },
+      "test": [
+        {
+          "q": "Ana says: Si lo hubiera sabido, habría llamado. Did she call?",
+          "options": ["No, she didn't.", "Yes, she did.", "Yes, but too late."],
+          "answer": 0,
+          "why": "Hubiera sabido and habría llamado are only imagined. She didn't know, and she didn't call."
+        },
+        {
+          "q": "You thought your keys were lost, but they are in your bag. What do you say?",
+          "options": ["¡Ni hablar!", "¡Qué lástima!", "¡Menos mal!"],
+          "answer": 2,
+          "why": "¡Menos mal! shows relief: something bad didn't happen."
+        }
+      ],
+      "culture": "Two phrases with la culpa: tener la culpa is \"to be to blame\", and echar la culpa a alguien is \"to blame somebody\", word for word \"to throw the blame\" at them. Es culpa mía, \"It's my fault\", is a good way to end an argument."
+    },
+    {
+      "slug": "sound-natural",
+      "title": "Sound natural: pues, es que, a ver",
+      "goal": "Start, soften and react the way people really talk.",
+      "description": "Sound natural in Spanish with pues, bueno, a ver, es que, por cierto and vale. Learn small friendly words in -ito, and how to react with ¡Qué va!",
+      "intro": "Your grammar is good by now. What makes people think \"wow\" are the little words between the sentences. They don't mean much, but they win time, soften a no and show that you are listening.",
+      "sentence": {
+        "text": "Pues la verdad es que estoy un poquito cansada.",
+        "translation": "Well, to be honest, I'm a little bit tired. (a woman speaking)",
+        "parts": [
+          { "t": "Pues", "means": "well", "note": "Wins a second before your answer.", "grammar": true },
+          { "t": "la verdad es que", "means": "to be honest", "note": "Word for word: the truth is that.", "grammar": true },
+          { "t": "estoy", "means": "I am" },
+          { "t": "un", "means": "a" },
+          { "t": "poquito", "means": "little bit", "note": "poco + -ito. It sounds softer than un poco. The c becomes qu to keep its sound.", "grammar": true },
+          { "t": "cansada.", "means": "tired" }
+        ]
+      },
+      "words": ["pues", "vale", "por-cierto", "a-ver", "la-verdad-es-que", "no-me-digas", "que-casualidad", "que-va"],
+      "grammar": {
+        "title": "Little words with a big effect",
+        "body": [
+          "Pues and bueno open an answer. A ver, \"let's see\", shows that you are thinking or looking. Es que gives a reason and makes it sound less hard: No puedo, es que tengo que trabajar.",
+          "At the end, ¿no? and ¿verdad? ask for a yes, like \"isn't it?\", \"don't you?\" and all their cousins in English. ¿Vale? asks if the other person is OK with it.",
+          "The ending -ito / -ita makes things small, dear or friendly: perro, perrito. Casa, casita. Un momentito, por favor. The gender stays the same. Words like café take -cito: cafecito.",
+          "To react, use qué + adjective or noun, without un or una: ¡Qué bonito! ¡Qué casualidad! With both, put más in between: ¡Qué casa más bonita!"
+        ],
+        "pattern": "pues, bueno, a ver, es que + sentence + ¿no?, ¿verdad?, ¿vale?",
+        "table": {
+          "head": ["Little word", "What it does", "Example"],
+          "rows": [
+            ["pues, bueno", "opens an answer", "Pues no lo sé."],
+            ["a ver", "I'm thinking, I'm looking", "A ver, ¿dónde está?"],
+            ["es que", "gives a soft reason", "Es que no tengo tiempo."],
+            ["por cierto", "brings in a new topic", "Por cierto, ¿y Ana?"],
+            ["¿no?, ¿verdad?", "asks for a yes", "Vienes, ¿no?"],
+            ["venga", "come on, all right then", "Venga, vamos."],
+            ["¡Qué va!", "a friendly no, not at all", "¿Cansado? ¡Qué va!"]
+          ]
+        },
+        "examples": [
+          { "text": "No fui a clase. Es que perdí el tren.", "translation": "I didn't go to class. You see, I missed the train." },
+          { "text": "A ver, ¿dónde he puesto las llaves?", "translation": "Let's see, where have I put the keys?" },
+          { "text": "¿Tomamos un cafecito?", "translation": "Shall we have a little coffee?" }
+        ],
+        "tip": "Little words are like salt. One in a sentence is good. Five are too many.",
+        "check": {
+          "q": "A friend asks why you didn't come. You want to give your reason gently. What do you say?",
+          "options": ["Por cierto, estaba enfermo.", "Es que estaba enfermo.", "No me digas, estaba enfermo."],
+          "answer": 1,
+          "why": "Es que introduces a reason and softens it. Por cierto would change the topic."
+        }
+      },
+      "fill": [
+        {
+          "text": "__, ¿has visto a Marcos esta semana?",
+          "translation": "By the way, have you seen Marcos this week?",
+          "options": ["Por cierto", "Es que", "Qué va"],
+          "answer": 0,
+          "why": "\"By the way\" brings in a new topic: por cierto."
+        },
+        {
+          "text": "¿Estás enfadada? __ Estoy muy contenta.",
+          "translation": "Are you angry? Not at all! I'm very happy.",
+          "options": ["¡No me digas!", "¡Vale!", "¡Qué va!"],
+          "answer": 2,
+          "why": "¡Qué va! says that something isn't true at all. ¡No me digas! shows surprise."
+        },
+        {
+          "text": "Espera un __, por favor.",
+          "translation": "Wait just a moment, please.",
+          "options": ["momentita", "momentito", "momentitos"],
+          "answer": 1,
+          "why": "Momento is masculine and there is one, so it is momentito."
+        }
+      ],
+      "build": [
+        { "en": "Well, to be honest, I don't know.", "tiles": ["Pues", "la verdad", "es que", "no", "lo", "sé."] },
+        {
+          "en": "OK, see you tomorrow at nine.",
+          "tiles": ["Vale,", "nos vemos", "mañana", "a", "las nueve."],
+          "also": [["Vale,", "mañana", "nos vemos", "a", "las nueve."]]
+        },
+        { "en": "What a pretty little house!", "tiles": ["¡Qué", "casita", "más", "bonita!"] }
+      ],
+      "grow": [
+        { "text": "No puedo.", "translation": "I can't.", "note": "Correct, but it sounds hard." },
+        { "text": "Es que no puedo.", "translation": "The thing is, I can't.", "note": "Es que promises a reason." },
+        { "text": "Pues es que hoy no puedo.", "translation": "Well, the thing is, I can't today.", "note": "Pues wins a second, and hoy leaves other days open." },
+        { "text": "Pues la verdad es que hoy no puedo, pero mañana sí, ¿vale?", "translation": "Well, to be honest, I can't today, but I can tomorrow, OK?", "note": "Now it is a very friendly no." }
+      ],
+      "mistakes": [
+        { "en": "What a strange day!", "wrong": "¡Qué un día más raro!", "right": "¡Qué día más raro!", "why": "English says \"what a\". Spanish puts the noun right after qué." },
+        { "en": "How pretty!", "wrong": "¡Cómo bonito!", "right": "¡Qué bonito!", "why": "\"How\" + adjective is qué in Spanish, not cómo." }
+      ],
+      "dialogue": {
+        "scene": "Eva meets Diego, an old friend, on a street in Granada.",
+        "lines": [
+          { "who": "Eva", "text": "¡Diego! ¡Qué casualidad! ¿Qué haces aquí?", "translation": "Diego! What a coincidence! What are you doing here?" },
+          { "who": "Diego", "text": "Pues es que ahora vivo en esta calle, en el número doce.", "translation": "Well, you see, I live on this street now, at number twelve." },
+          { "who": "Eva", "text": "¡No me digas! Yo también vivo en el doce.", "translation": "You don't say! I live at number twelve too." },
+          { "who": "Diego", "text": "¡Qué bien! Así nos vemos más, ¿no?", "translation": "Great! So we'll see more of each other, won't we?" },
+          { "who": "Eva", "text": "Claro. Por cierto, ¿eres tú el que toca la guitarra por la noche?", "translation": "Of course. By the way, are you the one who plays the guitar at night?" },
+          { "who": "Diego", "text": "¿Yo? ¡Qué va!", "translation": "Me? Not at all!" },
+          { "who": "Eva", "text": "A ver, Diego…", "translation": "Come on, Diego…" },
+          { "who": "Diego", "text": "Vale, sí. La verdad es que toco un poquito.", "translation": "OK, yes. To be honest, I play a little bit." }
+        ],
+        "check": {
+          "q": "What does Diego admit at the end?",
+          "options": ["That he lives at number twelve", "That he plays at night", "That he can't sleep"],
+          "answer": 1,
+          "why": "First he says ¡Qué va!, but then: La verdad es que toco un poquito."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend tells you: Marta se ha casado con un actor. You had no idea. How do you react?",
+          "options": ["¡No me digas!", "Por cierto.", "A ver."],
+          "answer": 0,
+          "why": "¡No me digas! shows surprise, like \"You don't say!\"."
+        },
+        {
+          "q": "What does perrito tell you?",
+          "options": ["There are several dogs.", "The dog is dangerous.", "The dog is small or dear."],
+          "answer": 2,
+          "why": "The ending -ito makes something small, or shows that you like it."
+        }
+      ],
+      "culture": "Vale is the \"OK\" of Spain, and you will hear it all day long. In Latin America, people say other things: dale in Argentina, listo in Colombia, órale or sale in Mexico. Everybody understands está bien. Words in -ito are especially common in Mexico and the Andes."
+    },
+    {
+      "slug": "say-it-with-a-picture",
+      "title": "Sayings with a picture",
+      "goal": "Understand and use eight Spanish idioms.",
+      "description": "Learn eight Spanish idioms with their pictures: meter la pata, ser pan comido, estar en las nubes, tomar el pelo and more, and see when to use them.",
+      "intro": "In Spanish you don't pull somebody's leg, you take their hair. An easy job isn't a piece of cake but eaten bread. These pictures are fun, and they make you sound at home in the language.",
+      "sentence": {
+        "text": "He metido la pata: le he contado el secreto a Ana.",
+        "translation": "I've put my foot in it: I've told Ana the secret.",
+        "parts": [
+          { "t": "He", "means": "I have", "note": "Only the verb changes: he, has, ha …", "grammar": true },
+          { "t": "metido", "means": "put in", "note": "From meter, \"to put in\".", "grammar": true },
+          { "t": "la", "means": "the" },
+          { "t": "pata:", "means": "paw, leg", "note": "The leg of an animal. This part never changes.", "grammar": true },
+          { "t": "le", "means": "to her" },
+          { "t": "he", "means": "I have" },
+          { "t": "contado", "means": "told" },
+          { "t": "el", "means": "the" },
+          { "t": "secreto", "means": "secret" },
+          { "t": "a", "means": "to" },
+          { "t": "Ana.", "means": "Ana" }
+        ]
+      },
+      "words": ["meter-la-pata", "ser-pan-comido", "estar-en-las-nubes", "romper-el-hielo", "hablar-por-los-codos", "tomar-el-pelo-a-alguien", "dar-en-el-clavo", "mas-vale-tarde-que-nunca"],
+      "grammar": {
+        "title": "The picture stays, the verb changes",
+        "body": [
+          "In a saying, the picture is fixed. You can't swap la pata for el pie. Only the verb follows the person and the time: meto la pata, metiste la pata, hemos metido la pata.",
+          "In tomar el pelo a alguien, alguien is \"somebody\". The person whose leg you pull is me, te, le, nos, os or les: ¿Me estás tomando el pelo? Le toman el pelo a Leo.",
+          "Don't translate your own sayings word by word. \"A piece of cake\" is only dessert in Spanish. Learn the picture together with a situation where it fits.",
+          "They belong in friendly talk. In a job interview or a formal letter, choose plain words."
+        ],
+        "pattern": "verb in the right form + fixed picture",
+        "table": {
+          "head": ["Saying", "Word for word", "What it means"],
+          "rows": [
+            ["meter la pata", "put the paw in", "make an embarrassing mistake"],
+            ["ser pan comido", "be eaten bread", "be very easy"],
+            ["estar en las nubes", "be in the clouds", "not pay attention"],
+            ["romper el hielo", "break the ice", "make people relax"],
+            ["hablar por los codos", "talk through the elbows", "talk non-stop"],
+            ["tomar el pelo", "take the hair", "pull someone's leg"],
+            ["dar en el clavo", "hit on the nail", "be exactly right"],
+            ["más vale tarde que nunca", "late is worth more than never", "better late than never"]
+          ]
+        },
+        "examples": [
+          { "text": "El examen fue pan comido.", "translation": "The exam was a piece of cake." },
+          { "text": "Mi vecina habla por los codos.", "translation": "My neighbour never stops talking." },
+          { "text": "Perdona, estaba en las nubes.", "translation": "Sorry, I was miles away." }
+        ],
+        "tip": "Draw the picture in your head: a paw in the wrong place, a slice of bread already eaten. Pictures stay longer than words.",
+        "check": {
+          "q": "Which sentence says that you made an embarrassing mistake?",
+          "options": ["He dado en el clavo.", "He metido la pata.", "He roto el hielo."],
+          "answer": 1,
+          "why": "Meter la pata is to say or do the wrong thing. Dar en el clavo is the opposite: you were exactly right."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ayer metí la __ en la reunión.",
+          "translation": "Yesterday I put my foot in it at the meeting.",
+          "options": ["mano", "pierna", "pata"],
+          "answer": 2,
+          "why": "The picture is fixed: it is always la pata, the paw."
+        },
+        {
+          "text": "Nora no escucha, está en las __.",
+          "translation": "Nora isn't listening, she's daydreaming.",
+          "options": ["nubes", "montañas", "luces"],
+          "answer": 0,
+          "why": "Someone who is daydreaming is in the clouds: en las nubes."
+        },
+        {
+          "text": "¿Mil euros? ¿Me estás __ el pelo?",
+          "translation": "A thousand euros? Are you pulling my leg?",
+          "options": ["tirando", "tomando", "cortando"],
+          "answer": 1,
+          "why": "The saying uses tomar. Cortar el pelo is what the hairdresser does."
+        }
+      ],
+      "build": [
+        { "en": "You're exactly right. (to a friend, with a nail)", "tiles": ["Has", "dado", "en", "el", "clavo."] },
+        { "en": "Leo put on some music to break the ice.", "tiles": ["Leo", "puso", "música", "para", "romper", "el", "hielo."] },
+        { "en": "My uncle never stops talking. (with elbows)", "tiles": ["Mi", "tío", "habla", "por", "los", "codos."] }
+      ],
+      "grow": [
+        { "text": "He metido la pata.", "translation": "I've put my foot in it.", "note": "The saying alone is a full sentence." },
+        { "text": "He metido la pata otra vez.", "translation": "I've put my foot in it again.", "note": "Otra vez goes after the picture, not into it." },
+        { "text": "He metido la pata otra vez porque estaba en las nubes.", "translation": "I've put my foot in it again because I was daydreaming.", "note": "A second picture gives the reason." },
+        {
+          "text": "He metido la pata otra vez porque estaba en las nubes, y ahora nadie me habla.",
+          "translation": "I've put my foot in it again because I was daydreaming, and now nobody is talking to me.",
+          "note": "The result comes last."
+        }
+      ],
+      "mistakes": [
+        { "en": "Are you pulling my leg?", "wrong": "¿Me estás tirando de la pierna?", "right": "¿Me estás tomando el pelo?", "why": "The English picture doesn't work in Spanish. People would look at your leg." },
+        { "en": "The exam was a piece of cake.", "wrong": "El examen fue un trozo de tarta.", "right": "El examen fue pan comido.", "why": "In Spanish it isn't cake but bread, and somebody has eaten it already." }
+      ],
+      "dialogue": {
+        "scene": "Tom has just met Lucía's parents for the first time. They are on their way home.",
+        "lines": [
+          { "who": "Lucía", "text": "¿Qué te han parecido mis padres?", "translation": "What did you think of my parents?" },
+          { "who": "Tom", "text": "Muy simpáticos. Tu padre habla por los codos.", "translation": "Very nice. Your father never stops talking." },
+          { "who": "Lucía", "text": "Es que quería romper el hielo.", "translation": "You see, he wanted to break the ice." },
+          { "who": "Tom", "text": "Pero creo que con tu madre he metido la pata.", "translation": "But I think I've put my foot in it with your mother." },
+          { "who": "Lucía", "text": "¿Qué le has dicho?", "translation": "What did you say to her?" },
+          { "who": "Tom", "text": "Que hacer una tarta así es pan comido.", "translation": "That making a cake like that is a piece of cake." },
+          { "who": "Lucía", "text": "¡Tardó todo el día en hacerla!", "translation": "It took her all day to make it!" },
+          { "who": "Tom", "text": "Ah… Por eso me miraba así.", "translation": "Ah… That's why she was looking at me like that." }
+        ],
+        "check": {
+          "q": "What went wrong with Lucía's mother?",
+          "options": ["Tom ate all of her cake", "Tom arrived too late", "Tom said her cake was easy to make"],
+          "answer": 2,
+          "why": "Es pan comido means that something is very easy. She had worked on it all day."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend finally sends you the photos from last year. What can you say with a smile?",
+          "options": ["Más vale tarde que nunca.", "Está en las nubes.", "Habla por los codos."],
+          "answer": 0,
+          "why": "It means \"Better late than never\"."
+        },
+        {
+          "q": "When do you tell somebody Has dado en el clavo?",
+          "options": ["When they are hurt", "When they are late", "When they are exactly right"],
+          "answer": 2,
+          "why": "They have hit the nail: what they said is exactly right."
+        }
+      ],
+      "culture": "Una pata is the leg of an animal or a table. People have piernas. The word is in other sayings too: Tener mala pata means \"to have bad luck\", and estirar la pata, \"to stretch the leg\", is a joking way to say \"to die\"."
+    },
+    {
+      "slug": "tell-your-story",
+      "title": "Tell your own story",
+      "goal": "Tell a story from beginning to end with all the tenses you know.",
+      "description": "Tell your own story in Spanish: set the scene, say what happened, what had happened before and what will come, with al principio, entonces and por fin.",
+      "intro": "This is lesson 100. There is no new grammar in it. You have all the pieces, and now you put them together into the thing people love most: a good story. Yours.",
+      "sentence": {
+        "text": "Al principio no entendía nada, pero al final hice muchos amigos.",
+        "translation": "At first I didn't understand anything, but in the end I made a lot of friends.",
+        "parts": [
+          { "t": "Al principio", "means": "at first", "note": "The first signpost of your story.", "grammar": true },
+          { "t": "no", "means": "not" },
+          { "t": "entendía", "means": "I understood", "note": "How it was: the form in -ía.", "grammar": true },
+          { "t": "nada,", "means": "nothing" },
+          { "t": "pero", "means": "but" },
+          { "t": "al final", "means": "in the end", "note": "The last signpost.", "grammar": true },
+          { "t": "hice", "means": "I made", "note": "What happened: the simple past.", "grammar": true },
+          { "t": "muchos", "means": "many" },
+          { "t": "amigos.", "means": "friends" }
+        ]
+      },
+      "words": ["el-recuerdo", "al-principio", "orgulloso", "el-camino", "la-aventura", "al-final", "la-amistad", "el-abrazo"],
+      "grammar": {
+        "title": "Every tense has its job",
+        "body": [
+          "Start with the scene: how it was, how old you were, what you used to do. That is the past in -aba and -ía: Era verano. Vivía en un pueblo.",
+          "Then something happens. Each step of the story is in the simple past: Un día conocí a Leo. To look further back, use había + -ado: Nunca había viajado solo.",
+          "Come back to today with the present or he + -ado, and look ahead with voy a or the future: Todavía somos amigos. El año que viene volveremos.",
+          "Signposts lead the listener: al principio (at first), entonces (then), de repente (suddenly), al final (in the end). Por fin is \"at last\": you had been waiting for it."
+        ],
+        "pattern": "scene: -aba, -ía / event: -é, -ó / before that: había + -ado",
+        "table": {
+          "head": ["What you tell", "Form", "Example"],
+          "rows": [
+            ["how it was", "-aba, -ía", "Era tarde y llovía."],
+            ["what happened", "-é, -ó", "Entonces llegó Leo."],
+            ["what had happened before", "había + -ado", "Había perdido el mapa."],
+            ["what has come of it", "he + -ado", "Hemos viajado mucho juntos."],
+            ["how it is now", "present", "Todavía somos amigos."],
+            ["what will come", "future", "Volveremos en agosto."]
+          ]
+        },
+        "examples": [
+          { "text": "Nunca había viajado solo y tenía un poco de miedo.", "translation": "I had never travelled alone, and I was a little afraid. (a man speaking)" },
+          { "text": "Después de tres horas, por fin vimos el mar.", "translation": "After three hours, we saw the sea at last." },
+          { "text": "Es uno de mis mejores recuerdos.", "translation": "It's one of my best memories." }
+        ],
+        "tip": "Four sentences make a story: how it was, what happened, how it ended, what you think of it today.",
+        "check": {
+          "q": "Which word fits? Caminaba por el bosque cuando de repente ___ un caballo.",
+          "options": ["veía", "he visto", "vi"],
+          "answer": 2,
+          "why": "De repente brings an event into the scene, so it is the simple past: vi."
+        }
+      },
+      "fill": [
+        {
+          "text": "Cuando llegué a la estación, el tren ya __.",
+          "translation": "When I got to the station, the train had already left.",
+          "options": ["salía", "había salido", "saldrá"],
+          "answer": 1,
+          "why": "The train left before you arrived. The past before the past is había + -ido."
+        },
+        {
+          "text": "De niña __ en una granja.",
+          "translation": "As a child I lived on a farm. (a woman speaking)",
+          "options": ["viviré", "he vivido", "vivía"],
+          "answer": 2,
+          "why": "You set the scene of your childhood: vivía."
+        },
+        {
+          "text": "Esperamos tres horas. __ llegó el autobús.",
+          "translation": "We waited for three hours. At last the bus came.",
+          "options": ["Por fin", "Al principio", "Por eso"],
+          "answer": 0,
+          "why": "You had been waiting for it, so it is por fin."
+        }
+      ],
+      "build": [
+        { "en": "At first I was very afraid.", "tiles": ["Al principio", "tenía", "mucho", "miedo."] },
+        { "en": "My friend gave me a hug and we went on our way.", "tiles": ["Mi amigo", "me", "dio", "un abrazo", "y", "seguimos", "nuestro camino."] },
+        { "en": "I'm very proud of our friendship. (a woman speaking)", "tiles": ["Estoy", "muy", "orgullosa", "de", "nuestra", "amistad."] }
+      ],
+      "grow": [
+        { "text": "Fue una aventura.", "translation": "It was an adventure.", "note": "One sentence, and people want to hear more." },
+        { "text": "Al principio tenía miedo, pero fue una aventura.", "translation": "At first I was afraid, but it was an adventure.", "note": "The scene first, with tenía." },
+        { "text": "Al principio tenía miedo, pero al final fue una gran aventura.", "translation": "At first I was afraid, but in the end it was a great adventure.", "note": "Two signposts: al principio and al final." },
+        {
+          "text": "Al principio tenía miedo porque nunca había viajado sola, pero al final fue una gran aventura.",
+          "translation": "At first I was afraid because I had never travelled alone, but in the end it was a great adventure. (a woman speaking)",
+          "note": "The reason lies further back: había viajado."
+        },
+        {
+          "text": "Al principio tenía miedo porque nunca había viajado sola, pero al final fue una gran aventura y algún día volveré.",
+          "translation": "At first I was afraid because I had never travelled alone, but in the end it was a great adventure, and one day I'll go back.",
+          "note": "The last step looks ahead: volveré."
+        }
+      ],
+      "mistakes": [
+        { "en": "In the end we stayed at home.", "wrong": "En el fin nos quedamos en casa.", "right": "Al final nos quedamos en casa.", "why": "\"In the end\" is one fixed phrase in Spanish: al final." },
+        { "en": "We had a good time.", "wrong": "Tuvimos un buen tiempo.", "right": "Lo pasamos bien.", "why": "Tiempo is time on the clock or the weather. For fun, Spanish says pasarlo bien." }
+      ],
+      "dialogue": {
+        "scene": "Rosa sees a photo on Marcos's desk: two men with backpacks, laughing.",
+        "lines": [
+          { "who": "Rosa", "text": "¿Quién es este señor?", "translation": "Who is this man?" },
+          { "who": "Marcos", "text": "Es Luis. Lo conocí en el Camino de Santiago.", "translation": "That's Luis. I met him on the Camino de Santiago." },
+          { "who": "Rosa", "text": "¿Y caminasteis juntos?", "translation": "And did you walk together?" },
+          { "who": "Marcos", "text": "Al principio no. Yo me había perdido, y él tenía un mapa.", "translation": "Not at first. I had got lost, and he had a map." },
+          { "who": "Rosa", "text": "¡Qué suerte!", "translation": "How lucky!" },
+          { "who": "Marcos", "text": "¡Qué va! Tenía el mapa de otra región. Caminamos tres horas para nada.", "translation": "Not at all! He had the map of another region. We walked for three hours for nothing." },
+          { "who": "Rosa", "text": "¿Y al final?", "translation": "And in the end?" },
+          { "who": "Marcos", "text": "Al final llegamos. Y en mayo vendrá a mi boda.", "translation": "In the end we got there. And in May he's coming to my wedding." }
+        ],
+        "check": {
+          "q": "Why didn't Luis's map help?",
+          "options": ["It showed another region", "He had lost it", "Nobody could read it"],
+          "answer": 0,
+          "why": "Tenía el mapa de otra región. But the two of them have been friends ever since."
+        }
+      },
+      "story": {
+        "title": "My story in Spanish",
+        "lines": [
+          { "text": "Hace dos años, yo no sabía decir ni una palabra en español.", "translation": "Two years ago I couldn't say a single word in Spanish." },
+          { "text": "Al principio confundía ser y estar, y metía la pata todos los días.", "translation": "At first I mixed up ser and estar, and I put my foot in it every day." },
+          { "text": "Un verano fui a un pueblo pequeño donde nadie hablaba inglés.", "translation": "One summer I went to a small village where nobody spoke English." },
+          { "text": "El primer día me perdí, y una señora mayor me preguntó si necesitaba ayuda.", "translation": "On the first day I got lost, and an elderly lady asked me if I needed help." },
+          { "text": "Hablaba por los codos, y yo solo entendía la mitad.", "translation": "She talked non-stop, and I only understood half of it." },
+          { "text": "Me invitó a comer y me contó la historia de su vida.", "translation": "She invited me to lunch and told me the story of her life." },
+          { "text": "Cuando me fui, me dio un abrazo y me dijo: \"Hablas muy bien, hija.\"", "translation": "When I left, she gave me a hug and told me: \"You speak very well, my dear.\"" },
+          { "text": "Nadie me había dicho eso antes, y me puse roja, pero estaba muy orgullosa.", "translation": "Nobody had ever told me that before, and I went red, but I was very proud." },
+          { "text": "Si no me hubiera perdido, hoy no tendría esta amistad.", "translation": "If I hadn't got lost, I wouldn't have this friendship today." },
+          { "text": "En agosto volveré al pueblo, y esta vez le contaré yo mi historia.", "translation": "In August I'll go back to the village, and this time I'll tell her my story." }
+        ],
+        "check": {
+          "q": "How did the two women meet?",
+          "options": ["They were on the same bus", "The narrator had lost her way", "The lady wanted to learn English"],
+          "answer": 1,
+          "why": "El primer día me perdí: that is how it all began."
+        }
+      },
+      "test": [
+        {
+          "q": "Which phrase says that you had been waiting for something?",
+          "options": ["al principio", "por fin", "de repente"],
+          "answer": 1,
+          "why": "Por fin means \"at last\". Al final only says how something ended."
+        },
+        {
+          "q": "Complete the sentence: Cuando era pequeña, ___ ser cantante, pero ahora soy médica.",
+          "options": ["quería", "querré", "he querido"],
+          "answer": 0,
+          "why": "A wish that you had for a long time as a child belongs to the scene: quería."
+        }
+      ],
+      "culture": "The Camino de Santiago is a network of old paths that lead to Santiago de Compostela, in the north-west of Spain. People from all over the world walk it, and they greet each other with ¡Buen Camino! That is a good wish for you too, now that you have reached lesson 100."
+    }
+  ]
+}

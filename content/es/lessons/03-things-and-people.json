@@ -1,0 +1,542 @@
+{
+  "slug": "things-and-people",
+  "title": "Things and people",
+  "goal": "Describe things, order a drink and talk about your family.",
+  "stage": "Start from zero",
+  "lessons": [
+    {
+      "slug": "more-than-one",
+      "title": "More than one: los, las, unos, unas",
+      "goal": "Talk about several things and say where they are.",
+      "description": "Make Spanish nouns plural with -s and -es, use los, las, unos and unas, and say where several things are. With clear tables, audio and a short dialogue.",
+      "intro": "One flower, two flowers: English adds an s, and so does Spanish. But in Spanish the word for \"the\" changes too, and some nouns need one letter more. You also need two new forms of \"to be\": son and están, \"they are\".",
+      "sentence": {
+        "text": "Las flores están en la mesa.",
+        "translation": "The flowers are on the table.",
+        "parts": [
+          { "t": "Las", "means": "the", "note": "The plural of la.", "grammar": true },
+          { "t": "flores", "means": "flowers", "note": "Flor ends in r, so it gets -es and not only -s.", "grammar": true },
+          { "t": "están", "means": "they are", "note": "From estar. One flower está, several flowers están." },
+          { "t": "en", "means": "on" },
+          { "t": "la", "means": "the" },
+          { "t": "mesa.", "means": "table" }
+        ]
+      },
+      "words": ["la-flor", "la-ventana", "la-luz", "la-foto", "el-papel", "el-ordenador", "la-puerta", "la-mochila"],
+      "grammar": {
+        "title": "Add -s or -es, and change the article",
+        "body": [
+          "For nearly all nouns, look at the last letter. After a vowel (a, e, i, o, u) add -s: puerta, puertas. After a consonant, which is any other letter, add -es: papel, papeles. A z at the end becomes c first: luz, luces.",
+          "The little word in front changes too. El becomes los, la becomes las. In English \"the\" always stays the same, so this is easy to forget.",
+          "Un and una become unos and unas, \"some\": unas fotos. You can often leave them out, as in English: Son fotos, \"They're photos\".",
+          "The verb has a form for several things as well: es becomes son, está becomes están."
+        ],
+        "pattern": "vowel + s / consonant + es / z → ces",
+        "table": {
+          "head": ["One", "Several", "Why"],
+          "rows": [
+            ["la puerta", "las puertas", "vowel: -s"],
+            ["el libro", "los libros", "vowel: -s"],
+            ["el papel", "los papeles", "consonant: -es"],
+            ["la luz", "las luces", "z becomes c"],
+            ["una foto", "unas fotos", "some photos"]
+          ]
+        },
+        "examples": [
+          { "text": "Son unas fotos de Ana.", "translation": "They're some photos of Ana." },
+          { "text": "Los ordenadores están en la mesa.", "translation": "The computers are on the table." },
+          { "text": "Las luces están en la ventana.", "translation": "The lights are in the window." }
+        ],
+        "tip": "Say \"flors\" and then flores. The extra e gives your tongue a little help. Spanish doesn't like two consonants at the end of a word.",
+        "check": {
+          "q": "One computer is un ordenador. How do you say \"the computers\"?",
+          "options": ["los ordenadors", "el ordenadores", "los ordenadores"],
+          "answer": 2,
+          "why": "Two changes: el becomes los, and after the r you add -es."
+        }
+      },
+      "fill": [
+        { "text": "__ ventanas están en la foto.", "translation": "The windows are in the photo.", "options": ["La", "Los", "Las"], "answer": 2, "why": "Ventana is feminine, and there are several: las ventanas." },
+        { "text": "Las __ están en la mochila.", "translation": "The keys are in the backpack.", "options": ["llaves", "llavees", "llave"], "answer": 0, "why": "Llave ends in a vowel, so -s is enough." },
+        {
+          "text": "Los papeles __ en la silla.",
+          "translation": "The papers are on the chair.",
+          "options": ["está", "están", "son"],
+          "answer": 1,
+          "why": "Several things and a place: están. Son says what things are, not where they are."
+        }
+      ],
+      "build": [
+        { "en": "The keys are in the backpack.", "tiles": ["Las", "llaves", "están", "en", "la", "mochila."] },
+        { "en": "They are some photos of Madrid.", "tiles": ["Son", "unas", "fotos", "de", "Madrid."] },
+        { "en": "The lights aren't on the table.", "tiles": ["Las", "luces", "no", "están", "en", "la", "mesa."] }
+      ],
+      "grow": [
+        { "text": "Son flores.", "translation": "They're flowers.", "note": "No article is needed when you only say what things are." },
+        { "text": "Son unas flores.", "translation": "They're some flowers.", "note": "Unas means \"some\"." },
+        { "text": "Son unas flores y unas fotos.", "translation": "They're some flowers and some photos.", "note": "Flor and foto are both feminine, so both have unas." },
+        { "text": "Son unas flores y unas fotos, y están en la mesa.", "translation": "They're some flowers and some photos, and they're on the table.", "note": "What they are: son. Where they are: están." }
+      ],
+      "mistakes": [
+        { "en": "The hotels are in Madrid.", "wrong": "Los hotels están en Madrid.", "right": "Los hoteles están en Madrid.", "why": "Hotel ends in a consonant, so it needs -es: ho-TE-les." },
+        { "en": "The keys are in the door.", "wrong": "La llaves están en la puerta.", "right": "Las llaves están en la puerta.", "why": "The article changes together with the noun: la llave, las llaves." }
+      ],
+      "dialogue": {
+        "scene": "Nora is moving into her new room. Luis is carrying a box.",
+        "lines": [
+          { "who": "Luis", "text": "¿Qué es esto? ¿Libros?", "translation": "What's this? Books?" },
+          { "who": "Nora", "text": "No, son fotos y papeles.", "translation": "No, they're photos and papers." },
+          { "who": "Luis", "text": "¿Y los libros?", "translation": "And the books?" },
+          { "who": "Nora", "text": "Los libros están en la mochila.", "translation": "The books are in the backpack." },
+          { "who": "Luis", "text": "¿Y las llaves?", "translation": "And the keys?" },
+          { "who": "Nora", "text": "Las llaves… ¡están en la puerta!", "translation": "The keys… they're in the door!" }
+        ],
+        "check": { "q": "What is in the backpack?", "options": ["The keys", "The photos", "The books"], "answer": 2, "why": "Nora says: Los libros están en la mochila. The photos and papers are in the box." }
+      },
+      "test": [
+        {
+          "q": "How do you say \"the flowers\"?",
+          "options": ["la flores", "las flors", "los flores", "las flores"],
+          "answer": 3,
+          "why": "Flor is feminine, so \"the\" is las, and it ends in a consonant, so it gets -es."
+        },
+        { "q": "Which word is the plural of luz?", "options": ["luzes", "luces", "luzs"], "answer": 1, "why": "Before e, Spanish writes c instead of z: luces. The sound stays the same." }
+      ],
+      "culture": "A computer is un ordenador only in Spain. In most of Latin America people say la computadora, and in Colombia and Chile el computador. La foto is short for la fotografía. That is why it is feminine although it ends in -o."
+    },
+    {
+      "slug": "describe-things",
+      "title": "Describe things: big, small, new",
+      "goal": "Say what things are like: big or small, new or old, easy or difficult.",
+      "description": "Describe things in Spanish with words like grande, pequeño, nuevo and bonito. Learn where the adjective goes and how its ending follows the noun.",
+      "intro": "You can name things. Now say what they are like. Two things are different from English: the describing word usually comes after the noun, \"a house big\", and its ending follows the noun.",
+      "sentence": {
+        "text": "Es una casa pequeña, pero muy bonita.",
+        "translation": "It's a small house, but a very pretty one.",
+        "parts": [
+          { "t": "Es", "means": "it is" },
+          { "t": "una", "means": "a" },
+          { "t": "casa", "means": "house", "note": "The noun comes first." },
+          { "t": "pequeña,", "means": "small", "note": "It follows casa and takes its -a.", "grammar": true },
+          { "t": "pero", "means": "but" },
+          { "t": "muy", "means": "very" },
+          { "t": "bonita.", "means": "pretty", "note": "Also about casa, so -a again.", "grammar": true }
+        ]
+      },
+      "words": ["grande", "nuevo", "bonito", "dificil", "pequenyo", "viejo", "facil", "interesante", "bueno", "malo"],
+      "grammar": {
+        "title": "After the noun, with the same ending",
+        "body": [
+          "A describing word, or adjective, usually stands after the noun: un libro nuevo, \"a new book\". English puts it before, so you have to turn the two around.",
+          "Adjectives in -o have four forms, one for each article: el libro nuevo, la casa nueva, los libros nuevos, las casas nuevas. The noun decides.",
+          "Adjectives in -e, and most that end in a consonant, don't care about masculine and feminine. They only show \"several\": un libro grande, una casa grande, dos casas grandes; un libro fácil, dos libros fáciles. Nationalities are different, as you saw in lesson 2.2: inglés, inglesa.",
+          "The adjective changes in the same way when it comes after es or son: La casa es nueva. Las casas son nuevas."
+        ],
+        "pattern": "noun + adjective, with the same ending",
+        "table": {
+          "head": ["Noun", "nuevo", "grande", "fácil"],
+          "rows": [["el libro", "nuevo", "grande", "fácil"], ["la casa", "nueva", "grande", "fácil"], ["los libros", "nuevos", "grandes", "fáciles"], ["las casas", "nuevas", "grandes", "fáciles"]]
+        },
+        "examples": [
+          { "text": "Es un libro interesante.", "translation": "It's an interesting book." },
+          { "text": "La casa es vieja.", "translation": "The house is old." },
+          { "text": "Las sillas son muy bonitas.", "translation": "The chairs are very pretty." }
+        ],
+        "tip": "Let the endings rhyme: una mesa nueva, unos libros viejos. If they don't rhyme, check them once more.",
+        "check": { "q": "How do you say \"a small table\"?", "options": ["una pequeño mesa", "una mesa pequeño", "una mesa pequeña"], "answer": 2, "why": "First the noun, then the adjective. Mesa is feminine, so it is pequeña." }
+      },
+      "fill": [
+        { "text": "Las fotos son muy __.", "translation": "The photos are very pretty.", "options": ["bonito", "bonitas", "bonita"], "answer": 1, "why": "Fotos is feminine and there are several, so you need -as." },
+        {
+          "text": "El examen es __.",
+          "translation": "The exam is difficult.",
+          "options": ["difícil", "difícila", "difíciles"],
+          "answer": 0,
+          "why": "Difícil has the same form for masculine and feminine. Difíciles would be for several exams."
+        },
+        { "text": "Es una silla __.", "translation": "It's an old chair.", "options": ["viejas", "viejo", "vieja"], "answer": 2, "why": "Silla is feminine and there is one, so the ending is -a." }
+      ],
+      "build": [
+        { "en": "It's a big and pretty window.", "tiles": ["Es", "una", "ventana", "grande", "y", "bonita."] },
+        {
+          "en": "The new books are very interesting.",
+          "tiles": ["Los", "libros", "nuevos", "son", "muy", "interesantes."],
+          "also": [["Los", "nuevos", "libros", "son", "muy", "interesantes."]]
+        },
+        { "en": "The exam is not easy.", "tiles": ["El", "examen", "no", "es", "fácil."] }
+      ],
+      "grow": [
+        { "text": "Es una casa.", "translation": "It's a house.", "note": "Start with the noun." },
+        { "text": "Es una casa vieja.", "translation": "It's an old house.", "note": "The adjective comes after the noun, with -a like casa." },
+        { "text": "Es una casa vieja, pero muy bonita.", "translation": "It's an old house, but a very pretty one.", "note": "A second adjective after pero. It is still about casa, so -a again." },
+        {
+          "text": "Es una casa vieja, pero muy bonita, y las ventanas son grandes.",
+          "translation": "It's an old house, but a very pretty one, and the windows are big.",
+          "note": "Now you talk about several windows: son grandes."
+        }
+      ],
+      "mistakes": [
+        { "en": "It's a German car.", "wrong": "Es un alemán coche.", "right": "Es un coche alemán.", "why": "English puts \"German\" first. In Spanish the noun comes first: coche alemán." },
+        { "en": "The doors are big.", "wrong": "Las puertas son grande.", "right": "Las puertas son grandes.", "why": "Grande doesn't change for feminine, but it does for several: grandes." }
+      ],
+      "dialogue": {
+        "scene": "Leo shows Eva the photos of a flat he wants to rent.",
+        "lines": [
+          { "who": "Eva", "text": "¿Es grande?", "translation": "Is it big?" },
+          { "who": "Leo", "text": "No, es pequeño. Pero la cocina es nueva.", "translation": "No, it's small. But the kitchen is new." },
+          { "who": "Eva", "text": "¿Y las ventanas?", "translation": "And the windows?" },
+          { "who": "Leo", "text": "Son grandes y muy bonitas.", "translation": "They're big and very pretty." },
+          { "who": "Eva", "text": "¡Qué bien! ¿Y dónde está la cama?", "translation": "Great! And where is the bed?" },
+          { "who": "Leo", "text": "En la cocina…", "translation": "In the kitchen…" }
+        ],
+        "check": {
+          "q": "What is the problem with the flat?",
+          "options": ["The kitchen is old", "The bed is in the kitchen", "The windows are small"],
+          "answer": 1,
+          "why": "The flat is small, so the bed stands in the kitchen. The kitchen is new, and the windows are big."
+        }
+      },
+      "test": [
+        {
+          "q": "Which sentence is right?",
+          "options": ["El teléfono es nueva.", "Los teléfonos son nuevo.", "El teléfono es nuevo."],
+          "answer": 2,
+          "why": "One phone, masculine: nuevo. The ending has to follow teléfono."
+        },
+        {
+          "q": "Which adjective is the same for un libro and una casa?",
+          "options": ["malo", "interesante", "bonito", "bueno"],
+          "answer": 1,
+          "why": "Adjectives in -e have one form for masculine and feminine: un libro interesante, una casa interesante."
+        }
+      ],
+      "culture": "Some adjectives can stand before the noun, and a few change their meaning there. Un viejo amigo is a friend you have had for a long time. Un amigo viejo is a friend who is old. For now, put the adjective after the noun and you will nearly always be right."
+    },
+    {
+      "slug": "order-in-a-cafe",
+      "title": "Order in a café in Spanish",
+      "goal": "Order drinks and food for more than one person and ask what it costs.",
+      "description": "Order coffee, tea and sandwiches in Spanish with quiero and por favor, count to ten, and ask for the price. With a real café conversation and audio.",
+      "intro": "Here are the numbers from one to ten: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez. Add quiero, \"I want\", and por favor, and you have a complete order. In a Spanish café that is perfectly normal.",
+      "sentence": {
+        "text": "Quiero dos cafés y un té, por favor.",
+        "translation": "I want two coffees and a tea, please.",
+        "parts": [
+          { "t": "Quiero", "means": "I want", "note": "From querer. The -o at the end says \"I\", as in me llamo.", "grammar": true },
+          { "t": "dos", "means": "two", "note": "The numbers from two to ten never change." },
+          { "t": "cafés", "means": "coffees", "note": "More than one: -s after a vowel." },
+          { "t": "y", "means": "and" },
+          { "t": "un", "means": "a, one", "note": "Before a masculine noun it is un, not uno.", "grammar": true },
+          { "t": "té,", "means": "tea" },
+          { "t": "por favor.", "means": "please" }
+        ]
+      },
+      "words": ["querer", "el-cafe", "dos", "el-te", "tres", "diez", "el-bocadillo", "cuanto-es"],
+      "grammar": {
+        "title": "Quiero, quieres, quiere",
+        "body": [
+          "Querer means \"to want\". Quiero is \"I want\", quieres is \"you want\" (for tú) and quiere is \"he wants\" or \"she wants\". Usted takes quiere too, so a waiter may ask you ¿Qué quiere?",
+          "In the middle, the e becomes ie. Many verbs do this, and you will meet more of them in unit 6. For now, just learn the three forms.",
+          "For one thing, use un or una and not uno: un café, una mesa. Uno is for counting, or when no noun follows. The numbers from two to ten stay the same, and the noun gets its plural: dos cafés, tres bocadillos.",
+          "\"How much is it?\" is ¿Cuánto es? The answer uses son for more than one euro: Son diez euros."
+        ],
+        "pattern": "quiero + number + noun, por favor",
+        "table": {
+          "head": ["Who", "Form", "Example"],
+          "rows": [["yo", "quiero", "Quiero un té."], ["tú", "quieres", "¿Quieres un café?"], ["él, ella, usted", "quiere", "Ana quiere dos bocadillos."]]
+        },
+        "examples": [
+          { "text": "Dos cafés, por favor.", "translation": "Two coffees, please." },
+          { "text": "¿Quieres un té?", "translation": "Do you want a tea?" },
+          { "text": "Leo quiere tres bocadillos.", "translation": "Leo wants three sandwiches." }
+        ],
+        "tip": "In a busy bar the shortest order is the best one: number, thing, por favor. Dos cafés, por favor.",
+        "check": {
+          "q": "You ask a friend if they want a coffee. What do you say?",
+          "options": ["¿Quiero un café?", "¿Quieres un café?", "¿Quieres uno café?"],
+          "answer": 1,
+          "why": "For tú the form is quieres, and before café it is un."
+        }
+      },
+      "fill": [
+        {
+          "text": "__ un bocadillo, por favor.",
+          "translation": "I want a sandwich, please.",
+          "options": ["Quieres", "Quiere", "Quiero"],
+          "answer": 2,
+          "why": "You order for yourself, so you need the form for \"I\": quiero."
+        },
+        { "text": "Ana quiere __ té.", "translation": "Ana wants a tea.", "options": ["un", "uno", "una"], "answer": 0, "why": "Té is masculine, and before a noun uno becomes un." },
+        { "text": "Tres cafés, por favor. ¿Cuánto __?", "translation": "Three coffees, please. How much is it?", "options": ["eres", "es", "quiere"], "answer": 1, "why": "¿Cuánto es? asks for the total at the end." }
+      ],
+      "build": [
+        { "en": "I want three teas, please.", "tiles": ["Quiero", "tres", "tés,", "por", "favor."] },
+        { "en": "Two coffees and a sandwich, please.", "tiles": ["Dos", "cafés", "y", "un", "bocadillo,", "por favor."] },
+        { "en": "Do you want a coffee or a tea? (to a friend)", "tiles": ["¿Quieres", "un café", "o", "un té?"] }
+      ],
+      "grow": [
+        { "text": "Un café.", "translation": "A coffee.", "note": "Enough to be understood, but short." },
+        { "text": "Un café, por favor.", "translation": "A coffee, please.", "note": "Por favor makes it polite." },
+        { "text": "Quiero un café, por favor.", "translation": "I want a coffee, please.", "note": "Quiero makes it a full sentence." },
+        { "text": "Quiero un café y un bocadillo grande, por favor.", "translation": "I want a coffee and a big sandwich, please.", "note": "Y adds one more thing. The adjective comes after bocadillo." }
+      ],
+      "mistakes": [
+        { "en": "One coffee, please.", "wrong": "Uno café, por favor.", "right": "Un café, por favor.", "why": "Before a masculine noun, uno loses its -o: un café." },
+        { "en": "Two teas, please.", "wrong": "Dos té, por favor.", "right": "Dos tés, por favor.", "why": "After dos the noun needs its plural, as in English." }
+      ],
+      "dialogue": {
+        "scene": "Sara orders for herself and a friend at the counter of a café in Madrid.",
+        "lines": [
+          { "who": "Waiter", "text": "Buenos días. ¿Qué quiere tomar?", "translation": "Good morning. What would you like to have?" },
+          { "who": "Sara", "text": "Hola. Quiero dos cafés, por favor.", "translation": "Hello. I want two coffees, please." },
+          { "who": "Waiter", "text": "Muy bien. ¿Algo más?", "translation": "Very good. Anything else?" },
+          { "who": "Sara", "text": "Sí, dos bocadillos de queso. ¿Cuánto es?", "translation": "Yes, two cheese sandwiches. How much is it?" },
+          { "who": "Waiter", "text": "Son diez euros.", "translation": "That's ten euros." },
+          { "who": "Sara", "text": "Aquí tiene. Gracias.", "translation": "Here you are. Thank you." }
+        ],
+        "check": {
+          "q": "What does Sara order?",
+          "options": ["Two teas and ten sandwiches", "Two coffees and two sandwiches", "A coffee and two sandwiches"],
+          "answer": 1,
+          "why": "She says dos cafés and dos bocadillos. Diez is the price in euros."
+        }
+      },
+      "test": [
+        {
+          "q": "The waiter asks your friend: ¿Qué quiere tomar? Why quiere and not quieres?",
+          "options": ["Because there are two people", "Because the waiter talks about himself", "Because the waiter uses usted"],
+          "answer": 2,
+          "why": "Usted takes the same form as he and she: quiere. It is the polite way to speak to a customer."
+        },
+        {
+          "q": "You are in a bar and want one coffee. What do you say?",
+          "options": ["Un café, por favor.", "Uno café, por favor.", "Una café, por favor."],
+          "answer": 0,
+          "why": "Uno is for counting. Before a masculine noun such as café it becomes un."
+        }
+      ],
+      "culture": "A bocadillo in Spain is a sandwich made with a piece of baguette-style bread. In Colombia the same word means a sweet made from guava. In Latin America, sándwich is a safer word to use."
+    },
+    {
+      "slug": "talk-about-family",
+      "title": "Talk about your family in Spanish",
+      "goal": "Say who is in your family and ask about someone else's.",
+      "description": "Talk about your brothers, sisters, parents and children in Spanish. Learn tengo, tienes and tiene, mi and mis, and how to say what you don't have.",
+      "intro": "Family is a common topic when you get to know someone. You learn the main family words, the verb tener, \"to have\", and the little word mi, \"my\", which changes when you talk about several people.",
+      "sentence": {
+        "text": "Tengo un hermano y dos hermanas.",
+        "translation": "I have a brother and two sisters.",
+        "parts": [
+          { "t": "Tengo", "means": "I have", "note": "From tener. The form for \"I\" has a g.", "grammar": true },
+          { "t": "un", "means": "a, one" },
+          { "t": "hermano", "means": "brother", "note": "-o for a brother.", "grammar": true },
+          { "t": "y", "means": "and" },
+          { "t": "dos", "means": "two" },
+          { "t": "hermanas.", "means": "sisters", "note": "-a for a sister, and -s for more than one.", "grammar": true }
+        ]
+      },
+      "words": ["tener", "mi", "el-hermano", "el-abuelo", "el-hijo", "tienes-hermanos", "la-madre", "el-padre"],
+      "grammar": {
+        "title": "Tener: tengo, tienes, tiene",
+        "body": [
+          "Tener means \"to have\". Say tengo for \"I have\", tienes for \"you have\" (for tú) and tiene for \"he has\" or \"she has\". Usted also takes tiene. A question needs no extra word like \"do\": ¿Tienes hijos? means \"Do you have children?\"",
+          "To say you don't have something, put no before the verb: No tengo hijos. The word no never comes after tengo here, even though English says \"I have no children\".",
+          "Many family words come in pairs: hermano and hermana, hijo and hija, abuelo and abuela. The form in -os can mean both together: hermanos are brothers, or brothers and sisters.",
+          "\"My\" is mi for one person or thing and mis for several: mi hermano, mis hermanos. It is the same for men and women."
+        ],
+        "pattern": "tengo, tienes, tiene + person or thing",
+        "table": {
+          "head": ["Who", "Form", "Example"],
+          "rows": [["yo", "tengo", "Tengo un hijo."], ["tú", "tienes", "¿Tienes hermanos?"], ["él, ella, usted", "tiene", "Mi madre tiene dos hermanas."]]
+        },
+        "examples": [
+          { "text": "Tengo un hermano.", "translation": "I have a brother." },
+          { "text": "¿Tienes hijos?", "translation": "Do you have children?" },
+          { "text": "Mis abuelos son de Sevilla.", "translation": "My grandparents are from Seville." }
+        ],
+        "tip": "Only the \"I\" form has a g: tengo. The other two have ie: tienes, tiene.",
+        "check": {
+          "q": "How do you say \"I have no brothers or sisters\"?",
+          "options": ["Tengo no hermanos.", "No soy hermanos.", "No tengo hermanos."],
+          "answer": 2,
+          "why": "No goes before the verb. Hermanos can mean brothers, or brothers and sisters together."
+        }
+      },
+      "fill": [
+        { "text": "Mi madre __ tres hermanas.", "translation": "My mother has three sisters.", "options": ["tengo", "tiene", "tienes"], "answer": 1, "why": "Mi madre is \"she\", so you need tiene." },
+        { "text": "__ hermanos son estudiantes.", "translation": "My brothers are students.", "options": ["Mis", "Mi", "Me"], "answer": 0, "why": "Several brothers, so \"my\" is mis." },
+        {
+          "text": "¿__ hijos, Marta?",
+          "translation": "Do you have children, Marta? (to a friend)",
+          "options": ["Tiene", "Tengo", "Tienes"],
+          "answer": 2,
+          "why": "Marta is a friend, so you use the form for tú: tienes. Tiene would go with usted."
+        }
+      ],
+      "build": [
+        { "en": "My brother has two children.", "tiles": ["Mi", "hermano", "tiene", "dos", "hijos."] },
+        { "en": "My father has no brothers or sisters.", "tiles": ["Mi", "padre", "no", "tiene", "hermanos."] },
+        { "en": "My grandparents are from Mexico.", "tiles": ["Mis", "abuelos", "son", "de", "México."] }
+      ],
+      "grow": [
+        { "text": "Tengo una hermana.", "translation": "I have a sister.", "note": "Hermana ends in -a, so \"a\" is una." },
+        { "text": "Tengo una hermana y un hermano.", "translation": "I have a sister and a brother.", "note": "The same word with -o is a brother." },
+        { "text": "Tengo una hermana y un hermano, pero no tengo hijos.", "translation": "I have a sister and a brother, but I don't have children.", "note": "Pero and no: what you don't have." },
+        {
+          "text": "Tengo una hermana y un hermano, pero no tengo hijos. Y tú, ¿tienes hermanos?",
+          "translation": "I have a sister and a brother, but I don't have children. And you, do you have brothers or sisters?",
+          "note": "For your question, tengo becomes tienes."
+        }
+      ],
+      "mistakes": [
+        { "en": "I have no children.", "wrong": "Tengo no hijos.", "right": "No tengo hijos.", "why": "No stands before the verb, never between the verb and the noun." },
+        { "en": "My parents are Spanish.", "wrong": "Mi padres son españoles.", "right": "Mis padres son españoles.", "why": "Padres is more than one person, so mi becomes mis. Los padres are both parents." }
+      ],
+      "dialogue": {
+        "scene": "Irene shows her friend Marcos a family photo.",
+        "lines": [
+          { "who": "Marcos", "text": "¿Tienes hermanos?", "translation": "Do you have any brothers or sisters?" },
+          { "who": "Irene", "text": "Sí, tengo un hermano y una hermana. ¿Y tú?", "translation": "Yes, I have a brother and a sister. And you?" },
+          { "who": "Marcos", "text": "No, soy hijo único.", "translation": "No, I'm an only child." },
+          { "who": "Irene", "text": "Mira, es mi madre. Y él es mi abuelo.", "translation": "Look, it's my mother. And he's my grandfather." },
+          { "who": "Marcos", "text": "¿Y tu padre?", "translation": "And your father?" },
+          { "who": "Irene", "text": "Mi padre no está. ¡Es el fotógrafo!", "translation": "My father isn't in it. He's the photographer!" }
+        ],
+        "check": { "q": "Why isn't Irene's father in the photo?", "options": ["He took it", "He has no children", "He is at work"], "answer": 0, "why": "Es el fotógrafo: he is the photographer. He stood behind the camera." }
+      },
+      "test": [
+        {
+          "q": "Complete the sentence: Mi abuela ___ tres hijos.",
+          "options": ["tengo", "tiene", "tienes", "es"],
+          "answer": 1,
+          "why": "Mi abuela is \"she\", so you need tiene. Tengo is for \"I\" and tienes is for \"you\"."
+        },
+        {
+          "q": "Someone asks: ¿Tienes hermanos? You have one sister. What do you say?",
+          "options": ["Sí, tengo una hermana.", "Sí, tienes una hermana.", "Sí, tengo un hermano."],
+          "answer": 0,
+          "why": "In your answer tienes becomes tengo. A sister is una hermana, with -a twice."
+        }
+      ],
+      "culture": "Most people in Spain and in many Latin American countries have two surnames, traditionally the first one of their father and the first one of their mother. Los padres means \"parents\", not only \"fathers\"."
+    },
+    {
+      "slug": "numbers-and-age",
+      "title": "Numbers and how old you are",
+      "goal": "Count to 100 and say how old you and others are.",
+      "description": "Count from 1 to 100 in Spanish with one simple pattern, and learn to say how old you are. In Spanish you don't say you are thirty: you have thirty years.",
+      "intro": "You know the numbers up to ten. About fifteen more words and you can count to a hundred, because the rest is one pattern. You use them right away for the question everybody asks sooner or later: how old are you?",
+      "sentence": {
+        "text": "Mi hermano tiene veinte años.",
+        "translation": "My brother is twenty.",
+        "parts": [
+          { "t": "Mi", "means": "my" },
+          { "t": "hermano", "means": "brother" },
+          { "t": "tiene", "means": "has", "note": "Spanish \"has\" its age. It never \"is\" its age.", "grammar": true },
+          { "t": "veinte", "means": "twenty" },
+          { "t": "años.", "means": "years", "note": "Leave it out only when it is already clear that you mean age.", "grammar": true }
+        ]
+      },
+      "words": ["uno", "cinco", "veinte", "cuantos-anyos-tienes", "cuatro", "seis", "siete", "ocho", "nueve", "once"],
+      "grammar": {
+        "title": "Tener … años, and numbers to 100",
+        "body": [
+          "For your age, use tener: Tengo treinta años, word for word \"I have thirty years\". The question is ¿Cuántos años tienes?, \"How many years do you have?\"",
+          "The numbers from 11 to 15 are words of their own. From 16 to 29 they are written as one word: dieciséis is diez y seis said fast, and veintidós is veinte y dos.",
+          "From 31 to 99, you put y between the tens and the ones and write three words: treinta y uno, cuarenta y cinco. Round tens such as cuarenta stay alone.",
+          "At the end of a number, uno loses its -o before a masculine noun: veintiún años, treinta y un libros. Before a feminine noun it is una: treinta y una fotos."
+        ],
+        "pattern": "tener + number + años / tens + y + ones",
+        "table": {
+          "head": ["Numbers", "Words"],
+          "rows": [
+            ["11 to 15", "once, doce, trece, catorce, quince"],
+            ["16 to 19", "dieciséis, diecisiete, dieciocho, diecinueve"],
+            ["20 to 22", "veinte, veintiuno, veintidós"],
+            ["30, 31, 32", "treinta, treinta y uno, treinta y dos"],
+            ["40, 50, 60", "cuarenta, cincuenta, sesenta"],
+            ["70, 80, 90", "setenta, ochenta, noventa"],
+            ["100", "cien"]
+          ]
+        },
+        "examples": [
+          { "text": "Tengo treinta y cinco años.", "translation": "I'm thirty-five." },
+          { "text": "¿Cuántos años tiene tu hijo?", "translation": "How old is your son?" },
+          { "text": "Mi abuela tiene noventa años.", "translation": "My grandmother is ninety." }
+        ],
+        "tip": "Sesenta is 60 and setenta is 70. Think of seis with s and siete with t: seSenta, seTenta.",
+        "check": {
+          "q": "You are twenty. What do you say?",
+          "options": ["Soy veinte años.", "Tengo veinte años.", "Estoy veinte."],
+          "answer": 1,
+          "why": "In Spanish you have your years, so you use tener, and the form for \"I\" is tengo."
+        }
+      },
+      "fill": [
+        { "text": "Mi hija __ nueve años.", "translation": "My daughter is nine.", "options": ["es", "está", "tiene"], "answer": 2, "why": "Age goes with tener, and mi hija is \"she\": tiene." },
+        { "text": "Ana tiene cuarenta __ cinco años.", "translation": "Ana is forty-five.", "options": ["y", "o", "de"], "answer": 0, "why": "Between tens and ones Spanish puts y: cuarenta y cinco." },
+        { "text": "Leo tiene veintiún __.", "translation": "Leo is twenty-one.", "options": ["año", "años", "uno"], "answer": 1, "why": "Twenty-one is more than one year, so it is años." }
+      ],
+      "build": [
+        { "en": "How old is your son? (to a friend)", "tiles": ["¿Cuántos", "años", "tiene", "tu", "hijo?"] },
+        { "en": "My grandfather is eighty-one.", "tiles": ["Mi", "abuelo", "tiene", "ochenta", "y", "un", "años."] },
+        { "en": "I'm not thirty, I'm twenty-nine.", "tiles": ["No tengo", "treinta años,", "tengo", "veintinueve."] }
+      ],
+      "grow": [
+        { "text": "Tengo once años.", "translation": "I'm eleven.", "note": "Tengo, the number, años." },
+        { "text": "Tengo once años y mi hermana tiene seis.", "translation": "I'm eleven and my sister is six.", "note": "The second time you can leave out años." },
+        { "text": "Tengo once años, mi hermana tiene seis y mi hermano tiene cuatro.", "translation": "I'm eleven, my sister is six and my brother is four.", "note": "In a list, y comes only before the last one." },
+        {
+          "text": "Tengo once años, mi hermana tiene seis y mi hermano tiene cuatro. Y tú, ¿cuántos años tienes?",
+          "translation": "I'm eleven, my sister is six and my brother is four. And you, how old are you?",
+          "note": "Now give the question back."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm thirty.", "wrong": "Soy treinta años.", "right": "Tengo treinta años.", "why": "Spanish uses \"to have\" for age, not \"to be\"." },
+        { "en": "She's forty-two.", "wrong": "Tiene cuarenta dos años.", "right": "Tiene cuarenta y dos años.", "why": "English puts nothing between forty and two. Spanish needs y." }
+      ],
+      "dialogue": {
+        "scene": "Marcos and Irene are still looking at the family photo.",
+        "lines": [
+          { "who": "Marcos", "text": "¿Cuántos años tiene tu abuelo?", "translation": "How old is your grandfather?" },
+          { "who": "Irene", "text": "Tiene noventa y un años.", "translation": "He's ninety-one." },
+          { "who": "Marcos", "text": "¡Noventa y uno! ¿Y está bien?", "translation": "Ninety-one! And is he well?" },
+          { "who": "Irene", "text": "Muy bien. Tiene un coche nuevo.", "translation": "Very well. He has a new car." },
+          { "who": "Marcos", "text": "¿Y tu abuela?", "translation": "And your grandmother?" },
+          { "who": "Irene", "text": "Ella tiene ochenta y cinco. ¡Y no está contenta con el coche!", "translation": "She's eighty-five. And she isn't happy about the car!" }
+        ],
+        "check": { "q": "How old is Irene's grandmother?", "options": ["75", "91", "85"], "answer": 2, "why": "Ochenta y cinco is 80 and 5. Her husband is noventa y uno, 91." }
+      },
+      "story": {
+        "title": "My family",
+        "lines": [
+          { "text": "Me llamo Sofía y tengo once años.", "translation": "My name is Sofía and I'm eleven." },
+          { "text": "Mi casa es pequeña, pero mi familia es grande.", "translation": "My house is small, but my family is big." },
+          { "text": "Tengo cuatro hermanos: dos hermanos y dos hermanas.", "translation": "I have four brothers and sisters: two brothers and two sisters." },
+          { "text": "Mi madre tiene cuarenta y dos años.", "translation": "My mother is forty-two." },
+          { "text": "Mi abuela tiene setenta y nueve años y es muy simpática.", "translation": "My grandmother is seventy-nine and very nice." },
+          { "text": "Mi padre es médico y está muy cansado.", "translation": "My father is a doctor and he is very tired." },
+          { "text": "¡Ocho personas en una casa pequeña!", "translation": "Eight people in a small house!" },
+          { "text": "¿Tres bocadillos? No, gracias. ¡Quiero ocho!", "translation": "Three sandwiches? No, thank you. I want eight!" }
+        ],
+        "check": {
+          "q": "Why does Sofía want eight sandwiches?",
+          "options": ["She is eight years old", "There are eight people in the house", "She has eight brothers"],
+          "answer": 1,
+          "why": "Ocho personas are eight people: five children, two parents and the grandmother."
+        }
+      },
+      "test": [
+        { "q": "How do you say 67?", "options": ["setenta y seis", "sesenta siete", "sesenta y siete"], "answer": 2, "why": "Sesenta is 60, setenta is 70. Between tens and ones you need y." },
+        {
+          "q": "Someone asks: ¿Cuántos años tienes? What do they want to know?",
+          "options": ["How old you are", "How many children you have", "How long you have been here"],
+          "answer": 0,
+          "why": "Word for word it is \"How many years do you have?\" It asks for your age."
+        }
+      ],
+      "culture": "In many parts of Latin America the fifteenth birthday of a girl is often a big party, with a dress, music and a dance with her father. The tradition is strong in Mexico, Central America and the Caribbean. In Spain it is not common."
+    }
+  ]
+}

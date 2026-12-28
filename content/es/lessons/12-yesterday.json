@@ -1,0 +1,644 @@
+{
+  "slug": "yesterday",
+  "title": "Yesterday",
+  "goal": "Tell what happened yesterday, last week and last year.",
+  "stage": "Real conversations",
+  "lessons": [
+    {
+      "slug": "yesterday-ar",
+      "title": "What did you do? -ar verbs",
+      "goal": "Say what you and others did yesterday, last night or last year.",
+      "description": "Talk about yesterday in Spanish. Learn the simple past of -ar verbs: hablé, hablaste, habló, and why one small accent mark changes who did it and when.",
+      "intro": "\"I called\", \"we had dinner\", \"she invited me\". For things that are over and done, like yesterday evening, Spanish has a past tense in one word. You start with the -ar verbs, because they are the most regular.",
+      "sentence": {
+        "text": "Ayer llamé a mi madre y hablamos una hora.",
+        "translation": "Yesterday I called my mother and we talked for an hour.",
+        "parts": [
+          { "t": "Ayer", "means": "yesterday", "note": "A time that is over. It calls for this tense." },
+          { "t": "llamé", "means": "I called", "note": "From llamar. The -é is loud: lla-MÉ.", "grammar": true },
+          { "t": "a", "means": "(before a person)" },
+          { "t": "mi", "means": "my" },
+          { "t": "madre", "means": "mother" },
+          { "t": "y", "means": "and" },
+          { "t": "hablamos", "means": "we talked", "note": "The same word as \"we talk\". Ayer shows that it is the past.", "grammar": true },
+          { "t": "una", "means": "one, an" },
+          { "t": "hora.", "means": "hour", "note": "No word for \"for\" is needed." }
+        ]
+      },
+      "words": ["ayer", "llamar", "invitar", "cenar", "anoche", "pasado", "el-concierto", "celebrar"],
+      "grammar": {
+        "title": "-é, -aste, -ó, -amos, -asteis, -aron",
+        "body": [
+          "This tense is called the simple past. Use it with a time that is finished: ayer, anoche, el lunes, la semana pasada, el año pasado. It is one word, without he or ha.",
+          "Take off -ar and add the ending. The ending is the loud part, so the accent marks matter: hablo is \"I speak\", habló is \"he spoke\" or \"she spoke\".",
+          "The form for \"we\" is the same as in the present: hablamos. The rest of the sentence tells you which one it is: Hoy cenamos en casa. Ayer cenamos en casa.",
+          "Verbs like pensar and jugar don't change their vowel here: pensó, jugó. A few verbs change their spelling before -é, only to keep the sound: llegar, llegué; buscar, busqué; empezar, empecé. It is only the form for \"I\"."
+        ],
+        "pattern": "-é, -aste, -ó, -amos, -asteis, -aron",
+        "table": {
+          "head": ["Who", "Today", "Yesterday"],
+          "rows": [
+            ["yo", "hablo", "hablé"],
+            ["tú", "hablas", "hablaste"],
+            ["él, ella, usted", "habla", "habló"],
+            ["nosotros", "hablamos", "hablamos"],
+            ["vosotros", "habláis", "hablasteis"],
+            ["ellos, ustedes", "hablan", "hablaron"]
+          ]
+        },
+        "examples": [
+          { "text": "Anoche cenamos en un restaurante.", "translation": "We had dinner in a restaurant last night." },
+          { "text": "El año pasado Eva trabajó en Londres.", "translation": "Eva worked in London last year." },
+          { "text": "Llegué tarde al concierto.", "translation": "I arrived late at the concert." }
+        ],
+        "tip": "Say it aloud and hit the end: ha-BLÉ, ha-BLÓ. If you hit the beginning, HA-blo, you are back in the present.",
+        "check": {
+          "q": "Which sentence is about the past?",
+          "options": ["Hablo con Ana.", "Habla con Ana.", "Habló con Ana."],
+          "answer": 2,
+          "why": "Habló with a loud -ó is \"he or she spoke\". Hablo without a mark is \"I speak\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "Anoche __ a mi padre.",
+          "translation": "I called my father last night.",
+          "options": ["llamé", "llamó", "llamo"],
+          "answer": 0,
+          "why": "For \"I\" in the past the ending is -é. Llamó is \"he or she called\", llamo is \"I call\"."
+        },
+        {
+          "text": "La semana pasada Leo __ a diez amigos a cenar.",
+          "translation": "Leo invited ten friends to dinner last week.",
+          "options": ["invito", "invitó", "invité"],
+          "answer": 1,
+          "why": "Leo is \"he\", so the ending is -ó. The mark makes the difference from invito, \"I invite\"."
+        },
+        {
+          "text": "Ana y Javi __ su boda el sábado pasado.",
+          "translation": "Ana and Javi celebrated their wedding last Saturday.",
+          "options": ["celebró", "celebramos", "celebraron"],
+          "answer": 2,
+          "why": "Two people, \"they\": the ending is -aron."
+        }
+      ],
+      "build": [
+        { "en": "Last night we had dinner with Marta.", "tiles": ["Anoche", "cenamos", "con", "Marta."] },
+        { "en": "My neighbours bought a car last year.", "tiles": ["Mis", "vecinos", "compraron", "un coche", "el año", "pasado."] },
+        { "en": "I arrived late at the concert.", "tiles": ["Llegué", "tarde", "al", "concierto."] }
+      ],
+      "grow": [
+        { "text": "Cené con Leo.", "translation": "I had dinner with Leo.", "note": "One word says who and when: cené." },
+        { "text": "Anoche cené con Leo.", "translation": "I had dinner with Leo last night.", "note": "Anoche is \"last night\", in one word." },
+        { "text": "Anoche cené con Leo y hablamos mucho.", "translation": "I had dinner with Leo last night and we talked a lot.", "note": "Now it's two people: hablamos." },
+        {
+          "text": "Anoche cené con Leo, hablamos mucho y me invitó a un concierto.",
+          "translation": "I had dinner with Leo last night, we talked a lot and he invited me to a concert.",
+          "note": "Invitó: now it is only Leo again."
+        }
+      ],
+      "mistakes": [
+        { "en": "Ana called last night.", "wrong": "Anoche Ana llamo.", "right": "Anoche Ana llamó.", "why": "Without the mark, llamo is \"I call\". For \"she called\" the ó has to be loud." },
+        { "en": "I arrived at nine.", "wrong": "Llegé a las nueve.", "right": "Llegué a las nueve.", "why": "Before e, a g alone sounds like the Spanish j. The u keeps the hard g of llegar." }
+      ],
+      "dialogue": {
+        "scene": "On Monday Tom meets Lucía on the way to work.",
+        "lines": [
+          { "who": "Tom", "text": "¡Hola, Lucía! Te llamé anoche.", "translation": "Hi, Lucía! I called you last night." },
+          { "who": "Lucía", "text": "Lo siento. Anoche cené con Javi.", "translation": "I'm sorry. I had dinner with Javi last night." },
+          { "who": "Tom", "text": "¿En casa?", "translation": "At home?" },
+          { "who": "Lucía", "text": "No, me invitó al restaurante más caro de la ciudad.", "translation": "No, he invited me to the most expensive restaurant in the city." },
+          { "who": "Tom", "text": "¡Qué bien! ¿Y qué celebrasteis?", "translation": "Great! And what were you celebrating?" },
+          { "who": "Lucía", "text": "Su trabajo nuevo. Pero Javi olvidó la tarjeta en casa…", "translation": "His new job. But Javi left his card at home…" },
+          { "who": "Tom", "text": "¿Y quién pagó?", "translation": "And who paid?" },
+          { "who": "Lucía", "text": "¡Pagué yo!", "translation": "I did!" }
+        ],
+        "check": { "q": "Who paid for the dinner?", "options": ["Javi", "Lucía", "Tom"], "answer": 1, "why": "Pagué yo is \"I paid\", with yo at the end to stress it. It is pagué with a u, to keep the hard g." }
+      },
+      "test": [
+        {
+          "q": "Complete the sentence: El sábado pasado nosotros ___ la cocina.",
+          "options": ["limpiaron", "limpiamos", "limpiasteis", "limpié"],
+          "answer": 1,
+          "why": "Nosotros has -amos. It looks like the present, but el sábado pasado makes it the past."
+        },
+        {
+          "q": "Someone asks: ¿Con quién cenaste anoche? Which answer fits?",
+          "options": ["Cenaste con Eva.", "Ceno con Eva.", "Cené con Eva."],
+          "answer": 2,
+          "why": "The question uses the form for tú, -aste. You answer with the form for \"I\", -é."
+        }
+      ],
+      "culture": "Dinner in Spain is late. Many families have it around nine or even later, and a lot of restaurants don't open their kitchen in the evening before eight. If you are hungry earlier, a bar with tapas helps you through the evening."
+    },
+    {
+      "slug": "yesterday-er-ir",
+      "title": "What did you do? -er and -ir verbs",
+      "goal": "Tell where you were born, what you studied and what you decided.",
+      "description": "Say where you were born and what you ate, read and decided in Spanish. The simple past of -er and -ir verbs shares one set of endings: comí, viví.",
+      "intro": "Good news: -er and -ir verbs have the same endings in the simple past. So one new set is enough for comer, vivir and nearly all the others. With it you can tell the short version of your life.",
+      "sentence": {
+        "text": "Nací en Lima y viví allí hasta 2010.",
+        "translation": "I was born in Lima and lived there until 2010.",
+        "parts": [
+          { "t": "Nací", "means": "I was born", "note": "From nacer. In Spanish it is a normal verb: something you did.", "grammar": true },
+          { "t": "en", "means": "in" },
+          { "t": "Lima", "means": "Lima" },
+          { "t": "y", "means": "and" },
+          { "t": "viví", "means": "I lived", "note": "From vivir. The loud -í shows \"I\" and the past.", "grammar": true },
+          { "t": "allí", "means": "there" },
+          { "t": "hasta", "means": "until", "note": "The time has an end, so it is over." },
+          { "t": "2010.", "means": "2010", "note": "dos mil diez" }
+        ]
+      },
+      "words": ["nacer", "decidir", "compartir", "la-universidad", "prometer", "la-carrera", "el-siglo", "de-repente"],
+      "grammar": {
+        "title": "-í, -iste, -ió, -imos, -isteis, -ieron",
+        "body": [
+          "Take off -er or -ir and add the endings in the table. The marks are on \"I\" and on \"he, she\": comí, comió. With -ir verbs, \"we\" looks like the present again: vivimos.",
+          "Ver has the same endings but no marks: vi, viste, vio. Vi and vio have only one syllable, so they don't need one.",
+          "Between two vowels the i becomes a y: leer, leyó, leyeron; oír, oyó, oyeron.",
+          "Verbs in -ir that change their vowel in the present change it here too, but only for él and ellos: pedir, pidió, pidieron; dormir, durmió, durmieron; morir, murió. All other persons are regular: pedí, dormiste."
+        ],
+        "pattern": "-í, -iste, -ió, -imos, -isteis, -ieron",
+        "table": {
+          "head": ["Who", "comer", "vivir", "pedir"],
+          "rows": [
+            ["yo", "comí", "viví", "pedí"],
+            ["tú", "comiste", "viviste", "pediste"],
+            ["él, ella, usted", "comió", "vivió", "pidió"],
+            ["nosotros", "comimos", "vivimos", "pedimos"],
+            ["vosotros", "comisteis", "vivisteis", "pedisteis"],
+            ["ellos, ustedes", "comieron", "vivieron", "pidieron"]
+          ]
+        },
+        "examples": [
+          { "text": "Ayer vi a tu hermano en el metro.", "translation": "I saw your brother on the metro yesterday." },
+          { "text": "Nora terminó la carrera y decidió viajar.", "translation": "Nora finished her degree and decided to travel." },
+          { "text": "Cervantes nació en el siglo XVI.", "translation": "Cervantes was born in the 16th century." }
+        ],
+        "tip": "Compare the two sets: habl-é, habl-ó and com-í, com-ió. Whatever the verb, \"I\" and \"he, she\" are loud at the very end.",
+        "check": { "q": "Which word fits? Ayer Marta ___ en casa.", "options": ["comió", "comé", "comí"], "answer": 0, "why": "Marta is \"she\", so the ending is -ió. Comí is \"I ate\"." }
+      },
+      "fill": [
+        { "text": "Mi abuelo __ en 1935.", "translation": "My grandfather was born in 1935.", "options": ["nací", "nació", "naciste"], "answer": 1, "why": "Your grandfather is \"he\", so it is nació, with a loud -ó." },
+        {
+          "text": "Anoche los niños __ diez horas.",
+          "translation": "The children slept for ten hours last night.",
+          "options": ["dormieron", "durmió", "durmieron"],
+          "answer": 2,
+          "why": "Dormir changes its o to u for él and ellos: durmió, durmieron."
+        },
+        {
+          "text": "El año pasado Ana y yo __ una habitación.",
+          "translation": "Ana and I shared a room last year.",
+          "options": ["compartimos", "compartieron", "compartisteis"],
+          "answer": 0,
+          "why": "Ana y yo is \"we\": -imos."
+        }
+      ],
+      "build": [
+        { "en": "What year were you born in? (to a friend)", "tiles": ["¿En", "qué", "año", "naciste?"] },
+        {
+          "en": "Suddenly my father opened the door.",
+          "tiles": ["De repente", "mi padre", "abrió", "la", "puerta."],
+          "also": [["De repente", "abrió", "mi padre", "la", "puerta."]]
+        },
+        { "en": "Nora decided to study in Granada.", "tiles": ["Nora", "decidió", "estudiar", "en", "Granada."] }
+      ],
+      "grow": [
+        { "text": "Escribí una carta.", "translation": "I wrote a letter.", "note": "-ir verb, form for \"I\": -í." },
+        { "text": "Ayer escribí una carta.", "translation": "I wrote a letter yesterday.", "note": "Ayer closes the time." },
+        { "text": "Ayer le escribí una carta a mi abuela.", "translation": "Yesterday I wrote my grandmother a letter.", "note": "Le stands before the verb and says \"to her\". A mi abuela says who she is." },
+        {
+          "text": "Ayer le escribí una carta a mi abuela y le prometí ir a verla pronto.",
+          "translation": "Yesterday I wrote my grandmother a letter and promised to go and see her soon.",
+          "note": "Prometer comes before a basic form without any small word."
+        }
+      ],
+      "mistakes": [
+        { "en": "I was born in London.", "wrong": "Fui nacido en Londres.", "right": "Nací en Londres.", "why": "English says \"was born\" in two words. Spanish has one simple verb, nacer." },
+        { "en": "Ana read the letter.", "wrong": "Ana leió la carta.", "right": "Ana leyó la carta.", "why": "Between two vowels the i turns into y: leyó. The same happens in oyó." }
+      ],
+      "dialogue": {
+        "scene": "Eva asks her grandmother Rosa about the old days.",
+        "lines": [
+          { "who": "Eva", "text": "Abuela, ¿dónde conociste al abuelo?", "translation": "Grandma, where did you meet Grandpa?" },
+          { "who": "Rosa", "text": "En la universidad. Un día compartimos mesa en la biblioteca.", "translation": "At university. One day we shared a table in the library." },
+          { "who": "Eva", "text": "¿Y qué pasó?", "translation": "And what happened?" },
+          { "who": "Rosa", "text": "Me escribió cartas durante dos años. ¡Cien cartas!", "translation": "He wrote me letters for two years. A hundred letters!" },
+          { "who": "Eva", "text": "¡Cien! ¿Y las leíste todas?", "translation": "A hundred! And did you read them all?" },
+          { "who": "Rosa", "text": "Todas. Y yo decidí escribir una.", "translation": "All of them. And I decided to write one." },
+          { "who": "Eva", "text": "¿Solo una?", "translation": "Only one?" },
+          { "who": "Rosa", "text": "Sí. ¡Con mi número de teléfono!", "translation": "Yes. With my phone number!" }
+        ],
+        "check": { "q": "How many letters did Rosa write?", "options": ["A hundred", "None", "One"], "answer": 2, "why": "Yo decidí escribir una. The hundred letters came from him: me escribió." }
+      },
+      "test": [
+        { "q": "Complete the sentence: Ayer Ana ___ a su prima en el cine. (saw)", "options": ["vió", "vi", "vio", "ve"], "answer": 2, "why": "Vio has only one syllable, so it needs no mark. Vi is \"I saw\"." },
+        {
+          "q": "Someone asks: ¿Dónde nacieron tus padres? Which answer fits?",
+          "options": ["Nacieron en Quito.", "Nacimos en Quito.", "Nació en Quito."],
+          "answer": 0,
+          "why": "Your parents are \"they\", so the ending -ieron stays the same in your answer."
+        }
+      ],
+      "culture": "The University of Salamanca, founded in 1218, is the oldest university in Spain that is still open. In Lima, the University of San Marcos goes back to 1551. Careful with la carrera: it is a degree or a career, but also a race that you run."
+    },
+    {
+      "slug": "went-and-was",
+      "title": "I went, it was: fui, fue",
+      "goal": "Say where you went and what it was like.",
+      "description": "In Spanish, fui means both \"I went\" and \"I was\". Learn the six forms, see how the sentence tells you which one it is, and talk about your weekend.",
+      "intro": "\"How was your weekend?\" For the answer you need two very common verbs: ir, \"to go\", and ser, \"to be\". In the simple past they share all their forms. That means half the work for you, and it causes hardly any confusion.",
+      "sentence": {
+        "text": "El sábado fui a una boda y fue muy divertida.",
+        "translation": "On Saturday I went to a wedding and it was great fun.",
+        "parts": [
+          { "t": "El", "means": "on (the)" },
+          { "t": "sábado", "means": "Saturday" },
+          { "t": "fui", "means": "I went", "note": "From ir. The a after it is the clue.", "grammar": true },
+          { "t": "a", "means": "to" },
+          { "t": "una", "means": "a" },
+          { "t": "boda", "means": "wedding" },
+          { "t": "y", "means": "and" },
+          { "t": "fue", "means": "it was", "note": "From ser. A description follows: muy divertida.", "grammar": true },
+          { "t": "muy", "means": "very" },
+          { "t": "divertida.", "means": "fun, entertaining", "note": "It has -a because la boda is feminine." }
+        ]
+      },
+      "words": ["la-boda", "divertido", "el-partido", "horrible", "genial", "las-vacaciones", "el-paseo", "la-excursion"],
+      "grammar": {
+        "title": "One set of forms for ir and ser",
+        "body": [
+          "Fui is \"I went\" and also \"I was\". The forms are fui, fuiste, fue, fuimos, fuisteis, fueron, and none of them has a mark.",
+          "Look at what comes next. If it is a place with a, or how you travelled, it is ir: Fui a la playa. Fuimos en tren. If it is a description or a noun, it is ser: La boda fue genial. Ana fue mi profesora.",
+          "Use fue to give your opinion of a whole event that is over: a party, a trip, a film. ¿Qué tal fue el concierto? is \"How was the concert?\" It has to agree: Las vacaciones fueron geniales.",
+          "Two useful phrases with ir: ir de paseo, \"to go for a walk\", and ir de excursión, \"to go on a day trip\"."
+        ],
+        "pattern": "fui, fuiste, fue + a + place (went) / + description (was)",
+        "table": {
+          "head": ["Who", "Form", "ir: went", "ser: was, were"],
+          "rows": [
+            ["yo", "fui", "Fui a casa.", "Fui el primero."],
+            ["tú", "fuiste", "¿Fuiste al cine?", "Fuiste muy simpático."],
+            ["él, ella, usted", "fue", "Ana fue a Perú.", "La boda fue genial."],
+            ["nosotros", "fuimos", "Fuimos en tren.", "Fuimos los primeros."],
+            ["vosotros", "fuisteis", "¿Fuisteis a pie?", "Fuisteis muy rápidos."],
+            ["ellos, ustedes", "fueron", "Fueron al museo.", "Los precios fueron un problema."]
+          ]
+        },
+        "examples": [
+          { "text": "El domingo fuimos de excursión a la montaña.", "translation": "On Sunday we went on a day trip to the mountains." },
+          { "text": "¿Qué tal fue el partido?", "translation": "How was the match?" },
+          { "text": "Las vacaciones fueron horribles.", "translation": "The holidays were awful." }
+        ],
+        "tip": "Fui a, \"I went to\": if an a follows, somebody is moving.",
+        "check": { "q": "What does fue mean in La película fue horrible?", "options": ["it went", "it was", "I was"], "answer": 1, "why": "A description follows, horrible, so fue comes from ser." }
+      },
+      "fill": [
+        { "text": "Ayer Leo y yo __ de paseo por el parque.", "translation": "Leo and I went for a walk in the park yesterday.", "options": ["fueron", "fui", "fuimos"], "answer": 2, "why": "Leo y yo is \"we\": fuimos." },
+        { "text": "El concierto de anoche __ genial.", "translation": "Last night's concert was great.", "options": ["fue", "fui", "fuiste"], "answer": 0, "why": "One concert, \"it\": fue. Fui is only for \"I\"." },
+        {
+          "text": "¿__ a la boda de Marta, chicos?",
+          "translation": "Did you go to Marta's wedding? (to several friends)",
+          "options": ["Fuiste", "Fuisteis", "Fuimos"],
+          "answer": 1,
+          "why": "You ask several friends, so it is fuisteis. In Latin America it would be fueron."
+        }
+      ],
+      "build": [
+        { "en": "The match was long and boring.", "tiles": ["El", "partido", "fue", "largo", "y", "aburrido."] },
+        { "en": "On Sunday we went for a walk with the dog.", "tiles": ["El domingo", "fuimos", "de paseo", "con", "el", "perro."] },
+        { "en": "Did you go on foot or by bus? (to friends)", "tiles": ["¿Fuisteis", "a pie", "o", "en", "autobús?"] }
+      ],
+      "grow": [
+        { "text": "Fui al cine.", "translation": "I went to the cinema.", "note": "Al shows a direction, so fui is \"I went\"." },
+        { "text": "Ayer fui al cine con Nora.", "translation": "I went to the cinema with Nora yesterday.", "note": "When at the beginning, who with at the end." },
+        {
+          "text": "Ayer fui al cine con Nora. La película fue horrible.",
+          "translation": "I went to the cinema with Nora yesterday. The film was awful.",
+          "note": "Fue belongs to the same set as fui, but here it means \"was\"."
+        },
+        {
+          "text": "Ayer fui al cine con Nora. La película fue horrible, pero la noche fue muy divertida.",
+          "translation": "I went to the cinema with Nora yesterday. The film was awful, but the evening was great fun.",
+          "note": "Divertida agrees with la noche."
+        }
+      ],
+      "mistakes": [
+        { "en": "Ana went home.", "wrong": "Ana fui a casa.", "right": "Ana fue a casa.", "why": "Fui and fue are easy to mix up. Fui has the i of \"I\", fue is for he, she and it." },
+        { "en": "We went to the beach.", "wrong": "Fuimos en la playa.", "right": "Fuimos a la playa.", "why": "After \"to go\" Spanish needs a for the place you go to. En is for being there." }
+      ],
+      "dialogue": {
+        "scene": "Monday morning. Marcos and Irene are waiting for the coffee machine.",
+        "lines": [
+          { "who": "Marcos", "text": "¿Qué tal el fin de semana?", "translation": "How was your weekend?" },
+          { "who": "Irene", "text": "Genial. Fuimos de excursión a la montaña. ¿Y tú?", "translation": "Great. We went on a day trip to the mountains. And you?" },
+          { "who": "Marcos", "text": "Yo fui a una boda.", "translation": "I went to a wedding." },
+          { "who": "Irene", "text": "¡Qué bien! ¿Fue divertida?", "translation": "Nice! Was it fun?" },
+          { "who": "Marcos", "text": "La cena fue muy buena, pero la música fue horrible.", "translation": "The dinner was very good, but the music was awful." },
+          { "who": "Irene", "text": "¿Por qué? ¿Quién cantó?", "translation": "Why? Who sang?" },
+          { "who": "Marcos", "text": "Yo.", "translation": "I did." }
+        ],
+        "check": { "q": "Who sang at the wedding?", "options": ["Marcos", "Irene", "A famous singer"], "answer": 0, "why": "Irene asks ¿Quién cantó? and Marcos answers yo. At least he is honest about it." }
+      },
+      "test": [
+        {
+          "q": "In which sentence does fue mean \"went\"?",
+          "options": ["La excursión fue genial.", "El partido fue muy aburrido.", "El profesor fue a la reunión."],
+          "answer": 2,
+          "why": "A la reunión is a direction, so fue comes from ir. In the others a description follows."
+        },
+        {
+          "q": "Complete the sentence: Las vacaciones ___ muy divertidas.",
+          "options": ["fue", "fueron", "fuimos", "fui"],
+          "answer": 1,
+          "why": "Las vacaciones is plural in Spanish, even for one holiday, so you need fueron."
+        }
+      ],
+      "culture": "At weddings in Spain, guests often throw rice when the couple comes out, and somebody shouts ¡Vivan los novios!, \"Long live the bride and groom!\" The meal can last for hours, and the dancing often goes on late into the night."
+    },
+    {
+      "slug": "had-did-came",
+      "title": "Had, did, came: tuve, hice, vine",
+      "goal": "Explain what you had to do, what went wrong and why you came late.",
+      "description": "The most common irregular verbs in the Spanish simple past: tuve, hice, vine, dije, estuve, pude, puse. One set of endings, no accents, real examples.",
+      "intro": "Why were you late? What did you do? What did they say? For good excuses you need the verbs \"to have\", \"to do\", \"to come\" and \"to say\". They have a new stem in the simple past, but they all share the same endings.",
+      "sentence": {
+        "text": "Tuve un problema con el coche y vine en metro.",
+        "translation": "I had a problem with the car and came by metro.",
+        "parts": [
+          { "t": "Tuve", "means": "I had", "note": "From tener. The stem is tuv-, and the -e has no mark.", "grammar": true },
+          { "t": "un", "means": "a" },
+          { "t": "problema", "means": "problem", "note": "It ends in -a, but it is masculine: el problema." },
+          { "t": "con", "means": "with" },
+          { "t": "el", "means": "the" },
+          { "t": "coche", "means": "car" },
+          { "t": "y", "means": "and" },
+          { "t": "vine", "means": "I came", "note": "From venir. The stem is vin-.", "grammar": true },
+          { "t": "en", "means": "by" },
+          { "t": "metro.", "means": "metro, underground" }
+        ]
+      },
+      "words": ["venir", "el-problema", "preparar", "la-tormenta", "el-retraso", "la-tarta", "la-verdad", "el-atasco"],
+      "grammar": {
+        "title": "A new stem, and endings without marks",
+        "body": [
+          "These verbs change their stem: tener, tuv-; estar, estuv-; poder, pud-; poner, pus-; hacer, hic-; venir, vin-; querer, quis-; decir, dij-; traer, traj-. Learn the form for \"I\" and you have the rest.",
+          "The endings are -e, -iste, -o, -imos, -isteis, -ieron. None has a mark. For \"I\" and \"he, she\" the stem is loud and not the ending: TU-ve, TU-vo. Compare ha-BLÉ, ha-BLÓ.",
+          "Two details. Hacer has a z in hizo, to keep the sound. After j the last ending is -eron: dijeron, trajeron.",
+          "Dar goes like ver: di, diste, dio, dimos, disteis, dieron. And hay becomes hubo when something happened: Hubo una tormenta, \"There was a storm\"."
+        ],
+        "pattern": "new stem + -e, -iste, -o, -imos, -isteis, -ieron",
+        "table": {
+          "head": ["Who", "tener", "hacer", "decir"],
+          "rows": [
+            ["yo", "tuve", "hice", "dije"],
+            ["tú", "tuviste", "hiciste", "dijiste"],
+            ["él, ella, usted", "tuvo", "hizo", "dijo"],
+            ["nosotros", "tuvimos", "hicimos", "dijimos"],
+            ["vosotros", "tuvisteis", "hicisteis", "dijisteis"],
+            ["ellos, ustedes", "tuvieron", "hicieron", "dijeron"]
+          ]
+        },
+        "examples": [
+          { "text": "Ayer estuve en casa todo el día.", "translation": "I was at home all day yesterday." },
+          { "text": "Leo preparó la cena y Ana hizo una tarta.", "translation": "Leo made dinner and Ana made a cake." },
+          { "text": "El tren llegó con una hora de retraso.", "translation": "The train arrived an hour late." }
+        ],
+        "tip": "Many of the new stems have a u or an i: tuve, pude, puse, estuve; hice, vine, quise, dije. Learn them in these two groups.",
+        "check": {
+          "q": "How do you say \"Ana did the shopping yesterday\"?",
+          "options": ["Ayer Ana hació la compra.", "Ayer Ana hizo la compra.", "Ayer Ana hice la compra."],
+          "answer": 1,
+          "why": "Hacer has the stem hic-, written hiz- before o: hizo. Hice is \"I did\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "Ayer Leo y yo __ que esperar una hora en un atasco.",
+          "translation": "Leo and I had to wait for an hour in a traffic jam yesterday.",
+          "options": ["tuvimos", "tenimos", "tuvieron"],
+          "answer": 0,
+          "why": "Leo y yo is \"we\", and tener has the stem tuv-: tuvimos."
+        },
+        {
+          "text": "Ayer mis abuelos no __ a la fiesta.",
+          "translation": "My grandparents didn't come to the party yesterday.",
+          "options": ["venieron", "vino", "vinieron"],
+          "answer": 2,
+          "why": "Venir has the stem vin-, and for \"they\" the ending is -ieron."
+        },
+        {
+          "text": "Anoche Pablo me __ la verdad.",
+          "translation": "Pablo told me the truth last night.",
+          "options": ["dició", "dijo", "dije"],
+          "answer": 1,
+          "why": "Decir has the stem dij-. Pablo is \"he\": dijo, without a mark."
+        }
+      ],
+      "build": [
+        { "en": "What did you do last Saturday? (to a friend)", "tiles": ["¿Qué", "hiciste", "el", "sábado", "pasado?"] },
+        { "en": "Nora brought a chocolate cake.", "tiles": ["Nora", "trajo", "una", "tarta", "de", "chocolate."] },
+        { "en": "There was a storm last night.", "tiles": ["Anoche", "hubo", "una", "tormenta."] }
+      ],
+      "grow": [
+        { "text": "Tuve que esperar.", "translation": "I had to wait.", "note": "Tener que in the past: only tener changes." },
+        { "text": "Ayer tuve que esperar una hora.", "translation": "I had to wait for an hour yesterday.", "note": "When, and how long." },
+        { "text": "Ayer tuve que esperar una hora en la estación.", "translation": "I had to wait for an hour at the station yesterday.", "note": "Where comes next." },
+        {
+          "text": "Ayer tuve que esperar una hora en la estación, porque el tren vino con retraso.",
+          "translation": "I had to wait for an hour at the station yesterday, because the train came late.",
+          "note": "Con retraso is word for word \"with delay\"."
+        }
+      ],
+      "mistakes": [
+        { "en": "I had a problem.", "wrong": "Tení un problema.", "right": "Tuve un problema.", "why": "Tener isn't regular here. The stem is tuv-, and the ending is a quiet -e." },
+        { "en": "They said no.", "wrong": "Dijieron que no.", "right": "Dijeron que no.", "why": "After the j the i falls out: dijeron, trajeron." }
+      ],
+      "dialogue": {
+        "scene": "The day after her party, Ana meets Diego. He came two hours late.",
+        "lines": [
+          { "who": "Ana", "text": "¡Diego! Anoche llegaste dos horas tarde. ¿Qué te pasó?", "translation": "Diego! You arrived two hours late last night. What happened to you?" },
+          { "who": "Diego", "text": "Perdona. Hubo un atasco horrible.", "translation": "Sorry. There was an awful traffic jam." },
+          { "who": "Ana", "text": "¿No viniste en metro?", "translation": "Didn't you come by metro?" },
+          { "who": "Diego", "text": "Eh… sí, es verdad. El metro tuvo un problema.", "translation": "Er… yes, that's true. The metro had a problem." },
+          { "who": "Ana", "text": "¿Un atasco en el metro?", "translation": "A traffic jam in the metro?" },
+          { "who": "Diego", "text": "Vale, la verdad: estuve en casa y vi el partido.", "translation": "OK, the truth: I was at home and watched the match." },
+          { "who": "Ana", "text": "¿Y la tarta? ¿Por qué no la trajiste?", "translation": "And the cake? Why didn't you bring it?" },
+          { "who": "Diego", "text": "Hice una, pero el partido fue muy largo…", "translation": "I made one, but the match was very long…" }
+        ],
+        "check": {
+          "q": "What probably happened to the cake?",
+          "options": ["Ana's guests ate it", "Diego ate it", "He left it in the metro"],
+          "answer": 1,
+          "why": "He made one, but the match was very long, and he came without a cake. You can guess the rest."
+        }
+      },
+      "test": [
+        {
+          "q": "Complete the sentence: Ayer Eva ___ las llaves en la mesa. (put)",
+          "options": ["ponió", "puso", "puse", "pusieron"],
+          "answer": 1,
+          "why": "Poner has the stem pus-, and Eva is \"she\": puso. Puse is \"I put\"."
+        },
+        {
+          "q": "Someone says: No pude dormir. What was the problem?",
+          "options": ["They couldn't sleep", "They didn't want to sleep", "They slept too much"],
+          "answer": 0,
+          "why": "Pude is from poder: \"I could\" or \"I was able to\". \"I didn't want to\" would be no quise."
+        }
+      ],
+      "culture": "Words for traffic jams and cakes change from country to country. Un atasco is Spain; in Colombia people say un trancón and in Chile un taco. A birthday cake is una tarta in Spain, un pastel in Mexico and una torta in much of South America."
+    },
+    {
+      "slug": "today-or-yesterday",
+      "title": "Have done or did?",
+      "goal": "Choose the right past tense for today and for yesterday.",
+      "description": "He comido or comí? Learn when Spanish uses \"I have done\" and when it uses \"I did\", which time words help you, and what changes in Latin America.",
+      "intro": "You now have two past tenses: he comido and comí. Which one do you need? In Spain, one question decides most cases: is the time you are talking about over, or is it still running?",
+      "sentence": {
+        "text": "Esta semana he suspendido un examen, pero la semana pasada aprobé dos.",
+        "translation": "I've failed an exam this week, but last week I passed two.",
+        "parts": [
+          { "t": "Esta", "means": "this" },
+          { "t": "semana", "means": "week", "note": "This week is still running." },
+          { "t": "he", "means": "I have", "grammar": true },
+          { "t": "suspendido", "means": "failed", "note": "He + -ido, for a time that isn't over.", "grammar": true },
+          { "t": "un", "means": "a, one" },
+          { "t": "examen,", "means": "exam" },
+          { "t": "pero", "means": "but" },
+          { "t": "la", "means": "the" },
+          { "t": "semana", "means": "week" },
+          { "t": "pasada", "means": "last", "note": "Last week is over." },
+          { "t": "aprobé", "means": "I passed", "note": "One word, for a time that is over.", "grammar": true },
+          { "t": "dos.", "means": "two" }
+        ]
+      },
+      "words": ["ultimamente", "anteayer", "aprobar", "suspender", "ultimo", "la-nota", "la-manyana", "la-tarde"],
+      "grammar": {
+        "title": "Is the time over?",
+        "body": [
+          "Time still running: he hecho. Hoy, esta semana, este año and últimamente, \"lately\", reach up to now. The same goes for your life so far: ya, todavía no, alguna vez, nunca.",
+          "Time over: hice. Ayer, anteayer, el lunes, la semana pasada and en 2020 are closed boxes. So is hace + time, which means \"ago\" here: Hace dos días vi a Leo, \"I saw Leo two days ago\".",
+          "English doesn't help with \"this morning\". In Spain it is part of today, even in the evening: Esta mañana he desayunado a las siete. English says \"I had breakfast\".",
+          "In most of Latin America, people use the simple past for today as well: Hoy desayuné a las siete. In parts of Spain, such as Galicia and the Canary Islands, you hear that too. This course follows the use of most of Spain, and everybody will understand you."
+        ],
+        "pattern": "time still running: he hecho / time over: hice",
+        "table": {
+          "head": ["Still running: he hecho", "Over: hice"],
+          "rows": [
+            ["hoy", "ayer, anteayer"],
+            ["esta mañana, esta tarde", "ayer por la mañana, ayer por la tarde"],
+            ["esta semana, este mes", "la semana pasada, el mes pasado"],
+            ["este año", "el año pasado, en 2020"],
+            ["últimamente", "hace dos días, hace un año"],
+            ["Hoy he comido con Ana.", "Ayer comí con Ana."]
+          ]
+        },
+        "examples": [
+          { "text": "Últimamente he trabajado mucho.", "translation": "I've worked a lot lately." },
+          { "text": "Anteayer tuvimos el último examen.", "translation": "We had the last exam the day before yesterday." },
+          { "text": "Esta tarde he estudiado dos horas.", "translation": "I've studied for two hours this afternoon." }
+        ],
+        "tip": "Este and esta keep the box open: esta semana, este año. Pasado and pasada close it: la semana pasada, el año pasado.",
+        "check": { "q": "You are talking about last Monday. El lunes pasado ___ a Leo.", "options": ["he visto", "vi", "veo"], "answer": 1, "why": "Last Monday is over, so you need the simple past: vi." }
+      },
+      "fill": [
+        {
+          "text": "Anteayer __ un examen muy difícil.",
+          "translation": "I had a very difficult exam the day before yesterday.",
+          "options": ["tuve", "he tenido", "tengo"],
+          "answer": 0,
+          "why": "Anteayer is a closed box, so it is the simple past."
+        },
+        {
+          "text": "Marta __ la universidad en 2019.",
+          "translation": "Marta finished university in 2019.",
+          "options": ["ha terminado", "terminé", "terminó"],
+          "answer": 2,
+          "why": "2019 is long over: terminó, with a loud -ó."
+        },
+        {
+          "text": "Últimamente no __ bien.",
+          "translation": "I haven't slept well lately. (as people say it in Spain)",
+          "options": ["dormido", "he dormido", "durmió"],
+          "answer": 1,
+          "why": "Lately reaches up to now, so Spain says he dormido. Durmió is \"he or she slept\"."
+        }
+      ],
+      "build": [
+        { "en": "I've passed all my exams this year.", "tiles": ["Este año", "he", "aprobado", "todos", "los", "exámenes."] },
+        {
+          "en": "The day before yesterday Leo failed an exam.",
+          "tiles": ["Anteayer", "Leo", "suspendió", "un", "examen."],
+          "also": [["Anteayer", "suspendió", "Leo", "un", "examen."]]
+        },
+        { "en": "Yesterday afternoon we went to the park.", "tiles": ["Ayer", "por", "la tarde", "fuimos", "al", "parque."] }
+      ],
+      "grow": [
+        { "text": "He visto a Rosa.", "translation": "I've seen Rosa.", "note": "No time yet. It is simply news." },
+        { "text": "Hoy he visto a Rosa.", "translation": "I've seen Rosa today.", "note": "Today is still running: he visto." },
+        { "text": "Hoy he visto a Rosa, y ayer vi a su hermano.", "translation": "I've seen Rosa today, and yesterday I saw her brother.", "note": "Yesterday is over: vi." },
+        {
+          "text": "Hoy he visto a Rosa, ayer vi a su hermano y anteayer cené con sus padres.",
+          "translation": "I've seen Rosa today, yesterday I saw her brother and the day before yesterday I had dinner with her parents.",
+          "note": "One more closed box: anteayer cené."
+        }
+      ],
+      "mistakes": [
+        { "en": "I saw Leo two days ago.", "wrong": "Vi a Leo dos días hace.", "right": "Vi a Leo hace dos días.", "why": "\"Ago\" comes after the time in English. In Spanish hace comes before it." },
+        { "en": "I spoke to Ana yesterday.", "wrong": "Ayer he hablé con Ana.", "right": "Ayer hablé con Ana.", "why": "Don't mix the two tenses. The simple past is one word and never takes he." }
+      ],
+      "dialogue": {
+        "scene": "Nora comes home from school. Her father is in the kitchen.",
+        "lines": [
+          { "who": "Father", "text": "¿Qué tal las notas, Nora?", "translation": "How are your marks, Nora?" },
+          { "who": "Nora", "text": "Muy bien. Esta semana he aprobado inglés.", "translation": "Very good. I've passed English this week." },
+          { "who": "Father", "text": "¿Y el examen de matemáticas? Fue anteayer, ¿no?", "translation": "And the maths exam? It was the day before yesterday, wasn't it?" },
+          { "who": "Nora", "text": "Sí, pero todavía no han dado las notas.", "translation": "Yes, but they haven't given us the marks yet." },
+          { "who": "Father", "text": "Esta mañana he hablado con tu profesora.", "translation": "I spoke to your teacher this morning." },
+          { "who": "Nora", "text": "Ah… ¿Y qué ha dicho?", "translation": "Oh… And what did she say?" },
+          { "who": "Father", "text": "\"¿Nora? Anteayer Nora no vino a clase\".", "translation": "\"Nora? Nora didn't come to class the day before yesterday.\"" }
+        ],
+        "check": {
+          "q": "What is the truth about the maths exam?",
+          "options": ["Nora passed it", "Nora failed it", "Nora didn't do it"],
+          "answer": 2,
+          "why": "The teacher says Nora no vino: she didn't come. That is why there is no mark."
+        }
+      },
+      "story": {
+        "title": "The third time",
+        "lines": [
+          { "text": "Este año he hecho el examen de conducir tres veces.", "translation": "I've taken my driving test three times this year." },
+          { "text": "La primera vez fue en febrero.", "translation": "The first time was in February." },
+          { "text": "Hubo un atasco, llegué tarde y suspendí.", "translation": "There was a traffic jam, I arrived late and I failed." },
+          { "text": "La segunda vez fue en mayo.", "translation": "The second time was in May." },
+          { "text": "No vi un semáforo rojo y suspendí otra vez.", "translation": "I didn't see a red light and I failed again." },
+          { "text": "Últimamente he conducido todos los días con mi madre.", "translation": "Lately I've driven with my mother every day." },
+          { "text": "Esta mañana he vuelto a hacer el examen, ¡y he aprobado!", "translation": "This morning I took the test again, and I passed!" },
+          { "text": "Esta tarde he llevado a mi madre a la playa.", "translation": "This afternoon I drove my mother to the beach." },
+          { "text": "No ha dicho nada durante el viaje, pero ha cerrado los ojos tres veces.", "translation": "She didn't say anything during the trip, but she closed her eyes three times." }
+        ],
+        "check": { "q": "When did the writer pass the test?", "options": ["This morning", "In May", "In February"], "answer": 0, "why": "Esta mañana … he aprobado. In February and in May it was suspendí." }
+      },
+      "test": [
+        {
+          "q": "How do most people in Spain say \"I've eaten well today\"?",
+          "options": ["Hoy he comido bien.", "Hoy como bien.", "Hoy comí bien."],
+          "answer": 0,
+          "why": "Today isn't over, so Spain says he comido. Hoy comí bien is what you hear in much of Latin America."
+        },
+        {
+          "q": "Which word fits? ___ fuimos a la playa.",
+          "options": ["Últimamente", "Mañana", "Todavía", "Anteayer"],
+          "answer": 3,
+          "why": "Fuimos needs a time that is over. Anteayer, the day before yesterday, is the only one here."
+        }
+      ],
+      "culture": "Marks in Spain go from 0 to 10, and you need a 5 to pass. A 5 is an aprobado, a 7 a notable and a 9 a sobresaliente. In much of Latin America \"to fail\" is reprobar and not suspender."
+    }
+  ]
+}

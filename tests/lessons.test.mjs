@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 import { joinLetters } from "../src/lib/hangul.ts";
 import { fillExercise, mistakeExercise, soundRound } from "../src/lib/lessons/exercises.ts";
 import { added, wordGroups } from "../src/lib/lessons/parts.ts";
-import { chineseProblems, chineseTexts, japaneseProblems, japaneseTexts, lessonProblems, readLessons, readUnits, unitProblems } from "../scripts/lessons-lib.mjs";
+import { chineseProblems, chineseTexts, japaneseProblems, japaneseTexts, lessonProblems, readLessons, readUnits, spanishProblems, unitProblems } from "../scripts/lessons-lib.mjs";
 import { markPinyin, markTiles } from "../src/lib/chinese.ts";
 import { pinyinOf, plainText, romajiOf, rubyParts } from "../src/lib/ruby.ts";
 
@@ -25,7 +25,7 @@ const data = Object.fromEntries(
 const unitsOf = (lang) => readUnits(fileURLToPath(new URL(`../content/${lang}`, import.meta.url)));
 const UNITS = unitsOf("ko");
 const PINYIN = read("zh", "pinyin");
-const COURSES = { ko: "korean", ja: "japanese", zh: "chinese" };
+const COURSES = { ko: "korean", ja: "japanese", zh: "chinese", es: "spanish" };
 
 test("a full course has 100 lessons in 20 units, in the order the site imports them", () => {
   for (const [lang, file] of Object.entries(COURSES)) {
@@ -90,6 +90,28 @@ test("Chinese in lessons gets the pinyin of its words, and 不 and 一 follow th
   assert.match(chineseProblems("我 有 3 本 书。", words).join(), /numbers are written in characters/);
   assert.match(chineseProblems("{长|zhǎngdà} 得 高", words).join(), /must be/);
   for (const l of data.zh.lessons) for (const t of chineseTexts(l)) assert.ok(!/[{}|]/.test(plainText(markPinyin(t, PINYIN))) && !/[{}|\u4e00-\u9fff]/.test(pinyinOf(markPinyin(t, PINYIN))), `${l.slug}: ${t}`);
+});
+
+test("the ten lessons Spanish started with are still there, and so are their checkpoints", () => {
+  const slugs = data.es.lessons.map((l) => l.slug);
+  for (const s of ["say-hello", "introduce-yourself", "how-are-you", "things-and-articles", "order-in-a-cafe", "talk-about-family", "daily-verbs", "ask-for-directions", "tell-the-time", "say-what-you-like"]) assert.ok(slugs.includes(s), s);
+  const passed = (mode) => unitsOf("es").filter((u) => checkpointPassed(lessonResults([{ mode, total: 10, correct: 9 }]), { id: u.slug, oldCheckpoint: u.oldCheckpoint })).map((u) => u.slug);
+  assert.deepEqual(passed("checkpoint:1"), ["who-you-are"]);
+  assert.deepEqual(passed("checkpoint:2"), ["places-and-time"]);
+});
+
+test("Spanish sentences have both signs, and words to tap say how they sound", () => {
+  assert.deepEqual(spanishProblems("Hola, Ana. ¿Cómo estás? ¡Muy bien!"), []);
+  assert.match(spanishProblems("Cómo estás?").join(), /needs ¿ and \?/);
+  assert.match(spanishProblems("Estoy bien").join(), /full stop/);
+  for (let i = 0; i < 20; i++) for (const s of soundRound(["casa", "caza", "pero", "perro", "queso"])) {
+    const shown = s.options.map((o) => o.text);
+    assert.ok(!(shown.includes("casa") && shown.includes("caza")), "nobody in Latin America can tell them apart");
+    if (s.text === "queso") assert.equal(s.options[s.answer].after, "KEH-soh");
+  }
+  // A question mark or a capital letter doesn't make a word new.
+  assert.deepEqual(added("Hoy quiero un té.", "Quiero un té.").filter((w) => w.fresh).map((w) => w.word), ["Hoy"]);
+  assert.deepEqual(added("¿Quieres un té?", "Quieres un té.").filter((w) => w.fresh), []);
 });
 
 test("a word spelled in pinyin and a sound to tap are said in characters", () => {

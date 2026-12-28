@@ -1,0 +1,651 @@
+{
+  "slug": "wishes-and-feelings",
+  "title": "Wishes and feelings",
+  "goal": "Say what you want others to do, what you hope and what you feel.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "i-want-you-to",
+      "title": "I want you to help me",
+      "goal": "Say what you want other people to do.",
+      "description": "Say \"I want you to help me\" in Spanish: quiero que me ayudes. Meet the subjunctive through simple examples, with a full table, audio and practice.",
+      "intro": "\"I want to rest\" is easy: Quiero descansar. But what about \"I want you to rest\"? Now there are two people, and Spanish needs que and a special form of the verb. The good news: you have already used it in polite commands.",
+      "sentence": {
+        "text": "Quiero que me acompañes al médico.",
+        "translation": "I want you to come to the doctor's with me.",
+        "parts": [
+          { "t": "Quiero", "means": "I want" },
+          { "t": "que", "means": "that", "note": "It opens the second half, because now somebody else does something.", "grammar": true },
+          { "t": "me", "means": "me" },
+          { "t": "acompañes", "means": "you go with", "note": "The special form of acompañar: not -as but -es.", "grammar": true },
+          { "t": "al", "means": "to the", "note": "a + el → al." },
+          { "t": "médico.", "means": "doctor" }
+        ]
+      },
+      "words": ["acompanyar", "recoger", "el-jefe", "permitir", "la-ayuda", "el-favor", "prohibir", "el-empleo"],
+      "grammar": {
+        "title": "Quiero que + the special form",
+        "body": [
+          "English says \"I want you to come\". Spanish says \"I want that you come\", and the verb after que gets a special form. It swaps its vowel: verbs in -ar take e, verbs in -er and -ir take a. Hablas becomes hables, comes becomes comas.",
+          "You know this from polite commands: hable, coma, tenga. Again you start from the yo form: tengo, tenga; hago, haga; recojo, recoja.",
+          "Grammar books call it the subjunctive. The normal form says what is so. The special form comes when you want, hope or feel something about what somebody does. That is why it also follows prefiero que, permito que and prohíbo que.",
+          "It needs two different people. If you want to do something yourself, there is no que: Quiero descansar."
+        ],
+        "pattern": "quiero que + other person + special form",
+        "table": {
+          "head": ["Who", "hablar", "comer", "tener"],
+          "rows": [
+            ["yo", "hable", "coma", "tenga"],
+            ["tú", "hables", "comas", "tengas"],
+            ["él, ella, usted", "hable", "coma", "tenga"],
+            ["nosotros", "hablemos", "comamos", "tengamos"],
+            ["vosotros", "habléis", "comáis", "tengáis"],
+            ["ellos, ustedes", "hablen", "coman", "tengan"]
+          ]
+        },
+        "examples": [
+          { "text": "¿Quieres que te recoja a las ocho?", "translation": "Do you want me to pick you up at eight?" },
+          { "text": "Mi jefa quiere que hablemos con un cliente.", "translation": "My boss wants us to talk to a customer." },
+          { "text": "Quiero que me hagas un favor.", "translation": "I want you to do me a favour." }
+        ],
+        "tip": "Two people, two halves: que in the middle and the swapped vowel behind it. One person: just the basic form.",
+        "check": {
+          "q": "You want to rest yourself. What do you say?",
+          "options": ["Quiero que descanses.", "Quiero descansar.", "Quiero que descansar."],
+          "answer": 1,
+          "why": "There is only one person, so there is no que and no special form. Quiero que descanses means \"I want you to rest\"."
+        }
+      },
+      "fill": [
+        {
+          "text": "Mis padres quieren que yo __ más.",
+          "translation": "My parents want me to study more.",
+          "options": ["estudio", "estudiar", "estudie"],
+          "answer": 2,
+          "why": "After quieren que comes the special form. Estudiar is an -ar verb, so it takes e: estudie."
+        },
+        { "text": "¿Quieres que te __ un favor?", "translation": "Do you want me to do you a favour?", "options": ["haga", "hago", "hacer"], "answer": 0, "why": "Start from hago and swap the vowel: haga." },
+        {
+          "text": "Ana quiere __ un empleo nuevo.",
+          "translation": "Ana wants to find a new job.",
+          "options": ["encuentre", "encontrar", "encuentra"],
+          "answer": 1,
+          "why": "Ana wants it, and Ana does it. That is one person, so you use the basic form without que."
+        }
+      ],
+      "build": [
+        { "en": "I want you to come to the office with me. (to a friend)", "tiles": ["Quiero", "que", "me", "acompañes", "a", "la oficina."] },
+        { "en": "Do you want me to pick you up at the station?", "tiles": ["¿Quieres", "que", "te", "recoja", "en", "la estación?"] },
+        { "en": "The boss doesn't allow us to eat here.", "tiles": ["El jefe", "no", "permite", "que", "comamos", "aquí."] }
+      ],
+      "grow": [
+        { "text": "Quiero descansar.", "translation": "I want to rest.", "note": "One person: no que." },
+        { "text": "Quiero que descanses.", "translation": "I want you to rest.", "note": "Two people: que and the special form." },
+        { "text": "Quiero que descanses y comas algo.", "translation": "I want you to rest and eat something.", "note": "One que is enough for both verbs. Comer takes a: comas." },
+        { "text": "Quiero que descanses, comas algo y no trabajes hoy.", "translation": "I want you to rest, eat something and not work today.", "note": "No goes before the verb, as always." }
+      ],
+      "mistakes": [
+        { "en": "I want you to help me.", "wrong": "Quiero tú ayudarme.", "right": "Quiero que me ayudes.", "why": "The English pattern \"want you to\" doesn't exist in Spanish. You need que and the special form." },
+        {
+          "en": "I want you to call me tomorrow.",
+          "wrong": "Quiero que me llamas mañana.",
+          "right": "Quiero que me llames mañana.",
+          "why": "After quiero que the vowel changes. Llamar is an -ar verb, so -as becomes -es."
+        }
+      ],
+      "dialogue": {
+        "scene": "Friday afternoon in an office. Pablo's boss comes to his desk.",
+        "lines": [
+          { "who": "Boss", "text": "Pablo, ¿me haces un favor?", "translation": "Pablo, can you do me a favour?" },
+          { "who": "Pablo", "text": "Claro. ¿Qué quieres que haga?", "translation": "Of course. What do you want me to do?" },
+          { "who": "Boss", "text": "Quiero que acompañes a una clienta a la estación.", "translation": "I want you to take a customer to the station." },
+          { "who": "Pablo", "text": "¿Ahora? Primero quiero terminar este trabajo.", "translation": "Now? First I want to finish this work." },
+          { "who": "Boss", "text": "El trabajo puede esperar. Y después, no quiero que vuelvas a la oficina.", "translation": "The work can wait. And afterwards, I don't want you to come back to the office." },
+          { "who": "Pablo", "text": "¿Cómo? ¿He hecho algo mal?", "translation": "What? Have I done something wrong?" },
+          { "who": "Boss", "text": "No, hombre. ¡Quiero que tengas la tarde libre!", "translation": "No, of course not. I want you to have the afternoon off!" }
+        ],
+        "check": {
+          "q": "Why shouldn't Pablo come back to the office?",
+          "options": ["He has done something wrong", "The office is closing", "He gets the rest of the day off"],
+          "answer": 2,
+          "why": "The boss says: Quiero que tengas la tarde libre. For a moment Pablo thinks he is losing his job."
+        }
+      },
+      "test": [
+        {
+          "q": "Mi jefe prohíbe que ___ en la oficina. (My boss forbids us to eat in the office.)",
+          "options": ["comamos", "comemos", "comer", "comeremos"],
+          "answer": 0,
+          "why": "After prohíbe que somebody else does something, so you need the special form of comer: comamos."
+        },
+        {
+          "q": "How do you say \"I want to talk to the boss\"?",
+          "options": ["Quiero que hablo con el jefe.", "Quiero hablar con el jefe.", "Quiero hable con el jefe."],
+          "answer": 1,
+          "why": "I want it and I do it. One person, so the basic form comes right behind quiero."
+        }
+      ],
+      "culture": "To ask for help, ¿Me haces un favor? is a friendly start, and Gracias por tu ayuda is a good end. In Spain, some people also say jefe to a man they don't know, such as a waiter. It is casual, a bit like \"boss\" or \"mate\" in English."
+    },
+    {
+      "slug": "i-hope",
+      "title": "I hope so: ojalá and espero que",
+      "goal": "Say what you hope for and wish other people well.",
+      "description": "Say what you hope in Spanish with ojalá and espero que. Learn sea, vaya, haya and esté, and wishes such as ¡Que te mejores! and ¡Buen viaje!",
+      "intro": "A friend is ill, somebody is going on a trip, or tomorrow is the big day. You want to wish them something. Spanish has a wonderful word for it, ojalá, and the special form from the last lesson comes right after it.",
+      "sentence": {
+        "text": "Espero que todo vaya bien. ¡Ojalá haya suerte!",
+        "translation": "I hope everything goes well. Let's hope for some luck!",
+        "parts": [
+          { "t": "Espero", "means": "I hope", "note": "Esperar is \"to wait\" and also \"to hope\"." },
+          { "t": "que", "means": "that", "grammar": true },
+          { "t": "todo", "means": "everything" },
+          { "t": "vaya", "means": "goes", "note": "The special form of ir.", "grammar": true },
+          { "t": "bien.", "means": "well" },
+          { "t": "¡Ojalá", "means": "I hope, hopefully", "note": "It never changes, and it needs no \"I\".", "grammar": true },
+          { "t": "haya", "means": "there is", "note": "The special form of hay.", "grammar": true },
+          { "t": "suerte!", "means": "luck" }
+        ]
+      },
+      "words": ["ojala", "el-resultado", "la-salud", "la-paz", "el-deseo", "buen-viaje", "que-te-mejores", "que-lo-pases-bien"],
+      "grammar": {
+        "title": "Ojalá and espero que, and six verbs to learn",
+        "body": [
+          "After espero que and ojalá comes the special form: Espero que vengas. ¡Ojalá haga sol! You can also say ojalá que. It means the same.",
+          "Six verbs don't start from yo. Ser has sea, ir has vaya, estar has esté, haber has haya, saber has sepa and dar has dé. You see three of them in the table.",
+          "A wish, un deseo, for somebody else often starts with que: ¡Que te mejores! \"Get well soon!\" ¡Que tengas suerte! \"Good luck!\" The word espero is only left out.",
+          "If you hope to do something yourself, use the basic form: Espero verte pronto, \"I hope to see you soon\"."
+        ],
+        "pattern": "ojalá / espero que / que + special form",
+        "table": {
+          "head": ["Who", "ser", "ir", "estar"],
+          "rows": [
+            ["yo", "sea", "vaya", "esté"],
+            ["tú", "seas", "vayas", "estés"],
+            ["él, ella, usted", "sea", "vaya", "esté"],
+            ["nosotros", "seamos", "vayamos", "estemos"],
+            ["vosotros", "seáis", "vayáis", "estéis"],
+            ["ellos, ustedes", "sean", "vayan", "estén"]
+          ]
+        },
+        "examples": [
+          { "text": "¡Ojalá sea un buen resultado!", "translation": "I hope it's a good result!" },
+          { "text": "Espero que tus padres estén bien.", "translation": "I hope your parents are well." },
+          { "text": "¡Que tengas un buen día!", "translation": "Have a nice day!" }
+        ],
+        "tip": "Ojalá is one of the few words that brings the special form all by itself. Hear ojalá, and get ready for sea, vaya or haya.",
+        "check": {
+          "q": "How do you say \"I hope Ana knows it\"?",
+          "options": ["Espero que Ana lo sabe.", "Espero que Ana lo saber.", "Espero que Ana lo sepa."],
+          "answer": 2,
+          "why": "After espero que you need the special form, and saber has its own one: sepa."
+        }
+      },
+      "fill": [
+        {
+          "text": "Espero que el hotel __ cerca de la playa.",
+          "translation": "I hope the hotel is near the beach.",
+          "options": ["está", "esté", "estar"],
+          "answer": 1,
+          "why": "The special form of está is esté. Say the last part loud."
+        },
+        { "text": "¡Ojalá la fiesta __ divertida!", "translation": "I hope the party is fun!", "options": ["sea", "es", "ser"], "answer": 0, "why": "After ojalá comes the special form. The one of ser is sea." },
+        {
+          "text": "Espero __ pronto los resultados.",
+          "translation": "I hope to have the results soon.",
+          "options": ["tenga", "tengo", "tener"],
+          "answer": 2,
+          "why": "You hope, and you will have them. That is one person, so the basic form follows without que."
+        }
+      ],
+      "build": [
+        { "en": "I hope your health is good.", "tiles": ["Espero", "que", "estés", "bien", "de", "salud."] },
+        { "en": "I hope the results are very good.", "tiles": ["Espero", "que", "los resultados", "sean", "muy", "buenos."] },
+        { "en": "I hope there's peace in the world.", "tiles": ["Ojalá", "haya", "paz", "en", "el", "mundo."] }
+      ],
+      "grow": [
+        { "text": "Espero que vengas.", "translation": "I hope you come.", "note": "Vengo, vengas: it starts from the yo form." },
+        { "text": "Espero que vengas a la fiesta.", "translation": "I hope you come to the party.", "note": "A says where to." },
+        { "text": "Espero que vengas a la fiesta y que estés mejor.", "translation": "I hope you come to the party and that you're better.", "note": "A second wish. Repeat que, and it is easy to follow." },
+        {
+          "text": "Espero que vengas a la fiesta y que estés mejor. ¡Ojalá venga Luis también!",
+          "translation": "I hope you come to the party and that you're better. I hope Luis comes too!",
+          "note": "Ojalá alone does the work of espero que."
+        }
+      ],
+      "mistakes": [
+        { "en": "I hope you're well.", "wrong": "Espero que estás bien.", "right": "Espero que estés bien.", "why": "In English nothing changes after \"I hope\". In Spanish the verb needs the special form." },
+        { "en": "I hope to see you soon.", "wrong": "Espero que te veo pronto.", "right": "Espero verte pronto.", "why": "You hope and you see: one person. So the basic form follows, with te at its end." }
+      ],
+      "dialogue": {
+        "scene": "Ana takes her friend Diego to the station.",
+        "lines": [
+          { "who": "Ana", "text": "¡Buen viaje, Diego! ¡Que lo pases bien!", "translation": "Have a good trip, Diego! Have a good time!" },
+          { "who": "Diego", "text": "Gracias. ¡Ojalá haga sol!", "translation": "Thanks. I hope it's sunny!" },
+          { "who": "Ana", "text": "¿Cómo está tu abuela?", "translation": "How is your grandmother?" },
+          { "who": "Diego", "text": "Un poco enferma. Espero que esté mejor mañana.", "translation": "A bit ill. I hope she's better tomorrow." },
+          { "who": "Ana", "text": "¡Que se mejore! Oye, ¿lo tienes todo?", "translation": "I hope she gets well soon! Hey, do you have everything?" },
+          { "who": "Diego", "text": "Sí: la maleta, el móvil, el billete… ¿El billete?", "translation": "Yes: the suitcase, the phone, the ticket… The ticket?" },
+          { "who": "Ana", "text": "¡Ojalá esté en el coche!", "translation": "I hope it's in the car!" }
+        ],
+        "check": {
+          "q": "What is Diego's problem?",
+          "options": ["He can't find his ticket", "He is ill", "The weather is bad"],
+          "answer": 0,
+          "why": "He counts his things and stops at the ticket: ¿El billete? His grandmother is the one who is ill."
+        }
+      },
+      "test": [
+        {
+          "q": "A friend is in bed with a fever. What do you say?",
+          "options": ["¡Buen viaje!", "¡Que te mejores!", "¡Que lo pases bien!"],
+          "answer": 1,
+          "why": "Que te mejores is \"get well soon\". The other two are for a trip and for a party."
+        },
+        { "q": "¡Ojalá nos ___ el premio! (I hope they give us the prize!)", "options": ["dan", "darán", "den", "dar"], "answer": 2, "why": "After ojalá you need the special form. Dar has dé, and for \"they\" den." }
+      ],
+      "culture": "Ojalá came into Spanish from Arabic, which was spoken in parts of Spain for centuries. The original phrase had to do with God's will, but today everybody uses the word. When you sneeze, people in Latin America say ¡Salud!, \"Health!\". In Spain you often hear ¡Jesús! too."
+    },
+    {
+      "slug": "im-glad-that",
+      "title": "I'm glad that you're here",
+      "goal": "Say how you feel about what other people do.",
+      "description": "Say what makes you glad, sorry or angry in Spanish: me alegro de que, siento que, me molesta que. See when the verb after que changes and when it doesn't.",
+      "intro": "\"I'm glad you're here.\" \"I'm sorry you're ill.\" The person is here, and the friend is ill, so these are facts. Spanish still uses the special form, because the sentence is really about your feeling.",
+      "sentence": {
+        "text": "Me alegro mucho de que estés aquí.",
+        "translation": "I'm very glad that you're here.",
+        "parts": [
+          { "t": "Me", "means": "myself", "note": "It belongs to alegrarse." },
+          { "t": "alegro", "means": "I am glad", "note": "The feeling comes first.", "grammar": true },
+          { "t": "mucho", "means": "a lot" },
+          { "t": "de", "means": "of, about", "note": "Alegrarse goes with de." },
+          { "t": "que", "means": "that", "grammar": true },
+          { "t": "estés", "means": "you are", "note": "The special form, because a feeling stands in front.", "grammar": true },
+          { "t": "aquí.", "means": "here" }
+        ]
+      },
+      "words": ["alegrarse", "molestar", "sorprender", "sentir", "la-lastima", "dar-miedo", "dar-verguenza", "la-mentira"],
+      "grammar": {
+        "title": "Feeling + que + special form",
+        "body": [
+          "When you say how you feel about what somebody does, the verb after que has the special form: Me alegro de que vengas. It doesn't matter that it is true.",
+          "Many of these feelings work like me gusta: me molesta que, \"it bothers me that\"; me sorprende que, \"it surprises me that\"; me da miedo que, \"it scares me that\". Change the person with te, le or nos.",
+          "Sentir has two meanings. Siento frío is \"I feel cold\", and siento que estés enfermo is \"I'm sorry that you're ill\".",
+          "If the feeling is about something you do yourself, there is no que: Me alegro de estar aquí. Siento llegar tarde."
+        ],
+        "pattern": "feeling + que + special form / feeling + infinitive",
+        "table": {
+          "head": ["Somebody else", "Myself"],
+          "rows": [
+            ["Me alegro de que estés aquí.", "Me alegro de estar aquí."],
+            ["Siento que llegues tarde.", "Siento llegar tarde."],
+            ["Me gusta que cocines.", "Me gusta cocinar."],
+            ["Me molesta que trabajes el domingo.", "Me molesta trabajar el domingo."],
+            ["Me da miedo que conduzcas.", "Me da miedo conducir."],
+            ["Me da vergüenza que cantes.", "Me da vergüenza cantar."]
+          ]
+        },
+        "examples": [
+          { "text": "Siento que estés enferma, Eva.", "translation": "I'm sorry you're ill, Eva." },
+          { "text": "¡Qué lástima que no tengas tiempo!", "translation": "What a pity that you don't have time!" },
+          { "text": "Me molesta que digas mentiras.", "translation": "It bothers me that you tell lies." }
+        ],
+        "tip": "Heart first, special form second. If the sentence starts with a feeling about somebody else, swap the vowel.",
+        "check": {
+          "q": "How do you say \"I'm glad you're coming\"?",
+          "options": ["Me alegro de que vengas.", "Me alegro de que vienes.", "Me alegro de que venir."],
+          "answer": 0,
+          "why": "The feeling comes first, and somebody else is coming. So you need the special form: vengas."
+        }
+      },
+      "fill": [
+        {
+          "text": "Me molesta que la gente __ en el cine.",
+          "translation": "It bothers me that people talk in the cinema.",
+          "options": ["habla", "hable", "hablar"],
+          "answer": 1,
+          "why": "La gente is one group, so the verb is singular. After me molesta que it is the special form: hable."
+        },
+        {
+          "text": "Me da vergüenza __ delante de todos.",
+          "translation": "I'm embarrassed to sing in front of everybody.",
+          "options": ["que canto", "cante", "cantar"],
+          "answer": 2,
+          "why": "You sing, and you feel embarrassed. That is one person, so the basic form follows without que."
+        },
+        {
+          "text": "Es una lástima que os __ hoy.",
+          "translation": "It's a pity that you're all leaving today.",
+          "options": ["vayáis", "vais", "ir"],
+          "answer": 0,
+          "why": "Es una lástima is a feeling too. The special form of vais is vayáis."
+        }
+      ],
+      "build": [
+        { "en": "I'm glad that you like the present.", "tiles": ["Me", "alegro", "de que", "te", "guste", "el regalo."] },
+        { "en": "I'm very sorry that you're ill. (to a man)", "tiles": ["Siento", "mucho", "que", "estés", "enfermo."] },
+        { "en": "It surprises me that there are no people here.", "tiles": ["Me", "sorprende", "que", "no", "haya", "gente", "aquí."] }
+      ],
+      "grow": [
+        { "text": "Me alegro.", "translation": "I'm glad.", "note": "The feeling alone is a full answer." },
+        { "text": "Me alegro de que vengas.", "translation": "I'm glad you're coming.", "note": "Alegrarse needs de before que." },
+        { "text": "Me alegro mucho de que vengas.", "translation": "I'm very glad you're coming.", "note": "Mucho stands right behind the verb." },
+        { "text": "Me alegro mucho de que vengas, pero siento que Ana no esté.", "translation": "I'm very glad you're coming, but I'm sorry that Ana isn't here.", "note": "Two feelings, two special forms." }
+      ],
+      "mistakes": [
+        {
+          "en": "I'm sorry that you're ill. (to a man)",
+          "wrong": "Siento que estás enfermo.",
+          "right": "Siento que estés enfermo.",
+          "why": "With the normal form, siento que means \"I have a feeling that\". For \"I'm sorry that\", the verb needs the special form: estés."
+        },
+        { "en": "I'm glad to be here.", "wrong": "Me alegro de que estar aquí.", "right": "Me alegro de estar aquí.", "why": "Que needs a verb with a person. When you talk only about yourself, leave que out." }
+      ],
+      "dialogue": {
+        "scene": "Javi plays in a band. He meets Nora in the street.",
+        "lines": [
+          { "who": "Javi", "text": "El sábado doy mi primer concierto. Me da un poco de miedo.", "translation": "I'm giving my first concert on Saturday. It scares me a bit." },
+          { "who": "Nora", "text": "¡Qué bien! Me alegro de que por fin toques.", "translation": "Great! I'm glad you're finally playing." },
+          { "who": "Javi", "text": "¿Vienes?", "translation": "Are you coming?" },
+          { "who": "Nora", "text": "Lo siento mucho, tengo que visitar a mi abuela.", "translation": "I'm very sorry, I have to visit my grandmother." },
+          { "who": "Javi", "text": "¡Qué mentira! Tu abuela viene al concierto.", "translation": "What a lie! Your grandmother is coming to the concert." },
+          { "who": "Nora", "text": "¿Mi abuela? ¡Me sorprende que le guste el rock!", "translation": "My grandmother? I'm surprised that she likes rock!" },
+          { "who": "Javi", "text": "Le encanta. ¡Y a mí me encanta que venga!", "translation": "She loves it. And I love that she's coming!" }
+        ],
+        "check": {
+          "q": "How does Javi know that Nora isn't telling the truth?",
+          "options": ["Nora hates visiting her family", "Her grandmother is coming to his concert", "He has seen Nora with a ticket"],
+          "answer": 1,
+          "why": "Nora says she has to visit her grandmother. But the grandmother will be at the concert: Tu abuela viene al concierto."
+        }
+      },
+      "test": [
+        { "q": "Siento ___ tarde. (I'm sorry I'm late.)", "options": ["llegue", "llegando", "llego", "llegar"], "answer": 3, "why": "You are sorry, and you are late. It is one person, so the basic form follows." },
+        {
+          "q": "Me sorprende que Luis no ___ nada. (It surprises me that Luis says nothing.)",
+          "options": ["diga", "dice", "decir"],
+          "answer": 0,
+          "why": "Surprise is a feeling, and it is about Luis. Start from digo: diga."
+        }
+      ],
+      "culture": "For \"What a pity!\" you can say ¡Qué lástima! everywhere. In Spain, ¡Qué pena! is very common too. In Colombia, though, people often say qué pena to apologise, as in \"I'm so sorry\" or \"excuse me\"."
+    },
+    {
+      "slug": "dont-do-that",
+      "title": "Don't do that!",
+      "goal": "Tell a friend not to do something.",
+      "description": "Learn negative commands in Spanish: no hables, no comas, no vayas. Why dime becomes no me digas, with a table of yes and no commands and real signs.",
+      "intro": "\"Speak!\" is ¡Habla! So \"Don't speak!\" should be no habla. But that means \"He doesn't speak\". For \"don't\", Spanish uses the special form you have learned in this unit. You already know one of them: no te preocupes.",
+      "sentence": {
+        "text": "¡No lo tires al suelo!",
+        "translation": "Don't throw it on the floor!",
+        "parts": [
+          { "t": "¡No", "means": "don't", "note": "No alone does the work of \"don't\".", "grammar": true },
+          { "t": "lo", "means": "it", "note": "After no, the pronoun stands before the verb again.", "grammar": true },
+          { "t": "tires", "means": "throw", "note": "The special form of tirar, for tú.", "grammar": true },
+          { "t": "al", "means": "on the", "note": "a + el → al." },
+          { "t": "suelo!", "means": "floor" }
+        ]
+      },
+      "words": ["tirar", "empujar", "mentir", "pisar", "el-suelo", "peligroso", "el-cesped", "enfadarse"],
+      "grammar": {
+        "title": "No + special form",
+        "body": [
+          "To tell a friend what to do, you use habla, come or a short form such as ven. To tell them what not to do, use no and the special form with its -s: no hables, no comas, no vengas.",
+          "The pronoun changes its place. With yes it goes behind the verb, with no it goes before it: Dime, but no me digas. Tócalo, but no lo toques. Toques has qu only to keep the k sound.",
+          "Now you see how no te preocupes is made: preocuparse, special form for tú, te before the verb.",
+          "For other people, take their special form: no hable (usted), no habléis (vosotros), no hablen (ustedes)."
+        ],
+        "pattern": "no (+ pronoun) + special form",
+        "table": {
+          "head": ["Verb", "Do it!", "Don't do it!"],
+          "rows": [
+            ["hablar", "habla", "no hables"],
+            ["comer", "come", "no comas"],
+            ["venir", "ven", "no vengas"],
+            ["hacer", "haz", "no hagas"],
+            ["ir", "ve", "no vayas"],
+            ["ser", "sé", "no seas"],
+            ["decir + me", "dime", "no me digas"],
+            ["tocar + lo", "tócalo", "no lo toques"],
+            ["sentarse", "siéntate", "no te sientes"]
+          ]
+        },
+        "examples": [
+          { "text": "No te enfades conmigo, por favor.", "translation": "Don't get angry with me, please." },
+          { "text": "No me mientas. Dime la verdad.", "translation": "Don't lie to me. Tell me the truth." },
+          { "text": "No empujes, hay sitio para todos.", "translation": "Don't push, there is room for everybody." }
+        ],
+        "tip": "With yes, the pronoun holds on to the end. With no, it jumps to the front: siéntate, no te sientes.",
+        "check": { "q": "How do you say \"Don't touch it!\" to a friend?", "options": ["¡No tócalo!", "¡No toques lo!", "¡No lo toques!"], "answer": 2, "why": "After no you need the special form, and lo stands before the verb." }
+      },
+      "fill": [
+        {
+          "text": "¡No __ esa puerta!",
+          "translation": "Don't open that door! (to a friend)",
+          "options": ["abras", "abre", "abres"],
+          "answer": 0,
+          "why": "Abrir is an -ir verb, so its special form has a: abras. Abre is only for \"Open it!\"."
+        },
+        { "text": "No __ enfades, por favor.", "translation": "Don't get angry, please. (to a friend)", "options": ["se", "te", "me"], "answer": 1, "why": "Enfades is the form for tú, and the little word for tú is te." },
+        {
+          "text": "No __ aquí, es peligroso.",
+          "translation": "Don't run here, it's dangerous. (to a friend)",
+          "options": ["corre", "corres", "corras"],
+          "answer": 2,
+          "why": "Correr is an -er verb, so its special form takes a: corras."
+        }
+      ],
+      "build": [
+        { "en": "Don't walk on the grass, please. (to a friend)", "tiles": ["No", "pises", "el", "césped,", "por favor."] },
+        { "en": "Don't throw the rubbish on the floor. (to a friend)", "tiles": ["No", "tires", "la basura", "al", "suelo."] },
+        { "en": "Don't get angry, it isn't dangerous. (to a friend)", "tiles": ["No", "te", "enfades,", "no", "es", "peligroso."] }
+      ],
+      "grow": [
+        { "text": "¡No empujes!", "translation": "Don't push!", "note": "No and the special form for tú." },
+        { "text": "¡No empujes a tu hermano!", "translation": "Don't push your brother!", "note": "A person who gets the action needs a in front." },
+        { "text": "¡No empujes a tu hermano, es peligroso!", "translation": "Don't push your brother, it's dangerous!", "note": "A short reason helps." },
+        { "text": "¡No empujes a tu hermano y no corras, es peligroso!", "translation": "Don't push your brother and don't run, it's dangerous!", "note": "Every \"don't\" needs its own no and its own special form." }
+      ],
+      "mistakes": [
+        { "en": "Don't speak so fast, Leo.", "wrong": "No habla tan rápido, Leo.", "right": "No hables tan rápido, Leo.", "why": "Habla is only for \"Speak!\". After no you need the special form." },
+        { "en": "Don't tell me lies.", "wrong": "No dime mentiras.", "right": "No me digas mentiras.", "why": "Dime works only without no. With no, the pronoun goes to the front and the verb changes." }
+      ],
+      "dialogue": {
+        "scene": "Leo is in the park with his niece Lucía. She is six.",
+        "lines": [
+          { "who": "Leo", "text": "¡Lucía, no corras! Es peligroso.", "translation": "Lucía, don't run! It's dangerous." },
+          { "who": "Lucía", "text": "¡No te enfades, tío!", "translation": "Don't get angry, Uncle Leo!" },
+          { "who": "Leo", "text": "Y no pises el césped, por favor.", "translation": "And don't walk on the grass, please." },
+          { "who": "Lucía", "text": "¿Por qué? Tú también lo pisas.", "translation": "Why not? You're walking on it too." },
+          { "who": "Leo", "text": "Ay, es verdad. No se lo digas a tu madre.", "translation": "Oh, that's true. Don't tell your mother." },
+          { "who": "Lucía", "text": "Vale, pero quiero un helado.", "translation": "OK, but I want an ice cream." },
+          { "who": "Leo", "text": "¿Un helado antes de comer?", "translation": "An ice cream before lunch?" },
+          { "who": "Lucía", "text": "No te preocupes. ¡No se lo digo a mamá!", "translation": "Don't worry. I won't tell Mum!" }
+        ],
+        "check": {
+          "q": "Why will Leo probably buy the ice cream?",
+          "options": ["Lucía has seen him on the grass", "It's Lucía's birthday", "Lucía has hurt her foot"],
+          "answer": 0,
+          "why": "He walks on the grass himself, and he doesn't want her mother to know. Lucía uses that very well."
+        }
+      },
+      "test": [
+        {
+          "q": "How do you say \"Don't lie to me!\" to a friend?",
+          "options": ["¡No miénteme!", "¡No me mientas!", "¡No me mientes!", "¡No mientas me!"],
+          "answer": 1,
+          "why": "Me goes before the verb, and mentir has the special form mientas. No me mientes means \"You don't lie to me\"."
+        },
+        {
+          "q": "Your friend says: No vayas solo. What do they mean?",
+          "options": ["You aren't going alone", "He isn't going alone", "Don't go alone"],
+          "answer": 2,
+          "why": "Vayas is the special form of ir. With no it is a command: \"Don't go\"."
+        }
+      ],
+      "culture": "On signs, Spanish often uses the basic form of the verb: No tocar, No pisar el césped, No fumar. That speaks to everybody and to nobody in particular. When you talk to a real person, say no toques or no toque."
+    },
+    {
+      "slug": "its-important-that",
+      "title": "It's important that …",
+      "goal": "Say what is important, normal, possible or fair.",
+      "description": "Use es importante que, es posible que and no es justo que in Spanish. Learn the forms pueda, duerma and pida, and finish with a short letter.",
+      "intro": "\"It's important that you sleep.\" \"It's normal that you're nervous.\" With a short phrase like this you say what you think about something. The special form follows again, and a few common verbs change their stem in it.",
+      "sentence": {
+        "text": "Es importante que duermas bien antes del examen.",
+        "translation": "It's important that you sleep well before the exam.",
+        "parts": [
+          { "t": "Es", "means": "it is" },
+          { "t": "importante", "means": "important", "note": "It says what you think of it.", "grammar": true },
+          { "t": "que", "means": "that", "grammar": true },
+          { "t": "duermas", "means": "you sleep", "note": "From dormir. O becomes ue, as in duermes, and the ending has a.", "grammar": true },
+          { "t": "bien", "means": "well" },
+          { "t": "antes", "means": "before" },
+          { "t": "del", "means": "of the", "note": "de + el → del." },
+          { "t": "examen.", "means": "exam" }
+        ]
+      },
+      "words": ["necesario", "practicar", "justo", "posible", "el-esfuerzo", "normal", "aprovechar", "participar"],
+      "grammar": {
+        "title": "Es + important, normal, possible + que",
+        "body": [
+          "Phrases such as es importante que, es mejor que, es normal que, es posible que and no es justo que are followed by the special form: Es normal que estés nerviosa.",
+          "Without que you speak about everybody. Then the verb stays in its basic form: Es importante dormir bien, \"It's important to sleep well\".",
+          "Verbs that change their stem in the present change it here too: puedo, pueda; duermo, duerma; pido, pida. With nosotros and vosotros, poder goes back to o: podamos.",
+          "With dormir and pedir, these two forms have u and i: durmamos, pidamos. You see it in the table."
+        ],
+        "pattern": "es + adjective + que + special form",
+        "table": {
+          "head": ["Who", "poder", "dormir", "pedir"],
+          "rows": [
+            ["yo", "pueda", "duerma", "pida"],
+            ["tú", "puedas", "duermas", "pidas"],
+            ["él, ella, usted", "pueda", "duerma", "pida"],
+            ["nosotros", "podamos", "durmamos", "pidamos"],
+            ["vosotros", "podáis", "durmáis", "pidáis"],
+            ["ellos, ustedes", "puedan", "duerman", "pidan"]
+          ]
+        },
+        "examples": [
+          { "text": "Es posible que llueva esta tarde.", "translation": "It may rain this afternoon." },
+          { "text": "No es justo que ella haga todo el trabajo.", "translation": "It's not fair that she does all the work." },
+          { "text": "Es necesario practicar todos los días.", "translation": "It's necessary to practise every day." }
+        ],
+        "tip": "Look for que. With que, somebody does it, so use the special form. Without que, it is for everybody, so use the basic form.",
+        "check": {
+          "q": "How do you say \"It's better that you ask for help\"?",
+          "options": ["Es mejor que pides ayuda.", "Es mejor que pidas ayuda.", "Es mejor que pedir ayuda."],
+          "answer": 1,
+          "why": "After es mejor que comes the special form. Pedir has i in the stem and a in the ending: pidas."
+        }
+      },
+      "fill": [
+        {
+          "text": "Es normal que los niños __ mucho.",
+          "translation": "It's normal that children sleep a lot.",
+          "options": ["duerman", "duermen", "dormir"],
+          "answer": 0,
+          "why": "After es normal que you need the special form. An -ir verb takes a: duerman."
+        },
+        {
+          "text": "Es importante __ todos los días.",
+          "translation": "It's important to practise every day.",
+          "options": ["practiques", "practicas", "practicar"],
+          "answer": 2,
+          "why": "There is no que, so it is about everybody and the basic form follows."
+        },
+        {
+          "text": "Es posible que Ana no __ participar.",
+          "translation": "It's possible that Ana can't take part.",
+          "options": ["puede", "pueda", "poder"],
+          "answer": 1,
+          "why": "After es posible que comes the special form: puede becomes pueda."
+        }
+      ],
+      "build": [
+        { "en": "It's possible that it'll snow tonight.", "tiles": ["Es", "posible", "que", "nieve", "esta", "noche."] },
+        { "en": "It's normal that you're tired. (to a woman)", "tiles": ["Es", "normal", "que", "estés", "cansada."] },
+        { "en": "It's better for us to make the most of the day.", "tiles": ["Es", "mejor", "que", "aprovechemos", "el", "día."] }
+      ],
+      "grow": [
+        { "text": "Es importante.", "translation": "It's important.", "note": "What you think comes first." },
+        { "text": "Es importante que practiques.", "translation": "It's important that you practise.", "note": "Que and the special form. The qu keeps the k sound of practicar." },
+        { "text": "Es importante que practiques todos los días.", "translation": "It's important that you practise every day.", "note": "How often comes at the end." },
+        {
+          "text": "Es importante que practiques todos los días y que hagas un esfuerzo.",
+          "translation": "It's important that you practise every day and make an effort.",
+          "note": "A second que, a second special form: hago, hagas."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "It's important that you sleep well.",
+          "wrong": "Es importante que duermes bien.",
+          "right": "Es importante que duermas bien.",
+          "why": "Es importante says what you think of it. So the verb after que needs the special form."
+        },
+        {
+          "en": "It's important to sleep well.",
+          "wrong": "Es importante a dormir bien.",
+          "right": "Es importante dormir bien.",
+          "why": "English \"to\" has no word of its own here. The basic form dormir already has it inside."
+        }
+      ],
+      "dialogue": {
+        "scene": "There is a race in town on Sunday. Marcos meets Rosa in the park.",
+        "lines": [
+          { "who": "Marcos", "text": "¿Vas a participar el domingo?", "translation": "Are you going to take part on Sunday?" },
+          { "who": "Rosa", "text": "Es posible, pero estoy muy cansada.", "translation": "It's possible, but I'm very tired." },
+          { "who": "Marcos", "text": "Es normal que estés cansada. Corres todos los días.", "translation": "It's normal that you're tired. You run every day." },
+          { "who": "Rosa", "text": "¿Y tú? ¿También corres?", "translation": "And you? Are you running too?" },
+          { "who": "Marcos", "text": "No, es mejor que no corra. Me duele la pierna.", "translation": "No, it's better if I don't run. My leg hurts." },
+          { "who": "Rosa", "text": "¡Pero anoche bailaste cuatro horas!", "translation": "But last night you danced for four hours!" },
+          { "who": "Marcos", "text": "Claro. ¡Fue un esfuerzo enorme!", "translation": "Of course. It was a huge effort!" }
+        ],
+        "check": {
+          "q": "Why does Marcos's leg probably hurt?",
+          "options": ["He runs every day", "He fell in the park", "He danced for hours last night"],
+          "answer": 2,
+          "why": "Rosa says: Anoche bailaste cuatro horas. She is the one who runs every day."
+        }
+      },
+      "story": {
+        "title": "A letter from Grandma",
+        "lines": [
+          { "text": "Querida Marta: Mañana empieza tu nueva vida en Lima.", "translation": "Dear Marta, tomorrow your new life in Lima begins." },
+          { "text": "Me alegro mucho de que tengas esta oportunidad.", "translation": "I'm very glad that you have this opportunity." },
+          { "text": "Es normal que tengas un poco de miedo.", "translation": "It's normal that you're a little afraid." },
+          { "text": "Quiero que duermas bien y que comas cosas sanas.", "translation": "I want you to sleep well and eat healthy things." },
+          { "text": "No trabajes demasiado y no te enfades con tu jefa.", "translation": "Don't work too much, and don't get angry with your boss." },
+          { "text": "Es mejor que aproveches cada día, porque el tiempo pasa rápido.", "translation": "It's better that you make the most of every day, because time goes by quickly." },
+          { "text": "¡Ojalá tengas mucho éxito!", "translation": "I hope you'll be very successful!" },
+          { "text": "Y es necesario que llames a tu abuela todos los domingos.", "translation": "And it's necessary that you call your grandmother every Sunday." },
+          { "text": "Si no me llamas, ¡iré a Lima a buscarte!", "translation": "If you don't call me, I'll come to Lima to get you!" }
+        ],
+        "check": {
+          "q": "What will happen if Marta doesn't call?",
+          "options": ["Her grandmother will come to Lima", "Her grandmother will write to her boss", "Marta will have to go home"],
+          "answer": 0,
+          "why": "The last line says it: Si no me llamas, ¡iré a Lima a buscarte!"
+        }
+      },
+      "test": [
+        {
+          "q": "Es necesario que nosotros ___ un esfuerzo. (It's necessary that we make an effort.)",
+          "options": ["hacemos", "hacer", "haremos", "hagamos"],
+          "answer": 3,
+          "why": "After es necesario que comes the special form. Start from hago: hagamos."
+        },
+        {
+          "q": "Which sentence is about everybody and not about one person?",
+          "options": ["Es importante que descanses.", "Es importante descansar.", "Es importante que Ana descanse."],
+          "answer": 1,
+          "why": "Without que and with the basic form, it is true for everybody."
+        }
+      ],
+      "culture": "When people in Spain are about to eat, others often wish them ¡Que aproveche! It is the special form of aprovechar and means something like \"Enjoy your meal\". In Latin America, ¡Buen provecho! is the usual phrase."
+    }
+  ]
+}

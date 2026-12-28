@@ -1,0 +1,650 @@
+{
+  "slug": "opinions",
+  "title": "Opinions",
+  "goal": "Say what you think, agree, doubt and explain your reasons.",
+  "stage": "Speak freely",
+  "lessons": [
+    {
+      "slug": "i-think-that",
+      "title": "I think so, I don't think so",
+      "goal": "Say what you think, what you doubt and what you are sure of.",
+      "description": "Give your opinion in Spanish with creo que, no creo que, me parece que and dudo que, and see why one little no changes the verb that follows.",
+      "intro": "\"I think\", \"I don't think\", \"I doubt it\": you need these in every real conversation. The new thing is small but important. When you say no creo que, the verb after it changes to the subjunctive, the special form from unit 16.",
+      "sentence": {
+        "text": "Creo que viene Ana, pero no creo que venga Luis.",
+        "translation": "I think Ana is coming, but I don't think Luis is.",
+        "parts": [
+          { "t": "Creo", "means": "I think", "note": "From creer, which also means \"to believe\"." },
+          { "t": "que", "means": "that", "note": "English can drop \"that\". Spanish can't drop que." },
+          { "t": "viene", "means": "is coming", "note": "The normal form: you think it is so.", "grammar": true },
+          { "t": "Ana,", "means": "Ana" },
+          { "t": "pero", "means": "but" },
+          { "t": "no", "means": "not", "note": "This little word changes the verb that follows.", "grammar": true },
+          { "t": "creo", "means": "I think" },
+          { "t": "que", "means": "that" },
+          { "t": "venga", "means": "is coming", "note": "The subjunctive of venir, because you don't say that it is so.", "grammar": true },
+          { "t": "Luis.", "means": "Luis" }
+        ]
+      },
+      "words": ["parecer", "dudar", "seguro", "la-ley", "creo-que-si", "en-mi-opinion", "la-opinion", "el-gobierno"],
+      "grammar": {
+        "title": "Creo que, no creo que",
+        "body": [
+          "Creo que says what you believe is true, so the verb after it is in the normal form: Creo que Ana está en casa. Me parece que, \"it seems to me that\", works in the same way.",
+          "Put no in front, and you no longer say that it is so. Now you need the subjunctive: No creo que Ana esté en casa. A quick reminder of how it looks: take the yo form and swap the vowel. Hablo becomes hable, como becomes coma, tengo becomes tenga.",
+          "Dudo que, \"I doubt that\", has the doubt built in, so it takes the subjunctive without any no: Dudo que venga. With estar seguro, \"to be sure\", it is like creer: Estoy seguro de que viene, but No estoy seguro de que venga.",
+          "Short answers keep the que: Creo que sí is \"I think so\", and Creo que no is \"I don't think so\"."
+        ],
+        "pattern": "creo que + normal form / no creo que + subjunctive",
+        "table": {
+          "head": ["Who", "Creo que …", "No creo que …"],
+          "rows": [
+            ["yo", "tengo razón", "tenga razón"],
+            ["tú", "tienes razón", "tengas razón"],
+            ["él, ella, usted", "tiene razón", "tenga razón"],
+            ["nosotros", "tenemos razón", "tengamos razón"],
+            ["vosotros", "tenéis razón", "tengáis razón"],
+            ["ellos, ustedes", "tienen razón", "tengan razón"]
+          ]
+        },
+        "examples": [
+          { "text": "Me parece que el gobierno va a cambiar la ley.", "translation": "It seems to me that the government is going to change the law." },
+          { "text": "No creo que el museo esté abierto hoy.", "translation": "I don't think the museum is open today." },
+          { "text": "Dudo que Pablo conozca esta canción.", "translation": "I doubt that Pablo knows this song." }
+        ],
+        "tip": "Look for the doubt. Creo que: you are fairly sure, normal form. No creo que and dudo que: you aren't, special form.",
+        "check": {
+          "q": "How do you say \"I don't think it's expensive\"?",
+          "options": ["No creo que es caro.", "No creo que sea caro.", "No creo sea que caro."],
+          "answer": 1,
+          "why": "After no creo que comes the subjunctive, and the one of ser is sea."
+        }
+      },
+      "fill": [
+        {
+          "text": "No creo que Marta __ razón.",
+          "translation": "I don't think Marta is right.",
+          "options": ["tiene", "tener", "tenga"],
+          "answer": 2,
+          "why": "No creo que needs the subjunctive. From tengo you get tenga."
+        },
+        {
+          "text": "Me parece que la tienda __ cerrada.",
+          "translation": "It seems to me that the shop is closed.",
+          "options": ["esté", "está", "es"],
+          "answer": 1,
+          "why": "Me parece que says what you believe, so the normal form follows. And closed or open goes with estar."
+        },
+        {
+          "text": "Dudo que __ a tiempo con este tráfico.",
+          "translation": "I doubt we'll arrive on time in this traffic.",
+          "options": ["lleguemos", "llegamos", "llegaremos"],
+          "answer": 0,
+          "why": "Dudo que carries a doubt, so the subjunctive follows, even though English says \"we'll arrive\"."
+        }
+      ],
+      "build": [
+        { "en": "In my opinion, the new law isn't fair.", "tiles": ["En mi opinión,", "la nueva ley", "no", "es", "justa."] },
+        {
+          "en": "I don't think Javi is at home.",
+          "tiles": ["No", "creo", "que", "Javi", "esté", "en casa."],
+          "also": [["No", "creo", "que", "esté", "Javi", "en casa."]]
+        },
+        {
+          "en": "Are you sure that the shop opens today? (to Ana)",
+          "tiles": ["¿Estás", "segura", "de que", "la tienda", "abre", "hoy?"],
+          "also": [["¿Estás", "segura", "de que", "abre", "la tienda", "hoy?"]]
+        }
+      ],
+      "grow": [
+        { "text": "Creo que sí.", "translation": "I think so.", "note": "The shortest opinion of all." },
+        { "text": "Creo que el museo está abierto.", "translation": "I think the museum is open.", "note": "After creo que, the normal form: está." },
+        { "text": "Creo que el museo está abierto, pero no estoy seguro.", "translation": "I think the museum is open, but I'm not sure.", "note": "A man says seguro, a woman says segura." },
+        {
+          "text": "Creo que el museo está abierto, pero no estoy seguro de que abra los lunes.",
+          "translation": "I think the museum is open, but I'm not sure that it opens on Mondays.",
+          "note": "No estoy seguro de que brings in a doubt, so abrir becomes abra."
+        }
+      ],
+      "mistakes": [
+        { "en": "I think he's from Chile.", "wrong": "Creo es de Chile.", "right": "Creo que es de Chile.", "why": "English can leave out \"that\". Spanish needs que between the two parts." },
+        { "en": "I don't think it's true.", "wrong": "No creo que es verdad.", "right": "No creo que sea verdad.", "why": "After no creo que you need the subjunctive: es becomes sea." }
+      ],
+      "dialogue": {
+        "scene": "Carmen and Diego are having a coffee in the office kitchen.",
+        "lines": [
+          { "who": "Diego", "text": "¿Has leído la noticia? El gobierno quiere cambiar la ley.", "translation": "Have you read the news? The government wants to change the law." },
+          { "who": "Carmen", "text": "¿Qué ley?", "translation": "Which law?" },
+          { "who": "Diego", "text": "La del trabajo. ¡Solo cuatro días a la semana!", "translation": "The one about work. Only four days a week!" },
+          { "who": "Carmen", "text": "Dudo que lo hagan este año.", "translation": "I doubt they'll do it this year." },
+          { "who": "Diego", "text": "A mí me parece una ley muy buena.", "translation": "It seems a very good law to me." },
+          { "who": "Carmen", "text": "A mí también, pero no creo que le guste al jefe.", "translation": "To me too, but I don't think the boss will like it." },
+          { "who": "Diego", "text": "¿Crees que nos escucha?", "translation": "Do you think he's listening to us?" },
+          { "who": "Carmen", "text": "Creo que sí. Está detrás de ti.", "translation": "I think so. He's behind you." }
+        ],
+        "check": {
+          "q": "What does Carmen doubt?",
+          "options": ["That the law will change this year", "That the boss is listening", "That the law is good"],
+          "answer": 0,
+          "why": "She says: Dudo que lo hagan este año. She likes the law, and she is fairly sure the boss can hear them."
+        }
+      },
+      "test": [
+        { "q": "Someone asks: ¿Está abierta la farmacia? You think it is. What do you answer?", "options": ["Creo sí.", "Lo creo que.", "Creo que sí."], "answer": 2, "why": "\"I think so\" keeps the que: Creo que sí." },
+        {
+          "q": "Which beginning needs the subjunctive after it?",
+          "options": ["Me parece que …", "Dudo que …", "Estoy seguro de que …", "Creo que …"],
+          "answer": 1,
+          "why": "Dudar means \"to doubt\". The other three say what you believe or know, so the normal form follows."
+        }
+      ],
+      "culture": "You will often hear yo creo que with the yo, although creo already says who is speaking. The yo makes it clear that this is only your view, so it sounds softer than the bare fact. You will hear it in Spain and in Latin America."
+    },
+    {
+      "slug": "maybe",
+      "title": "Maybe, probably, perhaps",
+      "goal": "Make guesses and say how sure you are.",
+      "description": "Say maybe, probably and must be in Spanish: quizás, tal vez, a lo mejor, seguramente and debe de. Learn which form of the verb follows each one.",
+      "intro": "Someone is late, a shop is closed, a friend doesn't answer. You don't know why, so you guess. Spanish has several words for \"maybe\", and they don't all take the same form of the verb.",
+      "sentence": {
+        "text": "Quizás esté enferma, o a lo mejor está de viaje.",
+        "translation": "Maybe she's ill, or maybe she's away on a trip.",
+        "parts": [
+          { "t": "Quizás", "means": "maybe", "note": "Likes the subjunctive, because you don't know.", "grammar": true },
+          { "t": "esté", "means": "she is", "note": "The subjunctive of estar.", "grammar": true },
+          { "t": "enferma,", "means": "ill" },
+          { "t": "o", "means": "or" },
+          { "t": "a lo mejor", "means": "maybe", "note": "The everyday word. It takes the normal form.", "grammar": true },
+          { "t": "está", "means": "she is", "note": "The normal form, although it is only a guess.", "grammar": true },
+          { "t": "de viaje.", "means": "on a trip", "note": "A fixed phrase: estar de viaje." }
+        ]
+      },
+      "words": ["quizas", "raro", "preocupado", "la-casualidad", "a-lo-mejor", "seguramente", "perdido", "la-duda"],
+      "grammar": {
+        "title": "Four ways to guess",
+        "body": [
+          "Quizás and tal vez both mean \"maybe\", \"perhaps\". The subjunctive is very common after them: Quizás esté en casa. You will also hear the normal form, Quizás está en casa. Then the speaker sounds a little more sure.",
+          "A lo mejor means \"maybe\" too, and you hear it all the time between friends in Spain. It takes the normal form: A lo mejor está en casa. It has nothing to do with \"better\".",
+          "Seguramente looks like \"surely\", but it normally means \"probably\". Use the normal form or the future: Seguramente llegará tarde.",
+          "For a strong guess, use deber de + infinitive: Debe de estar en casa, \"She must be at home\". Many people leave out the de when they speak."
+        ],
+        "pattern": "quizás + subjunctive / a lo mejor + normal form / debe de + infinitive",
+        "table": {
+          "head": ["Word", "What follows", "Example"],
+          "rows": [
+            ["quizás", "mostly the subjunctive", "Quizás tenga razón."],
+            ["tal vez", "mostly the subjunctive", "Tal vez tenga razón."],
+            ["a lo mejor", "normal form", "A lo mejor tiene razón."],
+            ["seguramente", "normal form or future", "Seguramente tendrá razón."],
+            ["debe de", "infinitive", "Debe de tener razón."]
+          ]
+        },
+        "examples": [
+          { "text": "Tal vez tenga que trabajar el sábado.", "translation": "Maybe I'll have to work on Saturday." },
+          { "text": "A lo mejor Nora sabe la dirección.", "translation": "Maybe Nora knows the address." },
+          { "text": "Seguramente llegarán tarde.", "translation": "They'll probably arrive late." }
+        ],
+        "tip": "A lo mejor is relaxed, and so is its verb: normal form. If you don't want to think about it, use a lo mejor.",
+        "check": {
+          "q": "Which sentence is right?",
+          "options": ["A lo mejor llueva mañana.", "A lo mejor llover mañana.", "A lo mejor llueve mañana."],
+          "answer": 2,
+          "why": "A lo mejor takes the normal form, even for tomorrow: llueve."
+        }
+      },
+      "fill": [
+        { "text": "A lo mejor el tren __ retraso.", "translation": "Maybe the train is late.", "options": ["tenga", "tiene", "tener"], "answer": 1, "why": "After a lo mejor comes the normal form: tiene." },
+        {
+          "text": "Leo no coge el teléfono. Debe __ estar en el metro.",
+          "translation": "Leo isn't answering the phone. He must be on the metro.",
+          "options": ["de", "que", "a"],
+          "answer": 0,
+          "why": "A guess with \"must\" is deber de + infinitive. Que belongs to tener: tiene que."
+        },
+        {
+          "text": "__ esté enfadada conmigo.",
+          "translation": "Maybe she's angry with me.",
+          "options": ["Creo que", "A lo mejor", "Quizás"],
+          "answer": 2,
+          "why": "Esté is the subjunctive. Of these three, only quizás goes with it."
+        }
+      ],
+      "build": [
+        { "en": "Maybe they're lost in the centre.", "tiles": ["Quizás", "estén", "perdidos", "en el", "centro."] },
+        { "en": "Maybe she's worried about the exam.", "tiles": ["A lo mejor", "está", "preocupada", "por", "el examen."] },
+        { "en": "How strange! It must be a coincidence.", "tiles": ["¡Qué", "raro!", "Debe", "de", "ser", "una", "casualidad."] }
+      ],
+      "grow": [
+        { "text": "Quizás venga.", "translation": "Maybe she'll come.", "note": "Quizás with the subjunctive: you don't know." },
+        { "text": "Quizás venga Rosa.", "translation": "Maybe Rosa will come.", "note": "The person often stands after the verb." },
+        { "text": "Quizás venga Rosa, pero seguramente llegará tarde.", "translation": "Maybe Rosa will come, but she'll probably arrive late.", "note": "Seguramente is a stronger guess and takes the future here." },
+        {
+          "text": "Quizás venga Rosa, pero seguramente llegará tarde, porque debe de estar en un atasco.",
+          "translation": "Maybe Rosa will come, but she'll probably arrive late, because she must be stuck in traffic.",
+          "note": "Debe de + infinitive gives your guess about right now."
+        }
+      ],
+      "mistakes": [
+        { "en": "Maybe she's at home.", "wrong": "A lo mejor esté en casa.", "right": "A lo mejor está en casa.", "why": "The subjunctive goes with quizás and tal vez. A lo mejor takes the normal form." },
+        { "en": "I'm worried about my grandfather.", "wrong": "Estoy preocupada sobre mi abuelo.", "right": "Estoy preocupada por mi abuelo.", "why": "English is worried \"about\" somebody. In Spanish the word is por." }
+      ],
+      "dialogue": {
+        "scene": "Marta and Pablo have cooked for friends. The table is ready, but nobody comes.",
+        "lines": [
+          { "who": "Pablo", "text": "¿Dónde están Ana y Leo? ¡Qué raro!", "translation": "Where are Ana and Leo? How strange!" },
+          { "who": "Marta", "text": "Quizás estén en un atasco.", "translation": "Maybe they're in a traffic jam." },
+          { "who": "Pablo", "text": "O a lo mejor están perdidos.", "translation": "Or maybe they're lost." },
+          { "who": "Marta", "text": "¿Perdidos? ¡Viven al lado!", "translation": "Lost? They live next door!" },
+          { "who": "Pablo", "text": "No contestan al teléfono. Estoy preocupado.", "translation": "They aren't answering the phone. I'm worried." },
+          { "who": "Marta", "text": "¿Les has dicho la hora?", "translation": "Have you told them the time?" },
+          { "who": "Pablo", "text": "Sí, sin duda: el sábado a las nueve.", "translation": "Yes, no doubt about it: Saturday at nine." },
+          { "who": "Marta", "text": "Pablo… hoy es viernes.", "translation": "Pablo… today is Friday." }
+        ],
+        "check": {
+          "q": "Why aren't Ana and Leo there?",
+          "options": ["They are in a traffic jam", "It's the wrong day", "They live too far away"],
+          "answer": 1,
+          "why": "The dinner is on Saturday, and today is Friday. Everything else was only a guess."
+        }
+      },
+      "test": [
+        { "q": "What does seguramente mean?", "options": ["safely", "certainly not", "probably"], "answer": 2, "why": "It looks like \"surely\", but it leaves room for doubt: \"probably\", \"most likely\"." },
+        {
+          "q": "A friend is late. You say: Debe de estar en el metro. What do you mean?",
+          "options": ["They're probably on the metro", "They have to take the metro", "They never take the metro"],
+          "answer": 0,
+          "why": "Deber de + infinitive is a strong guess: \"They must be on the metro\"."
+        }
+      ],
+      "culture": "Maybe has local words too. In Colombia, people often say de pronto for \"maybe\", while in Spain de pronto means \"suddenly\". In Argentina and Uruguay you will hear capaz. Quizás and tal vez are understood everywhere."
+    },
+    {
+      "slug": "agree-or-not",
+      "title": "Agree and disagree",
+      "goal": "Say that you agree, disagree, or are for or against an idea.",
+      "description": "Agree and disagree in Spanish: estar de acuerdo, tener razón, es verdad que and no es verdad que, a favor de, en contra de and a strong ¡Ni hablar!",
+      "intro": "A good conversation needs a little disagreement. Here you learn to say whose side you are on, to accept one point and refuse another, and to say no so clearly that nobody asks twice.",
+      "sentence": {
+        "text": "Es verdad que es caro, pero no estoy de acuerdo contigo.",
+        "translation": "It's true that it's expensive, but I don't agree with you.",
+        "parts": [
+          { "t": "Es", "means": "it is" },
+          { "t": "verdad", "means": "true", "note": "Word for word: truth." },
+          { "t": "que", "means": "that" },
+          { "t": "es", "means": "it is", "note": "A fact, so the verb stays in the normal form.", "grammar": true },
+          { "t": "caro,", "means": "expensive" },
+          { "t": "pero", "means": "but" },
+          { "t": "no", "means": "not" },
+          { "t": "estoy de acuerdo", "means": "I agree", "note": "Word for word: I am of agreement. Only estar changes.", "grammar": true },
+          { "t": "contigo.", "means": "with you", "note": "con + tú → contigo." }
+        ]
+      },
+      "words": ["estar-de-acuerdo", "la-idea", "discutir", "equivocarse", "estar-a-favor-de", "estar-en-contra-de", "claro", "ni-hablar"],
+      "grammar": {
+        "title": "Estar de acuerdo and es verdad que",
+        "body": [
+          "\"To agree\" is a verb in English. Spanish says estar de acuerdo, \"to be in agreement\", and only estar changes: Estoy de acuerdo. ¿Estáis de acuerdo? The person comes with con: Estoy de acuerdo con Eva.",
+          "Es verdad que and está claro que present a fact, so the normal form follows: Es verdad que está lejos. With no in front, the fact is gone and the subjunctive comes in, as after no creo que: No es verdad que esté lejos.",
+          "Estar a favor de is \"to be for\" something, estar en contra de \"to be against\" it. A noun or an infinitive follows: Estoy a favor de la idea. Estoy en contra de cerrar la escuela.",
+          "\"Neither … nor\" is ni … ni. If it comes after the verb, the verb still needs its no: No quiero ni té ni café."
+        ],
+        "pattern": "es verdad que + normal form / no es verdad que + subjunctive",
+        "table": {
+          "head": ["You say", "You mean"],
+          "rows": [
+            ["Es verdad que está lejos.", "It's true that it's far."],
+            ["No es verdad que esté lejos.", "It isn't true that it's far."],
+            ["Está claro que Leo tiene razón.", "It's clear that Leo is right."],
+            ["No está claro que Leo tenga razón.", "It isn't clear that Leo is right."],
+            ["Estoy a favor del proyecto.", "I'm in favour of the project."],
+            ["Estoy en contra del proyecto.", "I'm against the project."]
+          ]
+        },
+        "examples": [
+          { "text": "Está claro que te equivocas.", "translation": "It's clear that you're wrong." },
+          { "text": "Muchos vecinos están en contra de la idea.", "translation": "Many neighbours are against the idea." },
+          { "text": "No tengo ni tiempo ni dinero.", "translation": "I have neither time nor money." }
+        ],
+        "tip": "A fact takes the normal form. A no in front of the fact takes the special form.",
+        "check": {
+          "q": "How do you say \"I agree with Marta\"?",
+          "options": ["Soy de acuerdo con Marta.", "Estoy de acuerdo con Marta.", "Estoy acuerdo con Marta."],
+          "answer": 1,
+          "why": "It is estar, not ser, and the de stays: Estoy de acuerdo. The person comes with con."
+        }
+      },
+      "fill": [
+        {
+          "text": "No es verdad que Luis __ demasiado.",
+          "translation": "It isn't true that Luis talks too much.",
+          "options": ["habla", "hable", "hablar"],
+          "answer": 1,
+          "why": "No es verdad que says that something isn't so, and it takes the subjunctive: hable."
+        },
+        { "text": "Estamos en contra __ plan.", "translation": "We're against the plan.", "options": ["del", "de", "con el"], "answer": 0, "why": "En contra de + el plan: de and el melt into del." },
+        { "text": "No tengo __ hambre ni sed.", "translation": "I'm neither hungry nor thirsty.", "options": ["o", "no", "ni"], "answer": 2, "why": "Neither … nor is ni … ni." }
+      ],
+      "build": [
+        { "en": "I don't agree with the idea.", "tiles": ["No", "estoy", "de acuerdo", "con", "la idea."] },
+        { "en": "It's clear that you're wrong. (to a friend)", "tiles": ["Está", "claro", "que", "te", "equivocas."] },
+        { "en": "It isn't true that my parents argue a lot.", "tiles": ["No es verdad", "que", "mis padres", "discutan mucho."] }
+      ],
+      "grow": [
+        { "text": "Estoy de acuerdo.", "translation": "I agree.", "note": "Only estar changes with the person." },
+        { "text": "Estoy de acuerdo contigo.", "translation": "I agree with you.", "note": "Con + tú is contigo." },
+        { "text": "Estoy de acuerdo contigo, pero no es verdad que sea fácil.", "translation": "I agree with you, but it isn't true that it's easy.", "note": "No es verdad que needs the subjunctive: sea." },
+        {
+          "text": "Estoy de acuerdo contigo, pero no es verdad que sea ni fácil ni barato.",
+          "translation": "I agree with you, but it isn't true that it's either easy or cheap.",
+          "note": "Ni … ni refuses two things at once."
+        }
+      ],
+      "mistakes": [
+        { "en": "I agree with you.", "wrong": "Soy de acuerdo contigo.", "right": "Estoy de acuerdo contigo.", "why": "The phrase is estar de acuerdo. It never takes ser." },
+        { "en": "I'm against the idea.", "wrong": "Estoy en contra la idea.", "right": "Estoy en contra de la idea.", "why": "English says \"against the idea\" in one step. Spanish needs de after en contra." }
+      ],
+      "dialogue": {
+        "scene": "Lucía and Javi want to plan their summer holidays.",
+        "lines": [
+          { "who": "Lucía", "text": "Tengo una idea: este año vamos a la montaña.", "translation": "I have an idea: this year we're going to the mountains." },
+          { "who": "Javi", "text": "¿Otra vez? ¡Ni hablar! Quiero ir a la playa.", "translation": "Again? No way! I want to go to the beach." },
+          { "who": "Lucía", "text": "Estoy en contra. Hace demasiado calor.", "translation": "I'm against it. It's too hot." },
+          { "who": "Javi", "text": "No es verdad que haga demasiado calor.", "translation": "It isn't true that it's too hot." },
+          { "who": "Lucía", "text": "Siempre discutimos por las vacaciones.", "translation": "We always argue about the holidays." },
+          { "who": "Javi", "text": "Tienes razón. ¿Por qué no vamos a casa de mi madre?", "translation": "You're right. Why don't we go to my mother's?" },
+          { "who": "Lucía", "text": "¿A casa de tu madre? ¡Ni hablar!", "translation": "To your mother's? No way!" },
+          { "who": "Javi", "text": "Claro. Entonces, a la playa.", "translation": "Of course. To the beach, then." }
+        ],
+        "check": {
+          "q": "Which idea does Lucía refuse at the end?",
+          "options": ["Going to the mountains", "Arguing about the holidays", "Going to Javi's mother"],
+          "answer": 2,
+          "why": "¡Ni hablar! is her answer to a casa de mi madre. The mountains were her own idea."
+        }
+      },
+      "test": [
+        {
+          "q": "Someone you hardly know wants to borrow your new car. You refuse strongly. What do you say?",
+          "options": ["¡Claro!", "¡Ni hablar!", "Estoy de acuerdo."],
+          "answer": 1,
+          "why": "¡Ni hablar! means \"No way!\". ¡Claro! would hand over the keys."
+        },
+        {
+          "q": "Complete the sentence: Está claro que Eva ___ razón.",
+          "options": ["tiene", "tenga", "tener", "está"],
+          "answer": 0,
+          "why": "Está claro que presents a fact, so the normal form follows. And \"to be right\" is tener razón."
+        }
+      ],
+      "culture": "Discutir can mean \"to discuss\", but in everyday talk it usually means \"to argue\". Mis padres discuten sounds like a quarrel. For a calm talk about something, say hablar de: Hablamos de las vacaciones."
+    },
+    {
+      "slug": "por-or-para",
+      "title": "For and because of: por or para",
+      "goal": "Choose between por and para when English says \"for\".",
+      "description": "Por or para? See the difference in Spanish with clear pairs: goals, people and deadlines with para, reasons, prices, thanks and ways through with por.",
+      "intro": "You have used both words for a long time: por favor, para mí. English has \"for\" in both places, so it is time to see the idea behind them. One looks ahead to a goal. The other looks at the reason or the way.",
+      "sentence": {
+        "text": "Compro flores para mi madre por su cumpleaños.",
+        "translation": "I'm buying flowers for my mother for her birthday.",
+        "parts": [
+          { "t": "Compro", "means": "I'm buying" },
+          { "t": "flores", "means": "flowers" },
+          { "t": "para", "means": "for", "note": "The person who gets them: para.", "grammar": true },
+          { "t": "mi", "means": "my" },
+          { "t": "madre", "means": "mother" },
+          { "t": "por", "means": "for, because of", "note": "The reason for the flowers: por.", "grammar": true },
+          { "t": "su", "means": "her" },
+          { "t": "cumpleaños.", "means": "birthday" }
+        ]
+      },
+      "words": ["para", "por", "el-proyecto", "la-empresa", "el-destino", "por-eso", "gracias-a", "para-llevar"],
+      "grammar": {
+        "title": "Para looks ahead, por looks at the reason",
+        "body": [
+          "Para points to where something is going: the person who gets it (Es para ti), the goal (Estudio para aprobar), the deadline (Es para el lunes) or the destination (el tren para Sevilla).",
+          "Por gives the reason: Estoy aquí por trabajo, \"I'm here because of work\". That is why you say gracias por: the thing is the reason for your thanks.",
+          "Por is also the way through or along a place (por el parque), the part of the day (por la mañana) and what you give in exchange (veinte euros por el libro).",
+          "Two useful phrases: por eso means \"that's why\" and starts the result. Gracias a means \"thanks to\", when somebody or something helped."
+        ],
+        "pattern": "para + goal, person, deadline / por + reason, way, price",
+        "table": {
+          "head": ["para", "por"],
+          "rows": [
+            ["person: Es para ti.", "thanks: Gracias por todo."],
+            ["goal: Estudio para aprobar.", "reason: Estoy aquí por trabajo."],
+            ["deadline: Es para el lunes.", "part of the day: por la tarde"],
+            ["destination: el tren para Sevilla", "way: Paseamos por el parque."],
+            ["use: un vaso para agua", "price: veinte euros por el libro"]
+          ]
+        },
+        "examples": [
+          { "text": "Necesito el proyecto para el viernes.", "translation": "I need the project by Friday." },
+          { "text": "Perdí el tren, por eso llegué tarde.", "translation": "I missed the train, that's why I arrived late." },
+          { "text": "Encontré trabajo gracias a mi prima.", "translation": "I found work thanks to my cousin." }
+        ],
+        "tip": "Para is an arrow that points at a target. Por answers \"why?\" or \"which way?\".",
+        "check": {
+          "q": "You thank a friend for the dinner they cooked. What do you say?",
+          "options": ["Gracias para la cena.", "Gracias de la cena.", "Gracias por la cena."],
+          "answer": 2,
+          "why": "The dinner is the reason for your thanks, so it is gracias por."
+        }
+      },
+      "fill": [
+        { "text": "Este regalo es __ Nora. ¡No lo abras!", "translation": "This present is for Nora. Don't open it!", "options": ["para", "por", "a"], "answer": 0, "why": "Nora is the person who gets it: para." },
+        { "text": "Todas las tardes paseamos __ la playa.", "translation": "Every evening we walk along the beach.", "options": ["para", "por", "de"], "answer": 1, "why": "Through or along a place is por." },
+        {
+          "text": "Tengo que terminar el proyecto __ el viernes.",
+          "translation": "I have to finish the project by Friday.",
+          "options": ["por", "de", "para"],
+          "answer": 2,
+          "why": "A deadline is a point ahead of you: para el viernes."
+        }
+      ],
+      "build": [
+        { "en": "I work for a small company.", "tiles": ["Trabajo", "para", "una", "empresa", "pequeña."] },
+        { "en": "Two coffees to take away, please.", "tiles": ["Dos", "cafés", "para llevar,", "por favor."] },
+        { "en": "I lost my phone, that's why I didn't call you.", "tiles": ["Perdí", "el móvil,", "por eso", "no", "te", "llamé."] }
+      ],
+      "grow": [
+        { "text": "Voy a Madrid.", "translation": "I'm going to Madrid.", "note": "The destination with ir takes a." },
+        { "text": "Voy a Madrid por trabajo.", "translation": "I'm going to Madrid for work.", "note": "Work is the reason: por." },
+        { "text": "Voy a Madrid por trabajo, para ver a un cliente.", "translation": "I'm going to Madrid for work, to see a client.", "note": "The goal is an infinitive with para." },
+        {
+          "text": "Mañana por la mañana voy a Madrid por trabajo, para ver a un cliente.",
+          "translation": "Tomorrow morning I'm going to Madrid for work, to see a client.",
+          "note": "The first mañana is tomorrow. Por la mañana is \"in the morning\"."
+        }
+      ],
+      "mistakes": [
+        { "en": "Thank you for your help.", "wrong": "Gracias para tu ayuda.", "right": "Gracias por tu ayuda.", "why": "Thanks have a reason, so gracias goes with por." },
+        {
+          "en": "I've lived here for two years.",
+          "wrong": "Vivo aquí para dos años.",
+          "right": "Vivo aquí desde hace dos años.",
+          "why": "Not every \"for\" is por or para. For a time that is still running, use desde hace."
+        }
+      ],
+      "dialogue": {
+        "scene": "Diego stops at his usual café before work. The waiter knows him.",
+        "lines": [
+          { "who": "Waiter", "text": "¡Buenos días! ¿Un café?", "translation": "Good morning! A coffee?" },
+          { "who": "Diego", "text": "Hoy seis cafés para llevar, por favor.", "translation": "Six coffees to take away today, please." },
+          { "who": "Waiter", "text": "¿Seis? ¿Son todos para ti?", "translation": "Six? Are they all for you?" },
+          { "who": "Diego", "text": "No. Trabajamos en un proyecto para una empresa alemana.", "translation": "No. We're working on a project for a German company." },
+          { "who": "Waiter", "text": "¿Y para cuándo es el proyecto?", "translation": "And when is the project due?" },
+          { "who": "Diego", "text": "Para hoy. Por eso necesitamos café.", "translation": "Today. That's why we need coffee." },
+          { "who": "Waiter", "text": "Toma, siete. El último es gratis, por el esfuerzo.", "translation": "Here, seven. The last one is free, for the effort." },
+          { "who": "Diego", "text": "¡Muchas gracias por el café!", "translation": "Thank you very much for the coffee!" }
+        ],
+        "check": {
+          "q": "When does the project have to be ready?",
+          "options": ["In six days", "Today", "Next week"],
+          "answer": 1,
+          "why": "The waiter asks ¿Para cuándo es?, and Diego answers: Para hoy. Six is the number of coffees."
+        }
+      },
+      "test": [
+        { "q": "Complete the sentence: Vendí la bicicleta ___ cincuenta euros.", "options": ["por", "para", "de", "con"], "answer": 0, "why": "Money that you get in exchange goes with por." },
+        {
+          "q": "What does un tren para Sevilla mean?",
+          "options": ["a train through Seville", "a train from Seville", "a train to Seville"],
+          "answer": 2,
+          "why": "Para gives the destination, el destino. Through Seville would be por Sevilla."
+        }
+      ],
+      "culture": "When you order coffee or a sandwich, you may hear ¿Para tomar aquí o para llevar?, \"To have here or to take away?\". Para llevar works in Spain and in Latin America, on signs too."
+    },
+    {
+      "slug": "not-this-but-that",
+      "title": "Not this but that: sino",
+      "goal": "Correct a mistake and say what is really true.",
+      "description": "Pero or sino? Learn how Spanish corrects a mistake with sino and sino que, says not only but also, and clears up a misunderstanding. With a short story.",
+      "intro": "\"Not my brother but my cousin.\" English has one \"but\" for everything. Spanish has two: pero adds something, and sino puts the right thing in place of the wrong one.",
+      "sentence": {
+        "text": "No es mi hermano, sino mi primo.",
+        "translation": "He isn't my brother but my cousin.",
+        "parts": [
+          { "t": "No", "means": "not", "note": "Sino needs a no in the first part.", "grammar": true },
+          { "t": "es", "means": "he is" },
+          { "t": "mi", "means": "my" },
+          { "t": "hermano,", "means": "brother" },
+          { "t": "sino", "means": "but, but rather", "note": "It puts the right thing in place of the wrong one.", "grammar": true },
+          { "t": "mi", "means": "my" },
+          { "t": "primo.", "means": "cousin" }
+        ]
+      },
+      "words": ["sino", "confundir", "parecido", "el-malentendido", "sino-que", "en-realidad", "no-solo-sino-tambien", "al-contrario"],
+      "grammar": {
+        "title": "Pero adds, sino corrects",
+        "body": [
+          "After a no, sino says what is true instead: No quiero té, sino café. The second thing takes the place of the first.",
+          "Pero doesn't correct. It only adds another point: No es grande, pero es bonito. Both parts are true, so a no at the beginning doesn't mean that you need sino.",
+          "If a verb with its own ending follows, say sino que: No salió, sino que se quedó en casa.",
+          "\"Not only … but also\" is no solo … sino también: Habla no solo inglés, sino también alemán. With a new verb, que comes in again: No solo canta, sino que también baila."
+        ],
+        "pattern": "no … sino + thing / no … sino que + verb",
+        "table": {
+          "head": ["Use", "Example", "English"],
+          "rows": [
+            ["pero adds", "Es viejo, pero bueno.", "It's old but good."],
+            ["sino corrects", "No es viejo, sino nuevo.", "It isn't old but new."],
+            ["sino que + verb", "No llamó, sino que vino.", "He didn't call but came."],
+            ["not only, but also", "No solo es bueno, sino también barato.", "It isn't only good but also cheap."]
+          ]
+        },
+        "examples": [
+          { "text": "La reunión no es el lunes, sino el martes.", "translation": "The meeting isn't on Monday but on Tuesday." },
+          { "text": "No me llamó, sino que me escribió.", "translation": "She didn't call me but wrote to me." },
+          { "text": "Parece serio, pero en realidad es muy divertido.", "translation": "He looks serious, but he's actually great fun." }
+        ],
+        "tip": "Try \"but instead\" in English. If it fits, say sino. If it doesn't, say pero.",
+        "check": {
+          "q": "How do you say \"It isn't big, but it's pretty\"? You are talking about a flat.",
+          "options": ["No es grande, sino bonito.", "No es grande, pero es bonito.", "No es grande, sino que bonito."],
+          "answer": 1,
+          "why": "Pretty doesn't take the place of big. You add a second point, so you need pero."
+        }
+      },
+      "fill": [
+        {
+          "text": "El concierto no es hoy, __ mañana.",
+          "translation": "The concert isn't today but tomorrow.",
+          "options": ["pero", "sino que", "sino"],
+          "answer": 2,
+          "why": "Tomorrow takes the place of today: sino. There is no new verb, so no que."
+        },
+        {
+          "text": "No cogí el tren, __ fui en coche.",
+          "translation": "I didn't take the train but went by car.",
+          "options": ["sino que", "sino", "también"],
+          "answer": 0,
+          "why": "A new verb follows, fui, so sino needs que."
+        },
+        {
+          "text": "Estoy cansada, __ contenta.",
+          "translation": "I'm tired but happy. (a woman speaking)",
+          "options": ["sino", "pero", "sino que"],
+          "answer": 1,
+          "why": "Nothing is corrected here. She is both tired and happy, so it is pero."
+        }
+      ],
+      "build": [
+        { "en": "It wasn't a lie but a misunderstanding.", "tiles": ["No", "fue", "una mentira,", "sino", "un", "malentendido."] },
+        {
+          "en": "Rosa speaks not only English but also German.",
+          "tiles": ["Rosa", "habla", "no solo", "inglés,", "sino también", "alemán."],
+          "also": [["Rosa", "no solo", "habla", "inglés,", "sino también", "alemán."]]
+        },
+        { "en": "You're not bothering me. On the contrary! (to a friend)", "tiles": ["No", "me", "molestas.", "¡Al", "contrario!"] }
+      ],
+      "grow": [
+        { "text": "No soy Ana.", "translation": "I'm not Ana.", "note": "First, say what isn't true." },
+        { "text": "No soy Ana, sino su hermana.", "translation": "I'm not Ana but her sister.", "note": "Sino gives the right answer." },
+        { "text": "No soy Ana, sino su hermana, pero somos muy parecidas.", "translation": "I'm not Ana but her sister, but we look very alike.", "note": "Pero adds a new point. Nothing is corrected this time." },
+        {
+          "text": "No soy Ana, sino su hermana, pero somos muy parecidas y todo el mundo nos confunde.",
+          "translation": "I'm not Ana but her sister, but we look very alike and everybody mixes us up.",
+          "note": "Todo el mundo is \"everybody\", and it takes a verb for one: confunde."
+        }
+      ],
+      "mistakes": [
+        { "en": "It isn't red but blue.", "wrong": "No es rojo, pero azul.", "right": "No es rojo, sino azul.", "why": "Blue takes the place of red. After a no, that kind of \"but\" is sino." },
+        { "en": "He didn't call but came.", "wrong": "No llamó, sino vino.", "right": "No llamó, sino que vino.", "why": "Before a verb with its own ending, sino needs que." }
+      ],
+      "dialogue": {
+        "scene": "At a party in Bilbao, Tom waves to somebody he knows. Or does he?",
+        "lines": [
+          { "who": "Tom", "text": "¡Hola, Pablo! ¿Qué tal?", "translation": "Hi, Pablo! How are you?" },
+          { "who": "Leo", "text": "Perdona, no soy Pablo, sino Leo, su hermano.", "translation": "Sorry, I'm not Pablo but Leo, his brother." },
+          { "who": "Tom", "text": "¡Lo siento! Sois muy parecidos.", "translation": "I'm sorry! You look very alike." },
+          { "who": "Leo", "text": "No te preocupes. Todo el mundo nos confunde.", "translation": "Don't worry. Everybody mixes us up." },
+          { "who": "Tom", "text": "¿Está Pablo aquí? Le debo veinte euros.", "translation": "Is Pablo here? I owe him twenty euros." },
+          { "who": "Leo", "text": "¿Veinte euros? En realidad… ¡soy Pablo!", "translation": "Twenty euros? Actually… I'm Pablo!" }
+        ],
+        "check": {
+          "q": "Why does Leo suddenly say that he is Pablo?",
+          "options": ["He would like the money", "He is tired of the party", "He has mixed up the names"],
+          "answer": 0,
+          "why": "Tom owes Pablo twenty euros. Leo wouldn't mind being Pablo for that."
+        }
+      },
+      "story": {
+        "title": "The birthday cake",
+        "lines": [
+          { "text": "Mi vecino Luis me invitó a su cumpleaños: \"El sábado a las nueve, en mi casa.\"", "translation": "My neighbour Luis invited me to his birthday: \"On Saturday at nine, at my place.\"" },
+          { "text": "Preparé una tarta enorme y me puse un vestido rojo.", "translation": "I made an enormous cake and put on a red dress." },
+          { "text": "Llegué a las nueve, pero en la casa no había música.", "translation": "I arrived at nine, but there was no music in the house." },
+          { "text": "Luis abrió la puerta con una camiseta vieja y me miró sorprendido.", "translation": "Luis opened the door in an old T-shirt and looked at me in surprise." },
+          { "text": "\"¿La fiesta? No es este sábado, sino el próximo\", me dijo.", "translation": "\"The party? It isn't this Saturday but the next one,\" he told me." },
+          { "text": "¡Qué malentendido! No solo llegué una semana antes, sino que también desperté a su hijo.", "translation": "What a misunderstanding! I not only arrived a week early but also woke up his son." },
+          { "text": "Pero Luis no estaba enfadado. Al contrario: vio la tarta y sonrió.", "translation": "But Luis wasn't angry. On the contrary: he saw the cake and smiled." },
+          { "text": "Los tres comimos tarta hasta las once.", "translation": "The three of us ate cake until eleven." },
+          { "text": "Hoy es la fiesta. Esta vez no llevo una tarta, sino dos.", "translation": "Today is the party. This time I'm not bringing one cake but two." }
+        ],
+        "check": {
+          "q": "What had gone wrong the first time?",
+          "options": ["She had come to the wrong house", "She had forgotten the cake", "She had come a week too early"],
+          "answer": 2,
+          "why": "No es este sábado, sino el próximo: the house and the time were right, but the week was wrong."
+        }
+      },
+      "test": [
+        {
+          "q": "Your neighbour asks if the music bothers you. You love it. What do you say?",
+          "options": ["Me equivoqué.", "¡Al contrario!", "Es un malentendido."],
+          "answer": 1,
+          "why": "Al contrario means \"quite the opposite\": you even like it."
+        },
+        {
+          "q": "Complete the sentence: No vamos al cine, ___ al teatro.",
+          "options": ["pero", "sino que", "también", "sino"],
+          "answer": 3,
+          "why": "The theatre takes the place of the cinema, and there is no new verb: sino."
+        }
+      ],
+      "culture": "Don't mix up sino with si no from unit 15. Si no is two words and means \"if not\" or \"otherwise\". When you say it, the no is loud. Sino is said lightly, without stress. Spanish speakers sometimes confuse the two in writing as well."
+    }
+  ]
+}

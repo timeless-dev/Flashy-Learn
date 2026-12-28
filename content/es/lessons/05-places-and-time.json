@@ -1,0 +1,605 @@
+{
+  "slug": "places-and-time",
+  "title": "Places and time",
+  "goal": "Find your way in town, tell the time and talk about dates.",
+  "stage": "Start from zero",
+  "oldCheckpoint": 2,
+  "lessons": [
+    {
+      "slug": "ask-for-directions",
+      "title": "Ask for directions in Spanish",
+      "goal": "Ask if there is a place nearby, find out where it is and understand a simple answer.",
+      "description": "Find a bank, a pharmacy or the station in a Spanish-speaking city. Learn the difference between hay and está, ask your way and follow simple directions.",
+      "intro": "When you are in a new place, you need two questions: \"Is there one near here?\" and \"Where is it?\" Spanish uses a different verb for each. Hay sounds like the English word \"eye\", because the h is silent.",
+      "words": ["hay", "el-banco", "la-estacion", "cerca", "lejos", "la-farmacia", "la-calle", "el-parque"],
+      "grammar": {
+        "title": "Hay or está?",
+        "body": [
+          "Hay means \"there is\" and \"there are\". Use it when you ask or say that something exists. It goes with un, una, a number, or a noun on its own: Hay un banco. Hay dos bancos. The form never changes.",
+          "Está means \"is\" when you say where a particular thing is. It goes with el, la, mi or a name: El banco está aquí. You and the other person know which one you mean. For more than one thing, use están.",
+          "The usual mistake is to mix them. \"Está un banco aquí\" and \"hay el banco aquí\" are both wrong. If English has \"there is a\", use hay. If it has \"the ... is\", use está.",
+          "Cerca (near) and lejos (far) can stand alone: Está cerca. If you name the place, add de: cerca de la estación, lejos de Madrid."
+        ],
+        "pattern": "hay + un, una, number / el, la + noun + está",
+        "examples": [
+          { "text": "Hay un banco aquí.", "translation": "There is a bank here." },
+          { "text": "¿Dónde está la estación?", "translation": "Where is the station?" },
+          { "text": "Hay dos bancos en la estación.", "translation": "There are two banks in the station." }
+        ],
+        "tip": "Hay introduces something new. Está finds something you already know about.",
+        "check": {
+          "q": "You need any pharmacy, and you don't know if there is one. What do you ask?",
+          "options": ["¿Hay una farmacia aquí?", "¿Está una farmacia aquí?", "¿Hay la farmacia aquí?"],
+          "answer": 0,
+          "why": "You ask if one exists, so you need hay with una. Hay doesn't go with la here."
+        },
+        "table": {
+          "head": ["English", "Spanish", "Example"],
+          "rows": [
+            ["there is a …", "hay un, hay una", "Hay un parque."],
+            ["there are …", "hay + number or plural", "Hay dos parques."],
+            ["the … is", "el, la … está", "El parque está cerca."],
+            ["the … are", "los, las … están", "Los parques están lejos."]
+          ]
+        }
+      },
+      "dialogue": {
+        "scene": "A tourist stops Nuria in the street.",
+        "lines": [
+          { "who": "Tourist", "text": "Perdón, ¿hay una farmacia cerca?", "translation": "Excuse me, is there a pharmacy nearby?" },
+          { "who": "Nuria", "text": "Sí, hay una en esta calle.", "translation": "Yes, there's one in this street." },
+          { "who": "Tourist", "text": "¿Y dónde está la estación? ¿Está lejos?", "translation": "And where is the station? Is it far?" },
+          { "who": "Nuria", "text": "No, está cerca. Todo recto y luego a la derecha.", "translation": "No, it's near. Straight ahead and then to the right." },
+          { "who": "Tourist", "text": "Muchas gracias.", "translation": "Thank you very much." },
+          { "who": "Nuria", "text": "De nada. ¡Adiós!", "translation": "You're welcome. Goodbye!" }
+        ],
+        "check": {
+          "q": "How does the tourist get to the station?",
+          "options": ["Right, then straight ahead", "Straight ahead, then right", "By bus, because it is far"],
+          "answer": 1,
+          "why": "Todo recto means straight ahead, luego means then, and a la derecha means to the right."
+        }
+      },
+      "build": [
+        { "en": "There is a bank near the station.", "tiles": ["Hay", "un", "banco", "cerca", "de la", "estación."] },
+        { "en": "The pharmacy is not far.", "tiles": ["La", "farmacia", "no", "está", "lejos."] },
+        { "en": "Is there a park near here?", "tiles": ["¿Hay", "un", "parque", "cerca", "de aquí?"] }
+      ],
+      "test": [
+        {
+          "q": "Complete the sentence: En esta calle ___ tres farmacias.",
+          "options": ["está", "están", "hay"],
+          "answer": 2,
+          "why": "You say that three pharmacies exist there. With a number you use hay, for one thing or for many."
+        },
+        {
+          "q": "You and a friend want to go to your hotel. Complete the question: ¿Dónde ___ el hotel?",
+          "options": ["hay", "está", "son"],
+          "answer": 1,
+          "why": "You both know which hotel you mean, and you ask for its place, so you use está."
+        }
+      ],
+      "culture": "\"Left\" is a la izquierda. In Spain \"straight ahead\" is todo recto, but in much of Latin America it is derecho. Listen to the ending: derecho is straight ahead, a la derecha is to the right.",
+      "sentence": {
+        "text": "Hay un banco cerca, pero la estación está lejos.",
+        "translation": "There's a bank nearby, but the station is far away.",
+        "parts": [
+          { "t": "Hay", "means": "there is", "note": "It says that something exists. The same form for one and for many.", "grammar": true },
+          { "t": "un", "means": "a" },
+          { "t": "banco", "means": "bank" },
+          { "t": "cerca,", "means": "nearby" },
+          { "t": "pero", "means": "but" },
+          { "t": "la", "means": "the" },
+          { "t": "estación", "means": "station" },
+          { "t": "está", "means": "is", "note": "It says where a particular thing is.", "grammar": true },
+          { "t": "lejos.", "means": "far away" }
+        ]
+      },
+      "fill": [
+        { "text": "¿__ un banco en esta calle?", "translation": "Is there a bank in this street?", "options": ["Está", "Hay", "Son"], "answer": 1, "why": "You ask if a bank exists there. With un you need hay." },
+        { "text": "El parque __ muy lejos.", "translation": "The park is very far away.", "options": ["hay", "están", "está"], "answer": 2, "why": "El parque is a particular park, and you say where it is: está." },
+        { "text": "La farmacia está cerca __ la estación.", "translation": "The pharmacy is near the station.", "options": ["de", "con", "en"], "answer": 0, "why": "When you name the place, cerca needs de." }
+      ],
+      "grow": [
+        { "text": "Hay una farmacia.", "translation": "There's a pharmacy.", "note": "Something new: hay with una." },
+        { "text": "Hay una farmacia en esta calle.", "translation": "There's a pharmacy in this street.", "note": "The place comes after it." },
+        { "text": "Hay una farmacia en esta calle, cerca de la estación.", "translation": "There's a pharmacy in this street, near the station.", "note": "Cerca de makes the place more exact." },
+        {
+          "text": "Hay una farmacia en esta calle, cerca de la estación, pero no está abierta.",
+          "translation": "There's a pharmacy in this street, near the station, but it isn't open.",
+          "note": "Now both of you know which pharmacy you mean, so hay has done its job and está takes over."
+        }
+      ],
+      "mistakes": [
+        { "en": "There is a park here.", "wrong": "Es un parque aquí.", "right": "Hay un parque aquí.", "why": "\"There is\" has its own word, hay. Es un parque means \"It's a park\"." },
+        {
+          "en": "The bank is in this street.",
+          "wrong": "Hay el banco en esta calle.",
+          "right": "El banco está en esta calle.",
+          "why": "With el you mean a bank you both know about, and you say where it is. That is the job of está."
+        }
+      ]
+    },
+    {
+      "slug": "where-is-it",
+      "title": "On, under, next to: where things are",
+      "goal": "Say exactly where something or someone is.",
+      "description": "Say where things are in Spanish with en, sobre, debajo de, detrás de, al lado de and entre, and learn why de and el melt together into del.",
+      "intro": "\"It's in the living room\" is a start, but it doesn't find your keys. For that you need words like \"under\", \"behind\" and \"next to\". Most of them share the little word de, and that word does something interesting before el.",
+      "sentence": {
+        "text": "El baño está al lado del salón.",
+        "translation": "The bathroom is next to the living room.",
+        "parts": [
+          { "t": "El", "means": "the" },
+          { "t": "baño", "means": "bathroom" },
+          { "t": "está", "means": "is", "note": "Where something is goes with estar." },
+          { "t": "al lado", "means": "next, beside", "note": "Word for word \"at the side\".", "grammar": true },
+          { "t": "del", "means": "of the", "note": "de + el → del. The two words melt into one.", "grammar": true },
+          { "t": "salón.", "means": "living room" }
+        ]
+      },
+      "words": ["debajo", "al-lado-de", "entre", "detras", "delante", "en", "sobre", "el-banyo", "el-salon"],
+      "grammar": {
+        "title": "Place words with de, and de + el = del",
+        "body": [
+          "En is the word you need most. It covers \"in\", \"on\" and \"at\": en el bolso, en la mesa, en casa. If you want to stress that something is on top, use sobre: sobre la mesa.",
+          "Debajo (under), delante (in front), detrás (behind) and al lado (beside) need de before the thing: debajo de la mesa. En, sobre and entre don't: entre la cama y la puerta.",
+          "When de meets el, they become del: al lado del salón. Nothing changes with la, los and las: detrás de la puerta, delante de los libros. Él with a mark, \"he\", stays apart, and so does the El of a name: al lado de él, de El Salvador.",
+          "If the thing is clear, leave it out together with de: El baño está al lado, \"The bathroom is next door\"."
+        ],
+        "pattern": "está + debajo, delante, detrás, al lado + de + thing",
+        "table": {
+          "head": ["Spanish", "English", "Example"],
+          "rows": [
+            ["en", "in, on, at", "en la mesa"],
+            ["sobre", "on, on top of", "sobre la cama"],
+            ["debajo de", "under", "debajo de la silla"],
+            ["delante de", "in front of", "delante del hotel"],
+            ["detrás de", "behind", "detrás del sofá"],
+            ["al lado de", "next to", "al lado del baño"],
+            ["entre … y …", "between … and …", "entre el salón y la cocina"]
+          ]
+        },
+        "examples": [
+          { "text": "El gato está debajo de la cama.", "translation": "The cat is under the bed." },
+          { "text": "Mi casa está detrás del parque.", "translation": "My house is behind the park." },
+          { "text": "La farmacia está entre el banco y el hotel.", "translation": "The pharmacy is between the bank and the hotel." }
+        ],
+        "tip": "Two short words, one breath: whenever you want to say de el before a noun, squeeze it into del.",
+        "check": { "q": "How do you say \"in front of the hotel\"?", "options": ["delante el hotel", "delante de el hotel", "delante del hotel"], "answer": 2, "why": "Delante needs de before the thing, and de + el becomes del." }
+      },
+      "fill": [
+        {
+          "text": "Las llaves están __ del sofá.",
+          "translation": "The keys are under the sofa.",
+          "options": ["debajo", "detrás", "delante"],
+          "answer": 0,
+          "why": "\"Under\" is debajo de. Detrás is behind, and delante is in front."
+        },
+        { "text": "El baño está al lado __ cocina.", "translation": "The bathroom is next to the kitchen.", "options": ["del", "de la", "la"], "answer": 1, "why": "Cocina is feminine. De and la stay two words." },
+        {
+          "text": "Mi silla está __ la mesa y la ventana.",
+          "translation": "My chair is between the table and the window.",
+          "options": ["al lado", "detrás", "entre"],
+          "answer": 2,
+          "why": "There are two things, joined with y, so it is \"between\": entre. It needs no de."
+        }
+      ],
+      "build": [
+        { "en": "The living room is next to the kitchen.", "tiles": ["El", "salón", "está", "al lado", "de la", "cocina."] },
+        { "en": "The bank is between the hotel and the park.", "tiles": ["El", "banco", "está", "entre", "el hotel", "y", "el parque."] },
+        { "en": "What is there under the chair?", "tiles": ["¿Qué", "hay", "debajo", "de", "la", "silla?"] }
+      ],
+      "grow": [
+        { "text": "El gato está aquí.", "translation": "The cat is here.", "note": "Where something is: estar." },
+        { "text": "El gato está en el salón.", "translation": "The cat is in the living room.", "note": "En for the room." },
+        { "text": "El gato está en el salón, debajo del sofá.", "translation": "The cat is in the living room, under the sofa.", "note": "First the big place, then the exact one. De + el is del." },
+        {
+          "text": "El gato está en el salón, debajo del sofá, entre mis libros y tu chaqueta.",
+          "translation": "The cat is in the living room, under the sofa, between my books and your jacket.",
+          "note": "Entre joins its two things with y."
+        }
+      ],
+      "mistakes": [
+        {
+          "en": "The bathroom is next to the living room.",
+          "wrong": "El baño está al lado de el salón.",
+          "right": "El baño está al lado del salón.",
+          "why": "De and el can't stand side by side before a noun. They become del."
+        },
+        { "en": "The cat is under the table.", "wrong": "El gato está debajo la mesa.", "right": "El gato está debajo de la mesa.", "why": "\"Under\" is one word in English. Debajo needs de before the thing." }
+      ],
+      "dialogue": {
+        "scene": "Nora is at Pablo's flat for the first time. Pablo is at work, and she calls him.",
+        "lines": [
+          { "who": "Nora", "text": "Pablo, ¿dónde está el baño?", "translation": "Pablo, where's the bathroom?" },
+          { "who": "Pablo", "text": "Está entre la cocina y el salón.", "translation": "It's between the kitchen and the living room." },
+          { "who": "Nora", "text": "Pero aquí hay dos puertas.", "translation": "But there are two doors here." },
+          { "who": "Pablo", "text": "El baño está al lado del reloj grande.", "translation": "The bathroom is next to the big clock." },
+          { "who": "Nora", "text": "¿Y qué hay detrás de esta puerta?", "translation": "And what's behind this door?" },
+          { "who": "Pablo", "text": "Nora, ¡esa es la puerta de la calle!", "translation": "Nora, that's the front door!" },
+          { "who": "Nora", "text": "Ah… ¡Hola, vecina!", "translation": "Ah… Hello, neighbour!" }
+        ],
+        "check": {
+          "q": "Where is the bathroom?",
+          "options": ["Behind the front door", "Next to the big clock", "On the other side of the street"],
+          "answer": 1,
+          "why": "Pablo says: al lado del reloj grande. La puerta de la calle is the door that leads out of the flat."
+        }
+      },
+      "test": [
+        { "q": "Complete the sentence: Hay un parque delante ___ banco.", "options": ["del", "de la", "de el"], "answer": 0, "why": "Banco is masculine, and de + el is always written del before a noun." },
+        {
+          "q": "Which sentence means \"The park is behind the station\"?",
+          "options": ["La estación está detrás del parque.", "El parque está delante de la estación.", "El parque está detrás de la estación."],
+          "answer": 2,
+          "why": "What you talk about comes first, and the thing after de is the point you measure from."
+        }
+      ],
+      "culture": "In a bar in Spain, the sign for the toilets often says Aseos or Servicios. If you ask for el baño, people understand you everywhere. The living room is el salón in Spain and la sala in much of Latin America."
+    },
+    {
+      "slug": "go-places",
+      "title": "Go places: voy, vas, va",
+      "goal": "Say where you are going and who with, and ask others the same.",
+      "description": "Learn the Spanish verb ir, to go: voy, vas, va, vamos, vais, van. Say where you are going, use al and a la, and ask a friend ¿Adónde vas?",
+      "intro": "You can say where things are. Now you start moving: to work, to the pool, home. The verb for that is ir, one of the shortest and most useful verbs in Spanish. Its forms look nothing like ir, but they are quick to learn.",
+      "sentence": {
+        "text": "Voy al supermercado con mi madre.",
+        "translation": "I'm going to the supermarket with my mother.",
+        "parts": [
+          { "t": "Voy", "means": "I go, I'm going", "note": "From ir. It ends in -oy, like soy and estoy.", "grammar": true },
+          { "t": "al", "means": "to the", "note": "a + el → al. The two words melt into one.", "grammar": true },
+          { "t": "supermercado", "means": "supermarket" },
+          { "t": "con", "means": "with" },
+          { "t": "mi", "means": "my" },
+          { "t": "madre.", "means": "mother" }
+        ]
+      },
+      "words": ["ir", "al", "con", "el-supermercado", "adonde", "la-piscina", "la-biblioteca", "el-trabajo", "el-restaurante"],
+      "grammar": {
+        "title": "Ir + a, and a + el = al",
+        "body": [
+          "Ir means \"to go\". The forms are voy, vas, va, vamos, vais, van. Voy is both \"I go\" and \"I'm going\".",
+          "The place you are going to needs a: Voy a Madrid. Vamos a la piscina. When a meets el, they become al: Voy al parque. You know this from de + el = del. These are the only two pairs that melt like this.",
+          "\"Where\" with a movement is ¿Adónde?, which is a + dónde: ¿Adónde vas? In everyday speech many people also say ¿Dónde vas?",
+          "\"Home\" is a casa when you are on your way and en casa when you are there. Neither of them has la: Voy a casa. Estoy en casa."
+        ],
+        "pattern": "voy, vas, va, vamos, vais, van + a + place",
+        "table": {
+          "head": ["Who", "Form of ir", "Example"],
+          "rows": [
+            ["yo", "voy", "Voy al trabajo."],
+            ["tú", "vas", "¿Vas a casa?"],
+            ["él, ella, usted", "va", "Leo va a la biblioteca."],
+            ["nosotros", "vamos", "Vamos al parque."],
+            ["vosotros", "vais", "¿Adónde vais?"],
+            ["ellos, ellas, ustedes", "van", "Mis padres van al restaurante."]
+          ]
+        },
+        "examples": [
+          { "text": "Voy al trabajo.", "translation": "I'm going to work." },
+          { "text": "¿Adónde vas?", "translation": "Where are you going?" },
+          { "text": "Vamos a la piscina con nuestros amigos.", "translation": "We're going to the pool with our friends." }
+        ],
+        "tip": "Ask yourself if you are there or on your way. There: en. On your way: a.",
+        "check": {
+          "q": "How do you say \"I'm going to the restaurant\"?",
+          "options": ["Voy a el restaurante.", "Voy al restaurante.", "Voy en el restaurante."],
+          "answer": 1,
+          "why": "A movement needs a, and a + el becomes al. En would be for a place where you already are."
+        }
+      },
+      "fill": [
+        { "text": "¿Adónde __ tus hermanos?", "translation": "Where are your brothers going?", "options": ["va", "vais", "van"], "answer": 2, "why": "Tus hermanos are \"they\", so the form is van." },
+        { "text": "Vamos __ biblioteca.", "translation": "We're going to the library.", "options": ["a la", "al", "en la"], "answer": 0, "why": "Biblioteca is feminine, so a and la stay two words." },
+        { "text": "Nora va al trabajo __ Luis.", "translation": "Nora goes to work with Luis.", "options": ["entre", "con", "sobre"], "answer": 1, "why": "\"With\" is con." }
+      ],
+      "build": [
+        { "en": "We're going to the park with Marta.", "tiles": ["Vamos", "al", "parque", "con", "Marta."] },
+        { "en": "Where are your friends going? (to a friend)", "tiles": ["¿Adónde", "van", "tus", "amigos?"] },
+        { "en": "I'm not going to work, I'm going to the swimming pool.", "tiles": ["No voy", "al", "trabajo,", "voy", "a la", "piscina."] }
+      ],
+      "grow": [
+        { "text": "Voy al supermercado.", "translation": "I'm going to the supermarket.", "note": "Supermercado is masculine: a + el = al." },
+        { "text": "Voy al supermercado con Ana.", "translation": "I'm going to the supermarket with Ana.", "note": "Con adds the person." },
+        {
+          "text": "Voy al supermercado con Ana y luego a la piscina.",
+          "translation": "I'm going to the supermarket with Ana and then to the pool.",
+          "note": "You don't have to repeat voy, but the second place needs its own a."
+        },
+        {
+          "text": "Voy al supermercado con Ana y luego a la piscina. Y vosotros, ¿adónde vais?",
+          "translation": "I'm going to the supermarket with Ana and then to the pool. And you, where are you going?",
+          "note": "The question back, to several friends in Spain: vais."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm going to the park.", "wrong": "Voy a el parque.", "right": "Voy al parque.", "why": "A and el become al before a noun." },
+        { "en": "I'm going home.", "wrong": "Voy casa.", "right": "Voy a casa.", "why": "English needs no \"to\" before \"home\". Spanish does." }
+      ],
+      "dialogue": {
+        "scene": "Saturday morning. Javi meets his neighbour Irene in the street.",
+        "lines": [
+          { "who": "Javi", "text": "¡Hola, Irene! ¿Adónde vas?", "translation": "Hi, Irene! Where are you going?" },
+          { "who": "Irene", "text": "Voy a la biblioteca. Tengo un examen.", "translation": "I'm going to the library. I have an exam." },
+          { "who": "Javi", "text": "¿Con esa mochila tan grande?", "translation": "With such a big backpack?" },
+          { "who": "Irene", "text": "Bueno… y a la piscina.", "translation": "Well… and to the pool." },
+          { "who": "Javi", "text": "¿Con quién?", "translation": "Who with?" },
+          { "who": "Irene", "text": "Con Marcos. Y luego vamos al restaurante de su padre.", "translation": "With Marcos. And then we're going to his father's restaurant." },
+          { "who": "Javi", "text": "¿Y el examen?", "translation": "And the exam?" },
+          { "who": "Irene", "text": "El examen es muy fácil…", "translation": "The exam is very easy…" }
+        ],
+        "check": {
+          "q": "Where does Irene first say that she is going?",
+          "options": ["To the library", "To the pool", "To the restaurant"],
+          "answer": 0,
+          "why": "Her first answer is Voy a la biblioteca. The pool and the restaurant come out bit by bit."
+        }
+      },
+      "test": [
+        {
+          "q": "You are already at work. Your friend calls and asks where you are. What do you say?",
+          "options": ["Voy al trabajo.", "Estoy en el trabajo.", "Estoy al trabajo."],
+          "answer": 1,
+          "why": "You are there, so you need estar with en. Voy al trabajo means you are still on your way."
+        },
+        { "q": "Complete the sentence: Mi hermana y yo ___ a la piscina.", "options": ["voy", "van", "vais", "vamos"], "answer": 3, "why": "My sister and I are \"we\", so the form is vamos." }
+      ],
+      "culture": "La piscina has other names. In Mexico people swim in la alberca, and in Argentina in la pileta. In Spain, many blocks of flats have a pool that all the neighbours share. It is usually open only in summer."
+    },
+    {
+      "slug": "tell-the-time",
+      "title": "Tell the time and say days in Spanish",
+      "goal": "Ask and tell the time, and say what day something happens.",
+      "description": "Ask ¿Qué hora es? and answer with es la una or son las dos. Add half past, quarter past and quarter to, and talk about today, tomorrow and days of the week.",
+      "intro": "To tell the time in Spanish you need the numbers from one to twelve, and you know them all. One o'clock is special, and all the other hours follow the same pattern. You also learn words to say which day you mean.",
+      "words": ["que-hora-es", "y-media", "y-cuarto", "menos-cuarto", "hoy", "manyana", "el-lunes", "el-sabado"],
+      "grammar": {
+        "title": "Es la una, son las dos",
+        "body": [
+          "One o'clock is a single hour, so you say es la una. From two o'clock on there is more than one hour, so you say son las: son las dos, son las tres. English always uses \"it's\", so many learners say \"es dos\". Remember both son and las.",
+          "Then add the minutes. Y media is half past, y cuarto is quarter past. For quarter to, name the next hour and take a quarter away: 4:45 is las cinco menos cuarto.",
+          "To say at what time something happens, use a in place of es or son: a la una, a las dos."
+        ],
+        "pattern": "es la una / son las + hour, then y ... or menos ...",
+        "examples": [
+          { "text": "Es la una y media.", "translation": "It's half past one." },
+          { "text": "Son las dos y cuarto.", "translation": "It's a quarter past two." },
+          { "text": "Son las cinco menos cuarto.", "translation": "It's a quarter to five." }
+        ],
+        "tip": "One hour: es la. More hours: son las. The s in son goes with the s in las.",
+        "check": {
+          "q": "Your watch shows 1:15. What time is it?",
+          "options": ["Son las una y cuarto.", "Es una y cuarto.", "Es la una y cuarto."],
+          "answer": 2,
+          "why": "One o'clock takes es and la. The quarter doesn't change that."
+        },
+        "table": {
+          "head": ["Clock", "Spanish"],
+          "rows": [
+            ["1:00", "Es la una."],
+            ["2:00", "Son las dos."],
+            ["2:10", "Son las dos y diez."],
+            ["2:15", "Son las dos y cuarto."],
+            ["2:30", "Son las dos y media."],
+            ["2:45", "Son las tres menos cuarto."],
+            ["2:50", "Son las tres menos diez."]
+          ]
+        }
+      },
+      "dialogue": {
+        "scene": "Inés is getting ready to go to the cinema with her friend Raúl.",
+        "lines": [
+          { "who": "Inés", "text": "Raúl, ¿qué hora es?", "translation": "Raúl, what time is it?" },
+          { "who": "Raúl", "text": "Son las seis y media.", "translation": "It's half past six." },
+          { "who": "Inés", "text": "¡Qué tarde! La película es a las siete menos cuarto.", "translation": "It's so late! The film is at a quarter to seven." },
+          { "who": "Raúl", "text": "Sí, pero no es hoy. Es mañana.", "translation": "Yes, but it isn't today. It's tomorrow." },
+          { "who": "Inés", "text": "¿Mañana? ¿El sábado?", "translation": "Tomorrow? On Saturday?" },
+          { "who": "Raúl", "text": "Sí. Hoy es viernes.", "translation": "Yes. Today is Friday." }
+        ],
+        "check": {
+          "q": "When is the film?",
+          "options": ["On Saturday at 6:45", "On Friday at 6:45", "On Saturday at 7:15"],
+          "answer": 0,
+          "why": "Las siete menos cuarto is seven minus a quarter, so 6:45. Today is Friday, and the film is tomorrow."
+        }
+      },
+      "build": [
+        {
+          "en": "The class is tomorrow at three.",
+          "tiles": ["La", "clase", "es", "mañana", "a las", "tres."],
+          "also": [["La", "clase", "mañana", "es", "a las", "tres."]]
+        },
+        { "en": "It's a quarter to ten.", "tiles": ["Son", "las", "diez", "menos", "cuarto."] },
+        { "en": "What time is the class today?", "tiles": ["¿A qué", "hora", "es", "la", "clase", "hoy?"] }
+      ],
+      "test": [
+        {
+          "q": "It is 8:30. Which sentence is right?",
+          "options": ["Es las ocho y media.", "Son las ocho y media.", "Son ocho y media.", "Son las ocho y cuarto."],
+          "answer": 1,
+          "why": "Eight is more than one hour, so you need son las. Y media adds the half hour."
+        },
+        {
+          "q": "The film starts at one. Complete the sentence: La película es ___ una.",
+          "options": ["a las", "son las", "a la"],
+          "answer": 2,
+          "why": "\"At\" a time is a. One o'clock takes la, not las, so it is a la una."
+        }
+      ],
+      "culture": "Days of the week have no capital letter in Spanish, and \"on Monday\" is simply el lunes. For a quarter to three, people in Spain say las tres menos cuarto, while in much of Latin America you hear un cuarto para las tres.",
+      "sentence": {
+        "text": "La clase es el lunes a las cinco y media.",
+        "translation": "The class is on Monday at half past five.",
+        "parts": [
+          { "t": "La", "means": "the" },
+          { "t": "clase", "means": "class" },
+          { "t": "es", "means": "is" },
+          { "t": "el", "means": "the, on", "note": "\"On Monday\" is el lunes, without a word for \"on\"." },
+          { "t": "lunes", "means": "Monday" },
+          { "t": "a", "means": "at", "note": "It says at what time something happens.", "grammar": true },
+          { "t": "las", "means": "the", "note": "It stands for las horas, \"the hours\".", "grammar": true },
+          { "t": "cinco", "means": "five" },
+          { "t": "y media.", "means": "and a half", "note": "Half an hour after five.", "grammar": true }
+        ]
+      },
+      "fill": [
+        {
+          "text": "__ las cuatro y cuarto.",
+          "translation": "It's a quarter past four.",
+          "options": ["Es", "Son", "Están"],
+          "answer": 1,
+          "why": "Four is more than one hour, so you need son. The time always goes with ser."
+        },
+        { "text": "El examen es __ las nueve.", "translation": "The exam is at nine.", "options": ["a", "en", "son"], "answer": 0, "why": "\"At\" with a time is a: a las nueve." },
+        { "text": "Son las diez __ cuarto.", "translation": "It's a quarter to ten.", "options": ["y", "media", "menos"], "answer": 2, "why": "Before the full hour you take the quarter away: menos." }
+      ],
+      "grow": [
+        { "text": "Es la una.", "translation": "It's one o'clock.", "note": "One hour: es la." },
+        { "text": "Es la una y media.", "translation": "It's half past one.", "note": "Y media adds half an hour." },
+        { "text": "Es la una y media y hoy es sábado.", "translation": "It's half past one and today is Saturday.", "note": "After hoy es, the day stands without el." },
+        {
+          "text": "Es la una y media, hoy es sábado y no voy al trabajo.",
+          "translation": "It's half past one, today is Saturday and I'm not going to work.",
+          "note": "The verb with no comes last, and so does the good news."
+        }
+      ],
+      "mistakes": [
+        { "en": "It's two o'clock.", "wrong": "Es dos.", "right": "Son las dos.", "why": "Two hours are more than one, so it is son, and the hour needs las." },
+        { "en": "The class is at ten.", "wrong": "La clase es en las diez.", "right": "La clase es a las diez.", "why": "For a time on the clock, \"at\" is a, never en." }
+      ]
+    },
+    {
+      "slug": "days-and-dates",
+      "title": "Days, months and dates",
+      "goal": "Say on which day something happens and give a date.",
+      "description": "Learn the days and months in Spanish and how to say on Friday, on Fridays, from Monday to Friday and in August, and give dates such as your birthday.",
+      "intro": "When is the party? On which day is your birthday? You know lunes and sábado. Here come the other days, the months and the date. The best news is that you can forget the word \"on\".",
+      "sentence": {
+        "text": "Mi cumpleaños es el cinco de agosto.",
+        "translation": "My birthday is on the fifth of August.",
+        "parts": [
+          { "t": "Mi", "means": "my" },
+          { "t": "cumpleaños", "means": "birthday", "note": "It ends in -s, but it is one birthday: el cumpleaños." },
+          { "t": "es", "means": "is" },
+          { "t": "el", "means": "the, on", "note": "It does the job of \"on the\".", "grammar": true },
+          { "t": "cinco", "means": "five", "note": "A plain number, not \"fifth\".", "grammar": true },
+          { "t": "de", "means": "of", "grammar": true },
+          { "t": "agosto.", "means": "August", "note": "Months have a small letter." }
+        ]
+      },
+      "words": ["la-semana", "el-viernes", "agosto", "el-cumpleanyos", "el-domingo", "el-mes", "la-fiesta", "la-fecha", "que-dia-es-hoy"],
+      "grammar": {
+        "title": "El viernes, los viernes, el cinco de agosto",
+        "body": [
+          "The week, la semana, starts with lunes: lunes, martes, miércoles, jueves, viernes, sábado, domingo. \"On Friday\" is el viernes, and \"on Fridays\" is los viernes. Only sábado and domingo get an extra -s: los domingos.",
+          "The months are enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre and diciembre. \"In August\" is en agosto. Here you do need en.",
+          "For the date, say el, the plain number, de and the month: el tres de mayo. The first of the month is usually el uno in Spain and el primero in Latin America.",
+          "To ask, say ¿Qué día es hoy? The answer can be the day, Es viernes, or the date, Es tres de mayo. \"From Monday to Friday\" is de lunes a viernes."
+        ],
+        "pattern": "el + day / el + number + de + month / en + month",
+        "table": {
+          "head": ["When", "Spanish", "Example"],
+          "rows": [
+            ["one day", "el viernes", "El viernes voy al restaurante."],
+            ["every week", "los viernes", "Los viernes trabajo en casa."],
+            ["from … to …", "de lunes a viernes", "Trabajo de lunes a viernes."],
+            ["a date", "el dos de mayo", "La fiesta es el dos de mayo."],
+            ["a month", "en agosto", "En agosto no trabajo."]
+          ]
+        },
+        "examples": [
+          { "text": "El domingo no trabajo.", "translation": "I'm not working on Sunday." },
+          { "text": "Los domingos comemos en casa de mi abuela.", "translation": "On Sundays we have lunch at my grandmother's." },
+          { "text": "Mi cumpleaños es el tres de mayo.", "translation": "My birthday is on the third of May." }
+        ],
+        "tip": "One day: el. Every week: los. A month: en. That is all you need for \"on\" and \"in\".",
+        "check": {
+          "q": "How do you say \"On Fridays I work at home\"?",
+          "options": ["En los viernes trabajo en casa.", "El viernes trabajo en casa.", "Los viernes trabajo en casa."],
+          "answer": 2,
+          "why": "Every week is los viernes. El viernes is only one Friday, and there is no word for \"on\"."
+        }
+      },
+      "fill": [
+        { "text": "La fiesta es __ sábado.", "translation": "The party is on Saturday.", "options": ["al", "el", "los"], "answer": 1, "why": "One day, so \"on\" is el. Los would be every Saturday." },
+        {
+          "text": "Mi cumpleaños es el dos __ agosto.",
+          "translation": "My birthday is on the second of August.",
+          "options": ["en", "a", "de"],
+          "answer": 2,
+          "why": "In a date, de stands between the number and the month."
+        },
+        { "text": "Trabajo de lunes __ viernes.", "translation": "I work from Monday to Friday.", "options": ["a", "y", "en"], "answer": 0, "why": "\"From … to …\" is de … a …, with days, months and times." }
+      ],
+      "build": [
+        {
+          "en": "The party is on Friday at nine.",
+          "tiles": ["La", "fiesta", "es", "el viernes", "a las nueve."],
+          "also": [["La", "fiesta", "el viernes", "es", "a las nueve."]]
+        },
+        { "en": "My birthday is on the tenth of May.", "tiles": ["Mi", "cumpleaños", "es", "el", "diez", "de", "mayo."] },
+        { "en": "Where do you go on Sundays? (to a friend)", "tiles": ["¿Adónde", "vas", "los", "domingos?"] }
+      ],
+      "grow": [
+        { "text": "Trabajo los lunes.", "translation": "I work on Mondays.", "note": "Los for every Monday." },
+        { "text": "Trabajo de lunes a viernes.", "translation": "I work from Monday to Friday.", "note": "De … a …, and the days need no article." },
+        { "text": "Trabajo de lunes a viernes, pero en agosto no.", "translation": "I work from Monday to Friday, but not in August.", "note": "A month goes with en. No at the end saves you a second verb." },
+        {
+          "text": "Trabajo de lunes a viernes, pero en agosto no, porque voy a México.",
+          "translation": "I work from Monday to Friday, but not in August, because I'm going to Mexico.",
+          "note": "Porque gives the reason."
+        }
+      ],
+      "mistakes": [
+        { "en": "I'm working on Monday.", "wrong": "Trabajo en el lunes.", "right": "Trabajo el lunes.", "why": "\"On\" has no translation here. El lunes already says it." },
+        { "en": "It's the third of August.", "wrong": "Es el tercero de agosto.", "right": "Es el tres de agosto.", "why": "English counts \"third\", \"fourth\". Spanish uses the plain number: tres, cuatro." }
+      ],
+      "dialogue": {
+        "scene": "Eva and Luis are planning a surprise for their friend Pablo.",
+        "lines": [
+          { "who": "Eva", "text": "¿Qué día es hoy?", "translation": "What day is it today?" },
+          { "who": "Luis", "text": "Hoy es viernes.", "translation": "Today is Friday." },
+          { "who": "Eva", "text": "No, la fecha.", "translation": "No, the date." },
+          { "who": "Luis", "text": "Nueve de mayo. ¿Por qué?", "translation": "The ninth of May. Why?" },
+          { "who": "Eva", "text": "¡Mañana es el cumpleaños de Pablo!", "translation": "Tomorrow is Pablo's birthday!" },
+          { "who": "Luis", "text": "No, su cumpleaños es el diez de junio.", "translation": "No, his birthday is on the tenth of June." },
+          { "who": "Eva", "text": "¿En junio? ¡Pero la fiesta es mañana!", "translation": "In June? But the party is tomorrow!" },
+          { "who": "Luis", "text": "Muy bien. Una fiesta es una fiesta.", "translation": "Fine. A party is a party." }
+        ],
+        "check": { "q": "When is Pablo's birthday?", "options": ["On 10 June", "On 9 May", "On 10 May"], "answer": 0, "why": "Luis says el diez de junio. Eva has the right day, but the wrong month." }
+      },
+      "story": {
+        "title": "My grandmother's week",
+        "lines": [
+          { "text": "Mi abuela tiene ochenta años, pero no está mucho en casa.", "translation": "My grandmother is eighty, but she isn't at home much." },
+          { "text": "Los lunes va a la piscina con sus vecinas.", "translation": "On Mondays she goes to the pool with her neighbours." },
+          { "text": "Los miércoles estudia inglés en la biblioteca.", "translation": "On Wednesdays she studies English at the library." },
+          { "text": "Los viernes come en un restaurante con sus amigos.", "translation": "On Fridays she has lunch in a restaurant with her friends." },
+          { "text": "Los sábados hay música en el parque, y ella va a las ocho.", "translation": "On Saturdays there's music in the park, and she goes at eight." },
+          { "text": "Este domingo es su cumpleaños, y yo quiero una fiesta en mi casa.", "translation": "This Sunday is her birthday, and I want a party at my place." },
+          { "text": "Abuela, ¿comemos en mi casa el domingo?", "translation": "Grandma, shall we have lunch at my place on Sunday?" },
+          { "text": "No, el domingo no. ¡Voy a una fiesta en la playa!", "translation": "No, not on Sunday. I'm going to a party on the beach!" },
+          { "text": "Yo tengo veinte años. ¿Y dónde estoy los sábados? En el sofá.", "translation": "I'm twenty. And where am I on Saturdays? On the sofa." }
+        ],
+        "check": {
+          "q": "What does the grandmother do on her birthday?",
+          "options": ["She has lunch at home", "She studies at the library", "She goes to a party on the beach"],
+          "answer": 2,
+          "why": "Her birthday is on Sunday, and she says: Voy a una fiesta en la playa."
+        }
+      },
+      "test": [
+        {
+          "q": "It is Friday. Someone asks you: ¿Qué día es hoy? What do you say?",
+          "options": ["Hoy está viernes.", "Hoy es viernes.", "Hoy hay viernes."],
+          "answer": 1,
+          "why": "The day goes with ser, like the time: es viernes."
+        },
+        { "q": "You are travelling to Peru in the month of August. Complete the sentence: ___ agosto voy a Perú.", "options": ["En", "El", "A"], "answer": 0, "why": "Months go with en. Only days and dates go with el." }
+      ],
+      "culture": "The unlucky day in Spain isn't Friday the 13th. It is Tuesday the 13th, martes trece, and the same is true in much of Latin America."
+    }
+  ]
+}
