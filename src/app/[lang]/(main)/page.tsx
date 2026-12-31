@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { LevelsPreview, TipCard, TodayCard, TopicsSection, WeekStrip } from "@/components/dashboard/dashboard";
+import { Shortcuts } from "@/components/dashboard/shortcuts";
 import { GamesSection } from "@/components/games/games-list";
 import { ScriptTile } from "@/components/alphabet/script-tile";
 import { RankedCard } from "@/components/ranked/ranked-card";
@@ -33,6 +34,9 @@ export default function LanguageHome({ params }: PageProps<"/[lang]">) {
       <Suspense fallback={<Skeleton className="h-64 rounded-[2rem]" />}>
         <Lessons params={params} />
       </Suspense>
+      <Suspense fallback={<Skeleton className="h-48 rounded-[2rem]" />}>
+        <JumpIn params={params} />
+      </Suspense>
       <Suspense fallback={<Skeleton className="h-36 rounded-[2rem]" />}>
         <Script params={params} />
       </Suspense>
@@ -56,6 +60,12 @@ async function Today({ params }: { params: Params }) {
 async function Lessons({ params }: { params: Params }) {
   const lessons = lessonRefs((await params).lang);
   return lessons.length ? <LessonsCard lessons={lessons} /> : null;
+}
+
+async function JumpIn({ params }: { params: Params }) {
+  const { lang } = await params;
+  const exams = await getExams(lang);
+  return <Shortcuts lang={lang} examName={exams[0]?.name} />;
 }
 
 async function Script({ params }: { params: Params }) {

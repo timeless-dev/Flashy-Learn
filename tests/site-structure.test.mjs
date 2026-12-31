@@ -15,6 +15,11 @@ test("matching and filling blanks are practice, not games", () => {
   for (const g of GAMES) assert.ok(!practice.includes(g.id), g.id);
 });
 
+test("every way to practise has a page to open straight away", () => {
+  for (const m of MODES) assert.ok(existsSync(new URL(`../src/app/[lang]/(focus)/${m.path}/page.tsx`, import.meta.url)), m.path);
+  assert.equal(modeHref("ja", MODES.find((m) => m.id === "listening")), "/ja/quiz?type=listening");
+});
+
 test("every game has a page under /games, and keeps a topic or level", () => {
   for (const g of GAMES) {
     assert.match(g.path, /^games\/[a-z-]+$/);

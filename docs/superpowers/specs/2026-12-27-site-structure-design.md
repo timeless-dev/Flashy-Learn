@@ -24,7 +24,9 @@ familiar with a language. Games are for playing, and have a place of their own.
 - **Languages** (`/languages`): all languages with a search by English name, own name, exam, letters or a common other name ("Mandarin").
 - **Landing page:** small language cards leading to `/languages`; the Play section shows Memory and leads to the games of the chosen language.
 - **Language page** (`/learn/korean`): links to Games, and names the exam in its nav.
-- **Home of a language:** lessons, practice and the letters, then short previews of topics, games and exam levels.
+- **Landing page, "Then see what stuck":** a small card per way to practise. It asks for the language, then opens the activity itself.
+- **Logo:** always leads to the landing page, also inside a language, where Home in the nav leads to that language's own page.
+- **Home of a language:** lessons and practice, a shortcut to every activity and game, the letters, then short previews of topics, games and exam levels.
 
 ## How it is built
 

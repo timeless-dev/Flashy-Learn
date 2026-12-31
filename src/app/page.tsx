@@ -2,7 +2,6 @@ import { Brain, Ear, Search, Undo2 } from "lucide-react";
 import type { Metadata } from "next";
 import { Dela_Gothic_One } from "next/font/google";
 import Link from "next/link";
-import { MODE_ICONS } from "@/components/dashboard/mode-icons";
 import { MoreGames } from "@/components/games/more-games";
 import { LandingPage } from "@/components/landing/chrome";
 import { ContinueCta } from "@/components/landing/continue-cta";
@@ -11,10 +10,10 @@ import { Goodbye } from "@/components/landing/goodbye";
 import { FRIENDS } from "@/components/landing/languages/friends";
 import { LessonTaster } from "@/components/landing/lesson-taster";
 import { MemoryTeaser } from "@/components/landing/memory-teaser";
+import { ModePicker } from "@/components/landing/mode-picker";
 import { MottoHero } from "@/components/landing/motto-hero";
 import { TasterLanguages, Tasters } from "@/components/landing/tasters";
 import { buttonVariants } from "@/components/ui/button";
-import { color } from "@/lib/colors";
 import { getLanguages } from "@/lib/content";
 import { landingHref } from "@/lib/landing";
 import { MODES } from "@/lib/modes";
@@ -225,16 +224,7 @@ export default async function Home() {
         <section id="test" className="px-3 py-10 text-center sm:px-6 sm:py-14">
           <h2 className="font-display text-balance text-4xl uppercase leading-[0.92] sm:text-6xl">Then see what stuck</h2>
           <p className="mx-auto mt-4 max-w-lg text-balance text-lg font-medium leading-snug">Quizzes, matching and fill the blank ask about each word in a new way, and exam practice shows how you’d do on the real test.</p>
-          <ul className="mx-auto mt-7 flex max-w-5xl flex-wrap justify-center gap-2.5 sm:gap-3">
-            {TESTS.map((m) => {
-              const Icon = MODE_ICONS[m.id];
-              return (
-                <li key={m.id} className={cn("flex items-center gap-2.5 rounded-full px-5 py-3 font-bold text-ink", color(m.color).pop)}>
-                  <Icon className="size-5" strokeWidth={2.25} /> {m.title}
-                </li>
-              );
-            })}
-          </ul>
+          <ModePicker modes={TESTS} languages={open.map(({ code, name, native_name }) => ({ code, name, native_name }))} />
         </section>
 
         <section id="why" className="poster bg-ink px-5 py-14 text-cream sm:px-10 sm:py-20">
