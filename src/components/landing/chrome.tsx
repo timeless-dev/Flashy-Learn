@@ -3,6 +3,7 @@ import type { Language } from "@/lib/types";
 import { landingHref } from "@/lib/landing";
 import { TAGLINE } from "@/lib/site";
 import { cn } from "@/lib/utils";
+import { FeedbackButton } from "../feedback-button";
 import { Logo } from "../nav/logo";
 import { AccountLinks } from "./account-links";
 
@@ -49,7 +50,7 @@ export function LandingPage({
         <AccountLinks languages={target} pickHref={pickHref} />
       </header>
       <main className="contents">{children}</main>
-      <footer className="flex flex-wrap items-center justify-between gap-4 px-4 py-6">
+      <footer className="flex flex-wrap items-center justify-between gap-4 px-4 pb-24 pt-6">
         <div>
           <Logo />
           <p className="mt-1 text-sm font-bold">{TAGLINE}.</p>
@@ -71,6 +72,7 @@ export function LandingPage({
           </Link>
         </nav>
       </footer>
+      <FeedbackButton />
     </div>
   );
 }

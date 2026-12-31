@@ -88,6 +88,8 @@ const DID: Record<string, string> = {
   "level.save": "Edited the level",
   "reports.fixed": "Fixed reports on",
   "reports.dismissed": "Dismissed reports on",
+  "feedback.done": "Marked as done:",
+  "feedback.open": "Reopened:",
   "user.block": "Blocked",
   "user.unblock": "Unblocked",
   "user.rename": "Renamed a player to",

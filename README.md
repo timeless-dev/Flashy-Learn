@@ -221,17 +221,27 @@ counts, and points add up on a leaderboard per language (`/ko/leaderboard`).
 - **Nicknames** are public and not filtered. To rename or remove someone, edit the `ranked_players` table.
 - **Rules and reasons:** `docs/superpowers/specs/2026-12-24-ranked-exams-design.md`
 
+## Export to Anki
+
+Every topic page has an **Export to Anki** button. It downloads the topic as an `.apkg` file with the meaning, reading, example and notes of
+every word. Anki reads the words aloud with the device's own voice.
+
+- Importing a topic again updates its words and keeps the learner's progress in Anki.
+- A word in two topics is one card in Anki. It stays in the deck that was imported first and is tagged with both topics.
+- The deck is made in `src/lib/anki.ts`.
+
 ## Admin panel
 
-`/admin` manages users, words, categories and reports, and shows how many people use the site.
+`/admin` manages users, words, categories, reports and feedback, and shows how many people use the site.
 
-- **Set up:** run [`supabase/migrations/20261226000000_admin.sql`](supabase/migrations/20261226000000_admin.sql) in the Supabase SQL editor, after the other migrations. If you ever run an older migration again, finish with this one, or hidden words come back.
+- **Set up:** run [`supabase/migrations/20261226000000_admin.sql`](supabase/migrations/20261226000000_admin.sql) in the Supabase SQL editor, after the other migrations. Then run [`20261231000000_feedback.sql`](supabase/migrations/20261231000000_feedback.sql) for the feedback button. If you ever run an older migration again, finish with these two in the same order, or hidden words come back and the panel can't open feedback.
 - **Add an admin:** sign up on the site first, then run this line in the SQL editor with your own email:
   ```sql
   insert into public.admins (user_id) select id from auth.users where email = 'you@example.com';
   ```
   To remove one, delete their row from `admins`. Nobody can change this table from a browser.
 - **Words and categories:** Supabase is the source of truth once content is seeded. An edit in the panel does not change the JSON files, and `npm run seed` does not undo it. Questions, exams and script characters still come from the files. Hiding keeps learners' progress, and nothing is deleted.
+- **Feedback:** the button at the bottom right of every page, except in the middle of a session, sends a message to `/admin/feedback` with the page it was sent from and, for someone signed in, their account. Guests can send 200 a day together, an account 20 (change it in `send_feedback`).
 - **What is counted:** a random ID per browser, visits, pages per visit, country, device type, the site they came from and the languages they open. No name, email or IP address is stored with it. Bots and admins are left out, and a day counts at most 10,000 new visitors so that made-up ones can't fill the database (change it in `record_visit`). Visitors from places where the law asks for consent are asked first, and anyone can turn counting off in Settings.
 - **For ad partners:** **Audience → Partner summary** prints one page without personal details or revenue. The revenue figure on the other pages is only an estimate from a rate you type in.
 - **Rules and reasons:** `docs/superpowers/specs/2026-12-26-admin-panel-design.md`
@@ -247,7 +257,7 @@ src/app/
   learn/[language]/      landing page for one language, e.g. /learn/korean
   [lang]/(main)/         dashboard, lessons, topics, levels, practice hub, alphabet, progress, leaderboard
   [lang]/(focus)/        distraction-free lessons, study, quiz, match, exam and ranked sessions
-  api/[lang]/            queue, practice, questions endpoints; api/revalidate
+  api/[lang]/            queue, practice, questions, anki endpoints; api/revalidate
   admin/                 the admin panel; api/admin, api/visit
   auth/callback, login, settings
 src/lib/
