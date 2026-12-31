@@ -152,6 +152,13 @@ export async function getCardDetails(lang: string, ids: string[]): Promise<CardD
   }));
 }
 
+/** Every word of a topic or level with all its details, in the order of its list. */
+export async function getFullDeck(lang: string, scope: Scope) {
+  const ids = (await getDeckCards(lang, scope)).map((c) => c.id);
+  const groups = Array.from({ length: Math.ceil(ids.length / 100) }, (_, i) => ids.slice(i * 100, (i + 1) * 100));
+  return (await Promise.all(groups.map((g) => getCardsByIds(lang, g)))).flat();
+}
+
 export async function getNewCards(lang: string, scope: Scope, excludeIds: string[], limit: number) {
   return (await source.newCards(lang, scope, excludeIds, limit)).map(readableCard);
 }

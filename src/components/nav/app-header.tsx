@@ -112,7 +112,7 @@ export function AppHeader({ languages, examNames }: { languages: Language[]; exa
   return (
     <header className="sticky top-0 z-40 px-3 pt-3 sm:px-5">
       <div className="mx-auto flex h-16 max-w-[69rem] items-center gap-3 rounded-[1.5rem] bg-tomato pl-4 pr-3 text-cream shadow-lift sm:pl-5">
-        <Logo href={`/${language.code}`} compact />
+        <Logo compact />
         <LanguageSwitcher current={language} languages={languages} />
         <nav className="font-display hidden items-center text-lg uppercase leading-none lg:flex" aria-label="Main">
           {items.map((it) => {

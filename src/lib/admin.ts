@@ -221,6 +221,30 @@ export interface ReportedWord {
 export const getReports = (status: ReportStatus) => call<ReportedWord[]>("admin_reports", { p_status: status });
 export const resolveReports = (card: string, status: "fixed" | "dismissed") => call<void>("admin_resolve_reports", { p_card: card, p_status: status });
 
+// ── Feedback ─────────────────────────────────────────────────────────────────
+
+export const FEEDBACK_MIGRATION = "supabase/migrations/20261231000000_feedback.sql";
+
+export type FeedbackStatus = "open" | "done";
+
+export interface Feedback {
+  id: number;
+  message: string;
+  /** The page it was sent from. */
+  page: string | null;
+  /** Null for a guest. */
+  email: string | null;
+  created_at: string;
+}
+
+const feedbackCall = <T>(fn: string, args: Record<string, unknown>) =>
+  call<T>(fn, args).catch((e: Error) => {
+    throw e instanceof AdminUnavailable ? new Error(`Feedback isn’t switched on yet. Run ${FEEDBACK_MIGRATION} in the Supabase SQL editor.`) : e;
+  });
+
+export const getFeedback = (status: FeedbackStatus) => feedbackCall<Feedback[]>("admin_feedback", { p_status: status });
+export const settleFeedback = (id: number, status: FeedbackStatus) => feedbackCall<void>("admin_settle_feedback", { p_id: id, p_status: status });
+
 // ── Users ────────────────────────────────────────────────────────────────────
 
 export interface UserRow {

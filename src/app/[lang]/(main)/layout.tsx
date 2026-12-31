@@ -1,4 +1,5 @@
 import { DemoBanner } from "@/components/demo-banner";
+import { FeedbackButton } from "@/components/feedback-button";
 import { AppHeader, MobileNav } from "@/components/nav/app-header";
 import { getExamNames, getLanguages } from "@/lib/content";
 
@@ -10,7 +11,8 @@ export default async function MainLayout({ children }: LayoutProps<"/[lang]">) {
     <div className="flex min-h-dvh flex-col">
       <DemoBanner />
       <AppHeader languages={languages} examNames={examNames} />
-      <main className="mx-auto w-full max-w-6xl flex-1 px-4 pb-28 pt-6 sm:px-6 lg:pb-16 lg:pt-8">{children}</main>
+      <main className="mx-auto w-full max-w-6xl flex-1 px-4 pb-40 pt-6 sm:px-6 lg:pb-24 lg:pt-8">{children}</main>
+      <FeedbackButton aboveNav />
       <MobileNav examNames={examNames} />
     </div>
   );

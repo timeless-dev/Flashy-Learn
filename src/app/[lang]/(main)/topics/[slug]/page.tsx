@@ -1,3 +1,4 @@
+import { Download } from "lucide-react";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
@@ -6,6 +7,7 @@ import { DeckHeader } from "@/components/deck/deck-header";
 import { PlayLinks } from "@/components/games/play-links";
 import { DeckSkeleton } from "@/components/page-skeletons";
 import { WordList } from "@/components/deck/word-list";
+import { buttonVariants } from "@/components/ui/button";
 import { SectionHeader } from "@/components/ui/primitives";
 import { color } from "@/lib/colors";
 import { getDeckCards, getLanguage, getLevels, getTopic, getTopics } from "@/lib/content";
@@ -63,7 +65,15 @@ async function TopicDeck({ params }: Pick<PageProps<"/[lang]/topics/[slug]">, "p
         <PlayLinks lang={lang} scope={{ topic: slug }} />
       </section>
       <section>
-        <SectionHeader title="Words" subtitle="Tap a word for its example sentence, letters, mnemonic and notes." />
+        <SectionHeader
+          title="Words"
+          subtitle="Tap a word for its example sentence, letters, mnemonic and notes."
+          action={
+            <a href={`/api/${lang}/anki?topic=${slug}`} rel="nofollow" className={buttonVariants({ variant: "dark", className: "shrink-0" })}>
+              <Download className="size-4" /> Export to Anki
+            </a>
+          }
+        />
         <WordList lang={lang} cards={cards} levels={levels} topics={topics} showLevel />
       </section>
     </div>

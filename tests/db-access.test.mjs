@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { addUser, asGuest, asUser, migrate, one, openDb, rows, scratch } from "./db/helper.mjs";
 
 const db = await openDb();
-const PRIVATE = ["admins", "admin_log", "visitors", "visits", "word_reports"];
+const PRIVATE = ["admins", "admin_log", "visitors", "visits", "word_reports", "feedback"];
 
 test("every migration runs twice", async () => {
   await migrate(db);

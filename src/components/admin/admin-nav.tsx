@@ -15,6 +15,7 @@ const ITEMS = [
   { href: "/admin/words", label: "Words" },
   { href: "/admin/categories", label: "Categories" },
   { href: "/admin/reports", label: "Reports" },
+  { href: "/admin/feedback", label: "Feedback" },
 ];
 
 export function AdminNav() {

@@ -2,6 +2,7 @@
 -- Run in the Supabase SQL editor after the older files, or with `supabase db push`.
 -- Safe to re-run. If you ever run an older file again, finish with this one:
 -- the older ones bring back views and functions that don't know about hidden words.
+-- After this one, run 20261231000000_feedback.sql again: this file closes its admin functions.
 --
 -- Everything the panel does goes through the admin_* functions below, and each of
 -- them first checks that the caller is listed in public.admins. Add yourself with:
